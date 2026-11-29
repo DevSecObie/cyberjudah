@@ -7,3 +7,6 @@
 - Class notes: Blackbirders Delivered Israelites To Fiji As Slaves, The Hidden Meaning Of Vanuatu & New Hebrides, The Scattered Jews Of Melanesia (Captain Yehoshua, IUIC Oceania) and Blackbirding: The Pacific Slave Trade (IUIC Hawaii), with their transcripts.
 - Notes: a "said" item can carry a Strong's entry too (README rule 5).
 - Class note: Pacific Ring of Fire (Bishop Nathanyel, 2025-11-08), with its transcript.
+- Class notes for 2026-11-21 to 2026-11-28: Therapy: The Obligation to Heal Our Nation, The Gates or the Elements of God, Rumors of Wars and the Children in the Marketplace, The Pulpit and the Politics of Lost Identity, The Law Is Not Made for a Righteous Man, The Great War of Ignorance, L.U.S.T: Living Under Satan Torment, The King of Terrors & Moments of Mercy, The World Has Lost Its Glory, Preparing for the Influx.
+- IUIC Atlanta class notes and transcripts: The Foolish, The Faithless (Captain Aryeh) and At One Time Foolish.
+- names.tsv: Captain Noah, Captain Shemaiah, Captain Zakar.
