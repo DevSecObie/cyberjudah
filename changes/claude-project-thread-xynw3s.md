@@ -10,3 +10,4 @@
 - Class notes for 2026-11-21 to 2026-11-28: Therapy: The Obligation to Heal Our Nation, The Gates or the Elements of God, Rumors of Wars and the Children in the Marketplace, The Pulpit and the Politics of Lost Identity, The Law Is Not Made for a Righteous Man, The Great War of Ignorance, L.U.S.T: Living Under Satan Torment, The King of Terrors & Moments of Mercy, The World Has Lost Its Glory, Preparing for the Influx.
 - IUIC Atlanta class notes and transcripts: The Foolish, The Faithless (Captain Aryeh) and At One Time Foolish.
 - names.tsv: Captain Noah, Captain Shemaiah, Captain Zakar.
+- Removed the duplicate note and transcript of The Foolish, The Faithless (IUIC Atlanta re-upload of the 2026-10-17 class, which already has its note).
