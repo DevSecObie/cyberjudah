@@ -1,11 +1,13 @@
-name: Weekly Sabbath Classes
+name: Daily New Classes
 
-# The Sabbath classes are published on IUICintheClassRoom on Saturday, and YouTube has their
-# captions up within hours. One pass early Sunday (UTC) transcribes the week's classes; a class
-# whose captions are still on the way is tried again the following week.
+# The Sabbath classes are published on IUICintheClassRoom on Saturday, and midweek classes on
+# other days; YouTube has their captions up within hours. One pass every day (early UTC)
+# transcribes what is new on IUICintheClassRoom and on the channels the hourly harvest has
+# already finished (it skips a channel once its completion marker exists, so their new uploads
+# are only picked up here). A class whose captions are still on the way is tried again.
 on:
   schedule:
-    - cron: "23 6 * * 0"
+    - cron: "23 6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -28,7 +30,7 @@ jobs:
       - name: Install channel inventory tool
         run: python3 -m pip install --upgrade yt-dlp
 
-      - name: Transcribe the week's classes
+      - name: Transcribe new classes
         env:
           TRANSCRIPTAPI_KEY: ${{ secrets.TRANSCRIPTAPI_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
@@ -36,3 +38,8 @@ jobs:
           HARVEST_RAW_DIR: /tmp/transcriptapi-harvest-raw
         run: |
           python3 scripts/history/harvest.py --feed classes --channel IUICintheClassRoom --backend transcriptapi --listing-backend yt-dlp --tabs videos,streams --limit 60 --push --recheck-nocaption-days 10
+          # New uploads on the channels whose full backlog is already done.
+          for ch in iuicintheclassroom2 IUIC.ATLANTA.CLASSROOM yabanisrael7530 ManVsBible144; do
+            python3 scripts/history/harvest.py --feed classes --channel "$ch" --backend transcriptapi --listing-backend yt-dlp --tabs videos,streams --limit 30 --push --recheck-nocaption-days 10 || echo "::warning::New uploads for $ch failed"
+          done
+          python3 scripts/history/harvest.py --feed classes --channel IUICRaleigh --backend transcriptapi --listing-backend yt-dlp --tabs videos,streams,shorts --limit 60 --push --recheck-nocaption-days 10 || echo "::warning::New uploads for IUICRaleigh failed"

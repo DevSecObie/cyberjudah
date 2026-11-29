@@ -1,0 +1,1 @@
+- Daily New Classes: run the new-class harvest every day instead of weekly, and also check for new uploads on the channels whose full backlog is already marked complete (Classroom Two, Atlanta, Yaban Israel, Man vs Bible, Raleigh). Same secrets, environment and permissions; schedule and channel list only.
