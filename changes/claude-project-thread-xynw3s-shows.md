@@ -1,0 +1,1 @@
+- Daily New Classes also picks up new uploads on the Captains channel and the Our Hidden History radio show.
