@@ -1,0 +1,1 @@
+- names.tsv: Captain Yehoshua no longer absorbs "Officer Yahoshua" (a different man, from Virginia), which made notes:lint fail on a 2023 note.
