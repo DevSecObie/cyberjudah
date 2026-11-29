@@ -42,4 +42,4 @@ jobs:
           for ch in iuicintheclassroom2 IUIC.ATLANTA.CLASSROOM yabanisrael7530 ManVsBible144; do
             python3 scripts/history/harvest.py --feed classes --channel "$ch" --backend transcriptapi --listing-backend yt-dlp --tabs videos,streams --limit 30 --push --recheck-nocaption-days 10 || echo "::warning::New uploads for $ch failed"
           done
-          python3 scripts/history/harvest.py --feed classes --channel IUICRaleigh --backend transcriptapi --listing-backend yt-dlp --tabs videos,streams,shorts --limit 60 --push --recheck-nocaption-days 10 || echo "::warning::New uploads for IUICRaleigh failed"
+          python3 scripts/history/harvest.py --feed classes --channel IUICRaleigh --backend transcriptapi --listing-backend yt-dlp --tabs videos,streams --limit 30 --push --recheck-nocaption-days 10 || echo "::warning::New uploads for IUICRaleigh failed"
