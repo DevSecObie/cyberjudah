@@ -11,3 +11,5 @@
 - IUIC Atlanta class notes and transcripts: The Foolish, The Faithless (Captain Aryeh) and At One Time Foolish.
 - names.tsv: Captain Noah, Captain Shemaiah, Captain Zakar.
 - Removed the duplicate note of The Foolish, The Faithless (IUIC Atlanta re-upload of the 2026-10-17 class, which already has its note).
+- IUIC San Diego class notes (Officer Jaddiel): Family: Terms & Conditions Apply, The Single Sister: Headless & Hedgeless, This or That: Why I Can't Make Decisions; IUIC San Diego added to data/shows.json.
+- names.tsv: Officer Jaddiel; Captain Yehoshua no longer absorbs "Officer Yahoshua" (a different man, from Virginia).
