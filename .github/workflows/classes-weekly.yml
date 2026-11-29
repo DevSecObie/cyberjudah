@@ -4,7 +4,7 @@ name: Daily New Classes
 # other days; YouTube has their captions up within hours. One pass every day (early UTC)
 # transcribes what is new on IUICintheClassRoom and on the channels the hourly harvest has
 # already finished (it skips a channel once its completion marker exists, so their new uploads
-# are only picked up here). A class whose captions are still on the way is tried again.
+# are only picked up here), plus the Captains channel and the Our Hidden History radio show. A class whose captions are still on the way is tried again.
 on:
   schedule:
     - cron: "23 6 * * *"
@@ -42,4 +42,7 @@ jobs:
           for ch in iuicintheclassroom2 IUIC.ATLANTA.CLASSROOM yabanisrael7530 ManVsBible144; do
             python3 scripts/history/harvest.py --feed classes --channel "$ch" --backend transcriptapi --listing-backend yt-dlp --tabs videos,streams --limit 30 --push --recheck-nocaption-days 10 || echo "::warning::New uploads for $ch failed"
           done
+          # The radio show and the Captains channel have their own feeds; their backlogs are done too.
+          python3 scripts/history/harvest.py --feed captains --channel iuiccaptains6939 --backend transcriptapi --listing-backend yt-dlp --tabs videos,streams --limit 30 --push --recheck-nocaption-days 10 || echo "::warning::New uploads for iuiccaptains6939 failed"
+          python3 scripts/history/harvest.py --feed history --channel ourhiddenhistoryradio1991 --backend transcriptapi --listing-backend yt-dlp --tabs videos,streams --limit 30 --push --recheck-nocaption-days 10 || echo "::warning::New uploads for ourhiddenhistoryradio1991 failed"
           python3 scripts/history/harvest.py --feed classes --channel IUICRaleigh --backend transcriptapi --listing-backend yt-dlp --tabs videos,streams --limit 30 --push --recheck-nocaption-days 10 || echo "::warning::New uploads for IUICRaleigh failed"
