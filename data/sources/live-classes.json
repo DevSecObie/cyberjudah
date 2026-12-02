@@ -1,9 +1,23 @@
 {
+  "Nq7EKzF2sfQ": {
+    "channel": "IUICRaleigh",
+    "title": "Is The System Really Keeping You Poor?",
+    "status": "upcoming",
+    "scheduledStart": "2026-12-04T21:30:00Z",
+    "actualStart": ""
+  },
   "V9GRApCfZcU": {
     "channel": "iuicintheclassroom2",
     "title": "TEST | Close Caption",
     "status": "upcoming",
     "scheduledStart": "",
+    "actualStart": ""
+  },
+  "sacZQMZ2AxI": {
+    "channel": "IUICRaleigh",
+    "title": "Where Did God's People Come From?",
+    "status": "upcoming",
+    "scheduledStart": "2026-12-03T21:30:00Z",
     "actualStart": ""
   }
 }
