@@ -1,0 +1,1 @@
+- Meilisearch search server: engine/meilisearch/setup.sh sets it up on a server (Docker, localhost only, hourly blue-green loads), index.py loads each data build into a spare index and swaps it live.
