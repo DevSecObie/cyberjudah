@@ -66,7 +66,7 @@ html, body { background: var(--tg-theme-secondary-bg-color); }
   .tg.site .sr-phone { display: none; }
   .tg.site .sr-brand { position: absolute; top: 14px; left: 24px; z-index: 11; display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 700 var(--fs-17) var(--display); letter-spacing: -0.02em; }
   .tg.site .sr-brand img { border-radius: var(--r-round); }
-  .tg.site .tg-modebar { position: absolute; top: 8px; right: 24px; width: 280px; padding: 6px 0; }
+  .tg.site .tg-modebar { display: none; }   /* on a computer the switch looked out of place: Ask AI is the row beside the results */
   .tg.site .tg-composer { top: 6px; bottom: auto; left: 50%; right: auto; width: min(640px, 100vw - 640px); translate: -50% 0; padding: 0; }
   .tg.site .tg-composer::before { display: none; }
   .tg.site .tg-input { min-height: 46px; }
@@ -103,3 +103,8 @@ html, body { background: var(--tg-theme-secondary-bg-color); }
   .tg.site .sr.cards a.tg-hit.class .thumb { width: 100%; border-radius: 0; }
   .tg.site .sr.cards a.tg-hit.class .lines { padding: 0 14px; }
 }
+/* the order: a quiet menu at the right of the section's header (Obie didn't want the big switch) */
+.tg.site .sr-sort { display: inline-flex; align-items: center; gap: 4px; font: 500 var(--fs-14) var(--sans); text-transform: none; letter-spacing: 0; color: var(--hint); }
+.tg.site .sr-sort select { appearance: none; -webkit-appearance: none; border: 0; padding: 2px 18px 2px 4px; border-radius: var(--r-8); font: 600 var(--fs-14) var(--sans); color: var(--link); cursor: pointer;
+  background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23007aff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 2px center; }
+.tg.site .sr-sort select:focus-visible { outline: 2px solid var(--link); }

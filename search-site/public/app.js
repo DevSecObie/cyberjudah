@@ -111,14 +111,14 @@ function render() {
   let main = `<div class="sr-phone">${ask}${topCard(top)}</div>`;
   main += `<div class="tg-chips tg-search-kinds sr-phone" role="group" aria-label="Limit the results to">${chips.map(([k, l]) => `<button type="button" data-kind="${k}" class="${k === kind ? "on" : ""}" aria-pressed="${k === kind}">${esc(l)}</button>`).join("")}</div>`;
   if (kind && NOTES.has(kind)) {
-    main += `<div class="sr-tools"><div class="tg-seg sr-order${state.sort === "new" ? " ask" : ""}" role="tablist" aria-label="Order"><span class="tg-seg-thumb" aria-hidden="true"></span><button role="tab" data-sort="" class="${state.sort ? "" : "on"}" aria-selected="${!state.sort}">Best match</button><button role="tab" data-sort="new" class="${state.sort ? "on" : ""}" aria-selected="${!!state.sort}">Newest</button></div></div>`;
     if (kind === "class" && teachers.length) main += `<div class="tg-chips tg-search-kinds sr-phone" role="group" aria-label="Teacher">${["", ...teachers].map((t) => `<button type="button" data-teacher="${esc(t)}" class="${t === state.teacher ? "on" : ""}" aria-pressed="${t === state.teacher}">${esc(t || "Every teacher")}</button>`).join("")}</div>`;
   }
   for (const g of groups) {
     const title = g.label || LABEL[g.kind] || g.kind;
     const hits = top && g.kind === top.kind ? g.hits.filter((h) => h !== top.h) : g.hits;
     if (!hits.length) continue;
-    const all = !kind && g.total > g.hits.length ? `<button type="button" data-kind="${g.kind}">See all</button>` : "";
+    const all = !kind && g.total > g.hits.length ? `<button type="button" data-kind="${g.kind}">See all</button>`
+      : kind && NOTES.has(kind) ? `<label class="sr-sort">Sort <select id="sort" aria-label="Sort"><option value=""${state.sort ? "" : " selected"}>Best match</option><option value="new"${state.sort ? " selected" : ""}>Newest</option></select></label>` : "";
     main += `<section class="tg-instant-group g-${g.kind}"><div class="tg-header tg-header-row"><span>${esc(title)}</span>${all}</div><div class="tg-section">${hits.map((h) => row(g.kind, h)).join("")}</div>`;
     if (kind && g.total > (state.page + 1) * 20) main += `<button type="button" class="tg-instant-more" data-page="${state.page + 1}">Show more</button>`;
     main += `</section>`;
@@ -207,6 +207,7 @@ $("try").addEventListener("click", pick);
 $("recent").addEventListener("click", pick);
 $("recent-clear").addEventListener("click", () => saveRecent([]));
 // A result opened or a search sent keeps the search; "/" goes to the field, Escape clears it.
+$("results").addEventListener("change", (e) => { if (e.target.id !== "sort") return; state.sort = e.target.value; state.page = 0; state.groups = []; run(); });
 $("results").addEventListener("click", (e) => { if (e.target.closest("a.tg-hit, a.tg-ref")) remember(state.q); });
 document.addEventListener("keydown", (e) => {
   if (e.key === "/" && document.activeElement !== $("q") && !e.metaKey && !e.ctrlKey) { e.preventDefault(); $("q").focus(); }
