@@ -3,3 +3,4 @@
 - The search site's chat box answers on the page from the classes, with numbered sources and follow-up questions, through a free model with a per-visitor rate limit and a daily cap.
 - The search site's controls (search bar, buttons, Search/Ask switch, loading dots, See all, class cards, filter lists) use open elements from Uiverse.io (MIT), fitted to the page's colours; search-site/public/uiverse.css names each source.
 - The AI chat box follows the 21st.dev "AI prompt Box" layout (question on top, actions below, send button that lights up), in the page's colours.
+- The search site has a brighter finish (search-site/public/polish.css): soft blue and gold light behind the page, a bold headline, white cards with hairline edges, a frosted top bar and phone switch.
