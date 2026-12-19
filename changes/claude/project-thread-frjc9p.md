@@ -1,0 +1,1 @@
+- Site: vite 7.3.7 -> 7.3.8, the patched release for GHSA-p4f5-76q4-ffq7 (dev server remote code execution), so the dependency audit passes again.
