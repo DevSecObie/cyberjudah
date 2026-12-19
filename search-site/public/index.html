@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Search · CyberJudah</title>
+<meta name="description" content="Search the King James Bible with the Apocrypha and what the classes taught on it: class notes, precepts, laws, cases and more.">
+<meta name="theme-color" content="#05080f">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;600;700&family=Literata:wght@500&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <a class="brand" href="/" aria-label="CyberJudah search, home"><img src="/lion.webp" width="28" height="28" alt="">CyberJudah</a>
+    <div class="seg" role="tablist" aria-label="Mode">
+      <button role="tab" id="mode-search" aria-selected="true">⌕ Search</button>
+      <button role="tab" id="mode-ask" aria-selected="false">✦ Ask AI</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home">
+      <img class="lion" src="/lion.webp" width="128" height="128" alt="CyberJudah lion">
+      <h1>Search CyberJudah</h1>
+      <p class="sub" id="sub">&gt; the Scripture and the classes, with every source<span class="cur" aria-hidden="true">_</span></p>
+      <div class="try" id="try" aria-label="Examples"></div>
+      <h2 class="lab">// latest classes</h2>
+      <div id="latest" class="latest"></div>
+    </section>
+    <section id="ask" hidden>
+      <div class="card">
+        <h2 class="lab">// ask ai</h2>
+        <p>Ask answers in plain words from the classes, quoting them with links to the moment they were said. It needs a sign-in, so it opens in the CyberJudah app.</p>
+        <a class="btn" id="ask-link" href="https://web.cyberjudah.io/">Ask in the CyberJudah app</a>
+      </div>
+    </section>
+    <section id="results" hidden aria-live="polite"></section>
+  </main>
+
+  <form class="q" id="form" role="search">
+    <span class="pr" aria-hidden="true">&gt;</span>
+    <label class="sr" for="q">Search</label>
+    <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="search a word, a verse, a teacher">
+    <button type="submit" aria-label="Search">↵</button>
+  </form>
+  <p class="foot">CyberJudah is an independent study project. It is not affiliated with, endorsed by, or speaking for Israel United in Christ (IUIC).</p>
+</div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

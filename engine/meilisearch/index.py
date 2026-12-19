@@ -92,6 +92,7 @@ def rows():
             "id": i + 1, "kind": kind, "title": title, "url": url, "page": url.split("#")[0], "sub": sub or "", "text": text or "",
             "book": book or None, "chapter": chapter if chapter not in ("", None) else None,
             "teacher": teacher, "date": n.get("date") or None, "series": n.get("series") or None,
+            "video": n.get("videoId") or None,
             "rank": rank(teacher),
         })
     return parts, out
@@ -101,7 +102,7 @@ SETTINGS = {
     "searchableAttributes": ["title", "text", "sub", "teacher"],
     "filterableAttributes": ["page", "kind", "book", "chapter", "teacher", "series", "rank"],
     "sortableAttributes": ["date", "rank"],
-    "displayedAttributes": ["id", "kind", "title", "url", "page", "sub", "text", "book", "chapter", "teacher", "date", "series"],
+    "displayedAttributes": ["id", "kind", "title", "url", "page", "sub", "text", "book", "chapter", "teacher", "date", "series", "video"],
     # Meilisearch's own order, then the Bishops-first rank breaks ties.
     # A note is indexed in pieces; a search can pass distinct: "page" to get each note once.
     "rankingRules": ["words", "typo", "proximity", "attribute", "sort", "exactness", "rank:asc"],

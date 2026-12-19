@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cyberjudah-search",
+  "main": "worker.js",
+  "compatibility_date": "2025-05-01",
+  "observability": { "enabled": true },
+  "workers_dev": true,
+  "preview_urls": true,
+  // The page is static; the Worker runs first only for /api/*.
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  // The Meilisearch server's public address (a Cloudflare Tunnel to engine/meilisearch).
+  // MEILI_SEARCH_KEY (search-only) is passed in by the deploy workflow.
+  "vars": { "MEILI_URL": "https://meili.cyberjudah.io" },
+  "routes": [{ "pattern": "search.cyberjudah.io", "custom_domain": true }],
+  // The copy every deploy goes to first and is checked on, at its workers.dev address only.
+  "env": {
+    "staging": {
+      "name": "cyberjudah-search-staging",
+      "workers_dev": true,
+      "routes": [],
+      "vars": { "MEILI_URL": "https://meili.cyberjudah.io" }
+    }
+  }
+}
