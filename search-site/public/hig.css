@@ -1,0 +1,80 @@
+/* Apple Human Interface Guidelines (developer.apple.com/design/human-interface-guidelines):
+   system font and text styles (Large Title 34, Headline 17 semibold, Body 17, Subheadline 15, Footnote 13),
+   system colours, inset grouped lists, and on phones a floating glass tab bar at the bottom with search
+   placed just above it ("place search at the bottom if there's room"; tab bars float above content on
+   Liquid Glass; glass only for controls, never the content layer). */
+:root {
+  --hig-blue: #007aff; --hig-label: #000; --hig-label2: rgba(60, 60, 67, 0.6); --hig-label3: rgba(60, 60, 67, 0.3);
+  --hig-bg: #f2f2f7; --hig-cell: #fff; --hig-sep: rgba(60, 60, 67, 0.18); --hig-fill: rgba(120, 120, 128, 0.12);
+  --hig-glass: rgba(255, 255, 255, 0.62); --hig-glass-edge: rgba(255, 255, 255, 0.7);
+  --hig-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro", "Helvetica Neue", Inter, system-ui, sans-serif;
+  --hig-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro", "Helvetica Neue", Inter, system-ui, sans-serif;
+  --pl-page: var(--hig-bg); --pl-card: var(--hig-cell); --pl-ink: var(--hig-label); --pl-blue: var(--hig-blue); --pl-line: var(--hig-sep);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --hig-blue: #0a84ff; --hig-label: #fff; --hig-label2: rgba(235, 235, 245, 0.6); --hig-label3: rgba(235, 235, 245, 0.3);
+    --hig-bg: #000; --hig-cell: #1c1c1e; --hig-sep: rgba(84, 84, 88, 0.6); --hig-fill: rgba(120, 120, 128, 0.24);
+    --hig-glass: rgba(30, 30, 32, 0.6); --hig-glass-edge: rgba(255, 255, 255, 0.12);
+  }
+}
+.tg.site { font-family: var(--hig-font); --sans: var(--hig-font); --display: var(--hig-display); color: var(--hig-label); }
+/* the page itself stays plain: no grid under content */
+.tg.site:not(.at-home)::before { display: none; }
+
+/* Text styles */
+.tg.site .tg-hero h1 { font-family: var(--hig-display); font-weight: 700; letter-spacing: -0.022em; }
+.tg.site .tg-hero p { font-size: 17px; line-height: 22px; color: var(--hig-label2); }
+.tg.site .tg-header { font: 400 13px/18px var(--hig-font); letter-spacing: -0.08px; text-transform: uppercase; color: var(--hig-label2); padding-left: 16px; }
+.tg.site a.tg-hit b, .tg.site .tg-ref b { font: 600 17px/22px var(--hig-font); letter-spacing: -0.43px; }
+.tg.site a.tg-hit small, .tg.site .tg-ref small { font: 400 15px/20px var(--hig-font); letter-spacing: -0.23px; color: var(--hig-label2); }
+.tg.site a, .tg.site .uv-more, .tg.site .tg-header-row button { color: var(--hig-blue); }
+
+/* Inset grouped lists: 10pt corners on phone, hairline separators inset from the leading edge, no shadows */
+.tg.site .tg-section { border: 0; border-radius: 12px; background: var(--hig-cell); box-shadow: none; }
+.tg.site .sr-rail .tg-section { background: transparent; }
+.tg.site .sr-side .tg-ref, .tg.site .sr-chat { border: 0; box-shadow: none; background: var(--hig-cell); }
+.tg.site .tg-hero-art img { filter: none; }
+
+/* Scope bar for the result kinds: a segmented-style row of capsules */
+.tg.site .tg-chips button { border: 0; box-shadow: none; background: var(--hig-fill); color: var(--hig-label); font: 500 15px/20px var(--hig-font); }
+.tg.site .tg-chips button.on { background: var(--hig-blue); color: #fff; }
+
+/* Search field: the system look, a filled rounded field with a magnifier */
+.tg.site .tg-input {
+  border: 0; background: var(--hig-glass) !important; backdrop-filter: blur(24px) saturate(1.8); -webkit-backdrop-filter: blur(24px) saturate(1.8);
+  box-shadow: inset 0 0 0 0.5px var(--hig-glass-edge), 0 8px 30px -10px rgba(0, 0, 0, 0.22);
+}
+.tg.site .tg-input > input { font: 400 17px/22px var(--hig-font); letter-spacing: -0.43px; }
+.tg.site .tg-input .tg-round { background: var(--hig-blue) !important; box-shadow: none; }
+@media (min-width: 1024px) {
+  .tg.site .tg-input { background: var(--hig-cell) !important; box-shadow: inset 0 0 0 0.5px var(--hig-sep), 0 6px 24px -12px rgba(0, 0, 0, 0.25); }
+}
+
+/* Phones: a floating glass tab bar at the bottom, search just above it */
+@media (max-width: 1023px) {
+  .tg.site .tg-modebar { position: fixed; left: 50%; bottom: calc(10px + env(safe-area-inset-bottom)); translate: -50% 0; z-index: 20; padding: 0; }
+  .tg.site .tg-modebar .tg-seg {
+    width: 232px; height: 62px; padding: 4px; border: 0; border-radius: 31px;
+    background: var(--hig-glass); backdrop-filter: blur(24px) saturate(1.8); -webkit-backdrop-filter: blur(24px) saturate(1.8);
+    box-shadow: inset 0 0 0 0.5px var(--hig-glass-edge), 0 10px 34px -10px rgba(0, 0, 0, 0.28);
+  }
+  .tg.site .tg-seg button { flex-direction: column; gap: 2px; padding: 0; border-radius: 27px; color: var(--hig-label); font: 500 10px/12px var(--hig-font); }
+  .tg.site .tg-seg button svg { width: 22px; height: 22px; }
+  .tg.site .tg-seg button.on, .tg.site .tg-seg button[aria-selected="true"] { color: var(--hig-blue); }
+  .tg.site .tg-seg-thumb { top: 4px; bottom: 4px; left: 4px; width: calc(50% - 4px); border-radius: 27px; background: var(--hig-fill); box-shadow: none; }
+  .tg.site .tg-composer { bottom: calc(76px + env(safe-area-inset-bottom)); padding: 0 12px; background: none !important; }
+  .tg.site .tg-body { padding-top: 8px; padding-bottom: 170px; }
+  .tg.site .tg-hero { padding-top: 24px; }
+  .tg.site .tg-hero h1 { font-size: 34px; line-height: 41px; letter-spacing: 0.37px; text-align: left; max-width: none; margin-left: 0; }
+  .tg.site .tg-hero { text-align: left; padding-left: 16px; padding-right: 16px; }
+  .tg.site .tg-hero-art { margin: 0; width: 60px; height: 60px; }
+  .tg.site .tg-hero p { margin-left: 0; max-width: none; }
+}
+:root { --hig-glass: rgba(249, 249, 251, 0.8); }
+@media (prefers-color-scheme: dark) { :root { --hig-glass: rgba(28, 28, 30, 0.78); } }
+@media (max-width: 1023px) {
+  /* content fades out under the bottom controls so the glass stays legible */
+  .tg.site::after { content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: calc(170px + env(safe-area-inset-bottom)); z-index: 5; pointer-events: none;
+    background: linear-gradient(to top, var(--hig-bg) 45%, color-mix(in srgb, var(--hig-bg) 0%, transparent)); }
+}

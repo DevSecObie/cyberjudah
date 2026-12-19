@@ -4,3 +4,4 @@
 - The search site's controls (search bar, buttons, Search/Ask switch, loading dots, See all, class cards, filter lists) use open elements from Uiverse.io (MIT), fitted to the page's colours; search-site/public/uiverse.css names each source.
 - The AI chat box follows the 21st.dev "AI prompt Box" layout (question on top, actions below, send button that lights up), in the page's colours.
 - The search site has a brighter finish (search-site/public/polish.css): soft blue and gold light behind the page, a bold headline, white cards with hairline edges, a frosted top bar and phone switch.
+- The search site follows Apple's Human Interface Guidelines (search-site/public/hig.css): system font and text styles, system colours, inset grouped lists, and on phones a floating glass tab bar at the bottom with the search field just above it.
