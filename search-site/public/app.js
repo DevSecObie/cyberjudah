@@ -16,6 +16,21 @@ const href = (url) => (/^https?:/.test(url) ? url : SITE + url);
 const day = (d) => { if (!d) return ""; const [y, m, dd] = d.split("-").map(Number); return new Date(y, m - 1, dd).toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" }); };
 const thumb = (video) => (video ? `${DATA}/img/classes/${encodeURIComponent(video)}.jpg` : "");
 
+// Recent searches stay on this device only, as in the mini app (search-state.ts).
+const RKEY = "cj.recent-searches";
+const recentList = () => { try { const v = JSON.parse(localStorage.getItem(RKEY) || "[]"); return Array.isArray(v) ? v.filter((x) => typeof x === "string").slice(0, 8) : []; } catch { return []; } };
+function saveRecent(list) { try { list.length ? localStorage.setItem(RKEY, JSON.stringify(list)) : localStorage.removeItem(RKEY); } catch {} drawRecent(); }
+function remember(q) {
+  const t = q.trim().replace(/\s+/g, " ").slice(0, 80); if (t.length < 2) return;
+  const low = t.toLowerCase();
+  saveRecent([t, ...recentList().filter((x) => { const l = x.toLowerCase(); return !(l === low || low.startsWith(l) || l.startsWith(low)); })].slice(0, 8));
+}
+function drawRecent() {
+  const list = recentList();
+  $("recent-box").hidden = !list.length;
+  $("recent").innerHTML = list.map((r) => `<div class="tg-recent"><button type="button" class="go" data-q="${esc(r)}">${icon("clock", 15)}<span>${esc(r)}</span></button><button type="button" class="x" data-forget="${esc(r)}" aria-label="Remove “${esc(r)}”">${icon("close", 13)}</button></div>`).join("");
+}
+
 let state = { q: "", kind: "", page: 0, groups: [], source: "", mode: "search", sort: "", teacher: "", teachers: [] };
 let seq = 0;
 
@@ -24,6 +39,8 @@ const ICON = {
   sparkle: "M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7Z",
   chevron: "m9 6 6 6-6 6",
   check: "m5 12.5 4.5 4.5L19 7",
+  clock: "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0-13v4l3 2",
+  close: "M6 6l12 12M18 6 6 18",
   book: "M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Zm0 15A2.5 2.5 0 0 0 6.5 23H20v-5",
 };
 const icon = (name, size = 16, cls = "") => `<svg${cls ? ` class="${cls}"` : ""} width="${size}" height="${size}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${ICON[name]}"/></svg>`;
@@ -87,7 +104,7 @@ function render() {
   const { groups, kind, q } = state;
   const box = $("results");
   const ask = `<a class="tg-instant-ask" href="${ASK}"><span class="tile">${icon("sparkle")}</span><span><b>Ask AI instead</b><small>${esc(q)}</small></span>${icon("chevron", 16, "chev")}</a>`;
-  if (!groups.length) { box.innerHTML = `<div class="sr"><div class="sr-main">${ask}<div class="tg-empty">${icon("search", 26)}<span>Nothing in the library matches “${esc(q)}”${kind ? ` in ${esc(LABEL[kind] || kind)}` : ""}${state.teacher ? ` from ${esc(state.teacher)}` : ""}. Try Ask AI.</span></div></div></div>`; return; }
+  if (!groups.length) { box.innerHTML = `<div class="sr${kind && NOTES.has(kind) ? " cards" : ""}"><div class="sr-main">${ask}<div class="tg-empty">${icon("search", 26)}<span>Nothing in the library matches “${esc(q)}”${kind ? ` in ${esc(LABEL[kind] || kind)}` : ""}${state.teacher ? ` from ${esc(state.teacher)}` : ""}. Try Ask AI.</span></div></div></div>`; return; }
   const teachers = (state.teachers = state.teacher && state.teachers.length ? state.teachers : kind === "class" || !kind ? [...new Set([...(groups.find((g) => g.kind === "class")?.teachers || []), ...(state.teacher ? [state.teacher] : [])])].sort(byTeacher) : []);
   const top = kind ? null : topOf(groups, q);
   const chips = [["", "All"], ...KINDS.filter(([k]) => kind === k || groups.some((g) => g.kind === k))];
@@ -101,14 +118,14 @@ function render() {
     const title = g.label || LABEL[g.kind] || g.kind;
     const hits = top && g.kind === top.kind ? g.hits.filter((h) => h !== top.h) : g.hits;
     if (!hits.length) continue;
-    main += `<section class="tg-instant-group"><div class="tg-header">${esc(title)}</div><div class="tg-section">${hits.map((h) => row(g.kind, h)).join("")}</div>`;
-    if (!kind && g.total > g.hits.length) main += `<button type="button" class="tg-instant-more" data-kind="${g.kind}">Show more ${esc(title.toLowerCase())}</button>`;
+    const all = !kind && g.total > g.hits.length ? `<button type="button" data-kind="${g.kind}">See all</button>` : "";
+    main += `<section class="tg-instant-group g-${g.kind}"><div class="tg-header tg-header-row"><span>${esc(title)}</span>${all}</div><div class="tg-section">${hits.map((h) => row(g.kind, h)).join("")}</div>`;
     if (kind && g.total > (state.page + 1) * 20) main += `<button type="button" class="tg-instant-more" data-page="${state.page + 1}">Show more</button>`;
     main += `</section>`;
   }
   if (state.source === "pagefind") main += `<p class="tg-foot tg-note-backup">The backup search is answering. Results are fuller when the main search is back.</p>`;
   const side = `<div class="sr-desk">${topCard(top)}${ask}</div>`;
-  box.innerHTML = `<div class="sr"><aside class="sr-rail sr-desk" aria-label="Filters">${rail(groups, kind, teachers)}</aside><div class="sr-main">${main}</div><aside class="sr-side" aria-label="Top result">${side}</aside></div>`;
+  box.innerHTML = `<div class="sr${kind && NOTES.has(kind) ? " cards" : ""}"><aside class="sr-rail sr-desk" aria-label="Filters">${rail(groups, kind, teachers)}</aside><div class="sr-main">${main}</div><aside class="sr-side" aria-label="Top result">${side}</aside></div>`;
 }
 
 const params = () => ({ q: state.q, ...(state.kind ? { kind: state.kind } : {}), ...(state.teacher ? { teacher: state.teacher } : {}), ...(state.sort ? { sort: state.sort } : {}) });
@@ -142,7 +159,7 @@ async function run(push = true) {
   const mine = ++seq;
   if (!q) { show("home"); if (push) history.replaceState(null, "", "/"); return; }
   show("results");
-  if (!state.page && !state.groups.length) $("results").innerHTML = `<div class="tg-instant-wait"><i></i><i></i><i></i></div>`;
+  if (!state.page && !state.groups.length) $("results").innerHTML = `<div class="sr"><div class="sr-main sr-wait" aria-label="Searching">${"<div class=\"tg-section tg-note-wait\"><span></span><span></span><span></span></div>".repeat(2)}</div></div>`;
   if (push) history.replaceState(null, "", `/?${new URLSearchParams(params())}`);
   let groups, source = "server";
   try { groups = await viaServer(q, kind, page); }
@@ -154,6 +171,7 @@ async function run(push = true) {
 const mergePage = (groups) => (state.groups.length && groups.length ? [{ ...groups[0], hits: [...state.groups[0].hits, ...groups[0].hits] }] : groups);
 
 function show(view) {
+  $("app").classList.toggle("at-home", view === "home" || state.mode === "ask");
   $("home").hidden = view !== "home" || state.mode !== "search";
   $("results").hidden = view !== "results" || state.mode !== "search";
   $("ask").hidden = state.mode !== "ask";
@@ -178,11 +196,23 @@ $("q").addEventListener("input", () => {
 $("form").addEventListener("submit", (e) => {
   e.preventDefault();
   if (state.mode === "ask") { location.href = $("ask-link").href; return; }
+  remember($("q").value);
   clearTimeout(timer); state.q = $("q").value.trim(); state.kind = ""; state.teacher = ""; state.sort = ""; state.page = 0; run(); $("q").blur();
 });
 $("mode-search").addEventListener("click", () => setMode("search"));
 $("mode-ask").addEventListener("click", () => setMode("ask"));
-$("try").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; const q = b.dataset.q; $("q").value = q; state = { ...state, q, kind: "", teacher: "", sort: "", page: 0 }; run(); });
+const pick = (e) => { const f = e.target.closest("button[data-forget]"); if (f) { saveRecent(recentList().filter((x) => x !== f.dataset.forget)); return; }
+  const b = e.target.closest("button[data-q]"); if (!b) return; const q = b.dataset.q; remember(q); $("q").value = q; state = { ...state, q, kind: "", teacher: "", sort: "", page: 0 }; run(); };
+$("try").addEventListener("click", pick);
+$("recent").addEventListener("click", pick);
+$("recent-clear").addEventListener("click", () => saveRecent([]));
+// A result opened or a search sent keeps the search; "/" goes to the field, Escape clears it.
+$("results").addEventListener("click", (e) => { if (e.target.closest("a.tg-hit, a.tg-ref")) remember(state.q); });
+document.addEventListener("keydown", (e) => {
+  if (e.key === "/" && document.activeElement !== $("q") && !e.metaKey && !e.ctrlKey) { e.preventDefault(); $("q").focus(); }
+  else if (e.key === "Escape" && document.activeElement === $("q") && $("q").value) { $("q").value = ""; state.q = ""; run(); }
+});
+drawRecent();
 $("results").addEventListener("click", (e) => {
   if (e.target.closest("button[data-all-teachers]")) { state.allTeachers = true; render(); return; }
   const b = e.target.closest("button[data-kind], button[data-page], button[data-teacher], button[data-sort]"); if (!b) return;

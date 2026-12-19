@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="/site.css">
 </head>
 <body>
-<div class="tg site">
+<div class="tg site at-home" id="app">
   <a class="sr-brand" href="/" aria-label="Ask CyberJudah, home"><img src="/lion.webp" alt="" width="34" height="34"><span>Ask CyberJudah</span></a>
   <div class="tg-modebar">
     <div class="tg-seg" role="tablist" aria-label="Search or ask" id="seg">
@@ -30,13 +30,19 @@
         <h1>Ask CyberJudah</h1>
         <p>The Scripture and the classes, every source in one search.</p>
       </header>
-      <div class="rise d1">
-        <div class="tg-header">Try</div>
-        <div class="tg-section" id="try"></div>
-      </div>
-      <div class="rise d2">
-        <div class="tg-header">Latest classes</div>
-        <div class="tg-section" id="latest"></div>
+      <div class="home-cols">
+        <div class="rise d1">
+          <div id="recent-box" hidden>
+            <div class="tg-header tg-header-row"><span>Recent searches</span><button type="button" id="recent-clear">Clear</button></div>
+            <div class="tg-section" id="recent"></div>
+          </div>
+          <div class="tg-header">Try</div>
+          <div class="tg-section" id="try"></div>
+        </div>
+        <div class="rise d2">
+          <div class="tg-header">Latest classes</div>
+          <div class="tg-section" id="latest"></div>
+        </div>
       </div>
       <p class="tg-foot tg-disclaimer">CyberJudah is an independent study project. It is not affiliated with, endorsed by, or speaking for Israel United in Christ (IUIC).</p>
     </div>
