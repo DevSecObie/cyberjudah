@@ -6,7 +6,6 @@ const KINDS = [["verse", "Scripture"], ["class", "Classes"], ["captains", "15 Mi
   ["precept", "Precepts"], ["law", "Laws"], ["case", "Cases"], ["history", "Our Hidden History"], ["encyclopedia", "Encyclopedia"]];
 const LABEL = Object.fromEntries(KINDS);
 const NOTES = new Set(["class", "captains", "study", "history", "encyclopedia"]);
-const EXAMPLES = ["Edom", "the sceptre shall not depart", "Sabbath", "Bishop Nathanyel", "Jubilees"];
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -41,10 +40,13 @@ const ICON = {
   check: "m5 12.5 4.5 4.5L19 7",
   clock: "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0-13v4l3 2",
   close: "M6 6l12 12M18 6 6 18",
+  arrowUp: "M12 19V5m-6 6 6-6 6 6",
   book: "M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Zm0 15A2.5 2.5 0 0 0 6.5 23H20v-5",
 };
 const icon = (name, size = 16, cls = "") => `<svg${cls ? ` class="${cls}"` : ""} width="${size}" height="${size}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${ICON[name]}"/></svg>`;
 const ASK = "https://web.cyberjudah.io/";
+// Ask CyberJudah answers people signed in through Telegram: a question opens there, asked at once.
+const ASK_APP = "https://tg.cyberjudah.io/";
 
 // One result, in the mini app's own result markup (Instant.tsx), as a link.
 function row(kind, h) {
@@ -100,6 +102,22 @@ function rail(groups, kind, teachers) {
   return html;
 }
 
+// The AI chat box beside the results (wide screens): the mini app's own question and answer look.
+const b64url = (t) => btoa(String.fromCharCode(...new TextEncoder().encode(t))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+const askLink = (question) => `${ASK_APP}?startapp=${b64url(question.slice(0, 300))}`;
+function chatBox(q) {
+  const ideas = [`What did the classes teach about ${q}?`, `Where is ${q} in Scripture?`];
+  return `<section class="sr-chat" aria-label="Ask CyberJudah AI">
+    <div class="tg-a-head"><img src="/lion.webp" alt=""><b>Ask CyberJudah AI</b><span>from the classes</span></div>
+    <p class="sr-chat-hint">Ask a question in your own words. The answer quotes the classes, with a link to the moment each was said.</p>
+    <div class="sr-chat-ideas">${ideas.map((t) => `<button type="button" data-ask="${esc(t)}">${esc(t)}</button>`).join("")}</div>
+    <form class="tg-input sr-chat-input" id="chat-form"><label class="tg-sr" for="chat-q">Ask CyberJudah AI</label>
+      <textarea id="chat-q" rows="2" placeholder="Ask CyberJudah AI…" maxlength="300"></textarea>
+      <button type="submit" class="tg-round ai" aria-label="Ask">${icon("arrowUp", 18)}</button></form>
+  </section>`;
+}
+function sendAsk(question) { const t = question.trim(); if (t) window.open(askLink(t), "_blank", "noopener"); }
+
 function render() {
   const { groups, kind, q } = state;
   const box = $("results");
@@ -124,7 +142,7 @@ function render() {
     main += `</section>`;
   }
   if (state.source === "pagefind") main += `<p class="tg-foot tg-note-backup">The backup search is answering. Results are fuller when the main search is back.</p>`;
-  const side = `<div class="sr-desk">${topCard(top)}${ask}</div>`;
+  const side = `<div class="sr-desk">${chatBox(q)}${topCard(top)}</div>`;
   box.innerHTML = `<div class="sr${kind && NOTES.has(kind) ? " cards" : ""}"><aside class="sr-rail sr-desk" aria-label="Filters">${rail(groups, kind, teachers)}</aside><div class="sr-main">${main}</div><aside class="sr-side" aria-label="Top result">${side}</aside></div>`;
 }
 
@@ -203,10 +221,12 @@ $("mode-search").addEventListener("click", () => setMode("search"));
 $("mode-ask").addEventListener("click", () => setMode("ask"));
 const pick = (e) => { const f = e.target.closest("button[data-forget]"); if (f) { saveRecent(recentList().filter((x) => x !== f.dataset.forget)); return; }
   const b = e.target.closest("button[data-q]"); if (!b) return; const q = b.dataset.q; remember(q); $("q").value = q; state = { ...state, q, kind: "", teacher: "", sort: "", page: 0 }; run(); };
-$("try").addEventListener("click", pick);
 $("recent").addEventListener("click", pick);
 $("recent-clear").addEventListener("click", () => saveRecent([]));
 // A result opened or a search sent keeps the search; "/" goes to the field, Escape clears it.
+$("results").addEventListener("submit", (e) => { if (e.target.id !== "chat-form") return; e.preventDefault(); sendAsk($("chat-q").value); });
+$("results").addEventListener("keydown", (e) => { if (e.target.id === "chat-q" && e.key === "Enter" && !e.shiftKey) { e.preventDefault(); sendAsk(e.target.value); } });
+$("results").addEventListener("click", (e) => { const b = e.target.closest("button[data-ask]"); if (b) { $("chat-q").value = b.dataset.ask; $("chat-q").focus(); } });
 $("results").addEventListener("change", (e) => { if (e.target.id !== "sort") return; state.sort = e.target.value; state.page = 0; state.groups = []; run(); });
 $("results").addEventListener("click", (e) => { if (e.target.closest("a.tg-hit, a.tg-ref")) remember(state.q); });
 document.addEventListener("keydown", (e) => {
@@ -224,7 +244,6 @@ $("results").addEventListener("click", (e) => {
   state.page = 0; state.groups = []; run(); $("main").scrollTo({ top: 0 });
 });
 
-$("try").innerHTML = EXAMPLES.map((x) => `<button type="button" class="tg-row tap" data-q="${esc(x)}">${icon("search", 16, "tg-try-icon")}<span class="tg-row-text">${esc(x)}</span>${icon("chevron", 16, "tg-chev")}</button>`).join("");
 fetch(`${DATA}/api/stats.json`).then((r) => r.json()).then((s) => {
   $("latest").innerHTML = (s.recent || []).filter((n) => n.kind === "class").slice(0, 4).map((n) =>
     `<a class="tg-hit class" href="${esc(href(n.url))}">${n.thumb ? `<span class="thumb"><img src="${esc(DATA + n.thumb)}" alt="" loading="lazy"></span>` : `<span class="thumb none">${icon("book", 18)}</span>`}<span class="lines"><b>${esc(n.title)}</b><small>${esc([n.teacher, day(n.date)].filter(Boolean).join(" · "))}</small></span></a>`).join("");
