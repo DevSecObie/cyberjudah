@@ -154,8 +154,9 @@ function chatBox(q) {
     <div class="tg-a-head"><img src="/lion.webp" alt=""><b>Ask CyberJudah AI</b><span>from the classes</span></div>
     ${chat.turns.length ? `<div class="sr-chat-log" aria-live="polite">${chat.turns.map(turnHtml).join("")}</div>` : `<p class="sr-chat-hint">Ask a question in your own words. The answer quotes the classes, with a link to each source.</p>`}
     ${ideas.length ? `<div class="sr-chat-ideas">${ideas.map((t) => `<button type="button" data-ask="${esc(t)}">${esc(t)}</button>`).join("")}</div>` : ""}
-    <form class="tg-input sr-chat-input"><textarea aria-label="Ask CyberJudah AI" rows="2" placeholder="${chat.turns.length ? "Ask a follow-up…" : "Ask CyberJudah AI…"}" maxlength="300"></textarea>
-      <button type="submit" class="tg-round ai" aria-label="Ask"${chat.busy ? " disabled" : ""}><span class="fly"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M1.946 9.315c-.522-.174-.527-.455.01-.634l19.087-6.362c.529-.176.832.12.684.638l-5.454 19.086c-.15.529-.455.547-.679.045L12 14l6-8-8 6-8.054-2.685z"/></svg></span></button></form>
+    <form class="pb sr-chat-input${chat.busy ? " busy" : ""}"><textarea aria-label="Ask CyberJudah AI" rows="1" placeholder="${chat.turns.length ? "Ask a follow-up…" : "Ask CyberJudah AI…"}" maxlength="300"></textarea>
+      <div class="pb-actions"><span class="pb-tip"><kbd>Enter</kbd> to ask <span class="pb-bar" aria-hidden="true"></span> <kbd>Shift</kbd> + <kbd>Enter</kbd> new line</span>
+      <button type="submit" class="pb-send" aria-label="${chat.busy ? "Answering" : "Ask"}"${chat.busy ? " disabled" : ""}>${chat.busy ? `<span class="pb-stop" aria-hidden="true"></span>` : icon("arrowUp", 16)}</button></div></form>
   </section>`;
 }
 function drawChat() {
@@ -296,9 +297,10 @@ $("recent").addEventListener("click", pick);
 $("recent-clear").addEventListener("click", () => saveRecent([]));
 // A result opened or a search sent keeps the search; "/" goes to the field, Escape clears it.
 // The chat box lives in the results (wide screens) and in Ask AI mode: one set of handlers for both.
+document.addEventListener("input", (e) => { const t = e.target.closest?.(".sr-chat-input textarea"); if (!t) return; t.style.height = "auto"; t.style.height = Math.min(t.scrollHeight, 200) + "px"; t.form.classList.toggle("has", !!t.value.trim()); });
 document.addEventListener("submit", (e) => { const f = e.target.closest(".sr-chat-input"); if (!f) return; e.preventDefault(); const t = f.querySelector("textarea"); const v = t.value; t.value = ""; sendAsk(v); });
 document.addEventListener("keydown", (e) => { const t = e.target.closest?.(".sr-chat-input textarea"); if (t && e.key === "Enter" && !e.shiftKey) { e.preventDefault(); const v = t.value; t.value = ""; sendAsk(v); } });
-document.addEventListener("click", (e) => { const b = e.target.closest(".sr-chat button[data-ask]"); if (!b) return; if (b.dataset.send) { sendAsk(b.dataset.ask); return; } const t = b.closest(".sr-chat").querySelector("textarea"); t.value = b.dataset.ask; t.focus(); });
+document.addEventListener("click", (e) => { const b = e.target.closest(".sr-chat button[data-ask]"); if (!b) return; if (b.dataset.send) { sendAsk(b.dataset.ask); return; } const t = b.closest(".sr-chat").querySelector("textarea"); t.value = b.dataset.ask; t.dispatchEvent(new Event("input", { bubbles: true })); t.focus(); });
 $("results").addEventListener("change", (e) => { if (e.target.id !== "sort") return; state.sort = e.target.value; state.page = 0; state.groups = []; run(); });
 $("results").addEventListener("click", (e) => { if (e.target.closest("a.tg-hit, a.tg-ref")) remember(state.q); });
 document.addEventListener("keydown", (e) => {

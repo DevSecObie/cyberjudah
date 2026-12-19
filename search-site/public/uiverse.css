@@ -109,3 +109,36 @@
 @media (hover: hover) {
   .tg.site .sr-rail .tg-row:hover { box-shadow: inset 3px 3px 8px rgba(0, 0, 0, 0.08), inset -3px -3px 8px rgba(255, 255, 255, 0.6); }
 }
+
+/* AI chat box: a rounded prompt card, the question on top and its actions in a row below,
+   the send button lighting up once there is something to ask.
+   Structure from 21st.dev "AI prompt Box" by jahed (21st.dev/@jahed/components/ai-prompt-box), in the page's colours. */
+.tg.site .pb {
+  display: block; padding: 8px; border: 1px solid color-mix(in srgb, var(--tg-theme-hint-color) 35%, transparent); border-radius: 24px;
+  background: var(--tg-theme-bg-color); box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08); transition: border-color 0.3s, box-shadow 0.3s;
+}
+.tg.site .pb:focus-within { border-color: color-mix(in srgb, var(--tg-theme-link-color) 55%, transparent); box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1), 0 0 0 4px color-mix(in srgb, var(--tg-theme-link-color) 10%, transparent); }
+.tg.site .pb.busy { border-color: color-mix(in srgb, #c8912e 70%, transparent); }
+.tg.site .pb textarea {
+  display: block; width: 100%; min-height: 44px; max-height: 200px; padding: 10px 12px; border: 0; outline: 0; resize: none;
+  background: none; color: var(--tg-theme-text-color); font: var(--fs-16, 16px)/22px var(--sans); caret-color: #c8912e;
+}
+.tg.site .pb textarea::placeholder { color: var(--tg-theme-hint-color); }
+.tg.site .pb textarea::-webkit-scrollbar { width: 6px; }
+.tg.site .pb textarea::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--tg-theme-hint-color) 50%, transparent); border-radius: 3px; }
+.tg.site .pb-actions { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 2px 0 10px; }
+.tg.site .pb-tip { display: flex; align-items: center; gap: 4px; min-width: 0; color: var(--tg-theme-hint-color); font: 12px/16px var(--sans); white-space: nowrap; overflow: hidden; }
+.tg.site .pb-tip kbd { padding: 1px 5px; border: 1px solid color-mix(in srgb, var(--tg-theme-hint-color) 35%, transparent); border-radius: 5px; font: inherit; }
+.tg.site .pb-bar { width: 1.5px; height: 16px; margin: 0 4px; border-radius: 1px; background: linear-gradient(to top, transparent, color-mix(in srgb, var(--tg-theme-link-color) 70%, transparent), transparent); }
+@media (hover: none) { .tg.site .pb-tip { visibility: hidden; } }
+.tg.site .pb-send {
+  flex: none; display: grid; place-items: center; width: 32px; height: 32px; border: 0; border-radius: 50%;
+  background: transparent; color: var(--tg-theme-hint-color); cursor: pointer; transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+.tg.site .pb.has .pb-send { background: var(--tg-theme-text-color); color: var(--tg-theme-bg-color); }
+.tg.site .pb.has .pb-send:hover { opacity: 0.85; }
+.tg.site .pb-send:active:not(:disabled) { transform: scale(0.92); }
+.tg.site .pb.busy .pb-send { background: var(--tg-theme-text-color); }
+.tg.site .pb-stop { width: 11px; height: 11px; border-radius: 2px; background: var(--tg-theme-bg-color); animation: pb-pulse 1.2s ease-in-out infinite; }
+@keyframes pb-pulse { 50% { opacity: 0.4; } }
+@media (prefers-reduced-motion: reduce) { .tg.site .pb-stop { animation: none; } }
