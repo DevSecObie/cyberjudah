@@ -134,8 +134,8 @@ function splitFollowups(text) {
 }
 const SAY = {
   slow: "That's several questions in a minute. Ask again shortly.",
-  full: "Today's answers here are used up. Ask CyberJudah in Telegram answers any time.",
-  default: "Ask can't answer right now. Try again shortly, or ask in Ask CyberJudah on Telegram.",
+  full: "Today's answers here are used up. CyberJudah on Telegram answers any time.",
+  default: "CyberJudah AI can't answer right now. Try again shortly, or ask CyberJudah on Telegram.",
 };
 
 function turnHtml(t, i) {

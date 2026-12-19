@@ -4,7 +4,7 @@
 set -euo pipefail
 BASE="${1:?usage: smoke.sh <base url>}"
 page=$(curl -fsS "$BASE/")
-grep -q "Ask CyberJudah" <<<"$page" || { echo "page text missing"; exit 1; }
+grep -q "CyberJudah" <<<"$page" || { echo "page text missing"; exit 1; }
 curl -fsSI "$BASE/" | grep -qi "^content-security-policy:" || { echo "CSP header missing"; exit 1; }
 curl -fsS -o /dev/null "$BASE/app.js"
 code=$(curl -s -o /tmp/smoke.json -w '%{http_code}' "$BASE/api/search?q=Genesis")
