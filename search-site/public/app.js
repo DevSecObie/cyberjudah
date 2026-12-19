@@ -102,21 +102,92 @@ function rail(groups, kind, teachers) {
   return html;
 }
 
-// The AI chat box beside the results (wide screens): the mini app's own question and answer look.
+// The AI chat box: answers on the page from the library (POST /api/ask), in the mini app's own
+// question and answer look. The conversation stays while the results change around it.
+const chat = { turns: [], busy: false };
 const b64url = (t) => btoa(String.fromCharCode(...new TextEncoder().encode(t))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 const askLink = (question) => `${ASK_APP}?startapp=${b64url(question.slice(0, 300))}`;
+
+// A small, safe Markdown: the text is escaped first, then quotes, headings, lists, bold and [n] citations.
+function md(text, sources) {
+  const cite = (n) => { const s = sources?.find((x) => x.n === Number(n)); return s ? `<a class="cite" href="${esc(href(s.url))}" title="${esc(s.title)}">${n}</a>` : ""; };
+  const inline = (t) => esc(t).replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/\[(\d{1,2})\]/g, (_, n) => cite(n));
+  const out = []; let list = null;
+  const close = () => { if (list) { out.push(`</${list}>`); list = null; } };
+  for (const raw of text.split("\n")) {
+    const line = raw.trimEnd();
+    let m;
+    if (!line.trim()) { close(); continue; }
+    if ((m = /^>\s?(.*)$/.exec(line))) { close(); out.push(`<blockquote>${inline(m[1])}</blockquote>`); continue; }
+    if ((m = /^#{1,4}\s+(.*)$/.exec(line))) { close(); out.push(`<h4>${inline(m[1])}</h4>`); continue; }
+    if ((m = /^\s*[-*]\s+(.*)$/.exec(line))) { if (list !== "ul") { close(); out.push("<ul>"); list = "ul"; } out.push(`<li>${inline(m[1])}</li>`); continue; }
+    if ((m = /^\s*\d+[.)]\s+(.*)$/.exec(line))) { if (list !== "ol") { close(); out.push("<ol>"); list = "ol"; } out.push(`<li>${inline(m[1])}</li>`); continue; }
+    close(); out.push(`<p>${inline(line)}</p>`);
+  }
+  close();
+  return out.join("");
+}
+function splitFollowups(text) {
+  const m = /\n?[ \t]*\**Follow-ups:\**[ \t]*(.*)\s*$/i.exec(text);
+  if (!m) return { answer: text, followups: [] };
+  return { answer: text.slice(0, m.index), followups: m[1].split("|").map((x) => x.replace(/^[\s*"-]+|[\s*"]+$/g, "").trim()).filter((x) => x.length > 3).slice(0, 3) };
+}
+const SAY = {
+  slow: "That's several questions in a minute. Ask again shortly.",
+  full: "Today's answers here are used up. Ask CyberJudah in Telegram answers any time.",
+  default: "Ask can't answer right now. Try again shortly, or ask in Ask CyberJudah on Telegram.",
+};
+
+function turnHtml(t, i) {
+  const { answer, followups } = splitFollowups(t.a || "");
+  const body = t.error ? `<p class="tg-error">${esc(SAY[t.error] || SAY.default)} <a href="${esc(askLink(t.q))}" target="_blank" rel="noopener">Open in Telegram</a></p>`
+    : answer ? `<div class="prose">${md(answer, t.sources)}</div>` : `<div class="tg-note-wait"><span></span><span></span></div>`;
+  const used = t.done && !t.error ? (t.sources || []).filter((s) => new RegExp(`\\[${s.n}\\]`).test(t.a)) : [];
+  const srcs = used.length ? `<ol class="sr-srcs">${used.map((s) => `<li value="${s.n}"><a href="${esc(href(s.url))}">${esc(s.title)}</a>${s.teacher ? ` <small>${esc(s.teacher)}</small>` : ""}</li>`).join("")}</ol>` : "";
+  const next = t.done && followups.length && i === chat.turns.length - 1 ? `<div class="sr-chat-ideas">${followups.map((f) => `<button type="button" data-ask="${esc(f)}" data-send="1">${esc(f)}</button>`).join("")}</div>` : "";
+  return `<div class="tg-q"><div>${esc(t.q)}</div></div><div class="sr-ans" id="ans-${i}">${body}${srcs}</div>${next}`;
+}
+
 function chatBox(q) {
-  const ideas = [`What did the classes teach about ${q}?`, `Where is ${q} in Scripture?`];
+  const ideas = chat.turns.length ? [] : q ? [`What did the classes teach about ${q}?`, `Where is ${q} in Scripture?`] : [];
   return `<section class="sr-chat" aria-label="Ask CyberJudah AI">
     <div class="tg-a-head"><img src="/lion.webp" alt=""><b>Ask CyberJudah AI</b><span>from the classes</span></div>
-    <p class="sr-chat-hint">Ask a question in your own words. The answer quotes the classes, with a link to the moment each was said.</p>
-    <div class="sr-chat-ideas">${ideas.map((t) => `<button type="button" data-ask="${esc(t)}">${esc(t)}</button>`).join("")}</div>
-    <form class="tg-input sr-chat-input" id="chat-form"><label class="tg-sr" for="chat-q">Ask CyberJudah AI</label>
-      <textarea id="chat-q" rows="2" placeholder="Ask CyberJudah AI…" maxlength="300"></textarea>
-      <button type="submit" class="tg-round ai" aria-label="Ask">${icon("arrowUp", 18)}</button></form>
+    ${chat.turns.length ? `<div class="sr-chat-log" aria-live="polite">${chat.turns.map(turnHtml).join("")}</div>` : `<p class="sr-chat-hint">Ask a question in your own words. The answer quotes the classes, with a link to each source.</p>`}
+    ${ideas.length ? `<div class="sr-chat-ideas">${ideas.map((t) => `<button type="button" data-ask="${esc(t)}">${esc(t)}</button>`).join("")}</div>` : ""}
+    <form class="tg-input sr-chat-input"><textarea aria-label="Ask CyberJudah AI" rows="2" placeholder="${chat.turns.length ? "Ask a follow-up…" : "Ask CyberJudah AI…"}" maxlength="300"></textarea>
+      <button type="submit" class="tg-round ai" aria-label="Ask"${chat.busy ? " disabled" : ""}>${icon("arrowUp", 18)}</button></form>
   </section>`;
 }
-function sendAsk(question) { const t = question.trim(); if (t) window.open(askLink(t), "_blank", "noopener"); }
+function drawChat() {
+  for (const el of document.querySelectorAll("[data-chat]")) {
+    const keep = el.querySelector("textarea")?.value || "";
+    el.innerHTML = chatBox(state.q);
+    el.querySelector("textarea").value = keep;
+    const log = el.querySelector(".sr-chat-log"); if (log) log.scrollTop = log.scrollHeight;
+  }
+}
+
+async function sendAsk(question) {
+  const q = question.trim().slice(0, 300);
+  if (!q || chat.busy) return;
+  const history = chat.turns.filter((t) => t.done && !t.error).map((t) => ({ q: t.q, a: splitFollowups(t.a).answer }));
+  const turn = { q, a: "", sources: [], done: false };
+  chat.turns.push(turn); chat.busy = true; drawChat();
+  try {
+    const res = await fetch("/api/ask", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ q, history }) });
+    if (!res.ok) { turn.error = (await res.json().catch(() => ({}))).error || "default"; return; }
+    const reader = res.body.getReader(), dec = new TextDecoder(); let buf = "", last = 0;
+    for (;;) {
+      const { value, done } = await reader.read(); if (done) break;
+      buf += dec.decode(value, { stream: true });
+      const lines = buf.split("\n"); buf = lines.pop();
+      for (const l of lines) { if (!l) continue; const m = JSON.parse(l); if (m.sources) turn.sources = m.sources; if (m.t) turn.a += m.t; }
+      if (Date.now() - last > 120) { last = Date.now(); drawChat(); }
+    }
+    if (!turn.a.trim()) turn.error = "default";
+  } catch { turn.error = "default"; }
+  finally { turn.done = true; chat.busy = false; drawChat(); }
+}
 
 function render() {
   const { groups, kind, q } = state;
@@ -142,7 +213,7 @@ function render() {
     main += `</section>`;
   }
   if (state.source === "pagefind") main += `<p class="tg-foot tg-note-backup">The backup search is answering. Results are fuller when the main search is back.</p>`;
-  const side = `<div class="sr-desk">${chatBox(q)}${topCard(top)}</div>`;
+  const side = `<div class="sr-desk"><div data-chat>${chatBox(q)}</div>${topCard(top)}</div>`;
   box.innerHTML = `<div class="sr${kind && NOTES.has(kind) ? " cards" : ""}"><aside class="sr-rail sr-desk" aria-label="Filters">${rail(groups, kind, teachers)}</aside><div class="sr-main">${main}</div><aside class="sr-side" aria-label="Top result">${side}</aside></div>`;
 }
 
@@ -202,7 +273,8 @@ function setMode(mode) {
   $("mode-search").classList.toggle("on", mode === "search");
   $("mode-ask").classList.toggle("on", mode === "ask");
   $("seg").classList.toggle("ask", mode === "ask");
-  $("q").placeholder = mode === "search" ? "Search the library" : "Ask CyberJudah AI…";
+  $("q").placeholder = "Search the library";
+  if (mode === "ask") drawChat();
   show(state.q ? "results" : "home");
 }
 
@@ -213,7 +285,6 @@ $("q").addEventListener("input", () => {
 });
 $("form").addEventListener("submit", (e) => {
   e.preventDefault();
-  if (state.mode === "ask") { location.href = $("ask-link").href; return; }
   remember($("q").value);
   clearTimeout(timer); state.q = $("q").value.trim(); state.kind = ""; state.teacher = ""; state.sort = ""; state.page = 0; run(); $("q").blur();
 });
@@ -224,9 +295,10 @@ const pick = (e) => { const f = e.target.closest("button[data-forget]"); if (f) 
 $("recent").addEventListener("click", pick);
 $("recent-clear").addEventListener("click", () => saveRecent([]));
 // A result opened or a search sent keeps the search; "/" goes to the field, Escape clears it.
-$("results").addEventListener("submit", (e) => { if (e.target.id !== "chat-form") return; e.preventDefault(); sendAsk($("chat-q").value); });
-$("results").addEventListener("keydown", (e) => { if (e.target.id === "chat-q" && e.key === "Enter" && !e.shiftKey) { e.preventDefault(); sendAsk(e.target.value); } });
-$("results").addEventListener("click", (e) => { const b = e.target.closest("button[data-ask]"); if (b) { $("chat-q").value = b.dataset.ask; $("chat-q").focus(); } });
+// The chat box lives in the results (wide screens) and in Ask AI mode: one set of handlers for both.
+document.addEventListener("submit", (e) => { const f = e.target.closest(".sr-chat-input"); if (!f) return; e.preventDefault(); const t = f.querySelector("textarea"); const v = t.value; t.value = ""; sendAsk(v); });
+document.addEventListener("keydown", (e) => { const t = e.target.closest?.(".sr-chat-input textarea"); if (t && e.key === "Enter" && !e.shiftKey) { e.preventDefault(); const v = t.value; t.value = ""; sendAsk(v); } });
+document.addEventListener("click", (e) => { const b = e.target.closest(".sr-chat button[data-ask]"); if (!b) return; if (b.dataset.send) { sendAsk(b.dataset.ask); return; } const t = b.closest(".sr-chat").querySelector("textarea"); t.value = b.dataset.ask; t.focus(); });
 $("results").addEventListener("change", (e) => { if (e.target.id !== "sort") return; state.sort = e.target.value; state.page = 0; state.groups = []; run(); });
 $("results").addEventListener("click", (e) => { if (e.target.closest("a.tg-hit, a.tg-ref")) remember(state.q); });
 document.addEventListener("keydown", (e) => {

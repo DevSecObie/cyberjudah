@@ -1,2 +1,3 @@
 - Meilisearch search server: engine/meilisearch/setup.sh sets it up on a server (Docker, localhost only, hourly blue-green loads), index.py loads each data build into a spare index and swaps it live.
 - Search site (search-site/): search.cyberjudah.io, a static page plus /api/search on Meilisearch with the Pagefind index as backup; deployed blue-green by the search-site workflow (staging copy checked first).
+- The search site's chat box answers on the page from the classes, with numbered sources and follow-up questions, through a free model with a per-visitor rate limit and a daily cap.

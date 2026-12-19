@@ -84,11 +84,15 @@ async function search(request, env, ctx) {
   return out;
 }
 
+import { ask } from "./ask.js";
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     let res;
-    if (url.pathname === "/api/search") {
+    if (url.pathname === "/api/ask") {
+      res = request.method === "POST" ? await ask(request, env, json) : json({ error: "method not allowed" }, 405);
+    } else if (url.pathname === "/api/search") {
       res = request.method === "GET" ? await search(request, env, ctx) : json({ error: "method not allowed" }, 405);
     } else {
       res = await env.ASSETS.fetch(request);

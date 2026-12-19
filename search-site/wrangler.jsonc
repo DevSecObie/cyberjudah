@@ -10,7 +10,12 @@
   "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
   // The Meilisearch server's public address (a Cloudflare Tunnel to engine/meilisearch).
   // MEILI_SEARCH_KEY (search-only) is passed in by the deploy workflow.
-  "vars": { "MEILI_URL": "https://meili.cyberjudah.io" },
+  // Ask on the page: a free Workers AI model, at most ASK_DAILY_CAP answers a day (counted in
+  // ASK_KV) and a few a minute from one visitor (ASK_LIMIT), to stay inside the free daily allocation.
+  "ai": { "binding": "AI" },
+  "kv_namespaces": [{ "binding": "ASK_KV", "id": "4b844268a3d8467aaad6597e4122473e" }],
+  "ratelimits": [{ "name": "ASK_LIMIT", "namespace_id": "4101", "simple": { "limit": 4, "period": 60 } }],
+  "vars": { "MEILI_URL": "https://meili.cyberjudah.io", "ASK_DAILY_CAP": "60" },
   "routes": [{ "pattern": "search.cyberjudah.io", "custom_domain": true }],
   // The copy every deploy goes to first and is checked on, at its workers.dev address only.
   "env": {
@@ -18,7 +23,10 @@
       "name": "cyberjudah-search-staging",
       "workers_dev": true,
       "routes": [],
-      "vars": { "MEILI_URL": "https://meili.cyberjudah.io" }
+      "ai": { "binding": "AI" },
+      "kv_namespaces": [{ "binding": "ASK_KV", "id": "4b844268a3d8467aaad6597e4122473e" }],
+      "ratelimits": [{ "name": "ASK_LIMIT", "namespace_id": "4102", "simple": { "limit": 4, "period": 60 } }],
+      "vars": { "MEILI_URL": "https://meili.cyberjudah.io", "ASK_DAILY_CAP": "60" }
     }
   }
 }

@@ -119,3 +119,17 @@ html, body { background: var(--tg-theme-secondary-bg-color); }
 .tg.site .sr-chat-input textarea { flex: 1; resize: none; border: 0; outline: 0; padding: 4px 0; background: none; color: var(--text); font: var(--fs-15)/20px var(--sans); }
 .tg.site .sr-chat-input textarea::placeholder { color: var(--hint); }
 .tg.site .sr-side .sr-chat + a.tg-ref { margin-top: 0; }
+.tg.site .sr-chat-log { display: flex; flex-direction: column; max-height: 62vh; overflow-y: auto; margin: 0 -4px 10px; padding: 0 4px; }
+.tg.site .sr-chat .tg-q { margin: 4px 0 8px; }
+.tg.site .sr-chat .tg-q > div { font-size: var(--fs-15); }
+.tg.site .sr-ans { margin: 0 0 12px; }
+.tg.site .sr-ans .prose { font-size: var(--fs-15-5); line-height: 1.55; }
+.tg.site .sr-ans .prose blockquote { margin: 8px 0; padding: 6px 10px; border-left: 3px solid var(--c-b08d4c); border-radius: var(--r-4); background: color-mix(in srgb, var(--c-b08d4c) 10%, transparent); }
+.tg.site .sr-ans .prose h4 { margin: 12px 0 4px; font-size: var(--fs-15-5); }
+.tg.site .sr-ans .prose ul, .tg.site .sr-ans .prose ol { margin: 0 0 10px; padding-left: 20px; }
+.tg.site a.cite { display: inline-grid; place-items: center; min-width: 17px; height: 17px; margin: 0 1px; padding: 0 4px; border-radius: var(--r-pill); vertical-align: 2px; font: 600 var(--fs-10-5)/1 var(--sans); color: var(--link); background: color-mix(in srgb, var(--link) 12%, transparent); text-decoration: none; }
+.tg.site .sr-srcs { margin: 6px 0 0; padding: 8px 10px 8px 28px; border-radius: var(--r-12); background: var(--bg2); font: var(--fs-13) / 1.45 var(--sans); }
+.tg.site .sr-srcs a { color: var(--link); text-decoration: none; }
+.tg.site .sr-srcs small { color: var(--hint); }
+.tg.site .sr-chat .tg-note-wait { padding: 4px 0; }
+.tg.site #ask .sr-chat { margin-top: 8px; }

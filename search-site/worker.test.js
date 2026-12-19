@@ -33,3 +33,30 @@ test("newest first and one teacher, with quotes stripped", () => {
   assert.equal(q.filter, 'kind = class AND teacher = "Bishop Kani"');
   assert.deepEqual(q.facets, ["teacher"]);
 });
+
+import { keywordsOf, sourcesOf, toLines, textOf } from "./ask.js";
+
+test("ask keeps the question's own words", () => {
+  assert.equal(keywordsOf("What did the classes teach about Edom?"), "edom");
+  assert.equal(keywordsOf("Who is Esau in the Bible"), "esau");
+});
+
+test("ask numbers its sources and names the teacher", () => {
+  const { sources, passages } = sourcesOf([
+    { hits: [{ kind: "verse", title: "Genesis 36:1", url: "/bible/genesis/36#v1", _formatted: { text: "Now these are the generations of Esau, who is Edom." } }] },
+    { hits: [{ kind: "class", title: "Edom's Achilles' Heel", url: "/classes/x", teacher: "Bishop Nathanyel", date: "2026-02-08", _formatted: { text: "Edom is …" } }] },
+  ]);
+  assert.equal(sources.length, 2);
+  assert.equal(sources[1].n, 2);
+  assert.match(passages, /\[2\] Edom's Achilles' Heel, taught by Bishop Nathanyel/);
+  assert.equal(sources[0].text, undefined);
+});
+
+test("ask streams lines of JSON from either event shape", async () => {
+  assert.equal(textOf('{"response":"a"}'), "a");
+  assert.equal(textOf('{"choices":[{"delta":{"content":"b"}}]}'), "b");
+  const src = new ReadableStream({ start(c) { const e = new TextEncoder(); c.enqueue(e.encode('data: {"response":"Edom "}\n\ndata: {"respo')); c.enqueue(e.encode('nse":"is Esau"}\n\ndata: [DONE]\n\n')); c.close(); } });
+  const out = await new Response(toLines(src, { sources: [] })).text();
+  const lines = out.trim().split("\n").map((l) => JSON.parse(l));
+  assert.deepEqual(lines, [{ sources: [] }, { t: "Edom " }, { t: "is Esau" }, { done: true }]);
+});
