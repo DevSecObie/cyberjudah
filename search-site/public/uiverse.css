@@ -142,3 +142,16 @@
 .tg.site .pb-stop { width: 11px; height: 11px; border-radius: 2px; background: var(--tg-theme-bg-color); animation: pb-pulse 1.2s ease-in-out infinite; }
 @keyframes pb-pulse { 50% { opacity: 0.4; } }
 @media (prefers-reduced-motion: reduce) { .tg.site .pb-stop { animation: none; } }
+
+/* Fit for the narrow side column: smaller type, tighter padding, no key hints, a visible send button. */
+.tg.site .pb { padding: 6px; border-radius: 20px; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06); }
+.tg.site .pb textarea { min-height: 36px; padding: 8px 10px 4px; font-size: 15px; line-height: 20px; }
+.tg.site .pb-actions { padding: 2px 0 0 10px; }
+.tg.site .pb-send { width: 30px; height: 30px; background: color-mix(in srgb, var(--tg-theme-hint-color) 16%, transparent); }
+.tg.site .sr-desk .pb-tip { visibility: hidden; }
+@media (min-width: 1024px) {
+  .tg.site .sr-desk .pb { display: flex; align-items: center; gap: 6px; padding: 5px; }
+  .tg.site .sr-desk .pb textarea { flex: 1; min-width: 0; padding: 7px 4px 7px 10px; }
+  .tg.site .sr-desk .pb-actions { padding: 0; }
+  .tg.site .sr-desk .pb-tip { display: none; }
+}
