@@ -16,13 +16,14 @@ const href = (url) => (/^https?:/.test(url) ? url : SITE + url);
 const day = (d) => { if (!d) return ""; const [y, m, dd] = d.split("-").map(Number); return new Date(y, m - 1, dd).toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" }); };
 const thumb = (video) => (video ? `${DATA}/img/classes/${encodeURIComponent(video)}.jpg` : "");
 
-let state = { q: "", kind: "", page: 0, groups: [], source: "", mode: "search" };
+let state = { q: "", kind: "", page: 0, groups: [], source: "", mode: "search", sort: "", teacher: "", teachers: [] };
 let seq = 0;
 
 const ICON = {
   search: "M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm9 3-4.35-4.35",
   sparkle: "M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7Z",
   chevron: "m9 6 6 6-6 6",
+  check: "m5 12.5 4.5 4.5L19 7",
   book: "M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Zm0 15A2.5 2.5 0 0 0 6.5 23H20v-5",
 };
 const icon = (name, size = 16, cls = "") => `<svg${cls ? ` class="${cls}"` : ""} width="${size}" height="${size}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${ICON[name]}"/></svg>`;
@@ -40,26 +41,79 @@ function row(kind, h) {
   return `<a class="tg-hit" href="${esc(href(h.url))}"><b>${marked(h.title)}</b>${h.sub ? `<small>${esc(h.sub)}</small>` : ""}${snip}</a>`;
 }
 
+// Teachers in the classes' order: Bishops Nathanyel, Yawasap, Kani, other Bishops, Deacons, Captains, others, Zakai last.
+function teacherRank(t) {
+  const b = ["Bishop Nathanyel", "Bishop Yawasap", "Bishop Kani"].indexOf(t);
+  if (b >= 0) return b;
+  if (/zakai/i.test(t)) return 9;
+  return /^Bishop /.test(t) ? 4 : /^Deacon /.test(t) ? 5 : /^Captain /.test(t) ? 6 : 7;
+}
+const byTeacher = (a, b) => teacherRank(a) - teacherRank(b) || a.localeCompare(b);
+
+// A reference typed as a reference ("Genesis 49:10", "1 John 3") puts that Scripture on top;
+// a phrase of three words or more puts the best Scripture on top when every word is marked in it.
+const REF = /^\s*([1-4]\s*)?[a-z][a-z.]+(\s+of\s+[a-z]+)?\s+\d+(\s*:\s*\d+)?/i;
+function topOf(groups, q) {
+  const verse = groups.find((g) => g.kind === "verse")?.hits[0];
+  const words = q.toLowerCase().match(/[a-z']+/g) || [];
+  const marks = (verse?.snippet || "").toLowerCase().match(/\u0001[^\u0002]*\u0002/g)?.join(" ") || "";
+  if (verse && (REF.test(q) || (words.length >= 3 && words.every((w) => w.length < 3 || marks.includes(w))))) return { kind: "verse", h: verse };
+  const cls = groups.find((g) => g.kind === "class")?.hits[0];
+  if (cls) return { kind: "class", h: cls };
+  return groups[0] ? { kind: groups[0].kind, h: groups[0].hits[0] } : null;
+}
+
+function topCard(top) {
+  if (!top) return "";
+  const { kind, h } = top;
+  if (kind === "verse") return `<a class="tg-ref sr-top" href="${esc(href(h.url))}"><span class="tg-ref-head">${marked(h.title)} <em>KJV</em></span><span class="tg-ref-text">${marked(h.snippet || "")}</span><span class="tg-ref-go">Read the chapter ${icon("chevron", 14)}</span></a>`;
+  const meta = [h.teacher, day(h.date)].filter(Boolean).join(" · ");
+  const snip = /\u0001/.test(h.snippet || "") ? `<span class="snip">${marked(h.snippet)}</span>` : "";
+  return `<a class="tg-ref sr-top cls" href="${esc(href(h.url))}">${h.video ? `<span class="pic"><img src="${esc(thumb(h.video))}" alt="" loading="lazy"></span>` : ""}<span class="tg-ref-head">${esc(LABEL[kind] || "Top result")}</span><b>${marked(h.title)}</b>${meta ? `<small>${esc(meta)}</small>` : ""}${snip}<span class="tg-ref-go">Read the class notes ${icon("chevron", 14)}</span></a>`;
+}
+
+function rail(groups, kind, teachers) {
+  const kinds = [["", "Everything"], ...KINDS.filter(([k]) => kind === k || groups.some((g) => g.kind === k))];
+  let html = `<div class="tg-header">Show</div><div class="tg-section">${kinds.map(([k, l]) =>
+    `<button type="button" class="tg-row tap" data-kind="${k}" aria-pressed="${k === kind}"><span class="tg-row-text">${esc(l)}</span>${k === kind ? `<span class="tg-check">${icon("check", 16)}</span>` : ""}</button>`).join("")}</div>`;
+  const shown = state.allTeachers ? teachers : teachers.slice(0, 10);
+  if (state.teacher && !shown.includes(state.teacher)) shown.push(state.teacher);
+  if (teachers.length) html += `<div class="tg-header">Teacher</div><div class="tg-section">${["", ...shown].map((t) =>
+    `<button type="button" class="tg-row tap" data-teacher="${esc(t)}" aria-pressed="${t === state.teacher}"><span class="tg-row-text">${esc(t || "Every teacher")}</span>${t === state.teacher ? `<span class="tg-check">${icon("check", 16)}</span>` : ""}</button>`).join("")}</div>${teachers.length > shown.length ? `<button type="button" class="tg-instant-more" data-all-teachers="1">Show every teacher</button>` : ""}`;
+  return html;
+}
+
 function render() {
   const { groups, kind, q } = state;
   const box = $("results");
   const ask = `<a class="tg-instant-ask" href="${ASK}"><span class="tile">${icon("sparkle")}</span><span><b>Ask AI instead</b><small>${esc(q)}</small></span>${icon("chevron", 16, "chev")}</a>`;
-  if (!groups.length) { box.innerHTML = ask + `<div class="tg-empty">${icon("search", 26)}<span>Nothing in the library matches “${esc(q)}”${kind ? ` in ${esc(LABEL[kind] || kind)}` : ""}. Try Ask AI.</span></div>`; return; }
+  if (!groups.length) { box.innerHTML = `<div class="sr"><div class="sr-main">${ask}<div class="tg-empty">${icon("search", 26)}<span>Nothing in the library matches “${esc(q)}”${kind ? ` in ${esc(LABEL[kind] || kind)}` : ""}${state.teacher ? ` from ${esc(state.teacher)}` : ""}. Try Ask AI.</span></div></div></div>`; return; }
+  const teachers = (state.teachers = state.teacher && state.teachers.length ? state.teachers : kind === "class" || !kind ? [...new Set([...(groups.find((g) => g.kind === "class")?.teachers || []), ...(state.teacher ? [state.teacher] : [])])].sort(byTeacher) : []);
+  const top = kind ? null : topOf(groups, q);
   const chips = [["", "All"], ...KINDS.filter(([k]) => kind === k || groups.some((g) => g.kind === k))];
-  let html = ask + `<div class="tg-chips tg-search-kinds" role="group" aria-label="Limit the results to">${chips.map(([k, l]) => `<button type="button" data-kind="${k}" class="${k === kind ? "on" : ""}" aria-pressed="${k === kind}">${esc(l)}</button>`).join("")}</div>`;
+  let main = `<div class="sr-phone">${ask}${topCard(top)}</div>`;
+  main += `<div class="tg-chips tg-search-kinds sr-phone" role="group" aria-label="Limit the results to">${chips.map(([k, l]) => `<button type="button" data-kind="${k}" class="${k === kind ? "on" : ""}" aria-pressed="${k === kind}">${esc(l)}</button>`).join("")}</div>`;
+  if (kind && NOTES.has(kind)) {
+    main += `<div class="sr-tools"><div class="tg-seg sr-order${state.sort === "new" ? " ask" : ""}" role="tablist" aria-label="Order"><span class="tg-seg-thumb" aria-hidden="true"></span><button role="tab" data-sort="" class="${state.sort ? "" : "on"}" aria-selected="${!state.sort}">Best match</button><button role="tab" data-sort="new" class="${state.sort ? "on" : ""}" aria-selected="${!!state.sort}">Newest</button></div></div>`;
+    if (kind === "class" && teachers.length) main += `<div class="tg-chips tg-search-kinds sr-phone" role="group" aria-label="Teacher">${["", ...teachers].map((t) => `<button type="button" data-teacher="${esc(t)}" class="${t === state.teacher ? "on" : ""}" aria-pressed="${t === state.teacher}">${esc(t || "Every teacher")}</button>`).join("")}</div>`;
+  }
   for (const g of groups) {
     const title = g.label || LABEL[g.kind] || g.kind;
-    html += `<section class="tg-instant-group"><div class="tg-header">${esc(title)}</div><div class="tg-section">${g.hits.map((h) => row(g.kind, h)).join("")}</div>`;
-    if (!kind && g.total > g.hits.length) html += `<button type="button" class="tg-instant-more" data-kind="${g.kind}">Show more ${esc(title.toLowerCase())}</button>`;
-    if (kind && g.total > (state.page + 1) * 20) html += `<button type="button" class="tg-instant-more" data-page="${state.page + 1}">Show more</button>`;
-    html += `</section>`;
+    const hits = top && g.kind === top.kind ? g.hits.filter((h) => h !== top.h) : g.hits;
+    if (!hits.length) continue;
+    main += `<section class="tg-instant-group"><div class="tg-header">${esc(title)}</div><div class="tg-section">${hits.map((h) => row(g.kind, h)).join("")}</div>`;
+    if (!kind && g.total > g.hits.length) main += `<button type="button" class="tg-instant-more" data-kind="${g.kind}">Show more ${esc(title.toLowerCase())}</button>`;
+    if (kind && g.total > (state.page + 1) * 20) main += `<button type="button" class="tg-instant-more" data-page="${state.page + 1}">Show more</button>`;
+    main += `</section>`;
   }
-  if (state.source === "pagefind") html += `<p class="tg-foot tg-note-backup">The backup search is answering. Results are fuller when the main search is back.</p>`;
-  box.innerHTML = html;
+  if (state.source === "pagefind") main += `<p class="tg-foot tg-note-backup">The backup search is answering. Results are fuller when the main search is back.</p>`;
+  const side = `<div class="sr-desk">${topCard(top)}${ask}</div>`;
+  box.innerHTML = `<div class="sr"><aside class="sr-rail sr-desk" aria-label="Filters">${rail(groups, kind, teachers)}</aside><div class="sr-main">${main}</div><aside class="sr-side" aria-label="Top result">${side}</aside></div>`;
 }
 
+const params = () => ({ q: state.q, ...(state.kind ? { kind: state.kind } : {}), ...(state.teacher ? { teacher: state.teacher } : {}), ...(state.sort ? { sort: state.sort } : {}) });
 async function viaServer(q, kind, page) {
-  const res = await fetch(`/api/search?${new URLSearchParams({ q, ...(kind ? { kind } : {}), ...(page ? { page } : {}) })}`);
+  const res = await fetch(`/api/search?${new URLSearchParams({ ...params(), ...(page ? { page } : {}) })}`);
   if (!res.ok) throw new Error(String(res.status));
   return (await res.json()).groups;
 }
@@ -89,7 +143,7 @@ async function run(push = true) {
   if (!q) { show("home"); if (push) history.replaceState(null, "", "/"); return; }
   show("results");
   if (!state.page && !state.groups.length) $("results").innerHTML = `<div class="tg-instant-wait"><i></i><i></i><i></i></div>`;
-  if (push) history.replaceState(null, "", `/?${new URLSearchParams({ q, ...(kind ? { kind } : {}) })}`);
+  if (push) history.replaceState(null, "", `/?${new URLSearchParams(params())}`);
   let groups, source = "server";
   try { groups = await viaServer(q, kind, page); }
   catch { source = "pagefind"; try { groups = await viaPagefind(q, kind); } catch { groups = []; } }
@@ -119,20 +173,24 @@ function setMode(mode) {
 let timer;
 $("q").addEventListener("input", () => {
   clearTimeout(timer);
-  timer = setTimeout(() => { if (state.mode !== "search") return; state.q = $("q").value.trim(); state.kind = ""; state.page = 0; run(); }, 180);
+  timer = setTimeout(() => { if (state.mode !== "search") return; state.q = $("q").value.trim(); state.kind = ""; state.teacher = ""; state.sort = ""; state.page = 0; run(); }, 180);
 });
 $("form").addEventListener("submit", (e) => {
   e.preventDefault();
   if (state.mode === "ask") { location.href = $("ask-link").href; return; }
-  clearTimeout(timer); state.q = $("q").value.trim(); state.kind = ""; state.page = 0; run(); $("q").blur();
+  clearTimeout(timer); state.q = $("q").value.trim(); state.kind = ""; state.teacher = ""; state.sort = ""; state.page = 0; run(); $("q").blur();
 });
 $("mode-search").addEventListener("click", () => setMode("search"));
 $("mode-ask").addEventListener("click", () => setMode("ask"));
-$("try").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; const q = b.dataset.q; $("q").value = q; state = { ...state, q, kind: "", page: 0 }; run(); });
+$("try").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; const q = b.dataset.q; $("q").value = q; state = { ...state, q, kind: "", teacher: "", sort: "", page: 0 }; run(); });
 $("results").addEventListener("click", (e) => {
-  const b = e.target.closest("button[data-kind], button[data-page]"); if (!b) return;
+  if (e.target.closest("button[data-all-teachers]")) { state.allTeachers = true; render(); return; }
+  const b = e.target.closest("button[data-kind], button[data-page], button[data-teacher], button[data-sort]"); if (!b) return;
   if (b.dataset.page) { state.page = Number(b.dataset.page); run(false); return; }
-  state.kind = b.dataset.kind || ""; state.page = 0; state.groups = []; run(); $("main").scrollTo({ top: 0 });
+  if (b.dataset.sort !== undefined) state.sort = b.dataset.sort;
+  else if (b.dataset.teacher !== undefined) { state.teacher = b.dataset.teacher; state.kind = "class"; }
+  else { state.kind = b.dataset.kind || ""; state.teacher = ""; state.sort = ""; }
+  state.page = 0; state.groups = []; run(); $("main").scrollTo({ top: 0 });
 });
 
 $("try").innerHTML = EXAMPLES.map((x) => `<button type="button" class="tg-row tap" data-q="${esc(x)}">${icon("search", 16, "tg-try-icon")}<span class="tg-row-text">${esc(x)}</span>${icon("chevron", 16, "tg-chev")}</button>`).join("");
@@ -145,4 +203,4 @@ fetch(`${DATA}/api/stats.json`).then((r) => r.json()).then((s) => {
 document.addEventListener("error", (e) => { if (e.target instanceof HTMLImageElement) e.target.remove(); }, true);
 
 const start = new URLSearchParams(location.search);
-if (start.get("q")) { $("q").value = start.get("q"); state.q = start.get("q").trim(); state.kind = start.get("kind") || ""; run(false); }
+if (start.get("q")) { $("q").value = start.get("q"); state.q = start.get("q").trim(); state.kind = start.get("kind") || ""; state.teacher = start.get("teacher") || ""; state.sort = start.get("sort") === "new" ? "new" : ""; run(false); }

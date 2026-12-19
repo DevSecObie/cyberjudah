@@ -26,3 +26,10 @@ test("shape keeps formatted text and drops empty groups", () => {
   assert.equal(groups[0].label, "Scripture");
   assert.match(groups[0].hits[0].snippet, /\u0001sceptre\u0002/);
 });
+
+test("newest first and one teacher, with quotes stripped", () => {
+  const [q] = buildQueries("Edom", "class", 0, { sort: "new", teacher: 'Bishop "Kani"' });
+  assert.deepEqual(q.sort, ["date:desc"]);
+  assert.equal(q.filter, 'kind = class AND teacher = "Bishop Kani"');
+  assert.deepEqual(q.facets, ["teacher"]);
+});

@@ -46,3 +46,36 @@ html, body { background: var(--tg-theme-secondary-bg-color); }
 .tg.site .tg-note-backup { margin: 16px 4px 0; text-align: center; }
 @media (hover: hover) { .tg.site a.tg-hit:hover, .tg.site .tg-row.tap:hover { background: var(--soft); } }
 .tg.site .tg-try-icon { color: var(--hint); }
+
+/* ── results: a top result, filters and order (after Google's top card and Sefaria's filters) ── */
+.tg.site .sr-desk, .tg.site .sr-brand { display: none; }
+.tg.site a.tg-ref { display: flex; flex-direction: column; gap: 8px; margin: 0 0 12px; padding: 16px; border-radius: var(--r-18); color: var(--text); background: var(--section); text-decoration: none; box-shadow: var(--card-shadow); }
+.tg.site a.tg-ref.cls b { font: 700 var(--fs-19)/1.25 var(--display); letter-spacing: -0.02em; }
+.tg.site a.tg-ref.cls small { font: var(--fs-13-5) var(--sans); color: var(--hint); }
+.tg.site a.tg-ref.cls .snip { font: var(--fs-14-5)/1.45 var(--sans); color: color-mix(in srgb, var(--text) 80%, transparent); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.tg.site a.tg-ref .pic { display: block; margin: -16px -16px 4px; aspect-ratio: 16 / 9; overflow: hidden; border-radius: var(--r-18) var(--r-18) 0 0; background: var(--soft); }
+.tg.site a.tg-ref .pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tg.site .tg-ref-go { margin-top: 2px; }
+.tg.site .sr-tools { margin: 4px 0 6px; }
+.tg.site .sr-order { max-width: 280px; }
+.tg.site .sr-order button { font-size: var(--fs-13-5); padding: 6px 0; }
+
+@media (min-width: 1024px) {
+  .tg.site { max-width: none; }
+  .tg.site .sr-desk { display: block; }
+  .tg.site .sr-phone { display: none; }
+  .tg.site .sr-brand { position: absolute; top: 14px; left: 24px; z-index: 11; display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 700 var(--fs-17) var(--display); letter-spacing: -0.02em; }
+  .tg.site .sr-brand img { border-radius: var(--r-round); }
+  .tg.site .tg-modebar { position: absolute; top: 8px; right: 24px; width: 280px; padding: 6px 0; }
+  .tg.site .tg-composer { top: 6px; bottom: auto; left: 50%; right: auto; width: min(640px, 100vw - 640px); translate: -50% 0; padding: 0; }
+  .tg.site .tg-composer::before { display: none; }
+  .tg.site .tg-input { min-height: 46px; }
+  .tg.site .tg-body { padding: 76px 0 40px; }
+  .tg.site .tg-home { max-width: 720px; margin: 0 auto; }
+  .tg.site .tg-instant { padding: 8px 24px 24px; }
+  .tg.site .sr { display: grid; grid-template-columns: 230px minmax(0, 1fr) 360px; gap: 32px; max-width: 1320px; margin: 0 auto; align-items: start; }
+  .tg.site .sr-rail, .tg.site .sr-side { position: sticky; top: 0; }
+  .tg.site .sr-rail .tg-header:first-child, .tg.site .sr-main > .tg-instant-group:first-child .tg-header { margin-top: 8px; }
+  .tg.site .sr-rail .tg-row { min-height: 42px; font-size: var(--fs-15); }
+  .tg.site .sr-side a.tg-ref { margin-top: 34px; }
+}
