@@ -155,7 +155,7 @@ function chatBox(q) {
     ${chat.turns.length ? `<div class="sr-chat-log" aria-live="polite">${chat.turns.map(turnHtml).join("")}</div>` : `<p class="sr-chat-hint">Ask a question in your own words. The answer quotes the classes, with a link to each source.</p>`}
     ${ideas.length ? `<div class="sr-chat-ideas">${ideas.map((t) => `<button type="button" data-ask="${esc(t)}">${esc(t)}</button>`).join("")}</div>` : ""}
     <form class="tg-input sr-chat-input"><textarea aria-label="Ask CyberJudah AI" rows="2" placeholder="${chat.turns.length ? "Ask a follow-up…" : "Ask CyberJudah AI…"}" maxlength="300"></textarea>
-      <button type="submit" class="tg-round ai" aria-label="Ask"${chat.busy ? " disabled" : ""}>${icon("arrowUp", 18)}</button></form>
+      <button type="submit" class="tg-round ai" aria-label="Ask"${chat.busy ? " disabled" : ""}><span class="fly"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M1.946 9.315c-.522-.174-.527-.455.01-.634l19.087-6.362c.529-.176.832.12.684.638l-5.454 19.086c-.15.529-.455.547-.679.045L12 14l6-8-8 6-8.054-2.685z"/></svg></span></button></form>
   </section>`;
 }
 function drawChat() {
