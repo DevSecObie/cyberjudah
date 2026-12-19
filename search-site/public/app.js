@@ -150,11 +150,11 @@ function turnHtml(t, i) {
 
 function chatBox(q) {
   const ideas = chat.turns.length ? [] : q ? [`What did the classes teach about ${q}?`, `Where is ${q} in Scripture?`] : [];
-  return `<section class="sr-chat" aria-label="Ask CyberJudah AI">
-    <div class="tg-a-head"><img src="/lion.webp" alt=""><b>Ask CyberJudah AI</b><span>from the classes</span></div>
+  return `<section class="sr-chat" aria-label="CyberJudah AI">
+    <div class="tg-a-head"><img src="/lion.webp" alt=""><b>CyberJudah AI</b><span>from the classes</span></div>
     ${chat.turns.length ? `<div class="sr-chat-log" aria-live="polite">${chat.turns.map(turnHtml).join("")}</div>` : `<p class="sr-chat-hint">Ask a question in your own words. The answer quotes the classes, with a link to each source.</p>`}
     ${ideas.length ? `<div class="sr-chat-ideas">${ideas.map((t) => `<button type="button" data-ask="${esc(t)}">${esc(t)}</button>`).join("")}</div>` : ""}
-    <form class="pb sr-chat-input${chat.busy ? " busy" : ""}"><textarea aria-label="Ask CyberJudah AI" rows="1" placeholder="${chat.turns.length ? "Ask a follow-up…" : "Ask CyberJudah AI…"}" maxlength="300"></textarea>
+    <form class="pb sr-chat-input${chat.busy ? " busy" : ""}"><textarea aria-label="CyberJudah AI" rows="1" placeholder="${chat.turns.length ? "Type a follow-up…" : "Type a question…"}" maxlength="300"></textarea>
       <div class="pb-actions"><span class="pb-tip"><kbd>Enter</kbd> to ask <span class="pb-bar" aria-hidden="true"></span> <kbd>Shift</kbd> + <kbd>Enter</kbd> new line</span>
       <button type="submit" class="pb-send" aria-label="${chat.busy ? "Answering" : "Ask"}"${chat.busy ? " disabled" : ""}>${chat.busy ? `<span class="pb-stop" aria-hidden="true"></span>` : icon("arrowUp", 16)}</button></div></form>
   </section>`;
