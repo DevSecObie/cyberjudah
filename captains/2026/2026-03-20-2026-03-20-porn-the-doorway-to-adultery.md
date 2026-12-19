@@ -2,7 +2,7 @@
 title: "Porn: The Doorway To Adultery"
 slug: "2026/2026-03-20-porn-the-doorway-to-adultery"
 date: "2026-03-20"
-teacher: "Captain Azariah"
+teacher: "Captain Azariyah"
 description: "15 Minutes w/ The Captains · 2026-03-20"
 tags: ["15 Minutes w/ The Captains", "idolatry", "sexual-purity", "women"]
 ---
@@ -17,7 +17,7 @@ tags: ["15 Minutes w/ The Captains", "idolatry", "sexual-purity", "women"]
 
 ## Introduction
 
-*[[0:14](https://www.youtube.com/watch?v=ZVUPd0ig-y8&t=14s)]* Captain Azariah, back with another 15 minutes with the captains. Today's topic is porn, the doorway to adultery. This is something many of our brothers, and you sisters, battle with. It's a heavy spirit upon us in the nation of Israel. So we're going to go through a few scriptures to help you overcome and help you deal and battle that spirit of pornography, that spirit of lust, that spirit of lasciviousness.
+*[[0:14](https://www.youtube.com/watch?v=ZVUPd0ig-y8&t=14s)]* Captain Azariyah, back with another 15 minutes with the captains. Today's topic is porn, the doorway to adultery. This is something many of our brothers, and you sisters, battle with. It's a heavy spirit upon us in the nation of Israel. So we're going to go through a few scriptures to help you overcome and help you deal and battle that spirit of pornography, that spirit of lust, that spirit of lasciviousness.
 
 ## Scriptures Opened
 

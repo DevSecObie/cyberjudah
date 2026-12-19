@@ -31,7 +31,7 @@ tags: ["15 Minutes w/ The Captains", "angels", "deceit", "false-religion", "heav
 
 **[Revelation 13:11-12](/bible/revelation/13#v11)**  *[[22:06](https://www.youtube.com/watch?v=U5f19UIk210&t=1326s)]*
 
-- Let's go to Revelation 13. So shout out to Captain Azariah, he did Revelation 13:1-12. We going to pick up at verse 13, but to pick up at 13 we going to start at 11. I ain't going to break it down per se precept upon precept, he already did that, but we got to read 11 and 12 to go into 13.
+- Let's go to Revelation 13. So shout out to Captain Azariyah, he did Revelation 13:1-12. We going to pick up at verse 13, but to pick up at 13 we going to start at 11. I ain't going to break it down per se precept upon precept, he already did that, but we got to read 11 and 12 to go into 13.
 
 > <sup>[11](/bible/revelation/13#v11)</sup> And I beheld another beast coming up out of the earth; and he had two horns like a lamb, and he spake as a dragon.
 

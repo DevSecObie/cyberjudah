@@ -2,13 +2,13 @@
 title: "Giving The Sense From A to Z: Revelation 7:4"
 slug: "2024/2024-09-19-giving-the-sense-from-a-to-z-revelation-7-4"
 date: "2024-09-19"
-teacher: "Captain Azariah"
+teacher: "Captain Azariyah"
 description: "Giving The Sense From A to Z · 2024-09-19"
 collection: "Giving The Sense From A to Z"
 tags: ["15 Minutes w/ The Captains", "adversity"]
 ---
 
-<p class="taught">Giving The Sense From A to Z · 2024-09-19 · Captain Azariah</p>
+<p class="taught">Giving The Sense From A to Z · 2024-09-19 · Captain Azariyah</p>
 
 <span class="opens"><b>Opens</b> [Rev 7](/bible/revelation/7) · [Isa 8](/bible/isaiah/8) · [Ezek 9](/bible/ezekiel/9) · [2 Cor 1](/bible/2-corinthians/1) · [Eph 1](/bible/ephesians/1) · [2 Esdras 2](/bible/2-esdras/2) · [Rev 19](/bible/revelation/19) · [2 Esdras 9](/bible/2-esdras/9) · [2 Tim 1](/bible/2-timothy/1) · [Mark 6](/bible/mark/6) · [Rev 14](/bible/revelation/14) · [Rev 5](/bible/revelation/5) · [Deut 28](/bible/deuteronomy/28) · [Deut 4](/bible/deuteronomy/4) · [Tobit 13](/bible/tobit/13) · [Isa 66](/bible/isaiah/66) · <i>and 10 more below</i></span>
 
@@ -18,7 +18,7 @@ tags: ["15 Minutes w/ The Captains", "adversity"]
 
 ## Introduction
 
-*[[2:46](https://www.youtube.com/watch?v=EUZzLowMuxM&t=166s)]* All praises to the Most High God. Captain Azariah here. This is Giving the Sense from A to Z, so we going to hop right into it. As y'all know, we in the book of Revelations right now, chapter 7. The captains before me, we went through 1, 2, 3, 4, 5, 6, now we in 7. I believe Captain Zakar did stopped at verse four, so I'mma pick up where he left off. So I'm gonna get right to it, for time's sake.
+*[[2:46](https://www.youtube.com/watch?v=EUZzLowMuxM&t=166s)]* All praises to the Most High God. Captain Azariyah here. This is Giving the Sense from A to Z, so we going to hop right into it. As y'all know, we in the book of Revelations right now, chapter 7. The captains before me, we went through 1, 2, 3, 4, 5, 6, now we in 7. I believe Captain Zakar did stopped at verse four, so I'mma pick up where he left off. So I'm gonna get right to it, for time's sake.
 
 ## Scriptures Opened
 

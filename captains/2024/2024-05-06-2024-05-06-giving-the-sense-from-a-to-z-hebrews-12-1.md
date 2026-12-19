@@ -2,13 +2,13 @@
 title: "Giving The Sense From A to Z: Hebrews 12:1"
 slug: "2024/2024-05-06-giving-the-sense-from-a-to-z-hebrews-12-1"
 date: "2024-05-06"
-teacher: "Captain Azariah"
+teacher: "Captain Azariyah"
 description: "Giving The Sense From A to Z · 2024-05-06"
 collection: "Giving The Sense From A to Z"
 tags: ["15 Minutes w/ The Captains", "adversity", "discipline", "endurance", "faith", "prayer"]
 ---
 
-<p class="taught">Giving The Sense From A to Z · 2024-05-06 · Captain Azariah</p>
+<p class="taught">Giving The Sense From A to Z · 2024-05-06 · Captain Azariyah</p>
 
 <span class="opens"><b>Opens</b> [Neh 8](/bible/nehemiah/8) · [Heb 12](/bible/hebrews/12) · [Rom 5](/bible/romans/5) · [1 Pet 2](/bible/1-peter/2) · [Wis 3](/bible/wisdom-of-solomon/3) · [Heb 11](/bible/hebrews/11) · [Rev 2](/bible/revelation/2) · [Rev 17](/bible/revelation/17) · [Rev 12](/bible/revelation/12) · [Matt 16](/bible/matthew/16) · [Rev 6](/bible/revelation/6) · [2 Macc 7](/bible/2-maccabees/7) · [2 Esdras 16](/bible/2-esdras/16) · [Matt 20](/bible/matthew/20) · [Isa 35](/bible/isaiah/35) · [2 Esdras 7](/bible/2-esdras/7)</span>
 
@@ -18,7 +18,7 @@ tags: ["15 Minutes w/ The Captains", "adversity", "discipline", "endurance", "fa
 
 ## Introduction
 
-*[[3:32](https://www.youtube.com/watch?v=LfpwKtlvpGI&t=212s)]* Shalom Israel, Most High and Christ bless. It's Captain Azariah, and we back with another edition of Giving The Sense From A to Z. All praises. So we going to pick up right in Hebrews the 12th chapter. So let's get right into it, for time's sake. As we left off, we finished Hebrews 11 last time I was on. Now we're going to go into Hebrews 12. I'm going to try to get through the whole thing. We might break it up though, cuz there's a lot in Hebrews the 12th chapter. So before we get started, give me Nehemiah the 8th chapter and the 8th verse. Let's start there.
+*[[3:32](https://www.youtube.com/watch?v=LfpwKtlvpGI&t=212s)]* Shalom Israel, Most High and Christ bless. It's Captain Azariyah, and we back with another edition of Giving The Sense From A to Z. All praises. So we going to pick up right in Hebrews the 12th chapter. So let's get right into it, for time's sake. As we left off, we finished Hebrews 11 last time I was on. Now we're going to go into Hebrews 12. I'm going to try to get through the whole thing. We might break it up though, cuz there's a lot in Hebrews the 12th chapter. So before we get started, give me Nehemiah the 8th chapter and the 8th verse. Let's start there.
 
 ## Scriptures Opened
 

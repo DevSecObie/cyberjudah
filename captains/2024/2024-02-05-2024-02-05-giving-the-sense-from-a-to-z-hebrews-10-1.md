@@ -2,13 +2,13 @@
 title: "Giving The Sense From A to Z: Hebrews 10:1"
 slug: "2024/2024-02-05-giving-the-sense-from-a-to-z-hebrews-10-1"
 date: "2024-02-05"
-teacher: "Captain Azariah"
+teacher: "Captain Azariyah"
 description: "Giving The Sense From A to Z · 2024-02-05"
 collection: "Giving The Sense From A to Z"
 tags: ["15 Minutes w/ The Captains", "christ", "endurance", "faith", "purpose", "the-law"]
 ---
 
-<p class="taught">Giving The Sense From A to Z · 2024-02-05 · Captain Azariah</p>
+<p class="taught">Giving The Sense From A to Z · 2024-02-05 · Captain Azariyah</p>
 
 <span class="opens"><b>Opens</b> [Heb 10](/bible/hebrews/10) · [Ps 40](/bible/psalms/40) · [1 Cor 15](/bible/1-corinthians/15) · [Zeph 2](/bible/zephaniah/2) · [Jude 1](/bible/jude/1) · [2 Esdras 9](/bible/2-esdras/9) · [Isa 66](/bible/isaiah/66) · [Matt 10](/bible/matthew/10)</span>
 
@@ -18,7 +18,7 @@ tags: ["15 Minutes w/ The Captains", "christ", "endurance", "faith", "purpose", 
 
 ## Introduction
 
-*[[1:42](https://www.youtube.com/watch?v=LTZ1ve3Ea28&t=102s)]* All right, all Praises. Hey, Shalom Israel, Most High in Christ bless. It's another edition of Giving The Sense From A to Z. I'm your brother Captain Azariah, and we going to get straight into it, cuz I want to try to get through the whole chapter. Hopefully I can. I'm going try to get through the whole chapter; if not, it'll be a part two. But we're going to pick up in Hebrews the 10th chapter. We finished Hebrews 9 last time; now we're going to segue right into Hebrews the 10th chapter. And go back and watch all the classes for each chapter, so you can be brought up to speed and know kind of where we're at in Hebrews the 10th chapter. So let's get right to it: Hebrews chapter 10, and start at verse one.
+*[[1:42](https://www.youtube.com/watch?v=LTZ1ve3Ea28&t=102s)]* All right, all Praises. Hey, Shalom Israel, Most High in Christ bless. It's another edition of Giving The Sense From A to Z. I'm your brother Captain Azariyah, and we going to get straight into it, cuz I want to try to get through the whole chapter. Hopefully I can. I'm going try to get through the whole chapter; if not, it'll be a part two. But we're going to pick up in Hebrews the 10th chapter. We finished Hebrews 9 last time; now we're going to segue right into Hebrews the 10th chapter. And go back and watch all the classes for each chapter, so you can be brought up to speed and know kind of where we're at in Hebrews the 10th chapter. So let's get right to it: Hebrews chapter 10, and start at verse one.
 
 ## Scriptures Opened
 

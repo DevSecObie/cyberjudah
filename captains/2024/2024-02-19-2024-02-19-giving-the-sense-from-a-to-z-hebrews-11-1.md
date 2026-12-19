@@ -2,13 +2,13 @@
 title: "Giving The Sense From A to Z: Hebrews 11:1"
 slug: "2024/2024-02-19-giving-the-sense-from-a-to-z-hebrews-11-1"
 date: "2024-02-19"
-teacher: "Captain Azariah"
+teacher: "Captain Azariyah"
 description: "Giving The Sense From A to Z · 2024-02-19"
 collection: "Giving The Sense From A to Z"
 tags: ["15 Minutes w/ The Captains", "faith", "obedience", "purpose", "the-law"]
 ---
 
-<p class="taught">Giving The Sense From A to Z · 2024-02-19 · Captain Azariah</p>
+<p class="taught">Giving The Sense From A to Z · 2024-02-19 · Captain Azariyah</p>
 
 <span class="opens"><b>Opens</b> [Neh 8](/bible/nehemiah/8) · [Acts 15](/bible/acts/15) · [Lev 12](/bible/leviticus/12) · [Heb 11](/bible/hebrews/11) · [James 2](/bible/james/2) · [Prov 8](/bible/proverbs/8) · [Gen 4](/bible/genesis/4) · [Gen 5](/bible/genesis/5) · [2 Pet 2](/bible/2-peter/2) · [Heb 10](/bible/hebrews/10)</span>
 
@@ -18,7 +18,7 @@ tags: ["15 Minutes w/ The Captains", "faith", "obedience", "purpose", "the-law"]
 
 ## Introduction
 
-*[[3:30](https://www.youtube.com/watch?v=tlj1ChPNhBk&t=210s)]* Shalom Israel, bless. Captain Azariah here, and another edition of Giving The Sense from A to D. So I'm going pick up where I left off. Last time I was on, 10th chapter, now we're moving. Before I dive right in, go to Nehemiah the 8th chapter, Nehemiah 8:8.
+*[[3:30](https://www.youtube.com/watch?v=tlj1ChPNhBk&t=210s)]* Shalom Israel, bless. Captain Azariyah here, and another edition of Giving The Sense from A to D. So I'm going pick up where I left off. Last time I was on, 10th chapter, now we're moving. Before I dive right in, go to Nehemiah the 8th chapter, Nehemiah 8:8.
 
 ## Scriptures Opened
 

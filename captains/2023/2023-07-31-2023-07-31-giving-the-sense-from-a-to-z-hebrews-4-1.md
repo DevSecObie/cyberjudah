@@ -2,13 +2,13 @@
 title: "Giving The Sense From A to Z: Hebrews 4:1"
 slug: "2023/2023-07-31-giving-the-sense-from-a-to-z-hebrews-4-1"
 date: "2023-07-31"
-teacher: "Captain Azariah"
+teacher: "Captain Azariyah"
 description: "Giving The Sense From A to Z · 2023-07-31"
 collection: "Giving The Sense From A to Z"
 tags: ["15 Minutes w/ The Captains", "endurance", "faith", "the-word"]
 ---
 
-<p class="taught">Giving The Sense From A to Z · 2023-07-31 · Captain Azariah</p>
+<p class="taught">Giving The Sense From A to Z · 2023-07-31 · Captain Azariyah</p>
 
 <span class="opens"><b>Opens</b> [Heb 4](/bible/hebrews/4) · [Num 32](/bible/numbers/32) · [Rev 14](/bible/revelation/14) · [Mic 4](/bible/micah/4) · [Matt 11](/bible/matthew/11) · [Matt 23](/bible/matthew/23) · [Luke 11](/bible/luke/11) · [2 Pet 1](/bible/2-peter/1) · [Jer 17](/bible/jeremiah/17) · [Sir 23](/bible/sirach/23) · [Phil 2](/bible/philippians/2)</span>
 
@@ -18,7 +18,7 @@ tags: ["15 Minutes w/ The Captains", "endurance", "faith", "the-word"]
 
 ## Introduction
 
-*[[2:26](https://www.youtube.com/watch?v=BJXfHIYAv8o&t=146s)]* Hey, Shalom Israel, and get started, Giving The Sense From A to Z, for the Captain Azariah, and we're gonna hop right into it for Tom's sake. So I'm gonna open up with the book of Hebrews, the fourth chapter, first verse. So just to kind of quick recap of where we're at, and again, go back and watch Hebrew one, two and three, but in depth. But essentially remember, Paul is, this letter was written to the Hebrews, those Hebrews that believe, those scribes, those Pharisees, those Jews living in the land that came up under the levitical priesthood, that came up under the old Covenant of animal sacrifice, and Paul is writing this letter to them. So he's speaking and talking in a way to strengthen their faith, build their faith up, so that they don't go back to animal sacrifice. So I'm gonna pick up what we left off, chapter four, and we're gonna start at verse second. There we go. All right, Hebrews chapter 4 and verse 1.
+*[[2:26](https://www.youtube.com/watch?v=BJXfHIYAv8o&t=146s)]* Hey, Shalom Israel, and get started, Giving The Sense From A to Z, for the Captain Azariyah, and we're gonna hop right into it for Tom's sake. So I'm gonna open up with the book of Hebrews, the fourth chapter, first verse. So just to kind of quick recap of where we're at, and again, go back and watch Hebrew one, two and three, but in depth. But essentially remember, Paul is, this letter was written to the Hebrews, those Hebrews that believe, those scribes, those Pharisees, those Jews living in the land that came up under the levitical priesthood, that came up under the old Covenant of animal sacrifice, and Paul is writing this letter to them. So he's speaking and talking in a way to strengthen their faith, build their faith up, so that they don't go back to animal sacrifice. So I'm gonna pick up what we left off, chapter four, and we're gonna start at verse second. There we go. All right, Hebrews chapter 4 and verse 1.
 
 ## Scriptures Opened
 

@@ -2,13 +2,13 @@
 title: "Giving The Sense From A to Z: Hebrews 9:15"
 slug: "2024/2024-01-18-giving-the-sense-from-a-to-z-hebrews-9-15"
 date: "2024-01-18"
-teacher: "Captain Azariah"
+teacher: "Captain Azariyah"
 description: "Giving The Sense From A to Z · 2024-01-18"
 collection: "Giving The Sense From A to Z"
 tags: ["15 Minutes w/ The Captains", "christ", "justice", "mercy", "purpose", "the-law"]
 ---
 
-<p class="taught">Giving The Sense From A to Z · 2024-01-18 · Captain Azariah</p>
+<p class="taught">Giving The Sense From A to Z · 2024-01-18 · Captain Azariyah</p>
 
 <span class="opens"><b>Opens</b> [Heb 9](/bible/hebrews/9) · [Exod 24](/bible/exodus/24) · [Matt 27](/bible/matthew/27) · [1 Cor 5](/bible/1-corinthians/5)</span>
 
@@ -18,7 +18,7 @@ tags: ["15 Minutes w/ The Captains", "christ", "justice", "mercy", "purpose", "t
 
 ## Introduction
 
-*[[3:16](https://www.youtube.com/watch?v=iyQD5tY5Rio&t=196s)]* Shalom Israel, most high and Christ bless. It's Captain Azariah and this is another edition of Giving The Sense From A to Z. All praises be to the Most High God. We going to get right into this. We're going to pick up what we left off and continue from Hebrews the ninth chapter. Last time I was on we didn't finish it, so we're going to go ahead and finish Hebrews the ninth chapter. Go back and watch Hebrews nine, so to bring you up to speed to where we're at in Hebrews the nth chapter, as well as the rest of the book of Hebrews. So let's get right into it. We left off at Hebrews chapter 9 and verse 50, 15, so I'm going to start from there. This is Hebrews the 9th chapter and the 15th verse.
+*[[3:16](https://www.youtube.com/watch?v=iyQD5tY5Rio&t=196s)]* Shalom Israel, most high and Christ bless. It's Captain Azariyah and this is another edition of Giving The Sense From A to Z. All praises be to the Most High God. We going to get right into this. We're going to pick up what we left off and continue from Hebrews the ninth chapter. Last time I was on we didn't finish it, so we're going to go ahead and finish Hebrews the ninth chapter. Go back and watch Hebrews nine, so to bring you up to speed to where we're at in Hebrews the nth chapter, as well as the rest of the book of Hebrews. So let's get right into it. We left off at Hebrews chapter 9 and verse 50, 15, so I'm going to start from there. This is Hebrews the 9th chapter and the 15th verse.
 
 ## Scriptures Opened
 

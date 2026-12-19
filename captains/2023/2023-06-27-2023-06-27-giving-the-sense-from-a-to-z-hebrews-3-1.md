@@ -2,13 +2,13 @@
 title: "Giving The Sense From A to Z: Hebrews 3:1"
 slug: "2023/2023-06-27-giving-the-sense-from-a-to-z-hebrews-3-1"
 date: "2023-06-27"
-teacher: "Captain Azariah"
+teacher: "Captain Azariyah"
 description: "Giving The Sense From A to Z · 2023-06-27"
 collection: "Giving The Sense From A to Z"
 tags: ["15 Minutes w/ The Captains", "christ", "faith", "prayer", "purpose"]
 ---
 
-<p class="taught">Giving The Sense From A to Z · 2023-06-27 · Captain Azariah</p>
+<p class="taught">Giving The Sense From A to Z · 2023-06-27 · Captain Azariyah</p>
 
 <span class="opens"><b>Opens</b> [Heb 3](/bible/hebrews/3) · [Acts 3](/bible/acts/3) · [Heb 4](/bible/hebrews/4)</span>
 
@@ -18,7 +18,7 @@ tags: ["15 Minutes w/ The Captains", "christ", "faith", "prayer", "purpose"]
 
 ## Introduction
 
-*[[8:10](https://www.youtube.com/watch?v=La3Qa5sciMc&t=490s)]* Our praises to the most high God. Back with another edition of Giving the Sense from A to Z. I'm Captain Azariah, and we're gonna hop right into it. I'm gonna be dealing with Hebrews the third chapter. For those that's watched other videos, we started in Hebrews chapter 1, chapter 2, and we're going to follow up where we left off, from Hebrews chapter 3. And that's what you see with Giving the Sense from A to Z. As y'all see right now, coming on a lot more than just Thursday, Monday through Thursday actually, and you're gonna have different captains on here going through various books chapter by chapter, giving this sense. So make sure y'all stay tuned, study, because you could use this. This is something you can use in your studies. Here it is, you're reading and you're going through the Bible, you can reflect back to these videos, because there's going to be a plethora of books and chapters that the captains are going to be going through. So let's hop right into it.
+*[[8:10](https://www.youtube.com/watch?v=La3Qa5sciMc&t=490s)]* Our praises to the most high God. Back with another edition of Giving the Sense from A to Z. I'm Captain Azariyah, and we're gonna hop right into it. I'm gonna be dealing with Hebrews the third chapter. For those that's watched other videos, we started in Hebrews chapter 1, chapter 2, and we're going to follow up where we left off, from Hebrews chapter 3. And that's what you see with Giving the Sense from A to Z. As y'all see right now, coming on a lot more than just Thursday, Monday through Thursday actually, and you're gonna have different captains on here going through various books chapter by chapter, giving this sense. So make sure y'all stay tuned, study, because you could use this. This is something you can use in your studies. Here it is, you're reading and you're going through the Bible, you can reflect back to these videos, because there's going to be a plethora of books and chapters that the captains are going to be going through. So let's hop right into it.
 
 ## Scriptures Opened
 
