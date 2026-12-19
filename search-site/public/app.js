@@ -1,3 +1,4 @@
+import { liquidGlass } from "./liquid-glass.js";
 // The search page. Asks /api/search (Meilisearch); when that answers 503 or fails, searches
 // the Pagefind index that data.cyberjudah.io publishes, in the browser.
 const DATA = "https://data.cyberjudah.io";
@@ -328,3 +329,4 @@ document.addEventListener("error", (e) => { if (e.target instanceof HTMLImageEle
 
 const start = new URLSearchParams(location.search);
 if (start.get("q")) { $("q").value = start.get("q"); state.q = start.get("q").trim(); state.kind = start.get("kind") || ""; state.teacher = start.get("teacher") || ""; state.sort = start.get("sort") === "new" ? "new" : ""; run(false); }
+liquidGlass();

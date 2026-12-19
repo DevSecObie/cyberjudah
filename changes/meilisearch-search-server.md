@@ -5,3 +5,4 @@
 - The AI chat box follows the 21st.dev "AI prompt Box" layout (question on top, actions below, send button that lights up), in the page's colours.
 - The search site has a brighter finish (search-site/public/polish.css): soft blue and gold light behind the page, a bold headline, white cards with hairline edges, a frosted top bar and phone switch.
 - The search site follows Apple's Human Interface Guidelines (search-site/public/hig.css): system font and text styles, system colours, inset grouped lists, and on phones a floating glass tab bar at the bottom with the search field just above it.
+- The search site's tab bar and search field use a Liquid Glass material (edge refraction in Chromium, frosted elsewhere, solid with Reduce Transparency); the phone tab bar shrinks while scrolling down; list headers are in title style.
