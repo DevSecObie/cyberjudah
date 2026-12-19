@@ -94,11 +94,11 @@ function topCard(top) {
 function rail(groups, kind, teachers) {
   const kinds = [["", "Everything"], ...KINDS.filter(([k]) => kind === k || groups.some((g) => g.kind === k))];
   let html = `<div class="tg-header">Show</div><div class="tg-section">${kinds.map(([k, l]) =>
-    `<button type="button" class="tg-row tap" data-kind="${k}" aria-pressed="${k === kind}"><span class="tg-row-text">${esc(l)}</span>${k === kind ? `<span class="tg-check">${icon("check", 16)}</span>` : ""}</button>`).join("")}</div>`;
+    `<button type="button" class="tg-row tap" data-kind="${k}" aria-pressed="${k === kind}"><span class="uv-radio" aria-hidden="true"></span><span class="tg-row-text">${esc(l)}</span>${k === kind ? `<span class="tg-check">${icon("check", 16)}</span>` : ""}</button>`).join("")}</div>`;
   const shown = state.allTeachers ? teachers : teachers.slice(0, 10);
   if (state.teacher && !shown.includes(state.teacher)) shown.push(state.teacher);
   if (teachers.length) html += `<div class="tg-header">Teacher</div><div class="tg-section">${["", ...shown].map((t) =>
-    `<button type="button" class="tg-row tap" data-teacher="${esc(t)}" aria-pressed="${t === state.teacher}"><span class="tg-row-text">${esc(t || "Every teacher")}</span>${t === state.teacher ? `<span class="tg-check">${icon("check", 16)}</span>` : ""}</button>`).join("")}</div>${teachers.length > shown.length ? `<button type="button" class="tg-instant-more" data-all-teachers="1">Show every teacher</button>` : ""}`;
+    `<button type="button" class="tg-row tap" data-teacher="${esc(t)}" aria-pressed="${t === state.teacher}"><span class="uv-radio" aria-hidden="true"></span><span class="tg-row-text">${esc(t || "Every teacher")}</span>${t === state.teacher ? `<span class="tg-check">${icon("check", 16)}</span>` : ""}</button>`).join("")}</div>${teachers.length > shown.length ? `<button type="button" class="tg-instant-more" data-all-teachers="1">Show every teacher</button>` : ""}`;
   return html;
 }
 
@@ -141,7 +141,7 @@ const SAY = {
 function turnHtml(t, i) {
   const { answer, followups } = splitFollowups(t.a || "");
   const body = t.error ? `<p class="tg-error">${esc(SAY[t.error] || SAY.default)} <a href="${esc(askLink(t.q))}" target="_blank" rel="noopener">Open in Telegram</a></p>`
-    : answer ? `<div class="prose">${md(answer, t.sources)}</div>` : `<div class="tg-note-wait"><span></span><span></span></div>`;
+    : answer ? `<div class="prose">${md(answer, t.sources)}</div>` : `<div class="uv-dots" role="status" aria-label="Loading"><i></i><i></i><i></i><i></i><i></i></div>`;
   const used = t.done && !t.error ? (t.sources || []).filter((s) => new RegExp(`\\[${s.n}\\]`).test(t.a)) : [];
   const srcs = used.length ? `<ol class="sr-srcs">${used.map((s) => `<li value="${s.n}"><a href="${esc(href(s.url))}">${esc(s.title)}</a>${s.teacher ? ` <small>${esc(s.teacher)}</small>` : ""}</li>`).join("")}</ol>` : "";
   const next = t.done && followups.length && i === chat.turns.length - 1 ? `<div class="sr-chat-ideas">${followups.map((f) => `<button type="button" data-ask="${esc(f)}" data-send="1">${esc(f)}</button>`).join("")}</div>` : "";
@@ -206,7 +206,7 @@ function render() {
     const title = g.label || LABEL[g.kind] || g.kind;
     const hits = top && g.kind === top.kind ? g.hits.filter((h) => h !== top.h) : g.hits;
     if (!hits.length) continue;
-    const all = !kind && g.total > g.hits.length ? `<button type="button" data-kind="${g.kind}">See all</button>`
+    const all = !kind && g.total > g.hits.length ? `<button type="button" class="uv-more" data-kind="${g.kind}">See all<svg class="arrow first" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.17 11 10.8 5.64l1.42-1.42L20 12l-7.78 7.78-1.42-1.42L16.17 13H4v-2h12.17Z"/></svg><svg class="arrow second" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.17 11 10.8 5.64l1.42-1.42L20 12l-7.78 7.78-1.42-1.42L16.17 13H4v-2h12.17Z"/></svg><svg class="arrow third" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.17 11 10.8 5.64l1.42-1.42L20 12l-7.78 7.78-1.42-1.42L16.17 13H4v-2h12.17Z"/></svg></button>`
       : kind && NOTES.has(kind) ? `<label class="sr-sort">Sort <select id="sort" aria-label="Sort"><option value=""${state.sort ? "" : " selected"}>Best match</option><option value="new"${state.sort ? " selected" : ""}>Newest</option></select></label>` : "";
     main += `<section class="tg-instant-group g-${g.kind}"><div class="tg-header tg-header-row"><span>${esc(title)}</span>${all}</div><div class="tg-section">${hits.map((h) => row(g.kind, h)).join("")}</div>`;
     if (kind && g.total > (state.page + 1) * 20) main += `<button type="button" class="tg-instant-more" data-page="${state.page + 1}">Show more</button>`;
@@ -248,7 +248,7 @@ async function run(push = true) {
   const mine = ++seq;
   if (!q) { show("home"); if (push) history.replaceState(null, "", "/"); return; }
   show("results");
-  if (!state.page && !state.groups.length) $("results").innerHTML = `<div class="sr"><div class="sr-main sr-wait" aria-label="Searching">${"<div class=\"tg-section tg-note-wait\"><span></span><span></span><span></span></div>".repeat(2)}</div></div>`;
+  if (!state.page && !state.groups.length) $("results").innerHTML = `<div class="sr"><div class="sr-main sr-wait"><div class="uv-dots" role="status" aria-label="Searching"><i></i><i></i><i></i><i></i><i></i></div></div></div>`;
   if (push) history.replaceState(null, "", `/?${new URLSearchParams(params())}`);
   let groups, source = "server";
   try { groups = await viaServer(q, kind, page); }
