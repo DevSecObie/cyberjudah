@@ -2,7 +2,7 @@
 title: "Provisions for the Flesh"
 slug: "2026/2026-12-19-provisions-for-the-flesh"
 date: "2026-12-19"
-teacher: "Captain Azariah"
+teacher: "Captain Azariyah"
 description: "IUIC in the ClassRoom · 2026-12-19"
 tags: ["IUIC in the ClassRoom", "betrayal", "deceit", "false-religion", "idolatry", "sexual-purity"]
 ---

@@ -2,13 +2,13 @@
 title: "Giving The Sense From A to Z: Revelation 17:1"
 slug: "2024/2024-12-02-giving-the-sense-from-a-to-z-revelation-17-1"
 date: "2024-12-02"
-teacher: "Captain Azariah"
+teacher: "Captain Azariyah"
 description: "Giving The Sense From A to Z · 2024-12-02"
 collection: "Giving The Sense From A to Z"
 tags: ["15 Minutes w/ The Captains", "america-babylon", "deceit", "edom-esau", "sexual-purity", "substance-abuse"]
 ---
 
-<p class="taught">Giving The Sense From A to Z · 2024-12-02 · Captain Azariah</p>
+<p class="taught">Giving The Sense From A to Z · 2024-12-02 · Captain Azariyah</p>
 
 <span class="opens"><b>Opens</b> [Neh 8](/bible/nehemiah/8) · [Rev 17](/bible/revelation/17) · [Jer 51](/bible/jeremiah/51) · [Ps 137](/bible/psalms/137) · [Zech 2](/bible/zechariah/2) · [Mic 4](/bible/micah/4) · [1 Pet 1](/bible/1-peter/1) · [Wis 14](/bible/wisdom-of-solomon/14) · [Col 2](/bible/colossians/2) · [Dan 8](/bible/daniel/8) · [1 Macc 8](/bible/1-maccabees/8) · [Rev 12](/bible/revelation/12) · [Eccl 3](/bible/ecclesiastes/3) · [Gen 25](/bible/genesis/25) · [2 Esdras 11](/bible/2-esdras/11) · [2 Esdras 12](/bible/2-esdras/12) · <i>and 14 more below</i></span>
 
@@ -18,7 +18,7 @@ tags: ["15 Minutes w/ The Captains", "america-babylon", "deceit", "edom-esau", "
 
 ## Introduction
 
-*[[6:21](https://www.youtube.com/watch?v=hjg8potbz1w&t=381s)]* All praises to the Most High. Shalom Israel, Most High and Christ bless. Captain Azariah here and this is Giving the Sense from A to Z. So I'm gonna pick up what we left off. I know Captain Bathias, he wrapped up Revelations the 16th chapter last week, so we gonna start this week in Revelations chapter 17 and verse one. I'm gonna get as far as I can get and then we'll pick up, because we're not gonna get through the whole chapter today, I can tell you that right now. But tomorrow the next Captain will pick up where I leave off. So let's get right into it.
+*[[6:21](https://www.youtube.com/watch?v=hjg8potbz1w&t=381s)]* All praises to the Most High. Shalom Israel, Most High and Christ bless. Captain Azariyah here and this is Giving the Sense from A to Z. So I'm gonna pick up what we left off. I know Captain Bathias, he wrapped up Revelations the 16th chapter last week, so we gonna start this week in Revelations chapter 17 and verse one. I'm gonna get as far as I can get and then we'll pick up, because we're not gonna get through the whole chapter today, I can tell you that right now. But tomorrow the next Captain will pick up where I leave off. So let's get right into it.
 
 ## Scriptures Opened
 

@@ -2,13 +2,13 @@
 title: "Giving The Sense From A to Z: Revelation 13:1"
 slug: "2024/2024-11-07-giving-the-sense-from-a-to-z-revelation-13-1"
 date: "2024-11-07"
-teacher: "Captain Azariah"
+teacher: "Captain Azariyah"
 description: "Giving The Sense From A to Z · 2024-11-07"
 collection: "Giving The Sense From A to Z"
 tags: ["15 Minutes w/ The Captains", "deceit", "rome", "satan", "war"]
 ---
 
-<p class="taught">Giving The Sense From A to Z · 2024-11-07 · Captain Azariah</p>
+<p class="taught">Giving The Sense From A to Z · 2024-11-07 · Captain Azariyah</p>
 
 <span class="opens"><b>Opens</b> [Neh 8](/bible/nehemiah/8) · [Rev 13](/bible/revelation/13)</span>
 
@@ -18,7 +18,7 @@ tags: ["15 Minutes w/ The Captains", "deceit", "rome", "satan", "war"]
 
 ## Introduction
 
-*[[7:29](https://www.youtube.com/watch?v=F0ADven-eUI&t=449s)]* All praises. Shalom Israel, Most High and Christ bless. Captain Azariah, and this is another episode of Giving the Sense from A to Z. So I'mma hop right into it, for time's sake. We've been going through the Book of Revelations. We finished up chapter 12 yesterday; now we're going to start chapter 13. I'm not going to be able to finish it in this time, so the next Captain after me a finish up next Monday. But let's get right into it.
+*[[7:29](https://www.youtube.com/watch?v=F0ADven-eUI&t=449s)]* All praises. Shalom Israel, Most High and Christ bless. Captain Azariyah, and this is another episode of Giving the Sense from A to Z. So I'mma hop right into it, for time's sake. We've been going through the Book of Revelations. We finished up chapter 12 yesterday; now we're going to start chapter 13. I'm not going to be able to finish it in this time, so the next Captain after me a finish up next Monday. But let's get right into it.
 
 ## Scriptures Opened
 

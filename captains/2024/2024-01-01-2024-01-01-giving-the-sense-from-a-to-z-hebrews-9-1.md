@@ -2,13 +2,13 @@
 title: "Giving The Sense From A to Z: Hebrews 9:1"
 slug: "2024/2024-01-01-giving-the-sense-from-a-to-z-hebrews-9-1"
 date: "2024-01-01"
-teacher: "Captain Azariah"
+teacher: "Captain Azariyah"
 description: "Giving The Sense From A to Z · 2024-01-01"
 collection: "Giving The Sense From A to Z"
 tags: ["15 Minutes w/ The Captains", "mercy", "passover-feasts", "purpose"]
 ---
 
-<p class="taught">Giving The Sense From A to Z · 2024-01-01 · Captain Azariah</p>
+<p class="taught">Giving The Sense From A to Z · 2024-01-01 · Captain Azariyah</p>
 
 <span class="opens"><b>Opens</b> [Heb 9](/bible/hebrews/9) · [2 Macc 2](/bible/2-maccabees/2) · [Heb 8](/bible/hebrews/8) · [Exod 26](/bible/exodus/26) · [Exod 27](/bible/exodus/27) · [Num 28](/bible/numbers/28) · [Exod 30](/bible/exodus/30) · [Lev 16](/bible/leviticus/16) · [Col 2](/bible/colossians/2) · [Acts 13](/bible/acts/13) · [2 Cor 12](/bible/2-corinthians/12) · [Exod 24](/bible/exodus/24) · [Ps 50](/bible/psalms/50) · [Gal 3](/bible/galatians/3) · [Acts 5](/bible/acts/5)</span>
 
@@ -18,7 +18,7 @@ tags: ["15 Minutes w/ The Captains", "mercy", "passover-feasts", "purpose"]
 
 ## Introduction
 
-*[[4:58](https://www.youtube.com/watch?v=7jibZRRiAUY&t=298s)]* As y'all know, this is another edition of Giving The Sense From A to Z of Captain Azariah. So we're going to get started with Hebrews the 9th chapter, and go back and watch Hebrews 1-8, so you can come up to speed, kind of, of where we're at and what's taking place when it comes to the book of Hebrews. Because remember, Paul is speaking to those Hebrews, those Jews that believe, belied on Christ, that were scattered through, those that came up under that levitical priesthood, the levitical covenant, and now they believe on Christ. So now when we get to chapter nine, he now is starting to go in depth with the comparison of the Old Testament to the New Testament, kind of following up, and letting, basically following up of what he went through in chapter 8. So now, Hebrews the 9th chapter, start at verse one.
+*[[4:58](https://www.youtube.com/watch?v=7jibZRRiAUY&t=298s)]* As y'all know, this is another edition of Giving The Sense From A to Z of Captain Azariyah. So we're going to get started with Hebrews the 9th chapter, and go back and watch Hebrews 1-8, so you can come up to speed, kind of, of where we're at and what's taking place when it comes to the book of Hebrews. Because remember, Paul is speaking to those Hebrews, those Jews that believe, belied on Christ, that were scattered through, those that came up under that levitical priesthood, the levitical covenant, and now they believe on Christ. So now when we get to chapter nine, he now is starting to go in depth with the comparison of the Old Testament to the New Testament, kind of following up, and letting, basically following up of what he went through in chapter 8. So now, Hebrews the 9th chapter, start at verse one.
 
 ## Scriptures Opened
 
