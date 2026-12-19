@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CyberJudah · Search</title>
+<meta name="description" content="Search the King James Bible with the Apocrypha and what the classes taught on it: class notes, precepts, laws, cases and more.">
+<meta name="theme-color" content="#efeff4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1621" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/tg.css">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/uiverse.css">
+<link rel="stylesheet" href="/polish.css">
+<link rel="stylesheet" href="/hig.css">
+<link rel="stylesheet" href="/liquid-glass.css">
+</head>
+<body>
+<div class="tg site at-home" id="app">
+  <a class="sr-brand" href="/" aria-label="CyberJudah, home"><img src="/lion.webp" alt="" width="34" height="34"><span>CyberJudah</span></a>
+  <div class="tg-modebar">
+    <div class="tg-seg" role="tablist" aria-label="Search or ask" id="seg">
+      <span class="tg-seg-thumb" aria-hidden="true"></span>
+      <button role="tab" id="mode-search" class="on" aria-selected="true"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm9 3-4.35-4.35"/></svg><span>Search</span></button>
+      <button role="tab" id="mode-ask" aria-selected="false"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7Zm7 12c.3 1.6 1 2.3 2.5 2.5-1.6.3-2.3 1-2.5 2.5-.3-1.6-1-2.3-2.5-2.5 1.6-.3 2.3-1 2.5-2.5Z"/></svg><span>Ask AI</span></button>
+    </div>
+  </div>
+
+  <main class="tg-body" id="main">
+    <div class="tg-home" id="home">
+      <header class="tg-hero rise">
+        <div class="tg-hero-art"><img src="/lion.webp" alt=""></div>
+        <span class="pl-eyebrow">CyberJudah</span>
+        <h1>Search the <em>Scripture</em> and the <em>classes</em></h1>
+        <p>The King James Bible with the Apocrypha, and what the classes taught on every verse.</p>
+      </header>
+      <div class="home-cols">
+        <div class="rise d1">
+          <div id="recent-box" hidden>
+            <div class="tg-header tg-header-row"><span>Recent searches</span><button type="button" id="recent-clear">Clear</button></div>
+            <div class="tg-section" id="recent"></div>
+          </div>
+        </div>
+        <div class="rise d2">
+          <div class="tg-header">Latest classes</div>
+          <div class="tg-section" id="latest"></div>
+        </div>
+      </div>
+      <p class="tg-foot tg-disclaimer">CyberJudah is an independent study project. It is not affiliated with, endorsed by, or speaking for Israel United in Christ (IUIC).</p>
+    </div>
+
+    <div class="tg-home" id="ask" hidden>
+      <header class="tg-hero rise">
+        <div class="tg-hero-art"><img src="/lion.webp" alt=""></div>
+        <h1>CyberJudah AI</h1>
+        <p>Answers in plain words from the classes, with a link to each source.</p>
+      </header>
+      <div data-chat></div>
+    </div>
+
+    <div class="tg-instant" id="results" hidden aria-live="polite"></div>
+  </main>
+
+  <form class="tg-composer" id="form" role="search">
+    <div class="tg-input">
+      <label class="tg-sr" for="q">Search the Scripture and the classes</label>
+      <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Search the library">
+      <button type="submit" class="tg-round find" aria-label="Search"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm9 3-4.35-4.35"/></svg></button>
+    </div>
+  </form>
+</div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

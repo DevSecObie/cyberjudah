@@ -1,0 +1,1631 @@
+/* Copied unchanged from the Ask CyberJudah mini app (tg.cyberjudah.io, src/app/tg.css at 6ae875e) so this site looks and feels the same. Change the look there first, then copy it here. */
+/* Ask CyberJudah as a Telegram Mini App. Every color is the person's Telegram theme (tma.js binds
+   them as --tg-theme-*), so it follows light and dark mode; the rest is type, space and motion. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
+body:has(.tg) { background: var(--tg-theme-secondary-bg-color, #efeff4); color: var(--tg-theme-text-color, #000); }
+:root {
+  /* Design tokens: every radius, font size and fixed colour the app's own CSS uses, at today's
+     value (named by it), so a change is made in one place. Theme colours stay Telegram's (--bg, --text…).
+     Inside color-mix() the colour stays a literal: with a var() there Chrome computes the mix as color(srgb …),
+     and a gradient using it renders differently (seen on the glass sheet and field). */
+  /* Radii */
+  --r-1: 1px; --r-2: 2px; --r-3: 3px; --r-4: 4px; --r-5: 5px; --r-6: 6px; --r-7: 7px; --r-8: 8px;
+  --r-9: 9px; --r-10: 10px; --r-11: 11px; --r-12: 12px; --r-13: 13px; --r-14: 14px; --r-15: 15px;
+  --r-16: 16px; --r-17: 17px; --r-18: 18px; --r-19: 19px; --r-20: 20px; --r-22: 22px; --r-23: 23px;
+  --r-26: 26px; --r-28: 28px; --r-99: 99px; --r-pill: 999px; --r-round: 50%;
+  /* Font sizes */
+  --fs-10: 10px; --fs-10-5: 10.5px; --fs-11: 11px; --fs-11-5: 11.5px; --fs-12: 12px;
+  --fs-12-5: 12.5px; --fs-13: 13px; --fs-13-5: 13.5px; --fs-14: 14px; --fs-14-5: 14.5px;
+  --fs-15: 15px; --fs-15-5: 15.5px; --fs-16: 16px; --fs-16-5: 16.5px; --fs-17: 17px;
+  --fs-17-5: 17.5px; --fs-18: 18px; --fs-19: 19px; --fs-20: 20px; --fs-21: 21px; --fs-22: 22px;
+  --fs-24: 24px; --fs-25: 25px; --fs-28: 28px; --fs-34: 34px; --fs-40: 40px; --fs-44: 44px;
+  --fs-46: 46px;
+  /* Colours */
+  --c-17212b: #17212b; --c-1c1c1ee6: #1c1c1ee6; --c-1e1812: #1e1812;
+  --c-1f6fe5: #1f6fe5; --c-22a556: #22a556; --c-2fb457: #2fb457; --c-30a14e: #30a14e;
+  --c-3a2e22: #3a2e22; --c-46d17a: #46d17a; --c-4aa3ff: #4aa3ff; --c-5aa8f5: #5aa8f5;
+  --c-5aa8f566: #5aa8f566; --c-5fcf7a: #5fcf7a; --c-5fcf7a66: #5fcf7a66; --c-7149e6: #7149e6;
+  --c-71717a: #71717a; --c-a1a1aa: #a1a1aa; --c-a78bfa: #a78bfa;
+  --c-b08d4c: #b08d4c; --c-black: #000000; --c-black-00: #00000000;
+  --c-black-0d: #0000000d; --c-black-1f: #0000001f; --c-black-22: #00000022; --c-black-26: #00000026;
+  --c-black-29: #00000029; --c-black-2a: #0000002a; --c-black-2e: #0000002e; --c-black-33: #00000033;
+  --c-black-3a: #0000003a; --c-black-40: #00000040; --c-black-47: #00000047; --c-black-4a: #0000004a;
+  --c-black-4d: #0000004d; --c-black-59: #00000059; --c-black-66: #00000066; --c-black-88: #00000088;
+  --c-black-8c: #0000008c; --c-black-aa: #000000aa; --c-e5322d: #e5322d;
+  --c-e5383b: #e5383b; --c-e9c873: #e9c873; --c-efe3c8: #efe3c8; --c-f27aa8: #f27aa8;
+  --c-f27aa866: #f27aa866; --c-f4efe4: #f4efe4; --c-f57c0f: #f57c0f; --c-f5a62366: #f5a62366;
+  --c-f5c842: #f5c842; --c-f5c84280: #f5c84280; --c-ff6b6b: #ff6b6b;
+  --c-ffb340: #ffb340; --c-ok: #34c759; --c-orange: #ff9f0a;
+  --c-pink: #ff375f; --c-toast-bg: #1c1c1e; --c-warn: #f5a623; --c-white: #ffffff;
+  --c-white-26: #ffffff26; --c-white-33: #ffffff33; --c-white-40: #ffffff40; --c-white-59: #ffffff59;
+  --c-white-80: #ffffff80; --c-white-a6: #ffffffa6;
+}
+[data-openui-devtools-auto-mount], [data-openui-devtools-root] { display: none !important; }
+
+.tg {
+  --bg: var(--tg-theme-bg-color, #ffffff);
+  --bg2: var(--tg-theme-secondary-bg-color, #efeff4);
+  --section: var(--tg-theme-section-bg-color, var(--bg));
+  --text: var(--tg-theme-text-color, #000000);
+  --hint: var(--tg-theme-hint-color, #8e8e93);
+  --link: var(--tg-theme-link-color, #007aff);
+  --accent: var(--tg-theme-accent-text-color, var(--link));
+  --button: var(--tg-theme-button-color, #007aff);
+  --button-text: var(--tg-theme-button-text-color, #ffffff);
+  --head: var(--tg-theme-section-header-text-color, var(--hint));
+  --sub: var(--tg-theme-subtitle-text-color, var(--hint));
+  --danger: var(--tg-theme-destructive-text-color, #ff3b30);
+  --sep: var(--tg-theme-section-separator-color, color-mix(in srgb, var(--hint) 30%, transparent));
+  --bottom: var(--tg-theme-bottom-bar-bg-color, var(--bg2));
+  --top-inset: calc(var(--tg-viewport-safe-area-inset-top, 0px) + var(--tg-viewport-content-safe-area-inset-top, 0px));
+  --bottom-inset: var(--tg-viewport-safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
+
+  /* the house look, on top of the theme */
+  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", Roboto, "Segoe UI", system-ui, sans-serif;
+  --display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", Roboto, system-ui, sans-serif;
+  --read-serif: "New York", ui-serif, "Iowan Old Style", "Charter", "Source Serif 4", Georgia, serif;
+  --read: var(--read-serif);
+  /* The tinted surfaces are Telegram's own button colour, flat: no gradient, no glow. */
+  --brand: var(--button);
+  --soft: color-mix(in srgb, var(--hint) 12%, transparent);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --card-shadow: 0 1px 2px color-mix(in srgb, #000 6%, transparent), 0 8px 24px -12px color-mix(in srgb, #000 22%, transparent);
+
+  position: relative; display: flex; flex-direction: column;
+  height: var(--tg-viewport-stable-height, 100dvh); max-width: 720px; margin: 0 auto; overflow: hidden;
+  padding-top: var(--top-inset);
+  background: var(--bg2); color: var(--text);
+  font: var(--fs-16)/1.4 var(--sans); letter-spacing: -0.01em;
+  -webkit-tap-highlight-color: transparent;
+}
+.tg button { font: inherit; color: inherit; letter-spacing: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.tg svg { flex: none; display: block; }
+.tg ::selection { background: color-mix(in srgb, var(--button) 30%, transparent); }
+
+.tg-browserbar { display: flex; justify-content: space-between; align-items: center; padding: 8px 16px; font-size: var(--fs-13); color: var(--hint); }
+.tg-browserbar button { display: inline-flex; align-items: center; gap: 2px; color: var(--link); }
+
+.tg-body { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; view-transition-name: tg-page; }
+.tg-boot { height: 100%; display: grid; place-items: center; }
+.tg-boot img { width: 72px; height: 72px; border-radius: var(--r-round); animation: tg-breathe 1.6s ease-in-out infinite; }
+
+/* ── home ── */
+.tg-home { padding: 4px 16px calc(28px + var(--bottom-inset)); }
+.rise { animation: tg-rise-in 0.6s var(--ease) both; animation-delay: calc(var(--d, 0) * 55ms); }
+
+.tg-hero { text-align: center; padding: 22px 8px 20px; }
+.tg-hero-art { position: relative; width: 104px; height: 104px; margin: 0 auto; }
+.tg-hero-art img { position: relative; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 8px 14px rgb(0 0 0 / 0.22)); }   /* the lion alone: no disc behind it */
+.tg-hero h1 { margin: 16px 0 6px; font: 700 var(--fs-28)/1.1 var(--display); letter-spacing: -0.03em; }
+.tg-hero p { margin: 0 auto; max-width: 280px; color: var(--hint); font-size: var(--fs-15); line-height: 1.4; letter-spacing: -0.005em; }
+
+/* the three ways to answer, a segmented control whose thumb slides */
+.tg-seg { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); padding: 3px; border-radius: var(--r-12); background: color-mix(in srgb, var(--hint) 16%, transparent); }
+.tg-seg-thumb { position: absolute; top: 3px; bottom: 3px; left: 3px; width: calc((100% - 6px) / 3); border-radius: var(--r-9); background: var(--section); box-shadow: 0 1px 3px var(--c-black-2a), 0 3px 10px -4px var(--c-black-3a); translate: calc(var(--i) * 100%) 0; transition: translate 0.38s var(--spring); }
+.tg-seg button { position: relative; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 0; border-radius: var(--r-9); font-size: var(--fs-14); font-weight: 600; color: var(--hint); transition: color 0.2s; }
+.tg-seg button.on { color: var(--text); }
+.tg-seg button:active { scale: 0.97; }
+.tg-mode { margin: 10px 4px 0; display: flex; flex-direction: column; gap: 2px; font-size: var(--fs-13); line-height: 1.35; animation: tg-fade-up 0.35s var(--ease) both; }
+.tg-mode b { font-weight: 600; color: var(--text); }
+.tg-mode span { color: var(--hint); }
+
+/* the balance, as a card */
+.tg-wallet-card { overflow: hidden; display: flex !important; flex-direction: column; align-items: flex-start; gap: 2px; width: 100%; margin-top: 18px; padding: 16px 18px 15px !important; border-radius: var(--r-18); text-align: left; color: var(--button-text) !important; background: var(--brand) !important; transition: scale 0.2s var(--ease); }
+button.tg-wallet-card:active { scale: 0.985; }
+.tg-wallet-top { display: flex; justify-content: space-between; align-items: center; width: 100%; font-size: var(--fs-13); font-weight: 600; opacity: 0.92; }
+.tg-wallet-top > span:first-child { display: inline-flex; align-items: center; gap: 6px; }
+.tg-wallet-chip { padding: 4px 10px; border-radius: var(--r-pill); font-size: var(--fs-12); font-weight: 700; background: color-mix(in srgb, var(--button-text) 18%, transparent); }
+.tg-wallet-amount { margin-top: 6px; font: 700 var(--fs-34)/1.05 var(--display); letter-spacing: -0.035em; font-variant-numeric: tabular-nums; animation: tg-pop 0.5s var(--spring) both; }
+.tg-wallet-sub { font-size: var(--fs-12-5); opacity: 0.8; }
+.tg-wallet-card.big { margin: 6px 0 4px; padding: 22px 20px 20px !important; }
+.tg-wallet-card.big .tg-wallet-amount { font-size: var(--fs-44); }
+
+/* sections and rows, Telegram's grouped lists */
+.tg-header { display: flex; justify-content: space-between; align-items: baseline; margin: 26px 16px 8px; font-size: var(--fs-13); font-weight: 500; text-transform: uppercase; letter-spacing: 0.03em; color: var(--head); }
+.tg-header button { text-transform: none; letter-spacing: -0.01em; font-size: var(--fs-14); font-weight: 500; color: var(--link); }
+.tg-foot { margin: 8px 16px 0; font-size: var(--fs-13); line-height: 1.4; color: var(--hint); }
+.tg-disclaimer { margin-top: 8px; text-align: center; font-size: var(--fs-12); }
+.tg-foot-link { color: var(--link); text-decoration: none; }
+.tg a.tg-row { color: inherit; text-decoration: none; }
+.tg-section { border-radius: var(--r-14); background: var(--section); overflow: hidden; }
+.tg-row { position: relative; display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 10px 16px; font-size: var(--fs-16); transition: background-color 0.25s; }
+.tg-row + .tg-row::before { content: ""; position: absolute; top: 0; left: 16px; right: 0; height: 0.5px; background: var(--sep); }
+.tg-row:has(.tg-tile) + .tg-row::before { left: 58px; }
+.tg-row.tap { cursor: pointer; }
+.tg button.tg-switch-row { width: 100%; padding: 10px 16px; font-size: var(--fs-16); text-align: left; }   /* a switch row is a <button> (ui/switch.tsx) */
+.tg button.tg-switch-row:focus-visible { outline: 2px solid var(--link); outline-offset: -2px; }
+.tg-row.tap:active { background: var(--soft); transition-duration: 0s; }
+.tg-row.muted { color: var(--hint); }
+.tg-row.danger { color: var(--danger); }
+.tg-row.two { align-items: center; padding-block: 11px; }
+.tg-row-text { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tg-row-text.wrap { white-space: normal; }
+/* A suggested question: a real button (keyboard and screen readers), the whole question shown. */
+.tg button.tg-starter { width: 100%; border: 0; background: none; color: inherit; font: inherit; text-align: left; }
+.tg-row-text small { display: block; margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: var(--fs-14); color: var(--hint); letter-spacing: -0.005em; }
+.tg-row-hint { margin-left: auto; align-self: flex-start; padding-top: 1px; font-size: var(--fs-14); color: var(--hint); font-variant-numeric: tabular-nums; }
+.tg-row-value { color: var(--hint); font-variant-numeric: tabular-nums; }
+.tg-chev { color: var(--hint); opacity: 0.55; margin-right: -4px; }
+.tg-row-x { display: grid; place-items: center; width: 32px; height: 32px; flex: none; margin-right: -8px; border-radius: var(--r-round); color: var(--hint); }
+.tg-row-x:active { background: var(--soft); color: var(--danger); }
+.tg-check { width: 20px; display: grid; justify-items: end; color: var(--link); }
+.tg-empty { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 28px 16px; color: var(--hint); font-size: var(--fs-15); }
+
+.tg-tile { width: 30px; height: 30px; flex: none; display: grid; place-items: center; border-radius: var(--r-8); color: var(--c-white); box-shadow: inset 0 0 0 0.5px var(--c-white-26); }
+.tg-tile.blue { background: linear-gradient(160deg, var(--c-4aa3ff), var(--c-1f6fe5)); }
+.tg-tile.green { background: linear-gradient(160deg, var(--c-46d17a), var(--c-22a556)); }
+.tg-tile.orange { background: linear-gradient(160deg, var(--c-ffb340), var(--c-f57c0f)); }
+.tg-tile.purple { background: linear-gradient(160deg, var(--c-a78bfa), var(--c-7149e6)); }
+.tg-tile.red { background: linear-gradient(160deg, var(--c-ff6b6b), var(--c-e5383b)); }
+.tg-tile.gray { background: linear-gradient(160deg, var(--c-a1a1aa), var(--c-71717a)); }
+
+.tg-switch { position: relative; width: 51px; height: 31px; flex: none; border-radius: var(--r-16); background: color-mix(in srgb, var(--hint) 32%, transparent); transition: background-color 0.25s; }
+.tg-switch::after { content: ""; position: absolute; top: 2px; left: 2px; width: 27px; height: 27px; border-radius: var(--r-round); background: var(--c-white); box-shadow: 0 3px 8px var(--c-black-26), 0 1px 1px var(--c-black-29); transition: translate 0.3s var(--spring); }
+.tg-switch.on { background: var(--c-ok); }
+.tg-switch.on::after { translate: 20px 0; }
+
+.tg-colophon { margin: 28px 0 0; text-align: center; font-size: var(--fs-12); color: var(--hint); opacity: 0.8; }
+
+/* ── conversation ── */
+.tg-thread { padding: 14px 12px 6px; }
+.tg-q { display: flex; justify-content: flex-end; margin: 6px 0 12px; }
+.tg-q > div { max-width: 86%; padding: 9px 14px; border-radius: var(--r-20) var(--r-20) var(--r-6) var(--r-20); background: var(--brand); color: var(--button-text); font-size: var(--fs-16); line-height: 1.38; white-space: pre-wrap; animation: tg-bubble 0.45s var(--spring) both; transform-origin: 100% 100%; }
+.tg-a { margin: 0 0 18px; padding: 14px 16px 14px; border-radius: var(--r-22); background: var(--section); box-shadow: var(--card-shadow); animation: tg-fade-up 0.45s var(--ease) both; }
+.tg-a-head { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-size: var(--fs-13); }
+.tg-a-head img { width: 22px; height: 22px; border-radius: var(--r-round); }
+.tg-a-head b { font-weight: 600; }
+.tg-a-head span { color: var(--hint); }
+.tg-a-head span::before { content: "·"; margin-right: 6px; }
+.tg-error { margin-top: 4px; color: var(--danger); font-size: var(--fs-15); }
+.tg-end { height: 4px; scroll-margin-bottom: 16px; }
+
+/* The message ends with a quiet action line. Visible glyphs are small; every target is 44 pt. */
+.tg-actions { display: flex; align-items: center; gap: 2px; margin-top: 12px; padding-top: 4px; border-top: 0.5px solid var(--sep); }
+.tg .tg-actions button { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; width: 44px; height: 44px; color: var(--hint); background: none; font: 500 var(--fs-14) var(--sans); transition: opacity 0.12s; }
+.tg .tg-actions button.copy { width: 80px; justify-content: flex-start; color: var(--link); }
+.tg .tg-actions button[aria-pressed="true"], .tg .tg-actions button[aria-busy="true"] { color: var(--link); }
+.tg .tg-actions button:active:not([aria-disabled="true"]) { opacity: 0.45; }
+.tg .tg-actions button[aria-disabled="true"] { cursor: default; }
+.tg-action-progress { width: 18px; height: 18px; border: 1.5px solid color-mix(in srgb, var(--hint) 25%, transparent); border-top-color: currentColor; border-radius: var(--r-round); animation: tg-spin 0.75s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .tg .tg-actions button { transition: none; }
+  .tg-action-progress { animation: none; }
+}
+
+/* researching */
+.tg-working-head { display: flex; align-items: center; gap: 10px; font: 600 var(--fs-17)/1.2 var(--display); letter-spacing: -0.02em; }
+.tg-working-head.stopped { font: var(--fs-15) var(--sans); color: var(--hint); }
+.tg-working ol { list-style: none; margin: 12px 0 0; padding: 0; }
+.tg-working li { display: flex; gap: 10px; padding: 6px 0; font-size: var(--fs-14-5); animation: tg-fade-up 0.35s var(--ease) both; }
+.tg-working li b { font-weight: 500; }
+.tg-working li i { display: block; margin-top: 1px; font-style: normal; font-size: var(--fs-13); color: var(--hint); word-break: break-word; }
+.tg-step-mark { width: 20px; height: 20px; flex: none; display: grid; place-items: center; border-radius: var(--r-round); }
+.tg-working li.done .tg-step-mark { color: var(--c-white); background: var(--c-ok); animation: tg-pop 0.4s var(--spring) both; }
+.tg-skeleton { display: grid; gap: 9px; margin-top: 14px; }
+.tg-skeleton i { height: 11px; border-radius: var(--r-6); background: linear-gradient(90deg, var(--soft) 0%, color-mix(in srgb, var(--hint) 24%, transparent) 50%, var(--soft) 100%); background-size: 200% 100%; animation: tg-shimmer-bg 1.6s ease-in-out infinite; }
+.tg-skeleton i:nth-child(2) { width: 88%; animation-delay: 0.12s; }
+.tg-skeleton i:nth-child(3) { width: 58%; animation-delay: 0.24s; }
+.tg-link { display: inline-flex !important; align-items: center; gap: 6px; margin-top: 14px !important; font-size: var(--fs-14); color: var(--link) !important; text-align: left; }
+.tg-spin { width: 18px; height: 18px; flex: none; display: inline-block; border-radius: var(--r-round); border: 2px solid color-mix(in srgb, var(--button) 22%, transparent); border-top-color: var(--button); animation: tg-spin 0.75s linear infinite; }
+.tg-spin.small { width: 14px; height: 14px; }
+
+/* a cloud answer that needs a yes first */
+.tg-fail { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; align-items: center; font-size: var(--fs-15); line-height: 1.4; }
+.tg-fail-icon { width: 36px; height: 36px; display: grid; place-items: center; border-radius: var(--r-12); color: var(--link); background: color-mix(in srgb, var(--link) 12%, transparent); }
+.tg-fail button { grid-column: 1 / -1; justify-self: start; margin-top: 8px; padding: 10px 16px; border-radius: var(--r-12); font-weight: 600; color: var(--button-text); background: var(--brand); }
+.tg-fail button:active { scale: 0.97; }
+
+/* ── the answer itself (OpenUI components and cloud answers) ── */
+.tg .answer { display: block; }
+.tg .prose { font: calc(var(--fs-17-5) * var(--read-scale, 1))/1.62 var(--read); letter-spacing: 0; color: var(--text); overflow-wrap: break-word; }
+.tg .answer .prose img { display: block; max-width: 100%; height: auto; border-radius: var(--r-10); }   /* an answer's picture fits the column */
+.tg .prose > :first-child { margin-top: 0; }
+.tg .prose p { margin: 0 0 12px; }
+.tg .prose h1, .tg .prose h2, .tg .prose h3, .tg .prose h4 { margin: 20px 0 6px; font: 600 var(--fs-17)/1.3 var(--display); letter-spacing: -0.02em; color: var(--text); }
+.tg .prose h3::before { content: none; }
+.tg .prose strong { font-weight: 650; color: var(--text); }
+.tg .prose em { font-style: italic; }
+.tg .prose blockquote { margin: 14px 0; padding: 4px 0 4px 14px; border-left: 2.5px solid var(--button); background: none; font: italic var(--fs-17)/1.6 var(--read); color: color-mix(in srgb, var(--text) 82%, var(--hint)); }
+.tg .prose blockquote p { margin: 0; }
+.tg .prose ul, .tg .prose ol { padding-left: 22px; margin: 0 0 12px; }
+.tg .prose li { margin: 4px 0; }
+.tg .prose li::marker { color: var(--hint); }
+.tg .prose a { color: var(--link); text-decoration: none; }
+.tg .prose hr { border: 0; height: 0.5px; background: var(--sep); margin: 18px 0; }
+.tg .cite { display: inline-grid; place-items: center; min-width: 19px; height: 19px; margin: 0 1px; padding: 0 5px; border: 0; border-radius: var(--r-10); font: 600 var(--fs-11)/1 var(--sans); color: var(--link); background: color-mix(in srgb, var(--link) 13%, transparent); vertical-align: 2px; transition: background-color 0.2s, color 0.2s; }
+.tg .cite:active, .tg .cite:hover { background: var(--link); color: var(--button-text); }
+
+.tg .check { display: flex; align-items: center; gap: 6px; margin-top: 6px; font: 500 var(--fs-13)/1.4 var(--sans); }
+.tg .check.ok { color: var(--c-2fb457); }
+.tg .check.warn { display: block; padding: 12px 14px; border-radius: var(--r-14); background: color-mix(in srgb, #ff9500 13%, transparent); color: var(--text); font-size: var(--fs-14); }
+.tg .check-head { font-weight: 600; margin-bottom: 6px; }
+.tg .mismatch { margin-top: 4px; color: var(--text); }
+.tg .mismatch span { color: var(--hint); }
+
+/* sources: a quiet row that opens into cards */
+.tg .inline-sources { margin-top: 14px; border-radius: var(--r-16); background: color-mix(in srgb, var(--hint) 11%, transparent); overflow: hidden; }
+.tg .inline-sources-head { display: grid; grid-template-columns: auto auto 1fr auto; align-items: center; gap: 8px; width: 100%; padding: 12px 14px; text-align: left; color: var(--text); background: none; border: 0; font-size: var(--fs-15); font-weight: 600; }
+.tg .inline-sources-head > svg:first-child { color: var(--link); }
+.tg .inline-sources-head small { justify-self: end; font-size: var(--fs-13); font-weight: 400; color: var(--hint); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tg .inline-sources-head .chev { color: var(--hint); transition: rotate 0.3s var(--ease); }
+.tg .inline-sources.open .inline-sources-head .chev { rotate: 180deg; }
+.tg .panel-sources { padding: 0 10px 10px; animation: tg-fade-up 0.35s var(--ease) both; }
+.tg .group h4 { margin: 10px 6px 8px; font: 600 var(--fs-12)/1 var(--sans); letter-spacing: 0.04em; text-transform: uppercase; color: var(--head); }
+.tg .card { margin-bottom: 8px; padding: 12px 13px; border: 0; border-radius: var(--r-14); background: var(--section); box-shadow: 0 1px 2px var(--c-black-0d); transition: box-shadow 0.3s; }
+.tg .card.lit { box-shadow: 0 0 0 2px var(--link); }
+.tg .card-head { display: flex; align-items: center; gap: 8px; width: 100%; text-align: left; }
+.tg .card .num { flex: none; display: grid; place-items: center; min-width: 20px; height: 20px; padding: 0 5px; border-radius: var(--r-10); font: 600 var(--fs-11)/1 var(--sans); color: var(--link); background: color-mix(in srgb, var(--link) 13%, transparent); }
+.tg .card .ref, .tg .card .title { flex: 1; min-width: 0; font-size: var(--fs-15); font-weight: 600; color: var(--text); text-decoration: none; }
+.tg .card .chev { color: var(--hint); opacity: 0.6; }
+.tg .card .tag { flex: none; margin-left: auto; font: 600 var(--fs-10-5)/1 var(--sans); letter-spacing: 0.04em; color: var(--hint); }
+.tg .card p { margin: 8px 0 0; font: var(--fs-16)/1.55 var(--read); color: var(--text); }
+.tg .card .meta { margin-top: 4px; font-size: var(--fs-13); color: var(--hint); }
+.tg .card .said { font-style: italic; color: color-mix(in srgb, var(--text) 75%, var(--hint)); }
+.tg .verse { border-left: 0; position: relative; }
+.tg .verse p { font-family: var(--read); }
+.tg .moment .tg-video-card, .tg .moment .tg-video, .tg .source .tg-video-card, .tg .source .tg-video { margin: -2px -3px 10px; width: calc(100% + 6px); }
+
+/* keep studying */
+.tg .followups { display: flex; flex-direction: column; gap: 0; margin-top: 16px; border-top: 0.5px solid var(--sep); }
+.tg .followups-head { margin: 14px 0 4px; font-size: var(--fs-13); font-weight: 600; letter-spacing: 0.03em; text-transform: uppercase; color: var(--head); }
+.tg .followups button { display: flex; align-items: center; gap: 12px; padding: 11px 0; border: 0; border-radius: 0; background: none; text-align: left; font-size: var(--fs-15-5); line-height: 1.35; color: var(--text); transition: opacity 0.2s; }
+.tg .followups button + button { border-top: 0.5px solid var(--sep); }
+.tg .followups button > svg:first-child { color: var(--link); }
+.tg .followups button span { flex: 1; color: inherit; font-weight: 400; }
+.tg .followups button .chev { color: var(--hint); opacity: 0.55; }
+.tg .followups button:active { opacity: 0.55; }
+.tg .followups button:disabled { opacity: 0.45; }
+.tg-meter { display: inline-flex; align-items: center; gap: 5px; margin-top: 10px; padding: 4px 9px; border-radius: var(--r-pill); font-size: var(--fs-12); color: var(--hint); background: var(--bg2); }
+
+/* a class video: its picture, then the player in place */
+.tg-video-card { position: relative; display: block !important; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: var(--r-12); background: var(--c-black); transition: scale 0.2s var(--ease); }
+.tg-video-card:active { scale: 0.985; }
+.tg-video-card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: scale 0.6s var(--ease); }
+.tg-video-shade { position: absolute; inset: 0; background: linear-gradient(180deg, var(--c-black-00) 45%, var(--c-black-aa)); }
+.tg-video-play { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: 54px; height: 54px; display: grid; place-items: center; padding-left: 3px; border-radius: var(--r-round); color: var(--c-white); background: var(--c-white-33); backdrop-filter: blur(10px) saturate(1.4); -webkit-backdrop-filter: blur(10px) saturate(1.4); box-shadow: inset 0 0 0 1px var(--c-white-40), 0 8px 24px var(--c-black-66); }
+.tg-video-time { position: absolute; left: 10px; bottom: 9px; padding: 3px 8px; border-radius: var(--r-6); font: 600 var(--fs-12)/1.2 var(--sans); color: var(--c-white); background: var(--c-black-aa); font-variant-numeric: tabular-nums; }
+.tg-video { animation: tg-fade 0.3s ease-out both; }
+.tg-video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--r-12); background: var(--c-black); }
+.tg-video a { display: inline-block; margin-top: 6px; font-size: var(--fs-13); color: var(--hint); text-decoration: none; }
+.tg-play-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: var(--fs-14); font-weight: 600; color: var(--link); text-decoration: none; }
+
+/* ── composer ── */
+.tg-composer { flex: none; padding: 8px 12px calc(10px + var(--bottom-inset)); background: color-mix(in srgb, var(--bottom) 82%, transparent); backdrop-filter: blur(20px) saturate(1.6); -webkit-backdrop-filter: blur(20px) saturate(1.6); border-top: 0.5px solid var(--sep); }
+.tg.native .tg-composer { padding-bottom: 10px; }    /* Telegram's own bottom bar sits under it */
+.tg-input { display: flex; align-items: flex-end; gap: 8px; min-height: 42px; padding: 5px 5px 5px 16px; border-radius: var(--r-22); background: var(--bg); box-shadow: inset 0 0 0 0.5px var(--sep); transition: box-shadow 0.25s; }
+.tg-input:focus-within { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--button) 60%, transparent), 0 0 0 4px color-mix(in srgb, var(--button) 14%, transparent); }
+.tg-input textarea { flex: 1; align-self: center; resize: none; outline: 0; border: 0; padding: 6px 0; background: none; color: var(--text); font: var(--fs-16)/20px var(--sans); letter-spacing: -0.01em; }
+.tg-input textarea::placeholder { color: var(--hint); }
+.tg.native .tg-input { padding-right: 16px; }
+.tg-round { width: 32px; height: 32px; flex: none; display: grid !important; place-items: center; border-radius: var(--r-round); background: var(--brand) !important; color: var(--button-text) !important; transition: scale 0.25s var(--spring), opacity 0.2s; }
+.tg-round:disabled { opacity: 0.3; scale: 0.88; }
+.tg-round:active:not(:disabled) { scale: 0.9; }
+.tg-round.stop { background: var(--text) !important; color: var(--bg) !important; }
+
+/* ── pinch zoom (WCAG 1.4.4) ── a double tap stays two taps, not a zoom; and a text field is at least 16px,
+   or iOS zooms the page in when it's focused. A field's own rule can set its size, at 16px or more. */
+.tg { touch-action: manipulation; }
+.tg :where(input, textarea, select) { font-size: var(--fs-16); }
+/* Zoomed in, a sheet and its top bar pan the page every way (they drag the sheet only at 1x). */
+.tg[data-zoomed] .tg-sheet, .tg[data-zoomed] .tg-sheet-top { touch-action: manipulation; }
+/* Zoomed in, a pan that reaches the end of scrolling content goes on to move the zoomed view: contain would keep
+   it (even overscroll-behavior-y: contain stops a vertical pan). At 1x, contain stays: no pull-to-refresh. */
+.tg[data-zoomed] .tg-body, .tg[data-zoomed] .tg-sheet-body { overscroll-behavior: auto; }
+.tg[data-zoomed] .tg-pdf-scroll, .tg[data-zoomed] .tg-note-opens-row { overscroll-behavior-x: auto; }   /* the sideways rows too */
+/* (Telegram's own swipe-down to close stays off: tma.ts disables vertical swipes, so a pan past the top only moves the view.) */
+
+/* ── sheets, toast ── */
+.tg-sheet-top { flex: none; touch-action: pinch-zoom; cursor: grab; }
+.tg-grip { width: 36px; height: 5px; border-radius: var(--r-3); background: color-mix(in srgb, var(--hint) 45%, transparent); margin: 7px auto 2px; }
+.tg-sheet-title { padding: 8px 16px 6px; text-align: center; font: 600 var(--fs-17)/1.2 var(--display); letter-spacing: -0.02em; }
+.tg-sheet-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 4px 16px 10px; }
+.tg-sheet-body > .tg-section:first-child { margin-top: 12px; }
+
+.tg-packs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.tg-pack { position: relative; display: flex !important; flex-direction: column; align-items: center; gap: 2px; padding: 16px 6px 14px !important; border-radius: var(--r-16); background: var(--section) !important; box-shadow: var(--card-shadow); transition: scale 0.2s var(--ease), box-shadow 0.2s; }
+.tg-pack:active:not(:disabled) { scale: 0.96; }
+.tg-pack:disabled { opacity: 0.7; }
+.tg-pack.best { box-shadow: 0 0 0 1.5px var(--c-warn), 0 10px 24px -14px var(--c-warn); }
+.tg-pack-star { height: 32px; display: grid; place-items: center; color: var(--c-warn); filter: drop-shadow(0 3px 6px var(--c-f5a62366)); }
+.tg-pack b { font: 700 var(--fs-20)/1.1 var(--display); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.tg-pack small { font-size: var(--fs-12); color: var(--hint); text-align: center; }
+.tg-pack-badge { position: absolute; top: -8px; padding: 2px 8px; border-radius: var(--r-pill); font-size: var(--fs-10-5); font-weight: 700; letter-spacing: 0.02em; color: var(--button-text); background: var(--button); }
+
+.tg-toast { position: fixed; left: 50%; bottom: calc(92px + var(--bottom-inset)); z-index: 40; display: flex; align-items: center; gap: 8px; max-width: calc(100% - 32px); padding: 11px 16px; border-radius: var(--r-14); font-size: var(--fs-14); font-weight: 500; color: var(--c-white); background: var(--c-1c1c1ee6); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-shadow: 0 10px 30px -10px var(--c-black-88); translate: -50% 0; opacity: 1; transition: translate 0.45s var(--spring), opacity 0.25s; }
+@starting-style { .tg-toast { translate: -50% 16px; opacity: 0; } }
+.tg-toast svg { color: var(--c-ok); }
+
+/* ── moving between home and a conversation (View Transitions) ── */
+::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+::view-transition-group(tg-page) { animation-duration: 0.42s; animation-timing-function: var(--ease, ease); }
+html:active-view-transition-type(forward)::view-transition-old(tg-page) { animation: 0.42s cubic-bezier(0.22, 1, 0.36, 1) both tg-out-left; }
+html:active-view-transition-type(forward)::view-transition-new(tg-page) { animation: 0.42s cubic-bezier(0.22, 1, 0.36, 1) both tg-in-right; }
+html:active-view-transition-type(backward)::view-transition-old(tg-page) { animation: 0.42s cubic-bezier(0.22, 1, 0.36, 1) both tg-out-right; }
+html:active-view-transition-type(backward)::view-transition-new(tg-page) { animation: 0.42s cubic-bezier(0.22, 1, 0.36, 1) both tg-in-left; }
+
+@keyframes tg-out-left { to { transform: translateX(-28%); opacity: 0; } }
+@keyframes tg-in-right { from { transform: translateX(100%); } }
+@keyframes tg-out-right { to { transform: translateX(100%); } }
+@keyframes tg-in-left { from { transform: translateX(-28%); opacity: 0; } }
+@keyframes tg-spin { to { rotate: 360deg; } }
+@keyframes tg-fade { from { opacity: 0; } }
+@keyframes tg-fade-up { from { opacity: 0; translate: 0 8px; } }
+@keyframes tg-rise-in { from { opacity: 0; translate: 0 14px; } }
+@keyframes tg-bubble { from { opacity: 0; scale: 0.92; } }
+@keyframes tg-pop { from { scale: 0.7; opacity: 0; } }
+@keyframes tg-breathe { 50% { scale: 1.06; opacity: 0.9; } }
+@keyframes tg-shimmer-bg { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+
+/* Less motion, for people who ask their phone for it: fades stay, movement goes. */
+@media (prefers-reduced-motion: reduce) {
+  .tg *, .tg *::before, .tg *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.12s !important; }
+  ::view-transition-group(tg-page), ::view-transition-old(tg-page), ::view-transition-new(tg-page) { animation: none !important; }
+}
+
+/* ---- reading preferences ---- */
+.tg.sans { --read: var(--sans); }
+.tg.sans .prose { line-height: 1.55; }
+.tg .prose blockquote { font-size: calc(17px * var(--read-scale, 1)); }
+.tg-read-preview { padding: 16px 16px 14px; font: calc(var(--fs-18) * var(--read-scale, 1))/1.5 var(--read); text-wrap: pretty; border-bottom: 0.5px solid var(--sep); transition: font-size 0.2s var(--ease); }
+.tg-read-preview span { display: block; margin-top: 6px; font: 600 var(--fs-12) var(--sans); letter-spacing: 0.04em; text-transform: uppercase; color: var(--hint); }
+.tg-stepper, .tg-mini-seg { display: flex; flex: none; padding: 2px; border-radius: var(--r-9); background: var(--soft); }
+.tg-stepper button, .tg-mini-seg button { display: grid; place-items: center; min-width: 44px; height: 30px; padding: 0 10px; border-radius: var(--r-7); font-weight: 600; color: var(--text); transition: background-color 0.2s, opacity 0.2s; }
+.tg-stepper button + button { border-left: 0.5px solid var(--sep); border-radius: 0 var(--r-7) var(--r-7) 0; }
+.tg-stepper button:disabled { opacity: 0.3; }
+.tg-stepper button:active:not(:disabled) { background: var(--section); }
+.tg-mini-seg button { font-size: var(--fs-14); color: var(--hint); }
+.tg-mini-seg button.on { background: var(--section); color: var(--text); box-shadow: 0 1px 3px var(--c-black-22); }
+
+/* ---- verse of the day ---- */
+/* The verse of the day, set as a page of the reader sets it: the chapter, the verse with its number
+   (no quote marks: it's Scripture, not a quotation), then a quiet line of actions. */
+.tg-today { margin: 22px 0 6px; padding: 16px 18px 6px; border-radius: var(--r-18); background: var(--section); }
+.tg-today-read { display: block; width: 100%; text-align: left; }
+button.tg-today-read:active .tg-today-text { opacity: 0.6; }
+.tg-today-head { display: block; font: 600 calc(var(--fs-15) * var(--read-scale, 1))/1.3 var(--read); color: var(--hint); }
+.tg-today-text { display: block; margin-top: 6px; font: calc(var(--fs-19) * var(--read-scale, 1))/1.5 var(--read); letter-spacing: -0.005em; text-wrap: pretty; color: var(--text); transition: opacity 0.15s; }
+.tg-today-text sup { font: 600 var(--fs-11) var(--sans); color: var(--hint); margin-right: 4px; vertical-align: 0.55em; }
+.tg-today-foot { display: flex; align-items: center; gap: 2px; margin-top: 10px; padding-top: 4px; border-top: 0.5px solid var(--sep); }
+.tg-today-foot > span { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font: var(--fs-13) var(--sans); color: var(--hint); }
+.tg-today-foot button { display: inline-grid; place-items: center; min-width: 44px; height: 44px; padding: 0 10px; color: var(--link); font: 500 var(--fs-15) var(--sans); }
+.tg-today-foot button:active { opacity: 0.5; }
+.tg-today-foot button.done { color: var(--ok, #34c759); }
+.tg-today-foot button.failed { color: var(--danger); }
+
+/* ---- jump to the latest ---- */
+.tg .tg-jump { position: sticky; bottom: 12px; z-index: 5; display: flex; align-items: center; gap: 4px; width: max-content; margin: -44px auto 0; padding: 8px 14px 8px 10px; border-radius: var(--r-20); font: 600 var(--fs-14) var(--sans); color: var(--text); background: color-mix(in srgb, var(--section) 82%, transparent); backdrop-filter: blur(18px) saturate(1.6); -webkit-backdrop-filter: blur(18px) saturate(1.6); box-shadow: 0 6px 20px -6px var(--c-black-4a), inset 0 0 0 0.5px var(--sep); transition: opacity 0.25s var(--ease), translate 0.3s var(--spring); }
+@starting-style { .tg .tg-jump { opacity: 0; translate: 0 10px; } }
+
+/* ---- search in conversations ---- */
+.tg-search { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; padding: 0 12px; height: 38px; border-radius: var(--r-11); background: var(--soft); color: var(--hint); }
+.tg-search input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; font: var(--fs-16) var(--sans); color: var(--text); }
+.tg-search input::placeholder { color: var(--hint); }
+.tg-search input::-webkit-search-cancel-button { opacity: 0.6; }
+
+/* ---- sources: who answered, and a peek at one ---- */
+.faces { display: inline-flex; flex: none; }
+.faces:empty { display: none; }   /* every face failed to load: no gap */
+.faces > * { width: 22px; height: 22px; border-radius: var(--r-round); object-fit: cover; box-shadow: 0 0 0 2px var(--section); background: var(--soft); }
+.faces > * + * { margin-left: -7px; }
+.face-book { display: grid; place-items: center; color: var(--link); background: color-mix(in srgb, var(--link) 16%, var(--section)) !important; }
+.tg .peek .card { margin: 0; box-shadow: none; background: var(--section); }
+.tg .peek-all { display: block; width: 100%; margin-top: 10px; padding: 12px; border-radius: var(--r-12); font: 600 var(--fs-15) var(--sans); color: var(--link); background: var(--soft); }
+.tg .peek-all:active { opacity: 0.7; }
+
+/* ---- lighter on low-end Android: no blur, sheen or shimmer ---- */
+.tg.lite *, .tg.android * { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }   /* and Android's Material look: solid, not glass */
+.tg.lite .tg-skeleton i { animation: none !important; }
+.tg.lite .tg-composer, .tg.lite .tg-jump { background: var(--section) !important; }
+@media (prefers-reduced-motion: reduce) { .tg-jump, .tg-read-preview { transition: none; } }
+
+/* ---- ask about a selection ---- */
+.tg .tg-pick { max-width: calc(100% - 32px); gap: 7px; padding-left: 12px; color: var(--button-text); background: var(--button); box-shadow: 0 6px 18px -8px var(--c-black-4d); }
+.tg .tg-pick span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tg .tg-a ::selection { background: color-mix(in srgb, var(--link) 30%, transparent); }
+
+/* ---- saved answers ---- */
+.tg-saved { display: flex; gap: 10px; margin: 0 -16px; padding: 0 16px 4px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 16px; scrollbar-width: none; }
+.tg-saved::-webkit-scrollbar { display: none; }
+.tg .tg-saved-card { position: relative; flex: none; display: flex; flex-direction: column; gap: 6px; width: 72%; max-width: 260px; min-height: 118px; padding: 14px 16px; border-radius: var(--r-16); text-align: left; background: var(--section); scroll-snap-align: start; transition: scale 0.15s var(--ease); }
+.tg .tg-saved-card:active { scale: 0.97; }
+.tg-saved-card .mark { position: absolute; top: 12px; right: 12px; color: var(--link); }
+.tg-saved-card b { padding-right: 18px; font: 600 var(--fs-15)/1.3 var(--sans); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tg-saved-card span { font: var(--fs-14)/1.4 var(--read); color: var(--hint); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* ---- verse card while it loads ---- */
+.tg-today.skeleton { min-height: 196px; }
+.tg-today.skeleton .tg-skeleton { display: grid; gap: 12px; padding-top: 4px; }
+.tg-today.skeleton .tg-skeleton i { display: block; width: 100%; height: 14px; }
+
+/* an outside source: named and cited, not a link */
+.tg .card-head.outside { cursor: default; }
+.tg .card-head.outside .title { color: var(--text); }
+
+/* what a source says, shown here and credited, instead of a link out */
+.tg .excerpt { margin: 2px 0 8px; padding: 10px 12px; border-radius: var(--r-10); background: color-mix(in srgb, var(--hint) 9%, transparent); font: calc(var(--fs-15) * var(--read-scale, 1))/1.5 var(--read); color: var(--text); }
+.tg .excerpt p { margin: 0; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.tg .excerpt.full p { display: block; -webkit-line-clamp: unset; }
+.tg .excerpt cite { display: block; margin-top: 6px; font: 500 var(--fs-12-5) var(--sans); font-style: normal; color: var(--hint); }
+
+/* ════ Liquid Glass (after Apple's HIG "Materials" and "Adopting Liquid Glass") ════
+   Glass only on the functional layer that floats over content: the composer, the floating
+   pills, sheets, and the play button over a video. Content stays solid. Regular glass where
+   there's text; clear glass (with a 35% dimming layer) only over media. No glass on glass.
+   Reduce Transparency and Increase Contrast swap it for solid surfaces and firm edges. */
+.tg {
+  --glass: color-mix(in srgb, var(--bg) 62%, transparent);
+  --glass-thick: var(--bg2);   /* sheets carry text: solid, so nothing behind shows through (owner: "make it solid") */
+  --glass-blur: blur(22px) saturate(1.9) brightness(1.05);
+  --glass-edge: inset 0 0.5px 0 0 color-mix(in srgb, #fff 55%, transparent), inset 0 0 0 0.5px color-mix(in srgb, #fff 16%, transparent), inset 0 -0.5px 0 0 color-mix(in srgb, #000 10%, transparent);
+  --glass-lift: 0 10px 30px -12px var(--c-black-59), 0 2px 6px -2px var(--c-black-26);
+  --dock: calc(64px + var(--bottom-inset));
+}
+.tg.native { --dock: 64px; }
+
+/* the composer floats over the page, which scrolls beneath it */
+.tg .tg-composer { position: absolute; left: 0; right: 0; bottom: 0; z-index: 10; padding: 8px 12px calc(12px + var(--bottom-inset)); background: none; border: 0; backdrop-filter: none; -webkit-backdrop-filter: none; pointer-events: none; }
+.tg.native .tg-composer { padding-bottom: 12px; }
+/* scroll edge effect: what scrolls under the composer softens and fades */
+.tg .tg-composer::before { content: ""; position: absolute; inset: -26px 0 0; z-index: -1; pointer-events: none; background: linear-gradient(to bottom, transparent, color-mix(in srgb, var(--bg2) 88%, transparent) 70%); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); mask-image: linear-gradient(to bottom, transparent, var(--c-black) 60%); -webkit-mask-image: linear-gradient(to bottom, transparent, var(--c-black) 60%); }
+.tg .tg-composer > * { pointer-events: auto; }
+.tg .tg-body { padding-bottom: calc(var(--dock) + 18px); scroll-padding-bottom: calc(var(--dock) + 18px); }
+.tg .tg-input { position: relative; min-height: 46px; padding: 6px 6px 6px 18px; border-radius: var(--r-23); background: var(--glass); backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur); box-shadow: var(--glass-edge), var(--glass-lift); }
+.tg .tg-input:focus-within { box-shadow: var(--glass-edge), var(--glass-lift), 0 0 0 1px color-mix(in srgb, var(--button) 55%, transparent); }
+.tg .tg-round { width: 34px; height: 34px; box-shadow: inset 0 0.5px 0 var(--c-white-80); }   /* the one tinted control: the primary action */
+
+/* a soft specular sheen along the top edge of each glass piece */
+.tg .tg-input::after, .tg .tg-jump::after, .tg .tg-sheet::after, .tg .tg-toast::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(170deg, color-mix(in srgb, #fff 22%, transparent), transparent 38%);
+  mix-blend-mode: soft-light;
+}
+
+/* floating pills: regular glass; "Ask about…" is tinted, being the action */
+.tg .tg-jump { bottom: -4px;  /* the page already leaves room for the composer */ background: var(--glass); backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur); box-shadow: var(--glass-edge), var(--glass-lift); }
+.tg .tg-pick { color: var(--button-text); background: color-mix(in srgb, var(--button) 78%, transparent); }
+
+/* sheets: thicker glass, floating clear of the screen's edges with concentric corners */
+.tg .tg-sheet-body .tg-section { border-radius: var(--r-22); }      /* 34 − the sheet's inset: concentric */
+.tg .tg-sheet-body .card, .tg .peek .card, .tg .tg-packs > * { border-radius: var(--r-22); }
+
+/* the toast: regular glass, dark */
+.tg .tg-toast { background: color-mix(in srgb, #1c1c1e 72%, transparent); backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur); box-shadow: inset 0 0.5px 0 var(--c-white-40), var(--glass-lift); border-radius: var(--r-22); }
+
+/* over a video: clear glass, with Apple's 35% dimming layer under it */
+.tg .tg-video-play { width: 58px; height: 58px; background: radial-gradient(closest-side, var(--c-black-59), var(--c-black-40)); backdrop-filter: blur(4px) saturate(1.8) brightness(1.1); -webkit-backdrop-filter: blur(4px) saturate(1.8) brightness(1.1); box-shadow: inset 0 1px 0 var(--c-white-a6), inset 0 0 0 0.5px var(--c-white-59), inset 0 -1px 2px var(--c-white-26), 0 8px 24px var(--c-black-66); }
+.tg .tg-video-time { border-radius: var(--r-pill); padding: 4px 9px; background: var(--c-black-59); backdrop-filter: blur(6px) saturate(1.6); -webkit-backdrop-filter: blur(6px) saturate(1.6); box-shadow: inset 0 0.5px 0 var(--c-white-59); }
+
+/* controls turn to glass while they're pressed: the segment's thumb and the switch's knob */
+.tg .tg-seg-thumb { transition: translate 0.38s var(--spring), scale 0.25s var(--spring), background-color 0.2s; }
+.tg .tg-seg:has(button:active) .tg-seg-thumb { scale: 1.06 1.12; background: color-mix(in srgb, var(--section) 55%, transparent); backdrop-filter: blur(8px) saturate(1.8); -webkit-backdrop-filter: blur(8px) saturate(1.8); box-shadow: var(--glass-edge), var(--glass-lift); }
+.tg .tg-switch::after { transition: translate 0.3s var(--spring), scale 0.25s var(--spring), background-color 0.2s; }
+.tg .tg-row:active .tg-switch::after { scale: 1.25 1.15; background: color-mix(in srgb, #fff 55%, transparent); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); box-shadow: inset 0 0.5px 0 var(--c-white), 0 3px 10px var(--c-black-33); }
+
+/* people who asked for less transparency, or more contrast, get solid surfaces and firm edges */
+@media (prefers-reduced-transparency: reduce) {
+  .tg { --glass: var(--bg); --glass-thick: var(--bg2); }
+  .tg .tg-input, .tg .tg-jump, .tg .tg-sheet, .tg .tg-toast, .tg .tg-composer::before, .tg .tg-video-play, .tg .tg-video-time { backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .tg .tg-toast { background: var(--c-toast-bg); }
+  .tg .tg-pick { background: var(--button); }
+  .tg .tg-input::after, .tg .tg-jump::after, .tg .tg-sheet::after, .tg .tg-toast::after { display: none; }
+}
+@media (prefers-contrast: more) {
+  .tg { --glass: var(--bg); --glass-thick: var(--bg2); --glass-edge: inset 0 0 0 1px var(--text); }
+}
+/* low-end Android: the same solid look, without the blur's cost (and Android's Material look, solid too) */
+.tg.lite, .tg.android { --glass: var(--bg); --glass-thick: var(--bg2); }
+.tg.lite .tg-input::after, .tg.lite .tg-jump::after, .tg.lite .tg-sheet::after, .tg.lite .tg-toast::after,
+.tg.android .tg-input::after, .tg.android .tg-jump::after, .tg.android .tg-sheet::after, .tg.android .tg-toast::after { display: none; }
+
+/* the verse picture, previewed in the share sheet */
+.tg .tg-card-preview { display: block; width: 72%; max-width: 280px; aspect-ratio: 1; margin: 6px auto 16px; border-radius: var(--r-22); object-fit: cover; background: var(--soft); box-shadow: 0 14px 34px -14px var(--c-black-8c), 0 0 0 0.5px var(--sep); }
+
+/* ---- writing: a soft cursor at the end of the answer while it streams ---- */
+.tg .answer.live .prose > :last-child::after { content: ""; display: inline-block; width: 0.5em; height: 0.5em; margin-left: 0.25em; border-radius: var(--r-round); vertical-align: 0.05em; background: var(--link); animation: tg-caret 1.1s ease-in-out infinite; }
+@keyframes tg-caret { 0%, 100% { opacity: 0.55; scale: 0.85; } 50% { opacity: 1; scale: 1; } }
+
+/* ---- reachable: small things get a full-size touch area (Apple asks for 44 pt) ---- */
+.tg .cite { position: relative; }
+.tg .cite::before { content: ""; position: absolute; inset: -12px -8px; }
+
+/* ---- keyboard (Telegram Desktop): a clear focus ring, only when the keyboard is in use ---- */
+.tg :focus { outline: none; }
+.tg :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: var(--r-10); }
+/* A row's ring sits inside it: its section clips anything outside. */
+.tg .tg-row:focus-visible { outline-offset: -2px; border-radius: 0; }
+.tg .tg-input:has(textarea:focus-visible) { box-shadow: var(--glass-edge), var(--glass-lift), 0 0 0 2px var(--link); }
+.tg textarea:focus-visible { outline: none; }
+
+@media (prefers-reduced-motion: reduce) { .tg .answer.live .prose > :last-child::after { animation: none; opacity: 0.7; } }
+
+/* ---- the classes behind an answer, as a row of pictures that play in place ---- */
+.tg .tg-moments { margin: 6px 0 14px; }
+.tg .tg-moments-head { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; font: 600 var(--fs-12) var(--sans); letter-spacing: 0.04em; text-transform: uppercase; color: var(--hint); }
+.tg .tg-moments-row { display: flex; gap: 10px; margin: 0 -16px; padding: 0 16px 2px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 16px; scrollbar-width: none; }
+.tg .tg-moments-row::-webkit-scrollbar { display: none; }
+.tg .tg-moment { flex: none; width: 80%; scroll-snap-align: start; }
+.tg .tg-moments-row.one .tg-moment { width: 100%; }
+.tg .tg-moment .tg-video-card, .tg .tg-moment .tg-video { border-radius: var(--r-14); }
+.tg .tg-moment-text { display: flex; align-items: flex-start; gap: 8px; margin-top: 8px; }
+.tg .tg-moment-text .cite { flex: none; margin-top: 1px; }
+.tg .tg-moment-text span { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.tg .tg-moment-text b { font: 600 var(--fs-14-5)/1.3 var(--sans); color: var(--text); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tg .tg-moment-text small { font: var(--fs-13) var(--sans); color: var(--hint); }
+.tg .inline-sources-head .faces { margin-right: 2px; }
+.tg .inline-sources-head .faces > * { box-shadow: 0 0 0 2px var(--bg); }
+.tg .inline-sources-head small { min-width: 0; max-width: 100%; }
+.tg .inline-sources-head .faces > * { box-shadow: 0 0 0 2px var(--section); }
+.tg .inline-sources-head .face-book { display: grid; place-items: center; color: var(--link); }
+/* ---- a source's picture (people, places, timeline), from cyberjudah.io ---- */
+.tg .src-pic { position: relative; margin: 0 0 8px; aspect-ratio: 16 / 9; border-radius: var(--r-14); overflow: hidden; background: var(--soft); }
+.tg .src-pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tg .src-pic figcaption { position: absolute; right: 8px; bottom: 6px; padding: 2px 7px; border-radius: var(--r-99); font: var(--fs-11) var(--sans); color: var(--c-white); background: rgb(0 0 0 / 0.45); }
+/* ---- library books and Wikipedia, shown in the answer with their own look and credit ---- */
+.tg .card.source .card-head .kind { flex: none; color: var(--hint); }
+.tg .card.source.book .excerpt { background: color-mix(in oklab, #c9a86a 13%, var(--soft)); border-left-color: var(--c-b08d4c); }
+.tg .card.source.book .excerpt p { font-family: var(--read-serif); }
+.tg .wiki-mark { flex: none; display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: var(--r-6); font: 700 var(--fs-13)/1 "Times New Roman", Georgia, serif; color: var(--text); background: var(--soft); box-shadow: inset 0 0 0 1px var(--line, rgb(127 127 127 / 0.25)); }
+
+/* ════ Glass, after the owner's reference (iOS 26 chat): a thin even rim instead of a sheen,
+   a grey fill that matches the bubbles, and content that blurs progressively under both edges ════ */
+.tg {
+  --glass: color-mix(in srgb, var(--section) 76%, transparent);
+  --glass-blur: blur(18px) saturate(1.6);
+  --glass-rim: color-mix(in srgb, var(--text) 13%, transparent);
+  --glass-edge: inset 0 0 0 1px var(--glass-rim);
+  --glass-lift: 0 8px 24px -10px var(--c-black-66);
+}
+.tg { position: relative; }
+.tg .tg-input { min-height: 52px; padding: 7px 7px 7px 20px; border-radius: var(--r-26); }
+.tg .tg-input::after, .tg .tg-jump::after, .tg .tg-toast::after { display: none; }   /* no sheen: the rim carries the edge */
+.tg .tg-input textarea { font-size: var(--fs-17); }
+
+/* progressive blur: two stacked layers, the stronger one only nearest the edge */
+.tg .tg-edge-top { position: absolute; left: 0; right: 0; top: calc(var(--top-inset) + var(--bar, 0px)); height: 72px; z-index: 9; pointer-events: none; }
+.tg .tg-edge-top::before, .tg .tg-edge-top::after { content: ""; position: absolute; inset: 0; }
+.tg .tg-edge-top::before { backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); mask-image: linear-gradient(to bottom, var(--c-black) 30%, transparent); -webkit-mask-image: linear-gradient(to bottom, var(--c-black) 30%, transparent); }
+.tg .tg-edge-top::after { height: 60%; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); background: linear-gradient(to bottom, color-mix(in srgb, var(--bg2) 55%, transparent), transparent); mask-image: linear-gradient(to bottom, var(--c-black) 20%, transparent); -webkit-mask-image: linear-gradient(to bottom, var(--c-black) 20%, transparent); }
+.tg .tg-composer::before { inset: -34px 0 0; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); background: linear-gradient(to bottom, transparent, color-mix(in srgb, var(--bg2) 80%, transparent) 75%); }
+
+@media (prefers-reduced-transparency: reduce) { .tg .tg-edge-top { display: none; } }
+.tg.lite .tg-edge-top { display: none; }
+.tg .tg-browserbar { position: relative; z-index: 10; }
+.tg .card-head .away { flex: none; display: inline-flex; align-items: center; gap: 3px; margin-left: auto; font: 500 var(--fs-12) var(--sans); color: var(--link); }
+.tg button.src-original { display: inline-flex; align-items: center; gap: 6px; margin: 8px 0 2px; padding: 7px 12px; min-height: 36px; border-radius: var(--r-99); font: 500 var(--fs-13-5) var(--sans); color: var(--link); background: color-mix(in srgb, var(--link) 10%, transparent); }
+/* ---- a class with no published notes yet: Request notes (44pt target; text in the theme's own text colour, so it reads at AA on its tint in light and dark) ---- */
+.tg .tg-request-notes { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 8px 0 2px; }
+.tg .tg-request-notes small { flex: 1 1 100%; font: var(--fs-13-5)/1.35 var(--sans); color: var(--text); opacity: 0.75; }
+.tg button.src-request { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; min-width: 44px; padding: 10px 16px; border-radius: var(--r-99); font: 600 var(--fs-15) var(--sans); color: var(--text); background: color-mix(in srgb, var(--link) 14%, var(--bg)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--link) 45%, transparent); }
+.tg button.src-request svg { color: var(--link); }
+.tg button.src-request:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: var(--r-99); }
+.tg button.src-request:disabled { cursor: default; }   /* "Requested" stays fully legible: no fading */
+.tg button.src-request[aria-busy="true"] { cursor: progress; }
+.tg .tg-request-status { flex: 1 1 100%; margin: 0; font: var(--fs-13-5)/1.35 var(--sans); color: var(--text); }
+/* ---- a book's scanned page: a strip in the card, the whole page in a sheet ---- */
+.tg button.src-scan { position: relative; display: block; width: 100%; height: 150px; margin: 0 0 8px; padding: 0; overflow: hidden; border-radius: var(--r-12); background: var(--c-f4efe4); box-shadow: inset 0 0 0 1px var(--glass-rim); }
+.tg .src-scan img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.tg .src-scan span { position: absolute; right: 8px; bottom: 8px; display: inline-flex; align-items: center; gap: 4px; padding: 4px 9px; border-radius: var(--r-99); font: 500 var(--fs-12) var(--sans); color: var(--c-white); background: rgb(0 0 0 / 0.5); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.tg .page-whole { margin: 0 16px; max-height: 70vh; overflow: auto; border-radius: var(--r-14); background: var(--c-f4efe4); touch-action: pan-x pan-y pinch-zoom; }
+.tg .page-whole img { display: block; width: 100%; height: auto; }
+.tg .page-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin: 10px 16px 4px; font: var(--fs-13) var(--sans); color: var(--hint); }
+.tg button.src-pdf { display: flex; align-items: center; justify-content: center; gap: 7px; width: 100%; min-height: 44px; margin: 8px 0 2px; border-radius: var(--r-14); font: 600 var(--fs-15) var(--sans); color: var(--button-text); background: var(--button); }
+.tg button.src-pdf:disabled { opacity: 0.6; }
+/* ---- the library: a shelf of covers on Home, a book in a sheet ---- */
+.tg-shelf { display: flex; gap: 12px; margin: 0 -16px; padding: 2px 16px 6px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 16px; scrollbar-width: none; }
+.tg-shelf::-webkit-scrollbar { display: none; }
+.tg button.tg-book { flex: none; display: flex; flex-direction: column; gap: 6px; width: 104px; padding: 0; text-align: left; background: none; scroll-snap-align: start; transition: scale 0.15s var(--ease); }
+.tg button.tg-book:active { scale: 0.96; }
+.tg-book .t { font: 600 var(--fs-13)/1.25 var(--sans); color: var(--text); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tg-book .a { font: var(--fs-12) var(--sans); color: var(--hint); }
+.tg-cover { position: relative; display: block; width: 104px; aspect-ratio: 2 / 3; border-radius: var(--r-6) var(--r-10) var(--r-10) var(--r-6); overflow: hidden; background: linear-gradient(160deg, var(--c-3a2e22), var(--c-1e1812)); box-shadow: 0 6px 16px -8px var(--c-black-aa), inset 3px 0 0 var(--c-black-33), inset 0 0 0 1px var(--glass-rim); }
+.tg-cover.big { width: 112px; }
+.tg-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tg-cover-plain { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 12px 10px 10px 13px; color: var(--c-efe3c8); }
+.tg-cover-plain b { font: 600 var(--fs-13)/1.25 var(--read-serif); display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+.tg-cover-plain small { font: var(--fs-10-5)/1.2 var(--sans); opacity: 0.75; }
+.tg-book-top { display: flex; gap: 16px; align-items: flex-start; margin: 4px 16px 16px; }
+.tg-book-top h3 { margin: 2px 0 6px; font: 600 var(--fs-19)/1.25 var(--read-serif); color: var(--text); }
+.tg-book-top p { margin: 0 0 8px; font: var(--fs-14)/1.35 var(--sans); color: var(--hint); }
+.tg-book-top small { display: block; font: var(--fs-13)/1.4 var(--sans); color: var(--hint); }
+.tg-book-top small.taught { margin-top: 4px; color: var(--link); }
+.tg-header-row { display: flex; justify-content: space-between; align-items: baseline; }
+.tg .tg-header-row button { padding: 0; background: none; font: 500 var(--fs-13) var(--sans); text-transform: none; letter-spacing: 0; color: var(--link); }
+.tg-book-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 12px; margin: 0 16px 8px; }
+.tg-book-grid .tg-book { width: auto; }
+.tg-book-grid .tg-cover { width: 100%; }
+.tg-book-top small.where { margin-top: 6px; font-weight: 500; }
+.tg-book-top small.where.library { color: var(--c-ok); }
+.tg-book-top small.where.public, .tg-book-top small.where.borrow { color: var(--link); }
+.tg .tg-book-moments { margin: 0 0 8px; padding: 0 16px 4px; }
+.tg .tg-book-moments .tg-moment { width: 78%; }
+.tg button.tg-book-ask { display: flex; align-items: center; justify-content: center; gap: 7px; width: calc(100% - 32px); min-height: 46px; margin: 0 16px 14px; border-radius: var(--r-14); font: 600 var(--fs-15-5) var(--sans); color: var(--button-text); background: var(--button); }
+.tg .tg-said { margin: 8px 0 0; padding: 0 0 0 10px; border-left: 2px solid var(--link); font: italic var(--fs-14)/1.4 var(--read-serif); color: var(--text); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.tg-book-grid .tg-book { content-visibility: auto; contain-intrinsic-size: auto 220px; }
+/* swiping through the classes a book was read in */
+.tg .tg-book-moments .tg-moment { width: 84%; }
+.tg .tg-book-moments.one .tg-moment { width: 100%; }
+.tg .tg-count { font: 500 var(--fs-12) var(--sans); letter-spacing: 0; text-transform: none; color: var(--hint); }
+.tg-dots { display: flex; justify-content: center; gap: 2px; margin: 4px 0 10px; }
+.tg .tg-dots button { width: 22px; height: 22px; padding: 0; background: none; display: grid; place-items: center; }
+.tg .tg-dots button::after { content: ""; width: 7px; height: 7px; border-radius: var(--r-round); background: color-mix(in srgb, var(--text) 22%, transparent); transition: width 0.25s var(--ease), background 0.25s; }
+.tg .tg-dots button.on::after { width: 18px; border-radius: var(--r-4); background: var(--link); }
+/* ---- every class a book was read in ---- */
+.tg button.tg-moment-all { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; width: 60%; aspect-ratio: 16 / 9; border-radius: var(--r-14); color: var(--link); background: color-mix(in srgb, var(--link) 10%, var(--section)); box-shadow: inset 0 0 0 1px var(--glass-rim); }
+.tg-moment-all b { font: 600 var(--fs-15) var(--sans); }
+.tg-moment-all small { font: var(--fs-12-5) var(--sans); color: var(--hint); }
+.tg-list-top { margin: 0 16px 10px; display: flex; flex-direction: column; gap: 3px; }
+.tg-list-top b { font: 600 var(--fs-18)/1.25 var(--read-serif); color: var(--text); }
+.tg-list-top small { font: var(--fs-13) var(--sans); color: var(--hint); }
+.tg .tg-list-sort { grid-template-columns: 1fr 1fr; margin: 4px 16px 6px; }
+.tg .tg-list-sort button.on { color: var(--text); background: var(--section); box-shadow: 0 1px 3px var(--c-black-2a); }
+.tg-class-row { content-visibility: auto; contain-intrinsic-size: auto 76px; }
+.tg-class-row + .tg-class-row { border-top: 0.5px solid var(--sep); }
+.tg button.tg-class-head { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 64px; padding: 10px 14px; text-align: left; background: none; }
+.tg-class-row .thumb { position: relative; flex: none; width: 96px; aspect-ratio: 16 / 9; border-radius: var(--r-8); overflow: hidden; background: var(--soft); }
+.tg-class-row .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tg-class-row .thumb em { position: absolute; right: 4px; bottom: 4px; padding: 1px 5px; border-radius: var(--r-5); font: 600 var(--fs-10-5) var(--sans); font-style: normal; color: var(--c-white); background: rgb(0 0 0 / 0.66); }
+.tg-class-row .lines { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.tg-class-row .lines b { font: 600 var(--fs-14-5)/1.3 var(--sans); color: var(--text); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tg-class-row .lines small { font: var(--fs-12-5) var(--sans); color: var(--hint); }
+.tg-class-row.open { content-visibility: visible; }
+.tg-class-body { padding: 0 14px 14px; }
+/* The reader's "Taught in class": open, the title, the notes under it, the player full width below. */
+.tg-taught .tg-class-body { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.tg-taught .tg-class-body > .tg-video, .tg-taught .tg-class-body > .tg-video-card, .tg-taught .tg-video-wait { align-self: center; width: 100%; margin: 0; }
+.tg-taught .tg-class-row.open .tg-class-head { min-height: 0; padding-bottom: 8px; }
+.tg-video-wait { aspect-ratio: 16 / 9; border-radius: var(--r-12); background: var(--c-black); }
+.tg-class-row.skeleton { display: flex; align-items: center; gap: 12px; padding: 10px 14px; }
+.tg-class-row.skeleton .lines { flex: 1; gap: 8px; }
+.tg-class-row.skeleton i { display: block; height: 11px; border-radius: var(--r-6); background: var(--soft); animation: tg-shimmer 1.4s ease-in-out infinite; }
+.tg-class-row.skeleton i + i { width: 55%; }
+.tg-list-more { height: 1px; }
+@keyframes tg-shimmer { 50% { opacity: 0.45; } }
+/* ════ instant results from the app's own library, while typing on Home ════ */
+.tg-instant { padding: 8px 16px 24px; }
+.tg-instant .tg-header, .tg-instant .tg-section { margin-left: 0; margin-right: 0; }
+.tg button.tg-instant-ask { display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px 14px; border-radius: var(--r-16); text-align: left; color: var(--text); background: var(--section); box-shadow: inset 0 0 0 1px var(--glass-rim); }
+.tg-instant-ask .tile { flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: var(--r-9); color: var(--button-text); background: var(--button); }
+.tg-instant-ask b { display: block; font: 600 var(--fs-15) var(--sans); }
+.tg-instant-ask small { display: block; font: var(--fs-13-5) var(--sans); color: var(--hint); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tg-instant-ask > span:nth-child(2) { flex: 1; min-width: 0; }
+.tg-instant-ask .chev { color: var(--hint); }
+.tg button.tg-ref { display: flex; flex-direction: column; gap: 8px; width: 100%; margin-top: 12px; padding: 16px; border-radius: var(--r-18); text-align: left; color: var(--text); background: var(--section); }
+.tg-ref-head { font: 600 var(--fs-13) var(--sans); letter-spacing: 0.02em; color: var(--link); }
+.tg-ref-head em { font-style: normal; color: var(--hint); font-weight: 500; }
+.tg-ref-text { font: var(--fs-17)/1.5 var(--read-serif); }
+.tg-ref-text sup, .tg-chapter sup { font: 600 var(--fs-10) var(--sans); color: var(--hint); margin-right: 3px; vertical-align: 0.5em; }
+.tg-ref-go { display: inline-flex; align-items: center; gap: 4px; font: 500 var(--fs-13-5) var(--sans); color: var(--link); }
+.tg button.tg-hit { display: flex; flex-direction: column; gap: 4px; width: 100%; padding: 12px 14px; text-align: left; color: var(--text); background: none; }
+.tg button.tg-hit + .tg-hit { border-top: 0.5px solid var(--sep); }
+.tg-hit b { font: 600 var(--fs-14-5)/1.3 var(--sans); }
+.tg-hit small { font: var(--fs-12-5) var(--sans); color: var(--hint); }
+.tg-hit .read { font: var(--fs-15-5)/1.45 var(--read-serif); }
+.tg-hit .snip { font: var(--fs-13-5)/1.4 var(--sans); color: color-mix(in srgb, var(--text) 78%, transparent); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.tg button.tg-hit.class { flex-direction: row; align-items: flex-start; gap: 12px; }
+.tg-hit.class .thumb { flex: none; width: 92px; aspect-ratio: 16 / 9; border-radius: var(--r-8); overflow: hidden; background: var(--soft); display: grid; place-items: center; color: var(--hint); }
+.tg-hit.class .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tg-hit.class .lines { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.tg mark { color: inherit; background: color-mix(in srgb, #ffd60a 38%, transparent); border-radius: var(--r-3); padding: 0 1px; }
+.tg button.tg-instant-more { display: block; margin: 8px auto 0; padding: 8px 14px; border-radius: var(--r-99); font: 500 var(--fs-13-5) var(--sans); color: var(--link); background: color-mix(in srgb, var(--link) 10%, transparent); }
+.tg-instant-wait { display: flex; justify-content: center; gap: 6px; padding: 28px 0; }
+.tg-instant-wait i { width: 7px; height: 7px; border-radius: var(--r-round); background: var(--hint); animation: tg-shimmer 1s ease-in-out infinite; }
+.tg-instant-wait i:nth-child(2) { animation-delay: 0.15s; } .tg-instant-wait i:nth-child(3) { animation-delay: 0.3s; }
+.tg-class-sheet { padding: 0 16px 8px; }
+.tg-class-sheet h3 { margin: 12px 0 4px; font: 600 var(--fs-18)/1.3 var(--sans); color: var(--text); }
+.tg-class-sheet small { font: var(--fs-13) var(--sans); color: var(--hint); }
+/* The chapter reader (owner: "ugly as hell… a generic AI card"). The text sits on the page, not in
+   a card; turning the chapter is two round buttons (shadcn, src/components/ui); a picked verse is a
+   soft tint, not a bar; its words carry a hairline, not a dotted line. */
+.tg-chapter-nav { display: flex; align-items: center; justify-content: space-between; margin: 0 20px 6px; }
+.tg-chapter { margin: 0 6px 10px; padding: 14px 0 24px; font: calc(var(--fs-17) * var(--read-scale, 1))/1.62 var(--read-serif); color: var(--text); max-height: 52vh; overflow: auto;
+  -webkit-mask-image: linear-gradient(transparent, var(--c-black) 14px, var(--c-black) calc(100% - 22px), transparent); mask-image: linear-gradient(transparent, var(--c-black) 14px, var(--c-black) calc(100% - 22px), transparent); }
+.tg-chapter p { margin: 0 0 2px; padding: 4px 14px; border-radius: var(--r-12); transition: background 0.4s; text-wrap: pretty; }
+.tg-chapter p.on { background: color-mix(in srgb, var(--link) 10%, transparent); }
+.tg .tg-chapter .tg-w { text-decoration: underline solid color-mix(in srgb, var(--hint) 32%, transparent); text-decoration-thickness: 1px; text-underline-offset: 5px; }
+.tg .tg-chapter .tg-w.place { text-decoration-color: color-mix(in srgb, var(--danger) 70%, transparent); }
+.tg-class-row .thumb.none { display: grid; place-items: center; color: var(--hint); }
+
+/* ════ Sheets, after Apple's HIG "Sheets" and "Adopting Liquid Glass" (iOS 26) ════
+   Medium: inset from the screen's edges as glass, so the page peeks through beneath.
+   Large: edge to edge and more opaque, to keep focus on the task. The grabber resizes it
+   (a button, for VoiceOver too); a Close ✕ sits at the top trailing corner; one sheet shows
+   at a time. */
+.tg .tg-sheet-top { position: relative; }
+.tg button.tg-grip { display: block; padding: 0; border: 0; cursor: pointer; }
+.tg button.tg-grip::before { content: ""; position: absolute; left: 50%; top: 0; width: 88px; height: 26px; translate: -50% 0; }   /* a 44 pt-wide touch area */
+
+/* section headers: title-style capitalization, as lists and forms now use (no all caps) */
+.tg .tg-header, .tg .group h4, .tg .followups-head, .tg .tg-moments-head, .tg .tg-read-preview span { text-transform: none; letter-spacing: -0.01em; }
+.tg .tg-header { font-size: var(--fs-15); font-weight: 600; color: var(--text); }
+.tg .group h4, .tg .tg-moments-head, .tg .followups-head { font-size: var(--fs-14); }
+/* the sheet's own scroll edge: content softens as it passes under the title */
+.tg .tg-sheet-body { mask-image: linear-gradient(to bottom, transparent, var(--c-black) 14px); -webkit-mask-image: linear-gradient(to bottom, transparent, var(--c-black) 14px); }
+.tg .tg-mode-change { display: inline-flex; align-items: center; gap: 2px; align-self: flex-start; margin-top: 4px; min-height: 32px; padding: 0; font: 500 var(--fs-14) var(--sans); color: var(--link); background: none; }
+.tg .tg-header span { color: var(--hint); font-weight: 400; }
+
+/* ---- a note from the library, read in the app ---- */
+.tg .tg-note h1 { margin: 6px 0 6px; font: 700 calc(var(--fs-25) * var(--read-scale, 1))/1.2 var(--read); letter-spacing: -0.01em; color: var(--text); }
+.tg .tg-note-by { margin: 0 0 14px; font: var(--fs-14) var(--sans); color: var(--hint); }
+.tg .tg-note-actions { display: flex; gap: 10px; margin: 0 0 18px; }
+.tg .tg-note-actions button { display: inline-grid; place-items: center; min-width: 44px; height: 44px; padding: 0 14px; border-radius: var(--r-22); color: var(--link); background: color-mix(in srgb, var(--link) 12%, transparent); }
+.tg .tg-note-actions button.primary { flex: 1; display: inline-flex; justify-content: center; gap: 8px; font: 600 var(--fs-15-5) var(--sans); color: var(--button-text); background: var(--button); }
+.tg .tg-note-video { margin: 0 0 18px; }
+.tg .tg-note .prose h2 { margin: 24px 0 8px; font: 700 calc(var(--fs-19) * var(--read-scale, 1))/1.3 var(--sans); letter-spacing: -0.01em; }
+.tg .tg-note .prose h3 { margin: 18px 0 6px; font: 600 calc(var(--fs-16-5) * var(--read-scale, 1))/1.3 var(--sans); }
+.tg .tg-note .prose blockquote { margin: 6px 0 12px; padding: 2px 0 2px 12px; border-left: 3px solid color-mix(in srgb, var(--link) 45%, transparent); font-style: italic; color: var(--hint); }
+.tg .tg-note .prose ul { padding-left: 20px; }
+.tg .tg-stamp { display: inline; padding: 0 2px; font: inherit; font-style: normal; font-variant-numeric: tabular-nums; color: var(--link); background: none; }
+.tg .tg-note-foot { margin: 24px 0 8px; font: var(--fs-12-5) var(--sans); color: var(--hint); }
+.tg .tg-note-wait { display: grid; gap: 10px; padding: 8px 0; }
+.tg .tg-note-wait span { height: 16px; border-radius: var(--r-8); background: var(--soft); animation: tg-caret 1.4s ease-in-out infinite; }
+.tg .tg-note-wait span:first-child { height: 28px; width: 70%; }
+
+/* ════ The composer, cleaner over busy content (owner: "not clean") ════
+   Regular glass carries text, so it must keep it legible over anything: a fuller fill and a wider
+   blur that melts what's under it into colour, and a stronger scroll-edge fade so buttons and
+   pictures are mostly gone before they reach the field. */
+.tg { --glass: color-mix(in srgb, var(--section) 86%, transparent); --glass-blur: blur(32px) saturate(1.3); }
+.tg .tg-composer::before { inset: -44px 0 0; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  background: linear-gradient(to bottom, transparent, color-mix(in srgb, var(--bg2) 94%, transparent) 55%);
+  mask-image: linear-gradient(to bottom, transparent, var(--c-black) 45%); -webkit-mask-image: linear-gradient(to bottom, transparent, var(--c-black) 45%); }
+
+/* ════ Secondary actions in content (owner: the big Ask buttons were "hideous") ════
+   One tinted, filled action per screen at most (the composer's send). Actions inside content are
+   iOS's bordered style: a capsule sized to its label, the link colour on a light tint of itself. */
+.tg button.tg-book-ask, .tg .tg-note-actions button.primary {
+  flex: none; width: auto; min-height: 0; height: 38px; padding: 0 15px 0 13px; gap: 6px; border-radius: var(--r-19);
+  font: 600 var(--fs-14-5) var(--sans); color: var(--link); background: color-mix(in srgb, var(--link) 13%, transparent); box-shadow: none;
+}
+.tg button.tg-book-ask { display: inline-flex; margin: 2px 16px 16px; }
+.tg .tg-note-actions { align-items: center; }
+.tg .tg-note-actions button:not(.primary) { height: 38px; min-width: 38px; border-radius: var(--r-19); }
+.tg button.tg-book-ask, .tg .tg-note-actions button { position: relative; }
+.tg button.tg-book-ask::before, .tg .tg-note-actions button::before { content: ""; position: absolute; inset: -3px; }   /* 44 pt to touch */
+.tg button.tg-book-ask:active, .tg .tg-note-actions button:active { scale: 0.96; background: color-mix(in srgb, var(--link) 20%, transparent); }
+.tg .tg-shelf-spot { height: 1px; }
+
+/* ---- a PDF read in the app ---- */
+.tg .tg-pdf-bar { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 8px; margin: 0 0 10px; }
+.tg .tg-pdf-bar span { flex: 1; font: 500 var(--fs-13-5) var(--sans); font-variant-numeric: tabular-nums; color: var(--hint); }
+.tg .tg-pdf-bar button { display: grid; place-items: center; width: 38px; height: 38px; border-radius: var(--r-19); color: var(--link); background: color-mix(in srgb, var(--link) 13%, transparent); }
+.tg .tg-pdf-scroll { overflow-x: auto; margin: 0 -16px; padding: 0 16px; overscroll-behavior-x: contain; }
+.tg .tg-pdf-pages { display: grid; gap: 12px; padding-bottom: 12px; }
+.tg .tg-pdf-page { position: relative; width: 100%; border-radius: var(--r-6); overflow: hidden; background: var(--c-white); box-shadow: 0 1px 2px var(--c-black-1f), 0 6px 18px -8px var(--c-black-4d); }
+.tg .tg-pdf-page canvas { display: block; width: 100%; height: 100%; }
+.tg .tg-pdf-page.wait { animation: tg-caret 1.4s ease-in-out infinite; }
+
+/* ---- class notes in an answer's sources: the class's picture and what it is ---- */
+.tg button.src-thumb { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; margin: 0 0 8px; padding: 0; overflow: hidden; border-radius: var(--r-14); background: var(--soft); }
+.tg .src-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tg .src-thumb-tag { position: absolute; left: 8px; bottom: 8px; display: inline-flex; align-items: center; gap: 5px; padding: 5px 10px; border-radius: var(--r-99); font: 600 var(--fs-12-5) var(--sans); color: var(--c-white); background: rgb(0 0 0 / 0.55); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.tg .card-head .title .note-kind { display: block; margin-bottom: 2px; font: 600 var(--fs-11-5) var(--sans); letter-spacing: 0.01em; color: var(--link); }
+/* a book's "Read in Telegram" in an answer: a capsule like the other content actions, not a slab */
+.tg button.src-pdf { display: inline-flex; width: auto; min-height: 0; height: 38px; padding: 0 15px 0 13px; border-radius: var(--r-19); font: 600 var(--fs-14-5) var(--sans); color: var(--link); background: color-mix(in srgb, var(--link) 13%, transparent); }
+
+/* ════ The top edge, lighter (owner: "the glass is too heavy at the top") ════
+   Apple's soft scroll-edge effect: a short, gentle fade that appears only while content is
+   scrolled beneath it, never a milky band at rest. */
+.tg .tg-edge-top { height: 34px; opacity: 0; transition: opacity 0.2s ease; }
+.tg .tg-edge-top.on { opacity: 1; }
+.tg .tg-edge-top::before { backdrop-filter: blur(2px); -webkit-backdrop-filter: blur(2px); mask-image: linear-gradient(to bottom, var(--c-black) 20%, transparent); -webkit-mask-image: linear-gradient(to bottom, var(--c-black) 20%, transparent); }
+.tg .tg-edge-top::after { height: 100%; backdrop-filter: none; -webkit-backdrop-filter: none; background: linear-gradient(to bottom, color-mix(in srgb, var(--bg2) 70%, transparent), transparent); mask-image: none; -webkit-mask-image: none; }
+
+/* ── Copying Scripture: a Copy capsule on the searched verses, one per verse result, and verses
+   picked in the chapter (tap to pick); the text itself can be selected too. ── */
+.tg .tg-ref { display: flex; flex-direction: column; gap: 8px; width: 100%; margin-top: 12px; padding: 14px 16px 12px; border-radius: var(--r-18); color: var(--text); background: var(--section); }
+.tg .tg-ref-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 32px; }
+.tg .tg-ref-text { margin: 0; user-select: text; -webkit-user-select: text; }
+.tg button.tg-ref-go { align-self: flex-start; min-height: 36px; padding: 0; background: none; }
+.tg button.tg-copy { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 32px; padding: 0 12px; border-radius: var(--r-pill);
+  font: 600 var(--fs-13-5) var(--sans); color: var(--link); background: color-mix(in srgb, var(--link) 11%, transparent); border: 0; flex: none; transition: background 0.2s; }
+.tg button.tg-copy.small { width: 44px; height: 44px; padding: 0; background: none; color: var(--hint); }
+.tg button.tg-copy.done { color: var(--ok, #34c759); }
+.tg button.tg-copy.failed { color: var(--danger); }
+.tg button.tg-copy:active { opacity: 0.6; }
+.tg .tg-hit-verse { display: flex; align-items: flex-start; }
+.tg .tg-hit-verse .tg-hit { flex: 1; min-width: 0; }
+.tg .tg-hit-verse + .tg-hit-verse, .tg .tg-hit-verse + .tg-hit, .tg .tg-hit + .tg-hit-verse { border-top: 0.5px solid var(--sep); }
+.tg .tg-hit-verse .tg-copy.small { margin: 4px 2px 0 0; }
+.tg .tg-chapter p { cursor: pointer; user-select: text; -webkit-user-select: text; }
+.tg .tg-chapter-pick { position: sticky; bottom: 8px; z-index: 2; display: flex; align-items: center; gap: 0; margin: 10px 0; padding: 5px 5px 5px 18px;
+  border-radius: var(--r-pill); background: color-mix(in srgb, var(--section) 84%, transparent); backdrop-filter: blur(24px) saturate(1.8); -webkit-backdrop-filter: blur(24px) saturate(1.8);
+  box-shadow: 0 0 0 0.5px var(--sep), 0 10px 30px rgb(0 0 0 / 0.14), 0 1px 3px rgb(0 0 0 / 0.08); }
+.tg .tg-chapter-ask { margin: 2px 20px 18px; }
+/* 44 pt to touch, as elsewhere in the app: the reader's smaller round buttons reach past their edge. */
+.tg .tg-chapter-nav button, .tg .tg-chapter-pick button, .tg .tg-chapter-ask, .tg .tg-palette button { position: relative; }
+.tg .tg-chapter-nav button::before, .tg .tg-chapter-ask::before, .tg .tg-palette button::before { content: ""; position: absolute; inset: -4px; }
+/* In the toolbar the buttons sit 4px apart, so each reaches only 2px out: no button covers its neighbour. */
+.tg .tg-chapter-pick { gap: 4px; }
+.tg .tg-chapter-pick button::before { content: ""; position: absolute; inset: -2px; }
+
+/* ── Wikipedia, embedded in the answer: an article's look (serif title over a hairline, the
+   wordmark), the passage the answer read, and the CC BY-SA credit. Text only. ── */
+.tg .tg-wikis { display: flex; flex-direction: column; gap: 10px; margin: 14px 0 4px; }
+.tg .tg-wiki { margin: 0; padding: 12px 14px 12px; border-radius: var(--r-16); background: var(--bg); box-shadow: 0 0 0 0.5px var(--sep); }
+.tg .tg-wiki-brand { display: flex; align-items: baseline; gap: 6px; font: 400 var(--fs-13)/1 "Linux Libertine", "Georgia", "Times", serif; color: var(--text); }
+.tg .tg-wiki-brand .w { font: 400 var(--fs-17)/1 "Linux Libertine", "Georgia", "Times", serif; }
+.tg .tg-wiki-brand small { font: 400 var(--fs-10-5)/1 "Linux Libertine", "Georgia", serif; color: var(--hint); }
+.tg .tg-wiki-brand .cite { margin-left: auto; }
+.tg .tg-wiki h4 { margin: 10px 0 8px; padding-bottom: 6px; border-bottom: 0.5px solid var(--sep); font: 400 var(--fs-21)/1.25 "Linux Libertine", "Georgia", "Times", serif; color: var(--text); }
+.tg button.tg-wiki-text { display: block; width: 100%; padding: 0; text-align: left; background: none; color: var(--text); }
+.tg .tg-wiki-text p { margin: 0; font: var(--fs-15)/1.55 var(--sans); display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
+.tg .tg-wiki.open .tg-wiki-text p { -webkit-line-clamp: unset; display: block; }
+.tg .tg-wiki-text .more { display: inline-block; margin-top: 6px; font: 500 var(--fs-13-5) var(--sans); color: var(--link); }
+.tg .tg-wiki figcaption { margin-top: 10px; font: var(--fs-11-5)/1.35 var(--sans); color: var(--hint); }
+
+/* ── The step wheel while an answer is written: rows on a drum, as an iOS picker turns. The row in
+   hand is in the middle; earlier ones rotate up and away, smaller and fainter. ── */
+.tg .tg-wheel { position: relative; height: 104px; margin-top: 6px; overflow: hidden; perspective: 600px; perspective-origin: 25% 100%;
+  mask-image: linear-gradient(to bottom, transparent, var(--c-black) 45%); -webkit-mask-image: linear-gradient(to bottom, transparent, var(--c-black) 45%); }
+.tg .tg-wheel-track { position: absolute; inset: 0; transform-style: preserve-3d; }
+/* The row in hand sits at the foot; earlier rows stack above it, turning away on the drum. */
+.tg .tg-wheel-row { position: absolute; left: 0; right: 0; bottom: 4px; display: flex; align-items: center; gap: 10px; height: 30px;
+  transform: translateY(calc(var(--d) * 27px)) rotateX(calc(var(--d) * -24deg)) scale(calc(1 + var(--d) * 0.05));
+  transform-origin: 0 50%; opacity: calc(1 + var(--d) * 0.3); backface-visibility: hidden;
+  transition: transform 0.6s var(--spring), opacity 0.45s var(--ease); animation: tg-wheel-in 0.6s var(--spring) both; }
+.tg .tg-wheel-row .tg-wheel-text { min-width: 0; display: flex; flex-direction: column; }
+.tg .tg-wheel-row b { font: 500 var(--fs-15)/1.2 var(--sans); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tg .tg-wheel-row.now b { font-weight: 600; }
+.tg .tg-wheel-row i { font: var(--fs-12-5)/1.2 var(--sans); font-style: normal; color: var(--hint); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tg .tg-wheel-row:not(.now) i { display: none; }
+.tg .tg-wheel-row:not(.now) .tg-step-mark { color: var(--c-white); background: var(--c-ok); }
+@keyframes tg-wheel-in { from { transform: translateY(28px) rotateX(-50deg); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .tg .tg-wheel-row { transform: translateY(calc(var(--d) * 27px)); transition: opacity 0.2s; animation: none; }
+}
+
+/* ── Study tools on Home (lexicon, precepts, the law, cases, doctrine, glossary), and their pages ── */
+.tg .tg-study-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.tg button.tg-study-tile { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-height: 96px; padding: 12px 14px; border-radius: var(--r-16);
+  text-align: left; color: var(--text); background: var(--section); transition: scale 0.2s var(--ease); }
+.tg button.tg-study-tile:active { scale: 0.97; }
+.tg .tg-study-tile .tg-tile { margin-bottom: 6px; }
+.tg .tg-study-tile b { font: 600 var(--fs-15-5)/1.2 var(--sans); }
+.tg .tg-study-tile small { font: var(--fs-12-5)/1.25 var(--sans); color: var(--hint); }
+.tg .tg-lemma { font: 500 var(--fs-17) var(--read-serif); }
+.tg .tg-entry { padding: 2px 2px 8px; }
+.tg .tg-lemma-big { font: 400 var(--fs-46)/1.2 var(--read-serif); text-align: center; margin: 6px 0 4px; }
+.tg .tg-entry-sub { text-align: center; font: var(--fs-13-5) var(--sans); color: var(--hint); margin-bottom: 12px; }
+.tg .tg-entry .tg-entry-sub:first-child { text-align: left; }
+.tg .tg-entry-p { margin: 0 0 12px; font: var(--fs-16-5)/1.55 var(--read-serif); user-select: text; -webkit-user-select: text; }
+.tg .tg-entry-p.hint { font: var(--fs-14)/1.45 var(--sans); color: var(--hint); text-align: center; }
+.tg button.tg-xnum { padding: 0 2px; font: inherit; color: var(--link); background: none; }
+.tg .tg-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.tg .tg-chips span, .tg .tg-chips button { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 0 11px; border-radius: var(--r-pill); font: 500 var(--fs-13-5) var(--sans); color: var(--text); background: var(--section); }
+.tg .tg-chips span b { font-weight: 600; color: var(--hint); font-size: var(--fs-12); }
+.tg .tg-chips.links button { color: var(--link); background: color-mix(in srgb, var(--link) 10%, transparent); }
+.tg .tg-refs { display: flex; flex-direction: column; gap: 8px; margin: 8px 0 14px; }
+.tg .tg-refq { padding: 10px 12px 12px 14px; border-radius: var(--r-14); background: var(--section); }
+.tg .tg-refq.key { box-shadow: inset 3px 0 0 var(--link); }
+.tg .tg-refq-head { display: flex; align-items: center; justify-content: space-between; margin: -6px -6px 0 0; }
+.tg .tg-refq-head > button:first-child { display: inline-flex; align-items: center; gap: 3px; min-height: 36px; padding: 0; font: 600 var(--fs-13-5) var(--sans); color: var(--link); background: none; }
+.tg .tg-refq p { margin: 0; font: var(--fs-16)/1.5 var(--read-serif); user-select: text; -webkit-user-select: text; }
+.tg .tg-refq sup { font: 600 var(--fs-10) var(--sans); color: var(--hint); margin-right: 3px; vertical-align: 0.5em; }
+.tg .tg-law { margin-bottom: 18px; }
+.tg .tg-law-text { font: var(--fs-17)/1.5 var(--read-serif); user-select: text; -webkit-user-select: text; }
+.tg .tg-law-id { display: inline-block; min-width: 40px; margin-right: 6px; font: 600 var(--fs-12) var(--sans); color: var(--link); }
+.tg .tg-law-cite { margin-top: 4px; font: var(--fs-12-5) var(--sans); color: var(--hint); }
+.tg .tg-claim { margin: 0 0 16px; padding: 12px 14px; border-radius: var(--r-14); font: italic var(--fs-16-5)/1.5 var(--read-serif); color: var(--hint); background: var(--section); }
+.tg .tg-moment-card { margin: 0 0 14px; }
+.tg .tg-moment-card .tg-moment-text { margin: 8px 0 6px; }
+.tg .tg-gloss + .tg-gloss { border-top: 0.5px solid var(--sep); }
+.tg .tg-gloss button.tg-row { width: 100%; background: none; text-align: left; }
+.tg .tg-gloss.open .tg-chev { rotate: 180deg; }
+.tg .tg-gloss-body { padding: 0 16px 12px; }
+.tg .tg-gloss-body p { margin: 0 0 10px; font: var(--fs-16)/1.55 var(--read-serif); user-select: text; -webkit-user-select: text; }
+
+/* ── Chapter reader: cross-references, precepts and citations for the picked verse ── */
+.tg .tg-xref { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px; }
+.tg .tg-xref-chip { min-height: 44px; padding: 0 14px; border-radius: var(--r-22); font: 500 var(--fs-15) var(--sans); letter-spacing: -0.01em; color: var(--link); background: var(--soft); transition: background-color 0.25s, transform 0.15s; }
+.tg .tg-xref-chip:active { transform: scale(0.96); transition-duration: 0s; }
+.tg .tg-xref-back { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; margin: 10px 16px 0; padding: 0 14px; border-radius: var(--r-22); font: 500 var(--fs-15) var(--sans); color: var(--link); background: color-mix(in srgb, var(--section) 70%, transparent); backdrop-filter: blur(20px) saturate(1.6); -webkit-backdrop-filter: blur(20px) saturate(1.6); border: 0.5px solid var(--sep); }
+.tg .tg-xref-back:active { background: var(--soft); }
+
+/* ── Study: Topics and Encyclopedia ── */
+.tg .tg-row-text small.tg-wrap { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.tg .tg-topic-classes { margin: 8px -12px -12px -14px; border-top: 0.5px solid var(--sep); }
+.tg .tg-topic-classes .tg-class-row + .tg-class-row { border-top: 0.5px solid var(--sep); }
+.tg .tg-refq-head > button:first-child:disabled { color: var(--text); }
+
+/* Section titles read the same everywhere: a header's leading span is its title (only a trailing
+   span is a count, in the hint colour), so "The library" matches "Study" and "Try asking". */
+.tg .tg-header > span:first-child:not(:last-child) { color: var(--text); font-weight: 600; }
+
+/* ── Study: People ── */
+.tg button.tg-study-tile.wide { grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr; column-gap: 12px; align-items: center; min-height: 76px; }
+.tg button.tg-study-tile.wide .tg-tile { grid-row: span 2; margin-bottom: 0; }
+.tg .tg-people-types { margin: 4px 0 10px; }
+.tg .tg-people-types button { min-height: 36px; padding: 0 14px; color: var(--hint); }
+.tg .tg-people-types button.on { color: var(--text); background: color-mix(in srgb, var(--hint) 22%, transparent); }
+.tg .tg-people-also { font-size: var(--fs-14); color: var(--hint); }
+.tg .tg-refq p.tg-people-point { font-size: var(--fs-15-5); }
+.tg .tg-people-src { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; min-height: 44px; margin-top: 8px; padding: 6px 0 0; border-top: 0.5px solid var(--sep); text-align: left; color: var(--hint); background: none; }
+.tg .tg-people-src span { display: flex; flex-direction: column; min-width: 0; }
+.tg .tg-people-src b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 600 var(--fs-13-5) var(--sans); color: var(--link); }
+.tg .tg-people-src small { font: var(--fs-12-5) var(--sans); }
+.tg .tg-xref-back.tg-people-back { margin: 0 0 12px; }
+
+.tg .tg-sheet-top { padding-bottom: 4px; }
+/* A Close button only VoiceOver sees, on a sheet with no ✕ (✕ shows only with several sheets open). */
+.tg .tg-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.tg .tg-sr:focus-visible { position: absolute; top: 10px; right: 12px; width: auto; height: 32px; margin: 0; padding: 0 12px; clip-path: none; border-radius: var(--r-pill); background: var(--section); color: var(--link); z-index: 2; }
+.tg .tg-sheet-title.bare { padding: 4px 0 0; }   /* a sheet whose content names it: just the grabber on top */
+/* The grabber: the sheet's handle, clearly visible in light and dark. */
+.tg .tg-grip { width: 38px; height: 5px; margin-top: 8px; background: color-mix(in srgb, var(--hint) 75%, transparent); }
+
+/* Scripture references in an answer: tap for a preview of the passage. */
+.tg .tg-sref { display: inline; padding: 0; font: inherit; color: var(--link); background: none; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--link) 35%, transparent); text-underline-offset: 3px; cursor: pointer; }
+.tg .tg-sref:active { opacity: 0.6; }
+.tg .tg-preview { padding: 2px 4px 6px; }
+.tg .tg-preview-text { max-height: 46vh; overflow-y: auto; font: 400 var(--fs-16-5)/1.55 var(--serif, Georgia, serif); user-select: text; -webkit-user-select: text; }
+.tg .tg-preview-text p { margin: 0 0 8px; }
+.tg .tg-preview-text sup { margin-right: 4px; font: 600 var(--fs-11) var(--sans); color: var(--hint); }
+.tg .tg-preview-note, .tg .tg-preview-via, .tg .tg-preview-none { margin: 6px 0 0; font: 400 var(--fs-12-5) var(--sans); color: var(--hint); }
+.tg .tg-preview-none { font-size: var(--fs-15); }
+.tg .tg-preview-wait { display: grid; gap: 10px; padding: 6px 0 12px; }
+.tg .tg-preview-wait span { height: 14px; border-radius: var(--r-7); background: color-mix(in srgb, var(--text) 9%, transparent); animation: tg-preview-pulse 1.2s ease-in-out infinite; }
+.tg .tg-preview-wait span:last-child { width: 60%; }
+@keyframes tg-preview-pulse { 50% { opacity: 0.45; } }
+@media (prefers-reduced-motion: reduce) { .tg .tg-preview-wait span { animation: none; } }
+.tg .tg-preview-bar { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+.tg .tg-preview-bar > button:not([class*="copy"]) { min-height: 40px; padding: 0 16px; border-radius: var(--r-20); font: 600 var(--fs-14-5) var(--sans); color: var(--link); background: color-mix(in srgb, var(--link) 12%, transparent); }
+.tg .tg-preview-read { flex: 1; }
+
+/* ---- Motion: what a native app does on every touch and every arrival ----
+   Press: everything tappable gives under the finger (a spring back on release).
+   Arrive: lists, chips, sources and follow-ups come in one after another, not all at once.
+   Scroll: cards below the fold rise in as they come into view (where the web view can).
+   All of it stops with Reduce Motion. */
+.tg button.tg-book, .tg button.tg-study-tile, .tg .tg-chips button, .tg .followups button, .tg .tg-sheet-body .tg-row.tap,
+.tg .tg-moment, .tg .tg-wiki, .tg .tg-preview-bar button, .tg .tg-sref {
+  transition: scale 0.38s var(--spring), opacity 0.2s var(--ease), background-color 0.2s var(--ease); }
+.tg button.tg-book:active { scale: 0.95; transition-duration: 0.12s; }
+.tg button.tg-book:active .tg-cover { filter: brightness(0.92); }
+.tg button.tg-study-tile:active, .tg .tg-moment:active, .tg .tg-wiki:active { scale: 0.965; transition-duration: 0.12s; }
+.tg .tg-chips button:active, .tg .tg-preview-bar button:active { scale: 0.94; transition-duration: 0.1s; }
+.tg .followups button:active { scale: 0.985; opacity: 0.6; transition-duration: 0.1s; }
+.tg .tg-sheet-body .tg-row.tap:active { scale: 0.985; transition-duration: 0.1s; }
+
+/* Arrive, one after another. */
+@keyframes tg-arrive { from { opacity: 0; translate: 0 10px; } }
+@keyframes tg-arrive-x { from { opacity: 0; translate: 14px 0; } }
+@keyframes tg-pop-in { from { opacity: 0; scale: 0.9; } }
+.tg .tg-study-grid > *, .tg .tg-sheet-body .tg-section > .tg-row, .tg .tg-refs > *, .tg .followups button,
+.tg .tg-moments-row > *, .tg .tg-wikis > *, .tg .tg-preview-text p, .tg .tg-entry > * {
+  animation: tg-arrive 0.5s var(--ease) both; animation-delay: calc(var(--i, 0) * 45ms); }
+.tg .tg-chips > * { animation: tg-pop-in 0.42s var(--spring) both; animation-delay: calc(var(--i, 0) * 30ms); }
+.tg .tg-shelf > * { animation: tg-arrive-x 0.55s var(--ease) both; animation-delay: calc(var(--i, 0) * 50ms); }
+.tg :is(.tg-study-grid, .tg-section, .tg-refs, .followups, .tg-moments-row, .tg-wikis, .tg-preview-text, .tg-entry, .tg-chips, .tg-shelf) > :nth-child(2) { --i: 1; }
+.tg :is(.tg-study-grid, .tg-section, .tg-refs, .followups, .tg-moments-row, .tg-wikis, .tg-preview-text, .tg-entry, .tg-chips, .tg-shelf) > :nth-child(3) { --i: 2; }
+.tg :is(.tg-study-grid, .tg-section, .tg-refs, .followups, .tg-moments-row, .tg-wikis, .tg-preview-text, .tg-entry, .tg-chips, .tg-shelf) > :nth-child(4) { --i: 3; }
+.tg :is(.tg-study-grid, .tg-section, .tg-refs, .followups, .tg-moments-row, .tg-wikis, .tg-preview-text, .tg-entry, .tg-chips, .tg-shelf) > :nth-child(5) { --i: 4; }
+.tg :is(.tg-study-grid, .tg-section, .tg-refs, .followups, .tg-moments-row, .tg-wikis, .tg-preview-text, .tg-entry, .tg-chips, .tg-shelf) > :nth-child(6) { --i: 5; }
+.tg :is(.tg-study-grid, .tg-section, .tg-refs, .followups, .tg-moments-row, .tg-wikis, .tg-preview-text, .tg-entry, .tg-chips, .tg-shelf) > :nth-child(7) { --i: 6; }
+.tg :is(.tg-study-grid, .tg-section, .tg-refs, .followups, .tg-moments-row, .tg-wikis, .tg-preview-text, .tg-entry, .tg-chips, .tg-shelf) > :nth-child(n+8) { --i: 7; }
+
+/* A scripture reference opened: the passage settles in; its link gives a soft glow while tapped. */
+.tg .tg-sref:active { opacity: 1; background: color-mix(in srgb, var(--link) 14%, transparent); border-radius: var(--r-4); }
+
+/* Scroll: cards below the fold rise in as they enter (scroll-driven, where supported; elsewhere
+   they're simply there). Cards already in view are at the animation's end, so nothing flickers. */
+@supports (animation-timeline: view()) {
+  .tg .tg-study-grid > *, .tg .tg-saved-card, .tg .tg-section {
+    animation: tg-reveal linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+  .tg .tg-shelf > * { animation: tg-reveal-x linear both; animation-timeline: view(inline); animation-range: entry 0% entry 80%; }
+}
+@keyframes tg-reveal { from { opacity: 0; translate: 0 24px; scale: 0.97; } }
+@keyframes tg-reveal-x { from { opacity: 0.55; scale: 0.94; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .tg .tg-study-grid > *, .tg .tg-sheet-body .tg-section > .tg-row, .tg .tg-refs > *, .tg .followups button, .tg .tg-moments-row > *,
+  .tg .tg-wikis > *, .tg .tg-preview-text p, .tg .tg-entry > *, .tg .tg-chips > *, .tg .tg-shelf > *, .tg .tg-saved-card, .tg .tg-section { animation: none !important; }
+  .tg button.tg-book:active, .tg button.tg-study-tile:active, .tg .tg-moment:active, .tg .tg-wiki:active, .tg .tg-chips button:active,
+  .tg .tg-preview-bar button:active, .tg .followups button:active, .tg .tg-sheet-body .tg-row.tap:active { scale: none; }
+}
+
+/* ── Study entries: Open as PDF, Save, Copy as text ── */
+.tg .tg-study-actions { margin: 0 0 16px; }
+.tg .tg-study-actions button.tg-copy { justify-content: center; height: 38px; min-width: 38px; padding: 0; border-radius: var(--r-19); color: var(--link); background: color-mix(in srgb, var(--link) 12%, transparent); }
+.tg .tg-study-actions button.tg-copy.done { color: var(--button-text); background: var(--button); }
+.tg .tg-study-actions button.tg-copy.failed { color: var(--danger); }
+.tg .tg-gloss-body .tg-study-actions { margin: 2px 0 12px; }
+/* On a person: Open as PDF, Save and Copy as small icons (owner, 2026-11-08), each still 44pt to touch. */
+.tg .tg-study-actions.icons { gap: 12px; margin: 0 0 12px; }   /* 12: the 44pt touch areas never overlap */
+.tg .tg-study-actions.icons button { height: 32px; min-width: 32px; width: 32px; padding: 0; border-radius: var(--r-16); }
+.tg .tg-study-actions.icons button::before { inset: -6px; }
+.tg .tg-gloss button.tg-row { padding: 10px 16px; }
+
+/* A Strong's word's renderings: tap one for the verses it's translated that way in. */
+.tg .tg-chips.links button b { font-weight: 600; font-size: var(--fs-12); color: color-mix(in srgb, var(--link) 60%, var(--hint)); }
+.tg .tg-uses-sub { margin: 0 4px 12px; text-align: center; font: 400 var(--fs-13) var(--sans); color: var(--hint); }
+.tg .tg-uses .tg-use { display: flex; flex-direction: column; align-items: stretch; gap: 3px; width: 100%; padding: 11px 16px; text-align: left; }
+.tg .tg-use-ref { font: 600 var(--fs-13) var(--sans); color: var(--link); }
+.tg .tg-use-text { font: 400 var(--fs-15-5)/1.45 var(--serif, Georgia, serif); color: var(--text); }
+.tg .tg-use-text mark { padding: 0 2px; border-radius: var(--r-4); color: inherit; background: color-mix(in srgb, var(--link) 16%, transparent); }
+
+/* Words in a verse tagged with their Hebrew or Greek: a quiet dotted underline, a tap for the word. */
+.tg .tg-w { display: inline; padding: 0; margin: 0; font: inherit; color: inherit; text-align: inherit; background: none; border-radius: var(--r-4);
+  text-decoration: underline dotted color-mix(in srgb, var(--link) 55%, transparent); text-underline-offset: 4px; text-decoration-thickness: 1.5px;
+  transition: background-color 0.15s var(--ease), color 0.15s var(--ease); }
+.tg .tg-w:active { color: var(--link); background: color-mix(in srgb, var(--link) 16%, transparent); }
+.tg .tg-words-hint { margin: 8px 4px 0; font: 400 var(--fs-12-5) var(--sans); color: var(--hint); text-align: center; animation: tg-arrive 0.4s var(--ease) both; }
+.tg .tg-word { padding: 2px 4px 4px; text-align: center; }
+.tg .tg-word-lemma { margin: 2px 0 4px; font: 400 var(--fs-40)/1.2 var(--serif, Georgia, serif); color: var(--text); animation: tg-pop-in 0.45s var(--spring) both; }
+.tg .tg-word-def { margin: 12px 0 6px; font: 400 var(--fs-17)/1.45 var(--serif, Georgia, serif); color: var(--text); text-align: left; }
+.tg .tg-word-kjv { margin: 0; font: 400 var(--fs-14)/1.45 var(--sans); color: var(--hint); text-align: left; }
+.tg .tg-word-kjv b { font-weight: 600; color: var(--text); margin-right: 4px; }
+.tg .tg-word-tabs { display: flex; justify-content: center; gap: 6px; margin: 0 0 10px; }
+.tg .tg-word-tabs button { min-height: 30px; padding: 0 12px; border-radius: var(--r-15); font: 600 var(--fs-13) var(--sans); color: var(--hint); background: var(--soft); transition: background-color 0.2s var(--ease), color 0.2s var(--ease); }
+.tg .tg-word-tabs button.on { color: var(--button-text, #fff); background: var(--link); }
+.tg .tg-word-open { display: block; width: 100%; min-height: 44px; margin-top: 14px; border-radius: var(--r-22); font: 600 var(--fs-15) var(--sans); color: var(--link); background: color-mix(in srgb, var(--link) 12%, transparent); transition: scale 0.3s var(--spring); }
+.tg .tg-word-open:active { scale: 0.97; transition-duration: 0.1s; }
+@media (prefers-reduced-motion: reduce) { .tg .tg-word-lemma, .tg .tg-words-hint { animation: none; } }
+
+/* Maps (OpenFreeMap vector tiles): still in a page, full height to explore. */
+.tg .tg-map { position: relative; display: block; width: 100%; margin: 4px 0 14px; padding: 0; overflow: hidden; border-radius: var(--r-16); background: var(--soft);
+  box-shadow: inset 0 0 0 0.5px color-mix(in srgb, var(--text) 12%, transparent); animation: tg-arrive 0.5s var(--ease) both; transition: scale 0.35s var(--spring); }
+.tg .tg-map:active { scale: 0.98; transition-duration: 0.12s; }
+.tg .tg-map .tg-map-canvas { position: absolute; inset: 0; pointer-events: none; }
+.tg .tg-map-canvas { width: 100%; height: 100%; }
+.tg .tg-map-expand { position: absolute; right: 10px; top: 10px; padding: 5px 11px; border-radius: var(--r-99); font: 600 var(--fs-12-5) var(--sans); color: var(--text);
+  background: color-mix(in srgb, var(--section) 78%, transparent); backdrop-filter: blur(12px) saturate(1.6); -webkit-backdrop-filter: blur(12px) saturate(1.6); }
+.tg .tg-map-full { height: min(72vh, 640px); margin: 0 -16px; overflow: hidden; border-radius: var(--r-14); touch-action: none; }
+.tg .tg-map-none { display: grid; place-items: center; height: 100%; padding: 16px; font: 400 var(--fs-14) var(--sans); color: var(--hint); }
+.tg .tg-map .maplibregl-ctrl-attrib, .tg .tg-map-full .maplibregl-ctrl-attrib { font: 400 var(--fs-10) var(--sans); }
+.tg .tg-map .maplibregl-ctrl-bottom-right { right: auto; left: 0; }
+/* A place's pin: a dot with its name, the label in glass. */
+.tg .tg-pin { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 0; background: none; cursor: pointer; }
+.tg .tg-pin-label { order: -1; padding: 3px 9px; border-radius: var(--r-99); font: 600 var(--fs-12-5) var(--sans); color: var(--text); white-space: nowrap;
+  background: color-mix(in srgb, var(--section) 86%, transparent); box-shadow: 0 2px 10px rgb(0 0 0 / 0.18); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.tg .tg-pin-dot { width: 14px; height: 14px; border-radius: var(--r-round); background: var(--link); box-shadow: 0 0 0 3px var(--c-white), 0 2px 8px rgb(0 0 0 / 0.3); animation: tg-pin-drop 0.55s var(--spring) both; }
+@keyframes tg-pin-drop { from { translate: 0 -18px; opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .tg .tg-map, .tg .tg-pin-dot { animation: none; } }
+
+/* ── Study: Places (the map's place until PlaceMap lands) ── */
+.tg .tg-place-map { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; height: 220px; margin: 4px 0 16px; border-radius: var(--r-16); color: var(--hint); font: 500 var(--fs-13) var(--sans); font-variant-numeric: tabular-nums; background: var(--section); }
+.tg .tg-place-map svg { color: var(--danger); }
+.tg .tg-place-credit { margin: 6px 0 0; }
+
+/* Map: the base-map switcher, and crowded maps showing names only when tapped or zoomed in. */
+.tg .tg-map-bases { display: flex; gap: 4px; margin: 0 auto 10px; padding: 3px; width: fit-content; border-radius: var(--r-99); background: var(--soft); }
+.tg .tg-map-bases button { min-height: 32px; padding: 0 14px; border-radius: var(--r-99); font: 600 var(--fs-13-5) var(--sans); color: var(--hint); background: none;
+  transition: background-color 0.25s var(--ease), color 0.25s var(--ease), scale 0.3s var(--spring); }
+.tg .tg-map-bases button.on { color: var(--text); background: var(--section); box-shadow: 0 1px 4px rgb(0 0 0 / 0.12); }
+.tg .tg-map-bases button:active { scale: 0.95; }
+.tg .tg-map-canvas.many .tg-pin:not(.named) .tg-pin-label { opacity: 0; scale: 0.8; pointer-events: none; }
+.tg .tg-map-canvas.many .tg-pin-dot { width: 11px; height: 11px; box-shadow: 0 0 0 2px var(--c-white), 0 1px 5px rgb(0 0 0 / 0.3); }
+.tg .tg-pin-label { transition: opacity 0.2s var(--ease), scale 0.3s var(--spring); }
+.tg .tg-pin.named { z-index: 2; }
+.tg .tg-map-canvas .maplibregl-ctrl-group { border-radius: var(--r-12); overflow: hidden; }
+
+/* ---- Sheets (drawers), after iOS 26's Liquid Glass sheets ----
+   Medium: a pane of glass floating inset from the screen's edges, corners concentric with the
+   screen's, the page showing through. Large: meets the edges, turns opaque for focus. Only the
+   glass layer changes between them (inset, corners, fill); the content keeps its layout, so the
+   change is movement, not reflow. Motion is springs (generated from a damped spring), and the drag
+   is written straight to transform by Sheet.tsx. */
+.tg {
+  --sheet-settle: cubic-bezier(0.2, 0.9, 0.25, 1);
+  --sheet-snap: cubic-bezier(0.25, 1, 0.35, 1);
+  --sheet-inset: 8px;
+  --sheet-radius: 34px;
+}
+@supports (transition-timing-function: linear(0, 1)) {
+  .tg {
+    --sheet-settle: linear(0, 0.0207, 0.0735, 0.1467, 0.2314, 0.321, 0.4103, 0.4961, 0.576, 0.6486, 0.7133, 0.7699, 0.8187, 0.86, 0.8944, 0.9227, 0.9456, 0.9638, 0.978, 0.9888, 0.9969, 1.0026, 1.0066, 1.0091, 1.0105, 1.011, 1.011, 1.0106, 1.0098, 1.009, 1.008, 1.007, 1.006, 1.0051, 1.0042, 1.0035, 1.0028, 1.0022, 1.0017, 1.0013, 1);
+    --sheet-snap: linear(0, 0.0194, 0.0684, 0.136, 0.2139, 0.296, 0.3779, 0.4568, 0.5307, 0.5985, 0.6596, 0.7139, 0.7616, 0.803, 0.8386, 0.8688, 0.8944, 0.9157, 0.9335, 0.948, 0.9599, 0.9696, 0.9773, 0.9834, 0.9882, 0.9919, 0.9947, 0.9969, 0.9985, 0.9996, 1.0004, 1.0009, 1.0013, 1.0014, 1.0015, 1.0015, 1.0015, 1.0014, 1.0012, 1.0011, 1);
+  }
+}
+.tg .tg-scrim { position: fixed; inset: 0; z-index: 30; display: flex; align-items: flex-end; justify-content: center;
+  background: rgb(0 0 0 / calc(0.2 * var(--dim, 1))); transition: background-color 0.5s ease, opacity 0.3s ease; }
+@starting-style { .tg .tg-scrim { background-color: rgb(0 0 0 / 0); } }
+.tg .tg-scrim.large { background: rgb(0 0 0 / calc(0.4 * var(--dim, 1))); }
+.tg .tg-scrim.closing { --dim: 0 !important; pointer-events: none; }
+/* Under a full sheet opened from it, a sheet recedes (a little smaller, fading) and comes back the
+   same way when that one closes, instead of vanishing. */
+/* (Only opacity and scale, never visibility or pointer-events: those are inherited, so toggling
+   them restyles everything inside the sheet below, a stall of ~35 ms on a phone just as the new
+   sheet starts to move. The new sheet's scrim covers the screen and takes every touch anyway.) */
+.tg .tg-scrim.under { background-color: rgb(0 0 0 / 0); transition: background-color 0.3s ease; }
+.tg .tg-scrim.under > .tg-sheet { scale: 0.94; opacity: 0; }
+
+.tg .tg-sheet { position: relative; isolation: isolate; display: flex; flex-direction: column; width: 100%; max-width: 736px;
+  max-height: min(44%, 440px); padding: 0 var(--sheet-inset) calc(var(--sheet-inset) + var(--bottom-inset));
+  background: none; border-radius: 0; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none;
+  translate: 0 0; scale: 1; opacity: 1; transform-origin: 50% 100%;
+  transition: translate 0.5s var(--sheet-settle), scale 0.42s var(--sheet-snap), opacity 0.3s ease; will-change: transform; touch-action: pan-y pinch-zoom; }
+@starting-style { .tg .tg-sheet { translate: 0 105%; } }
+.tg .tg-sheet.compact { max-height: 72%; }
+.tg .tg-sheet.large { height: calc(100% - var(--top-inset) - 10px); max-height: none; padding-bottom: var(--bottom-inset); }
+/* The glass, and its specular edge along the top. */
+.tg .tg-sheet::before, .tg .tg-sheet::after { content: ""; position: absolute; z-index: -1; pointer-events: none;
+  inset: 0 var(--sheet-inset) calc(var(--sheet-inset) + var(--bottom-inset)); border-radius: var(--sheet-radius);
+  transition: inset 0.5s var(--sheet-settle), border-radius 0.5s var(--sheet-settle), background-color 0.4s ease, box-shadow 0.4s ease; }
+.tg .tg-sheet::before { background: var(--glass-thick);
+  box-shadow: var(--glass-edge), 0 24px 70px -24px rgb(0 0 0 / 0.55); }
+.tg .tg-sheet::after { z-index: -1; mix-blend-mode: soft-light;
+  background: linear-gradient(172deg, color-mix(in srgb, #fff 26%, transparent), transparent 34%); }
+.tg .tg-sheet.large::before, .tg .tg-sheet.large::after { inset: 0; border-radius: var(--sheet-radius) var(--sheet-radius) 0 0; }
+.tg .tg-sheet.large::before { background: var(--bg2); backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: var(--glass-edge), 0 -8px 40px -12px rgb(0 0 0 / 0.35); }
+
+/* The top: a grabber with a generous touch area, then the title. The whole top drags. */
+.tg .tg-sheet-top { position: relative; flex: none; padding: 0 0 4px; touch-action: pinch-zoom;   /* drags here are ours; two fingers still zoom the page */ cursor: grab; user-select: none; -webkit-user-select: none; }
+.tg .tg-sheet-top:active { cursor: grabbing; }
+.tg .tg-grip { display: block; width: 36px; height: 5px; margin: 6px auto 0; padding: 0; border: 0; border-radius: var(--r-3);
+  background: color-mix(in srgb, var(--hint) 70%, transparent); transition: width 0.3s var(--sheet-snap), background-color 0.2s; }
+.tg .tg-sheet-top:active .tg-grip { width: 44px; background: color-mix(in srgb, var(--hint) 95%, transparent); }
+.tg .tg-sheet-title { padding: 9px 24px 8px; text-align: center; font: 600 var(--fs-17)/1.25 var(--display); letter-spacing: -0.02em; }
+.tg .tg-sheet-title.bare { padding: 2px 0 0; }
+/* The top bar: ‹ back on the left, the title centred, ✕ on the right (owner, 2026-11-08). */
+.tg .tg-sheet-bar { display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; gap: 4px; min-height: 44px; padding: 2px 10px 2px; }
+.tg .tg-sheet-bar .tg-sheet-title { padding: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tg .tg-sheet-btn { position: relative; display: grid; place-items: center; width: 32px; height: 32px; padding: 0; border: 0; border-radius: var(--r-round); cursor: pointer;
+  color: var(--hint); background: color-mix(in srgb, var(--text) 8%, transparent); transition: scale 0.25s var(--sheet-snap), background-color 0.15s; }
+.tg .tg-sheet-btn.back { justify-self: start; color: var(--link); }
+.tg .tg-sheet-btn.close { justify-self: end; }
+.tg .tg-sheet-btn:active { scale: 0.9; background: color-mix(in srgb, var(--text) 15%, transparent); transition-duration: 0.08s; }
+.tg .tg-sheet-btn::after { content: ""; position: absolute; inset: -6px; }   /* a 44pt touch target */
+.tg .tg-sheet-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 2px 16px 12px;
+  mask-image: linear-gradient(to bottom, transparent, var(--c-black) 12px); -webkit-mask-image: linear-gradient(to bottom, transparent, var(--c-black) 12px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .tg .tg-sheet { transition: none; }
+  @starting-style { .tg .tg-sheet { translate: 0 0; opacity: 0; } }
+  .tg .tg-sheet::before, .tg .tg-sheet::after { transition: none; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .tg .tg-sheet::before { background: var(--bg2); backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .tg .tg-sheet::after { display: none; }
+}
+.tg.lite .tg-sheet::before { backdrop-filter: none; -webkit-backdrop-filter: none; background: var(--bg2); }
+.tg.lite .tg-sheet::after { display: none; }
+
+/* ── Places in verses: a place name is marked apart from the Hebrew/Greek words ── */
+.tg .tg-w.place { font-weight: 600; text-decoration-line: underline; text-decoration-style: solid; text-decoration-color: color-mix(in srgb, var(--danger) 70%, transparent); }
+.tg .tg-w.place:active { color: var(--danger); background: color-mix(in srgb, var(--danger) 14%, transparent); }
+.tg .tg-place-brief .tg-map { margin-top: 10px; }
+
+/* ---- Living background (Settings → Appearance) ----
+   Behind everything (the app is its own stacking context), transform and opacity only. */
+.tg { isolation: isolate; }
+.tg .tg-ambient { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; contain: strict; }
+.tg .tg-ambient i { position: absolute; display: block; will-change: transform, opacity; }
+/* Aurora: three wide, soft lights in the theme's accent and its neighbours, drifting slowly. */
+.tg .tg-ambient.aurora i { width: 130vmax; height: 130vmax; border-radius: var(--r-round); opacity: 0.55; }
+.tg .tg-ambient .a1 { left: -55vmax; top: -70vmax; background: radial-gradient(closest-side, color-mix(in oklab, var(--button) 55%, transparent), transparent 70%); animation: tg-drift-a 26s ease-in-out infinite alternate; }
+.tg .tg-ambient .a2 { right: -65vmax; top: -40vmax; background: radial-gradient(closest-side, color-mix(in oklab, var(--link) 40%, #8b5cf6 25%), transparent 70%); animation: tg-drift-b 32s ease-in-out infinite alternate; }
+.tg .tg-ambient .a3 { left: -30vmax; bottom: -85vmax; background: radial-gradient(closest-side, color-mix(in oklab, var(--button) 30%, #14b8a6 30%), transparent 70%); animation: tg-drift-c 38s ease-in-out infinite alternate; }
+@keyframes tg-drift-a { to { transform: translate3d(18vmax, 14vmax, 0) scale(1.15); } }
+@keyframes tg-drift-b { to { transform: translate3d(-20vmax, 22vmax, 0) scale(0.9); } }
+@keyframes tg-drift-c { to { transform: translate3d(16vmax, -18vmax, 0) scale(1.1); } }
+/* Halo: one glow above the page that breathes. */
+.tg .tg-ambient .h1 { left: 50%; top: -38vmax; width: 110vmax; height: 80vmax; margin-left: -55vmax; border-radius: var(--r-round);
+  background: radial-gradient(closest-side, color-mix(in oklab, var(--button) 45%, transparent), transparent 72%); animation: tg-breathe-halo 9s ease-in-out infinite; }
+@keyframes tg-breathe-halo { 0%, 100% { opacity: 0.45; transform: scale(1); } 50% { opacity: 0.8; transform: scale(1.08); } }
+/* Stars: three depths of points that twinkle and drift upward, the nearest fastest. */
+.tg .tg-ambient .s { left: 0; top: 0; width: 1px; height: 1px; border-radius: var(--r-round); background: transparent; }
+.tg .tg-ambient .s::after { content: ""; position: absolute; left: 0; top: 1000px; width: 1px; height: 1px; border-radius: var(--r-round); box-shadow: inherit; }
+.tg .tg-ambient .s1 { animation: tg-stars 180s linear infinite, tg-twinkle 6s ease-in-out infinite; }
+.tg .tg-ambient .s2 { width: 2px; height: 2px; animation: tg-stars 120s linear infinite, tg-twinkle 4.5s ease-in-out 1s infinite; }
+.tg .tg-ambient .s3 { width: 3px; height: 3px; animation: tg-stars 80s linear infinite, tg-twinkle 3.2s ease-in-out 0.5s infinite; }
+.tg .tg-ambient .s2::after { width: 2px; height: 2px; } .tg .tg-ambient .s3::after { width: 3px; height: 3px; }
+@keyframes tg-stars { to { transform: translate3d(0, -1000px, 0); } }
+@keyframes tg-twinkle { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.45; } }
+@media (prefers-reduced-motion: reduce) { .tg .tg-ambient i, .tg .tg-ambient i::after { animation: none !important; } }
+.tg.lite .tg-ambient i { animation: none !important; }
+/* With a background on, the page lets it through; cards stay solid for reading. */
+.tg.ambient { background: var(--bg2); }
+
+/* ---- Appearance settings: theme swatches ---- */
+.tg .tg-themes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 12px; }
+.tg .tg-theme { display: flex; flex-direction: column; align-items: stretch; gap: 6px; padding: 0; background: none; text-align: center; transition: scale 0.35s var(--spring); }
+.tg .tg-theme:active { scale: 0.95; transition-duration: 0.1s; }
+.tg .tg-theme-swatch { position: relative; height: 74px; padding: 9px 8px; overflow: hidden; border-radius: var(--r-14); display: flex; flex-direction: column; gap: 5px;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--text) 12%, transparent); transition: box-shadow 0.25s var(--ease); }
+.tg .tg-theme.on .tg-theme-swatch { box-shadow: 0 0 0 2.5px var(--link), inset 0 0 0 1px color-mix(in srgb, var(--text) 12%, transparent); }
+.tg .tg-theme-swatch b { display: block; height: 18px; border-radius: var(--r-6); }
+.tg .tg-theme-swatch s { display: block; height: 5px; width: 70%; border-radius: var(--r-3); text-decoration: none; }
+.tg .tg-theme-swatch s + s { width: 45%; }
+.tg .tg-theme-swatch em { position: absolute; right: 8px; bottom: 8px; width: 14px; height: 14px; border-radius: var(--r-round); }
+.tg .tg-theme-swatch.telegram { background: linear-gradient(135deg, var(--c-white) 50%, var(--c-17212b) 50%); }
+.tg .tg-theme span { font: 500 var(--fs-12-5) var(--sans); color: var(--hint); }
+.tg .tg-theme.on span { color: var(--text); font-weight: 600; }
+.tg .tg-ambient-row { flex-wrap: wrap; row-gap: 10px; }
+.tg .tg-ambient-row .tg-mini-seg.wide { flex: 1 0 100%; display: flex; }
+.tg .tg-ambient-row .tg-mini-seg.wide button { flex: 1; }
+
+/* ── Tappable chips (verse lists, translations): 38px to see, 44pt to touch ── */
+.tg .tg-chips button { position: relative; min-height: 38px; padding: 0 13px; }
+.tg .tg-chips button::before { content: ""; position: absolute; inset: -3px; }
+
+/* ---- A PDF on its way to the chat: a glass capsule at the top ----
+   Ready (a short fill), sending (the plane rocks forward, the bar creeps on as the bot uploads; no
+   false percentages, it slows as it nears the end), in the chat (the bar completes, a check draws). */
+.tg .tg-send { position: fixed; z-index: 60; left: 50%; top: calc(var(--top-inset, 0px) + 10px); translate: -50% 0;
+  display: flex; align-items: center; gap: 11px; width: min(92vw, 380px); min-height: 56px; padding: 9px 10px 11px 10px;
+  border-radius: var(--r-28); overflow: hidden; color: var(--text); cursor: default;
+  background: color-mix(in srgb, var(--bg) 90%, transparent); backdrop-filter: blur(30px) saturate(1.8); -webkit-backdrop-filter: blur(30px) saturate(1.8);
+  box-shadow: var(--glass-edge, inset 0 0.5px 0 #ffffff40), 0 10px 34px -10px rgb(0 0 0 / 0.35);
+  transition: translate 0.55s var(--sheet-settle), scale 0.55s var(--sheet-settle), opacity 0.25s ease; }
+@starting-style { .tg .tg-send { translate: -50% -140%; scale: 0.92; opacity: 0; } }
+.tg .tg-send-icon { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: var(--r-round);
+  color: var(--button-text); background: var(--button); transition: background-color 0.3s ease; }
+.tg .tg-send.done .tg-send-icon { background: var(--c-ok); color: var(--c-white); }
+.tg .tg-send.fail .tg-send-icon { background: var(--danger, #ff3b30); color: var(--c-white); }
+.tg .tg-send-icon svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.tg .tg-send.prep .plane { animation: tg-send-wait 1.4s ease-in-out infinite; }
+.tg .tg-send.send .plane { animation: tg-send-fly 1.1s cubic-bezier(0.45, 0, 0.3, 1) infinite; }
+@keyframes tg-send-wait { 50% { opacity: 0.55; } }
+@keyframes tg-send-fly { 0% { translate: -1px 1px; } 45% { translate: 2px -2px; } 100% { translate: -1px 1px; } }
+.tg .tg-send .tick { stroke-dasharray: 22; stroke-dashoffset: 22; animation: tg-send-tick 0.45s 0.1s cubic-bezier(0.3, 0, 0.2, 1) forwards; }
+@keyframes tg-send-tick { to { stroke-dashoffset: 0; } }
+.tg .tg-send-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.tg .tg-send-text b { font: 600 var(--fs-15)/1.2 var(--sans); }
+.tg .tg-send-text span { font-size: var(--fs-13); line-height: 1.25; color: var(--hint); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tg .tg-send button { flex: none; min-height: 34px; padding: 0 16px; border: 0; border-radius: var(--r-17); font: 600 var(--fs-15)/1 var(--sans);
+  color: var(--button-text); background: var(--button); cursor: pointer; transition: scale 0.3s var(--sheet-snap); }
+.tg .tg-send button:active { scale: 0.94; }
+.tg .tg-send-bar { position: absolute; left: 22px; right: 22px; bottom: 5px; height: 3px; border-radius: var(--r-2); overflow: hidden;
+  background: color-mix(in srgb, var(--text) 9%, transparent); transition: opacity 0.4s ease 0.5s; }
+.tg .tg-send-bar i { display: block; height: 100%; width: 100%; border-radius: inherit; background: var(--button); transform-origin: 0 50%;
+  scale: 0.04 1; transition: scale 0.5s var(--sheet-snap), background-color 0.3s ease; }
+.tg .tg-send.prep .tg-send-bar i { scale: 0.22 1; transition-duration: 1.2s; }
+.tg .tg-send.send .tg-send-bar i { animation: tg-send-creep 14s cubic-bezier(0.1, 0.6, 0.2, 1) forwards; }
+@keyframes tg-send-creep { from { scale: 0.22 1; } to { scale: 0.92 1; } }
+.tg .tg-send.done .tg-send-bar i { scale: 1 1; background: var(--c-ok); }
+.tg .tg-send.done .tg-send-bar, .tg .tg-send.fail .tg-send-bar { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .tg .tg-send, .tg .tg-send * { animation: none !important; transition: none !important; }
+  .tg .tg-send .tick { stroke-dashoffset: 0; }
+}
+.tg.lite .tg-send { backdrop-filter: none; -webkit-backdrop-filter: none; background: var(--bg); }
+
+/* ---- Search or Ask AI: the switch at the top, and the bottom button that follows it ----
+   Search is the default; the button is a magnifier and the library's results come up as you type.
+   Ask AI turns it into the send arrow (the one tinted control), since it's the action that goes to
+   the AI. The icon swaps with a quick scale, never a jump. */
+.tg .tg-modebar { position: relative; z-index: 10; flex: none; padding: 8px 16px 6px; }
+.tg .tg-modebar .tg-seg { max-width: 360px; margin: 0 auto; }
+.tg .tg-round.find { background: color-mix(in srgb, var(--text) 82%, transparent) !important; color: var(--bg) !important; box-shadow: inset 0 0.5px 0 var(--c-white-40); }
+.tg .tg-round.find, .tg .tg-round.ai { animation: tg-round-in 0.32s var(--sheet-snap, ease-out); }
+@keyframes tg-round-in { from { scale: 0.6; opacity: 0; } }
+.tg .tg-ai-pick { animation: tg-ai-in 0.4s var(--sheet-settle, ease-out); }
+@keyframes tg-ai-in { from { opacity: 0; translate: 0 -6px; } }
+@media (prefers-reduced-motion: reduce) { .tg .tg-round.find, .tg .tg-round.ai, .tg .tg-ai-pick { animation: none; } }
+
+/* ── Search: filter chips, recent searches, the top hit ── */
+.tg .tg-search-kinds { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 10px -16px 4px; padding: 0 16px; }
+.tg .tg-search-kinds::-webkit-scrollbar { display: none; }
+.tg .tg-search-kinds button { flex: none; min-height: 36px; padding: 0 14px; color: var(--hint); }
+.tg .tg-search-kinds button.on { color: var(--button-text, #fff); background: var(--link); }
+.tg .tg-search-start { margin-bottom: 10px; }
+.tg button.tg-search-clear { min-height: 44px; padding: 0 4px; font: 500 var(--fs-13-5) var(--sans); color: var(--link); background: none; }
+.tg .tg-recent { display: flex; align-items: center; }
+.tg .tg-recent + .tg-recent { border-top: 0.5px solid var(--sep); }
+.tg .tg-recent button.go { flex: 1; display: flex; align-items: center; gap: 10px; min-width: 0; min-height: 44px; padding: 0 14px; text-align: left; font: var(--fs-15-5) var(--sans); color: var(--text); background: none; }
+.tg .tg-recent button.go svg { flex: none; color: var(--hint); }
+.tg .tg-recent button.go span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tg .tg-recent button.x { flex: none; display: grid; place-items: center; width: 44px; height: 44px; color: var(--hint); background: none; }
+.tg button.tg-top { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; width: 100%; margin-top: 12px; padding: 14px 16px 12px; border-radius: var(--r-18); text-align: left; color: var(--text); background: var(--section); }
+.tg .tg-top-kind { display: inline-flex; align-items: center; gap: 5px; font: 600 var(--fs-12) var(--sans); letter-spacing: 0.02em; color: var(--link); }
+.tg .tg-top-title { font: 600 var(--fs-19)/1.25 var(--sans); }
+.tg .tg-top-title .tg-lemma { font-size: var(--fs-22); }
+.tg .tg-top-sub { font: var(--fs-12-5) var(--sans); color: var(--hint); }
+.tg .tg-top-text { font: var(--fs-15)/1.45 var(--read-serif); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.tg .tg-top-go { display: inline-flex; align-items: center; gap: 4px; min-height: 32px; font: 500 var(--fs-13-5) var(--sans); color: var(--link); }
+.tg button.tg-top:active { scale: 0.98; transition: scale 0.1s; }
+.tg .tg-meaning-wait { display: flex; flex-direction: column; gap: 10px; padding: 14px; }
+.tg .tg-meaning-wait i { display: block; height: 14px; border-radius: var(--r-7); background: linear-gradient(90deg, var(--sep) 0%, color-mix(in srgb, var(--hint) 30%, transparent) 50%, var(--sep) 100%); background-size: 200% 100%; animation: tg-meaning-shimmer 1.2s linear infinite; }
+.tg .tg-meaning-wait i:nth-child(2) { width: 82%; }
+.tg .tg-meaning-wait i:nth-child(3) { width: 64%; }
+@keyframes tg-meaning-shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .tg .tg-meaning-wait i { animation: none; } }
+
+/* The search bar: no colored ring or glow when it's focused (it's the caret and the keyboard that
+   say so, as in iOS); its glass edge just firms up a little. One line of placeholder, never cut. */
+.tg .tg-input:focus-within, .tg .tg-input:has(textarea:focus-visible) {
+  box-shadow: var(--glass-edge), var(--glass-lift), inset 0 0 0 0.5px color-mix(in srgb, var(--text) 18%, transparent); }
+.tg .tg-input textarea { min-height: 32px; overflow-y: auto; scrollbar-width: none; }
+.tg .tg-input textarea::placeholder { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tg .tg-round, .tg .tg-round.ai { box-shadow: inset 0 0.5px 0 var(--c-white-59), 0 1px 2px rgb(0 0 0 / 0.18); }
+
+/* Recent searches and the kinds, above Home on the empty Search screen: in line with Home. */
+.tg .tg-body > .tg-search-start { padding: 0 16px; margin-bottom: 0; }
+
+/* ── Bookmarks and highlights: the reader's verses, the action bar's colours, Saved verses on Home ── */
+.tg { --hl-yellow: var(--c-f5c84280); --hl-green: var(--c-5fcf7a66); --hl-blue: var(--c-5aa8f566); --hl-pink: var(--c-f27aa866); }
+.tg .tg-chapter p.hl-yellow { background: var(--hl-yellow); }
+.tg .tg-chapter p.hl-green { background: var(--hl-green); }
+.tg .tg-chapter p.hl-blue { background: var(--hl-blue); }
+.tg .tg-chapter p.hl-pink { background: var(--hl-pink); }
+.tg .tg-chapter p.on[class*="hl-"] { box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--link) 40%, transparent); }
+.tg .tg-chapter p .tg-bm { float: right; margin: 4px 0 0 6px; color: var(--link); }
+/* Settings → Reading → Verses: Flowing. The verses run on as one paragraph, as a book prints them;
+   their numbers stay for screen readers only. A verse still taps, highlights and bookmarks. */
+.tg .tg-chapter.flow { position: relative; padding-inline: 14px; text-wrap: pretty; }
+.tg .tg-chapter.flow p { display: inline; margin: 0; padding: 3px 2px; border-radius: var(--r-5); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.tg .tg-chapter.flow sup { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* A verse picked shows its number again, so "Verse 3" on the bar points somewhere. */
+.tg .tg-chapter.flow p.on sup { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
+.tg .tg-chapter.flow p .tg-bm { float: none; display: inline; margin: 0 3px 0 0; vertical-align: -1px; }
+.tg .tg-chapter p { -webkit-touch-callout: none; }
+.tg .tg-chapter-pick-wrap { position: sticky; bottom: 8px; z-index: 2; margin: 10px 14px; }
+.tg .tg-chapter-pick-wrap .tg-chapter-pick { position: static; margin: 0; }
+.tg .tg-chapter-pick button.hl.on .dot { box-shadow: 0 0 0 2px var(--section), 0 0 0 3.5px var(--link); }   /* the palette is open */
+.tg .tg-chapter-pick button.hl .dot { width: 18px; height: 18px; border-radius: var(--r-round); border: 2px solid var(--hint); }
+.tg .tg-chapter-pick button.hl.hl-yellow .dot { border-color: transparent; background: var(--hl-yellow); }
+.tg .tg-chapter-pick button.hl.hl-green .dot { border-color: transparent; background: var(--hl-green); }
+.tg .tg-chapter-pick button.hl.hl-blue .dot { border-color: transparent; background: var(--hl-blue); }
+.tg .tg-chapter-pick button.hl.hl-pink .dot { border-color: transparent; background: var(--hl-pink); }
+.tg .tg-palette { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; padding: 6px 10px; width: max-content; max-width: 100%; border-radius: var(--r-pill);
+  background: color-mix(in srgb, var(--section) 88%, transparent); -webkit-backdrop-filter: blur(20px) saturate(1.6); backdrop-filter: blur(20px) saturate(1.6); box-shadow: 0 6px 24px var(--c-black-2e); }
+/* The verse toolbar's ⋯ menu: iOS's context menu (a rounded glass list, a hairline between items). */
+.tg .tg-pick-menu { position: absolute; right: 6px; bottom: calc(100% + 8px); min-width: 220px; overflow: hidden; border-radius: var(--r-14);
+  background: color-mix(in srgb, var(--section) 96%, transparent); -webkit-backdrop-filter: blur(40px) saturate(1.8); backdrop-filter: blur(40px) saturate(1.8);
+  box-shadow: 0 0 0 0.5px var(--sep), 0 12px 40px -8px var(--c-black-47); transform-origin: bottom right; animation: tg-menu-in 0.24s cubic-bezier(0.32, 0.72, 0, 1) both; }
+.tg .tg-pick-menu button { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 44px; padding: 0 16px;
+  font: 400 var(--fs-17)/1.2 var(--sans); letter-spacing: -0.02em; color: var(--text); background: none; text-align: left; }
+.tg .tg-pick-menu button + button { box-shadow: inset 0 0.5px 0 var(--sep); }
+.tg .tg-pick-menu button:active, .tg .tg-pick-menu button:focus-visible { background: color-mix(in srgb, var(--hint) 16%, transparent); outline: none; }
+@keyframes tg-menu-in { from { opacity: 0; scale: 0.86; } }
+@media (prefers-reduced-motion: reduce) { .tg .tg-pick-menu { animation: none; } }
+.tg .tg-palette .sw { position: relative; width: 32px; height: 32px; border-radius: var(--r-round); border: 2px solid transparent; }
+.tg .tg-palette .sw::before { content: ""; position: absolute; inset: -6px; }
+.tg .tg-palette .sw.hl-yellow { background: var(--c-f5c842); }
+.tg .tg-palette .sw.hl-green { background: var(--c-5fcf7a); }
+.tg .tg-palette .sw.hl-blue { background: var(--c-5aa8f5); }
+.tg .tg-palette .sw.hl-pink { background: var(--c-f27aa8); }
+.tg .tg-palette .sw[data-state="on"] { border-color: var(--text); }
+.tg .tg-saved-row { display: flex; align-items: stretch; }
+.tg .tg-saved-row + .tg-saved-row { border-top: 0.5px solid var(--sep); }
+.tg .tg-saved-row button.go { flex: 1; display: flex; gap: 10px; min-width: 0; min-height: 44px; padding: 12px 0 12px 14px; text-align: left; color: var(--text); background: none; }
+.tg .tg-saved-row .mark { flex: none; display: grid; place-items: center; width: 22px; height: 22px; margin-top: 1px; border-radius: var(--r-round); color: var(--link); }
+.tg .tg-saved-row .mark.hl-yellow { background: var(--hl-yellow); }
+.tg .tg-saved-row .mark.hl-green { background: var(--hl-green); }
+.tg .tg-saved-row .mark.hl-blue { background: var(--hl-blue); }
+.tg .tg-saved-row .mark.hl-pink { background: var(--hl-pink); }
+.tg .tg-saved-row .lines { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.tg .tg-saved-row .lines b { font: 600 var(--fs-14) var(--sans); }
+.tg .tg-saved-row .lines .read { font: var(--fs-15)/1.45 var(--read-serif); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tg .tg-saved-row button.x { flex: none; display: grid; place-items: center; width: 44px; color: var(--hint); background: none; }
+
+/* Long lists in sheets (445 precepts, 290 books, every class): rows off screen are not laid out or
+   painted until they scroll near, so a list arriving while its sheet rises does not stall it. */
+.tg .tg-sheet-body .tg-row { content-visibility: auto; contain-intrinsic-size: auto 48px; }
+
+/* How an answer was found: one quiet line under it, opening to the agent's steps. */
+.tg .tg-trace { margin: 10px 0 2px; }
+.tg .tg-trace > button { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 0 2px; border: 0; background: none; font: 500 var(--fs-13) var(--sans); color: var(--hint); cursor: pointer; }
+.tg .tg-trace > button svg:last-child { transition: rotate 0.25s var(--sheet-snap); }
+.tg .tg-trace > button svg.open { rotate: 90deg; }
+.tg .tg-trace ol { margin: 4px 0 0; padding: 0 0 0 22px; display: flex; flex-direction: column; gap: 6px; font-size: var(--fs-13-5); color: var(--text); animation: tg-ai-in 0.3s var(--sheet-settle, ease-out); }
+.tg .tg-trace li span { display: block; color: var(--hint); font-size: var(--fs-12-5); }
+
+/* ════ Settings → Daily verse: the switch waits while the change is saved ════ */
+.tg .tg-row.busy { pointer-events: none; }
+.tg .tg-row.busy .tg-switch { opacity: .55; transition: opacity .2s; }
+
+/* ════ Answer feedback: one quiet line under the answer; 👎 opens why ════ */
+.tg .tg-feedback { margin: 2px 0 4px; }
+.tg .tg-feedback-row { display: flex; align-items: center; gap: 2px; font: 500 var(--fs-13) var(--sans); color: var(--hint); }
+.tg .tg-feedback-row > span { margin-right: 4px; }
+.tg .tg-feedback-row button { display: grid; place-items: center; width: 36px; height: 36px; border: 0; border-radius: var(--r-round); background: none; color: var(--hint); cursor: pointer;
+  transition: color .2s, background-color .2s, scale .15s var(--sheet-snap); }
+.tg .tg-feedback-row button:active { scale: .9; }
+.tg .tg-feedback-row button.on { color: var(--link); background: color-mix(in srgb, var(--link) 12%, transparent); }
+.tg .tg-feedback-why { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 6px; animation: tg-ai-in .3s var(--sheet-settle, ease-out); }
+.tg .tg-feedback-why button { min-height: 34px; padding: 0 14px; border: 0; border-radius: var(--r-17); cursor: pointer;
+  background: color-mix(in srgb, var(--hint) 14%, transparent); color: var(--text); font: 500 var(--fs-14) var(--sans); transition: scale .15s var(--sheet-snap); }
+.tg .tg-feedback-why button:active { scale: .95; }
+.tg .tg-feedback-why > span { font: 500 var(--fs-13) var(--sans); color: var(--hint); padding-right: 4px; }
+@media (prefers-reduced-motion: reduce) { .tg .tg-feedback-why { animation: none; } .tg .tg-feedback-row button:active { scale: none; } }
+
+/* ════ The Bible: a card on Home (and the chapter to continue), the books, a book's chapters ════ */
+.tg .tg-bible-card { border-radius: var(--r-22); background: var(--section); overflow: hidden; }
+.tg .tg-bible-card > button { display: flex; align-items: center; gap: 12px; width: 100%; border: 0; background: none; color: var(--text); text-align: left; cursor: pointer; font: inherit; }
+.tg .tg-bible-open { padding: 14px 14px 14px 16px; }
+.tg .tg-bible-text { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.tg .tg-bible-text b { font: 600 var(--fs-17)/1.2 var(--display); letter-spacing: -0.01em; }
+.tg .tg-bible-text small { font-size: var(--fs-13); color: var(--hint); }
+.tg .tg-bible-continue { padding: 12px 14px 12px 16px; border-top: 0.5px solid var(--sep) !important; font-size: var(--fs-15) !important; }
+.tg .tg-bible-continue span { color: var(--hint); }
+.tg .tg-bible-continue b { flex: 1; text-align: right; font-weight: 600; color: var(--link); }
+.tg .tg-bible-continue svg { color: var(--link); }
+.tg .tg-bible-card > button:active { background: color-mix(in srgb, var(--text) 6%, transparent); }
+.tg .tg-bible-find { display: flex; align-items: center; gap: 8px; height: 38px; margin: 6px 0 10px; padding: 0 12px; border-radius: var(--r-12);
+  background: color-mix(in srgb, var(--hint) 14%, transparent); color: var(--hint); }
+.tg .tg-bible-find input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; color: var(--text); font: 400 var(--fs-16) var(--sans); }
+.tg .tg-bible-seg { display: flex; width: 100%; margin-bottom: 4px; }
+.tg .tg-bible-seg button { flex: 1; min-width: 0; padding: 0 6px; white-space: nowrap; font-size: var(--fs-14); letter-spacing: -0.01em; }
+.tg .tg-bible-back { display: inline-flex; align-items: center; gap: 4px; min-height: 36px; margin: 2px 0 8px; padding: 0; border: 0; background: none; color: var(--link); font: 500 var(--fs-15) var(--sans); cursor: pointer; }
+.tg .tg-bible-back svg { rotate: 180deg; }
+.tg .tg-bible-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); gap: 8px; padding-bottom: 12px; }
+.tg .tg-bible-grid button { aspect-ratio: 1; border: 0; border-radius: var(--r-14); background: var(--section); color: var(--text); font: 500 var(--fs-17) var(--sans); font-variant-numeric: tabular-nums; cursor: pointer; transition: scale .15s var(--sheet-snap); }
+.tg .tg-bible-grid button:active { scale: .92; }
+.tg .tg-bible-grid button.last { background: color-mix(in srgb, var(--link) 16%, var(--section)); color: var(--link); font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { .tg .tg-bible-grid button:active { scale: none; } }
+
+/* ── Classes on Home: the latest as a row of cards, and every class, episode and show in a sheet ── */
+.tg .tg-classes { margin-top: 6px; }
+.tg button.tg-see-all { min-height: 44px; padding: 0 2px; font: 500 var(--fs-14) var(--sans); color: var(--link); background: none; }
+.tg .tg-class-strip { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 -16px; padding: 2px 16px 6px; }
+.tg .tg-class-strip::-webkit-scrollbar { display: none; }
+.tg button.tg-class-card { flex: none; display: flex; flex-direction: column; gap: 4px; width: 220px; padding: 0 0 12px; scroll-snap-align: start; border-radius: var(--r-16); overflow: hidden; text-align: left; color: var(--text); background: var(--section); }
+.tg .tg-class-card .pic { display: grid; place-items: center; width: 100%; aspect-ratio: 16 / 9; margin-bottom: 6px; color: var(--hint); background: color-mix(in srgb, var(--hint) 14%, transparent); }
+.tg .tg-class-card .pic img, .tg .tg-class-line .pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tg .tg-class-card b { padding: 0 12px; font: 600 var(--fs-14-5)/1.3 var(--sans); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tg .tg-class-card small { padding: 0 12px; font: var(--fs-12-5) var(--sans); color: var(--hint); }
+/* Home: the class moment last played in the reader, to play again (Classes.tsx, last-class.ts). */
+.tg .tg-class-continue { position: relative; display: flex; align-items: stretch; margin: 0 0 14px; border-radius: var(--r-16); overflow: hidden; background: var(--section); }
+.tg button.tg-class-continue-go { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; padding: 10px 44px 10px 10px; text-align: left; color: var(--text); }
+.tg button.tg-class-continue-go:active { background: color-mix(in srgb, var(--hint) 12%, transparent); }
+.tg .tg-class-continue .pic { flex: none; display: grid; place-items: center; width: 104px; aspect-ratio: 16 / 9; border-radius: var(--r-10); overflow: hidden; color: var(--hint); background: color-mix(in srgb, var(--hint) 14%, transparent); }
+.tg .tg-class-continue .pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tg .tg-class-continue .lines { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.tg .tg-class-continue .lines small { font: 600 var(--fs-12) var(--sans); color: var(--link); }
+.tg .tg-class-continue .lines small.at { font-weight: 400; color: var(--hint); font-variant-numeric: tabular-nums; }
+.tg .tg-class-continue .lines b { font: 600 var(--fs-14-5)/1.3 var(--sans); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tg button.tg-class-continue-x { position: absolute; top: 0; right: 0; display: grid; place-items: center; width: 44px; height: 44px; color: var(--hint); }
+/* Live now: the class streaming on the classroom channel. */
+.tg button.tg-class-live { display: flex; align-items: center; gap: 12px; width: 100%; margin: 0 0 14px; padding: 12px 14px; border-radius: var(--r-16); background: var(--section); color: var(--text); text-align: left; }
+.tg button.tg-class-live:active { background: color-mix(in srgb, var(--hint) 12%, var(--section)); }
+.tg .tg-class-live .dot { flex: none; width: 10px; height: 10px; border-radius: var(--r-round); background: var(--c-e5322d); box-shadow: 0 0 0 0 rgb(229 50 45 / 0.5); animation: tg-live 1.8s ease-out infinite; }
+.tg .tg-class-live .lines { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.tg .tg-class-live .lines small { font: 600 var(--fs-12) var(--sans); color: var(--c-e5322d); }
+.tg .tg-class-live .lines b { font: 600 var(--fs-14-5)/1.3 var(--sans); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tg .tg-class-live > svg { flex: none; color: var(--link); }
+/* At the top of Home, above the search starters: inset like them. */
+.tg .tg-body > button.tg-class-live { width: calc(100% - 32px); margin: 4px 16px 12px; }
+@keyframes tg-live { 70% { box-shadow: 0 0 0 7px rgb(229 50 45 / 0); } 100% { box-shadow: 0 0 0 0 rgb(229 50 45 / 0); } }
+@media (prefers-reduced-motion: reduce) { .tg .tg-class-live .dot { animation: none; } }
+/* Taught in class: start the class over from where the verse is read. */
+.tg button.tg-replay { display: inline-flex; align-items: center; gap: 6px; margin: 10px 0 0; padding: 0 2px; min-height: 36px; font: 600 var(--fs-14) var(--sans); color: var(--link); }
+.tg button.tg-replay span { font-weight: 400; color: var(--hint); font-variant-numeric: tabular-nums; }
+.tg button.tg-replay:active { opacity: 0.6; }
+.tg button.tg-class-card:active { scale: 0.97; transition: scale 0.1s; }
+.tg .tg-classes-seg { margin-bottom: 12px; }
+.tg .tg-classes-seg button { font-size: var(--fs-13); }
+.tg button.tg-class-line { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 44px; padding: 10px 14px; text-align: left; color: var(--text); background: none; }
+.tg button.tg-class-line + .tg-class-line { border-top: 0.5px solid var(--sep); }
+.tg .tg-class-line .pic { flex: none; display: grid; place-items: center; width: 96px; aspect-ratio: 16 / 9; border-radius: var(--r-8); overflow: hidden; color: var(--hint); background: color-mix(in srgb, var(--hint) 14%, transparent); }
+.tg .tg-class-line .lines { flex: 1; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.tg .tg-class-line .lines b { font: 600 var(--fs-14-5)/1.3 var(--sans); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tg .tg-class-line .lines small { font: var(--fs-12-5) var(--sans); color: var(--hint); }
+.tg .tg-class-line.show .tg-chev { flex: none; color: var(--hint); }
+
+/* ── Answer citations (citations.ts): a number no source has is plain text, never a chip ── */
+.tg .cite-plain { color: var(--hint); font-size: 0.85em; }
+.tg .cite-unsupported { color: var(--hint); font-size: 0.8em; font-style: italic; white-space: nowrap; }
+
+/* (Last in the file: it overrides the reader's toolbar rules above.) */
+/* A narrow phone keeps the verse's name: Ask shows only its icon (its label still says what it asks). */
+@media (max-width: 419px) {
+  .tg .tg-chapter-pick .tg-pick-ask { display: none; }
+  .tg .tg-chapter-pick .tg-copy.small { width: 36px; height: 36px; }
+}
+@media (max-width: 359px) {
+  .tg .tg-chapter-pick-wrap { margin-inline: 0; }
+  .tg .tg-chapter-pick { padding-left: 14px; gap: 0; }
+  .tg .tg-chapter-pick button::before { content: none; }
+}
+
+/* ── Polish (owner, 2026-11-07): the app's own look, with depth and touch ── */
+/* The balance card as it was (colour, shape, Top up, type), lifted a little: a lit top edge and a
+   soft shadow in its own colour. */
+.tg button.tg-wallet-card { box-shadow: inset 0 0.5px 0 rgb(255 255 255 / 0.28), 0 10px 22px -14px color-mix(in srgb, var(--brand) 70%, transparent); transition: scale 0.38s var(--spring); }
+.tg button.tg-wallet-card:active { scale: 0.98; transition-duration: 0.12s; }
+
+/* Home rows give under the finger, as rows in sheets already do. */
+/* The highlight as before (on at once, fading 0.25s on release); only the press is added. */
+.tg .tg-home .tg-row.tap { transition: scale 0.38s var(--spring), background-color 0.25s; }
+.tg .tg-home .tg-row.tap:active { scale: 0.985; transition: scale 0.1s, background-color 0s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tg button.tg-wallet-card:active, .tg .tg-home .tg-row.tap:active { scale: none; }
+}
+
+/* ── Ask (owner, 2026-11-07): a clean chat. The bar at the top keeps the model and the balance
+   (Top up) in reach; before a question, the mark and a few questions to start with, nothing else. ── */
+.tg .tg-askbar { display: flex; align-items: center; justify-content: space-between; gap: 8px; max-width: 360px; margin: 8px auto 0; animation: tg-ai-in 0.4s var(--sheet-settle, ease-out); }
+.tg .tg-ask-depth { display: flex; align-items: center; justify-content: space-between; gap: 12px; max-width: 360px; margin: 8px auto 0; color: var(--hint); font: 500 var(--fs-13) var(--sans); }
+.tg .tg-ask-depth select { max-width: 60%; min-height: 44px; padding: 0 10px; color: var(--text); background: var(--bg); border: 1px solid color-mix(in srgb, var(--hint) 25%, transparent); border-radius: var(--r-8); font: inherit; font-size: var(--fs-16); }   /* 16px: iOS zooms in on a smaller field when it's focused */
+.tg .tg-askbar-end { display: inline-flex; align-items: center; gap: 6px; }
+.tg .tg-askbar-model, .tg .tg-askbar-wallet, .tg .tg-askbar-icon { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; border-radius: var(--r-pill); font: 600 var(--fs-14) var(--sans); background: color-mix(in srgb, var(--hint) 14%, transparent); transition: scale 0.38s var(--spring); }
+.tg .tg-askbar-model { min-width: 0; padding: 0 12px; color: var(--text); }
+.tg .tg-askbar-model > span { overflow: hidden; max-width: 150px; white-space: nowrap; text-overflow: ellipsis; }
+.tg .tg-askbar-model > svg:last-child { color: var(--hint); }
+.tg .tg-askbar-icon { justify-content: center; width: 36px; color: var(--text); }
+.tg .tg-askbar-wallet { padding: 0 4px 0 12px; color: var(--text); }
+.tg .tg-askbar-wallet > svg { color: var(--brand); }
+.tg .tg-askbar-wallet > b { font-weight: 700; font-variant-numeric: tabular-nums; }
+.tg .tg-askbar-wallet > span { margin-left: 2px; padding: 5px 10px; border-radius: var(--r-pill); font-size: var(--fs-13); font-weight: 700; color: var(--button-text); background: var(--brand); }
+.tg .tg-askbar button:active { scale: 0.96; transition-duration: 0.1s; }
+.tg .tg-askstart { display: flex; flex-direction: column; justify-content: space-between; gap: 24px; min-height: calc(100% - var(--dock) - 18px); padding: 0 16px; }
+.tg .tg-askstart-hero { margin: auto 0; padding-top: 28px; }
+.tg .tg-askstart-hero .tg-hero-art { width: 84px; height: 84px; }
+.tg .tg-askstart-mode { max-width: 320px; margin: 14px auto 0; align-items: center; text-align: center; }
+.tg .tg-askstart-try { display: grid; gap: 8px; padding-bottom: 4px; }
+.tg .tg-suggest { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 12px 16px; border-radius: var(--r-16); text-align: left; font: 400 var(--fs-15)/1.3 var(--sans); color: var(--text); background: var(--section); box-shadow: inset 0 0 0 0.5px var(--sep); transition: scale 0.38s var(--spring), background-color 0.25s; }
+.tg .tg-suggest > svg { flex: none; color: var(--brand); }
+.tg .tg-suggest:active { scale: 0.985; transition: scale 0.1s, background-color 0s; }
+@media (prefers-reduced-motion: reduce) { .tg .tg-askbar { animation: none; } .tg .tg-askbar button:active, .tg .tg-suggest:active { scale: none; } }
+/* An answer reads on the page itself, as a premium chat does: no card around it. The model and its
+   cost sit in its one header line; the actions (with 👍 👎) follow the answer; the sources, Keep
+   studying and How this was found stay quieter, after it. */
+.tg .tg-thread .tg-a { padding: 4px 2px 0; border-radius: 0; background: none; box-shadow: none; }
+.tg .tg-thread .tg-a-head img { width: 24px; height: 24px; }
+.tg .tg-thread .tg-a + .tg-q { margin-top: 10px; }
+.tg .tg-thread .tg-actions { flex-wrap: wrap; margin-top: 8px; padding-top: 0; border-top: 0; }
+.tg .tg-thread .tg-actions .tg-feedback { display: contents; }
+.tg .tg-thread .tg-actions .tg-feedback-row { margin-left: auto; }
+.tg .tg-thread .tg-actions .tg-feedback-row > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }   /* still read out, not shown */
+.tg .tg-thread .tg-actions .tg-feedback-row button { width: 44px; height: 44px; }
+.tg .tg-thread .tg-actions .tg-feedback-why { flex-basis: 100%; margin: 2px 0 6px; }
+.tg .tg-thread .tg-actions .tg-feedback-why button { width: auto; height: auto; min-height: 34px; padding: 0 14px; color: var(--text); }   /* the reason chips, not the 44px action icons */
+.tg .tg-thread .tg-actions .tg-feedback-why button:active { opacity: 1; scale: .95; }
+@media (prefers-reduced-motion: reduce) { .tg .tg-thread .tg-actions .tg-feedback-why button:active { scale: none; } }
+.tg .tg-thread .inline-sources { margin-top: 12px; background: color-mix(in srgb, var(--hint) 8%, transparent); }
+.tg .tg-thread .inline-sources-head { padding: 9px 12px; font-size: var(--fs-14); }
+.tg .tg-thread .followups { margin-top: 6px; border-top: 0; }
+.tg .tg-thread .followups-head { margin-top: 8px; }
+.tg .tg-thread .tg-trace { margin: 4px 0 2px; }
+/* Back to the top (owner): the Latest pill pointing up, on long pages and long sheets. */
+.tg .tg-sheet-body > .tg-jump-top { bottom: 12px; }   /* the sheet already keeps the safe area below its body */
+.tg .tg-sheet-body:has(.tg-chapter-pick) > .tg-jump-top { display: none; }   /* a picked verse's bar (Bookmark, Highlight…) owns the bottom */
+.tg .tg-jump-room { display: block; height: 48px; }   /* the pill (its -44px margin, see .tg-jump) and a gap: the last row scrolls clear of it; kept while a verse is picked, so nothing jumps */
+
+/* ════ Android: Material 3's look (owner-approved, 2026-11-12), only when Telegram says the platform is
+   android (.tg.android). iOS and every other platform keep everything above as it is. Telegram's theme
+   colours stay; what changes is type, surfaces, sheets, press feedback and the switch and segmented controls,
+   after m3.material.io. ════ */
+/* Type: Roboto, at its own spacing (no iOS tightening on titles). */
+.tg.android {
+  --sans: Roboto, "Noto Sans", system-ui, sans-serif;
+  --display: Roboto, "Noto Sans", system-ui, sans-serif;
+  /* Surfaces are solid (see .tg.lite above), raised by shadow, with no glass rim. */
+  --glass-edge: 0 0 0 0 transparent;
+  --glass-lift: 0 1px 3px var(--c-black-33), 0 4px 8px 3px var(--c-black-26);
+  /* A modal bottom sheet: full width, 28dp top corners. */
+  --sheet-inset: 0px; --sheet-radius: 28px;
+}
+/* Increase Contrast keeps its firm edge on Android too. */
+@media (prefers-contrast: more) { .tg.android { --glass-edge: inset 0 0 0 1px var(--text); } }
+
+/* Sheets: docked to the bottom edge, top corners rounded, a level-1 shadow. */
+.tg.android .tg-sheet::before { border-radius: var(--sheet-radius) var(--sheet-radius) 0 0; box-shadow: 0 -1px 3px var(--c-black-26), 0 -2px 8px 1px var(--c-black-1f); }
+.tg.android .tg-sheet:not(.large)::before { inset: 0; }
+/* The drag handle: 32 × 4dp. Its touch area stays clear of the title; the whole top bar drags the sheet. */
+.tg.android button.tg-grip { position: relative; }
+.tg.android button.tg-grip::before { top: -12px; height: 28px; }   /* centred on the 4px handle, clear of the title */
+.tg.android .tg-grip { width: 32px; height: 4px; margin: 16px auto 4px; border-radius: var(--r-2); background: color-mix(in srgb, var(--hint) 60%, transparent); }
+.tg.android .tg-sheet-top:active .tg-grip { width: 32px; background: color-mix(in srgb, var(--hint) 80%, transparent); }
+/* Title large: 22/28, regular. */
+.tg.android .tg-sheet-title { font: 400 var(--fs-22)/1.27 var(--display); letter-spacing: 0; }
+
+/* Press: a state layer over the control (12% of its text colour), where iOS shrinks it. The controls whose
+   background is fixed with !important can't show the layer (send and the round buttons, the wallet card,
+   packs, and Latest/Top on low-end phones), so they keep iOS's shrink. Each :not() holds one simple selector,
+   which older Android WebViews read. */
+.tg.android :is(button, a, [role="button"], .tap):active:not(.tg-round):not(.tg-wallet-card):not(.tg-pack):not(.tg-jump) { scale: 1 !important; }
+.tg.android :is(button, [role="button"], .tap):active:not(:disabled):not(.tg-grip) {
+  background-image: linear-gradient(color-mix(in srgb, currentColor 12%, transparent), color-mix(in srgb, currentColor 12%, transparent));
+}
+
+/* Switch: a 52 × 32dp track; off is outlined with a 16dp thumb, on is filled with a 24dp thumb. */
+.tg.android .tg-switch { width: 52px; height: 32px; border-radius: var(--r-pill); background: var(--section); box-shadow: inset 0 0 0 2px var(--hint); transition: background-color 0.2s, box-shadow 0.2s; }
+.tg.android .tg-switch::after { top: 8px; left: 8px; width: 16px; height: 16px; background: var(--hint); box-shadow: none; transition: translate 0.25s cubic-bezier(0.2, 0, 0, 1), width 0.25s, height 0.25s, top 0.25s, left 0.25s; }
+.tg.android .tg-switch.on { background: var(--button); box-shadow: none; }
+.tg.android .tg-switch.on::after { top: 4px; left: 4px; width: 24px; height: 24px; translate: 20px 0; background: var(--button-text); }
+.tg.android .tg-row:active .tg-switch::after { scale: 1; top: 2px; left: 2px; width: 28px; height: 28px; background: var(--hint); box-shadow: none; }
+.tg.android .tg-row:active .tg-switch.on::after { background: var(--button-text); }
+.tg.android .tg-row:active .tg-switch:not(.on)::after { translate: 0 0; }
+
+/* Segmented buttons: an outlined 40dp pill, the chosen segment filled with a tint of the accent. */
+.tg.android .tg-seg { padding: 0; min-height: 40px; border-radius: var(--r-pill); background: none; box-shadow: inset 0 0 0 1px var(--hint); }
+.tg.android .tg-seg-thumb { top: 0; bottom: 0; left: 0; width: calc(100% / var(--n, 3)) !important;   /* one segment (--n set beside --i) */ border-radius: var(--r-pill); background: color-mix(in srgb, var(--button) 22%, var(--section)); box-shadow: none; }
+.tg.android .tg-seg:has(button:active) .tg-seg-thumb { scale: 1; background: color-mix(in srgb, var(--button) 30%, var(--section)); box-shadow: none; }
+/* A segment with a thumb shows its press on the thumb; one without (Newest/Oldest) keeps the state layer. */
+.tg.android .tg-seg:has(> .tg-seg-thumb) > button:active:not(:disabled) { background-image: none; }
+.tg.android .tg-seg button { border-radius: var(--r-pill); font: 500 var(--fs-14) var(--sans); letter-spacing: 0.1px; color: var(--text); }

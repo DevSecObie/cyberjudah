@@ -1,0 +1,90 @@
+/* A cleaner, brighter finish over the app look: soft blue and gold light behind the page, white cards
+   with hairline edges, quieter lists, larger type. Layout ideas from the Typesense and Meilisearch
+   search pages (21st.dev Sites). */
+:root { --pl-blue: #2563eb; --pl-gold: #c8912e; --pl-ink: #0b1220; --pl-line: rgba(15, 23, 42, 0.08); --pl-card: #ffffff; --pl-page: #fafbfd; }
+@media (prefers-color-scheme: dark) { :root { --pl-ink: #eef2f8; --pl-line: rgba(255, 255, 255, 0.08); --pl-card: #121a26; --pl-page: #0a0f17; } }
+
+html, body { background: var(--pl-page); }
+.tg.site { background: transparent; color: var(--pl-ink); -webkit-font-smoothing: antialiased; }
+.tg.site::before {
+  content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background:
+    radial-gradient(900px 520px at 12% -8%, color-mix(in srgb, var(--pl-blue) 14%, transparent), transparent 70%),
+    radial-gradient(800px 480px at 92% -4%, color-mix(in srgb, var(--pl-gold) 16%, transparent), transparent 70%),
+    var(--pl-grid, none);
+  -webkit-mask-image: radial-gradient(1200px 620px at 50% 0, #000 20%, transparent 75%); mask-image: radial-gradient(1200px 620px at 50% 0, #000 20%, transparent 75%);
+}
+.tg.site > main { position: relative; z-index: 1; }
+
+/* Hero */
+.tg.site .tg-hero { padding-top: 34px; }
+.tg.site .tg-hero-art { width: 84px; height: 84px; }
+.tg.site .pl-eyebrow {
+  display: inline-block; margin-top: 18px; padding: 5px 12px; border: 1px solid var(--pl-line); border-radius: 999px;
+  background: color-mix(in srgb, var(--pl-card) 70%, transparent); backdrop-filter: blur(8px);
+  font: 600 11px/1 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: color-mix(in srgb, var(--pl-ink) 65%, transparent);
+}
+.tg.site .tg-hero h1 { margin: 16px auto 10px; max-width: 14ch; font: 750 clamp(34px, 6vw, 58px)/1.04 var(--display); letter-spacing: -0.035em; color: var(--pl-ink); }
+.tg.site .tg-hero h1 em { font-style: normal; background: linear-gradient(100deg, var(--pl-blue), #6d8cff 45%, var(--pl-gold)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.tg.site .tg-hero p { max-width: 460px; font-size: 17px; line-height: 1.5; color: color-mix(in srgb, var(--pl-ink) 58%, transparent); }
+
+/* Cards and lists */
+.tg.site .tg-section {
+  background: var(--pl-card); border: 1px solid var(--pl-line); border-radius: 16px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 12px 32px -20px rgba(15, 23, 42, 0.18);
+}
+.tg.site .tg-header { font: 650 12px/1.2 var(--sans); letter-spacing: 0.09em; text-transform: uppercase; color: color-mix(in srgb, var(--pl-ink) 55%, transparent); }
+.tg.site .tg-header-row button, .tg.site .uv-more, .tg.site .sr-sort { text-transform: none; letter-spacing: 0; font-size: 14px; }
+.tg.site a.tg-hit { transition: background 0.2s; }
+@media (hover: hover) { .tg.site a.tg-hit:hover { background: color-mix(in srgb, var(--pl-blue) 4%, transparent); } }
+.tg.site a.tg-hit b { font-weight: 650; letter-spacing: -0.01em; }
+.tg.site mark { background: linear-gradient(transparent 58%, color-mix(in srgb, var(--pl-gold) 38%, transparent) 58%); padding: 0; border-radius: 0; color: inherit; }
+
+/* Side filters: plain lists on the page, not boxes */
+.tg.site .sr-rail .tg-section { background: transparent; border: 0; box-shadow: none; }
+.tg.site .sr-rail .tg-row { border-radius: 10px; }
+.tg.site .sr-rail .tg-row::after { display: none; }
+
+/* Top result and chat cards */
+.tg.site .sr-side .tg-ref, .tg.site .sr-chat { border: 1px solid var(--pl-line); border-radius: 18px; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 18px 40px -24px rgba(15, 23, 42, 0.28); }
+
+/* Wide screens: a glass bar along the top */
+@media (min-width: 1024px) {
+  .tg.site:not(.at-home)::after {
+    content: ""; position: fixed; left: 0; right: 0; top: 0; height: 76px; z-index: 9; pointer-events: none;
+    background: color-mix(in srgb, var(--pl-page) 72%, transparent); backdrop-filter: saturate(1.6) blur(14px); -webkit-backdrop-filter: saturate(1.6) blur(14px);
+    border-bottom: 1px solid var(--pl-line);
+  }
+  .tg.site .sr-brand { z-index: 12; }
+  .tg.site.at-home .tg-hero { padding-top: 64px; }
+}
+
+.tg.site.at-home { --pl-grid: linear-gradient(to right, var(--pl-line) 1px, transparent 1px) 0 0 / 56px 56px, linear-gradient(to bottom, var(--pl-line) 1px, transparent 1px) 0 0 / 56px 56px; }
+.tg.site.at-home::before { background:
+    radial-gradient(900px 520px at 12% -8%, color-mix(in srgb, var(--pl-blue) 14%, transparent), transparent 70%),
+    radial-gradient(800px 480px at 92% -4%, color-mix(in srgb, var(--pl-gold) 16%, transparent), transparent 70%),
+    linear-gradient(to right, var(--pl-line) 1px, transparent 1px) 0 0 / 56px 56px,
+    linear-gradient(to bottom, var(--pl-line) 1px, transparent 1px) 0 0 / 56px 56px; }
+
+/* Phone switch: a soft frosted pill with a white thumb, not a black bar */
+.tg.site .tg-seg { height: 44px; padding: 4px; border: 1px solid var(--pl-line); border-radius: 999px; background: color-mix(in srgb, var(--pl-card) 60%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.tg.site .tg-seg button { border-radius: 999px; color: color-mix(in srgb, var(--pl-ink) 55%, transparent); font-weight: 600; }
+.tg.site .tg-seg button.on, .tg.site .tg-seg button[aria-selected="true"] { color: var(--pl-ink); }
+.tg.site .tg-seg button:not(.on):hover { background: none; color: var(--pl-ink); }
+.tg.site .tg-seg-thumb { top: 4px; bottom: 4px; left: 4px; height: auto; width: calc(50% - 4px); border-radius: 999px; background: var(--pl-card); mix-blend-mode: normal; z-index: 0; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08), 0 4px 14px -6px rgba(15, 23, 42, 0.25); }
+.tg.site .tg-seg button { z-index: 1; }
+
+/* Phone chips: outlined pills, filled blue when picked */
+.tg.site .tg-chips button { border: 1px solid var(--pl-line); background: var(--pl-card); box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04); color: color-mix(in srgb, var(--pl-ink) 70%, transparent); font-weight: 550; }
+.tg.site .tg-chips button.on { border-color: transparent; background: var(--pl-ink); color: var(--pl-page); }
+
+/* Phone bottom search: floats over a soft fade */
+@media (max-width: 1023px) {
+  .tg.site .tg-composer { background: linear-gradient(to top, var(--pl-page) 55%, transparent); }
+}
+@media (min-width: 1024px) {
+  .tg.site.at-home .tg-hero { padding-top: 40px; padding-bottom: 118px; }
+  .tg.site.at-home .tg-hero-art { width: 72px; height: 72px; }
+  .tg.site.at-home .tg-composer { top: 392px; }
+  .tg.site.at-home .tg-input { min-height: 60px; box-shadow: 0 24px 60px -28px rgba(37, 99, 235, 0.45), 0 2px 6px rgba(15, 23, 42, 0.06); }
+}

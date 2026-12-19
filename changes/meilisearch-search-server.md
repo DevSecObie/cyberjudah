@@ -1,0 +1,8 @@
+- Meilisearch search server: engine/meilisearch/setup.sh sets it up on a server (Docker, localhost only, hourly blue-green loads), index.py loads each data build into a spare index and swaps it live.
+- Search site (search-site/): search.cyberjudah.io, a static page plus /api/search on Meilisearch with the Pagefind index as backup; deployed blue-green by the search-site workflow (staging copy checked first).
+- The search site's chat box answers on the page from the classes, with numbered sources and follow-up questions, through a free model with a per-visitor rate limit and a daily cap.
+- The search site's controls (search bar, buttons, Search/Ask switch, loading dots, See all, class cards, filter lists) use open elements from Uiverse.io (MIT), fitted to the page's colours; search-site/public/uiverse.css names each source.
+- The AI chat box follows the 21st.dev "AI prompt Box" layout (question on top, actions below, send button that lights up), in the page's colours.
+- The search site has a brighter finish (search-site/public/polish.css): soft blue and gold light behind the page, a bold headline, white cards with hairline edges, a frosted top bar and phone switch.
+- The search site follows Apple's Human Interface Guidelines (search-site/public/hig.css): system font and text styles, system colours, inset grouped lists, and on phones a floating glass tab bar at the bottom with the search field just above it.
+- The search site's tab bar and search field use a Liquid Glass material (edge refraction in Chromium, frosted elsewhere, solid with Reduce Transparency); the phone tab bar shrinks while scrolling down; list headers are in title style.

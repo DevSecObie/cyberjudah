@@ -1,0 +1,135 @@
+/* What a plain browser needs on top of the mini app's tg.css: Telegram's theme colours (the same
+   light and dark values the mini app uses outside Telegram, src/lib/tma.ts), and the few places
+   where this page uses a link or an input where the mini app uses a button or a textarea. */
+:root {
+  --tg-theme-bg-color: #ffffff; --tg-theme-secondary-bg-color: #efeff4; --tg-theme-section-bg-color: #ffffff;
+  --tg-theme-text-color: #000000; --tg-theme-hint-color: #8e8e93; --tg-theme-link-color: #007aff;
+  --tg-theme-button-color: #007aff; --tg-theme-button-text-color: #ffffff; --tg-theme-accent-text-color: #007aff;
+  --tg-theme-section-header-text-color: #6d6d72; --tg-theme-subtitle-text-color: #8e8e93;
+  --tg-theme-destructive-text-color: #ff3b30; --tg-theme-section-separator-color: #c8c7cc; --tg-theme-bottom-bar-bg-color: #f8f8f8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --tg-theme-bg-color: #17212b; --tg-theme-secondary-bg-color: #0e1621; --tg-theme-section-bg-color: #17212b;
+    --tg-theme-text-color: #f5f5f5; --tg-theme-hint-color: #708499; --tg-theme-link-color: #6ab3f3;
+    --tg-theme-button-color: #5288c1; --tg-theme-button-text-color: #ffffff; --tg-theme-accent-text-color: #6ab2f2;
+    --tg-theme-section-header-text-color: #6ab3f3; --tg-theme-subtitle-text-color: #708499;
+    --tg-theme-destructive-text-color: #ec3942; --tg-theme-section-separator-color: #0e1621; --tg-theme-bottom-bar-bg-color: #17212b;
+  }
+}
+html, body { background: var(--tg-theme-secondary-bg-color); }
+.tg.site { height: 100dvh; }
+.tg.site .tg-body { padding-bottom: 84px; }
+.tg.site .rise.d1 { --d: 1; } .tg.site .rise.d2 { --d: 2; }
+
+/* two choices, not three */
+.tg.site .tg-seg { grid-template-columns: repeat(2, 1fr); }
+.tg.site .tg-seg-thumb { width: calc((100% - 6px) / 2); translate: 0 0; }
+.tg.site .tg-seg.ask .tg-seg-thumb { translate: 100% 0; }
+
+/* the field is a one-line search input */
+.tg.site .tg-input { align-items: center; }
+.tg.site .tg-input input { flex: 1; min-width: 0; padding: 6px 0; border: 0; outline: 0; background: none; color: var(--text); font: var(--fs-17)/22px var(--sans); letter-spacing: -0.01em; -webkit-appearance: none; appearance: none; }
+.tg.site .tg-input input::placeholder { color: var(--hint); }
+.tg.site .tg-input input::-webkit-search-cancel-button { opacity: 0.5; }
+.tg.site .tg-input:has(input:focus-visible) { box-shadow: var(--glass-edge), var(--glass-lift), 0 0 0 2px var(--link); }
+
+/* results are links here, styled as the mini app's result buttons */
+.tg.site a.tg-hit, .tg.site a.tg-instant-ask { text-decoration: none; }
+.tg.site a.tg-hit { display: flex; flex-direction: column; gap: 4px; width: 100%; padding: 12px 14px; color: var(--text); }
+.tg.site a.tg-hit + .tg-hit { border-top: 0.5px solid var(--sep); }
+.tg.site a.tg-hit.class { flex-direction: row; align-items: flex-start; gap: 12px; }
+.tg.site a.tg-hit:active { background: var(--soft); }
+.tg.site a.tg-instant-ask { display: flex; align-items: center; gap: 12px; width: 100%; margin-bottom: 4px; padding: 12px 14px; border-radius: var(--r-16); color: var(--text); background: var(--section); box-shadow: inset 0 0 0 1px var(--glass-rim, var(--sep)); }
+.tg.site button.tg-row { width: 100%; padding: 10px 16px; text-align: left; }
+.tg.site .tg-hit .meta { font: var(--fs-12-5) var(--sans); color: var(--hint); }
+.tg.site .tg-note-backup { margin: 16px 4px 0; text-align: center; }
+@media (hover: hover) { .tg.site a.tg-hit:hover, .tg.site .tg-row.tap:hover { background: var(--soft); } }
+.tg.site .tg-try-icon { color: var(--hint); }
+
+/* ── results: a top result, filters and order (after Google's top card and Sefaria's filters) ── */
+.tg.site .sr-desk, .tg.site .sr-brand { display: none; }
+.tg.site a.tg-ref { display: flex; flex-direction: column; gap: 8px; margin: 0 0 12px; padding: 16px; border-radius: var(--r-18); color: var(--text); background: var(--section); text-decoration: none; box-shadow: var(--card-shadow); }
+.tg.site a.tg-ref.cls b { font: 700 var(--fs-19)/1.25 var(--display); letter-spacing: -0.02em; }
+.tg.site a.tg-ref.cls small { font: var(--fs-13-5) var(--sans); color: var(--hint); }
+.tg.site a.tg-ref.cls .snip { font: var(--fs-14-5)/1.45 var(--sans); color: color-mix(in srgb, var(--text) 80%, transparent); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.tg.site a.tg-ref .pic { display: block; margin: -16px -16px 4px; aspect-ratio: 16 / 9; overflow: hidden; border-radius: var(--r-18) var(--r-18) 0 0; background: var(--soft); }
+.tg.site a.tg-ref .pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tg.site .tg-ref-go { margin-top: 2px; }
+.tg.site .sr-tools { margin: 4px 0 6px; }
+.tg.site .sr-order { max-width: 280px; }
+.tg.site .sr-order button { font-size: var(--fs-13-5); padding: 6px 0; }
+
+@media (min-width: 1024px) {
+  .tg.site { max-width: none; }
+  .tg.site .sr-desk { display: block; }
+  .tg.site .sr-phone { display: none; }
+  .tg.site .sr-brand { position: absolute; top: 14px; left: 24px; z-index: 11; display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 700 var(--fs-17) var(--display); letter-spacing: -0.02em; }
+  .tg.site .sr-brand img { border-radius: var(--r-round); }
+  .tg.site .tg-modebar { display: none; }   /* on a computer the switch looked out of place: Ask AI is the row beside the results */
+  .tg.site .tg-composer { top: 6px; bottom: auto; left: 50%; right: auto; width: min(640px, 100vw - 640px); translate: -50% 0; padding: 0; }
+  .tg.site .tg-composer::before { display: none; }
+  .tg.site .tg-input { min-height: 46px; }
+  .tg.site .tg-body { padding: 76px 0 40px; }
+  .tg.site .tg-home { max-width: 720px; margin: 0 auto; }
+  .tg.site .tg-instant { padding: 8px 24px 24px; }
+  .tg.site .sr { display: grid; grid-template-columns: 230px minmax(0, 1fr) 360px; gap: 32px; max-width: 1320px; margin: 0 auto; align-items: start; }
+  .tg.site .sr-rail, .tg.site .sr-side { position: sticky; top: 0; }
+  .tg.site .sr-rail .tg-header:first-child, .tg.site .sr-main > .tg-instant-group:first-child .tg-header { margin-top: 8px; }
+  .tg.site .sr-rail .tg-row { min-height: 42px; font-size: var(--fs-15); }
+  .tg.site .sr-side a.tg-ref { margin-top: 34px; }
+}
+
+/* ── round 3: section headers with See all, quiet references, class cards on wide screens ── */
+.tg.site .tg-hit b mark, .tg.site .tg-ref-head mark { background: none; padding: 0; color: inherit; }
+.tg.site .tg-instant-group .tg-header-row button { font-size: var(--fs-15); font-weight: 500; }
+.tg.site .tg-recent button.go { font-size: var(--fs-16); }
+.tg.site .sr-wait .tg-section { margin-top: 34px; padding: 16px; }
+@media (min-width: 1024px) {
+  /* home: the search field in the middle of the page, as a search engine's front page */
+  .tg.site.at-home .sr-brand { display: none; }
+  .tg.site.at-home .tg-body { padding-top: 24px; }
+  .tg.site.at-home .tg-hero { padding-bottom: 128px; }
+  .tg.site.at-home .tg-composer { top: 300px; width: 640px; }
+  .tg.site.at-home .tg-input { min-height: 56px; box-shadow: var(--glass-edge), 0 12px 34px -14px var(--c-black-59); }
+  .tg.site .tg-home { max-width: 1040px; }
+  .tg.site .home-cols { max-width: 760px; margin: 0 auto; }
+  .tg.site .home-cols .tg-header:first-child { margin-top: 8px; }
+  .tg.site #ask .tg-section { max-width: 560px; margin: 0 auto; }
+  /* a class list on its own: a grid of cards, picture on top */
+  .tg.site .sr.cards .sr-main .tg-section { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; background: none; border-radius: 0; overflow: visible; }
+  .tg.site .sr.cards a.tg-hit.class { flex-direction: column; gap: 10px; padding: 0 0 14px; border: 0; border-radius: var(--r-16); overflow: hidden; background: var(--section); box-shadow: var(--card-shadow); }
+  .tg.site .sr.cards a.tg-hit + .tg-hit { border-top: 0; }
+  .tg.site .sr.cards a.tg-hit.class .thumb { width: 100%; border-radius: 0; }
+  .tg.site .sr.cards a.tg-hit.class .lines { padding: 0 14px; }
+}
+/* the order: a quiet menu at the right of the section's header (Obie didn't want the big switch) */
+.tg.site .sr-sort { display: inline-flex; align-items: center; gap: 4px; font: 500 var(--fs-14) var(--sans); text-transform: none; letter-spacing: 0; color: var(--hint); }
+.tg.site .sr-sort select { appearance: none; -webkit-appearance: none; border: 0; padding: 2px 18px 2px 4px; border-radius: var(--r-8); font: 600 var(--fs-14) var(--sans); color: var(--link); cursor: pointer;
+  background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23007aff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 2px center; }
+.tg.site .sr-sort select:focus-visible { outline: 2px solid var(--link); }
+/* the AI chat box beside the results (Obie: "an AI chat box should appear") */
+.tg.site .sr-chat { margin: 34px 0 14px; padding: 14px 14px 12px; border-radius: var(--r-22); background: var(--section); box-shadow: var(--card-shadow); }
+.tg.site .sr-chat .tg-a-head { margin-bottom: 8px; }
+.tg.site .sr-chat-hint { margin: 0 0 10px; font: var(--fs-14)/1.4 var(--sans); color: var(--hint); }
+.tg.site .sr-chat-ideas { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; margin-bottom: 12px; }
+.tg.site .sr-chat-ideas button { max-width: 100%; padding: 7px 12px; border-radius: var(--r-16) var(--r-16) var(--r-16) var(--r-6); text-align: left; font: 500 var(--fs-14)/1.3 var(--sans); color: var(--link); background: color-mix(in srgb, var(--link) 10%, transparent); }
+.tg.site .sr-chat-ideas button:active { scale: 0.97; }
+.tg.site .sr-chat-input { align-items: flex-end; min-height: 0; padding: 8px 8px 8px 14px; border-radius: var(--r-20); background: var(--bg2); box-shadow: inset 0 0 0 1px var(--glass-rim); }
+.tg.site .sr-chat-input textarea { flex: 1; resize: none; border: 0; outline: 0; padding: 4px 0; background: none; color: var(--text); font: var(--fs-15)/20px var(--sans); }
+.tg.site .sr-chat-input textarea::placeholder { color: var(--hint); }
+.tg.site .sr-side .sr-chat + a.tg-ref { margin-top: 0; }
+.tg.site .sr-chat-log { display: flex; flex-direction: column; max-height: 62vh; overflow-y: auto; margin: 0 -4px 10px; padding: 0 4px; }
+.tg.site .sr-chat .tg-q { margin: 4px 0 8px; }
+.tg.site .sr-chat .tg-q > div { font-size: var(--fs-15); }
+.tg.site .sr-ans { margin: 0 0 12px; }
+.tg.site .sr-ans .prose { font-size: var(--fs-15-5); line-height: 1.55; }
+.tg.site .sr-ans .prose blockquote { margin: 8px 0; padding: 6px 10px; border-left: 3px solid var(--c-b08d4c); border-radius: var(--r-4); background: color-mix(in srgb, var(--c-b08d4c) 10%, transparent); }
+.tg.site .sr-ans .prose h4 { margin: 12px 0 4px; font-size: var(--fs-15-5); }
+.tg.site .sr-ans .prose ul, .tg.site .sr-ans .prose ol { margin: 0 0 10px; padding-left: 20px; }
+.tg.site a.cite { display: inline-grid; place-items: center; min-width: 17px; height: 17px; margin: 0 1px; padding: 0 4px; border-radius: var(--r-pill); vertical-align: 2px; font: 600 var(--fs-10-5)/1 var(--sans); color: var(--link); background: color-mix(in srgb, var(--link) 12%, transparent); text-decoration: none; }
+.tg.site .sr-srcs { margin: 6px 0 0; padding: 8px 10px 8px 28px; border-radius: var(--r-12); background: var(--bg2); font: var(--fs-13) / 1.45 var(--sans); }
+.tg.site .sr-srcs a { color: var(--link); text-decoration: none; }
+.tg.site .sr-srcs small { color: var(--hint); }
+.tg.site .sr-chat .tg-note-wait { padding: 4px 0; }
+.tg.site #ask .sr-chat { margin-top: 8px; }
