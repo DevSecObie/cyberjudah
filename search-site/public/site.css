@@ -1,0 +1,48 @@
+/* What a plain browser needs on top of the mini app's tg.css: Telegram's theme colours (the same
+   light and dark values the mini app uses outside Telegram, src/lib/tma.ts), and the few places
+   where this page uses a link or an input where the mini app uses a button or a textarea. */
+:root {
+  --tg-theme-bg-color: #ffffff; --tg-theme-secondary-bg-color: #efeff4; --tg-theme-section-bg-color: #ffffff;
+  --tg-theme-text-color: #000000; --tg-theme-hint-color: #8e8e93; --tg-theme-link-color: #007aff;
+  --tg-theme-button-color: #007aff; --tg-theme-button-text-color: #ffffff; --tg-theme-accent-text-color: #007aff;
+  --tg-theme-section-header-text-color: #6d6d72; --tg-theme-subtitle-text-color: #8e8e93;
+  --tg-theme-destructive-text-color: #ff3b30; --tg-theme-section-separator-color: #c8c7cc; --tg-theme-bottom-bar-bg-color: #f8f8f8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --tg-theme-bg-color: #17212b; --tg-theme-secondary-bg-color: #0e1621; --tg-theme-section-bg-color: #17212b;
+    --tg-theme-text-color: #f5f5f5; --tg-theme-hint-color: #708499; --tg-theme-link-color: #6ab3f3;
+    --tg-theme-button-color: #5288c1; --tg-theme-button-text-color: #ffffff; --tg-theme-accent-text-color: #6ab2f2;
+    --tg-theme-section-header-text-color: #6ab3f3; --tg-theme-subtitle-text-color: #708499;
+    --tg-theme-destructive-text-color: #ec3942; --tg-theme-section-separator-color: #0e1621; --tg-theme-bottom-bar-bg-color: #17212b;
+  }
+}
+html, body { background: var(--tg-theme-secondary-bg-color); }
+.tg.site { height: 100dvh; }
+.tg.site .tg-body { padding-bottom: 84px; }
+.tg.site .rise.d1 { --d: 1; } .tg.site .rise.d2 { --d: 2; }
+
+/* two choices, not three */
+.tg.site .tg-seg { grid-template-columns: repeat(2, 1fr); }
+.tg.site .tg-seg-thumb { width: calc((100% - 6px) / 2); translate: 0 0; }
+.tg.site .tg-seg.ask .tg-seg-thumb { translate: 100% 0; }
+
+/* the field is a one-line search input */
+.tg.site .tg-input { align-items: center; }
+.tg.site .tg-input input { flex: 1; min-width: 0; padding: 6px 0; border: 0; outline: 0; background: none; color: var(--text); font: var(--fs-17)/22px var(--sans); letter-spacing: -0.01em; -webkit-appearance: none; appearance: none; }
+.tg.site .tg-input input::placeholder { color: var(--hint); }
+.tg.site .tg-input input::-webkit-search-cancel-button { opacity: 0.5; }
+.tg.site .tg-input:has(input:focus-visible) { box-shadow: var(--glass-edge), var(--glass-lift), 0 0 0 2px var(--link); }
+
+/* results are links here, styled as the mini app's result buttons */
+.tg.site a.tg-hit, .tg.site a.tg-instant-ask { text-decoration: none; }
+.tg.site a.tg-hit { display: flex; flex-direction: column; gap: 4px; width: 100%; padding: 12px 14px; color: var(--text); }
+.tg.site a.tg-hit + .tg-hit { border-top: 0.5px solid var(--sep); }
+.tg.site a.tg-hit.class { flex-direction: row; align-items: flex-start; gap: 12px; }
+.tg.site a.tg-hit:active { background: var(--soft); }
+.tg.site a.tg-instant-ask { display: flex; align-items: center; gap: 12px; width: 100%; margin-bottom: 4px; padding: 12px 14px; border-radius: var(--r-16); color: var(--text); background: var(--section); box-shadow: inset 0 0 0 1px var(--glass-rim, var(--sep)); }
+.tg.site button.tg-row { width: 100%; padding: 10px 16px; text-align: left; }
+.tg.site .tg-hit .meta { font: var(--fs-12-5) var(--sans); color: var(--hint); }
+.tg.site .tg-note-backup { margin: 16px 4px 0; text-align: center; }
+@media (hover: hover) { .tg.site a.tg-hit:hover, .tg.site .tg-row.tap:hover { background: var(--soft); } }
+.tg.site .tg-try-icon { color: var(--hint); }
