@@ -40,6 +40,14 @@ const ROUTES = [
   [/^\/precepts\/([\w-]+)\/?$/, precept],
   [/^\/cases\/(?:[\w-]+\/)?([\w-]+)\/?$/, kase],
   [/^\/topics\/([\w-]+)\/?$/, topic],
+  [/^\/people\/([\w-]+)\/?$/, person],
+  [/^\/places\/([\w-]+)\/?$/, place],
+  [/^\/people\/?$/, (el) => directory(el, "people")],
+  [/^\/places\/?$/, (el) => directory(el, "places")],
+  [/^\/bible\/?$/, bible],
+  [/^\/law\/?$/, laws],
+  [/^\/precepts\/?$/, precepts],
+  [/^\/cases\/?$/, cases],
 ];
 export const isPage = (path) => ROUTES.some(([re]) => re.test(path));
 
@@ -124,8 +132,8 @@ function verseDetail(c, people, places, v) {
   const parts = [];
   if (commentary.length) parts.push(`<h3>What the classes taught</h3>` + commentary.map((x) => `<div class="pg-point">${(x.points || []).map((p) => `<p>${esc(p)}</p>`).join("")}<div class="pg-cite">${from(x.note, x.t, x.ts)}</div></div>`).join(""));
   if (precepts.length) parts.push(`<h3>Precepts</h3>` + precepts.map((x) => `<div class="pg-point"><a class="pg-ref-label" href="${esc(x.ref?.url)}">${esc(x.ref?.label)}</a>${x.kjv ? `<p class="pg-kjv">${esc(x.kjv)}</p>` : ""}${x.text ? `<p>${esc(x.text)}</p>` : ""}<div class="pg-cite">${from(x.note, 0, x.ts)}</div></div>`).join(""));
-  const who = [...people, ...places].filter((p) => p.verses?.includes(v));
-  if (who.length) parts.push(`<h3>People and places</h3><p class="pg-chips">${who.map((p) => `<span>${esc(p.name)}</span>`).join("")}</p>`);
+  const who = [...people.map((p) => ["people", p]), ...places.map((p) => ["places", p])].filter(([, p]) => p.verses?.includes(v));
+  if (who.length) parts.push(`<h3>People and places</h3><p class="pg-chips">${who.map(([k, p]) => `<a href="/${k}/${esc(p.id)}">${esc(p.name)}</a>`).join("")}</p>`);
   if (read.length) parts.push(`<h3>Read in class</h3><div class="pg-reads">${read.slice(0, 40).map((x) => x.url
     ? `<a href="${esc(x.url)}?t=${x.t || 0}"><b>${esc(x.title)}</b><small>${meta(x.teacher, day(x.date), x.ts)}</small></a>`
     : `<span><b>${esc(x.title)}</b><small>${meta(x.teacher, day(x.date), x.ts)}</small></span>`).join("")}</div>`);
@@ -229,6 +237,87 @@ async function topic(el, path, params, [slug]) {
   document.title = `${t.label} · CyberJudah`;
   const items = (t.items || []).slice().sort((a, b) => rank(a.teacher) - rank(b.teacher) || String(b.date || "").localeCompare(String(a.date || "")));
   el.innerHTML = `<article class="pg">${head("Topic", t.label)}${list(items.map((x) => link(x.url, x.title || x.name, meta(KIND[x.kind] || "", x.teacher, day(x.date)))))}</article>`;
+}
+
+// ---------- people and places ----------
+
+// "genesis/29/35" -> "Genesis 29:35", linked to the verse on its chapter page.
+async function verseLinks(keys, max = 36) {
+  const bs = await allBooks();
+  const name = Object.fromEntries(bs.map((b) => [b.slug, b.book]));
+  const a = (k) => { const [b, c, v] = k.split("/"); return `<a href="/bible/${esc(b)}/${esc(c)}#v${esc(v)}">${esc(name[b] || b)} ${esc(c)}:${esc(v)}</a>`; };
+  const shown = keys.slice(0, max).map(a).join("");
+  const rest = keys.slice(max).map(a).join("");
+  return `<div class="pg-refs">${shown}${rest ? `<details class="pg-moreless"><summary>Show every verse</summary>${rest}</details>` : ""}</div>`;
+}
+const family = (title, xs = []) => (xs.length ? `<div class="pg-fam"><span>${esc(title)}</span><p class="pg-chips">${xs.map((x) => `<a href="/people/${esc(x.id)}">${esc(x.name)}</a>`).join("")}</p></div>` : "");
+const taughtList = (xs = []) => xs.slice().sort(byRank((x) => x.note?.teacher)).map((x) => `<div class="pg-point"><a class="pg-ref-label" href="${esc(x.url)}">${esc(x.verse)}</a>${(x.points || []).map((p) => `<p>${esc(p)}</p>`).join("")}<div class="pg-cite">${x.note ? `<a class="pg-from" href="${esc(x.note.url)}${x.t ? `?t=${x.t}` : ""}">${esc(x.note.label)}</a> <small>${meta(x.note.teacher, day(x.note.date), x.ts)}</small>` : ""}</div></div>`);
+const capped = (rows, n = 12) => rows.length <= n ? rows.join("") : rows.slice(0, n).join("") + `<details class="pg-moreless"><summary>Show more</summary>${rows.slice(n).join("")}</details>`;
+
+async function person(el, path, params, [id]) {
+  const p = await get(`/api/people/${id}.json`);
+  document.title = `${p.name} · CyberJudah`;
+  const also = (p.names || []).filter((n) => n !== p.name);
+  const fam = [family("Father", p.father), family("Mother", p.mother), family("Brothers and sisters", p.siblings), family("Wives and husbands", p.partners),
+    family("Children", p.children), family("Line", p.line), family("Descendants", p.descendants), family("The same person", p.same)].join("");
+  const classes = (p.classes || []).slice().sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+  el.innerHTML = `<article class="pg">${head(p.type === "Female" ? "Woman of the Bible" : p.type === "Male" ? "Man of the Bible" : "Person of the Bible", p.name, esc(p.description))}
+    ${also.length || p.tribe ? `<p class="pg-sub pg-aka">${also.length ? `Also called ${also.map(esc).join(", ")}` : ""}${also.length && p.tribe ? " · " : ""}${esc(p.tribe || "")}</p>` : ""}
+    ${fam ? section("Family", `<div class="pg-card">${fam}</div>`) : ""}
+    ${section("What the classes taught", capped(taughtList(p.taught)))}
+    ${section("Cases", list((p.cases || []).map((c) => link(c.url, c.name, meta(c.era)))))}
+    ${section("Classes that read about them", list(classes.slice(0, 40).map((c) => link(c.verseUrl ? `${c.url}` : c.url, c.title, meta(KIND[c.kind] || "", day(c.date), c.verse)))))}
+    ${section("In the Scripture", await verseLinks(p.verses || []))}</article>`;
+}
+
+async function place(el, path, params, [id]) {
+  const p = await get(`/api/places/${id}.json`);
+  document.title = `${p.name} · CyberJudah`;
+  const also = (p.names || []).filter((n) => n !== p.name);
+  el.innerHTML = `<article class="pg">${head("Place in the Bible", p.name, esc(p.description))}
+    ${also.length ? `<p class="pg-sub pg-aka">Also called ${also.map(esc).join(", ")}</p>` : ""}
+    ${p.taught?.length ? section("What the classes taught", capped(taughtList(p.taught))) : ""}
+    ${section("In the Scripture", await verseLinks(p.verses || []))}</article>`;
+}
+
+// A list with a filter field: People, Places.
+async function directory(el, kind) {
+  const rows = await get(`/api/${kind}/index.json`);
+  const title = kind === "people" ? "People" : "Places";
+  document.title = `${title} of the Bible · CyberJudah`;
+  el.innerHTML = `<article class="pg">${head("The Bible", `${title} of the Bible`)}<input class="pg-filter" type="search" placeholder="Find a name" aria-label="Find a name"><div class="tg-section pg-list pg-dir"></div></article>`;
+  const box = el.querySelector(".pg-dir");
+  const draw = (q) => {
+    const want = q.trim().toLowerCase();
+    const hits = (want ? rows.filter((r) => r.names?.some((n) => n.toLowerCase().includes(want)) || r.name.toLowerCase().includes(want)) : rows).slice(0, 200);
+    box.innerHTML = hits.map((r) => link(`/${kind}/${r.id}`, r.name, esc(r.description || ""))).join("") || `<p class="pg-none pg-pad">No name matches.</p>`;
+  };
+  el.querySelector(".pg-filter").addEventListener("input", (e) => draw(e.target.value));
+  draw("");
+}
+
+// ---------- indexes ----------
+
+async function bible(el) {
+  const bs = await allBooks();
+  document.title = "The Bible · CyberJudah";
+  const groups = [...new Set(bs.map((b) => b.testament))];
+  el.innerHTML = `<article class="pg">${head("King James Version, with the Apocrypha", "The Bible")}${groups.map((g) => section(g, `<div class="pg-books">${bs.filter((b) => b.testament === g).map((b) => `<a href="/bible/${esc(b.slug)}">${esc(b.book)}</a>`).join("")}</div>`)).join("")}</article>`;
+}
+async function laws(el) {
+  const idx = await get("/api/laws/index.json");
+  document.title = "The Law · CyberJudah";
+  el.innerHTML = `<article class="pg">${head("Handbook", "The Law")}${list(idx.map((p) => link(p.url, `Part ${p.n}: ${p.title}`, p.sections.map((s) => esc(s.title)).join(" · "))))}</article>`;
+}
+async function precepts(el) {
+  const idx = await get("/api/precepts/index.json");
+  document.title = "Precepts · CyberJudah";
+  el.innerHTML = `<article class="pg">${head("Index", "Precepts")}${list(idx.map((p) => link(p.url, p.title)))}</article>`;
+}
+async function cases(el) {
+  const idx = await get("/api/cases/index.json");
+  document.title = "Cases · CyberJudah";
+  el.innerHTML = `<article class="pg">${head("Judgments in the Scripture", "Cases")}${(idx.eras || []).map((era) => section(era, list((idx.cases || []).filter((c) => c.era === era).map((c) => link(c.url, c.name, esc(c.charge)))))).join("")}</article>`;
 }
 
 // ---------- drawing a page ----------
