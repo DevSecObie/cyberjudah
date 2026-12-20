@@ -297,7 +297,7 @@ async function run(push = true) {
 const mergePage = (groups) => (state.groups.length && groups.length ? [{ ...groups[0], hits: [...state.groups[0].hits, ...groups[0].hits] }] : groups);
 
 function show(view) {
-  if (view !== "page") $("app").classList.remove("at-reader");
+  if (view !== "page") $("app").classList.remove("at-reader", "at-bible");
   if (view !== "page" && $("page")) $("page").hidden = true;
   $("app").classList.toggle("at-page", view === "page");
   if (view === "page") { $("app").classList.remove("at-home", "at-results", "at-ask"); for (const id of ["home", "results", "ask"]) $(id).hidden = true; $("page").hidden = false; return; }
