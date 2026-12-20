@@ -187,3 +187,7 @@
   .tg.site article.pg:not(.pg-note):not(.pg-chapter):not(.pg-person):not(.pg-place) .pg-list > .pg-row { break-inside: avoid; }
 }
 @media (min-width: 1100px) { .tg.site .pg-side > :first-child { margin-top: 0; } .tg.site .pg-person .pg-portrait { margin-top: 8px; } .tg.site .pg-cols .pg-main { padding-top: 8px; } }
+.tg.site .pg-where .pg-sec { margin-top: 22px; }
+.tg.site .pg-where .pg-map { margin: 0 0 10px; }
+.tg.site .pg-where .pg-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+.tg.site .pg-where .pg-av-place { width: 24px; height: 24px; border-radius: 50%; } .tg.site .pg-where .pg-av-place::after { inset: 7px 8px 6px; }

@@ -100,9 +100,10 @@ async function note(el, path, params) {
   // Desktop: the recording and the chapters it opens stay beside the notes.
   const opens = body.match(/<span class="opens">[\s\S]*?<\/span>/)?.[0] || "";
   if (opens) body = body.replace(opens, "");
-  const side = `${d.videoId ? video(d.videoId, t) : ""}${opens ? `<div class="pg-body pg-opens">${opens}</div>` : ""}`;
-  el.innerHTML = `<article class="pg pg-note">${head(eyebrow, d.title, sub)}<div class="pg-cols${side ? "" : " one"}">${side ? `<aside class="pg-side">${side}</aside>` : ""}<div class="pg-body pg-main">${body}</div></div></article>`;
+  const side = `${d.videoId ? video(d.videoId, t) : ""}${opens ? `<div class="pg-body pg-opens">${opens}</div>` : ""}<div class="pg-where"></div>`;
+  el.innerHTML = `<article class="pg pg-note">${head(eyebrow, d.title, sub)}<div class="pg-cols"><aside class="pg-side">${side}</aside><div class="pg-body pg-main">${body}</div></div></article>`;
   document.title = `${d.title} · CyberJudah`;
+  whereIn(el.querySelector(".pg-where"), d.body).catch(() => {});
   el.querySelector(".pg-main").addEventListener("click", (e) => {
     const b = e.target.closest(".pg-time"); if (!b) return;
     const f = el.querySelector(".pg-video iframe"); if (!f) return;
@@ -417,4 +418,57 @@ export async function panelFor(q) {
   const p = await get(`/api/places/${hit.id}.json`);
   return `<section class="gs-kp">${await mapOf(p.pin, p.name)}<h2>${esc(p.name)}</h2><p class="gs-kp-kind">Place in the Bible</p>
     <p class="gs-kp-desc">${esc(p.description)}</p><a class="gs-kp-more" href="/places/${esc(p.id)}">More about ${esc(p.name)}</a></section>`;
+}
+
+// ---------- the people and places a class read about, with their map ----------
+
+// The verses a note reads ("/bible/<slug>/<n>#v<v>" links), by chapter.
+function versesRead(body) {
+  const by = new Map();
+  for (const m of String(body || "").matchAll(/\/bible\/([a-z0-9-]+)\/(\d+)#v(\d+)/g)) {
+    const k = `${m[1]}/${m[2]}`; if (!by.has(k)) by.set(k, new Set()); by.get(k).add(Number(m[3]));
+  }
+  return by;
+}
+async function whereIn(box, body) {
+  if (!box) return;
+  const by = [...versesRead(body)].slice(0, 40); if (!by.length) return;
+  const found = await Promise.all(by.map(async ([k, vs]) => {
+    const [people, places] = await Promise.all([get(`/api/people/by-chapter/${k}.json`).catch(() => []), get(`/api/places/by-chapter/${k}.json`).catch(() => [])]);
+    const read = (x) => (x.verses || []).some((v) => vs.has(v));
+    return { people: people.filter(read), places: places.filter(read) };
+  }));
+  const uniq = (xs) => [...new Map(xs.map((x) => [x.id, x])).values()];
+  const people = uniq(found.flatMap((f) => f.people)), places = uniq(found.flatMap((f) => f.places));
+  if (!people.length && !places.length) return;
+  const set = await portraitSet();
+  const rows = await Promise.all(places.slice(0, 30).map((p) => get(`/api/places/${p.id}.json`).catch(() => null)));
+  const pins = rows.filter((r) => r?.pin).map((r) => ({ ...r.pin, name: r.name }));
+  box.innerHTML = `${places.length ? `<div class="pg-sec"><div class="tg-header">Places in this class</div>${await mapMany(pins)}<p class="pg-chips">${places.map((p) => `<a class="pg-who" href="/places/${esc(p.id)}"><span class="pg-av pg-av-place s24" aria-hidden="true"></span>${esc(p.name)}</a>`).join("")}</p></div>` : ""}
+    ${people.length ? `<div class="pg-sec"><div class="tg-header">People in this class</div><p class="pg-chips">${people.map((p) => `<a class="pg-who" href="/people/${esc(p.id)}">${avatar(set, p.id, p.name, 24)}${esc(p.name)}</a>`).join("")}</p></div>` : ""}`;
+
+  // Marks keep one size at any zoom (set through the DOM: the page allows no inline styles).
+  for (const t of box.querySelectorAll(".pg-map text[font-size]")) { t.style.setProperty("font-size", `${t.getAttribute("font-size")}px`); t.style.setProperty("stroke-width", `${Number(t.getAttribute("font-size")) / 4.4}px`); }}
+
+// One map with every pin, framed around them.
+async function mapMany(pins) {
+  const m = await baseMap().catch(() => null); if (!m || !pins.length) return "";
+  const { west, east, south, north, k, cos } = m.box;
+  const pts = pins.filter((p) => p.lon >= west && p.lon <= east && p.lat >= south && p.lat <= north)
+    .map((p) => ({ name: p.name, x: (p.lon - west) * k * cos, y: (north - p.lat) * k }));
+  if (!pts.length) return "";
+  const xs = pts.map((p) => p.x), ys = pts.map((p) => p.y);
+  let w = Math.max(Math.max(...xs) - Math.min(...xs) + 40, 90), h = Math.max(Math.max(...ys) - Math.min(...ys) + 30, 60);
+  if (w / h > 1.5) h = w / 1.5; else w = h * 1.5;
+  w = Math.min(w, m.width); h = Math.min(h, m.height);
+  const cx = (Math.max(...xs) + Math.min(...xs)) / 2, cy = (Math.max(...ys) + Math.min(...ys)) / 2;
+  const vx = Math.min(Math.max(cx - w / 2, 0), m.width - w), vy = Math.min(Math.max(cy - h / 2, 0), m.height - h);
+  const r = w / 150; // keep marks the same size whatever the zoom
+  // A label that would sit on another is left off; its pin stays (the chips name every place).
+  const labelled = [];
+  for (const p of pts) { p.label = !labelled.some((q) => Math.abs(q.x - p.x) < 22 * r && Math.abs(q.y - p.y) < 6 * r); if (p.label) labelled.push(p); }
+  const marks = pts.map((p) => `<circle class="halo" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${(3.2 * r).toFixed(2)}"/><circle class="pin" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${(1.5 * r).toFixed(2)}"/>${p.label ? `<text x="${(p.x + 2.6 * r).toFixed(1)}" y="${(p.y - 2 * r).toFixed(1)}" font-size="${(4.2 * r).toFixed(2)}">${esc(p.name)}</text>` : ""}`).join("");
+  return `<figure class="pg-map"><svg viewBox="${vx.toFixed(1)} ${vy.toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}" role="img" aria-label="The places in this class on the map">
+    <rect x="${vx}" y="${vy}" width="${w}" height="${h}" class="sea"/><path class="land" d="${m.land}"/><path class="lake" d="${m.lakes}"/><path class="river" d="${m.rivers}"/>${marks}</svg>
+    <figcaption>Pins where Wikidata has the exact place</figcaption></figure>`;
 }
