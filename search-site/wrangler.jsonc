@@ -6,9 +6,9 @@
   "observability": { "enabled": true },
   "workers_dev": true,
   "preview_urls": true,
-  // The Worker runs first: /api/* and the app's Bible reader paths (worker.js isAppPath).
+  // The page is static; the Worker runs first only for /api/*.
   // Every other path is a page drawn in the browser (public/pages.js), so it gets index.html.
-  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": true, "not_found_handling": "single-page-application" },
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"], "not_found_handling": "single-page-application" },
   // The Meilisearch server's public address (a Cloudflare Tunnel to engine/meilisearch).
   // MEILI_SEARCH_KEY (search-only) is passed in by the deploy workflow.
   // Ask on the page: a free Workers AI model, at most ASK_DAILY_CAP answers a day (counted in
@@ -18,15 +18,12 @@
   "ratelimits": [{ "name": "ASK_LIMIT", "namespace_id": "4101", "simple": { "limit": 4, "period": 60 } }],
   "vars": { "MEILI_URL": "https://meili.cyberjudah.io", "ASK_DAILY_CAP": "60" },
   "routes": [{ "pattern": "search.cyberjudah.io", "custom_domain": true }],
-  // The app's web build (web.cyberjudah.io), whose Bible reader the site serves (worker.js fromApp).
-  "services": [{ "binding": "WEB_APP", "service": "cyberjudah-web" }],
   // The copy every deploy goes to first and is checked on, at its workers.dev address only.
   "env": {
     "staging": {
       "name": "cyberjudah-search-staging",
       "workers_dev": true,
       "routes": [],
-      "services": [{ "binding": "WEB_APP", "service": "cyberjudah-web" }],
       "ai": { "binding": "AI" },
       "kv_namespaces": [{ "binding": "ASK_KV", "id": "4b844268a3d8467aaad6597e4122473e" }],
       "ratelimits": [{ "name": "ASK_LIMIT", "namespace_id": "4102", "simple": { "limit": 4, "period": 60 } }],

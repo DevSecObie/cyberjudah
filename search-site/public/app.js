@@ -409,12 +409,7 @@ function syncTabs() {
   $("back").setAttribute("aria-label", toResults ? "Back to results" : "Back");
   document.dispatchEvent(new CustomEvent("cj:back", { detail: { toResults } }));
 }
-// The Bible reader is the app's own, served on this address (worker.js fromApp): a chapter opens
-// as its own page, at the verse (/bible/<book>/<chapter>/<verse>), and Back there returns here.
-const READER = /^\/bible\/[^/]+\/[^/]+/;
-const readerHref = (u) => { const v = /^#v(\d+(?:-\d+)?)/.exec(u.hash); return u.pathname.replace(/\/$/, "") + (v ? `/${v[1]}` : ""); };
-const openReader = (u) => { keepResults(); location.assign(readerHref(u)); };
-const goTo = (url) => { const u = new URL(url, location.href); if (READER.test(u.pathname)) { openReader(u); return; } history.pushState({ inSite: true }, "", url); route(); };
+const goTo = (url) => { history.pushState({ inSite: true }, "", url); route(); };
 
 // Suggestions under the field while typing, like a web search: the search runs on Enter or a pick.
 // Grouped by kind (recent, the search itself, people and places, pages, the web), every option with an id
@@ -564,14 +559,8 @@ fetch(`${DATA}/api/stats.json`).then((r) => r.json()).then((s) => {
 document.addEventListener("error", (e) => { if (e.target instanceof HTMLImageElement) e.target.remove(); }, true);
 
 // Back to results finds them as they were: the same query, filter, page and scroll position.
-// Kept for the tab's visit too, so coming back from the Bible reader's own page finds them.
 let kept = null;
-try { kept = JSON.parse(sessionStorage.getItem("cj-results") || "null"); } catch {}
-const keepResults = () => {
-  if (!$("app").classList.contains("at-results")) return;
-  kept = { search: location.search, groups: state.groups, source: state.source, page: state.page, fixed: state.fixed, y: scrollY, my: $("main").scrollTop };
-  try { sessionStorage.setItem("cj-results", JSON.stringify(kept)); } catch {}
-};
+const keepResults = () => { if ($("app").classList.contains("at-results")) kept = { search: location.search, groups: state.groups, source: state.source, page: state.page, fixed: state.fixed, y: scrollY, my: $("main").scrollTop }; };
 
 // One page app: the search, Ask AI, and a page for every result, moving between them without a reload.
 function route() {
@@ -600,7 +589,6 @@ document.addEventListener("click", (e) => {
   if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === "_blank") return;
   if (a.hasAttribute("data-ask-instead")) { e.preventDefault(); const q = meant(); setMode("ask"); if (q) sendAsk(q); return; }
   const u = new URL(a.href, location.href);
-  if (u.origin === location.origin && READER.test(u.pathname)) { e.preventDefault(); openReader(u); return; }
   if (u.origin !== location.origin || !(isPage(u.pathname) || u.pathname === "/")) return;
   e.preventDefault();
   // A chapter turned inside the reader replaces its place, so Back still leads to the results.

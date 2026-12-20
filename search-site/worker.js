@@ -87,43 +87,6 @@ async function search(request, env, ctx) {
 
 import { ask } from "./ask.js";
 
-// The Bible reader is the CyberJudah app's own (a Bible Strong fork), served here on this
-// address, not framed and not redirected. Its pages and files come from the app's web build
-// (the cyberjudah-web Worker, or APP_ORIGIN when that binding is absent, as in local dev),
-// marked as the site's so the app shows only the reader with a Back to this site.
-const APP_SEGMENTS = new Set([
-  "_expo", "assets", "telegram.js", "manifest.webmanifest", "icon.png", "icon-192.png", "icon-512.png",
-  "strong", "concordance", "concordance-by-book", "dictionary", "dictionnary-detail", "dictionnaire",
-  "commentary", "commentary-chapter", "commentary-entry", "commentaries", "commentary-library",
-  "nave", "nave-detail", "pericope", "passage-media", "passage-media-player", "passage-resources",
-  "bible-view", "book-chapter", "book", "book-pdf", "link", "tag", "tags", "note", "entity-relations",
-  "glossary-word", "law-section", "precept", "topic", "event", "timeline", "timeline-home", "case-study",
-  "false-doctrine", "edit-study", "plan-entity", "published-note", "bible-compare-verses",
-  "toggle-compare-verses", "bible-defaults", "bible-share-options", "bible-verse-links",
-  "bible-verse-notes", "word-annotations", "lexique", "highlights", "bookmarks", "studies",
-  "study-notes", "local-search", "downloads", "theme",
-]);
-
-export function isAppPath(pathname) {
-  const parts = pathname.split("/").filter(Boolean);
-  if (parts[0] === "bible") return parts.length >= 3; // /bible and /bible/<book> are the site's
-  return parts.length > 0 && APP_SEGMENTS.has(parts[0]);
-}
-
-async function fromApp(request, env) {
-  const url = new URL(request.url);
-  const target = new URL(url.pathname + url.search, env.APP_ORIGIN || "https://web.cyberjudah.io");
-  const init = { method: request.method, headers: request.headers, redirect: "manual" };
-  const res = env.WEB_APP ? await env.WEB_APP.fetch(new Request(target, init)) : await fetch(target, init);
-  const out = new Response(res.body, res);
-  out.headers.delete("content-security-policy");
-  out.headers.set("x-content-type-options", "nosniff");
-  if (!(res.headers.get("content-type") || "").includes("text/html")) return out;
-  return new HTMLRewriter()
-    .on("head", { element(e) { e.prepend('<meta name="cyberjudah-site" content="search">', { html: true }); } })
-    .transform(out);
-}
-
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -132,8 +95,6 @@ export default {
       res = request.method === "POST" ? await ask(request, env, json) : json({ error: "method not allowed" }, 405);
     } else if (url.pathname === "/api/search") {
       res = request.method === "GET" ? await search(request, env, ctx) : json({ error: "method not allowed" }, 405);
-    } else if (isAppPath(url.pathname)) {
-      return fromApp(request, env);
     } else {
       res = await env.ASSETS.fetch(request);
     }
