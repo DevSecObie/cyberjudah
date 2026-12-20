@@ -279,36 +279,47 @@ function pager(g) {
     + (g.total > (n + 1) * 20 ? `<button type="button" class="gs-more" data-page="${n + 1}">More results</button>` : "");
 }
 
+// A result in a Material 3 list: a leading picture or icon, the title, who and when, then a line or two.
+const KIND_ICON = { verse: "book", class: "book", captains: "book", study: "book", history: "book", encyclopedia: "book", precept: "check", law: "check", case: "arrowUpRight" };
+function item(kind, h) {
+  const meta = [h.teacher, day(h.date)].filter(Boolean).join(" · ");
+  const lead = h.video ? `<span class="rs-pic"><img src="${esc(thumb(h.video))}" alt="" loading="lazy"></span>` : `<span class="rs-ic" aria-hidden="true">${icon(KIND_ICON[kind] || "arrowUpRight", 20)}</span>`;
+  const text = kind === "verse" ? `<span class="rs-kjv">${marked(h.snippet || "")}</span>` : h.snippet && /\u0001/.test(h.snippet) ? `<span class="rs-snip">${marked(h.snippet)}</span>` : h.sub ? `<span class="rs-snip">${esc(h.sub)}</span>` : "";
+  return `<li><a class="rs-item" href="${esc(href(h.url))}">${lead}<span class="rs-body"><span class="rs-title">${marked(h.title)}${kind === "verse" ? ` <em>KJV</em>` : ""}</span>${meta ? `<span class="rs-meta">${esc(meta)}</span>` : ""}${text}</span></a></li>`;
+}
+
+// The results, as before the web-search look: one section per kind (Scripture, Classes, ...), each a
+// card of results with See all; inside one kind, its sort and teacher, pages, and the way back to all.
 function render() {
   const { kind, q } = state;
   const groups = onlyExact(state.groups, q);
   state.fixed = kind ? state.fixed : correctionOf(q, groups);
   const box = $("results");
-  const tabs = [["", "All"], ...KINDS.filter(([k]) => kind === k || groups.some((g) => g.kind === k))];
   const teachers = (state.teachers = state.teacher && state.teachers.length ? state.teachers : kind === "class" || !kind ? [...new Set([...(groups.find((g) => g.kind === "class")?.teachers || []), ...(state.teacher ? [state.teacher] : [])])].sort(byTeacher) : []);
   let tools = "";
   if (kind && NOTES.has(kind)) {
-    tools += `<label class="gs-tool">Sort <select id="sort" aria-label="Sort"><option value=""${state.sort ? "" : " selected"}>Best match</option><option value="new"${state.sort ? " selected" : ""}>Newest</option></select></label>`;
-    if (kind === "class" && teachers.length) tools += `<label class="gs-tool">Teacher <select id="teacher" aria-label="Teacher">${["", ...teachers].map((t) => `<option value="${esc(t)}"${t === state.teacher ? " selected" : ""}>${esc(t || "Every teacher")}</option>`).join("")}</select></label>`;
+    tools += `<label class="rs-select"><span>Sort</span><select id="sort"><option value=""${state.sort ? "" : " selected"}>Best match</option><option value="new"${state.sort ? " selected" : ""}>Newest</option></select></label>`;
+    if (kind === "class" && teachers.length) tools += `<label class="rs-select"><span>Teacher</span><select id="teacher">${["", ...teachers].map((t) => `<option value="${esc(t)}"${t === state.teacher ? " selected" : ""}>${esc(t || "Every teacher")}</option>`).join("")}</select></label>`;
   }
-  const head = `<nav class="gs-tabs" aria-label="Limit the results to">${tabs.map(([k, l]) => `<button type="button" data-kind="${k}" class="${k === kind ? "on" : ""}" aria-pressed="${k === kind}">${esc(l)}</button>`).join("")}${webLink(q, "Web")}</nav>${tools ? `<div class="gs-tools">${tools}</div>` : ""}`;
+  const back = kind ? `<div class="rs-bar"><button type="button" class="rs-chip" data-kind="">${icon("chevron", 16, "rs-flip")}<span>All results</span></button>${tools}</div>` : "";
   const ask = `<a class="gs-ask" href="/" data-ask-instead>${icon("sparkle", 16)}<span>Ask CyberJudah AI: <b>${esc(meant())}</b></span>${icon("chevron", 14)}</a>`;
-  if (!groups.length) { box.innerHTML = `<div class="gs">${head}<div class="gs-cols"><div class="gs-main"><p class="gs-none">Nothing in the library matches <b>${esc(q)}</b>${kind ? ` in ${esc(LABEL[kind] || kind)}` : ""}${state.teacher ? ` from ${esc(state.teacher)}` : ""}.</p><ul class="gs-tips"><li>Check the spelling.</li><li>Try fewer or other words.</li><li>Ask CyberJudah AI in your own words.</li><li>Or look outside the library.</li></ul><div class="gs-outs">${ask}${webLink(q, `Search the web for “${q}”`)}</div></div></div></div>`; return; }
+  const outs = `<div class="gs-outs">${ask}${webLink(q, `Search the web for “${q}”`)}</div>`;
+  if (!groups.length) { box.innerHTML = `<div class="gs rs">${back}<div class="gs-cols"><div class="gs-main"><div class="rs-empty"><p class="gs-none">Nothing in the library matches <b>${esc(q)}</b>${kind ? ` in ${esc(LABEL[kind] || kind)}` : ""}${state.teacher ? ` from ${esc(state.teacher)}` : ""}.</p><ul class="gs-tips"><li>Check the spelling.</li><li>Try fewer or other words.</li><li>Ask CyberJudah AI in your own words.</li><li>Or look outside the library.</li></ul></div>${outs}</div></div></div>`; return; }
   const top = kind ? null : topOf(groups, q);
   const fix = state.fixed ? `<p class="gs-fix">Showing results for <a href="/?${esc(new URLSearchParams({ q: state.fixed }))}"><b>${esc(state.fixed)}</b></a>. No exact match for <i>${esc(q)}</i>.</p>` : "";
   const exact = groups.find((g) => g.kind === "verse")?.exact ? `<p class="gs-fix gs-exact">The exact verse${exactRef(q).to > exactRef(q).from ? "s" : ""} for <b>${esc(q)}</b>.</p>` : "";
   let main = `${fix}${exact}<div class="gs-phone-top" data-kp-phone>${top?.kind === "verse" ? topCard(top) : ""}</div>`;
   for (const g of groups) {
-    const hits = g.hits;
-    if (!hits.length) continue;
-    main += hits.map((h) => result(g.kind, h)).join("");
-    if (!kind && g.total > hits.length) main += `<button type="button" class="gs-moreof" data-kind="${g.kind}">More from ${esc(g.label || LABEL[g.kind] || g.kind)} ›</button>`;
-    if (kind) main += pager(g);
+    if (!g.hits.length) continue;
+    const label = g.label || LABEL[g.kind] || g.kind;
+    const all = !kind && g.total > g.hits.length ? `<button type="button" class="rs-all" data-kind="${g.kind}" aria-label="See all ${esc(label)}">See all ${icon("chevron", 16)}</button>` : "";
+    const count = g.total ? `<span class="rs-count">${g.total.toLocaleString("en-US")}</span>` : "";
+    main += `<section class="rs-group g-${g.kind}" aria-labelledby="rs-h-${g.kind}"><header class="rs-head"><h2 id="rs-h-${g.kind}">${esc(label)}</h2>${count}${all}</header><ul class="rs-card">${g.hits.map((h) => item(g.kind, h)).join("")}</ul>${kind ? pager(g) : ""}</section>`;
   }
   if (state.source === "pagefind") main += `<p class="gs-note">The backup search is answering. Results are fuller when the main search is back.</p>`;
-  main += `<div class="gs-outs">${ask}${webLink(q, `Search the web for “${q}”`)}</div>`;
+  main += outs;
   const side = `<div data-kp>${top && !kind ? topCard(top) : ""}</div><div class="gs-chat" data-chat>${chatBox(meant())}</div>`;
-  box.innerHTML = `<div class="gs">${head}<div class="gs-cols"><div class="gs-main">${main}</div><aside class="gs-side" aria-label="About this search">${side}</aside></div></div>`;
+  box.innerHTML = `<div class="gs rs">${back}<div class="gs-cols"><div class="gs-main">${main}</div><aside class="gs-side" aria-label="About this search">${side}</aside></div></div>`;
   // A person or place named exactly gets a panel (fills in when its data arrives).
   const mine = seq;
   if (!kind && !state.page) panelFor(meant()).then((html) => { if (!html || mine !== seq) return; for (const el of box.querySelectorAll("[data-kp], [data-kp-phone]")) el.innerHTML = html; }).catch(() => {});
