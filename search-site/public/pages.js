@@ -495,9 +495,8 @@ export async function openScripture(path, hash = "") {
     const k = await get(`/api/kjv/${slug}/${ch}.json`);
     const ref = `${k.book} ${ch}${from ? `:${from}${to > from ? `-${to}` : ""}` : ""}`;
     const verses = k.verses.map((v) => `<p class="pg-sv${v.verse >= from && v.verse <= to ? " on" : ""}" id="sv${v.verse}"><sup>${v.verse}</sup> ${esc(v.text)}</p>`).join("");
-    sheet.innerHTML = `<div class="pg-sheet-in"><header class="pg-sheet-head"><span class="pg-sheet-grab" aria-hidden="true"></span><h2 id="pg-sheet-title">${esc(ref)}</h2><span class="pg-sheet-kjv">KJV</span><button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button></header>
-      <div class="pg-sheet-text">${verses}</div>
-      <footer class="pg-sheet-foot"><a class="pg-sheet-go" href="/bible/${esc(slug)}/${esc(ch)}${from ? `#v${from}` : ""}">Open ${esc(k.book)} ${esc(ch)}</a></footer></div>`;
+    sheet.innerHTML = `<div class="pg-sheet-in"><header class="pg-sheet-head"><span class="pg-sheet-grab" aria-hidden="true"></span><h2 id="pg-sheet-title">${esc(ref)}</h2><span class="pg-sheet-kjv">KJV</span><a class="pg-sheet-go" href="/bible/${esc(slug)}/${esc(ch)}${from ? `#v${from}` : ""}">Open chapter</a><button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button></header>
+      <div class="pg-sheet-text">${verses}</div></div>`;
     if (from) sheet.querySelector(`#sv${from}`)?.scrollIntoView({ block: "center" });
   } catch {
     sheet.innerHTML = `<div class="pg-sheet-in"><p class="pg-none">This scripture couldn't load. <button type="button" data-close>Close</button></p></div>`;
