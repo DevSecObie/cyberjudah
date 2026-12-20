@@ -86,10 +86,52 @@ function topOf(groups, q) {
   return groups[0] ? { kind: groups[0].kind, h: groups[0].hits[0] } : null;
 }
 
+// "Genesis 1:1" finds Genesis 1:1, not 1:10-1:19 too: when the query names a verse or a range,
+// only those verses stay in the Scripture results (the chapter is one tap away).
+function exactRef(q) {
+  const m = /^\s*((?:[1-4]\s*)?[a-z][a-z. ]*?)\s+(\d+)\s*:\s*(\d+)(?:\s*-\s*(\d+))?\s*$/i.exec(q);
+  if (!m) return null;
+  return { book: m[1].replace(/\s+/g, " ").trim().toLowerCase(), ch: Number(m[2]), from: Number(m[3]), to: Number(m[4] || m[3]) };
+}
+function onlyExact(groups, q) {
+  const r = exactRef(q); if (!r) return groups;
+  return groups.map((g) => {
+    if (g.kind !== "verse") return g;
+    const keep = g.hits.filter((h) => { const t = /^(.*\S)\s+(\d+):(\d+)$/.exec(plain(h.title)); return t && t[1].toLowerCase() === r.book && Number(t[2]) === r.ch && Number(t[3]) >= r.from && Number(t[3]) <= r.to; });
+    return keep.length ? { ...g, hits: keep, total: keep.length, exact: true } : g;
+  });
+}
+
+// A misspelt word ("Mosis") is matched by the search as the word it meant ("Moses"): the words the
+// results mark show it. The page says so, and the person panel and AI prompts use the correction.
+function lev(a, b) {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  return d[a.length][b.length];
+}
+function correctionOf(q, groups) {
+  const seen = new Map();
+  for (const g of groups) for (const h of g.hits.slice(0, 4)) for (const m of `${h.title} ${h.snippet || ""}`.matchAll(/\u0001([^\u0002]+)\u0002/g)) {
+    for (const w of m[1].toLowerCase().match(/[a-z']+/g) || []) seen.set(w, (seen.get(w) || 0) + 1);
+  }
+  let changed = false;
+  const out = q.replace(/[A-Za-z']{3,}/g, (w) => {
+    const low = w.toLowerCase(); if (seen.has(low)) return w;
+    let best = "", n = 0;
+    for (const [t, c] of seen) { if (t.length < 3 || Math.abs(t.length - low.length) > 2) continue; const d = lev(low, t); if (d <= (low.length > 5 ? 2 : 1) && c > n) { best = t; n = c; } }
+    if (!best) return w;
+    changed = true;
+    return w[0] === w[0].toUpperCase() ? best[0].toUpperCase() + best.slice(1) : best;
+  });
+  return changed && out.toLowerCase() !== q.toLowerCase() ? out : "";
+}
+const meant = () => state.fixed || state.q;
+
 function topCard(top) {
   if (!top) return "";
   const { kind, h } = top;
-  if (kind === "verse") return `<a class="tg-ref sr-top" href="${esc(href(h.url))}"><span class="tg-ref-head">${marked(h.title)} <em>KJV</em></span><span class="tg-ref-text">${marked(h.snippet || "")}</span><span class="tg-ref-go">Read the chapter ${icon("chevron", 14)}</span></a>`;
+  if (kind === "verse") return `<a class="tg-ref sr-top" href="${esc(href(h.url))}"><span class="tg-ref-head">${marked(h.title)} <em>KJV</em></span> <span class="tg-ref-text">${marked(h.snippet || "")}</span> <span class="tg-ref-go">Read the whole chapter ${icon("chevron", 14)}</span></a>`;
   const meta = [h.teacher, day(h.date)].filter(Boolean).join(" · ");
   const snip = /\u0001/.test(h.snippet || "") ? `<span class="snip">${marked(h.snippet)}</span>` : "";
   return `<a class="tg-ref sr-top cls" href="${esc(href(h.url))}">${h.video ? `<span class="pic"><img src="${esc(thumb(h.video))}" alt="" loading="lazy"></span>` : ""}<span class="tg-ref-head">${esc(LABEL[kind] || "Top result")}</span><b>${marked(h.title)}</b>${meta ? `<small>${esc(meta)}</small>` : ""}${snip}<span class="tg-ref-go">Read the class notes ${icon("chevron", 14)}</span></a>`;
@@ -147,7 +189,7 @@ function turnHtml(t, i) {
   const body = t.error ? `<p class="tg-error">${esc(SAY[t.error] || SAY.default)} <a href="${esc(askLink(t.q))}" target="_blank" rel="noopener">Open in Telegram</a></p>`
     : answer ? `<div class="prose">${md(answer, t.sources)}</div>` : `<div class="uv-dots" role="status" aria-label="Loading"><i></i><i></i><i></i><i></i><i></i></div>`;
   const used = t.done && !t.error ? (t.sources || []).filter((s) => new RegExp(`\\[${s.n}\\]`).test(t.a)) : [];
-  const srcs = used.length ? `<ol class="sr-srcs">${used.map((s) => `<li value="${s.n}"><a href="${esc(href(s.url))}">${esc(s.title)}</a>${s.teacher ? ` <small>${esc(s.teacher)}</small>` : ""}</li>`).join("")}</ol>` : "";
+  const srcs = used.length ? `<div class="sr-srcs-h">Sources</div><ol class="sr-srcs">${used.map((s) => `<li><a href="${esc(href(s.url))}"><span class="sr-srcs-n">${s.n}</span><span class="sr-srcs-t"><b>${esc(s.title)}</b>${s.teacher ? `<small>${esc(s.teacher)}</small>` : ""}</span></a></li>`).join("")}</ol>` : "";
   const next = t.done && followups.length && i === chat.turns.length - 1 ? `<div class="sr-chat-ideas">${followups.map((f) => `<button type="button" data-ask="${esc(f)}" data-send="1">${esc(f)}</button>`).join("")}</div>` : "";
   return `<div class="tg-q"><div>${esc(t.q)}</div></div><div class="sr-ans" id="ans-${i}">${body}${srcs}</div>${next}`;
 }
@@ -166,9 +208,23 @@ function chatBox(q) {
 function drawChat() {
   for (const el of document.querySelectorAll("[data-chat]")) {
     const keep = el.querySelector("textarea")?.value || "";
-    el.innerHTML = chatBox(state.q);
+    el.innerHTML = chatBox(meant());
     el.querySelector("textarea").value = keep;
     const log = el.querySelector(".sr-chat-log"); if (log) log.scrollTop = log.scrollHeight;
+  }
+}
+
+// While an answer streams, only its text changes: the box, the field and the list keep their place,
+// so nothing flashes or jumps. The whole box is drawn again only when a turn starts or ends.
+function drawAnswer() {
+  const i = chat.turns.length - 1, t = chat.turns[i]; if (!t) return;
+  const { answer } = splitFollowups(t.a || "");
+  if (!answer) return;
+  for (const el of document.querySelectorAll(`[data-chat] #ans-${i}`)) {
+    let prose = el.querySelector(".prose");
+    if (!prose) { el.innerHTML = `<div class="prose"></div>`; prose = el.firstChild; }
+    prose.innerHTML = md(answer, t.sources);
+    const log = el.closest(".sr-chat-log"); if (log && log.scrollHeight - log.scrollTop - log.clientHeight < 80) log.scrollTop = log.scrollHeight;
   }
 }
 
@@ -187,7 +243,7 @@ async function sendAsk(question) {
       buf += dec.decode(value, { stream: true });
       const lines = buf.split("\n"); buf = lines.pop();
       for (const l of lines) { if (!l) continue; const m = JSON.parse(l); if (m.sources) turn.sources = m.sources; if (m.t) turn.a += m.t; }
-      if (Date.now() - last > 120) { last = Date.now(); drawChat(); }
+      if (Date.now() - last > 120) { last = Date.now(); drawAnswer(); }
     }
     if (!turn.a.trim()) turn.error = "default";
   } catch { turn.error = "default"; }
@@ -224,7 +280,9 @@ function pager(g) {
 }
 
 function render() {
-  const { groups, kind, q } = state;
+  const { kind, q } = state;
+  const groups = onlyExact(state.groups, q);
+  state.fixed = kind ? state.fixed : correctionOf(q, groups);
   const box = $("results");
   const tabs = [["", "All"], ...KINDS.filter(([k]) => kind === k || groups.some((g) => g.kind === k))];
   const teachers = (state.teachers = state.teacher && state.teachers.length ? state.teachers : kind === "class" || !kind ? [...new Set([...(groups.find((g) => g.kind === "class")?.teachers || []), ...(state.teacher ? [state.teacher] : [])])].sort(byTeacher) : []);
@@ -234,10 +292,12 @@ function render() {
     if (kind === "class" && teachers.length) tools += `<label class="gs-tool">Teacher <select id="teacher" aria-label="Teacher">${["", ...teachers].map((t) => `<option value="${esc(t)}"${t === state.teacher ? " selected" : ""}>${esc(t || "Every teacher")}</option>`).join("")}</select></label>`;
   }
   const head = `<nav class="gs-tabs" aria-label="Limit the results to">${tabs.map(([k, l]) => `<button type="button" data-kind="${k}" class="${k === kind ? "on" : ""}" aria-pressed="${k === kind}">${esc(l)}</button>`).join("")}${webLink(q, "Web")}</nav>${tools ? `<div class="gs-tools">${tools}</div>` : ""}`;
-  const ask = `<a class="gs-ask" href="/" data-ask-instead>${icon("sparkle", 16)}<span>Ask CyberJudah AI: <b>${esc(q)}</b></span>${icon("chevron", 14)}</a>`;
+  const ask = `<a class="gs-ask" href="/" data-ask-instead>${icon("sparkle", 16)}<span>Ask CyberJudah AI: <b>${esc(meant())}</b></span>${icon("chevron", 14)}</a>`;
   if (!groups.length) { box.innerHTML = `<div class="gs">${head}<div class="gs-cols"><div class="gs-main"><p class="gs-none">Nothing in the library matches <b>${esc(q)}</b>${kind ? ` in ${esc(LABEL[kind] || kind)}` : ""}${state.teacher ? ` from ${esc(state.teacher)}` : ""}.</p><ul class="gs-tips"><li>Check the spelling.</li><li>Try fewer or other words.</li><li>Ask CyberJudah AI in your own words.</li><li>Or look outside the library.</li></ul><div class="gs-outs">${ask}${webLink(q, `Search the web for “${q}”`)}</div></div></div></div>`; return; }
   const top = kind ? null : topOf(groups, q);
-  let main = `<div class="gs-phone-top" data-kp-phone>${top?.kind === "verse" ? topCard(top) : ""}</div>`;
+  const fix = state.fixed ? `<p class="gs-fix">Showing results for <a href="/?${esc(new URLSearchParams({ q: state.fixed }))}"><b>${esc(state.fixed)}</b></a>. No exact match for <i>${esc(q)}</i>.</p>` : "";
+  const exact = groups.find((g) => g.kind === "verse")?.exact ? `<p class="gs-fix gs-exact">The exact verse${exactRef(q).to > exactRef(q).from ? "s" : ""} for <b>${esc(q)}</b>.</p>` : "";
+  let main = `${fix}${exact}<div class="gs-phone-top" data-kp-phone>${top?.kind === "verse" ? topCard(top) : ""}</div>`;
   for (const g of groups) {
     const hits = g.hits;
     if (!hits.length) continue;
@@ -247,11 +307,11 @@ function render() {
   }
   if (state.source === "pagefind") main += `<p class="gs-note">The backup search is answering. Results are fuller when the main search is back.</p>`;
   main += `<div class="gs-outs">${ask}${webLink(q, `Search the web for “${q}”`)}</div>`;
-  const side = `<div data-kp>${top && !kind ? topCard(top) : ""}</div><div class="gs-chat" data-chat>${chatBox(q)}</div>`;
+  const side = `<div data-kp>${top && !kind ? topCard(top) : ""}</div><div class="gs-chat" data-chat>${chatBox(meant())}</div>`;
   box.innerHTML = `<div class="gs">${head}<div class="gs-cols"><div class="gs-main">${main}</div><aside class="gs-side" aria-label="About this search">${side}</aside></div></div>`;
   // A person or place named exactly gets a panel (fills in when its data arrives).
   const mine = seq;
-  if (!kind && !state.page) panelFor(q).then((html) => { if (!html || mine !== seq) return; for (const el of box.querySelectorAll("[data-kp], [data-kp-phone]")) el.innerHTML = html; }).catch(() => {});
+  if (!kind && !state.page) panelFor(meant()).then((html) => { if (!html || mine !== seq) return; for (const el of box.querySelectorAll("[data-kp], [data-kp-phone]")) el.innerHTML = html; }).catch(() => {});
 }
 
 const params = () => ({ q: state.q, ...(state.kind ? { kind: state.kind } : {}), ...(state.teacher ? { teacher: state.teacher } : {}), ...(state.sort ? { sort: state.sort } : {}) });
@@ -329,6 +389,10 @@ function syncTabs() {
   $("seg").classList.toggle("ask", tab === "ask"); $("seg").classList.toggle("bible", tab === "bible");
   for (const a of document.querySelectorAll(".sr-nav a")) a.toggleAttribute("aria-current", location.pathname === a.getAttribute("href") || location.pathname.startsWith(`${a.getAttribute("href")}/`));
   $("back").hidden = !isPage(location.pathname) || state.mode === "ask";
+  const toResults = !!history.state?.results;
+  $("back").querySelector("span").textContent = toResults ? "Results" : "Back";
+  $("back").setAttribute("aria-label", toResults ? "Back to results" : "Back");
+  document.dispatchEvent(new CustomEvent("cj:back", { detail: { toResults } }));
 }
 const goTo = (url) => { history.pushState({ inSite: true }, "", url); route(); };
 
@@ -435,6 +499,10 @@ fetch(`${DATA}/api/stats.json`).then((r) => r.json()).then((s) => {
 // A missing thumbnail is dropped (CSP allows no inline handlers).
 document.addEventListener("error", (e) => { if (e.target instanceof HTMLImageElement) e.target.remove(); }, true);
 
+// Back to results finds them as they were: the same query, filter, page and scroll position.
+let kept = null;
+const keepResults = () => { if ($("app").classList.contains("at-results")) kept = { search: location.search, groups: state.groups, source: state.source, page: state.page, fixed: state.fixed, y: scrollY, my: $("main").scrollTop }; };
+
 // One page app: the search, Ask AI, and a page for every result, moving between them without a reload.
 function route() {
   if (isPage(location.pathname)) {
@@ -448,17 +516,27 @@ function route() {
   const start = new URLSearchParams(location.search);
   state.q = (start.get("q") || "").trim(); state.kind = start.get("kind") || ""; state.teacher = start.get("teacher") || ""; state.sort = start.get("sort") === "new" ? "new" : ""; state.page = 0; state.groups = [];
   $("q").value = state.q;
-  if (state.q) run(false); else show("home");
+  if (state.q && kept && kept.search === location.search) {
+    Object.assign(state, { groups: kept.groups, source: kept.source, page: kept.page });
+    show("results"); render();
+    // Put the page back where it was, again once pictures above have taken their room.
+    const { y, my } = kept, put = () => { scrollTo(0, y); $("main").scrollTo(0, my); };
+    requestAnimationFrame(put); setTimeout(put, 120); setTimeout(put, 400);
+  } else if (state.q) run(false); else show("home");
   syncTabs();
 }
 document.addEventListener("click", (e) => {
   const a = e.target.closest("a[href]");
   if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === "_blank") return;
-  if (a.hasAttribute("data-ask-instead")) { e.preventDefault(); const q = state.q; setMode("ask"); if (q) sendAsk(q); return; }
+  if (a.hasAttribute("data-ask-instead")) { e.preventDefault(); const q = meant(); setMode("ask"); if (q) sendAsk(q); return; }
   const u = new URL(a.href, location.href);
   if (u.origin !== location.origin || !(isPage(u.pathname) || u.pathname === "/")) return;
   e.preventDefault();
-  history.pushState({ inSite: true }, "", u);
+  // A chapter turned inside the reader replaces its place, so Back still leads to the results.
+  if (a.hasAttribute("data-replace")) { history.replaceState(history.state, "", u); route(); return; }
+  const from = $("app").classList.contains("at-results") ? location.pathname + location.search : history.state?.from;
+  keepResults();
+  history.pushState({ inSite: true, ...(from ? { from } : {}), ...(from && $("app").classList.contains("at-results") ? { results: true } : {}) }, "", u);
   route();
 });
 addEventListener("popstate", route);

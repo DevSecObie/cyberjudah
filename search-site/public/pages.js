@@ -133,11 +133,18 @@ function teachingFor(c, v) {
   return { commentary, precepts, read };
 }
 
+// A class's point often opens with the verse's own words, then a colon: those words are set as
+// scripture (serif, gold) and the class's teaching after them as commentary.
+function pointHtml(p) {
+  const m = /^\s*["“]?([^:"”]{6,160}?)["”]?:\s+([\s\S]+)$/.exec(String(p));
+  if (m && /^[A-Z]/.test(m[1]) && !/\b(I|we|you|he|she)\b'/.test(m[1])) return `<p><q class="pg-scr">${esc(m[1])}</q> ${esc(m[2])}</p>`;
+  return `<p>${esc(p)}</p>`;
+}
 function verseDetail(c, people, places, v, set = new Set()) {
   const { commentary, precepts, read } = teachingFor(c, v);
   const from = (n, t, ts) => n ? `<a class="pg-from" href="${esc(n.url)}${t ? `?t=${t}` : ""}">${esc(n.label || n.title)}</a> <small>${meta(n.teacher, day(n.date), ts)}</small>` : "";
   const parts = [];
-  if (commentary.length) parts.push(`<h3>What the classes taught</h3>` + commentary.map((x) => `<div class="pg-point">${(x.points || []).map((p) => `<p>${esc(p)}</p>`).join("")}<div class="pg-cite">${from(x.note, x.t, x.ts)}</div></div>`).join(""));
+  if (commentary.length) parts.push(`<h3>What the classes taught</h3>` + commentary.map((x) => `<div class="pg-point">${(x.points || []).map(pointHtml).join("")}<div class="pg-cite">${from(x.note, x.t, x.ts)}</div></div>`).join(""));
   if (precepts.length) parts.push(`<h3>Precepts</h3>` + precepts.map((x) => `<div class="pg-point"><a class="pg-ref-label" href="${esc(x.ref?.url)}">${esc(x.ref?.label)}</a>${x.kjv ? `<p class="pg-kjv">${esc(x.kjv)}</p>` : ""}${x.text ? `<p>${esc(x.text)}</p>` : ""}<div class="pg-cite">${from(x.note, 0, x.ts)}</div></div>`).join(""));
   const who = [...people.map((p) => ["people", p]), ...places.map((p) => ["places", p])].filter(([, p]) => p.verses?.includes(v));
   if (who.length) parts.push(`<h3>People and places</h3><p class="pg-chips">${who.map(([k, p]) => `<a class="pg-who" href="/${k}/${esc(p.id)}">${k === "people" ? avatar(set, p.id, p.name, 24) : ""}${esc(p.name)}</a>`).join("")}</p>`);
@@ -508,7 +515,7 @@ export async function openScripture(path, hash = "") {
 document.addEventListener("click", (e) => {
   const a = e.target.closest?.("a[href^='/bible/']");
   if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-  if (a.closest(".pg-sheet, .pg-chapter, .pg-books, .pg-chapters, .pg-pager")) return;
+  if (a.closest(".pg-sheet, .pg-chapter, .pg-books, .pg-chapters, .pg-pager, .bb-nav, .bb-side, .bb-chs, .sr-top")) return;
   const u = new URL(a.href, location.href);
   if (!SCRIPTURE.test(u.pathname)) return;
   e.preventDefault();
@@ -571,17 +578,17 @@ async function bibleReader(el, slug, n, hash = "") {
     ? `<span class="bb-w" data-s="${esc(codes.join(" "))}">${esc(w)}</span>` : esc(w)).join(" ");
   el.innerHTML = `<div class="bb${bibleState.strongs ? " bb-strongs" : ""}">
     <div class="bb-bar">
-      <button type="button" class="bb-back" data-bb-back aria-label="Back">${chev("m15 6-6 6 6 6")}</button>
+      <button type="button" class="bb-back" data-bb-back aria-label="${history.state?.results ? "Back to results" : "Back"}">${chev("m15 6-6 6 6 6")}<span>${history.state?.results ? "Results" : ""}</span></button>
       <button type="button" class="bb-pick" data-bb-pick aria-haspopup="dialog"><b>${esc(title)}</b><span>KJV</span></button>
       <button type="button" class="bb-s" data-bb-strongs aria-pressed="${bibleState.strongs}" title="Strong's on every word">S</button>
     </div>
     <div class="bb-cols"><article class="bb-text" lang="en">
       <header class="bb-head"><h1>${esc(k.book)}</h1><span class="bb-rule" aria-hidden="true"></span><p>Chapter ${ch}</p></header>
       <div class="bb-verses">${k.verses.map((v) => `<span class="bb-v" id="v${v.verse}" data-v="${v.verse}" tabindex="0" role="button" aria-label="Verse ${v.verse}"><sup>${v.verse}</sup> <span class="bb-t">${words(v)}</span></span><span class="bb-after" data-after="${v.verse}"></span> `).join("")}</div>
-      <nav class="bb-nav">${prev ? `<a href="${prev}" class="bb-prev">${chev("m15 6-6 6 6 6")}<span>Previous</span></a>` : "<span></span>"}${next ? `<a href="${next}" class="bb-next"><span>Next</span>${chev("m9 6 6 6-6 6")}</a>` : "<span></span>"}</nav>
+      <nav class="bb-nav">${prev ? `<a href="${prev}" data-replace class="bb-prev">${chev("m15 6-6 6 6 6")}<span>Previous</span></a>` : "<span></span>"}${next ? `<a href="${next}" data-replace class="bb-next"><span>Next</span>${chev("m9 6 6 6-6 6")}</a>` : "<span></span>"}</nav>
       <div class="bb-cited"></div>
     </article><aside class="bb-panel" aria-live="polite"><p class="bb-hint">Tap a verse to see what the classes taught on it, its cross-references and the Strong's of its words.</p></aside></div>
-    ${prev ? `<a class="bb-side bb-side-l" href="${prev}" aria-label="Previous chapter">${chev("m15 6-6 6 6 6")}</a>` : ""}${next ? `<a class="bb-side bb-side-r" href="${next}" aria-label="Next chapter">${chev("m9 6 6 6-6 6")}</a>` : ""}
+    ${prev ? `<a class="bb-side bb-side-l" data-replace href="${prev}" aria-label="Previous chapter">${chev("m15 6-6 6 6 6")}</a>` : ""}${next ? `<a class="bb-side bb-side-r" data-replace href="${next}" aria-label="Next chapter">${chev("m9 6 6 6-6 6")}</a>` : ""}
     <div class="bb-act" hidden><b class="bb-act-ref"></b><button type="button" data-act="study">Study</button><button type="button" data-act="copy">Copy</button><button type="button" data-act="share">Share</button><button type="button" class="bb-act-x" data-act="clear" aria-label="Clear the selection">✕</button></div>
   </div>`;
 
@@ -677,7 +684,8 @@ async function bibleReader(el, slug, n, hash = "") {
   root.querySelector("[data-bb-pick]").addEventListener("click", () => pickBook(root, bs, slug));
 
   const want = (hash || "").match(/^#v(\d+)(?:-(\d+))?$/);
-  if (want) { const a = Number(want[1]), z = Number(want[2] || want[1]); for (let v = a; v <= z; v++) sel.add(v); paint(); requestAnimationFrame(() => root.querySelector(`#v${a}`)?.scrollIntoView({ block: "center" })); }
+  // A link to a verse opens the whole chapter there, the verse marked (not selected).
+  if (want) { const a = Number(want[1]), z = Number(want[2] || want[1]); for (let v = a; v <= z; v++) root.querySelector(`#v${v}`)?.classList.add("hl"); requestAnimationFrame(() => root.querySelector(`#v${a}`)?.scrollIntoView({ block: "center" })); }
 
   await loaded;
   // Teaching cards under the verses the classes taught, Bishops first, like the app's.
@@ -692,8 +700,12 @@ async function bibleReader(el, slug, n, hash = "") {
     const who = first.note?.teacher || "";
     const text = first.points?.[0] || first.text || "";
     const more = t.commentary.length + t.precepts.length - 1;
-    slot.innerHTML = `<button type="button" class="bb-card" data-v="${v.verse}">${who ? avatarFor(data.set, who) : ""}<span class="bb-card-t"><b>${esc(who || "The classes")}</b>${more > 0 ? `<i>and more</i>` : ""}<span>${esc(first.ref?.label ? `${first.ref.label}: ${text}` : text)}</span></span></button>`;
+    const split = /^\s*["“]?([^:"”]{6,160}?)["”]?:\s+([\s\S]+)$/.exec(text);
+    const snip = first.ref?.label ? `<q class="pg-scr">${esc(first.ref.label)}</q> ${esc(text)}` : split ? `<q class="pg-scr">${esc(split[1])}</q> ${esc(split[2])}` : esc(text);
+    slot.innerHTML = `<button type="button" class="bb-card" data-v="${v.verse}">${who ? avatarFor(data.set, who) : ""}<span class="bb-card-t"><b>${esc(who || "The classes")}</b>${more > 0 ? `<i>and more</i>` : ""}<span>${snip}</span></span></button>`;
   }
+  // The cards above moved the text: bring a linked verse back into view.
+  if (want) root.querySelector(`#v${want[1]}`)?.scrollIntoView({ block: "center" });
   // The chapter's notes, Bishops first.
   const seen = new Set(); const cited = [];
   for (const x of data.c.cited_by || []) { const u = x.url.split("#")[0]; if (seen.has(u)) continue; seen.add(u); cited.push(x); }
@@ -717,7 +729,7 @@ function pickBook(root, bs, current) {
   pickDlg.onclick = (e) => {
     const b = e.target.closest("[data-book]"); if (!b) return;
     const bk = bs.find((x) => x.slug === b.dataset.book); const n = bk.chapters?.length ?? bk.chapters;
-    pickDlg.querySelector(".bb-sheet").innerHTML = `<header class="bb-ph"><button type="button" class="bb-pback" data-pback>‹ Books</button><b>${esc(bk.book)}</b><button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button></header><div class="bb-chs">${Array.from({ length: n }, (_, i) => `<a href="/bible/${esc(bk.slug)}/${i + 1}">${i + 1}</a>`).join("")}</div>`;
+    pickDlg.querySelector(".bb-sheet").innerHTML = `<header class="bb-ph"><button type="button" class="bb-pback" data-pback>‹ Books</button><b>${esc(bk.book)}</b><button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button></header><div class="bb-chs">${Array.from({ length: n }, (_, i) => `<a href="/bible/${esc(bk.slug)}/${i + 1}" data-replace>${i + 1}</a>`).join("")}</div>`;
     pickDlg.querySelector("[data-pback]").onclick = (ev) => { ev.stopPropagation(); pickDlg.querySelector(".bb-sheet").innerHTML = books(); };
   };
   if (!pickDlg.open) pickDlg.showModal();
