@@ -114,5 +114,52 @@
 /* Browse, on the front page */
 .tg.site .pg-browse { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0 0 22px; }
 @media (min-width: 700px) { .tg.site .pg-browse { grid-template-columns: repeat(6, 1fr); max-width: 760px; margin-left: auto; margin-right: auto; } }
-.tg.site .pg-browse a { display: grid; place-items: center; height: 52px; border-radius: 16px; background: var(--hig-cell); font: 600 15px var(--hig-font); color: var(--hig-label); text-decoration: none; }
+.tg.site .pg-browse a { display: grid; place-items: center; height: 48px; border-radius: 999px; background: var(--hig-cell); font: 600 15px var(--hig-font); color: var(--hig-label); text-decoration: none; }
 .tg.site .pg-browse a:hover { color: var(--hig-blue); }
+
+/* Portraits and letters */
+.tg.site .pg-av { flex: none; width: var(--s, 40px); height: var(--s, 40px); border-radius: 50%; object-fit: cover; background: var(--hig-fill); }
+.tg.site img.pg-av { width: auto; height: auto; }
+.tg.site .pg-who img.pg-av { width: 24px; height: 24px; }
+.tg.site .pg-row-av img.pg-av { width: 44px; height: 44px; }
+.tg.site .pg-av-letter { display: inline-grid; place-items: center; font: 600 calc(var(--s, 40px) * 0.45) var(--hig-font); color: var(--hig-label2); }
+.tg.site .pg-av-place { width: 44px; height: 44px; background: color-mix(in srgb, #c8962e 18%, var(--hig-cell)); -webkit-mask: none; position: relative; }
+.tg.site .pg-av-place::after { content: ""; position: absolute; inset: 14px 15px 12px; border-radius: 50% 50% 50% 0; rotate: -45deg; background: #c8962e; }
+.tg.site .pg-who { display: inline-flex; align-items: center; gap: 6px; padding-left: 4px !important; }
+.tg.site .pg-row-av { flex-direction: row !important; align-items: center; gap: 12px !important; }
+.tg.site .pg-row-av > span { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.tg.site .pg-row-av small { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tg.site .pg-person .pg-portrait { display: block; width: 128px; height: 128px; margin: 18px 4px -4px; border-radius: 50%; object-fit: cover; box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.35); }
+
+/* The place's map */
+.tg.site .pg-map { margin: 4px 0 18px; }
+.tg.site .pg-map svg { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; border-radius: 22px; }
+.tg.site .pg-map .sea { fill: #cfe3f3; }
+.tg.site .pg-map .land { fill: #f4efe2; stroke: #c9bfa6; stroke-width: 0.25; }
+.tg.site .pg-map .lake { fill: #cfe3f3; stroke: #a9c6de; stroke-width: 0.2; }
+.tg.site .pg-map .river { fill: none; stroke: #8fb6d8; stroke-width: 0.35; }
+.tg.site .pg-map .halo { fill: rgba(0, 122, 255, 0.18); }
+.tg.site .pg-map .pin { fill: #007aff; stroke: #fff; stroke-width: 0.6; }
+.tg.site .pg-map text { font: 600 4px var(--hig-font); fill: #1c1c1e; paint-order: stroke; stroke: #fff; stroke-width: 0.9px; }
+.tg.site .pg-map figcaption { margin: 8px 4px 0; font: 400 13px var(--hig-font); color: var(--hig-label2); }
+@media (prefers-color-scheme: dark) {
+  .tg.site .pg-map .sea, .tg.site .pg-map .lake { fill: #0d2235; }
+  .tg.site .pg-map .land { fill: #2a2a2d; stroke: #4a4a4f; }
+  .tg.site .pg-map .river { stroke: #2e5a80; }
+  .tg.site .pg-map text { fill: #fff; stroke: #000; }
+}
+.tg.site .pg-av.s24 { --s: 24px; } .tg.site .pg-av.s40 { --s: 40px; } .tg.site .pg-av.s44 { --s: 44px; }
+
+/* Home: each latest class is its own capsule, like the browse buttons. */
+.tg.site #latest { display: grid; gap: 10px; background: none !important; box-shadow: none !important; border: 0 !important; overflow: visible; }
+.tg.site #latest > .tg-hit { border-radius: 999px; background: var(--hig-cell, #fff); box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 6px 18px rgba(0,0,0,.05); padding: 8px 22px 8px 8px; align-items: center; min-height: 72px; }
+.tg.site #latest > .tg-hit::after, .tg.site #latest > .tg-hit::before { display: none; }
+.tg.site #latest > .tg-hit .thumb { border-radius: 999px; overflow: hidden; }
+.tg.site #latest > .tg-hit .thumb img { border-radius: 999px; }
+.tg.site #latest > .tg-hit .lines b { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* "Opens": the chapters a class opens, as capsules. */
+.tg.site .pg-body .opens { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 4px 0 8px; }
+.tg.site .pg-body .opens > b { width: 100%; font-size: 13px; font-weight: 600; letter-spacing: .02em; text-transform: uppercase; color: var(--hig-secondary, #8a8a8e); }
+.tg.site .pg-body .opens > a { display: inline-flex; align-items: center; height: 36px; padding: 0 16px; border-radius: 999px; background: var(--hig-cell, #fff); box-shadow: 0 1px 2px rgba(0,0,0,.06); text-decoration: none; font-size: 15px; font-weight: 500; }
+.tg.site .pg-body .opens > i { font-size: 14px; color: var(--hig-secondary, #8a8a8e); padding-left: 4px; }

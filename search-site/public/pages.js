@@ -82,6 +82,8 @@ function renderBody(md, videoId) {
   // A timestamp into this class's own recording plays it here, at that moment.
   html = html.replace(/<a href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})&amp;t=(\d+)s">([^<]*)<\/a>/g, (m, id, t, label) =>
     id === videoId ? `<button type="button" class="pg-time" data-t="${t}">${label}</button>` : `<a href="${esc(`https://www.youtube.com/watch?v=${id}&t=${t}s`)}" target="_blank" rel="noopener">${label}</a>`);
+  // The chapters a class opens show as capsules, without the dot separators.
+  html = html.replace(/<span class="opens">([\s\S]*?)<\/span>/g, (m, inner) => `<span class="opens">${inner.replace(/\s+·\s+/g, " ")}</span>`);
   return html;
 }
 
@@ -126,14 +128,14 @@ function teachingFor(c, v) {
   return { commentary, precepts, read };
 }
 
-function verseDetail(c, people, places, v) {
+function verseDetail(c, people, places, v, set = new Set()) {
   const { commentary, precepts, read } = teachingFor(c, v);
   const from = (n, t, ts) => n ? `<a class="pg-from" href="${esc(n.url)}${t ? `?t=${t}` : ""}">${esc(n.label || n.title)}</a> <small>${meta(n.teacher, day(n.date), ts)}</small>` : "";
   const parts = [];
   if (commentary.length) parts.push(`<h3>What the classes taught</h3>` + commentary.map((x) => `<div class="pg-point">${(x.points || []).map((p) => `<p>${esc(p)}</p>`).join("")}<div class="pg-cite">${from(x.note, x.t, x.ts)}</div></div>`).join(""));
   if (precepts.length) parts.push(`<h3>Precepts</h3>` + precepts.map((x) => `<div class="pg-point"><a class="pg-ref-label" href="${esc(x.ref?.url)}">${esc(x.ref?.label)}</a>${x.kjv ? `<p class="pg-kjv">${esc(x.kjv)}</p>` : ""}${x.text ? `<p>${esc(x.text)}</p>` : ""}<div class="pg-cite">${from(x.note, 0, x.ts)}</div></div>`).join(""));
   const who = [...people.map((p) => ["people", p]), ...places.map((p) => ["places", p])].filter(([, p]) => p.verses?.includes(v));
-  if (who.length) parts.push(`<h3>People and places</h3><p class="pg-chips">${who.map(([k, p]) => `<a href="/${k}/${esc(p.id)}">${esc(p.name)}</a>`).join("")}</p>`);
+  if (who.length) parts.push(`<h3>People and places</h3><p class="pg-chips">${who.map(([k, p]) => `<a class="pg-who" href="/${k}/${esc(p.id)}">${k === "people" ? avatar(set, p.id, p.name, 24) : ""}${esc(p.name)}</a>`).join("")}</p>`);
   if (read.length) parts.push(`<h3>Read in class</h3><div class="pg-reads">${read.slice(0, 40).map((x) => x.url
     ? `<a href="${esc(x.url)}?t=${x.t || 0}"><b>${esc(x.title)}</b><small>${meta(x.teacher, day(x.date), x.ts)}</small></a>`
     : `<span><b>${esc(x.title)}</b><small>${meta(x.teacher, day(x.date), x.ts)}</small></span>`).join("")}</div>`);
@@ -162,24 +164,25 @@ async function chapter(el, path, params, [slug, n], hash) {
     const btn = row.querySelector(".pg-vbtn"); const det = row.querySelector(".pg-vdetail");
     const show = btn.getAttribute("aria-expanded") !== "true";
     btn.setAttribute("aria-expanded", String(show)); det.hidden = !show; row.classList.toggle("on", show);
-    if (show) det.innerHTML = data ? verseDetail(data.c, data.people, data.places, v) : loading;
+    if (show) det.innerHTML = data ? verseDetail(data.c, data.people, data.places, v, data.set) : loading;
     if (scroll) row.scrollIntoView({ block: "center" });
   };
   el.querySelector(".pg-verses").addEventListener("click", (e) => { const b = e.target.closest(".pg-vbtn"); if (b) open(Number(b.dataset.v)); });
   if (want) { el.querySelector(`#v${want}`)?.classList.add("hl"); open(want, true); }
 
-  const [c, people, places] = await Promise.all([
+  const [c, people, places, set] = await Promise.all([
     get(`/api/concordance/${slug}/${ch}.json`).catch(() => ({})),
     get(`/api/people/by-chapter/${slug}/${ch}.json`).catch(() => []),
     get(`/api/places/by-chapter/${slug}/${ch}.json`).catch(() => []),
+    portraitSet(),
   ]);
-  data = { c, people, places };
+  data = { c, people, places, set };
   // A gold mark on every verse the classes taught or read.
   for (const v of k.verses) {
     const t = teachingFor(c, v.verse);
     if (t.commentary.length || t.precepts.length || t.read.length) el.querySelector(`#v${v.verse}`)?.classList.add("taught");
   }
-  for (const row of el.querySelectorAll(".pg-v.on")) row.querySelector(".pg-vdetail").innerHTML = verseDetail(c, people, places, Number(row.id.slice(1)));
+  for (const row of el.querySelectorAll(".pg-v.on")) row.querySelector(".pg-vdetail").innerHTML = verseDetail(c, people, places, Number(row.id.slice(1)), set);
   // The chapter's study note, and every note that cites the chapter, Bishops first.
   const seen = new Set(); const cited = [];
   for (const x of c.cited_by || []) { if (seen.has(x.url.split("#")[0])) continue; seen.add(x.url.split("#")[0]); cited.push(x); }
@@ -241,6 +244,33 @@ async function topic(el, path, params, [slug]) {
 
 // ---------- people and places ----------
 
+// The approved People portraits (copied from the app with their list); anyone else gets a letter.
+let portraits;
+const portraitSet = () => (portraits ??= fetch("/people/portraits.json").then((r) => r.json()).then((d) => new Set(d.ids)).catch(() => new Set()));
+const initial = (name) => (String(name).replace(/^(the|a|an)\s+/i, "").match(/[A-Za-z]/)?.[0] ?? "?").toUpperCase();
+function avatar(set, id, name, size = 40) {
+  if (set.has(id)) return `<img class="pg-av" src="/people/${esc(id)}-${size * 2 <= 128 ? 128 : 256}.webp" alt="" width="${size}" height="${size}" loading="lazy">`;
+  return `<span class="pg-av pg-av-letter s${size}" aria-hidden="true">${esc(initial(name))}</span>`;
+}
+
+// The map of the Bible lands (public/map/base.json, Natural Earth, public domain) with the place's pin.
+let base;
+const baseMap = () => (base ??= fetch("/map/base.json").then((r) => r.json()));
+async function mapOf(pin, name) {
+  if (!pin) return "";
+  const m = await baseMap().catch(() => null); if (!m) return "";
+  const { west, east, south, north, k, cos } = m.box;
+  if (pin.lon < west || pin.lon > east || pin.lat < south || pin.lat > north) return "";
+  const x = (pin.lon - west) * k * cos, y = (north - pin.lat) * k;
+  const w = 150, h = 100; // about 17 by 10 degrees around the pin
+  const vx = Math.min(Math.max(x - w / 2, 0), m.width - w), vy = Math.min(Math.max(y - h / 2, 0), m.height - h);
+  return `<figure class="pg-map"><svg viewBox="${vx.toFixed(1)} ${vy.toFixed(1)} ${w} ${h}" role="img" aria-label="${esc(name)} on the map">
+    <rect x="${vx}" y="${vy}" width="${w}" height="${h}" class="sea"/><path class="land" d="${m.land}"/><path class="lake" d="${m.lakes}"/><path class="river" d="${m.rivers}"/>
+    <circle class="halo" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.5"/><circle class="pin" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="1.8"/>
+    <text x="${(x + 3.6).toFixed(1)}" y="${(y - 3).toFixed(1)}">${esc(name)}</text></svg>
+    <figcaption>${Math.abs(pin.lat).toFixed(2)}° ${pin.lat >= 0 ? "N" : "S"}, ${Math.abs(pin.lon).toFixed(2)}° ${pin.lon >= 0 ? "E" : "W"} · where Wikidata has the exact place</figcaption></figure>`;
+}
+
 // "genesis/29/35" -> "Genesis 29:35", linked to the verse on its chapter page.
 async function verseLinks(keys, max = 36) {
   const bs = await allBooks();
@@ -250,18 +280,18 @@ async function verseLinks(keys, max = 36) {
   const rest = keys.slice(max).map(a).join("");
   return `<div class="pg-refs">${shown}${rest ? `<details class="pg-moreless"><summary>Show every verse</summary>${rest}</details>` : ""}</div>`;
 }
-const family = (title, xs = []) => (xs.length ? `<div class="pg-fam"><span>${esc(title)}</span><p class="pg-chips">${xs.map((x) => `<a href="/people/${esc(x.id)}">${esc(x.name)}</a>`).join("")}</p></div>` : "");
+const family = (set, title, xs = []) => (xs.length ? `<div class="pg-fam"><span>${esc(title)}</span><p class="pg-chips">${xs.map((x) => `<a class="pg-who" href="/people/${esc(x.id)}">${avatar(set, x.id, x.name, 24)}${esc(x.name)}</a>`).join("")}</p></div>` : "");
 const taughtList = (xs = []) => xs.slice().sort(byRank((x) => x.note?.teacher)).map((x) => `<div class="pg-point"><a class="pg-ref-label" href="${esc(x.url)}">${esc(x.verse)}</a>${(x.points || []).map((p) => `<p>${esc(p)}</p>`).join("")}<div class="pg-cite">${x.note ? `<a class="pg-from" href="${esc(x.note.url)}${x.t ? `?t=${x.t}` : ""}">${esc(x.note.label)}</a> <small>${meta(x.note.teacher, day(x.note.date), x.ts)}</small>` : ""}</div></div>`);
 const capped = (rows, n = 12) => rows.length <= n ? rows.join("") : rows.slice(0, n).join("") + `<details class="pg-moreless"><summary>Show more</summary>${rows.slice(n).join("")}</details>`;
 
 async function person(el, path, params, [id]) {
-  const p = await get(`/api/people/${id}.json`);
+  const [p, set] = await Promise.all([get(`/api/people/${id}.json`), portraitSet()]);
   document.title = `${p.name} · CyberJudah`;
   const also = (p.names || []).filter((n) => n !== p.name);
-  const fam = [family("Father", p.father), family("Mother", p.mother), family("Brothers and sisters", p.siblings), family("Wives and husbands", p.partners),
-    family("Children", p.children), family("Line", p.line), family("Descendants", p.descendants), family("The same person", p.same)].join("");
+  const fam = [family(set, "Father", p.father), family(set, "Mother", p.mother), family(set, "Brothers and sisters", p.siblings), family(set, "Wives and husbands", p.partners),
+    family(set, "Children", p.children), family(set, "Line", p.line), family(set, "Descendants", p.descendants), family(set, "The same person", p.same)].join("");
   const classes = (p.classes || []).slice().sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
-  el.innerHTML = `<article class="pg">${head(p.type === "Female" ? "Woman of the Bible" : p.type === "Male" ? "Man of the Bible" : "Person of the Bible", p.name, esc(p.description))}
+  el.innerHTML = `<article class="pg pg-person">${set.has(p.id) ? `<img class="pg-portrait" src="/people/${esc(p.id)}-256.webp" alt="${esc(p.name)}, an artistic representation" width="128" height="128">` : ""}${head(p.type === "Female" ? "Woman of the Bible" : p.type === "Male" ? "Man of the Bible" : "Person of the Bible", p.name, esc(p.description))}
     ${also.length || p.tribe ? `<p class="pg-sub pg-aka">${also.length ? `Also called ${also.map(esc).join(", ")}` : ""}${also.length && p.tribe ? " · " : ""}${esc(p.tribe || "")}</p>` : ""}
     ${fam ? section("Family", `<div class="pg-card">${fam}</div>`) : ""}
     ${section("What the classes taught", capped(taughtList(p.taught)))}
@@ -276,13 +306,14 @@ async function place(el, path, params, [id]) {
   const also = (p.names || []).filter((n) => n !== p.name);
   el.innerHTML = `<article class="pg">${head("Place in the Bible", p.name, esc(p.description))}
     ${also.length ? `<p class="pg-sub pg-aka">Also called ${also.map(esc).join(", ")}</p>` : ""}
+    ${await mapOf(p.pin, p.name)}
     ${p.taught?.length ? section("What the classes taught", capped(taughtList(p.taught))) : ""}
     ${section("In the Scripture", await verseLinks(p.verses || []))}</article>`;
 }
 
 // A list with a filter field: People, Places.
 async function directory(el, kind) {
-  const rows = await get(`/api/${kind}/index.json`);
+  const [rows, set] = await Promise.all([get(`/api/${kind}/index.json`), portraitSet()]);
   const title = kind === "people" ? "People" : "Places";
   document.title = `${title} of the Bible · CyberJudah`;
   el.innerHTML = `<article class="pg">${head("The Bible", `${title} of the Bible`)}<input class="pg-filter" type="search" placeholder="Find a name" aria-label="Find a name"><div class="tg-section pg-list pg-dir"></div></article>`;
@@ -290,7 +321,7 @@ async function directory(el, kind) {
   const draw = (q) => {
     const want = q.trim().toLowerCase();
     const hits = (want ? rows.filter((r) => r.names?.some((n) => n.toLowerCase().includes(want)) || r.name.toLowerCase().includes(want)) : rows).slice(0, 200);
-    box.innerHTML = hits.map((r) => link(`/${kind}/${r.id}`, r.name, esc(r.description || ""))).join("") || `<p class="pg-none pg-pad">No name matches.</p>`;
+    box.innerHTML = hits.map((r) => `<a class="tg-hit pg-row pg-row-av" href="/${kind}/${esc(r.id)}">${kind === "people" ? avatar(set, r.id, r.name, 44) : `<span class="pg-av pg-av-place" aria-hidden="true"></span>`}<span><b>${esc(r.name)}</b><small>${esc(r.description || "")}</small></span></a>`).join("") || `<p class="pg-none pg-pad">No name matches.</p>`;
   };
   el.querySelector(".pg-filter").addEventListener("input", (e) => draw(e.target.value));
   draw("");
