@@ -300,8 +300,9 @@ function show(view) {
   if (view !== "page") $("app").classList.remove("at-reader");
   if (view !== "page" && $("page")) $("page").hidden = true;
   $("app").classList.toggle("at-page", view === "page");
-  if (view === "page") { $("app").classList.remove("at-home", "at-results"); for (const id of ["home", "results", "ask"]) $(id).hidden = true; $("page").hidden = false; return; }
+  if (view === "page") { $("app").classList.remove("at-home", "at-results", "at-ask"); for (const id of ["home", "results", "ask"]) $(id).hidden = true; $("page").hidden = false; return; }
   $("app").classList.toggle("at-home", view === "home" || state.mode === "ask");
+  $("app").classList.toggle("at-ask", state.mode === "ask");
   $("app").classList.toggle("at-results", view === "results" && state.mode === "search");
   $("home").hidden = view !== "home" || state.mode !== "search";
   $("results").hidden = view !== "results" || state.mode !== "search";

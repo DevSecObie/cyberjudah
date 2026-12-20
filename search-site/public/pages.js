@@ -80,7 +80,7 @@ function renderBody(md, videoId) {
   // "**Name:** ..." opens a speaker's line (Our Hidden History).
   html = html.replace(/<(li|p)>\s*<strong>([A-Z][^<:]{1,40}):<\/strong>\s*/g, '<$1><span class="who">$2</span>');
   // A timestamp into this class's own recording plays it here, at that moment.
-  html = html.replace(/<a href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})&amp;t=(\d+)s">([^<]*)<\/a>/g, (m, id, t, label) =>
+  html = html.replace(/<a href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})(?:&amp;|&)t=(\d+)s?">([^<]*)<\/a>/g, (m, id, t, label) =>
     id === videoId ? `<button type="button" class="pg-time" data-t="${t}">${label}</button>` : `<a href="${esc(`https://www.youtube.com/watch?v=${id}&t=${t}s`)}" target="_blank" rel="noopener">${label}</a>`);
   // The chapters a class opens show as capsules, without the dot separators.
   html = html.replace(/<span class="opens">([\s\S]*?)<\/span>/g, (m, inner) => `<span class="opens">${inner.replace(/\s+·\s+/g, " ")}</span>`);
@@ -108,7 +108,7 @@ async function note(el, path, params) {
     const b = e.target.closest(".pg-time"); if (!b) return;
     const f = el.querySelector(".pg-video iframe"); if (!f) return;
     f.src = yt(d.videoId, Number(b.dataset.t), true);
-    f.scrollIntoView({ behavior: "smooth", block: "center" });
+    f.scrollIntoView({ behavior: "smooth", block: "nearest" });
   });
 }
 

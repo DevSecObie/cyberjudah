@@ -12,3 +12,4 @@
 - Class notes list the places (on one map) and people their verses name.
 - A scripture link opens the passage in a sheet over the page; a chapter a class opens scrolls the notes to where it was read.
 - The Bible opens our app's reader full screen inside the site, with a Back button.
+- Search site: a class's timestamps play its recording on the page again (links written with a plain `&` were missed); the side column scrolls with the page while the recording stays in view; on a computer, CyberJudah AI moves the search field to the top bar so it no longer covers the question box.
