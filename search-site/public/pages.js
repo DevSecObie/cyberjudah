@@ -472,3 +472,54 @@ async function mapMany(pins) {
     <rect x="${vx}" y="${vy}" width="${w}" height="${h}" class="sea"/><path class="land" d="${m.land}"/><path class="lake" d="${m.lakes}"/><path class="river" d="${m.rivers}"/>${marks}</svg>
     <figcaption>Pins where Wikidata has the exact place</figcaption></figure>`;
 }
+
+// ---------- a scripture opens over the page (as Bible Strong opens a verse in a study) ----------
+
+const SCRIPTURE = /^\/bible\/([a-z0-9-]+)\/(\d+)\/?$/;
+let sheet;
+export async function openScripture(path, hash = "") {
+  const m = path.match(SCRIPTURE); if (!m) return false;
+  const [, slug, ch] = m;
+  const r = (hash || "").match(/^#v(\d+)(?:-(\d+))?$/);
+  const from = r ? Number(r[1]) : 0, to = r ? Number(r[2] || r[1]) : 0;
+  if (!sheet) {
+    sheet = document.createElement("dialog");
+    sheet.className = "pg-sheet";
+    sheet.setAttribute("aria-labelledby", "pg-sheet-title");
+    document.querySelector(".tg.site")?.append(sheet) ?? document.body.append(sheet);
+    sheet.addEventListener("click", (e) => { if (e.target === sheet || e.target.closest("[data-close]")) sheet.close(); else if (e.target.closest("a")) sheet.close(); });
+  }
+  sheet.innerHTML = `<div class="pg-sheet-in">${loading}</div>`;
+  if (!sheet.open) sheet.showModal();
+  try {
+    const k = await get(`/api/kjv/${slug}/${ch}.json`);
+    const ref = `${k.book} ${ch}${from ? `:${from}${to > from ? `-${to}` : ""}` : ""}`;
+    const verses = k.verses.map((v) => `<p class="pg-sv${v.verse >= from && v.verse <= to ? " on" : ""}" id="sv${v.verse}"><sup>${v.verse}</sup> ${esc(v.text)}</p>`).join("");
+    sheet.innerHTML = `<div class="pg-sheet-in"><header class="pg-sheet-head"><span class="pg-sheet-grab" aria-hidden="true"></span><h2 id="pg-sheet-title">${esc(ref)}</h2><span class="pg-sheet-kjv">KJV</span><button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button></header>
+      <div class="pg-sheet-text">${verses}</div>
+      <footer class="pg-sheet-foot"><a class="pg-sheet-go" href="/bible/${esc(slug)}/${esc(ch)}${from ? `#v${from}` : ""}">Open ${esc(k.book)} ${esc(ch)}</a></footer></div>`;
+    if (from) sheet.querySelector(`#sv${from}`)?.scrollIntoView({ block: "center" });
+  } catch {
+    sheet.innerHTML = `<div class="pg-sheet-in"><p class="pg-none">This scripture couldn't load. <button type="button" data-close>Close</button></p></div>`;
+  }
+  return true;
+}
+// On any page but the Bible's own, a scripture link opens the sheet instead of leaving.
+document.addEventListener("click", (e) => {
+  const a = e.target.closest?.("a[href^='/bible/']");
+  if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  if (a.closest(".pg-sheet, .pg-chapter, .pg-books, .pg-chapters, .pg-pager")) return;
+  const u = new URL(a.href, location.href);
+  if (!SCRIPTURE.test(u.pathname)) return;
+  e.preventDefault();
+  // A chapter the class opens goes to the moment in the notes where it was read.
+  if (a.closest(".pg-opens") && jumpToReading(u.pathname)) return;
+  openScripture(u.pathname, u.hash);
+}, true);
+function jumpToReading(path) {
+  const link = document.querySelector(`.pg-note .pg-main a[href^="${CSS.escape(path)}#"], .pg-note .pg-main a[href="${CSS.escape(path)}"]`);
+  const block = link?.closest("p, li, blockquote, h2, h3, div"); if (!block) return false;
+  block.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+  block.classList.remove("pg-flash"); void block.offsetWidth; block.classList.add("pg-flash");
+  return true;
+}
