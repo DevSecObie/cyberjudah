@@ -11,3 +11,4 @@
 - Search works like a web search: suggestions under the field (names, titles, recent searches), the search runs on Enter, tabs, plain results with where each lives, a panel for a person or place named exactly, numbered pages, an Ask AI button in the field and a way out to the open web. Desktop pages use the full width with a side column.
 - Class notes list the places (on one map) and people their verses name.
 - A scripture link opens the passage in a sheet over the page; a chapter a class opens scrolls the notes to where it was read.
+- The Bible opens our app's reader full screen inside the site, with a Back button.

@@ -30,8 +30,8 @@ function get(path) {
 
 // Which paths are pages here. Anything else is not ours to draw.
 const ROUTES = [
-  [/^\/bible\/([a-z0-9-]+)\/(\d+)\/?$/, chapter],
-  [/^\/bible\/([a-z0-9-]+)\/?$/, book],
+  [/^\/bible\/([a-z0-9-]+)\/(\d+)\/?$/, (el, path, params, [slug, n], hash) => reader(el, slug, n, hash)],
+  [/^\/bible\/([a-z0-9-]+)\/?$/, (el, path, params, [slug]) => reader(el, slug, 1)],
   [/^\/(classes|captains|history)\/\d{4}\/[\w-]+\/?$/, note],
   [/^\/(study)\/[a-z0-9-]+\/\d+\/?$/, note],
   [/^\/(encyclopedia)\/[\w-]+\/?$/, note],
@@ -366,6 +366,7 @@ async function cases(el) {
 export async function drawPage(el, url = location) {
   const path = decodeURI(url.pathname);
   const params = new URLSearchParams(url.search);
+  document.getElementById("app")?.classList.remove("at-reader");
   el.innerHTML = loading;
   for (const [re, fn] of ROUTES) {
     const m = path.match(re);
@@ -522,3 +523,21 @@ function jumpToReading(path) {
   block.classList.remove("pg-flash"); void block.offsetWidth; block.classList.add("pg-flash");
   return true;
 }
+
+// ---------- the Bible: our app's reader (cyberjudah-app, Bible Strong's reader with our data) ----------
+
+const READER = "https://web.cyberjudah.io";
+async function reader(el, slug, n, hash = "") {
+  const bs = await allBooks().catch(() => []);
+  const b = bs.find((x) => x.slug === slug);
+  const v = (hash || "").match(/^#v(\d+)(?:-(\d+))?$/);
+  const src = `${READER}/bible/kjv/${encodeURIComponent(slug)}/${Number(n) || 1}${v ? `/${v[1]}${v[2] ? `-${v[2]}` : ""}` : ""}`;
+  document.title = `${b ? `${b.book} ${n}` : "The Bible"} · CyberJudah`;
+  el.innerHTML = `<div class="rd" role="dialog" aria-label="The Bible">
+    <div class="rd-bar"><button type="button" class="rd-back" data-rd-back aria-label="Back">${'<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg>'}<span>Back</span></button><b>The Bible</b><span class="rd-gap"></span></div>
+    <iframe class="rd-frame" src="${esc(src)}" title="The Bible reader" allow="clipboard-write; autoplay; encrypted-media; fullscreen"></iframe></div>`;
+  document.getElementById("app")?.classList.add("at-reader");
+  el.querySelector("[data-rd-back]").addEventListener("click", () => { if (history.length > 1) history.back(); else { history.pushState(null, "", "/"); dispatchEvent(new PopStateEvent("popstate")); } });
+}
+// Leaving the reader gives the page back its search field and tab bar.
+addEventListener("popstate", () => { if (!/^\/bible\/[a-z0-9-]+/.test(location.pathname)) document.getElementById("app")?.classList.remove("at-reader"); });
