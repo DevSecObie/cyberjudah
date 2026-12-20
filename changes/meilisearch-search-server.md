@@ -6,3 +6,9 @@
 - The search site has a brighter finish (search-site/public/polish.css): soft blue and gold light behind the page, a bold headline, white cards with hairline edges, a frosted top bar and phone switch.
 - The search site follows Apple's Human Interface Guidelines (search-site/public/hig.css): system font and text styles, system colours, inset grouped lists, and on phones a floating glass tab bar at the bottom with the search field just above it.
 - The search site's tab bar and search field use a Liquid Glass material (edge refraction in Chromium, frosted elsewhere, solid with Reduce Transparency); the phone tab bar shrinks while scrolling down; list headers are in title style.
+- The search site has its own page for every result (Bible chapters, people and places, browse pages for the Bible, people, places, law, precepts and cases with what the classes taught on each verse, class, study, history and encyclopedia notes, laws, precepts, cases, topics), drawn from the published data set, so results no longer open another site.
+- People pages show their approved portraits (letter avatars otherwise); place pages draw a map from Natural Earth (public domain) with the pin. Browse buttons, latest classes and a class's chapter list are capsules.
+- Search works like a web search: suggestions under the field (names, titles, recent searches), the search runs on Enter, tabs, plain results with where each lives, a panel for a person or place named exactly, numbered pages, an Ask AI button in the field and a way out to the open web. Desktop pages use the full width with a side column.
+- Class notes list the places (on one map) and people their verses name.
+- A scripture link opens the passage in a sheet over the page; a chapter a class opens scrolls the notes to where it was read.
+- The Bible opens our app's reader full screen inside the site, with a Back button.
