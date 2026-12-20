@@ -97,9 +97,13 @@ async function note(el, path, params) {
   if (taught) body = body.replace(taught[0], "");
   const also = taught?.[1].match(/,\s*with ([^<·]+)$/)?.[1];
   const sub = meta(d.teacher && also ? `${d.teacher}, with ${also.trim()}` : d.teacher, day(d.date));
-  el.innerHTML = `<article class="pg pg-note">${head(eyebrow, d.title, sub)}${d.videoId ? video(d.videoId, t) : ""}<div class="pg-body">${body}</div></article>`;
+  // Desktop: the recording and the chapters it opens stay beside the notes.
+  const opens = body.match(/<span class="opens">[\s\S]*?<\/span>/)?.[0] || "";
+  if (opens) body = body.replace(opens, "");
+  const side = `${d.videoId ? video(d.videoId, t) : ""}${opens ? `<div class="pg-body pg-opens">${opens}</div>` : ""}`;
+  el.innerHTML = `<article class="pg pg-note">${head(eyebrow, d.title, sub)}<div class="pg-cols${side ? "" : " one"}">${side ? `<aside class="pg-side">${side}</aside>` : ""}<div class="pg-body pg-main">${body}</div></div></article>`;
   document.title = `${d.title} · CyberJudah`;
-  el.querySelector(".pg-body").addEventListener("click", (e) => {
+  el.querySelector(".pg-main").addEventListener("click", (e) => {
     const b = e.target.closest(".pg-time"); if (!b) return;
     const f = el.querySelector(".pg-video iframe"); if (!f) return;
     f.src = yt(d.videoId, Number(b.dataset.t), true);
@@ -156,6 +160,11 @@ async function chapter(el, path, params, [slug, n], hash) {
     <div class="pg-study" hidden></div>
     <div class="pg-verses">${k.verses.map((v) => `<div class="pg-v" id="v${v.verse}"><button type="button" class="pg-vbtn" data-v="${v.verse}" aria-expanded="false"><sup>${v.verse}</sup> ${esc(v.text)}</button><div class="pg-vdetail" hidden></div></div>`).join("")}</div>
     ${nav}<div class="pg-cited"></div></article>`;
+  // Desktop: "Notes that open this chapter" sits beside the verses.
+  { const a = el.querySelector(".pg-chapter"); const cols = document.createElement("div"); cols.className = "pg-cols pg-cols-r";
+    const main = document.createElement("div"); main.className = "pg-main"; const side = document.createElement("aside"); side.className = "pg-side";
+    main.append(a.querySelector(".pg-study"), a.querySelector(".pg-verses"), a.querySelector(".pg-pager")); side.append(a.querySelector(".pg-cited"));
+    cols.append(main, side); a.append(cols); }
 
   const want = Number((hash || "").replace(/^#v/, "")) || 0;
   let data = null;
@@ -291,24 +300,24 @@ async function person(el, path, params, [id]) {
   const fam = [family(set, "Father", p.father), family(set, "Mother", p.mother), family(set, "Brothers and sisters", p.siblings), family(set, "Wives and husbands", p.partners),
     family(set, "Children", p.children), family(set, "Line", p.line), family(set, "Descendants", p.descendants), family(set, "The same person", p.same)].join("");
   const classes = (p.classes || []).slice().sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
-  el.innerHTML = `<article class="pg pg-person">${set.has(p.id) ? `<img class="pg-portrait" src="/people/${esc(p.id)}-256.webp" alt="${esc(p.name)}, an artistic representation" width="128" height="128">` : ""}${head(p.type === "Female" ? "Woman of the Bible" : p.type === "Male" ? "Man of the Bible" : "Person of the Bible", p.name, esc(p.description))}
+  el.innerHTML = `<article class="pg pg-person"><div class="pg-cols pg-cols-l"><aside class="pg-side">${set.has(p.id) ? `<img class="pg-portrait" src="/people/${esc(p.id)}-256.webp" alt="${esc(p.name)}, an artistic representation" width="128" height="128">` : ""}${head(p.type === "Female" ? "Woman of the Bible" : p.type === "Male" ? "Man of the Bible" : "Person of the Bible", p.name, esc(p.description))}
     ${also.length || p.tribe ? `<p class="pg-sub pg-aka">${also.length ? `Also called ${also.map(esc).join(", ")}` : ""}${also.length && p.tribe ? " · " : ""}${esc(p.tribe || "")}</p>` : ""}
-    ${fam ? section("Family", `<div class="pg-card">${fam}</div>`) : ""}
+    ${fam ? section("Family", `<div class="pg-card">${fam}</div>`) : ""}</aside><div class="pg-main">
     ${section("What the classes taught", capped(taughtList(p.taught)))}
     ${section("Cases", list((p.cases || []).map((c) => link(c.url, c.name, meta(c.era)))))}
     ${section("Classes that read about them", list(classes.slice(0, 40).map((c) => link(c.verseUrl ? `${c.url}` : c.url, c.title, meta(KIND[c.kind] || "", day(c.date), c.verse)))))}
-    ${section("In the Scripture", await verseLinks(p.verses || []))}</article>`;
+    ${section("In the Scripture", await verseLinks(p.verses || []))}</div></div></article>`;
 }
 
 async function place(el, path, params, [id]) {
   const p = await get(`/api/places/${id}.json`);
   document.title = `${p.name} · CyberJudah`;
   const also = (p.names || []).filter((n) => n !== p.name);
-  el.innerHTML = `<article class="pg">${head("Place in the Bible", p.name, esc(p.description))}
+  el.innerHTML = `<article class="pg pg-place"><div class="pg-cols pg-cols-m"><aside class="pg-side">${head("Place in the Bible", p.name, esc(p.description))}
     ${also.length ? `<p class="pg-sub pg-aka">Also called ${also.map(esc).join(", ")}</p>` : ""}
-    ${await mapOf(p.pin, p.name)}
+    ${await mapOf(p.pin, p.name)}</aside><div class="pg-main">
     ${p.taught?.length ? section("What the classes taught", capped(taughtList(p.taught))) : ""}
-    ${section("In the Scripture", await verseLinks(p.verses || []))}</article>`;
+    ${section("In the Scripture", await verseLinks(p.verses || []))}</div></div></article>`;
 }
 
 // A list with a filter field: People, Places.
