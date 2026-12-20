@@ -556,7 +556,12 @@ fetch(`${DATA}/api/stats.json`).then((r) => r.json()).then((s) => {
 }).catch(() => { $("latest").parentElement.hidden = true; });
 
 // A missing thumbnail is dropped (CSP allows no inline handlers).
-document.addEventListener("error", (e) => { if (e.target instanceof HTMLImageElement) e.target.remove(); }, true);
+// A picture that fails is taken away; a class picture first tries YouTube's own copy of it.
+document.addEventListener("error", (e) => {
+  const img = e.target; if (!(img instanceof HTMLImageElement)) return;
+  if (img.dataset.yt && !img.dataset.tried) { img.dataset.tried = "1"; img.src = `https://i.ytimg.com/vi/${encodeURIComponent(img.dataset.yt)}/mqdefault.jpg`; return; }
+  img.remove();
+}, true);
 
 // Back to results finds them as they were: the same query, filter, page and scroll position.
 let kept = null;

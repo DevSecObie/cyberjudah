@@ -835,7 +835,9 @@ const versesIn = (spec) => String(spec ?? "").split(/[,;]\s*/).flatMap((part) =>
   return Array.from({ length: z - a + 1 }, (_, i) => a + i);
 });
 const clockSeconds = (ts) => String(ts || "").split(":").reduce((n, x) => n * 60 + (Number(x) || 0), 0);
-const thumb = (id) => `https://i.ytimg.com/vi/${encodeURIComponent(id)}/mqdefault.jpg`;
+// A class's picture: the copy data.cyberjudah.io keeps (img/classes), else YouTube's (app.js).
+const thumb = (id) => `${DATA}/img/classes/${encodeURIComponent(id)}.jpg`;
+const thumbImg = (id) => `<img src="${thumb(id)}" data-yt="${esc(id)}" alt="" loading="lazy">`;
 let tagsP = new Map();
 const verseTags = (slug) => { if (!tagsP.has(slug)) tagsP.set(slug, fetch(`/verse-tags/${slug}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null)); return tagsP.get(slug); };
 
@@ -877,7 +879,7 @@ async function verseMarks(root, k, slug, ch, data, wide, panel, sheet) {
     if (pv[v.verse]) span.querySelector(".bb-t")?.insertAdjacentHTML("beforebegin", `<button type="button" class="bb-mk bb-p" data-mk="p" data-v="${v.verse}" aria-label="Precepts for verse ${v.verse}">P</button>`);
     const bits = [];
     const cls = classes[v.verse];
-    if (cls?.length) bits.push(`<button type="button" class="bb-mk bb-deck" data-mk="classes" data-v="${v.verse}" aria-label="Classes that read verse ${v.verse}"><img src="${thumb(cls[0].video)}" alt="" loading="lazy"></button>`);
+    if (cls?.length) bits.push(`<button type="button" class="bb-mk bb-deck" data-mk="classes" data-v="${v.verse}" aria-label="Classes that read verse ${v.verse}">${thumbImg(cls[0].video)}</button>`);
     const keys = onVerse[v.verse] || [];
     for (const [kind, icon] of [["p:", "layers"], ["l:", "law"]]) {
       const ks = keys.filter((x) => x.startsWith(kind) && tags.tags[x]); if (!ks.length) continue;
@@ -885,6 +887,7 @@ async function verseMarks(root, k, slug, ch, data, wide, panel, sheet) {
     }
     if (bits.length) span.insertAdjacentHTML("beforeend", `<span class="bb-marks">${bits.join("")}</span>`);
   }
+  inThisChapter(root, k, ch, data, classes, wide, panel, sheet);
   root.querySelector(".bb-verses").addEventListener("click", (e) => {
     const b = e.target.closest(".bb-mk"); if (!b) return;
     e.stopPropagation(); e.preventDefault();
@@ -895,6 +898,29 @@ async function verseMarks(root, k, slug, ch, data, wide, panel, sheet) {
     else preceptsSheet(host, wide(), k, ch, v, preceptsOn(data.c, v));
     if (!wide() && !host.open) host.showModal();
   }, true);
+}
+// After the last verse, as the app ends a chapter: its people, every class that taught or read it
+// (one deck: the classes with notes on it first, then those that read it aloud), and its places.
+async function inThisChapter(root, k, ch, data, classes, wide, panel, sheet) {
+  const seen = new Set(), all = Object.keys(classes).sort((a, b) => a - b).flatMap((v) => classes[v]).filter((m) => !seen.has(m.video) && seen.add(m.video));
+  const byRankNewest = (a, b) => rank(a.teacher) - rank(b.teacher) || String(b.date || "").localeCompare(String(a.date || ""));
+  const list = [...all.filter((m) => m.url && m.label).sort(byRankNewest), ...all.filter((m) => !(m.url && m.label)).sort(byRankNewest)];
+  const people = data.people || [], places = data.places || [];
+  if (!list.length && !people.length && !places.length) return;
+  const rows = await Promise.all(places.slice(0, 30).map((p) => get(`/api/places/${p.id}.json`).catch(() => null)));
+  const pins = rows.filter((r) => r?.pin).map((r) => ({ ...r.pin, name: r.name }));
+  const box = document.createElement("section"); box.className = "bb-in"; box.setAttribute("aria-label", "In this chapter");
+  box.innerHTML = `<div class="bb-in-h">In this chapter</div>
+    ${people.length ? `<p class="pg-chips">${people.map((p) => `<a class="pg-who" href="/people/${esc(p.id)}">${avatar(data.set, p.id, p.name, 24)}${esc(p.name)}</a>`).join("")}</p>` : ""}
+    ${list.length ? `<button type="button" class="bb-in-cls" data-v="0">${thumbImg(list[0].video)}<span><b>The classes on ${esc(k.book)} ${ch}</b><small>Every class that taught or read it</small></span></button>` : ""}
+    ${places.length ? `${await mapMany(pins)}<p class="pg-chips">${places.map((p) => `<a class="pg-who" href="/places/${esc(p.id)}"><span class="pg-av pg-av-place s24" aria-hidden="true"></span>${esc(p.name)}</a>`).join("")}</p>` : ""}`;
+  root.querySelector(".bb-verses").after(box);
+  for (const t of box.querySelectorAll(".pg-map text[font-size]")) { t.style.setProperty("font-size", `${t.getAttribute("font-size")}px`); t.style.setProperty("stroke-width", `${Number(t.getAttribute("font-size")) / 4.4}px`); }
+  box.querySelector(".bb-in-cls")?.addEventListener("click", () => {
+    const host = wide() ? panel : sheet();
+    classesSheet(host, wide(), k, ch, 0, list);
+    if (!wide() && !host.open) host.showModal();
+  });
 }
 const sheetFrame = (host, isWide, title, body) => {
   const inner = `<header class="bb-ph"><b>${title}</b>${isWide ? "" : `<button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button>`}</header><div class="bb-pbody">${body}</div>`;
@@ -907,11 +933,11 @@ function playIn(slot, { video, t, title, url, sub }) {
   slot.scrollIntoView({ block: "nearest" });
 }
 function classesSheet(host, isWide, k, ch, v, list) {
-  const row = (m, i) => `<button type="button" class="bb-cls" data-i="${i}"><img src="${thumb(m.video)}" alt="" loading="lazy"><span><b>${esc(m.title || "Class")}</b><small>${meta(m.teacher, day(m.date), m.ts ? `from ${m.ts}` : "")}</small></span></button>`;
+  const row = (m, i) => `<button type="button" class="bb-cls" data-i="${i}">${thumbImg(m.video)}<span><b>${esc(m.title || "Class")}</b><small>${meta(m.teacher, day(m.date), m.ts ? `from ${m.ts}` : "")}</small></span></button>`;
   const taught = list.filter((m) => m.url && m.label), read = list.filter((m) => !(m.url && m.label));
-  const body = list.length ? `<div class="bb-play" hidden></div>${taught.length ? `<h3>Classes that taught it</h3>${taught.map((m) => row(m, list.indexOf(m))).join("")}` : ""}${read.length ? `<h3>${taught.length ? "Also read in class" : "Read in class"}</h3>${read.map((m) => row(m, list.indexOf(m))).join("")}` : ""}`
+  const body = list.length ? `<div class="bb-play" hidden></div>${taught.length ? `<h3>${v ? "Classes that taught it" : "Classes with notes on it"}</h3>${taught.map((m) => row(m, list.indexOf(m))).join("")}` : ""}${read.length ? `<h3>${taught.length ? "Also read in class" : "Read in class"}</h3>${read.map((m) => row(m, list.indexOf(m))).join("")}` : ""}`
     : `<p class="pg-none">No class has read this verse yet.</p>`;
-  sheetFrame(host, isWide, `Classes · ${esc(k.book)} ${ch}:${v}`, body);
+  sheetFrame(host, isWide, `Classes · ${esc(k.book)} ${ch}${v ? `:${v}` : ""}`, body);
   host.querySelector(".bb-pbody").addEventListener("click", (e) => {
     const b = e.target.closest(".bb-cls"); if (!b) return;
     const m = list[Number(b.dataset.i)];
@@ -933,7 +959,7 @@ async function preceptsSheet(host, isWide, k, ch, v, list) {
   const body = `<p class="bb-pv">${esc(verse?.text || "")}</p>` + list.map((x, i) => `<div class="bb-pc">
       <a class="pg-ref-label" href="${esc(x.ref.url)}">${esc(x.ref.label)}</a>${texts[i] ? `<p class="bb-pc-kjv">${texts[i]}</p>` : ""}
       ${x.point ? `<p class="bb-pc-pt">${esc(x.point)}</p>` : ""}${x.text ? `<p>${esc(x.text)}</p>` : ""}${x.why ? `<p>${esc(x.why)}</p>` : ""}
-      ${videos[i] ? `<button type="button" class="bb-cls" data-i="${i}"><img src="${thumb(videos[i])}" alt="" loading="lazy"><span><b>${esc(x.note.label)}</b><small>${meta(x.note.teacher, day(x.note.date), x.ts ? `from ${x.ts}` : "")}</small></span></button><div class="bb-play" hidden></div>`
+      ${videos[i] ? `<button type="button" class="bb-cls" data-i="${i}">${thumbImg(videos[i])}<span><b>${esc(x.note.label)}</b><small>${meta(x.note.teacher, day(x.note.date), x.ts ? `from ${x.ts}` : "")}</small></span></button><div class="bb-play" hidden></div>`
         : `<p class="pg-cite"><a class="pg-from" href="${esc(x.note.url)}${x.ts ? `?t=${clockSeconds(x.ts)}` : ""}">${esc(x.note.label)}</a> <small>${meta(x.note.teacher, day(x.note.date), x.ts)}</small></p>`}
     </div>`).join("");
   sheetFrame(host, isWide, `Precepts · ${esc(k.book)} ${ch}:${v}`, body);
@@ -951,7 +977,11 @@ function cardTopic(titles, key, v) {
   for (const [range, t] of Object.entries(titles[key] || {})) { const [a, b] = range.split("-").map(Number); if (v >= a && v <= (b || a)) return t; }
   return "";
 }
+// The Bishops' photos (public/teachers, the app's headshots); other teachers, their initial.
+const HEADSHOTS = new Set(["bishop-nathanyel", "bishop-yawasap", "bishop-kani"]);
 function avatarFor(set, teacher) {
+  const id = String(teacher).toLowerCase().trim().replace(/\s+/g, "-");
+  if (HEADSHOTS.has(id)) return `<img class="pg-av s24 bb-card-av" src="/teachers/${id}.jpg" alt="" width="24" height="24" loading="lazy">`;
   return `<span class="pg-av pg-av-letter s24 bb-card-av" aria-hidden="true">${esc(initial(String(teacher).replace(/^(Bishop|Deacon|Captain|Elder)\s+/, "")))}</span>`;
 }
 function sheetFor(root) {
