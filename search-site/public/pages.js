@@ -65,7 +65,7 @@ const refCard = (r) => `<div class="pg-ref"><a class="pg-ref-label" href="${esc(
   + (r.study?.url ? `<a class="pg-mini" href="${esc(r.study.url)}">4 Chapters a Day on ${esc(r.study.range)}</a>` : "") + `</div>`;
 const loading = `<div class="pg-wait"><div class="uv-dots" role="status" aria-label="Loading"><i></i><i></i><i></i><i></i><i></i></div></div>`;
 const yt = (id, t = 0, auto = false) => `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?rel=0&playsinline=1${t ? `&start=${t}` : ""}${auto ? "&autoplay=1" : ""}`;
-const video = (id, t = 0) => `<div class="pg-video"><iframe src="${yt(id, t)}" title="Class recording" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
+const video = (id, t = 0, auto = false) => `<div class="pg-video"><iframe src="${yt(id, t, auto)}" title="Class recording"${auto ? "" : ' loading="lazy"'} allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
 
 // ---------- notes (classes, captains, study, history, encyclopedia) ----------
 
@@ -100,9 +100,12 @@ async function note(el, path, params) {
   // Desktop: the recording and the chapters it opens stay beside the notes.
   const opens = body.match(/<span class="opens">[\s\S]*?<\/span>/)?.[0] || "";
   if (opens) body = body.replace(opens, "");
-  const side = `${d.videoId ? video(d.videoId, t) : ""}${opens ? `<div class="pg-body pg-opens">${opens}</div>` : ""}<div class="pg-where"></div>`;
+  // Arriving from a class already playing in the reader (play=1): play on from that moment.
+  const side = `${d.videoId ? video(d.videoId, t, t > 0 && params.get("play") === "1") : ""}${opens ? `<div class="pg-body pg-opens">${opens}</div>` : ""}<div class="pg-where"></div>`;
   el.innerHTML = `<article class="pg pg-note">${head(eyebrow, d.title, sub)}<div class="pg-cols"><aside class="pg-side">${side}</aside><div class="pg-body pg-main">${body}</div></div></article>`;
   document.title = `${d.title} · CyberJudah`;
+  // play=1 is for this arrival only: a reload or a shared link opens paused at the moment.
+  if (params.get("play")) { const u = new URL(location.href); u.searchParams.delete("play"); history.replaceState(history.state, "", u); }
   whereIn(el.querySelector(".pg-where"), d.body).catch(() => {});
   el.querySelector(".pg-main").addEventListener("click", (e) => {
     const b = e.target.closest(".pg-time"); if (!b) return;
@@ -929,10 +932,32 @@ const sheetFrame = (host, isWide, title, body) => {
 // Plays a class inside the sheet, at the moment given; the class's own page opens at that moment too.
 function playIn(slot, { video, t, title, url, sub }) {
   slot.hidden = false;
-  slot.innerHTML = `<div class="bb-player"><iframe src="${esc(yt(video, Math.floor(t || 0), true))}" title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><p class="bb-play-t"><b>${esc(title)}</b><small>${sub}</small>${url ? `<a href="${esc(url)}?t=${Math.floor(t || 0)}">Open the class</a>` : ""}</p>`;
+  const start = Math.floor(t || 0);
+  slot.innerHTML = `<div class="bb-player"><iframe src="${esc(`${yt(video, start, true)}&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`)}" title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><p class="bb-play-t"><b>${esc(title)}</b><small>${sub}</small>${url ? `<a class="bb-open" href="${esc(url)}?t=${start}">Open the class</a>` : ""}</p>`;
+  const f = slot.querySelector("iframe"), open = slot.querySelector(".bb-open");
+  let now = start;
+  const listen = () => { try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: 1, channel: "widget" }), "*"); } catch {} };
+  const onMsg = (e) => {
+    if (!f.isConnected) { removeEventListener("message", onMsg); return; }
+    if (e.source !== f.contentWindow || !/^https:\/\/www\.youtube(-nocookie)?\.com$/.test(e.origin)) return;
+    let m; try { m = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch { return; }
+    const ct = m?.info?.currentTime; if (typeof ct === "number" && ct > 0) now = ct;
+    // Keep the link on the moment too, for a new tab or a copied link.
+    if (open && !open.matches(":active")) open.href = `${url}?t=${Math.floor(now)}`;
+  };
+  addEventListener("message", onMsg);
+  f.addEventListener("load", listen);
+  // Stop the inline copy so it never plays alongside the class page.
+  const pause = () => { try { f.contentWindow.postMessage(JSON.stringify({ event: "command", func: "pauseVideo", args: [] }), "*"); } catch {} };
+  if (open) {
+    open.addEventListener("click", (e) => { pause(); if (!(e.metaKey || e.ctrlKey || e.shiftKey)) open.href = `${url}?t=${Math.floor(now)}&play=1`; else open.href = `${url}?t=${Math.floor(now)}`; }, true);
+    open.addEventListener("auxclick", (e) => { if (e.button === 1) { pause(); open.href = `${url}?t=${Math.floor(now)}`; } }, true);
+  }
   slot.scrollIntoView({ block: "nearest" });
 }
 function classesSheet(host, isWide, k, ch, v, list) {
+// "Open the class" carries the moment the inline video has reached (seeking included), read from the
+// player through the YouTube iframe API; the class page then plays on from there.
   const row = (m, i) => `<button type="button" class="bb-cls" data-i="${i}">${thumbImg(m.video)}<span><b>${esc(m.title || "Class")}</b><small>${meta(m.teacher, day(m.date), m.ts ? `from ${m.ts}` : "")}</small></span></button>`;
   const taught = list.filter((m) => m.url && m.label), read = list.filter((m) => !(m.url && m.label));
   const body = list.length ? `<div class="bb-play" hidden></div>${taught.length ? `<h3>${v ? "Classes that taught it" : "Classes with notes on it"}</h3>${taught.map((m) => row(m, list.indexOf(m))).join("")}` : ""}${read.length ? `<h3>${taught.length ? "Also read in class" : "Read in class"}</h3>${read.map((m) => row(m, list.indexOf(m))).join("")}` : ""}`
