@@ -7,6 +7,9 @@ page=$(curl -fsS "$BASE/")
 grep -q "CyberJudah" <<<"$page" || { echo "page text missing"; exit 1; }
 curl -fsSI "$BASE/" | grep -qi "^content-security-policy:" || { echo "CSP header missing"; exit 1; }
 curl -fsS -o /dev/null "$BASE/app.js"
+curl -fsS -o /dev/null "$BASE/pages.js"
+# Every result has a page here: a page path is answered with the page shell, not a 404.
+curl -fsS -H "Sec-Fetch-Mode: navigate" -H "Accept: text/html" "$BASE/bible/genesis/49" | grep -q 'id="page"' || { echo "page paths not served"; exit 1; }
 code=$(curl -s -o /tmp/smoke.json -w '%{http_code}' "$BASE/api/search?q=Genesis")
 case "$code" in
   200) grep -q '"kind":"verse"' /tmp/smoke.json || { echo "no Scripture results"; exit 1; } ;;

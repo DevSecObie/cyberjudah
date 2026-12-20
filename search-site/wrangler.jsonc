@@ -7,7 +7,8 @@
   "workers_dev": true,
   "preview_urls": true,
   // The page is static; the Worker runs first only for /api/*.
-  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  // Every other path is a page drawn in the browser (public/pages.js), so it gets index.html.
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"], "not_found_handling": "single-page-application" },
   // The Meilisearch server's public address (a Cloudflare Tunnel to engine/meilisearch).
   // MEILI_SEARCH_KEY (search-only) is passed in by the deploy workflow.
   // Ask on the page: a free Workers AI model, at most ASK_DAILY_CAP answers a day (counted in

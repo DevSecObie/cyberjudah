@@ -1,8 +1,8 @@
 import { liquidGlass } from "./liquid-glass.js";
+import { isPage, drawPage } from "./pages.js";
 // The search page. Asks /api/search (Meilisearch); when that answers 503 or fails, searches
 // the Pagefind index that data.cyberjudah.io publishes, in the browser.
 const DATA = "https://data.cyberjudah.io";
-const SITE = "https://cyberjudah.io";
 const KINDS = [["verse", "Scripture"], ["class", "Classes"], ["captains", "15 Min w/ The Captains"], ["study", "4 Chapters a Day"],
   ["precept", "Precepts"], ["law", "Laws"], ["case", "Cases"], ["history", "Our Hidden History"], ["encyclopedia", "Encyclopedia"]];
 const LABEL = Object.fromEntries(KINDS);
@@ -12,7 +12,8 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 // Meilisearch marks matches with \u0001…\u0002; everything else is escaped text.
 const marked = (s) => esc(s).replace(/\u0001/g, "<mark>").replace(/\u0002/g, "</mark>");
-const href = (url) => (/^https?:/.test(url) ? url : SITE + url);
+// Every result opens on this site's own page (pages.js); only outside addresses leave it.
+const href = (url) => String(url || "").replace(/^https?:\/\/(www\.)?cyberjudah\.io(?=\/)/, "");
 const day = (d) => { if (!d) return ""; const [y, m, dd] = d.split("-").map(Number); return new Date(y, m - 1, dd).toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" }); };
 const thumb = (video) => (video ? `${DATA}/img/classes/${encodeURIComponent(video)}.jpg` : "");
 
@@ -45,7 +46,6 @@ const ICON = {
   book: "M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Zm0 15A2.5 2.5 0 0 0 6.5 23H20v-5",
 };
 const icon = (name, size = 16, cls = "") => `<svg${cls ? ` class="${cls}"` : ""} width="${size}" height="${size}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${ICON[name]}"/></svg>`;
-const ASK = "https://web.cyberjudah.io/";
 // Ask CyberJudah answers people signed in through Telegram: a question opens there, asked at once.
 const ASK_APP = "https://tg.cyberjudah.io/";
 
@@ -194,7 +194,7 @@ async function sendAsk(question) {
 function render() {
   const { groups, kind, q } = state;
   const box = $("results");
-  const ask = `<a class="tg-instant-ask" href="${ASK}"><span class="tile">${icon("sparkle")}</span><span><b>Ask AI instead</b><small>${esc(q)}</small></span>${icon("chevron", 16, "chev")}</a>`;
+  const ask = `<a class="tg-instant-ask" href="/" data-ask-instead><span class="tile">${icon("sparkle")}</span><span><b>Ask AI instead</b><small>${esc(q)}</small></span>${icon("chevron", 16, "chev")}</a>`;
   if (!groups.length) { box.innerHTML = `<div class="sr${kind && NOTES.has(kind) ? " cards" : ""}"><div class="sr-main">${ask}<div class="tg-empty">${icon("search", 26)}<span>Nothing in the library matches “${esc(q)}”${kind ? ` in ${esc(LABEL[kind] || kind)}` : ""}${state.teacher ? ` from ${esc(state.teacher)}` : ""}. Try Ask AI.</span></div></div></div>`; return; }
   const teachers = (state.teachers = state.teacher && state.teachers.length ? state.teachers : kind === "class" || !kind ? [...new Set([...(groups.find((g) => g.kind === "class")?.teachers || []), ...(state.teacher ? [state.teacher] : [])])].sort(byTeacher) : []);
   const top = kind ? null : topOf(groups, q);
@@ -248,10 +248,10 @@ async function viaPagefind(q, kind) {
 async function run(push = true) {
   const { q, kind, page } = state;
   const mine = ++seq;
-  if (!q) { show("home"); if (push) history.replaceState(null, "", "/"); return; }
+  if (!q) { show("home"); if (push) history[location.pathname === "/" ? "replaceState" : "pushState"](null, "", "/"); return; }
   show("results");
   if (!state.page && !state.groups.length) $("results").innerHTML = `<div class="sr"><div class="sr-main sr-wait"><div class="uv-dots" role="status" aria-label="Searching"><i></i><i></i><i></i><i></i><i></i></div></div></div>`;
-  if (push) history.replaceState(null, "", `/?${new URLSearchParams(params())}`);
+  if (push) history[location.pathname === "/" ? "replaceState" : "pushState"](null, "", `/?${new URLSearchParams(params())}`);
   let groups, source = "server";
   try { groups = await viaServer(q, kind, page); }
   catch { source = "pagefind"; try { groups = await viaPagefind(q, kind); } catch { groups = []; } }
@@ -262,6 +262,9 @@ async function run(push = true) {
 const mergePage = (groups) => (state.groups.length && groups.length ? [{ ...groups[0], hits: [...state.groups[0].hits, ...groups[0].hits] }] : groups);
 
 function show(view) {
+  if (view !== "page" && $("page")) $("page").hidden = true;
+  $("app").classList.toggle("at-page", view === "page");
+  if (view === "page") { $("app").classList.remove("at-home"); for (const id of ["home", "results", "ask"]) $(id).hidden = true; $("page").hidden = false; return; }
   $("app").classList.toggle("at-home", view === "home" || state.mode === "ask");
   $("home").hidden = view !== "home" || state.mode !== "search";
   $("results").hidden = view !== "results" || state.mode !== "search";
@@ -327,6 +330,31 @@ fetch(`${DATA}/api/stats.json`).then((r) => r.json()).then((s) => {
 // A missing thumbnail is dropped (CSP allows no inline handlers).
 document.addEventListener("error", (e) => { if (e.target instanceof HTMLImageElement) e.target.remove(); }, true);
 
-const start = new URLSearchParams(location.search);
-if (start.get("q")) { $("q").value = start.get("q"); state.q = start.get("q").trim(); state.kind = start.get("kind") || ""; state.teacher = start.get("teacher") || ""; state.sort = start.get("sort") === "new" ? "new" : ""; run(false); }
+// One page app: the search, Ask AI, and a page for every result, moving between them without a reload.
+function route() {
+  if (isPage(location.pathname)) {
+    if (state.mode !== "search") setMode("search");
+    show("page");
+    drawPage($("page"));
+    return;
+  }
+  document.title = "CyberJudah · Search";
+  const start = new URLSearchParams(location.search);
+  state.q = (start.get("q") || "").trim(); state.kind = start.get("kind") || ""; state.teacher = start.get("teacher") || ""; state.sort = start.get("sort") === "new" ? "new" : ""; state.page = 0; state.groups = [];
+  $("q").value = state.q;
+  if (state.q) run(false); else show("home");
+}
+document.addEventListener("click", (e) => {
+  const a = e.target.closest("a[href]");
+  if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === "_blank") return;
+  if (a.hasAttribute("data-ask-instead")) { e.preventDefault(); const q = state.q; setMode("ask"); if (q) sendAsk(q); return; }
+  const u = new URL(a.href, location.href);
+  if (u.origin !== location.origin || !(isPage(u.pathname) || u.pathname === "/")) return;
+  e.preventDefault();
+  if (u.pathname === location.pathname && u.search === location.search && u.hash) { history.pushState(null, "", u); route(); return; }
+  history.pushState(null, "", u);
+  route();
+});
+addEventListener("popstate", route);
+route();
 liquidGlass();

@@ -1,0 +1,252 @@
+// The site's own pages for everything a search finds, so nothing sends people to another site.
+// Every page is drawn here from the published data set (data.cyberjudah.io/api/*, the engine's
+// contract in engine/README.md): Bible chapters with what the classes taught on each verse,
+// class / study / history / encyclopedia notes, the law handbook, precepts, cases and topics.
+import { marked } from "./vendor/marked.esm.js";
+
+const DATA = "https://data.cyberjudah.io";
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const day = (d) => { if (!d) return ""; const [y, m, dd] = String(d).split("-").map(Number); return new Date(y, m - 1, dd || 1).toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" }); };
+const meta = (...xs) => xs.filter(Boolean).map(esc).join(" · ");
+const KIND = { class: "Class", captains: "15 Min w/ The Captains", study: "4 Chapters a Day", history: "Our Hidden History", encyclopedia: "Encyclopedia", note: "Notes" };
+
+// Teachers in the classes' order: Bishops Nathanyel, Yawasap, Kani, other Bishops, Deacons, Captains, others, Zakai last.
+function rank(t = "") {
+  const b = ["Bishop Nathanyel", "Bishop Yawasap", "Bishop Kani"].indexOf(t);
+  if (b >= 0) return b;
+  if (/zakai/i.test(t)) return 9;
+  return /^Bishop /.test(t) ? 4 : /^Deacon /.test(t) ? 5 : /^Captain /.test(t) ? 6 : 7;
+}
+const byRank = (get) => (a, b) => rank(get(a)) - rank(get(b));
+
+const cache = new Map();
+function get(path) {
+  if (!cache.has(path)) {
+    cache.set(path, fetch(DATA + path).then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+      .catch((e) => { cache.delete(path); throw e; }));
+  }
+  return cache.get(path);
+}
+
+// Which paths are pages here. Anything else is not ours to draw.
+const ROUTES = [
+  [/^\/bible\/([a-z0-9-]+)\/(\d+)\/?$/, chapter],
+  [/^\/bible\/([a-z0-9-]+)\/?$/, book],
+  [/^\/(classes|captains|history)\/\d{4}\/[\w-]+\/?$/, note],
+  [/^\/(study)\/[a-z0-9-]+\/\d+\/?$/, note],
+  [/^\/(encyclopedia)\/[\w-]+\/?$/, note],
+  [/^\/law\/[\w-]+\/([\w-]+)\/?$/, lawSection],
+  [/^\/law\/([\w-]+)\/?$/, lawPart],
+  [/^\/precepts\/([\w-]+)\/?$/, precept],
+  [/^\/cases\/(?:[\w-]+\/)?([\w-]+)\/?$/, kase],
+  [/^\/topics\/([\w-]+)\/?$/, topic],
+];
+export const isPage = (path) => ROUTES.some(([re]) => re.test(path));
+
+// ---------- pieces ----------
+
+const head = (eyebrow, title, sub = "") =>
+  `<header class="pg-head">${eyebrow ? `<span class="pg-eyebrow">${esc(eyebrow)}</span>` : ""}<h1>${esc(title)}</h1>${sub ? `<p class="pg-sub">${sub}</p>` : ""}</header>`;
+const section = (title, inner) => (inner ? `<section class="pg-sec"><h2 class="tg-header">${esc(title)}</h2>${inner}</section>` : "");
+const list = (rows) => (rows.length ? `<div class="tg-section pg-list">${rows.join("")}</div>` : "");
+const link = (url, title, sub = "") => `<a class="tg-hit pg-row" href="${esc(url)}"><b>${esc(title)}</b>${sub ? `<small>${sub}</small>` : ""}</a>`;
+const verses = (text = []) => text.map((v) => `<sup>${esc(v.verse)}</sup> ${esc(v.text)}`).join(" ");
+// A resolved reference (laws, precepts, cases): its label, the verses, and the chapter's study note.
+const refCard = (r) => `<div class="pg-ref"><a class="pg-ref-label" href="${esc(r.url)}">${esc(r.label)}${r.key ? ` <em>key</em>` : ""}</a>`
+  + (r.text?.length ? `<p class="pg-kjv">${verses(r.text)}${r.more ? ` <span class="pg-more">…</span>` : ""}</p>` : "")
+  + (r.study?.url ? `<a class="pg-mini" href="${esc(r.study.url)}">4 Chapters a Day on ${esc(r.study.range)}</a>` : "") + `</div>`;
+const loading = `<div class="pg-wait"><div class="uv-dots" role="status" aria-label="Loading"><i></i><i></i><i></i><i></i><i></i></div></div>`;
+const yt = (id, t = 0, auto = false) => `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?rel=0&playsinline=1${t ? `&start=${t}` : ""}${auto ? "&autoplay=1" : ""}`;
+const video = (id, t = 0) => `<div class="pg-video"><iframe src="${yt(id, t)}" title="Class recording" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
+
+// ---------- notes (classes, captains, study, history, encyclopedia) ----------
+
+marked.setOptions({ gfm: true, breaks: false });
+
+function renderBody(md, videoId) {
+  let src = String(md || "")
+    .replace(/<!--\s*truncate\s*-->/g, "")
+    .replace(/[ \t]+taught in \[[^\]]+\]\(\/study\/[^)]+\)/g, "")
+    .replace(/<div class="class-video-mount" data-video-id="([\w-]{11})"><\/div>/g, "");
+  let html = marked.parse(src);
+  // "**Name:** ..." opens a speaker's line (Our Hidden History).
+  html = html.replace(/<(li|p)>\s*<strong>([A-Z][^<:]{1,40}):<\/strong>\s*/g, '<$1><span class="who">$2</span>');
+  // A timestamp into this class's own recording plays it here, at that moment.
+  html = html.replace(/<a href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})&amp;t=(\d+)s">([^<]*)<\/a>/g, (m, id, t, label) =>
+    id === videoId ? `<button type="button" class="pg-time" data-t="${t}">${label}</button>` : `<a href="${esc(`https://www.youtube.com/watch?v=${id}&t=${t}s`)}" target="_blank" rel="noopener">${label}</a>`);
+  return html;
+}
+
+async function note(el, path, params) {
+  const d = await get(`/api/notes${path.replace(/\/$/, "")}.json`);
+  const t = Math.max(0, Number.parseInt(params.get("t") || "0", 10) || 0);
+  const eyebrow = d.kind === "study" ? KIND.study : KIND[d.kind] || "Notes";
+  // The note's own "taught" line repeats the title block; only who else taught is kept from it.
+  let body = renderBody(d.body, d.videoId);
+  const taught = body.match(/<p class="taught">([\s\S]*?)<\/p>/);
+  if (taught) body = body.replace(taught[0], "");
+  const also = taught?.[1].match(/,\s*with ([^<·]+)$/)?.[1];
+  const sub = meta(d.teacher && also ? `${d.teacher}, with ${also.trim()}` : d.teacher, day(d.date));
+  el.innerHTML = `<article class="pg pg-note">${head(eyebrow, d.title, sub)}${d.videoId ? video(d.videoId, t) : ""}<div class="pg-body">${body}</div></article>`;
+  document.title = `${d.title} · CyberJudah`;
+  el.querySelector(".pg-body").addEventListener("click", (e) => {
+    const b = e.target.closest(".pg-time"); if (!b) return;
+    const f = el.querySelector(".pg-video iframe"); if (!f) return;
+    f.src = yt(d.videoId, Number(b.dataset.t), true);
+    f.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+}
+
+// ---------- the Bible ----------
+
+let books;
+const allBooks = () => (books ??= get("/api/kjv/books.json"));
+
+async function book(el, path, params, [slug]) {
+  const bs = await allBooks();
+  const b = bs.find((x) => x.slug === slug); if (!b) throw new Error("404");
+  document.title = `${b.book} · CyberJudah`;
+  const n = b.chapters?.length ?? b.chapters;
+  el.innerHTML = `<article class="pg">${head(b.testament || "The Bible", b.book)}<div class="pg-chapters">${Array.from({ length: n }, (_, i) => `<a href="/bible/${esc(slug)}/${i + 1}">${i + 1}</a>`).join("")}</div></article>`;
+}
+
+function teachingFor(c, v) {
+  const inside = (spec) => String(spec || "").split(",").some((part) => { const [a, b] = part.split("-").map(Number); return v >= a && v <= (b || a); });
+  const commentary = (c.commentary || []).filter((x) => inside(x.verses)).sort(byRank((x) => x.note?.teacher));
+  const precepts = (c.precepts || []).filter((x) => inside(x.verses)).sort(byRank((x) => x.note?.teacher));
+  const read = (c.read?.[v] || []).slice().sort(byRank((x) => x.teacher));
+  return { commentary, precepts, read };
+}
+
+function verseDetail(c, people, places, v) {
+  const { commentary, precepts, read } = teachingFor(c, v);
+  const from = (n, t, ts) => n ? `<a class="pg-from" href="${esc(n.url)}${t ? `?t=${t}` : ""}">${esc(n.label || n.title)}</a> <small>${meta(n.teacher, day(n.date), ts)}</small>` : "";
+  const parts = [];
+  if (commentary.length) parts.push(`<h3>What the classes taught</h3>` + commentary.map((x) => `<div class="pg-point">${(x.points || []).map((p) => `<p>${esc(p)}</p>`).join("")}<div class="pg-cite">${from(x.note, x.t, x.ts)}</div></div>`).join(""));
+  if (precepts.length) parts.push(`<h3>Precepts</h3>` + precepts.map((x) => `<div class="pg-point"><a class="pg-ref-label" href="${esc(x.ref?.url)}">${esc(x.ref?.label)}</a>${x.kjv ? `<p class="pg-kjv">${esc(x.kjv)}</p>` : ""}${x.text ? `<p>${esc(x.text)}</p>` : ""}<div class="pg-cite">${from(x.note, 0, x.ts)}</div></div>`).join(""));
+  const who = [...people, ...places].filter((p) => p.verses?.includes(v));
+  if (who.length) parts.push(`<h3>People and places</h3><p class="pg-chips">${who.map((p) => `<span>${esc(p.name)}</span>`).join("")}</p>`);
+  if (read.length) parts.push(`<h3>Read in class</h3><div class="pg-reads">${read.slice(0, 40).map((x) => x.url
+    ? `<a href="${esc(x.url)}?t=${x.t || 0}"><b>${esc(x.title)}</b><small>${meta(x.teacher, day(x.date), x.ts)}</small></a>`
+    : `<span><b>${esc(x.title)}</b><small>${meta(x.teacher, day(x.date), x.ts)}</small></span>`).join("")}</div>`);
+  return parts.length ? parts.join("") : `<p class="pg-none">Nothing has been written on this verse yet.</p>`;
+}
+
+async function chapter(el, path, params, [slug, n], hash) {
+  const ch = Number(n);
+  const [k, bs] = await Promise.all([get(`/api/kjv/${slug}/${ch}.json`), allBooks()]);
+  const b = bs.find((x) => x.slug === slug);
+  const count = b ? (b.chapters?.length ?? b.chapters) : ch;
+  const i = bs.indexOf(b);
+  const prev = ch > 1 ? `/bible/${slug}/${ch - 1}` : i > 0 ? `/bible/${bs[i - 1].slug}/${bs[i - 1].chapters?.length ?? bs[i - 1].chapters}` : "";
+  const next = ch < count ? `/bible/${slug}/${ch + 1}` : i >= 0 && i < bs.length - 1 ? `/bible/${bs[i + 1].slug}/1` : "";
+  document.title = `${k.book} ${ch} · CyberJudah`;
+  const nav = `<nav class="pg-pager">${prev ? `<a href="${prev}" aria-label="Previous chapter">‹ Previous</a>` : "<span></span>"}<a href="/bible/${esc(slug)}">${esc(k.book)}</a>${next ? `<a href="${next}" aria-label="Next chapter">Next ›</a>` : "<span></span>"}</nav>`;
+  el.innerHTML = `<article class="pg pg-chapter">${head("King James Version", `${k.book} ${ch}`, "Tap a verse to see what the classes taught on it.")}
+    <div class="pg-study" hidden></div>
+    <div class="pg-verses">${k.verses.map((v) => `<div class="pg-v" id="v${v.verse}"><button type="button" class="pg-vbtn" data-v="${v.verse}" aria-expanded="false"><sup>${v.verse}</sup> ${esc(v.text)}</button><div class="pg-vdetail" hidden></div></div>`).join("")}</div>
+    ${nav}<div class="pg-cited"></div></article>`;
+
+  const want = Number((hash || "").replace(/^#v/, "")) || 0;
+  let data = null;
+  const open = (v, scroll) => {
+    const row = el.querySelector(`#v${v}`); if (!row) return;
+    const btn = row.querySelector(".pg-vbtn"); const det = row.querySelector(".pg-vdetail");
+    const show = btn.getAttribute("aria-expanded") !== "true";
+    btn.setAttribute("aria-expanded", String(show)); det.hidden = !show; row.classList.toggle("on", show);
+    if (show) det.innerHTML = data ? verseDetail(data.c, data.people, data.places, v) : loading;
+    if (scroll) row.scrollIntoView({ block: "center" });
+  };
+  el.querySelector(".pg-verses").addEventListener("click", (e) => { const b = e.target.closest(".pg-vbtn"); if (b) open(Number(b.dataset.v)); });
+  if (want) { el.querySelector(`#v${want}`)?.classList.add("hl"); open(want, true); }
+
+  const [c, people, places] = await Promise.all([
+    get(`/api/concordance/${slug}/${ch}.json`).catch(() => ({})),
+    get(`/api/people/by-chapter/${slug}/${ch}.json`).catch(() => []),
+    get(`/api/places/by-chapter/${slug}/${ch}.json`).catch(() => []),
+  ]);
+  data = { c, people, places };
+  // A gold mark on every verse the classes taught or read.
+  for (const v of k.verses) {
+    const t = teachingFor(c, v.verse);
+    if (t.commentary.length || t.precepts.length || t.read.length) el.querySelector(`#v${v.verse}`)?.classList.add("taught");
+  }
+  for (const row of el.querySelectorAll(".pg-v.on")) row.querySelector(".pg-vdetail").innerHTML = verseDetail(c, people, places, Number(row.id.slice(1)));
+  // The chapter's study note, and every note that cites the chapter, Bishops first.
+  const seen = new Set(); const cited = [];
+  for (const x of c.cited_by || []) { if (seen.has(x.url.split("#")[0])) continue; seen.add(x.url.split("#")[0]); cited.push(x); }
+  const study = cited.find((x) => x.url.startsWith(`/study/${slug}/${ch}`));
+  if (study) { const s = el.querySelector(".pg-study"); s.hidden = false; s.innerHTML = `<a class="tg-hit pg-row pg-studylink" href="${esc(study.url)}"><b>4 Chapters a Day</b><small>${esc(study.label)}</small></a>`; }
+  const rest = cited.filter((x) => x !== study).slice(0, 60);
+  el.querySelector(".pg-cited").innerHTML = section("Notes that open this chapter", list(rest.map((x) => link(x.url, x.label, x.verses ? `Verses ${esc(x.verses)}` : ""))));
+}
+
+// ---------- the law handbook ----------
+
+async function lawPart(el, path) {
+  const idx = await get("/api/laws/index.json");
+  const p = idx.find((x) => x.url.replace(/\/$/, "") === path.replace(/\/$/, "")); if (!p) throw new Error("404");
+  document.title = `${p.title} · CyberJudah`;
+  el.innerHTML = `<article class="pg">${head(`Law · Part ${p.n}`, p.title)}${list(p.sections.map((s) => link(s.url, `${s.id} · ${s.title}`)))}</article>`;
+}
+
+async function lawSection(el, path, params, [id], hash) {
+  const s = await get(`/api/laws/${id.toUpperCase()}.json`);
+  document.title = `${s.title} · CyberJudah`;
+  const entries = s.entries.map((e) => `<div class="pg-law" id="${esc(e.id)}"><div class="pg-law-head"><span>${esc(e.id)}</span><p>${esc(e.text)}</p></div>${(e.refs || []).map(refCard).join("")}</div>`).join("");
+  const cases = list((s.caseRefs || []).map((c) => link(c.url, c.name, esc(c.charge))));
+  el.innerHTML = `<article class="pg">${head(`Law · ${s.part?.title || ""}`, `${s.id} · ${s.title}`, s.part ? `<a href="${esc(s.part.url)}">Part ${esc(s.part.n)}: ${esc(s.part.title)}</a>` : "")}${entries}${section("Cases under these laws", cases)}</article>`;
+  if (hash) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView({ block: "start" });
+}
+
+// ---------- precepts, cases, topics ----------
+
+async function precept(el, path, params, [slug]) {
+  const p = await get(`/api/precepts/${slug}.json`);
+  document.title = `${p.title} · CyberJudah`;
+  const refs = p.refs.slice().sort((a, b) => Number(!!b.key) - Number(!!a.key));
+  el.innerHTML = `<article class="pg">${head("Precept", p.title)}${refs.map(refCard).join("")}</article>`;
+}
+
+async function kase(el, path, params, [slug]) {
+  const c = await get(`/api/cases/${slug}.json`);
+  document.title = `${c.name} · CyberJudah`;
+  const para = (xs) => (Array.isArray(xs) ? xs : [xs]).filter(Boolean).map((t) => `<p>${esc(t)}</p>`).join("");
+  el.innerHTML = `<article class="pg">${head(`Case ${c.code || ""} · ${c.era || ""}`, c.name, `${c.verdictLabel ? `<span class="pg-badge">${esc(c.verdictLabel)}</span> ` : ""}${esc(c.charge)}`)}
+    <div class="pg-body">${para(c.summary)}</div>
+    ${section("The offense", `<div class="pg-body">${para(c.offenseFull || c.offense)}</div>`)}
+    ${section("The judgment", `<div class="pg-body">${para(c.judgmentFull || c.judgment)}</div>`)}
+    ${section("Laws", list((c.lawsResolved || []).map((l) => link(l.url, l.id, esc(l.text)))))}
+    ${section("Precepts", list((c.preceptsResolved || []).map((p) => link(p.url, p.title))))}
+    ${section("Scriptures", (c.refsResolved || []).map(refCard).join(""))}
+    ${section("Where it was taught", list((c.taught || []).map((t) => link(t.url, t.title))))}
+    ${section("Related cases", list((c.related || c.relatedCases || []).filter((r) => r.url).map((r) => link(r.url, r.name, esc(r.desc || r.charge)))))}
+    ${section("See also", list((c.see || []).map((s) => link(s.url, s.title))))}</article>`;
+}
+
+async function topic(el, path, params, [slug]) {
+  const t = await get(`/api/topics/${slug}.json`);
+  document.title = `${t.label} · CyberJudah`;
+  const items = (t.items || []).slice().sort((a, b) => rank(a.teacher) - rank(b.teacher) || String(b.date || "").localeCompare(String(a.date || "")));
+  el.innerHTML = `<article class="pg">${head("Topic", t.label)}${list(items.map((x) => link(x.url, x.title || x.name, meta(KIND[x.kind] || "", x.teacher, day(x.date)))))}</article>`;
+}
+
+// ---------- drawing a page ----------
+
+export async function drawPage(el, url = location) {
+  const path = decodeURI(url.pathname);
+  const params = new URLSearchParams(url.search);
+  el.innerHTML = loading;
+  for (const [re, fn] of ROUTES) {
+    const m = path.match(re);
+    if (!m) continue;
+    try {
+      await fn(el, path, params, m.slice(1).filter((x) => x !== undefined && !["classes", "captains", "history", "study", "encyclopedia"].includes(x)), url.hash);
+    } catch {
+      el.innerHTML = `<article class="pg">${head("", "This page isn't here")}<p class="pg-none">It may have moved. Search for it instead.</p></article>`;
+      document.title = "Not found · CyberJudah";
+    }
+    if (!url.hash) scrollTo(0, 0);
+    return;
+  }
+}

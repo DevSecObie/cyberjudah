@@ -1,0 +1,91 @@
+/* The site's own pages (pages.js): one reading column in the same system look as the search,
+   inset grouped sections, Scripture in the reading serif, quoted Scripture gold. */
+
+.tg.site .pg-wrap { max-width: 760px; margin: 0 auto; padding: 8px 16px 40px; }
+@media (min-width: 1024px) { .tg.site .pg-wrap { padding-top: 24px; } .tg.site.at-page .tg-body { padding-top: 64px; } }
+@media (max-width: 1023px) { .tg.site.at-page .tg-hero { display: none; } }
+.tg.site .pg-wait { display: grid; place-items: center; min-height: 40vh; }
+
+.tg.site .pg-head { margin: 18px 4px 18px; }
+.tg.site .pg-eyebrow { display: block; margin-bottom: 6px; font: 600 13px/18px var(--hig-font); color: var(--hig-blue); }
+.tg.site .pg-head h1 { margin: 0; font: 700 clamp(28px, 4.4vw, 40px)/1.12 var(--hig-display, var(--hig-font)); letter-spacing: -0.02em; color: var(--hig-label); }
+.tg.site .pg-sub { margin: 8px 0 0; font: 400 15px/20px var(--hig-font); color: var(--hig-label2); }
+.tg.site .pg-sub a { color: var(--hig-blue); text-decoration: none; }
+.tg.site .pg-badge { display: inline-block; margin-right: 6px; padding: 2px 9px; border-radius: 999px; background: var(--hig-fill); color: var(--hig-label); font-weight: 600; font-size: 13px; }
+
+.tg.site .pg-sec { margin-top: 26px; }
+.tg.site .pg-sec > .tg-header { margin: 0 0 8px; padding-left: 16px; }
+.tg.site .pg-list { overflow: hidden; }
+.tg.site .pg-row { display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; }
+.tg.site .pg-row b { font: 600 17px/22px var(--hig-font); color: var(--hig-label); }
+.tg.site .pg-row small { font: 400 15px/20px var(--hig-font); color: var(--hig-label2); }
+.tg.site .pg-row + .pg-row { border-top: 0.5px solid var(--hig-sep); }
+
+/* Video at the top of a note; a timestamp in the note plays it from there */
+.tg.site .pg-video { position: relative; aspect-ratio: 16 / 9; margin: 0 0 18px; border-radius: 18px; overflow: hidden; background: #000; }
+.tg.site .pg-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.tg.site .pg-time { padding: 0; border: 0; background: none; font: inherit; color: var(--hig-blue); cursor: pointer; text-decoration: none; }
+
+/* A note's body: the published Markdown */
+.tg.site .pg-body { font: 400 17px/1.6 var(--hig-font); color: var(--hig-label); overflow-wrap: anywhere; }
+.tg.site .pg-body h2 { margin: 30px 0 10px; font: 700 22px/28px var(--hig-font); letter-spacing: -0.01em; }
+.tg.site .pg-body h3 { margin: 24px 0 8px; font: 600 19px/25px var(--hig-font); }
+.tg.site .pg-body p, .tg.site .pg-body ul, .tg.site .pg-body ol { margin: 0 0 12px; }
+.tg.site .pg-body ul, .tg.site .pg-body ol { padding-left: 22px; }
+.tg.site .pg-body li { margin: 6px 0; }
+.tg.site .pg-body a { color: var(--hig-blue); text-decoration: none; }
+.tg.site .pg-body blockquote { margin: 10px 0 12px; padding: 12px 16px; border: 0; border-radius: 14px; background: var(--hig-cell); font: 400 17px/1.55 var(--read-serif, Georgia, serif); color: #9a6b12; }
+@media (prefers-color-scheme: dark) { .tg.site .pg-body blockquote, .tg.site .pg-kjv { color: #e0b357 !important; } }
+.tg.site .pg-body blockquote p { margin: 0; }
+.tg.site .pg-body sup, .tg.site .pg-kjv sup, .tg.site .pg-v sup { font: 600 11px/1 var(--hig-font); color: var(--hig-label2); margin-right: 2px; }
+.tg.site .pg-body sup a { color: inherit; }
+.tg.site .pg-body .taught { color: var(--hig-label2); font-size: 15px; }
+.tg.site .pg-body .opens { display: block; margin-bottom: 14px; font-size: 15px; line-height: 1.7; color: var(--hig-label2); }
+.tg.site .pg-body .who { font-weight: 600; margin-right: 6px; }
+.tg.site .pg-body img { max-width: 100%; height: auto; border-radius: 12px; }
+.tg.site .pg-body table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.tg.site .pg-body td, .tg.site .pg-body th { padding: 6px 8px; border-bottom: 0.5px solid var(--hig-sep); text-align: left; }
+
+/* Resolved Scripture cards (laws, precepts, cases) */
+.tg.site .pg-ref { margin: 0 0 10px; padding: 14px 16px; border-radius: 18px; background: var(--hig-cell); }
+.tg.site .pg-ref-label { font: 600 17px/22px var(--hig-font); color: var(--hig-blue); text-decoration: none; }
+.tg.site .pg-ref-label em { font: 500 12px var(--hig-font); font-style: normal; margin-left: 6px; padding: 1px 7px; border-radius: 999px; background: var(--hig-fill); color: var(--hig-label2); }
+.tg.site .pg-kjv { margin: 6px 0 0; font: 400 17px/1.55 var(--read-serif, Georgia, serif); color: #9a6b12; }
+.tg.site .pg-mini { display: inline-block; margin-top: 8px; font: 500 14px var(--hig-font); color: var(--hig-blue); text-decoration: none; }
+.tg.site .pg-law { margin: 0 0 18px; }
+.tg.site .pg-law-head { display: flex; gap: 10px; align-items: baseline; margin: 0 4px 8px; }
+.tg.site .pg-law-head span { flex: none; font: 600 13px var(--hig-font); color: var(--hig-label2); }
+.tg.site .pg-law-head p { margin: 0; font: 600 17px/1.4 var(--hig-font); color: var(--hig-label); }
+
+/* A Bible chapter: verses you tap to open what the classes taught */
+.tg.site .pg-verses { border-radius: 22px; background: var(--hig-cell); padding: 6px 0; }
+.tg.site .pg-v { position: relative; }
+.tg.site .pg-vbtn { display: block; width: 100%; padding: 8px 18px 8px 22px; border: 0; background: none; text-align: left; cursor: pointer;
+  font: 400 18px/1.6 var(--read-serif, Georgia, serif); color: var(--hig-label); border-radius: 12px; }
+.tg.site .pg-vbtn:hover { background: color-mix(in srgb, var(--hig-fill) 60%, transparent); }
+.tg.site .pg-v.taught::before { content: ""; position: absolute; left: 9px; top: 19px; width: 6px; height: 6px; border-radius: 50%; background: #c8962e; }
+.tg.site .pg-v.hl .pg-vbtn, .tg.site .pg-v.on .pg-vbtn { background: color-mix(in srgb, #c8962e 14%, transparent); }
+.tg.site .pg-vdetail { margin: 4px 12px 12px; padding: 14px 16px; border-radius: 16px; background: var(--hig-bg); font: 400 16px/1.5 var(--hig-font); color: var(--hig-label); }
+.tg.site .pg-vdetail h3 { margin: 14px 0 8px; font: 600 13px/18px var(--hig-font); color: var(--hig-label2); }
+.tg.site .pg-vdetail h3:first-child { margin-top: 0; }
+.tg.site .pg-point { padding: 10px 0; border-top: 0.5px solid var(--hig-sep); }
+.tg.site .pg-point:first-of-type { border-top: 0; padding-top: 0; }
+.tg.site .pg-point p { margin: 0 0 6px; }
+.tg.site .pg-cite { font-size: 14px; color: var(--hig-label2); }
+.tg.site .pg-cite a, .tg.site .pg-from { color: var(--hig-blue); text-decoration: none; font-weight: 500; }
+.tg.site .pg-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+.tg.site .pg-chips span { padding: 4px 10px; border-radius: 999px; background: var(--hig-cell); font-size: 14px; }
+.tg.site .pg-reads { display: grid; gap: 2px; }
+.tg.site .pg-reads a, .tg.site .pg-reads span { display: flex; flex-direction: column; padding: 8px 0; border-top: 0.5px solid var(--hig-sep); text-decoration: none; }
+.tg.site .pg-reads > :first-child { border-top: 0; }
+.tg.site .pg-reads b { font: 600 15px/20px var(--hig-font); color: var(--hig-label); }
+.tg.site .pg-reads small { font-size: 13px; color: var(--hig-label2); }
+.tg.site .pg-none { color: var(--hig-label2); margin: 0; }
+.tg.site .pg-study { margin: 0 0 12px; }
+.tg.site .pg-studylink { border-radius: 18px; background: var(--hig-cell); }
+.tg.site .pg-studylink b { color: var(--hig-blue); }
+.tg.site .pg-pager { display: flex; justify-content: space-between; align-items: center; margin: 16px 4px 0; font: 500 16px var(--hig-font); }
+.tg.site .pg-pager a { color: var(--hig-blue); text-decoration: none; padding: 8px 4px; }
+.tg.site .pg-chapters { display: grid; grid-template-columns: repeat(auto-fill, minmax(56px, 1fr)); gap: 8px; }
+.tg.site .pg-chapters a { display: grid; place-items: center; height: 52px; border-radius: 14px; background: var(--hig-cell); font: 600 17px var(--hig-font); color: var(--hig-label); text-decoration: none; }
+.tg.site .pg-chapters a:hover { color: var(--hig-blue); }
