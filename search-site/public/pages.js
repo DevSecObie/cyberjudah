@@ -215,7 +215,7 @@ async function lawPart(el, path) {
   const idx = await get("/api/laws/index.json");
   const p = idx.find((x) => x.url.replace(/\/$/, "") === path.replace(/\/$/, "")); if (!p) throw new Error("404");
   document.title = `${p.title} · CyberJudah`;
-  el.innerHTML = `<article class="pg">${head(`Law · Part ${p.n}`, p.title)}${list(p.sections.map((s) => link(s.url, `${s.id} · ${s.title}`)))}</article>`;
+  el.innerHTML = `<article class="pg ct ct-law">${head(`The Law · Part ${p.n}`, p.title, esc(`${p.sections.length} topic${p.sections.length === 1 ? "" : "s"}`))}<ul class="ct-card">${p.sections.map((s) => `<li><a class="ct-row" href="${esc(s.url)}"><span class="ct-code">${esc(s.id)}</span><span class="ct-main"><b>${esc(s.title)}</b></span><span class="ct-side">${esc(`${s.laws || 0} law${s.laws === 1 ? "" : "s"}`)}</span></a></li>`).join("")}</ul></article>`;
 }
 
 async function lawSection(el, path, params, [id], hash) {
@@ -377,20 +377,100 @@ async function bible(el) {
   const groups = [...new Set(bs.map((b) => b.testament))];
   el.innerHTML = `<article class="pg">${head("King James Version, with the Apocrypha", "The Bible")}${groups.map((g) => section(g, `<div class="pg-books">${bs.filter((b) => b.testament === g).map((b) => `<a href="/bible/${esc(b.slug)}">${esc(b.book)}</a>`).join("")}</div>`)).join("")}</article>`;
 }
+// ---------- catalogs: the Law, Precepts, Cases ----------
+// One shape for all three: a heading with the totals, a search field that filters as you type (with a
+// spoken count), a row of jump buttons to each group, then the groups in a fixed order, each a card of
+// rows. Every entry and link of the index is drawn; the search only hides rows.
+function catalog(el, { eyebrow, title, sub, place, groups, jump = "Jump to" }) {
+  const total = groups.reduce((n, g) => n + g.rows.length, 0);
+  el.innerHTML = `<article class="pg ct">${head(eyebrow, title, sub)}
+    <div class="ct-tools"><label class="ct-find"><span class="tg-sr">${esc(place)}</span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm9 3-4.35-4.35"/></svg><input type="search" placeholder="${esc(place)}" autocomplete="off" spellcheck="false"></label>
+    <p class="ct-count" role="status" aria-live="polite">${esc(`${total.toLocaleString("en-US")} in all`)}</p></div>
+    <nav class="ct-jump" aria-label="${esc(jump)}">${groups.map((g) => `<button type="button" data-to="${esc(g.id)}" title="${esc(g.label)}">${esc(g.short || g.label)}</button>`).join("")}</nav>
+    <div class="ct-groups">${groups.map((g) => `<section class="ct-group" id="ct-${esc(g.id)}" aria-labelledby="ct-h-${esc(g.id)}"><header class="ct-head"><h2 id="ct-h-${esc(g.id)}">${g.labelHtml || esc(g.label)}</h2><span class="ct-n">${esc(g.note || String(g.rows.length))}</span></header>${g.intro ? `<p class="ct-intro">${g.intro}</p>` : ""}<ul class="ct-card${g.grid ? " ct-grid" : ""}">${g.rows.map((r) => `<li data-find="${esc(r.find.toLowerCase())}">${r.html}</li>`).join("")}</ul></section>`).join("")}</div>
+    <p class="ct-none" hidden>Nothing matches. Try other words.</p></article>`;
+  const input = el.querySelector(".ct-find input"), count = el.querySelector(".ct-count");
+  const filter = () => {
+    const words = input.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const sec of el.querySelectorAll(".ct-group")) {
+      let n = 0;
+      for (const li of sec.querySelectorAll("li[data-find]")) { const ok = words.every((w) => li.dataset.find.includes(w)); li.hidden = !ok; n += ok; }
+      sec.hidden = !n; shown += n;
+      const tag = sec.querySelector(".ct-n"); tag.dataset.all ??= tag.textContent; tag.textContent = words.length ? `${n} matching` : tag.dataset.all;
+      el.querySelector(`.ct-jump [data-to="${CSS.escape(sec.id.slice(3))}"]`)?.toggleAttribute("disabled", !n);
+    }
+    count.textContent = words.length ? `${shown.toLocaleString("en-US")} of ${total.toLocaleString("en-US")} match` : `${total.toLocaleString("en-US")} in all`;
+    el.querySelector(".ct-none").hidden = !!shown;
+  };
+  input.addEventListener("input", filter);
+  el.querySelector(".ct-jump").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-to]"); if (!b) return;
+    const sec = document.getElementById(`ct-${b.dataset.to}`); if (!sec) return;
+    sec.querySelector("li:not([hidden]) a")?.focus({ preventScroll: true });
+    sec.scrollIntoView({ block: "start" });
+  });
+}
+
 async function laws(el) {
   const idx = await get("/api/laws/index.json");
   document.title = "The Law · CyberJudah";
-  el.innerHTML = `<article class="pg">${head("Handbook", "The Law")}${list(idx.map((p) => link(p.url, `Part ${p.n}: ${p.title}`, p.sections.map((s) => esc(s.title)).join(" · "))))}</article>`;
+  const parts = idx.slice().sort((x, y) => x.n - y.n);
+  const lawsIn = (p) => p.sections.reduce((n, s) => n + (s.laws || 0), 0);
+  const all = parts.reduce((n, p) => n + lawsIn(p), 0), secs = parts.reduce((n, p) => n + p.sections.length, 0);
+  catalog(el, {
+    eyebrow: "Handbook", title: "The Law", place: "Find a topic, like tithes or the Sabbath", jump: "Parts of the law",
+    sub: esc(`${parts.length} parts, ${secs} topics, ${all.toLocaleString("en-US")} laws, each with its scriptures.`),
+    groups: parts.map((p) => ({
+      id: `part-${p.n}`, short: String(p.n), label: `Part ${p.n}: ${p.title}`,
+      labelHtml: `<a href="${esc(p.url)}"><span class="ct-part">Part ${esc(p.n)}</span>${esc(p.title)}</a>`,
+      note: `${p.sections.length} topic${p.sections.length === 1 ? "" : "s"} · ${lawsIn(p)} laws`,
+      rows: p.sections.map((s) => ({ find: `${s.id} ${s.title} ${p.title}`, html: `<a class="ct-row" href="${esc(s.url)}"><span class="ct-code">${esc(s.id)}</span><span class="ct-main"><b>${esc(s.title)}</b></span><span class="ct-side">${esc(`${s.laws || 0} law${s.laws === 1 ? "" : "s"}`)}</span></a>` })),
+    })),
+  });
+  el.querySelector(".ct").classList.add("ct-law");
 }
+
 async function precepts(el) {
   const idx = await get("/api/precepts/index.json");
   document.title = "Precepts · CyberJudah";
-  el.innerHTML = `<article class="pg">${head("Index", "Precepts")}${list(idx.map((p) => link(p.url, p.title)))}</article>`;
+  // A to Z by title, "The" set aside, the way an index is kept.
+  const key = (t) => t.replace(/^(the|a|an)\s+/i, "").toLowerCase();
+  const rows = idx.slice().sort((x, y) => key(x.title).localeCompare(key(y.title)));
+  const letters = [...new Set(rows.map((r) => key(r.title).charAt(0).toUpperCase()))];
+  const refs = rows.reduce((n, r) => n + (r.refs || 0), 0);
+  catalog(el, {
+    eyebrow: "Index", title: "Precepts", place: "Find a precept, like faith or the Sabbath", jump: "Letters",
+    sub: esc(`${rows.length} precepts from A to Z, with ${refs.toLocaleString("en-US")} scriptures in all.`),
+    groups: letters.map((L) => ({
+      id: `l-${L}`, label: L,
+      rows: rows.filter((r) => key(r.title).charAt(0).toUpperCase() === L).map((r) => ({ find: r.title, html: `<a class="ct-row" href="${esc(r.url)}"><span class="ct-main"><b>${esc(r.title)}</b></span><span class="ct-side">${esc(`${r.refs || 0} scripture${r.refs === 1 ? "" : "s"}`)}</span></a>` })),
+      grid: true,
+    })),
+  });
+  el.querySelector(".ct").classList.add("ct-precepts");
 }
+
+const VERDICT = { death: "Death", plague: "Plague", exile: "Exile", captivity: "Captivity", curse: "Curse", restitution: "Restitution", spared: "Spared", reprieve: "Reprieve", temporal: "Judged in this life", unrecorded: "Not recorded", blessed: "Blessed", deferred: "Deferred" };
 async function cases(el) {
   const idx = await get("/api/cases/index.json");
   document.title = "Cases · CyberJudah";
-  el.innerHTML = `<article class="pg">${head("Judgments in the Scripture", "Cases")}${(idx.eras || []).map((era) => section(era, list((idx.cases || []).filter((c) => c.era === era).map((c) => link(c.url, c.name, esc(c.charge)))))).join("")}</article>`;
+  const all = idx.cases || [];
+  const eras = [...(idx.eras || []), ...new Set(all.map((c) => c.era).filter((e) => !(idx.eras || []).includes(e)))];
+  const bless = all.filter((c) => c.kind === "blessing").length;
+  catalog(el, {
+    eyebrow: "Judgments in the Scripture", title: "Cases", place: "Find a case by name, charge, verdict or topic", jump: "Eras",
+    sub: esc(`${all.length} cases in Bible order, from the Primeval world to the Apostles: ${all.length - bless} judgments and ${bless} blessings.`),
+    groups: eras.map((era) => ({
+      id: `era-${era.toLowerCase().replace(/[^a-z]+/g, "-")}`, label: era,
+      rows: all.filter((c) => c.era === era).sort((x, y) => String(x.code || "").localeCompare(String(y.code || ""))).map((c) => {
+        const v = VERDICT[c.verdict] || c.verdict || "";
+        return { find: `${c.code} ${c.name} ${c.charge} ${v} ${c.verdict} ${c.kind} ${(c.topics || []).join(" ")} ${era}`,
+          html: `<a class="ct-row ct-case" href="${esc(c.url)}"><span class="ct-code">${esc(c.code || "")}</span><span class="ct-main"><b>${esc(c.name)}</b><small>${esc(c.charge || "")}</small>${c.topics?.length ? `<span class="ct-tags">${c.topics.map((t) => `<i>${esc(t)}</i>`).join("")}</span>` : ""}</span>${v ? `<span class="ct-verdict v-${esc(c.verdict)}" title="${esc(idx.verdicts?.[c.verdict] || "")}">${esc(v)}</span>` : ""}</a>` };
+      }),
+    })),
+  });
+  el.querySelector(".ct").classList.add("ct-cases");
 }
 
 // ---------- drawing a page ----------
