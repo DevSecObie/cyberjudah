@@ -17,14 +17,18 @@
 <link rel="stylesheet" href="/liquid-glass.css">
 <link rel="stylesheet" href="/pages.css">
 <link rel="stylesheet" href="/search.css">
+<link rel="stylesheet" href="/nav.css">
 </head>
 <body>
 <div class="tg site at-home" id="app">
   <a class="sr-brand" href="/" aria-label="CyberJudah, home"><img src="/lion.webp" alt="" width="34" height="34"><span>CyberJudah</span></a>
+  <nav class="sr-nav" aria-label="Sections"><a href="/bible">The Bible</a><a href="/people">People</a><a href="/places">Places</a><a href="/law">The Law</a><a href="/precepts">Precepts</a><a href="/cases">Cases</a></nav>
+  <button type="button" class="sr-back" id="back" hidden><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg><span>Back</span></button>
   <div class="tg-modebar">
-    <div class="tg-seg" role="tablist" aria-label="Search or ask" id="seg">
+    <div class="tg-seg" role="tablist" aria-label="Sections" id="seg">
       <span class="tg-seg-thumb" aria-hidden="true"></span>
       <button role="tab" id="mode-search" class="on" aria-selected="true"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm9 3-4.35-4.35"/></svg><span>Search</span></button>
+      <button role="tab" id="mode-bible" aria-selected="false"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.3 5 7.9 4.5 4 4.5v14c3.9 0 6.3.5 8 2 1.7-1.5 4.1-2 8-2v-14c-3.9 0-6.3.5-8 2Zm0 0v14"/></svg><span>Bible</span></button>
       <button role="tab" id="mode-ask" aria-selected="false"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7Zm7 12c.3 1.6 1 2.3 2.5 2.5-1.6.3-2.3 1-2.5 2.5-.3-1.6-1-2.3-2.5-2.5 1.6-.3 2.3-1 2.5-2.5Z"/></svg><span>Ask AI</span></button>
     </div>
   </div>

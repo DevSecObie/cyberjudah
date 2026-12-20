@@ -13,3 +13,4 @@
 - A scripture link opens the passage in a sheet over the page; a chapter a class opens scrolls the notes to where it was read.
 - The Bible opens our app's reader full screen inside the site, with a Back button.
 - Search site: a class's timestamps play its recording on the page again (links written with a plain `&` were missed); the side column scrolls with the page while the recording stays in view; on a computer, CyberJudah AI moves the search field to the top bar so it no longer covers the question box.
+- Search site: one map on every screen. Phone: a tab bar with Search, Bible and CyberJudah AI, and Back at the top of every page. Computer: the sections (The Bible, People, Places, The Law, Precepts, Cases) at the top right and Back above every page. The Bible reader opens inside the site, under its header and above its tab bar, with Back and Books; the last chapter read reopens from the Bible tab.

@@ -315,11 +315,22 @@ function setMode(mode) {
   $("mode-ask").setAttribute("aria-selected", mode === "ask");
   $("mode-search").classList.toggle("on", mode === "search");
   $("mode-ask").classList.toggle("on", mode === "ask");
-  $("seg").classList.toggle("ask", mode === "ask");
+
   $("q").placeholder = "Search the library";
   if (mode === "ask") drawChat();
   show(state.q ? "results" : "home");
+  syncTabs();
 }
+
+// The tab bar and the way back, the same on every screen: Search, the Bible, CyberJudah AI.
+function syncTabs() {
+  const tab = state.mode === "ask" ? "ask" : /^\/bible(\/|$)/.test(location.pathname) ? "bible" : "search";
+  for (const [id, on] of [["mode-search", tab === "search"], ["mode-bible", tab === "bible"], ["mode-ask", tab === "ask"]]) { $(id).classList.toggle("on", on); $(id).setAttribute("aria-selected", String(on)); }
+  $("seg").classList.toggle("ask", tab === "ask"); $("seg").classList.toggle("bible", tab === "bible");
+  for (const a of document.querySelectorAll(".sr-nav a")) a.toggleAttribute("aria-current", location.pathname === a.getAttribute("href") || location.pathname.startsWith(`${a.getAttribute("href")}/`));
+  $("back").hidden = !isPage(location.pathname) || state.mode === "ask";
+}
+const goTo = (url) => { history.pushState({ inSite: true }, "", url); route(); };
 
 // Suggestions under the field while typing, like a web search: the search runs on Enter or a pick.
 let timer, suggSeq = 0, active = -1;
@@ -369,15 +380,22 @@ $("q").addEventListener("keydown", (e) => {
     active = e.key === "ArrowDown" ? (active + 1 >= n ? -1 : active + 1) : (active - 1 < -1 ? n - 1 : active - 1);
     opts.forEach((o, i) => o.classList.toggle("on", i === active));
     const o = opts[active]; if (o) $("q").value = o.dataset.sq ?? o.querySelector("b").textContent;
-  } else if (e.key === "Enter" && active >= 0 && opts[active].tagName === "A") { e.preventDefault(); const a = opts[active]; closeSugg(); if (a.target === "_blank") { open(a.href, "_blank", "noopener"); return; } history.pushState(null, "", a.getAttribute("href")); route(); }
+  } else if (e.key === "Enter" && active >= 0 && opts[active].tagName === "A") { e.preventDefault(); const a = opts[active]; closeSugg(); if (a.target === "_blank") { open(a.href, "_blank", "noopener"); return; } goTo(a.getAttribute("href")); }
   else if (e.key === "Escape") { e.stopPropagation(); closeSugg(); }
 });
 sugg.addEventListener("mousedown", (e) => e.preventDefault());
 sugg.addEventListener("click", (e) => { const b = e.target.closest("button[data-sq]"); if (b) searchFor(b.dataset.sq); else if (e.target.closest("a")) { closeSugg(); $("q").blur(); } });
 $("form").addEventListener("submit", (e) => { e.preventDefault(); searchFor($("q").value); });
-$("mode-search").addEventListener("click", () => setMode("search"));
+$("mode-search").addEventListener("click", () => { if (isPage(location.pathname)) { if (state.mode !== "search") setMode("search"); goTo(state.q ? `/?${new URLSearchParams(params())}` : "/"); return; } setMode("search"); });
 $("ai-pill").addEventListener("click", () => { const q = $("q").value.trim(); closeSugg(); setMode("ask"); if (q) sendAsk(q); });
 $("mode-ask").addEventListener("click", () => setMode("ask"));
+$("mode-bible").addEventListener("click", () => { if (state.mode === "ask") setMode("search"); goTo(localStorage.getItem("cj-bible") || "/bible"); });
+// Back: to the screen before, inside the site; from a page opened directly, to its section or home.
+$("back").addEventListener("click", () => {
+  if (history.state?.inSite) { history.back(); return; }
+  const p = location.pathname;
+  goTo(/^\/bible\/./.test(p) ? "/bible" : "/");
+});
 const pick = (e) => { const f = e.target.closest("button[data-forget]"); if (f) { saveRecent(recentList().filter((x) => x !== f.dataset.forget)); return; }
   const b = e.target.closest("button[data-q]"); if (!b) return; const q = b.dataset.q; remember(q); $("q").value = q; state = { ...state, q, kind: "", teacher: "", sort: "", page: 0 }; run(); };
 $("recent").addEventListener("click", pick);
@@ -423,6 +441,7 @@ function route() {
     if (state.mode !== "search") setMode("search");
     show("page");
     drawPage($("page"));
+    syncTabs();
     return;
   }
   document.title = "CyberJudah · Search";
@@ -430,6 +449,7 @@ function route() {
   state.q = (start.get("q") || "").trim(); state.kind = start.get("kind") || ""; state.teacher = start.get("teacher") || ""; state.sort = start.get("sort") === "new" ? "new" : ""; state.page = 0; state.groups = [];
   $("q").value = state.q;
   if (state.q) run(false); else show("home");
+  syncTabs();
 }
 document.addEventListener("click", (e) => {
   const a = e.target.closest("a[href]");
@@ -438,8 +458,7 @@ document.addEventListener("click", (e) => {
   const u = new URL(a.href, location.href);
   if (u.origin !== location.origin || !(isPage(u.pathname) || u.pathname === "/")) return;
   e.preventDefault();
-  if (u.pathname === location.pathname && u.search === location.search && u.hash) { history.pushState(null, "", u); route(); return; }
-  history.pushState(null, "", u);
+  history.pushState({ inSite: true }, "", u);
   route();
 });
 addEventListener("popstate", route);

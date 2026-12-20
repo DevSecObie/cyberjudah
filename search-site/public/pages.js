@@ -532,12 +532,15 @@ async function reader(el, slug, n, hash = "") {
   const b = bs.find((x) => x.slug === slug);
   const v = (hash || "").match(/^#v(\d+)(?:-(\d+))?$/);
   const src = `${READER}/bible/kjv/${encodeURIComponent(slug)}/${Number(n) || 1}${v ? `/${v[1]}${v[2] ? `-${v[2]}` : ""}` : ""}`;
-  document.title = `${b ? `${b.book} ${n}` : "The Bible"} · CyberJudah`;
-  el.innerHTML = `<div class="rd" role="dialog" aria-label="The Bible">
-    <div class="rd-bar"><button type="button" class="rd-back" data-rd-back aria-label="Back">${'<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg>'}<span>Back</span></button><b>The Bible</b><span class="rd-gap"></span></div>
+  const title = b ? `${b.book} ${Number(n) || 1}` : "The Bible";
+  document.title = `${title} · CyberJudah`;
+  try { localStorage.setItem("cj-bible", `/bible/${slug}/${Number(n) || 1}`); } catch {}
+  // The reader sits inside the site, under its header and above its tab bar, with a way back.
+  el.innerHTML = `<div class="rd" role="region" aria-label="The Bible">
+    <div class="rd-bar"><button type="button" class="rd-back" data-rd-back>${'<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg>'}<span>Back</span></button><b>${esc(title)}</b><a class="rd-all" href="/bible">Books</a></div>
     <iframe class="rd-frame" src="${esc(src)}" title="The Bible reader" allow="clipboard-write; autoplay; encrypted-media; fullscreen"></iframe></div>`;
   document.getElementById("app")?.classList.add("at-reader");
-  el.querySelector("[data-rd-back]").addEventListener("click", () => { if (history.length > 1) history.back(); else { history.pushState(null, "", "/"); dispatchEvent(new PopStateEvent("popstate")); } });
+  el.querySelector("[data-rd-back]").addEventListener("click", () => document.getElementById("back")?.click());
 }
 // Leaving the reader gives the page back its search field and tab bar.
 addEventListener("popstate", () => { if (!/^\/bible\/[a-z0-9-]+/.test(location.pathname)) document.getElementById("app")?.classList.remove("at-reader"); });
