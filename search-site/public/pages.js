@@ -406,7 +406,13 @@ function catalog(el, { eyebrow, title, sub, place, groups, jump = "Jump to" }) {
     count.textContent = words.length ? `${shown.toLocaleString("en-US")} of ${total.toLocaleString("en-US")} match` : `${total.toLocaleString("en-US")} in all`;
     el.querySelector(".ct-none").hidden = !!shown;
   };
-  input.addEventListener("input", filter);
+  const stateKey = `cj-catalog:${location.pathname}`;
+  try { input.value = sessionStorage.getItem(stateKey) || ""; } catch {}
+  filter();
+  input.addEventListener("input", () => {
+    try { if (input.value) sessionStorage.setItem(stateKey, input.value); else sessionStorage.removeItem(stateKey); } catch {}
+    filter();
+  });
   el.querySelector(".ct-jump").addEventListener("click", (e) => {
     const b = e.target.closest("button[data-to]"); if (!b) return;
     const sec = document.getElementById(`ct-${b.dataset.to}`); if (!sec) return;
@@ -930,6 +936,8 @@ const sheetFrame = (host, isWide, title, body) => {
   host.innerHTML = isWide ? inner : `<div class="pg-sheet-in bb-sheet">${inner}</div>`;
 };
 // Plays a class inside the sheet, at the moment given; the class's own page opens at that moment too.
+// "Open the class" carries the moment the inline video has reached (seeking included), read from the
+// player through the YouTube iframe API; the class page then plays on from there.
 function playIn(slot, { video, t, title, url, sub }) {
   slot.hidden = false;
   const start = Math.floor(t || 0);
@@ -956,8 +964,6 @@ function playIn(slot, { video, t, title, url, sub }) {
   slot.scrollIntoView({ block: "nearest" });
 }
 function classesSheet(host, isWide, k, ch, v, list) {
-// "Open the class" carries the moment the inline video has reached (seeking included), read from the
-// player through the YouTube iframe API; the class page then plays on from there.
   const row = (m, i) => `<button type="button" class="bb-cls" data-i="${i}">${thumbImg(m.video)}<span><b>${esc(m.title || "Class")}</b><small>${meta(m.teacher, day(m.date), m.ts ? `from ${m.ts}` : "")}</small></span></button>`;
   const taught = list.filter((m) => m.url && m.label), read = list.filter((m) => !(m.url && m.label));
   const body = list.length ? `<div class="bb-play" hidden></div>${taught.length ? `<h3>${v ? "Classes that taught it" : "Classes with notes on it"}</h3>${taught.map((m) => row(m, list.indexOf(m))).join("")}` : ""}${read.length ? `<h3>${taught.length ? "Also read in class" : "Read in class"}</h3>${read.map((m) => row(m, list.indexOf(m))).join("")}` : ""}`

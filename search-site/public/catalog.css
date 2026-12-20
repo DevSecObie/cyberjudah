@@ -11,15 +11,14 @@
 .tg.site .ct-find input:focus-visible { outline: 2px solid var(--ct-link); outline-offset: 1px; }
 .tg.site .ct-count { margin: 0; font: 500 14px var(--hig-font); color: var(--ct-sub); font-variant-numeric: tabular-nums; }
 
-/* Jump buttons: stay in reach while scrolling */
-.tg.site .ct-jump { position: sticky; top: 64px; z-index: 5; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 0 -4px 8px; padding: 8px 4px;
-  background: color-mix(in srgb, var(--hig-bg, #f2f2f7) 92%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+/* Jump buttons */
+.tg.site .ct-jump { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 0 -4px 8px; padding: 8px 4px; background: transparent; }
 .tg.site .ct-jump::-webkit-scrollbar { display: none; }
 .tg.site .ct-jump button { flex: none; min-width: 36px; height: 34px; padding: 0 12px; border: 1px solid var(--ct-line); border-radius: 17px; background: var(--ct-card); color: var(--hig-label); font: 500 14px var(--hig-font); cursor: pointer; }
 .tg.site .ct-jump button:hover { background: var(--ct-fill); }
 .tg.site .ct-jump button:disabled { opacity: 0.35; cursor: default; }
 .tg.site .ct-jump button:focus-visible { outline: 2px solid var(--ct-link); outline-offset: 1px; }
-@media (max-width: 1023px) { .tg.site .ct-jump { top: 56px; } .tg.site .ct-group { scroll-margin-top: 110px; } }
+@media (max-width: 1023px) {  .tg.site .ct-group { scroll-margin-top: 110px; } }
 
 /* Groups */
 .tg.site .ct-group { margin: 0 0 26px; scroll-margin-top: 120px; }

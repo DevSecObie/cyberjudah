@@ -53,7 +53,7 @@
   .tg.site .pg-sheet-in.bb-sheet { max-height: 92vh; padding-left: 18px; padding-right: 18px; }
 }
 @media (min-width: 1024px) {
-  .tg.site .bb-cols { grid-template-columns: minmax(0, 1fr) 420px; }
+  .tg.site .bb-cols { grid-template-columns: minmax(0, 1fr) clamp(420px, 38vw, 500px); max-width: 1280px; gap: 32px; }
 }
 .tg.site .bb-back { display: inline-flex; flex-direction: row; align-items: center; }
 .tg.site a.tg-ref.sr-top > .tg-ref-go { display: flex; align-items: center; gap: 4px; }
@@ -63,3 +63,10 @@
   .tg.site .bb-bar { top: 0; height: 116px; padding-top: 64px; margin: 0 -40px; padding-left: 40px; padding-right: 40px; background: var(--hig-bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
 @media (min-width: 1024px) { .tg.site .bb-bar { box-shadow: 0 0 0 100vmax var(--hig-bg); clip-path: inset(0 -100vmax 0 -100vmax); } }
+/* Blend the Bible navigation with the reading surface while masking text on scroll. */
+.tg.site .bb-bar { background: var(--tg-theme-secondary-bg-color); border-bottom: 0; }
+@media (min-width: 1024px) { .tg.site .bb-bar { box-shadow: 0 0 0 100vmax var(--tg-theme-secondary-bg-color); clip-path: inset(-100vmax -100vmax 0 -100vmax); } }
+/* Give the reader room while keeping chapter arrows outside both columns. */
+@media (min-width: 1024px) { .tg.site.at-bible .pg-wrap { max-width: 1320px; padding-left: 96px; padding-right: 96px; } .tg.site .bb-text { padding-left: 0; padding-right: 0; } }
+/* Keep the sheet video usable without consuming the tablet viewport. */
+@media (max-width: 1023px) { .tg.site .bb-sheet .bb-player { max-width: clamp(356px, 80vh, 640px); margin-inline: auto; } }
