@@ -16,6 +16,7 @@
 <link rel="stylesheet" href="/hig.css">
 <link rel="stylesheet" href="/liquid-glass.css">
 <link rel="stylesheet" href="/pages.css">
+<link rel="stylesheet" href="/search.css">
 </head>
 <body>
 <div class="tg site at-home" id="app">
@@ -70,9 +71,11 @@
   <form class="tg-composer" id="form" role="search">
     <div class="tg-input">
       <label class="tg-sr" for="q">Search the Scripture and the classes</label>
-      <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Search the library">
+      <input id="q" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugg" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Search the library">
+      <button type="button" class="gs-ai" id="ai-pill" aria-label="Ask CyberJudah AI"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7Z"/></svg><span>Ask AI</span></button>
       <button type="submit" class="tg-round find" aria-label="Search"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm9 3-4.35-4.35"/></svg></button>
     </div>
+    <div class="gs-sugg" id="sugg" role="listbox" aria-label="Suggestions" hidden></div>
   </form>
 </div>
 <script type="module" src="/app.js"></script>

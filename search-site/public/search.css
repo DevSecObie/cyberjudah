@@ -1,0 +1,142 @@
+/* The results page in the manner of a web search engine: the field top left beside the brand, tabs under it,
+   one column of plain results (where it lives, a blue title, a line or two), a panel on the right,
+   numbered pages; suggestions open under the field while typing. Loaded last. */
+:root {
+  --gs-bg: #fff; --gs-link: #1a0dab; --gs-visited: #681da8; --gs-ink: #202124; --gs-cite: #4d5156; --gs-snip: #474747;
+  --gs-line: #dadce0; --gs-soft: #f1f3f4; --gs-x: 190px;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --gs-bg: #1f1f1f; --gs-link: #99c3ff; --gs-visited: #c58af9; --gs-ink: #e8eaed; --gs-cite: #bdc1c6; --gs-snip: #bfbfbf; --gs-line: #3c4043; --gs-soft: #303134; }
+}
+
+/* White page while searching, like a search engine */
+html:has(.tg.site.at-results), .tg.site.at-results, .tg.site.at-results .tg-body { background: var(--gs-bg) !important; }
+.tg.site.at-results::before { display: none; }
+
+.tg.site .gs { color: var(--gs-ink); }
+.tg.site .gs-tabs { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid var(--gs-line); margin: 0 -16px; padding: 0 16px; }
+.tg.site .gs-tabs::-webkit-scrollbar { display: none; }
+.tg.site .gs-tabs button { flex: none; padding: 12px 12px 10px; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--gs-cite); font: 500 14px/20px var(--hig-font); cursor: pointer; white-space: nowrap; }
+.tg.site .gs-tabs button:hover { color: var(--gs-ink); }
+.tg.site .gs-tabs button.on { color: var(--gs-link); border-bottom-color: var(--gs-link); }
+.tg.site .gs-tools { display: flex; flex-wrap: wrap; gap: 8px 16px; padding: 10px 0 0; }
+.tg.site .gs-tool { display: inline-flex; align-items: center; gap: 6px; font: 400 14px/20px var(--hig-font); color: var(--gs-cite); }
+.tg.site .gs-tool select { padding: 6px 28px 6px 12px; border: 1px solid var(--gs-line); border-radius: 999px; background: var(--gs-bg); color: var(--gs-ink); font: inherit; }
+
+.tg.site .gs-main { padding-top: 16px; min-width: 0; }
+.tg.site .gs-r { margin: 0 0 30px; }
+.tg.site .gs-src { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
+.tg.site .gs-fav { flex: none; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--gs-soft); border: 1px solid var(--gs-line); overflow: hidden; }
+.tg.site .gs-fav img { width: 26px; height: 26px; border-radius: 50%; }
+.tg.site .gs-site { display: flex; flex-direction: column; min-width: 0; line-height: 18px; }
+.tg.site .gs-site b { font: 400 14px/20px var(--hig-font); color: var(--gs-ink); }
+.tg.site .gs-site cite { font: 400 12px/18px var(--hig-font); font-style: normal; color: var(--gs-cite); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tg.site .gs-body { display: flex; gap: 16px; align-items: flex-start; }
+.tg.site .gs-text { flex: 1; min-width: 0; }
+.tg.site .gs-title { text-decoration: none; }
+.tg.site .gs-title h3 { margin: 0 0 4px; font: 400 20px/26px var(--hig-font); color: var(--gs-link); }
+.tg.site .gs-title:visited h3 { color: var(--gs-visited); }
+.tg.site .gs-title:hover h3 { text-decoration: underline; }
+.tg.site .gs-title h3 mark { background: none; color: inherit; font-weight: inherit; }
+.tg.site .gs-title h3 em { font-style: normal; font-size: 13px; color: var(--gs-cite); margin-left: 4px; }
+.tg.site .gs-snip { margin: 0; font: 400 14px/22px var(--hig-font); color: var(--gs-snip); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.tg.site .gs-snip mark { background: none; color: var(--gs-ink); font-weight: 700; }
+.tg.site .gs-date { color: var(--gs-cite); }
+.tg.site .gs-kjv { font-family: var(--read-serif, Georgia, serif); font-size: 15px; color: #9a6b12; }
+@media (prefers-color-scheme: dark) { .tg.site .gs-kjv { color: #e0b357; } }
+.tg.site .gs-thumb { flex: none; width: 128px; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: var(--gs-soft); margin-top: 4px; }
+.tg.site .gs-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tg.site .gs-moreof { display: block; margin: -14px 0 30px; padding: 0; border: 0; background: none; color: var(--gs-link); font: 500 14px/20px var(--hig-font); cursor: pointer; }
+.tg.site .gs-moreof:hover { text-decoration: underline; }
+.tg.site .gs-note { font: 400 13px/18px var(--hig-font); color: var(--gs-cite); }
+.tg.site .gs-none { font: 400 16px/24px var(--hig-font); margin: 8px 0 12px; }
+.tg.site .gs-tips { margin: 0 0 24px; padding-left: 22px; font: 400 14px/24px var(--hig-font); color: var(--gs-snip); }
+
+.tg.site .gs-ask { display: inline-flex; align-items: center; gap: 10px; max-width: 100%; padding: 10px 18px; border: 1px solid var(--gs-line); border-radius: 999px; color: var(--gs-ink); text-decoration: none; font: 400 14px/20px var(--hig-font); background: var(--gs-bg); }
+.tg.site .gs-ask span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tg.site .gs-ask svg:first-child { color: var(--hig-blue); flex: none; }
+.tg.site .gs-ask:hover { background: var(--gs-soft); }
+
+
+/* Pages: numbers on a computer, "More results" on a phone */
+.tg.site .gs-pager { display: none; justify-content: center; align-items: center; gap: 4px; margin: 10px 0 30px; font: 400 14px/20px var(--hig-font); }
+.tg.site .gs-pager button, .tg.site .gs-pager span { min-width: 36px; height: 36px; padding: 0 10px; border: 0; border-radius: 999px; background: none; color: var(--gs-link); font: inherit; cursor: pointer; }
+.tg.site .gs-pager span.on { display: grid; place-items: center; color: var(--gs-ink); font-weight: 700; background: var(--gs-soft); }
+.tg.site .gs-pager button:hover { background: var(--gs-soft); }
+.tg.site .gs-more { display: block; width: 100%; max-width: 360px; margin: 6px auto 30px; height: 44px; border: 0; border-radius: 999px; background: var(--gs-soft); color: var(--gs-ink); font: 500 14px/20px var(--hig-font); cursor: pointer; }
+
+/* Panel on the right: a person or place named exactly, else the Scripture or class on top */
+.tg.site .gs-side [data-kp]:empty { display: none; }
+.tg.site .gs-kp, .tg.site .gs-side .tg-ref { display: block; border: 1px solid var(--gs-line) !important; border-radius: 16px !important; background: var(--gs-bg) !important; box-shadow: none !important; padding: 18px; margin: 0 0 16px; }
+.tg.site .gs-kp h2 { margin: 6px 0 2px; font: 400 28px/36px var(--hig-display); color: var(--gs-ink); }
+.tg.site .gs-kp-kind { margin: 0 0 12px; font: 400 14px/20px var(--hig-font); color: var(--gs-cite); }
+.tg.site .gs-kp-desc { margin: 0 0 12px; font: 400 14px/22px var(--hig-font); color: var(--gs-snip); }
+.tg.site .gs-kp-pic { display: block; width: 96px; height: 96px; border-radius: 50%; object-fit: cover; float: right; margin: 0 0 8px 12px; }
+.tg.site .gs-kp .pg-map { margin: -18px -18px 12px; border-radius: 15px 15px 0 0; overflow: hidden; }
+.tg.site .gs-kp .pg-map figcaption { padding: 4px 12px 0; }
+.tg.site .gs-kp-fam { clear: both; border-top: 1px solid var(--gs-line); padding-top: 8px; margin-bottom: 8px; }
+.tg.site .gs-kp-fam .pg-fam { padding: 6px 0; border: 0; }
+.tg.site .gs-kp-more { display: inline-block; color: var(--gs-link); text-decoration: none; font: 500 14px/20px var(--hig-font); }
+.tg.site .gs-kp-more:hover { text-decoration: underline; }
+.tg.site .gs-side .sr-chat { border: 1px solid var(--gs-line) !important; border-radius: 16px; background: var(--gs-bg) !important; box-shadow: none !important; }
+.tg.site .gs-phone-top:empty { display: none; }
+.tg.site .gs-phone-top { margin-bottom: 22px; }
+.tg.site .gs-phone-top .tg-ref, .tg.site .gs-phone-top .gs-kp { border: 1px solid var(--gs-line) !important; border-radius: 16px !important; background: var(--gs-bg) !important; box-shadow: none !important; padding: 16px; display: block; }
+
+/* Suggestions under the field (above it on a phone, where the field sits at the bottom) */
+.tg.site .tg-composer { position: fixed; }
+.tg.site .gs-sugg { position: absolute; left: 12px; right: 12px; bottom: calc(100% + 8px); max-height: 60vh; overflow: auto; padding: 8px 0; border-radius: 22px; background: var(--hig-cell); box-shadow: 0 0 0 1px var(--gs-line), 0 12px 40px -12px rgba(0, 0, 0, 0.35); z-index: 30; }
+.tg.site .gs-s { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 44px; padding: 6px 18px; border: 0; background: none; color: var(--gs-ink); text-align: left; text-decoration: none; font: 400 16px/22px var(--hig-font); cursor: pointer; }
+.tg.site .gs-s:hover, .tg.site .gs-s.on { background: var(--gs-soft); }
+.tg.site .gs-s > span { display: flex; flex-direction: column; min-width: 0; }
+.tg.site .gs-s > span > * { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tg.site .gs-s b { font-weight: 600; }
+.tg.site .gs-s small { font-size: 13px; color: var(--gs-cite); }
+.tg.site .gs-s-ic { flex: none; color: var(--gs-cite); }
+.tg.site .gs-s-pic { flex: none; width: 40px; height: 40px; border-radius: 8px; object-fit: cover; }
+.tg.site .gs-s-pic.round { border-radius: 50%; }
+
+/* Phone: results fill the page under the tabs */
+@media (max-width: 1023px) {
+  .tg.site .gs { padding: 0 16px; }
+  .tg.site .gs-tabs { position: sticky; top: 0; z-index: 5; background: var(--gs-bg); padding-top: calc(env(safe-area-inset-top) + 4px); }
+  .tg.site .gs-side { display: none; }
+  .tg.site .gs-title h3 { font-size: 18px; line-height: 24px; }
+  .tg.site .gs-thumb { width: 104px; }
+}
+
+/* A computer: the field moves to the top left beside the brand; results line up under it */
+@media (min-width: 1024px) {
+  .tg.site:not(.at-home) .tg-composer { left: var(--gs-x); translate: none; width: min(690px, 100vw - var(--gs-x) - 420px); }
+  .tg.site .gs-sugg { top: calc(100% - 2px); bottom: auto; left: 0; right: 0; border-radius: 0 0 24px 24px; padding-top: 10px; }
+  .tg.site .tg-composer.open .tg-input { border-radius: 24px 24px 0 0 !important; }
+  .tg.site.at-results .tg-instant { padding: 0; }
+  .tg.site .gs { padding-left: var(--gs-x); padding-right: 24px; }
+  .tg.site .gs-tabs { margin: 0 0 0 calc(-1 * var(--gs-x)); padding-left: calc(var(--gs-x) - 12px); }
+  .tg.site .gs-tools { padding-top: 12px; }
+  .tg.site .gs-cols { display: grid; grid-template-columns: minmax(0, 652px) minmax(0, 400px); gap: 72px; align-items: start; }
+  .tg.site .gs-side { position: sticky; top: 16px; padding-top: 20px; }
+  .tg.site .gs-phone-top { display: none; }
+  .tg.site .gs-pager { display: flex; }
+  .tg.site .gs-more { display: none; }
+
+  .tg.site.at-results .tg-body { padding-top: 64px; }
+}
+
+/* Ways out of the results: CyberJudah AI, or the open web in a new tab */
+.tg.site .gs-web { display: inline-flex; align-items: center; gap: 6px; color: var(--gs-cite); text-decoration: none; font: 500 14px/20px var(--hig-font); white-space: nowrap; }
+.tg.site .gs-tabs .gs-web { flex: none; margin-left: auto; padding: 12px 12px 10px; }
+.tg.site .gs-web:hover { color: var(--gs-ink); }
+.tg.site .gs-outs { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 28px; }
+.tg.site .gs-outs .gs-web { padding: 10px 18px; border: 1px solid var(--gs-line); border-radius: 999px; color: var(--gs-ink); }
+.tg.site .gs-outs .gs-web:hover { background: var(--gs-soft); }
+.tg.site .gs-s-web { border-top: 1px solid var(--gs-line); margin-top: 6px; padding-top: 10px; }
+.tg.site .gs-s-letter { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--gs-soft); color: var(--gs-cite); font: 600 16px/1 var(--hig-font); }
+
+/* "Ask AI" inside the field, on a computer (on a phone the tab bar has it) */
+.tg.site .gs-ai { display: none; }
+@media (min-width: 1024px) {
+  .tg.site .gs-ai { display: inline-flex; flex: none; align-items: center; gap: 6px; height: 36px; margin-right: 6px; padding: 0 14px; border: 0; border-radius: 999px; background: var(--gs-soft); color: var(--gs-ink); font: 500 14px/20px var(--hig-font); cursor: pointer; position: relative; z-index: 1; }
+  .tg.site .gs-ai:hover { background: color-mix(in srgb, var(--gs-soft) 80%, var(--gs-ink) 8%); }
+  .tg.site .gs-ai svg { color: var(--hig-blue); }
+}

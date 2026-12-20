@@ -379,3 +379,42 @@ export async function drawPage(el, url = location) {
     return;
   }
 }
+
+// ---------- for the search page: names and the side panel ----------
+
+// People and places by name (index files load once, when first needed).
+const norm = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
+let names;
+const nameIndex = () => (names ??= Promise.all([get("/api/people/index.json").catch(() => []), get("/api/places/index.json").catch(() => [])])
+  .then(([people, places]) => [...people.map((p) => ({ ...p, kind: "people" })), ...places.map((p) => ({ ...p, kind: "places" }))]
+    .sort((a, b) => (b.verses || 0) - (a.verses || 0))));
+export const warmNames = () => { nameIndex(); };
+
+// Names that start with what was typed, best known first.
+export async function nameSuggestions(q, n = 3) {
+  const t = norm(q); if (t.length < 2) return [];
+  const all = await nameIndex();
+  const out = [];
+  for (const x of all) { if ((x.names || [x.name]).some((m) => norm(m).startsWith(t))) out.push(x); if (out.length >= n) break; }
+  const set = await portraitSet();
+  return out.map((x) => ({ title: x.name, url: `/${x.kind}/${x.id}`, sub: x.kind === "people" ? (x.type === "Female" ? "Woman of the Bible" : "Person of the Bible") : "Place in the Bible",
+    pic: x.kind === "people" && set.has(x.id) ? `/people/${x.id}-128.webp` : "", kind: x.kind }));
+}
+
+// A person or place whose name is exactly the search gets a panel beside the results, like a knowledge panel.
+export async function panelFor(q) {
+  const t = norm(q); if (t.length < 2) return "";
+  const all = await nameIndex();
+  const hit = all.find((x) => (x.names || [x.name]).some((m) => norm(m) === t)); if (!hit) return "";
+  if (hit.kind === "people") {
+    const [p, set] = await Promise.all([get(`/api/people/${hit.id}.json`), portraitSet()]);
+    const fam = [family(set, "Father", p.father), family(set, "Mother", p.mother), family(set, "Wives and husbands", p.partners), family(set, "Children", (p.children || []).slice(0, 6))].join("");
+    return `<section class="gs-kp">${set.has(p.id) ? `<img class="gs-kp-pic" src="/people/${esc(p.id)}-256.webp" alt="" width="96" height="96">` : ""}
+      <h2>${esc(p.name)}</h2><p class="gs-kp-kind">${p.type === "Female" ? "Woman of the Bible" : p.type === "Male" ? "Man of the Bible" : "Person of the Bible"}${p.tribe ? ` · ${esc(p.tribe)}` : ""}</p>
+      <p class="gs-kp-desc">${esc(p.description)}</p>${fam ? `<div class="gs-kp-fam">${fam}</div>` : ""}
+      <a class="gs-kp-more" href="/people/${esc(p.id)}">More about ${esc(p.name)}</a></section>`;
+  }
+  const p = await get(`/api/places/${hit.id}.json`);
+  return `<section class="gs-kp">${await mapOf(p.pin, p.name)}<h2>${esc(p.name)}</h2><p class="gs-kp-kind">Place in the Bible</p>
+    <p class="gs-kp-desc">${esc(p.description)}</p><a class="gs-kp-more" href="/places/${esc(p.id)}">More about ${esc(p.name)}</a></section>`;
+}

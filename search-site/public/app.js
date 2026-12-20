@@ -1,5 +1,5 @@
 import { liquidGlass } from "./liquid-glass.js";
-import { isPage, drawPage } from "./pages.js";
+import { isPage, drawPage, panelFor, nameSuggestions, warmNames } from "./pages.js";
 // The search page. Asks /api/search (Meilisearch); when that answers 503 or fails, searches
 // the Pagefind index that data.cyberjudah.io publishes, in the browser.
 const DATA = "https://data.cyberjudah.io";
@@ -43,6 +43,9 @@ const ICON = {
   clock: "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0-13v4l3 2",
   close: "M6 6l12 12M18 6 6 18",
   arrowUp: "M12 19V5m-6 6 6-6 6 6",
+  pin: "M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Zm0-9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z",
+  globe: "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z",
+  arrowUpRight: "M7 17 17 7M8 7h9v9",
   book: "M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Zm0 15A2.5 2.5 0 0 0 6.5 23H20v-5",
 };
 const icon = (name, size = 16, cls = "") => `<svg${cls ? ` class="${cls}"` : ""} width="${size}" height="${size}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${ICON[name]}"/></svg>`;
@@ -191,32 +194,64 @@ async function sendAsk(question) {
   finally { turn.done = true; chat.busy = false; drawChat(); }
 }
 
+// A result in the style of a web search: where it lives, the title as the link, then a line or two.
+const PATH = { verse: "Scripture", class: "Classes", captains: "15 Min w/ The Captains", study: "4 Chapters a Day", precept: "Precepts", law: "Laws", case: "Cases", history: "Our Hidden History", encyclopedia: "Encyclopedia" };
+// The way out: the same words on the open web, in a new tab.
+const WEB = (q) => `https://www.google.com/search?q=${encodeURIComponent(q)}`;
+const webLink = (q, label = "Search the web") => `<a class="gs-web" href="${esc(WEB(q))}" target="_blank" rel="noopener noreferrer">${icon("globe", 15)}<span>${esc(label)}</span>${icon("arrowUpRight", 13)}</a>`;
+const plain = (s) => String(s || "").replace(/[\u0001\u0002]/g, "");
+function crumb(kind, h) {
+  const parts = ["cyberjudah.io", PATH[kind] || kind];
+  if (h.teacher && NOTES.has(kind)) parts.push(h.teacher);
+  return parts.map(esc).join(" › ");
+}
+function result(kind, h) {
+  const url = esc(href(h.url));
+  const pic = h.video ? `<a class="gs-thumb" href="${url}" tabindex="-1" aria-hidden="true"><img src="${esc(thumb(h.video))}" alt="" loading="lazy"></a>` : "";
+  const date = h.date ? `<span class="gs-date">${esc(day(h.date))} — </span>` : "";
+  const text = kind === "verse" ? `<span class="gs-kjv">${marked(h.snippet || "")}</span>` : h.snippet ? marked(h.snippet) : esc(h.sub || "");
+  return `<div class="gs-r"><div class="gs-src"><span class="gs-fav" aria-hidden="true"><img src="/lion.webp" alt=""></span><span class="gs-site"><b>CyberJudah</b><cite>${crumb(kind, h)}</cite></span></div>
+    <div class="gs-body"><div class="gs-text"><a class="gs-title" href="${url}"><h3>${marked(h.title)}${kind === "verse" ? " <em>KJV</em>" : ""}</h3></a><p class="gs-snip">${date}${text}</p></div>${pic}</div></div>`;
+}
+
+function pager(g) {
+  const pages = Math.min(10, Math.ceil((g.total || 0) / 20));
+  if (pages < 2) return "";
+  const n = state.page;
+  const nums = Array.from({ length: pages }, (_, i) => i === n ? `<span class="on" aria-current="page">${i + 1}</span>` : `<button type="button" data-goto="${i}">${i + 1}</button>`).join("");
+  return `<nav class="gs-pager" aria-label="Pages">${n > 0 ? `<button type="button" data-goto="${n - 1}">‹ Previous</button>` : ""}${nums}${n < pages - 1 ? `<button type="button" data-goto="${n + 1}">Next ›</button>` : ""}</nav>`
+    + (g.total > (n + 1) * 20 ? `<button type="button" class="gs-more" data-page="${n + 1}">More results</button>` : "");
+}
+
 function render() {
   const { groups, kind, q } = state;
   const box = $("results");
-  const ask = `<a class="tg-instant-ask" href="/" data-ask-instead><span class="tile">${icon("sparkle")}</span><span><b>Ask AI instead</b><small>${esc(q)}</small></span>${icon("chevron", 16, "chev")}</a>`;
-  if (!groups.length) { box.innerHTML = `<div class="sr${kind && NOTES.has(kind) ? " cards" : ""}"><div class="sr-main">${ask}<div class="tg-empty">${icon("search", 26)}<span>Nothing in the library matches “${esc(q)}”${kind ? ` in ${esc(LABEL[kind] || kind)}` : ""}${state.teacher ? ` from ${esc(state.teacher)}` : ""}. Try Ask AI.</span></div></div></div>`; return; }
+  const tabs = [["", "All"], ...KINDS.filter(([k]) => kind === k || groups.some((g) => g.kind === k))];
   const teachers = (state.teachers = state.teacher && state.teachers.length ? state.teachers : kind === "class" || !kind ? [...new Set([...(groups.find((g) => g.kind === "class")?.teachers || []), ...(state.teacher ? [state.teacher] : [])])].sort(byTeacher) : []);
-  const top = kind ? null : topOf(groups, q);
-  const chips = [["", "All"], ...KINDS.filter(([k]) => kind === k || groups.some((g) => g.kind === k))];
-  let main = `<div class="sr-phone">${ask}${topCard(top)}</div>`;
-  main += `<div class="tg-chips tg-search-kinds sr-phone" role="group" aria-label="Limit the results to">${chips.map(([k, l]) => `<button type="button" data-kind="${k}" class="${k === kind ? "on" : ""}" aria-pressed="${k === kind}">${esc(l)}</button>`).join("")}</div>`;
+  let tools = "";
   if (kind && NOTES.has(kind)) {
-    if (kind === "class" && teachers.length) main += `<div class="tg-chips tg-search-kinds sr-phone" role="group" aria-label="Teacher">${["", ...teachers].map((t) => `<button type="button" data-teacher="${esc(t)}" class="${t === state.teacher ? "on" : ""}" aria-pressed="${t === state.teacher}">${esc(t || "Every teacher")}</button>`).join("")}</div>`;
+    tools += `<label class="gs-tool">Sort <select id="sort" aria-label="Sort"><option value=""${state.sort ? "" : " selected"}>Best match</option><option value="new"${state.sort ? " selected" : ""}>Newest</option></select></label>`;
+    if (kind === "class" && teachers.length) tools += `<label class="gs-tool">Teacher <select id="teacher" aria-label="Teacher">${["", ...teachers].map((t) => `<option value="${esc(t)}"${t === state.teacher ? " selected" : ""}>${esc(t || "Every teacher")}</option>`).join("")}</select></label>`;
   }
+  const head = `<nav class="gs-tabs" aria-label="Limit the results to">${tabs.map(([k, l]) => `<button type="button" data-kind="${k}" class="${k === kind ? "on" : ""}" aria-pressed="${k === kind}">${esc(l)}</button>`).join("")}${webLink(q, "Web")}</nav>${tools ? `<div class="gs-tools">${tools}</div>` : ""}`;
+  const ask = `<a class="gs-ask" href="/" data-ask-instead>${icon("sparkle", 16)}<span>Ask CyberJudah AI: <b>${esc(q)}</b></span>${icon("chevron", 14)}</a>`;
+  if (!groups.length) { box.innerHTML = `<div class="gs">${head}<div class="gs-cols"><div class="gs-main"><p class="gs-none">Nothing in the library matches <b>${esc(q)}</b>${kind ? ` in ${esc(LABEL[kind] || kind)}` : ""}${state.teacher ? ` from ${esc(state.teacher)}` : ""}.</p><ul class="gs-tips"><li>Check the spelling.</li><li>Try fewer or other words.</li><li>Ask CyberJudah AI in your own words.</li><li>Or look outside the library.</li></ul><div class="gs-outs">${ask}${webLink(q, `Search the web for “${q}”`)}</div></div></div></div>`; return; }
+  const top = kind ? null : topOf(groups, q);
+  let main = `<div class="gs-phone-top" data-kp-phone>${top?.kind === "verse" ? topCard(top) : ""}</div>`;
   for (const g of groups) {
-    const title = g.label || LABEL[g.kind] || g.kind;
-    const hits = top && g.kind === top.kind ? g.hits.filter((h) => h !== top.h) : g.hits;
+    const hits = g.hits;
     if (!hits.length) continue;
-    const all = !kind && g.total > g.hits.length ? `<button type="button" class="uv-more" data-kind="${g.kind}">See all<svg class="arrow first" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.17 11 10.8 5.64l1.42-1.42L20 12l-7.78 7.78-1.42-1.42L16.17 13H4v-2h12.17Z"/></svg><svg class="arrow second" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.17 11 10.8 5.64l1.42-1.42L20 12l-7.78 7.78-1.42-1.42L16.17 13H4v-2h12.17Z"/></svg><svg class="arrow third" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.17 11 10.8 5.64l1.42-1.42L20 12l-7.78 7.78-1.42-1.42L16.17 13H4v-2h12.17Z"/></svg></button>`
-      : kind && NOTES.has(kind) ? `<label class="sr-sort">Sort <select id="sort" aria-label="Sort"><option value=""${state.sort ? "" : " selected"}>Best match</option><option value="new"${state.sort ? " selected" : ""}>Newest</option></select></label>` : "";
-    main += `<section class="tg-instant-group g-${g.kind}"><div class="tg-header tg-header-row"><span>${esc(title)}</span>${all}</div><div class="tg-section">${hits.map((h) => row(g.kind, h)).join("")}</div>`;
-    if (kind && g.total > (state.page + 1) * 20) main += `<button type="button" class="tg-instant-more" data-page="${state.page + 1}">Show more</button>`;
-    main += `</section>`;
+    main += hits.map((h) => result(g.kind, h)).join("");
+    if (!kind && g.total > hits.length) main += `<button type="button" class="gs-moreof" data-kind="${g.kind}">More from ${esc(g.label || LABEL[g.kind] || g.kind)} ›</button>`;
+    if (kind) main += pager(g);
   }
-  if (state.source === "pagefind") main += `<p class="tg-foot tg-note-backup">The backup search is answering. Results are fuller when the main search is back.</p>`;
-  const side = `<div class="sr-desk"><div data-chat>${chatBox(q)}</div>${topCard(top)}</div>`;
-  box.innerHTML = `<div class="sr${kind && NOTES.has(kind) ? " cards" : ""}"><aside class="sr-rail sr-desk" aria-label="Filters">${rail(groups, kind, teachers)}</aside><div class="sr-main">${main}</div><aside class="sr-side" aria-label="Top result">${side}</aside></div>`;
+  if (state.source === "pagefind") main += `<p class="gs-note">The backup search is answering. Results are fuller when the main search is back.</p>`;
+  main += `<div class="gs-outs">${ask}${webLink(q, `Search the web for “${q}”`)}</div>`;
+  const side = `<div data-kp>${top && !kind ? topCard(top) : ""}</div><div class="gs-chat" data-chat>${chatBox(q)}</div>`;
+  box.innerHTML = `<div class="gs">${head}<div class="gs-cols"><div class="gs-main">${main}</div><aside class="gs-side" aria-label="About this search">${side}</aside></div></div>`;
+  // A person or place named exactly gets a panel (fills in when its data arrives).
+  const mine = seq;
+  if (!kind && !state.page) panelFor(q).then((html) => { if (!html || mine !== seq) return; for (const el of box.querySelectorAll("[data-kp], [data-kp-phone]")) el.innerHTML = html; }).catch(() => {});
 }
 
 const params = () => ({ q: state.q, ...(state.kind ? { kind: state.kind } : {}), ...(state.teacher ? { teacher: state.teacher } : {}), ...(state.sort ? { sort: state.sort } : {}) });
@@ -264,8 +299,9 @@ const mergePage = (groups) => (state.groups.length && groups.length ? [{ ...grou
 function show(view) {
   if (view !== "page" && $("page")) $("page").hidden = true;
   $("app").classList.toggle("at-page", view === "page");
-  if (view === "page") { $("app").classList.remove("at-home"); for (const id of ["home", "results", "ask"]) $(id).hidden = true; $("page").hidden = false; return; }
+  if (view === "page") { $("app").classList.remove("at-home", "at-results"); for (const id of ["home", "results", "ask"]) $(id).hidden = true; $("page").hidden = false; return; }
   $("app").classList.toggle("at-home", view === "home" || state.mode === "ask");
+  $("app").classList.toggle("at-results", view === "results" && state.mode === "search");
   $("home").hidden = view !== "home" || state.mode !== "search";
   $("results").hidden = view !== "results" || state.mode !== "search";
   $("ask").hidden = state.mode !== "ask";
@@ -283,17 +319,62 @@ function setMode(mode) {
   show(state.q ? "results" : "home");
 }
 
-let timer;
-$("q").addEventListener("input", () => {
-  clearTimeout(timer);
-  timer = setTimeout(() => { if (state.mode !== "search") return; state.q = $("q").value.trim(); state.kind = ""; state.teacher = ""; state.sort = ""; state.page = 0; run(); }, 180);
+// Suggestions under the field while typing, like a web search: the search runs on Enter or a pick.
+let timer, suggSeq = 0, active = -1;
+const sugg = $("sugg");
+const closeSugg = () => { sugg.hidden = true; sugg.innerHTML = ""; active = -1; $("q").setAttribute("aria-expanded", "false"); $("form").classList.remove("open"); };
+async function quickTitles(q) {
+  const res = await fetch(`/api/search?${new URLSearchParams({ q })}`);
+  if (!res.ok) return [];
+  const groups = (await res.json()).groups || [];
+  const out = [];
+  for (const g of groups) for (const h of g.hits.slice(0, g.kind === "verse" ? 1 : 2)) out.push({ title: plain(h.title), url: href(h.url), sub: [LABEL[g.kind], h.teacher].filter(Boolean).join(" · "), pic: h.video ? thumb(h.video) : "", kind: g.kind });
+  return out.slice(0, 5);
+}
+async function suggest() {
+  const q = $("q").value.trim(); const mine = ++suggSeq;
+  if (state.mode !== "search") return closeSugg();
+  const recent = recentList().filter((r) => !q || (r.toLowerCase().startsWith(q.toLowerCase()) && r.toLowerCase() !== q.toLowerCase())).slice(0, q ? 3 : 6);
+  const draw = (names = [], titles = []) => {
+    if (mine !== suggSeq) return;
+    const rows = [
+      ...(q ? [`<button type="button" role="option" class="gs-s" data-sq="${esc(q)}">${icon("search", 16, "gs-s-ic")}<span><b>${esc(q)}</b></span></button>`] : []),
+      ...recent.map((r) => `<button type="button" role="option" class="gs-s" data-sq="${esc(r)}">${icon("clock", 16, "gs-s-ic")}<span>${esc(r)}</span></button>`),
+      ...[...names, ...titles.filter((t) => !names.some((n) => n.url === t.url))].map((x) => `<a role="option" class="gs-s gs-s-go" href="${esc(x.url)}">${x.pic ? `<img class="gs-s-pic${x.kind === "people" ? " round" : ""}" src="${esc(x.pic)}" alt="">` : x.kind === "people" ? `<span class="gs-s-letter" aria-hidden="true">${esc(x.title.replace(/^(the|a|an)\s+/i, "").charAt(0).toUpperCase())}</span>` : icon(x.kind === "places" ? "pin" : x.kind === "verse" ? "book" : "arrowUpRight", 16, "gs-s-ic")}<span><b>${esc(x.title)}</b><small>${esc(x.sub)}</small></span></a>`),
+      ...(q ? [`<a role="option" class="gs-s gs-s-web" href="${esc(WEB(q))}" target="_blank" rel="noopener noreferrer">${icon("globe", 16, "gs-s-ic")}<span><b>Search the web for “${esc(q)}”</b><small>Opens in a new tab</small></span></a>`] : []),
+    ];
+    if (!rows.length || document.activeElement !== $("q")) return closeSugg();
+    sugg.innerHTML = rows.join(""); sugg.hidden = false; active = -1; $("q").setAttribute("aria-expanded", "true"); $("form").classList.add("open");
+  };
+  draw();
+  if (q.length < 2) return;
+  const [names, titles] = await Promise.all([nameSuggestions(q).catch(() => []), quickTitles(q).catch(() => [])]);
+  draw(names, titles);
+}
+function searchFor(q) {
+  closeSugg(); $("q").value = q; remember(q);
+  clearTimeout(timer); state.q = q.trim(); state.kind = ""; state.teacher = ""; state.sort = ""; state.page = 0; run(); $("q").blur();
+}
+$("q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(suggest, 120); });
+$("q").addEventListener("focus", () => { warmNames(); suggest(); });
+$("q").addEventListener("blur", () => setTimeout(() => { if (!sugg.contains(document.activeElement)) closeSugg(); }, 150));
+$("q").addEventListener("keydown", (e) => {
+  const opts = [...sugg.querySelectorAll(".gs-s")];
+  if (sugg.hidden || !opts.length) return;
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+    e.preventDefault();
+    const n = opts.length;
+    active = e.key === "ArrowDown" ? (active + 1 >= n ? -1 : active + 1) : (active - 1 < -1 ? n - 1 : active - 1);
+    opts.forEach((o, i) => o.classList.toggle("on", i === active));
+    const o = opts[active]; if (o) $("q").value = o.dataset.sq ?? o.querySelector("b").textContent;
+  } else if (e.key === "Enter" && active >= 0 && opts[active].tagName === "A") { e.preventDefault(); const a = opts[active]; closeSugg(); if (a.target === "_blank") { open(a.href, "_blank", "noopener"); return; } history.pushState(null, "", a.getAttribute("href")); route(); }
+  else if (e.key === "Escape") { e.stopPropagation(); closeSugg(); }
 });
-$("form").addEventListener("submit", (e) => {
-  e.preventDefault();
-  remember($("q").value);
-  clearTimeout(timer); state.q = $("q").value.trim(); state.kind = ""; state.teacher = ""; state.sort = ""; state.page = 0; run(); $("q").blur();
-});
+sugg.addEventListener("mousedown", (e) => e.preventDefault());
+sugg.addEventListener("click", (e) => { const b = e.target.closest("button[data-sq]"); if (b) searchFor(b.dataset.sq); else if (e.target.closest("a")) { closeSugg(); $("q").blur(); } });
+$("form").addEventListener("submit", (e) => { e.preventDefault(); searchFor($("q").value); });
 $("mode-search").addEventListener("click", () => setMode("search"));
+$("ai-pill").addEventListener("click", () => { const q = $("q").value.trim(); closeSugg(); setMode("ask"); if (q) sendAsk(q); });
 $("mode-ask").addEventListener("click", () => setMode("ask"));
 const pick = (e) => { const f = e.target.closest("button[data-forget]"); if (f) { saveRecent(recentList().filter((x) => x !== f.dataset.forget)); return; }
   const b = e.target.closest("button[data-q]"); if (!b) return; const q = b.dataset.q; remember(q); $("q").value = q; state = { ...state, q, kind: "", teacher: "", sort: "", page: 0 }; run(); };
@@ -305,8 +386,11 @@ document.addEventListener("input", (e) => { const t = e.target.closest?.(".sr-ch
 document.addEventListener("submit", (e) => { const f = e.target.closest(".sr-chat-input"); if (!f) return; e.preventDefault(); const t = f.querySelector("textarea"); const v = t.value; t.value = ""; sendAsk(v); });
 document.addEventListener("keydown", (e) => { const t = e.target.closest?.(".sr-chat-input textarea"); if (t && e.key === "Enter" && !e.shiftKey) { e.preventDefault(); const v = t.value; t.value = ""; sendAsk(v); } });
 document.addEventListener("click", (e) => { const b = e.target.closest(".sr-chat button[data-ask]"); if (!b) return; if (b.dataset.send) { sendAsk(b.dataset.ask); return; } const t = b.closest(".sr-chat").querySelector("textarea"); t.value = b.dataset.ask; t.dispatchEvent(new Event("input", { bubbles: true })); t.focus(); });
-$("results").addEventListener("change", (e) => { if (e.target.id !== "sort") return; state.sort = e.target.value; state.page = 0; state.groups = []; run(); });
-$("results").addEventListener("click", (e) => { if (e.target.closest("a.tg-hit, a.tg-ref")) remember(state.q); });
+$("results").addEventListener("change", (e) => {
+  if (e.target.id === "sort") state.sort = e.target.value; else if (e.target.id === "teacher") state.teacher = e.target.value; else return;
+  state.page = 0; state.groups = []; run();
+});
+$("results").addEventListener("click", (e) => { if (e.target.closest("a.gs-title, a.gs-thumb, a.tg-ref")) remember(state.q); });
 document.addEventListener("keydown", (e) => {
   if (e.key === "/" && document.activeElement !== $("q") && !e.metaKey && !e.ctrlKey) { e.preventDefault(); $("q").focus(); }
   else if (e.key === "Escape" && document.activeElement === $("q") && $("q").value) { $("q").value = ""; state.q = ""; run(); }
@@ -314,8 +398,9 @@ document.addEventListener("keydown", (e) => {
 drawRecent();
 $("results").addEventListener("click", (e) => {
   if (e.target.closest("button[data-all-teachers]")) { state.allTeachers = true; render(); return; }
-  const b = e.target.closest("button[data-kind], button[data-page], button[data-teacher], button[data-sort]"); if (!b) return;
+  const b = e.target.closest("button[data-kind], button[data-page], button[data-goto], button[data-teacher], button[data-sort]"); if (!b) return;
   if (b.dataset.page) { state.page = Number(b.dataset.page); run(false); return; }
+  if (b.dataset.goto) { state.page = Number(b.dataset.goto); state.groups = []; run(false); scrollTo({ top: 0 }); $("main").scrollTo({ top: 0 }); return; }
   if (b.dataset.sort !== undefined) state.sort = b.dataset.sort;
   else if (b.dataset.teacher !== undefined) { state.teacher = b.dataset.teacher; state.kind = "class"; }
   else { state.kind = b.dataset.kind || ""; state.teacher = ""; state.sort = ""; }
