@@ -60,3 +60,9 @@ test("ask streams lines of JSON from either event shape", async () => {
   const lines = out.trim().split("\n").map((l) => JSON.parse(l));
   assert.deepEqual(lines, [{ sources: [] }, { t: "Edom " }, { t: "is Esau" }, { done: true }]);
 });
+
+import { isAppPath } from "./worker.js";
+test("the app's Bible reader paths go to the app; the site's own pages stay", () => {
+  for (const p of ["/bible/kjv/john/3", "/bible/john/3", "/bible/kjv/deut/31/22", "/_expo/static/js/web/x.js", "/strong/G25", "/assets/a.png"]) assert.equal(isAppPath(p), true, p);
+  for (const p of ["/", "/bible", "/bible/john", "/people/moses", "/classes/2022/x", "/law/a", "/api/search", "/app.js"]) assert.equal(isAppPath(p), false, p);
+});

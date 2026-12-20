@@ -9,7 +9,9 @@ curl -fsSI "$BASE/" | grep -qi "^content-security-policy:" || { echo "CSP header
 curl -fsS -o /dev/null "$BASE/app.js"
 curl -fsS -o /dev/null "$BASE/pages.js"
 # Every result has a page here: a page path is answered with the page shell, not a 404.
-curl -fsS -H "Sec-Fetch-Mode: navigate" -H "Accept: text/html" "$BASE/bible/genesis/49" | grep -q 'id="page"' || { echo "page paths not served"; exit 1; }
+curl -fsS -H "Sec-Fetch-Mode: navigate" -H "Accept: text/html" "$BASE/people/moses" | grep -q 'id="page"' || { echo "page paths not served"; exit 1; }
+# A chapter is the app's own Bible reader, served here and marked as the site's.
+curl -fsS --compressed -H "Accept: text/html" "$BASE/bible/kjv/genesis/49" | grep -q 'name="cyberjudah-site"' || { echo "Bible reader not served"; exit 1; }
 code=$(curl -s -o /tmp/smoke.json -w '%{http_code}' "$BASE/api/search?q=Genesis")
 case "$code" in
   200) grep -q '"kind":"verse"' /tmp/smoke.json || { echo "no Scripture results"; exit 1; } ;;
