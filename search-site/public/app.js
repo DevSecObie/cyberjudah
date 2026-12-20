@@ -367,6 +367,10 @@ function show(view) {
   $("home").hidden = view !== "home" || state.mode !== "search";
   $("results").hidden = view !== "results" || state.mode !== "search";
   $("ask").hidden = state.mode !== "ask";
+  // On the home screen the search field sits in the page, under the name; everywhere else it is the fixed bar.
+  const home = view === "home" && state.mode === "search";
+  if (home && $("form").parentElement !== $("home-slot")) $("home-slot").append($("form"));
+  else if (!home && $("form").parentElement !== $("app")) $("app").append($("form"));
 }
 
 function setMode(mode) {
@@ -402,9 +406,23 @@ const openReader = (u) => { keepResults(); location.assign(readerHref(u)); };
 const goTo = (url) => { const u = new URL(url, location.href); if (READER.test(u.pathname)) { openReader(u); return; } history.pushState({ inSite: true }, "", url); route(); };
 
 // Suggestions under the field while typing, like a web search: the search runs on Enter or a pick.
-let timer, suggSeq = 0, active = -1;
+// Grouped by kind (recent, the search itself, people and places, pages, the web), every option with an id
+// for aria-activedescendant, the typed part plain and the rest bold, and a spoken count when they change.
+let timer, suggSeq = 0, active = -1, said = "";
 const sugg = $("sugg");
-const closeSugg = () => { sugg.hidden = true; sugg.innerHTML = ""; active = -1; $("q").setAttribute("aria-expanded", "false"); $("form").classList.remove("open"); };
+const closeSugg = () => { sugg.hidden = true; sugg.innerHTML = ""; sugg.style.minHeight = ""; active = -1; $("q").setAttribute("aria-expanded", "false"); $("q").removeAttribute("aria-activedescendant"); $("form").classList.remove("open", "loading"); said = ""; };
+const hl = (text, q) => {
+  const i = q ? text.toLowerCase().indexOf(q.toLowerCase()) : -1;
+  if (i < 0) return `<b>${esc(text)}</b>`;
+  const b = (s) => (s ? `<b>${esc(s)}</b>` : "");
+  return `${b(text.slice(0, i))}<span class="gs-typed">${esc(text.slice(i, i + q.length))}</span>${b(text.slice(i + q.length))}`;
+};
+const announce = (n, q) => {
+  const t = n ? `${n} suggestion${n === 1 ? "" : "s"}${q ? ` for ${q}` : ""}. Use the up and down arrows to choose.` : "";
+  if (t !== said) { said = t; $("sugg-status").textContent = t; }
+};
+const syncClear = () => { $("q-clear").hidden = !$("q").value; };
+$("q-clear").addEventListener("click", () => { $("q").value = ""; syncClear(); $("q").focus(); suggest(); if (state.q) { state.q = ""; run(); } });
 async function quickTitles(q) {
   const res = await fetch(`/api/search?${new URLSearchParams({ q })}`);
   if (!res.ok) return [];
@@ -417,43 +435,72 @@ async function suggest() {
   const q = $("q").value.trim(); const mine = ++suggSeq;
   if (state.mode !== "search") return closeSugg();
   const recent = recentList().filter((r) => !q || (r.toLowerCase().startsWith(q.toLowerCase()) && r.toLowerCase() !== q.toLowerCase())).slice(0, q ? 3 : 6);
-  const draw = (names = [], titles = []) => {
+  let n = 0;
+  const opt = (tag, attrs, inner) => `<${tag} role="option" id="sg-${n++}" aria-selected="false" ${attrs}>${inner}</${tag}>`;
+  const group = (key, label, rows) => (rows.length ? `<div class="gs-sg" role="group" aria-labelledby="sgh-${key}"><div class="gs-sh" id="sgh-${key}" role="presentation">${esc(label)}</div>${rows.join("")}</div>` : "");
+  const go = (x) => opt("a", `class="gs-s gs-s-go" href="${esc(x.url)}"`, `${x.pic ? `<img class="gs-s-pic${x.kind === "people" ? " round" : ""}" src="${esc(x.pic)}" alt="">` : x.kind === "people" ? `<span class="gs-s-letter" aria-hidden="true">${esc(x.title.replace(/^(the|a|an)\s+/i, "").charAt(0).toUpperCase())}</span>` : `<span class="gs-s-tile" aria-hidden="true">${icon(x.kind === "places" ? "pin" : x.kind === "verse" ? "book" : "arrowUpRight", 16)}</span>`}<span>${hl(x.title, q)}<small>${esc(x.sub)}</small></span>`);
+  const draw = (names = [], titles = [], loading = false) => {
     if (mine !== suggSeq) return;
-    const rows = [
-      ...(q ? [`<button type="button" role="option" class="gs-s" data-sq="${esc(q)}">${icon("search", 16, "gs-s-ic")}<span><b>${esc(q)}</b></span></button>`] : []),
-      ...recent.map((r) => `<button type="button" role="option" class="gs-s" data-sq="${esc(r)}">${icon("clock", 16, "gs-s-ic")}<span>${esc(r)}</span></button>`),
-      ...[...names, ...titles.filter((t) => !names.some((n) => n.url === t.url))].map((x) => `<a role="option" class="gs-s gs-s-go" href="${esc(x.url)}">${x.pic ? `<img class="gs-s-pic${x.kind === "people" ? " round" : ""}" src="${esc(x.pic)}" alt="">` : x.kind === "people" ? `<span class="gs-s-letter" aria-hidden="true">${esc(x.title.replace(/^(the|a|an)\s+/i, "").charAt(0).toUpperCase())}</span>` : icon(x.kind === "places" ? "pin" : x.kind === "verse" ? "book" : "arrowUpRight", 16, "gs-s-ic")}<span><b>${esc(x.title)}</b><small>${esc(x.sub)}</small></span></a>`),
-      ...(q ? [`<a role="option" class="gs-s gs-s-web" href="${esc(WEB(q))}" target="_blank" rel="noopener noreferrer">${icon("globe", 16, "gs-s-ic")}<span><b>Search the web for “${esc(q)}”</b><small>Opens in a new tab</small></span></a>`] : []),
-    ];
-    if (!rows.length || document.activeElement !== $("q")) return closeSugg();
-    sugg.innerHTML = rows.join(""); sugg.hidden = false; active = -1; $("q").setAttribute("aria-expanded", "true"); $("form").classList.add("open");
+    n = 0;
+    const entities = names.slice(0, 3);
+    const pages = titles.filter((t) => !entities.some((e) => e.url === t.url)).slice(0, 5);
+    const html = [
+      q ? group("q", "Search", [opt("button", `type="button" class="gs-s" data-sq="${esc(q)}"`, `${icon("search", 16, "gs-s-ic")}<span><b>${esc(q)}</b><small>Search the Scripture and the classes</small></span>`)]) : "",
+      group("recent", "Recent searches", recent.map((r) => opt("div", `class="gs-s gs-s-recent" data-sq="${esc(r)}"`, `${icon("clock", 16, "gs-s-ic")}<span>${hl(r, q)}</span><button type="button" class="gs-s-x" tabindex="-1" data-forget-s="${esc(r)}" aria-label="Remove “${esc(r)}” from recent searches">${icon("close", 14)}</button>`))),
+      group("names", "People and places", entities.map(go)),
+      group("pages", "In the library", pages.map(go)),
+      q ? group("web", "Elsewhere", [opt("a", `class="gs-s gs-s-web" href="${esc(WEB(q))}" target="_blank" rel="noopener noreferrer"`, `${icon("globe", 16, "gs-s-ic")}<span><b>Search the web for “${esc(q)}”</b><small>Opens in a new tab</small></span>`)]) : "",
+    ].join("");
+    if (!n || document.activeElement !== $("q")) return closeSugg();
+    if (!sugg.hidden && loading) sugg.style.minHeight = `${sugg.offsetHeight}px`; else if (!loading) sugg.style.minHeight = "";
+    sugg.innerHTML = html; sugg.hidden = false; active = -1;
+    $("q").setAttribute("aria-expanded", "true"); $("q").removeAttribute("aria-activedescendant");
+    $("form").classList.add("open"); $("form").classList.toggle("loading", loading);
+    if (!loading) announce(n, q);
   };
-  draw();
+  draw([], [], q.length >= 2);
   if (q.length < 2) return;
   const [names, titles] = await Promise.all([nameSuggestions(q).catch(() => []), quickTitles(q).catch(() => [])]);
   draw(names, titles);
 }
+const setActive = (i) => {
+  const opts = [...sugg.querySelectorAll("[role=option]")];
+  active = i;
+  opts.forEach((o, k) => { o.classList.toggle("on", k === i); o.setAttribute("aria-selected", String(k === i)); });
+  const o = opts[i];
+  if (o) { $("q").setAttribute("aria-activedescendant", o.id); o.scrollIntoView({ block: "nearest" }); } else $("q").removeAttribute("aria-activedescendant");
+  return o;
+};
+const forgetRecent = (r) => { saveRecent(recentList().filter((x) => x !== r)); suggest(); };
 function searchFor(q) {
-  closeSugg(); $("q").value = q; remember(q);
+  closeSugg(); $("q").value = q; syncClear(); remember(q);
   clearTimeout(timer); state.q = q.trim(); state.kind = ""; state.teacher = ""; state.sort = ""; state.page = 0; run(); $("q").blur();
 }
-$("q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(suggest, 120); });
-$("q").addEventListener("focus", () => { warmNames(); suggest(); });
+let typed = "";
+$("q").addEventListener("input", () => { typed = $("q").value; syncClear(); clearTimeout(timer); timer = setTimeout(suggest, 120); });
+$("q").addEventListener("focus", () => { typed = $("q").value; warmNames(); suggest(); });
 $("q").addEventListener("blur", () => setTimeout(() => { if (!sugg.contains(document.activeElement)) closeSugg(); }, 150));
 $("q").addEventListener("keydown", (e) => {
-  const opts = [...sugg.querySelectorAll(".gs-s")];
+  const opts = [...sugg.querySelectorAll("[role=option]")];
   if (sugg.hidden || !opts.length) return;
   if (e.key === "ArrowDown" || e.key === "ArrowUp") {
     e.preventDefault();
     const n = opts.length;
-    active = e.key === "ArrowDown" ? (active + 1 >= n ? -1 : active + 1) : (active - 1 < -1 ? n - 1 : active - 1);
-    opts.forEach((o, i) => o.classList.toggle("on", i === active));
-    const o = opts[active]; if (o) $("q").value = o.dataset.sq ?? o.querySelector("b").textContent;
-  } else if (e.key === "Enter" && active >= 0 && opts[active].tagName === "A") { e.preventDefault(); const a = opts[active]; closeSugg(); if (a.target === "_blank") { open(a.href, "_blank", "noopener"); return; } goTo(a.getAttribute("href")); }
-  else if (e.key === "Escape") { e.stopPropagation(); closeSugg(); }
+    const o = setActive(e.key === "ArrowDown" ? (active + 1 >= n ? -1 : active + 1) : (active - 1 < -1 ? n - 1 : active - 1));
+    // The field shows the highlighted search; moving past the last one brings back what was typed.
+    $("q").value = o?.dataset.sq ?? typed; syncClear();
+  } else if (e.key === "Enter" && active >= 0) {
+    e.preventDefault(); const o = opts[active];
+    if (o.dataset.sq !== undefined) { searchFor(o.dataset.sq); return; }
+    closeSugg(); if (o.target === "_blank") { open(o.href, "_blank", "noopener"); return; } goTo(o.getAttribute("href"));
+  } else if (e.key === "Delete" && e.shiftKey && active >= 0 && opts[active].classList.contains("gs-s-recent")) { e.preventDefault(); forgetRecent(opts[active].dataset.sq); }
+  else if (e.key === "Escape") { e.stopPropagation(); if (active >= 0) { $("q").value = typed; setActive(-1); } else closeSugg(); }
 });
 sugg.addEventListener("mousedown", (e) => e.preventDefault());
-sugg.addEventListener("click", (e) => { const b = e.target.closest("button[data-sq]"); if (b) searchFor(b.dataset.sq); else if (e.target.closest("a")) { closeSugg(); $("q").blur(); } });
+sugg.addEventListener("click", (e) => {
+  const x = e.target.closest("[data-forget-s]"); if (x) { forgetRecent(x.dataset.forgetS); return; }
+  const b = e.target.closest("[data-sq]"); if (b) searchFor(b.dataset.sq); else if (e.target.closest("a")) { closeSugg(); $("q").blur(); }
+});
 $("form").addEventListener("submit", (e) => { e.preventDefault(); searchFor($("q").value); });
 $("mode-search").addEventListener("click", () => { if (isPage(location.pathname)) { if (state.mode !== "search") setMode("search"); goTo(state.q ? `/?${new URLSearchParams(params())}` : "/"); return; } setMode("search"); });
 $("ai-pill").addEventListener("click", () => { const q = $("q").value.trim(); closeSugg(); setMode("ask"); if (q) sendAsk(q); });
@@ -468,6 +515,7 @@ $("back").addEventListener("click", () => {
 const pick = (e) => { const f = e.target.closest("button[data-forget]"); if (f) { saveRecent(recentList().filter((x) => x !== f.dataset.forget)); return; }
   const b = e.target.closest("button[data-q]"); if (!b) return; const q = b.dataset.q; remember(q); $("q").value = q; state = { ...state, q, kind: "", teacher: "", sort: "", page: 0 }; run(); };
 $("recent").addEventListener("click", pick);
+document.querySelector(".hm-try").addEventListener("click", (e) => { const b = e.target.closest("button[data-q]"); if (b) searchFor(b.dataset.q); });
 $("recent-clear").addEventListener("click", () => saveRecent([]));
 // A result opened or a search sent keeps the search; "/" goes to the field, Escape clears it.
 // The chat box lives in the results (wide screens) and in Ask AI mode: one set of handlers for both.
@@ -526,7 +574,7 @@ function route() {
   document.title = "CyberJudah · Search";
   const start = new URLSearchParams(location.search);
   state.q = (start.get("q") || "").trim(); state.kind = start.get("kind") || ""; state.teacher = start.get("teacher") || ""; state.sort = start.get("sort") === "new" ? "new" : ""; state.page = 0; state.groups = [];
-  $("q").value = state.q;
+  $("q").value = state.q; syncClear();
   if (state.q && kept && kept.search === location.search) {
     Object.assign(state, { groups: kept.groups, source: kept.source, page: kept.page });
     show("results"); render();
