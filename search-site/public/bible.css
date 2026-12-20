@@ -132,3 +132,56 @@
 .tg.site .bb-sheet .bb-ph .pg-sheet-x { position: static; flex: none; }
 .tg.site .bb-sheet .bb-ph { position: sticky; top: -16px; z-index: 1; margin: -16px -20px 8px; padding: 14px 16px 10px 20px; background: var(--hig-cell); }
 @media (min-width: 1024px) { .tg.site.at-bible .pg-wrap { padding-top: 64px !important; } .tg.site .bb-head { margin-top: 36px; } }
+
+/* ---------- verse marks, as the app's reader draws them ---------- */
+/* "P": the classes lined up precepts with this verse. */
+.tg.site .bb-p {
+  display: inline-flex; align-items: center; justify-content: center; vertical-align: 0.55em; margin: 0 3px 0 1px;
+  min-width: 18px; height: 18px; padding: 0 3px; border: 0; border-radius: 5px; cursor: pointer;
+  background: color-mix(in srgb, var(--hig-blue) 12%, transparent); color: var(--hig-blue); font: 700 11px/1 var(--hig-font);
+}
+.tg.site .bb-p:hover { background: color-mix(in srgb, var(--hig-blue) 22%, transparent); }
+.tg.site .bb-marks { display: inline; }
+/* The classes that read it: a small deck of their pictures. */
+.tg.site .bb-deck {
+  position: relative; display: inline-flex; vertical-align: -3px; width: 36px; height: 22px; margin: 0 6px 0 4px;
+  padding: 0; border: 0; border-radius: 5px; background: #111; cursor: pointer;
+  box-shadow: -3px -3px 0 -1px color-mix(in srgb, var(--hig-label) 25%, var(--hig-cell)), -6px -6px 0 -2px color-mix(in srgb, var(--hig-label) 12%, var(--hig-cell));
+}
+.tg.site .bb-deck img { width: 100%; height: 100%; object-fit: cover; border-radius: 5px; }
+.tg.site .bb-deck:hover { outline: 2px solid var(--hig-blue); outline-offset: 1px; }
+/* Its precept topics and laws, each a door to its own page. */
+.tg.site .bb-tags {
+  display: inline-flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; vertical-align: 2px; margin: 0 6px 0 2px; padding: 1px 8px;
+  border-radius: 8px; background: var(--hig-cell); box-shadow: 0 0 0 0.5px var(--hig-sep), 0 1px 3px rgba(0, 0, 0, 0.06);
+  font: 400 15px/1.5 var(--bb-serif);
+}
+.tg.site .bb-tags i { font-style: normal; font-size: 13px; padding-right: 6px; border-right: 0.5px solid var(--hig-sep); color: var(--hig-blue); }
+.tg.site .bb-tags-l i { color: #c2283a; }
+@media (prefers-color-scheme: dark) { .tg.site .bb-tags-l i { color: #ff6b7a; } }
+.tg.site a.bb-tag { color: var(--hig-label); text-decoration: none; }
+.tg.site a.bb-tag:hover { color: var(--hig-blue); text-decoration: underline; }
+
+/* The classes and precepts sheets. */
+.tg.site .bb-pbody h3 { margin: 18px 0 8px; font: 600 13px/1.2 var(--hig-font); letter-spacing: 0.04em; text-transform: uppercase; color: var(--hig-label2); }
+.tg.site .bb-cls {
+  display: flex; gap: 12px; align-items: center; width: 100%; padding: 8px; margin: 0 0 6px; border: 0; border-radius: 12px;
+  background: transparent; color: var(--hig-label); text-align: left; cursor: pointer; font: inherit;
+}
+.tg.site .bb-cls:hover, .tg.site .bb-cls.on { background: color-mix(in srgb, var(--hig-blue) 9%, transparent); }
+.tg.site .bb-cls img { flex: none; width: 112px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; background: #111; }
+.tg.site .bb-cls span { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.tg.site .bb-cls b { font: 600 15px/1.3 var(--hig-font); }
+.tg.site .bb-cls small { font: 400 13px/1.3 var(--hig-font); color: var(--gs-cite, var(--hig-label2)); }
+.tg.site .bb-play { margin: 4px 0 14px; }
+.tg.site .bb-player { position: relative; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #000; }
+.tg.site .bb-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.tg.site .bb-play-t { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; margin: 8px 2px 0; font: 400 14px/1.4 var(--hig-font); }
+.tg.site .bb-play-t small { color: var(--gs-cite, var(--hig-label2)); }
+.tg.site .bb-play-t a { margin-left: auto; color: var(--hig-blue); font-weight: 600; text-decoration: none; }
+.tg.site .bb-pc { padding: 14px 0; border-top: 0.5px solid var(--hig-sep); }
+.tg.site .bb-pc:first-of-type { border-top: 0; }
+.tg.site .bb-pc p { margin: 6px 0; font: 400 16px/1.55 var(--hig-font); }
+.tg.site .bb-pc .bb-pc-kjv { font: italic 400 17px/1.6 var(--bb-serif); color: var(--bb-gold); }
+.tg.site .bb-pc .bb-pc-kjv sup { font: 500 11px/1 var(--hig-font); font-style: normal; color: var(--hig-label2); margin-right: 2px; }
+.tg.site .bb-pc .bb-pc-pt { font-weight: 600; }

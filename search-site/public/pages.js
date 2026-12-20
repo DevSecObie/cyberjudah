@@ -793,6 +793,7 @@ async function bibleReader(el, slug, n, hash = "") {
   if (want) { const a = Number(want[1]), z = Number(want[2] || want[1]); for (let v = a; v <= z; v++) root.querySelector(`#v${v}`)?.classList.add("hl"); requestAnimationFrame(() => root.querySelector(`#v${a}`)?.scrollIntoView({ block: "center" })); }
 
   await loaded;
+  verseMarks(root, k, slug, ch, data, wide, panel, () => (studySheet ??= sheetFor(root)));
   const titles = await cardTitles();
   // Teaching cards under the verses the classes taught, Bishops first, like the app's.
   const done = new Set();
@@ -822,6 +823,127 @@ async function bibleReader(el, slug, n, hash = "") {
   for (const x of data.c.cited_by || []) { const u = x.url.split("#")[0]; if (seen.has(u)) continue; seen.add(u); cited.push(x); }
   if (cited.length) root.querySelector(".bb-cited").innerHTML = section("Notes that open this chapter", list(cited.slice(0, 40).map((x) => link(x.url, x.label, x.verses ? `Verses ${esc(x.verses)}` : ""))));
 }
+// ---------- the reader's verse marks, as the CyberJudah app's reader draws them ----------
+// After a verse: the pictures of the classes that read it (keyed by the last verse they read), its
+// laws (Handbook of the Law) and precept topics. Before its text: a small "P" where the classes lined
+// up precepts with it (keyed by the first verse). All from the published chapter data and the laws
+// and precepts (verse-tags/<book>.json, scripts/build-verse-tags.mjs); nothing is written here.
+const VIDEO_ID = /^[A-Za-z0-9_-]{11}$/;
+const versesIn = (spec) => String(spec ?? "").split(/[,;]\s*/).flatMap((part) => {
+  const m = /^\s*(\d+)(?:\s*-\s*(\d+))?\s*$/.exec(part); if (!m) return [];
+  const a = Number(m[1]), z = Math.min(Number(m[2] || m[1]), a + 200);
+  return Array.from({ length: z - a + 1 }, (_, i) => a + i);
+});
+const clockSeconds = (ts) => String(ts || "").split(":").reduce((n, x) => n * 60 + (Number(x) || 0), 0);
+const thumb = (id) => `https://i.ytimg.com/vi/${encodeURIComponent(id)}/mqdefault.jpg`;
+let tagsP = new Map();
+const verseTags = (slug) => { if (!tagsP.has(slug)) tagsP.set(slug, fetch(`/verse-tags/${slug}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null)); return tagsP.get(slug); };
+
+// Every class that read each verse: those whose notes break it down first (Bishops first, newest
+// first), then every class the transcripts find reading it aloud. One picture per class and verse.
+function classesByVerse(c) {
+  const out = {}, seen = new Set(), newest = (a, b) => String(b.date || "").localeCompare(String(a.date || ""));
+  const moments = (c.moments || []).filter((m) => VIDEO_ID.test(m?.video || "") && Number.isFinite(m.t) && versesIn(m.verses).length)
+    .sort((a, b) => rank(a.teacher) - rank(b.teacher) || newest(a, b) || a.t - b.t);
+  for (const m of moments) { const end = Math.max(...versesIn(m.verses)); if (seen.has(`${end}:${m.video}`)) continue; seen.add(`${end}:${m.video}`); (out[end] ??= []).push({ ...m, title: m.label }); }
+  for (const [key, list] of Object.entries(c.read || {})) {
+    const v = Number(key); if (!Number.isInteger(v) || !Array.isArray(list)) continue;
+    const row = (out[v] ??= []), have = new Set(row.map((m) => m.video));
+    for (const r of list.slice().sort((a, b) => rank(a.teacher) - rank(b.teacher) || newest(a, b))) {
+      if (!VIDEO_ID.test(r?.video || "") || !Number.isFinite(r.t) || have.has(r.video)) continue;
+      have.add(r.video); row.push({ verses: String(v), title: r.title, url: r.url || "", date: r.date, video: r.video, t: r.t, ts: r.ts, teacher: r.teacher });
+    }
+    if (!row.length) delete out[v];
+  }
+  return out;
+}
+// The precepts lined up with each verse, by the first verse of each part (as the app keys its "P").
+function preceptsByVerse(c) {
+  const out = {};
+  for (const x of c.precepts || []) {
+    if (!x?.ref?.label || !x.note?.label) continue;
+    for (const part of String(x.verses || "").split(",")) { const first = versesIn(part)[0]; if (first) (out[first] ??= []).push(x); }
+  }
+  return out;
+}
+const preceptsOn = (c, v) => (c.precepts || []).filter((x) => x?.ref?.label && x.note?.label && versesIn(x.verses).includes(v))
+  .sort((a, b) => rank(a.note.teacher) - rank(b.note.teacher) || String(b.note.date || "").localeCompare(String(a.note.date || "")));
+
+async function verseMarks(root, k, slug, ch, data, wide, panel, sheet) {
+  const classes = classesByVerse(data.c), pv = preceptsByVerse(data.c);
+  const tags = await verseTags(slug), onVerse = tags?.chapters?.[ch] || {};
+  for (const v of k.verses) {
+    const span = root.querySelector(`#v${v.verse}`); if (!span) continue;
+    if (pv[v.verse]) span.querySelector(".bb-t")?.insertAdjacentHTML("beforebegin", `<button type="button" class="bb-mk bb-p" data-mk="p" data-v="${v.verse}" aria-label="Precepts for verse ${v.verse}">P</button>`);
+    const bits = [];
+    const cls = classes[v.verse];
+    if (cls?.length) bits.push(`<button type="button" class="bb-mk bb-deck" data-mk="classes" data-v="${v.verse}" aria-label="Classes that read verse ${v.verse}"><img src="${thumb(cls[0].video)}" alt="" loading="lazy"></button>`);
+    const keys = onVerse[v.verse] || [];
+    for (const [kind, icon] of [["p:", "layers"], ["l:", "law"]]) {
+      const ks = keys.filter((x) => x.startsWith(kind) && tags.tags[x]); if (!ks.length) continue;
+      bits.push(`<span class="bb-tags bb-tags-${kind[0]}"><i aria-hidden="true">${kind === "l:" ? "⚖" : "◈"}</i>${ks.map((x) => `<a class="bb-mk bb-tag" href="${esc(tags.tags[x][1])}">${kind === "l:" ? "Law " : ""}${esc(tags.tags[x][0])}</a>`).join("")}</span>`);
+    }
+    if (bits.length) span.insertAdjacentHTML("beforeend", `<span class="bb-marks">${bits.join("")}</span>`);
+  }
+  root.querySelector(".bb-verses").addEventListener("click", (e) => {
+    const b = e.target.closest(".bb-mk"); if (!b) return;
+    e.stopPropagation(); e.preventDefault();
+    // A law or precept topic opens its own page, in the site.
+    if (b.tagName === "A") { history.pushState({ inSite: true }, "", b.getAttribute("href")); dispatchEvent(new PopStateEvent("popstate")); scrollTo(0, 0); return; }
+    const v = Number(b.dataset.v), host = wide() ? panel : sheet();
+    if (b.dataset.mk === "classes") classesSheet(host, wide(), k, ch, v, classes[v] || []);
+    else preceptsSheet(host, wide(), k, ch, v, preceptsOn(data.c, v));
+    if (!wide() && !host.open) host.showModal();
+  }, true);
+}
+const sheetFrame = (host, isWide, title, body) => {
+  const inner = `<header class="bb-ph"><b>${title}</b>${isWide ? "" : `<button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button>`}</header><div class="bb-pbody">${body}</div>`;
+  host.innerHTML = isWide ? inner : `<div class="pg-sheet-in bb-sheet">${inner}</div>`;
+};
+// Plays a class inside the sheet, at the moment given; the class's own page opens at that moment too.
+function playIn(slot, { video, t, title, url, sub }) {
+  slot.hidden = false;
+  slot.innerHTML = `<div class="bb-player"><iframe src="${esc(yt(video, Math.floor(t || 0), true))}" title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><p class="bb-play-t"><b>${esc(title)}</b><small>${sub}</small>${url ? `<a href="${esc(url)}?t=${Math.floor(t || 0)}">Open the class</a>` : ""}</p>`;
+  slot.scrollIntoView({ block: "nearest" });
+}
+function classesSheet(host, isWide, k, ch, v, list) {
+  const row = (m, i) => `<button type="button" class="bb-cls" data-i="${i}"><img src="${thumb(m.video)}" alt="" loading="lazy"><span><b>${esc(m.title || "Class")}</b><small>${meta(m.teacher, day(m.date), m.ts ? `from ${m.ts}` : "")}</small></span></button>`;
+  const taught = list.filter((m) => m.url && m.label), read = list.filter((m) => !(m.url && m.label));
+  const body = list.length ? `<div class="bb-play" hidden></div>${taught.length ? `<h3>Classes that taught it</h3>${taught.map((m) => row(m, list.indexOf(m))).join("")}` : ""}${read.length ? `<h3>${taught.length ? "Also read in class" : "Read in class"}</h3>${read.map((m) => row(m, list.indexOf(m))).join("")}` : ""}`
+    : `<p class="pg-none">No class has read this verse yet.</p>`;
+  sheetFrame(host, isWide, `Classes · ${esc(k.book)} ${ch}:${v}`, body);
+  host.querySelector(".bb-pbody").addEventListener("click", (e) => {
+    const b = e.target.closest(".bb-cls"); if (!b) return;
+    const m = list[Number(b.dataset.i)];
+    for (const x of host.querySelectorAll(".bb-cls")) x.classList.toggle("on", x === b);
+    playIn(host.querySelector(".bb-play"), { video: m.video, t: m.t, title: m.title, url: m.url, sub: meta(m.teacher, day(m.date), m.ts ? `from ${m.ts}` : "") });
+  });
+}
+async function preceptsSheet(host, isWide, k, ch, v, list) {
+  const verse = k.verses.find((x) => x.verse === v);
+  if (!list.length) { sheetFrame(host, isWide, `Precepts · ${esc(k.book)} ${ch}:${v}`, `<p class="pg-none">No precepts have been lined up with this verse yet.</p>`); return; }
+  sheetFrame(host, isWide, `Precepts · ${esc(k.book)} ${ch}:${v}`, loading);
+  // Each precept: the scripture read with the verse (in full), why it goes with it, and the class.
+  const texts = await Promise.all(list.map(async (x) => {
+    const m = /^\/bible\/([a-z0-9-]+)\/(\d+)/.exec(x.ref.url || ""); if (!m) return "";
+    const kk = await get(`/api/kjv/${m[1]}/${m[2]}.json`).catch(() => null); const vs = versesIn(x.ref.verses);
+    return (kk?.verses || []).filter((y) => vs.includes(y.verse)).map((y) => `<sup>${y.verse}</sup> ${esc(y.text)}`).join(" ");
+  }));
+  const videos = await Promise.all(list.map((x) => get(`/api/notes${String(x.note.url).replace(/[?#].*$/, "").replace(/\/$/, "")}.json`).then((d) => d.videoId || "").catch(() => "")));
+  const body = `<p class="bb-pv">${esc(verse?.text || "")}</p>` + list.map((x, i) => `<div class="bb-pc">
+      <a class="pg-ref-label" href="${esc(x.ref.url)}">${esc(x.ref.label)}</a>${texts[i] ? `<p class="bb-pc-kjv">${texts[i]}</p>` : ""}
+      ${x.point ? `<p class="bb-pc-pt">${esc(x.point)}</p>` : ""}${x.text ? `<p>${esc(x.text)}</p>` : ""}${x.why ? `<p>${esc(x.why)}</p>` : ""}
+      ${videos[i] ? `<button type="button" class="bb-cls" data-i="${i}"><img src="${thumb(videos[i])}" alt="" loading="lazy"><span><b>${esc(x.note.label)}</b><small>${meta(x.note.teacher, day(x.note.date), x.ts ? `from ${x.ts}` : "")}</small></span></button><div class="bb-play" hidden></div>`
+        : `<p class="pg-cite"><a class="pg-from" href="${esc(x.note.url)}${x.ts ? `?t=${clockSeconds(x.ts)}` : ""}">${esc(x.note.label)}</a> <small>${meta(x.note.teacher, day(x.note.date), x.ts)}</small></p>`}
+    </div>`).join("");
+  sheetFrame(host, isWide, `Precepts · ${esc(k.book)} ${ch}:${v}`, body);
+  host.querySelector(".bb-pbody").addEventListener("click", (e) => {
+    const b = e.target.closest(".bb-cls"); if (!b) return;
+    const i = Number(b.dataset.i), x = list[i];
+    playIn(b.nextElementSibling, { video: videos[i], t: clockSeconds(x.ts), title: x.note.label, url: x.note.url, sub: meta(x.note.teacher, day(x.note.date), x.ts ? `from ${x.ts}` : "") });
+  });
+}
+
 // Card titles per passage (card-titles.json): the passage's own KJV words, never a paraphrase.
 let titlesP;
 const cardTitles = () => (titlesP ??= fetch("/card-titles.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({})));

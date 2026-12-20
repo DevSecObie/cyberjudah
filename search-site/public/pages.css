@@ -230,3 +230,6 @@
 .tg.site .rd-frame { flex: 1; width: 100%; border: 0; background: var(--hig-bg, #f2f2f7); }
 .tg.site.at-reader .tg-composer, .tg.site.at-reader .tg-modebar, .tg.site.at-reader .sr-brand { display: none !important; }
 html:has(.tg.site.at-reader) { overflow: hidden; }
+
+/* A law opened from a verse lands below the header. */
+.tg.site .pg-law { scroll-margin-top: 96px; }
