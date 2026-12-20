@@ -289,14 +289,39 @@ async function mapOf(pin, name) {
 }
 
 // "genesis/29/35" -> "Genesis 29:35", linked to the verse on its chapter page.
-async function verseLinks(keys, max = 36) {
+// Grouped by book, in Bible order: the book's name once, then each chapter:verse as its own link
+// (it still opens the scripture over the page). A long book shows its first verses and a button for
+// the rest; a long list shows its first books and a button for the others.
+async function verseLinks(keys, perBook = 12, books = 10) {
+  if (!keys.length) return "";
   const bs = await allBooks();
   const name = Object.fromEntries(bs.map((b) => [b.slug, b.book]));
-  const a = (k) => { const [b, c, v] = k.split("/"); return `<a href="/bible/${esc(b)}/${esc(c)}#v${esc(v)}">${esc(name[b] || b)} ${esc(c)}:${esc(v)}</a>`; };
-  const shown = keys.slice(0, max).map(a).join("");
-  const rest = keys.slice(max).map(a).join("");
-  return `<div class="pg-refs">${shown}${rest ? `<details class="pg-moreless"><summary>Show every verse</summary>${rest}</details>` : ""}</div>`;
+  const order = Object.fromEntries(bs.map((b, i) => [b.slug, i]));
+  const by = new Map();
+  for (const k of keys) { const [b, c, v] = k.split("/"); if (!by.has(b)) by.set(b, []); by.get(b).push([c, v]); }
+  const groups = [...by].sort((x, y) => (order[x[0]] ?? 999) - (order[y[0]] ?? 999));
+  const more = (n, what, inner) => `<button type="button" class="vr-more">${esc(`Show ${n} more${what}`)}</button><template class="vr-rest">${inner}</template>`;
+  const group = ([b, vs]) => {
+    const book = name[b] || b;
+    const a = ([c, v]) => `<li><a href="/bible/${esc(b)}/${esc(c)}#v${esc(v)}" aria-label="${esc(`${book} ${c}:${v}`)}">${esc(c)}:${esc(v)}</a></li>`;
+    const cut = vs.length <= perBook + 4 ? vs.length : perBook;
+    const head = vs.slice(0, cut).map(a).join(""), rest = vs.slice(cut).map(a).join("");
+    return `<div class="vr-book" role="listitem"><h3 class="vr-name">${esc(book)} <span class="vr-n">${vs.length}</span></h3><ul class="vr-refs" aria-label="${esc(`${book}, ${vs.length} verse${vs.length === 1 ? "" : "s"}`)}">${head}${rest ? `<li class="vr-li-more">${more(vs.length - cut, "", rest)}</li>` : ""}</ul></div>`;
+  };
+  // Fold the rest away only when it saves real room (more than three books).
+  if (groups.length <= books + 3) books = groups.length;
+  const first = groups.slice(0, books).map(group).join(""), others = groups.slice(books).map(group).join("");
+  const summary = `${keys.length} verse${keys.length === 1 ? "" : "s"} in ${groups.length} book${groups.length === 1 ? "" : "s"}`;
+  return `<div class="vr"><p class="vr-sum">${summary}</p><div class="vr-list" role="list">${first}</div>${others ? `<div class="vr-all">${more(groups.length - books, " books", `<div class="vr-list" role="list">${others}</div>`)}</div>` : ""}</div>`;
 }
+// "N more": shows the rest in place; the button goes and focus moves to the first link it revealed.
+document.addEventListener("click", (e) => {
+  const b = e.target.closest?.(".vr-more"); if (!b) return;
+  const rest = b.nextElementSibling; if (!rest) return;
+  const frag = rest.content.cloneNode(true), first = frag.querySelector("a");
+  (b.closest(".vr-li-more") || b.parentElement).replaceWith(frag);
+  first?.focus();
+});
 const family = (set, title, xs = []) => (xs.length ? `<div class="pg-fam"><span>${esc(title)}</span><p class="pg-chips">${xs.map((x) => `<a class="pg-who" href="/people/${esc(x.id)}">${avatar(set, x.id, x.name, 24)}${esc(x.name)}</a>`).join("")}</p></div>` : "");
 const taughtList = (xs = []) => xs.slice().sort(byRank((x) => x.note?.teacher)).map((x) => `<div class="pg-point"><a class="pg-ref-label" href="${esc(x.url)}">${esc(x.verse)}</a>${(x.points || []).map((p) => `<p>${esc(p)}</p>`).join("")}<div class="pg-cite">${x.note ? `<a class="pg-from" href="${esc(x.note.url)}${x.t ? `?t=${x.t}` : ""}">${esc(x.note.label)}</a> <small>${meta(x.note.teacher, day(x.note.date), x.ts)}</small>` : ""}</div></div>`);
 const capped = (rows, n = 12) => rows.length <= n ? rows.join("") : rows.slice(0, n).join("") + `<details class="pg-moreless"><summary>Show more</summary>${rows.slice(n).join("")}</details>`;
