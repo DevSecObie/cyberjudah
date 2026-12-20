@@ -713,6 +713,7 @@ async function bibleReader(el, slug, n, hash = "") {
   if (want) { const a = Number(want[1]), z = Number(want[2] || want[1]); for (let v = a; v <= z; v++) root.querySelector(`#v${v}`)?.classList.add("hl"); requestAnimationFrame(() => root.querySelector(`#v${a}`)?.scrollIntoView({ block: "center" })); }
 
   await loaded;
+  const titles = await cardTitles();
   // Teaching cards under the verses the classes taught, Bishops first, like the app's.
   const done = new Set();
   for (const v of k.verses) {
@@ -727,7 +728,12 @@ async function bibleReader(el, slug, n, hash = "") {
     const more = t.commentary.length + t.precepts.length - 1;
     const split = /^\s*["“]?([^:"”]{6,160}?)["”]?:\s+([\s\S]+)$/.exec(text);
     const snip = first.ref?.label ? `<q class="pg-scr">${esc(first.ref.label)}</q> ${esc(text)}` : split ? `<q class="pg-scr">${esc(split[1])}</q> ${esc(split[2])}` : esc(text);
-    slot.innerHTML = `<button type="button" class="bb-card" data-v="${v.verse}">${who ? avatarFor(data.set, who) : ""}<span class="bb-card-t"><b>${esc(who || "The classes")}</b>${more > 0 ? `<i>and more</i>` : ""}<span>${snip}</span></span></button>`;
+    const span = String(first.verses || v.verse), at = `${k.book} ${ch}:${span.replace("-", "–")}`;
+    const topic = cardTopic(titles, `${slug}/${ch}`, v.verse);
+    // The title: the passage's own words where a title is written for it, else the reference.
+    const title = topic ? (first.ref ? `Scriptures on “${topic}”` : topic.charAt(0).toUpperCase() + topic.slice(1)) : first.ref ? `Scriptures on ${at}` : at;
+    const meta = [topic ? at : "", who || "", more > 0 ? `${more} more` : ""].filter(Boolean).join(" · ");
+    slot.innerHTML = `<button type="button" class="bb-card" data-v="${v.verse}">${who ? avatarFor(data.set, who) : ""}<span class="bb-card-t"><b>${esc(title)}</b>${meta ? `<i>${esc(meta)}</i>` : ""}<span>${snip}</span></span></button>`;
   }
   // The cards above moved the text: bring a linked verse back into view.
   if (want) root.querySelector(`#v${want[1]}`)?.scrollIntoView({ block: "center" });
@@ -735,6 +741,13 @@ async function bibleReader(el, slug, n, hash = "") {
   const seen = new Set(); const cited = [];
   for (const x of data.c.cited_by || []) { const u = x.url.split("#")[0]; if (seen.has(u)) continue; seen.add(u); cited.push(x); }
   if (cited.length) root.querySelector(".bb-cited").innerHTML = section("Notes that open this chapter", list(cited.slice(0, 40).map((x) => link(x.url, x.label, x.verses ? `Verses ${esc(x.verses)}` : ""))));
+}
+// Card titles per passage (card-titles.json): the passage's own KJV words, never a paraphrase.
+let titlesP;
+const cardTitles = () => (titlesP ??= fetch("/card-titles.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({})));
+function cardTopic(titles, key, v) {
+  for (const [range, t] of Object.entries(titles[key] || {})) { const [a, b] = range.split("-").map(Number); if (v >= a && v <= (b || a)) return t; }
+  return "";
 }
 function avatarFor(set, teacher) {
   return `<span class="pg-av pg-av-letter s24 bb-card-av" aria-hidden="true">${esc(initial(String(teacher).replace(/^(Bishop|Deacon|Captain|Elder)\s+/, "")))}</span>`;
