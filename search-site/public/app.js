@@ -413,9 +413,9 @@ const sugg = $("sugg");
 const closeSugg = () => { sugg.hidden = true; sugg.innerHTML = ""; sugg.style.minHeight = ""; active = -1; $("q").setAttribute("aria-expanded", "false"); $("q").removeAttribute("aria-activedescendant"); $("form").classList.remove("open", "loading"); said = ""; };
 const hl = (text, q) => {
   const i = q ? text.toLowerCase().indexOf(q.toLowerCase()) : -1;
-  if (i < 0) return `<b>${esc(text)}</b>`;
+  if (i < 0) return `<span class="gs-t"><b>${esc(text)}</b></span>`;
   const b = (s) => (s ? `<b>${esc(s)}</b>` : "");
-  return `${b(text.slice(0, i))}<span class="gs-typed">${esc(text.slice(i, i + q.length))}</span>${b(text.slice(i + q.length))}`;
+  return `<span class="gs-t">${b(text.slice(0, i))}<span class="gs-typed">${esc(text.slice(i, i + q.length))}</span>${b(text.slice(i + q.length))}</span>`;
 };
 const announce = (n, q) => {
   const t = n ? `${n} suggestion${n === 1 ? "" : "s"}${q ? ` for ${q}` : ""}. Use the up and down arrows to choose.` : "";

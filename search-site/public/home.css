@@ -50,7 +50,14 @@ html:has(.tg.site.at-home:not(.at-ask)), .tg.site.at-home:not(.at-ask), .tg.site
 .tg.site.at-home:not(.at-ask) .sr-brand { display: none !important; }
 .tg.site .hm-slot .gs-ai { height: 40px; margin-left: 4px; padding: 0 14px; border-radius: 20px; }
 
-/* Clear, beside the field everywhere it appears */
+/* No glass on the home field: a plain, solid box. */
+.tg.site .hm-slot .tg-input > .lg-shine { display: none !important; }
+.tg.site .hm-slot .tg-input.lg { filter: none !important; }
+.tg.site .hm-slot .gs-sugg { text-align: left; }
+.tg.site .gs-s .gs-t { display: block; }
+
+/* Clear, beside the field on the home screen (the results bar keeps the browser's own clear button) */
+.tg.site .tg-composer:not(.hm-slot *) .hm-clear { display: none !important; }
 .tg.site .hm-clear { display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--hm-sub); cursor: pointer; }
 .tg.site .hm-clear[hidden] { display: none !important; }
 .tg.site .hm-clear:hover { background: var(--hm-soft); color: var(--hm-ink); }
