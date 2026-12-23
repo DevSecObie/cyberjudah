@@ -121,6 +121,9 @@ html:has(.tg.site.at-results), .tg.site.at-results, .tg.site.at-results .tg-body
   .tg.site .gs-more { display: none; }
 
   .tg.site.at-results .tg-body { padding-top: 64px; }
+  /* CyberJudah AI has its own question box: the search field waits in the top bar, clear of it */
+  .tg.site.at-ask .tg-composer { top: 6px !important; left: var(--gs-x); translate: none; width: min(690px, 100vw - var(--gs-x) - 420px); }
+  .tg.site.at-ask .tg-body { padding-top: 72px; }
 }
 
 /* Ways out of the results: CyberJudah AI, or the open web in a new tab */

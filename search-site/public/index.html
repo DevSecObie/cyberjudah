@@ -17,42 +17,64 @@
 <link rel="stylesheet" href="/liquid-glass.css">
 <link rel="stylesheet" href="/pages.css">
 <link rel="stylesheet" href="/search.css">
+<link rel="stylesheet" href="/nav.css">
+<link rel="stylesheet" href="/bible.css">
+<link rel="stylesheet" href="/review.css">
+<link rel="stylesheet" href="/home.css">
+<link rel="stylesheet" href="/verse-list.css">
+<link rel="stylesheet" href="/results.css">
+<link rel="stylesheet" href="/catalog.css">
 </head>
 <body>
 <div class="tg site at-home" id="app">
   <a class="sr-brand" href="/" aria-label="CyberJudah, home"><img src="/lion.webp" alt="" width="34" height="34"><span>CyberJudah</span></a>
+  <nav class="sr-nav" aria-label="Sections"><a href="/bible">The Bible</a><a href="/people">People</a><a href="/places">Places</a><a href="/law">The Law</a><a href="/precepts">Precepts</a><a href="/cases">Cases</a></nav>
+  <button type="button" class="sr-back" id="back" hidden><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg><span>Back</span></button>
   <div class="tg-modebar">
-    <div class="tg-seg" role="tablist" aria-label="Search or ask" id="seg">
+    <div class="tg-seg" role="tablist" aria-label="Sections" id="seg">
       <span class="tg-seg-thumb" aria-hidden="true"></span>
       <button role="tab" id="mode-search" class="on" aria-selected="true"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm9 3-4.35-4.35"/></svg><span>Search</span></button>
+      <button role="tab" id="mode-bible" aria-selected="false"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.3 5 7.9 4.5 4 4.5v14c3.9 0 6.3.5 8 2 1.7-1.5 4.1-2 8-2v-14c-3.9 0-6.3.5-8 2Zm0 0v14"/></svg><span>Bible</span></button>
       <button role="tab" id="mode-ask" aria-selected="false"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7Zm7 12c.3 1.6 1 2.3 2.5 2.5-1.6.3-2.3 1-2.5 2.5-.3-1.6-1-2.3-2.5-2.5 1.6-.3 2.3-1 2.5-2.5Z"/></svg><span>Ask AI</span></button>
     </div>
   </div>
 
   <main class="tg-body" id="main">
-    <div class="tg-home" id="home">
-      <header class="tg-hero rise">
-        <div class="tg-hero-art"><img src="/lion.webp" alt=""></div>
-        <span class="pl-eyebrow">CyberJudah</span>
-        <h1>Search the <em>Scripture</em> and the <em>classes</em></h1>
-        <p>The King James Bible with the Apocrypha, and what the classes taught on every verse.</p>
-      </header>
-      <nav class="pg-browse rise d1" aria-label="Browse">
-        <a href="/bible">The Bible</a><a href="/people">People</a><a href="/places">Places</a><a href="/law">The Law</a><a href="/precepts">Precepts</a><a href="/cases">Cases</a>
+    <div class="tg-home hm" id="home">
+      <section class="hm-hero" aria-labelledby="hm-title">
+        <h1 class="hm-mark" id="hm-title"><img src="/lion.webp" alt="" width="64" height="64"><span>CyberJudah</span></h1>
+        <p class="hm-tag">The King James Bible with the Apocrypha, and what the classes taught on every verse.</p>
+        <div class="hm-slot" id="home-slot"></div>
+        <div class="hm-try" aria-label="Try a search">
+          <span class="hm-try-label" id="hm-try-label">Try</span>
+          <ul aria-labelledby="hm-try-label">
+            <li><button type="button" data-q="Genesis 49:10">Genesis 49:10</button></li>
+            <li><button type="button" data-q="Moses">Moses</button></li>
+            <li><button type="button" data-q="the twelve tribes">The twelve tribes</button></li>
+            <li><button type="button" data-q="Sabbath">Sabbath</button></li>
+            <li><button type="button" data-q="Edom">Edom</button></li>
+          </ul>
+        </div>
+      </section>
+      <nav class="hm-browse" aria-label="Browse the library">
+        <a href="/bible"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.3 5 7.9 4.5 4 4.5v14c3.9 0 6.3.5 8 2 1.7-1.5 4.1-2 8-2v-14c-3.9 0-6.3.5-8 2Zm0 0v14"/></svg><span>The Bible</span></a>
+        <a href="/people"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20v-1.5a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20M9.5 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM21 20v-1.5a4 4 0 0 0-3-3.87M15.5 4.13a3.5 3.5 0 0 1 0 6.75"/></svg><span>People</span></a>
+        <a href="/places"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Zm0-9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"/></svg><span>Places</span></a>
+        <a href="/law"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 21h14M6 7h12M6 7l-3 7a3 3 0 0 0 6 0L6 7Zm12 0-3 7a3 3 0 0 0 6 0l-3-7Z"/></svg><span>The Law</span></a>
+        <a href="/precepts"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7h11M9 12h11M9 17h11M4 7h.01M4 12h.01M4 17h.01"/></svg><span>Precepts</span></a>
+        <a href="/cases"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16v12H4zM9 7V5h6v2"/></svg><span>Cases</span></a>
       </nav>
-      <div class="home-cols">
-        <div class="rise d1">
-          <div id="recent-box" hidden>
-            <div class="tg-header tg-header-row"><span>Recent searches</span><button type="button" id="recent-clear">Clear</button></div>
-            <div class="tg-section" id="recent"></div>
-          </div>
-        </div>
-        <div class="rise d2">
-          <div class="tg-header">Latest classes</div>
-          <div class="tg-section" id="latest"></div>
-        </div>
+      <div class="hm-cols">
+        <section id="recent-box" class="hm-block" aria-labelledby="hm-recent-h" hidden>
+          <div class="hm-head"><h2 id="hm-recent-h">Recent searches</h2><button type="button" id="recent-clear">Clear all</button></div>
+          <div class="hm-recent" id="recent"></div>
+        </section>
+        <section class="hm-block" aria-labelledby="hm-latest-h">
+          <div class="hm-head"><h2 id="hm-latest-h">Latest classes</h2></div>
+          <div class="hm-latest" id="latest"></div>
+        </section>
       </div>
-      <p class="tg-foot tg-disclaimer">CyberJudah is an independent study project. It is not affiliated with, endorsed by, or speaking for Israel United in Christ (IUIC).</p>
+      <p class="hm-foot">CyberJudah is an independent study project. It is not affiliated with, endorsed by, or speaking for Israel United in Christ (IUIC).</p>
     </div>
 
     <div class="tg-home" id="ask" hidden>
@@ -72,10 +94,12 @@
     <div class="tg-input">
       <label class="tg-sr" for="q">Search the Scripture and the classes</label>
       <input id="q" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugg" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Search the library">
+      <button type="button" class="hm-clear" id="q-clear" aria-label="Clear the search" hidden><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
       <button type="button" class="gs-ai" id="ai-pill" aria-label="Ask CyberJudah AI"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7Z"/></svg><span>Ask AI</span></button>
       <button type="submit" class="tg-round find" aria-label="Search"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm9 3-4.35-4.35"/></svg></button>
     </div>
     <div class="gs-sugg" id="sugg" role="listbox" aria-label="Suggestions" hidden></div>
+    <div class="tg-sr" id="sugg-status" role="status" aria-live="polite" aria-atomic="true"></div>
   </form>
 </div>
 <script type="module" src="/app.js"></script>

@@ -30,8 +30,8 @@ function get(path) {
 
 // Which paths are pages here. Anything else is not ours to draw.
 const ROUTES = [
-  [/^\/bible\/([a-z0-9-]+)\/(\d+)\/?$/, (el, path, params, [slug, n], hash) => reader(el, slug, n, hash)],
-  [/^\/bible\/([a-z0-9-]+)\/?$/, (el, path, params, [slug]) => reader(el, slug, 1)],
+  [/^\/bible\/([a-z0-9-]+)\/(\d+)\/?$/, (el, path, params, [slug, n], hash) => bibleReader(el, slug, n, hash)],
+  [/^\/bible\/([a-z0-9-]+)\/?$/, book],
   [/^\/(classes|captains|history)\/\d{4}\/[\w-]+\/?$/, note],
   [/^\/(study)\/[a-z0-9-]+\/\d+\/?$/, note],
   [/^\/(encyclopedia)\/[\w-]+\/?$/, note],
@@ -65,7 +65,7 @@ const refCard = (r) => `<div class="pg-ref"><a class="pg-ref-label" href="${esc(
   + (r.study?.url ? `<a class="pg-mini" href="${esc(r.study.url)}">4 Chapters a Day on ${esc(r.study.range)}</a>` : "") + `</div>`;
 const loading = `<div class="pg-wait"><div class="uv-dots" role="status" aria-label="Loading"><i></i><i></i><i></i><i></i><i></i></div></div>`;
 const yt = (id, t = 0, auto = false) => `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?rel=0&playsinline=1${t ? `&start=${t}` : ""}${auto ? "&autoplay=1" : ""}`;
-const video = (id, t = 0) => `<div class="pg-video"><iframe src="${yt(id, t)}" title="Class recording" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
+const video = (id, t = 0, auto = false) => `<div class="pg-video"><iframe src="${yt(id, t, auto)}" title="Class recording"${auto ? "" : ' loading="lazy"'} allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
 
 // ---------- notes (classes, captains, study, history, encyclopedia) ----------
 
@@ -80,7 +80,7 @@ function renderBody(md, videoId) {
   // "**Name:** ..." opens a speaker's line (Our Hidden History).
   html = html.replace(/<(li|p)>\s*<strong>([A-Z][^<:]{1,40}):<\/strong>\s*/g, '<$1><span class="who">$2</span>');
   // A timestamp into this class's own recording plays it here, at that moment.
-  html = html.replace(/<a href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})&amp;t=(\d+)s">([^<]*)<\/a>/g, (m, id, t, label) =>
+  html = html.replace(/<a href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})(?:&amp;|&)t=(\d+)s?">([^<]*)<\/a>/g, (m, id, t, label) =>
     id === videoId ? `<button type="button" class="pg-time" data-t="${t}">${label}</button>` : `<a href="${esc(`https://www.youtube.com/watch?v=${id}&t=${t}s`)}" target="_blank" rel="noopener">${label}</a>`);
   // The chapters a class opens show as capsules, without the dot separators.
   html = html.replace(/<span class="opens">([\s\S]*?)<\/span>/g, (m, inner) => `<span class="opens">${inner.replace(/\s+·\s+/g, " ")}</span>`);
@@ -100,15 +100,18 @@ async function note(el, path, params) {
   // Desktop: the recording and the chapters it opens stay beside the notes.
   const opens = body.match(/<span class="opens">[\s\S]*?<\/span>/)?.[0] || "";
   if (opens) body = body.replace(opens, "");
-  const side = `${d.videoId ? video(d.videoId, t) : ""}${opens ? `<div class="pg-body pg-opens">${opens}</div>` : ""}<div class="pg-where"></div>`;
+  // Arriving from a class already playing in the reader (play=1): play on from that moment.
+  const side = `${d.videoId ? video(d.videoId, t, t > 0 && params.get("play") === "1") : ""}${opens ? `<div class="pg-body pg-opens">${opens}</div>` : ""}<div class="pg-where"></div>`;
   el.innerHTML = `<article class="pg pg-note">${head(eyebrow, d.title, sub)}<div class="pg-cols"><aside class="pg-side">${side}</aside><div class="pg-body pg-main">${body}</div></div></article>`;
   document.title = `${d.title} · CyberJudah`;
+  // play=1 is for this arrival only: a reload or a shared link opens paused at the moment.
+  if (params.get("play")) { const u = new URL(location.href); u.searchParams.delete("play"); history.replaceState(history.state, "", u); }
   whereIn(el.querySelector(".pg-where"), d.body).catch(() => {});
   el.querySelector(".pg-main").addEventListener("click", (e) => {
     const b = e.target.closest(".pg-time"); if (!b) return;
     const f = el.querySelector(".pg-video iframe"); if (!f) return;
     f.src = yt(d.videoId, Number(b.dataset.t), true);
-    f.scrollIntoView({ behavior: "smooth", block: "center" });
+    f.scrollIntoView({ behavior: "smooth", block: "nearest" });
   });
 }
 
@@ -133,11 +136,18 @@ function teachingFor(c, v) {
   return { commentary, precepts, read };
 }
 
+// A class's point often opens with the verse's own words, then a colon: those words are set as
+// scripture (serif, gold) and the class's teaching after them as commentary.
+function pointHtml(p) {
+  const m = /^\s*["“]?([^:"”]{6,160}?)["”]?:\s+([\s\S]+)$/.exec(String(p));
+  if (m && /^[A-Z]/.test(m[1]) && !/\b(I|we|you|he|she)\b'/.test(m[1])) return `<p><q class="pg-scr">${esc(m[1])}</q> ${esc(m[2])}</p>`;
+  return `<p>${esc(p)}</p>`;
+}
 function verseDetail(c, people, places, v, set = new Set()) {
   const { commentary, precepts, read } = teachingFor(c, v);
   const from = (n, t, ts) => n ? `<a class="pg-from" href="${esc(n.url)}${t ? `?t=${t}` : ""}">${esc(n.label || n.title)}</a> <small>${meta(n.teacher, day(n.date), ts)}</small>` : "";
   const parts = [];
-  if (commentary.length) parts.push(`<h3>What the classes taught</h3>` + commentary.map((x) => `<div class="pg-point">${(x.points || []).map((p) => `<p>${esc(p)}</p>`).join("")}<div class="pg-cite">${from(x.note, x.t, x.ts)}</div></div>`).join(""));
+  if (commentary.length) parts.push(`<h3>What the classes taught</h3>` + commentary.map((x) => `<div class="pg-point">${(x.points || []).map(pointHtml).join("")}<div class="pg-cite">${from(x.note, x.t, x.ts)}</div></div>`).join(""));
   if (precepts.length) parts.push(`<h3>Precepts</h3>` + precepts.map((x) => `<div class="pg-point"><a class="pg-ref-label" href="${esc(x.ref?.url)}">${esc(x.ref?.label)}</a>${x.kjv ? `<p class="pg-kjv">${esc(x.kjv)}</p>` : ""}${x.text ? `<p>${esc(x.text)}</p>` : ""}<div class="pg-cite">${from(x.note, 0, x.ts)}</div></div>`).join(""));
   const who = [...people.map((p) => ["people", p]), ...places.map((p) => ["places", p])].filter(([, p]) => p.verses?.includes(v));
   if (who.length) parts.push(`<h3>People and places</h3><p class="pg-chips">${who.map(([k, p]) => `<a class="pg-who" href="/${k}/${esc(p.id)}">${k === "people" ? avatar(set, p.id, p.name, 24) : ""}${esc(p.name)}</a>`).join("")}</p>`);
@@ -208,7 +218,7 @@ async function lawPart(el, path) {
   const idx = await get("/api/laws/index.json");
   const p = idx.find((x) => x.url.replace(/\/$/, "") === path.replace(/\/$/, "")); if (!p) throw new Error("404");
   document.title = `${p.title} · CyberJudah`;
-  el.innerHTML = `<article class="pg">${head(`Law · Part ${p.n}`, p.title)}${list(p.sections.map((s) => link(s.url, `${s.id} · ${s.title}`)))}</article>`;
+  el.innerHTML = `<article class="pg ct ct-law">${head(`The Law · Part ${p.n}`, p.title, esc(`${p.sections.length} topic${p.sections.length === 1 ? "" : "s"}`))}<ul class="ct-card">${p.sections.map((s) => `<li><a class="ct-row" href="${esc(s.url)}"><span class="ct-code">${esc(s.id)}</span><span class="ct-main"><b>${esc(s.title)}</b></span><span class="ct-side">${esc(`${s.laws || 0} law${s.laws === 1 ? "" : "s"}`)}</span></a></li>`).join("")}</ul></article>`;
 }
 
 async function lawSection(el, path, params, [id], hash) {
@@ -282,14 +292,39 @@ async function mapOf(pin, name) {
 }
 
 // "genesis/29/35" -> "Genesis 29:35", linked to the verse on its chapter page.
-async function verseLinks(keys, max = 36) {
+// Grouped by book, in Bible order: the book's name once, then each chapter:verse as its own link
+// (it still opens the scripture over the page). A long book shows its first verses and a button for
+// the rest; a long list shows its first books and a button for the others.
+async function verseLinks(keys, perBook = 12, books = 10) {
+  if (!keys.length) return "";
   const bs = await allBooks();
   const name = Object.fromEntries(bs.map((b) => [b.slug, b.book]));
-  const a = (k) => { const [b, c, v] = k.split("/"); return `<a href="/bible/${esc(b)}/${esc(c)}#v${esc(v)}">${esc(name[b] || b)} ${esc(c)}:${esc(v)}</a>`; };
-  const shown = keys.slice(0, max).map(a).join("");
-  const rest = keys.slice(max).map(a).join("");
-  return `<div class="pg-refs">${shown}${rest ? `<details class="pg-moreless"><summary>Show every verse</summary>${rest}</details>` : ""}</div>`;
+  const order = Object.fromEntries(bs.map((b, i) => [b.slug, i]));
+  const by = new Map();
+  for (const k of keys) { const [b, c, v] = k.split("/"); if (!by.has(b)) by.set(b, []); by.get(b).push([c, v]); }
+  const groups = [...by].sort((x, y) => (order[x[0]] ?? 999) - (order[y[0]] ?? 999));
+  const more = (n, what, inner) => `<button type="button" class="vr-more">${esc(`Show ${n} more${what}`)}</button><template class="vr-rest">${inner}</template>`;
+  const group = ([b, vs]) => {
+    const book = name[b] || b;
+    const a = ([c, v]) => `<li><a href="/bible/${esc(b)}/${esc(c)}#v${esc(v)}" aria-label="${esc(`${book} ${c}:${v}`)}">${esc(c)}:${esc(v)}</a></li>`;
+    const cut = vs.length <= perBook + 4 ? vs.length : perBook;
+    const head = vs.slice(0, cut).map(a).join(""), rest = vs.slice(cut).map(a).join("");
+    return `<div class="vr-book" role="listitem"><h3 class="vr-name">${esc(book)} <span class="vr-n">${vs.length}</span></h3><ul class="vr-refs" aria-label="${esc(`${book}, ${vs.length} verse${vs.length === 1 ? "" : "s"}`)}">${head}${rest ? `<li class="vr-li-more">${more(vs.length - cut, "", rest)}</li>` : ""}</ul></div>`;
+  };
+  // Fold the rest away only when it saves real room (more than three books).
+  if (groups.length <= books + 3) books = groups.length;
+  const first = groups.slice(0, books).map(group).join(""), others = groups.slice(books).map(group).join("");
+  const summary = `${keys.length} verse${keys.length === 1 ? "" : "s"} in ${groups.length} book${groups.length === 1 ? "" : "s"}`;
+  return `<div class="vr"><p class="vr-sum">${summary}</p><div class="vr-list" role="list">${first}</div>${others ? `<div class="vr-all">${more(groups.length - books, " books", `<div class="vr-list" role="list">${others}</div>`)}</div>` : ""}</div>`;
 }
+// "N more": shows the rest in place; the button goes and focus moves to the first link it revealed.
+document.addEventListener("click", (e) => {
+  const b = e.target.closest?.(".vr-more"); if (!b) return;
+  const rest = b.nextElementSibling; if (!rest) return;
+  const frag = rest.content.cloneNode(true), first = frag.querySelector("a");
+  (b.closest(".vr-li-more") || b.parentElement).replaceWith(frag);
+  first?.focus();
+});
 const family = (set, title, xs = []) => (xs.length ? `<div class="pg-fam"><span>${esc(title)}</span><p class="pg-chips">${xs.map((x) => `<a class="pg-who" href="/people/${esc(x.id)}">${avatar(set, x.id, x.name, 24)}${esc(x.name)}</a>`).join("")}</p></div>` : "");
 const taughtList = (xs = []) => xs.slice().sort(byRank((x) => x.note?.teacher)).map((x) => `<div class="pg-point"><a class="pg-ref-label" href="${esc(x.url)}">${esc(x.verse)}</a>${(x.points || []).map((p) => `<p>${esc(p)}</p>`).join("")}<div class="pg-cite">${x.note ? `<a class="pg-from" href="${esc(x.note.url)}${x.t ? `?t=${x.t}` : ""}">${esc(x.note.label)}</a> <small>${meta(x.note.teacher, day(x.note.date), x.ts)}</small>` : ""}</div></div>`);
 const capped = (rows, n = 12) => rows.length <= n ? rows.join("") : rows.slice(0, n).join("") + `<details class="pg-moreless"><summary>Show more</summary>${rows.slice(n).join("")}</details>`;
@@ -345,20 +380,106 @@ async function bible(el) {
   const groups = [...new Set(bs.map((b) => b.testament))];
   el.innerHTML = `<article class="pg">${head("King James Version, with the Apocrypha", "The Bible")}${groups.map((g) => section(g, `<div class="pg-books">${bs.filter((b) => b.testament === g).map((b) => `<a href="/bible/${esc(b.slug)}">${esc(b.book)}</a>`).join("")}</div>`)).join("")}</article>`;
 }
+// ---------- catalogs: the Law, Precepts, Cases ----------
+// One shape for all three: a heading with the totals, a search field that filters as you type (with a
+// spoken count), a row of jump buttons to each group, then the groups in a fixed order, each a card of
+// rows. Every entry and link of the index is drawn; the search only hides rows.
+function catalog(el, { eyebrow, title, sub, place, groups, jump = "Jump to" }) {
+  const total = groups.reduce((n, g) => n + g.rows.length, 0);
+  el.innerHTML = `<article class="pg ct">${head(eyebrow, title, sub)}
+    <div class="ct-tools"><label class="ct-find"><span class="tg-sr">${esc(place)}</span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm9 3-4.35-4.35"/></svg><input type="search" placeholder="${esc(place)}" autocomplete="off" spellcheck="false"></label>
+    <p class="ct-count" role="status" aria-live="polite">${esc(`${total.toLocaleString("en-US")} in all`)}</p></div>
+    <nav class="ct-jump" aria-label="${esc(jump)}">${groups.map((g) => `<button type="button" data-to="${esc(g.id)}" title="${esc(g.label)}">${esc(g.short || g.label)}</button>`).join("")}</nav>
+    <div class="ct-groups">${groups.map((g) => `<section class="ct-group" id="ct-${esc(g.id)}" aria-labelledby="ct-h-${esc(g.id)}"><header class="ct-head"><h2 id="ct-h-${esc(g.id)}">${g.labelHtml || esc(g.label)}</h2><span class="ct-n">${esc(g.note || String(g.rows.length))}</span></header>${g.intro ? `<p class="ct-intro">${g.intro}</p>` : ""}<ul class="ct-card${g.grid ? " ct-grid" : ""}">${g.rows.map((r) => `<li data-find="${esc(r.find.toLowerCase())}">${r.html}</li>`).join("")}</ul></section>`).join("")}</div>
+    <p class="ct-none" hidden>Nothing matches. Try other words.</p></article>`;
+  const input = el.querySelector(".ct-find input"), count = el.querySelector(".ct-count");
+  const filter = () => {
+    const words = input.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const sec of el.querySelectorAll(".ct-group")) {
+      let n = 0;
+      for (const li of sec.querySelectorAll("li[data-find]")) { const ok = words.every((w) => li.dataset.find.includes(w)); li.hidden = !ok; n += ok; }
+      sec.hidden = !n; shown += n;
+      const tag = sec.querySelector(".ct-n"); tag.dataset.all ??= tag.textContent; tag.textContent = words.length ? `${n} matching` : tag.dataset.all;
+      el.querySelector(`.ct-jump [data-to="${CSS.escape(sec.id.slice(3))}"]`)?.toggleAttribute("disabled", !n);
+    }
+    count.textContent = words.length ? `${shown.toLocaleString("en-US")} of ${total.toLocaleString("en-US")} match` : `${total.toLocaleString("en-US")} in all`;
+    el.querySelector(".ct-none").hidden = !!shown;
+  };
+  const stateKey = `cj-catalog:${location.pathname}`;
+  try { input.value = sessionStorage.getItem(stateKey) || ""; } catch {}
+  filter();
+  input.addEventListener("input", () => {
+    try { if (input.value) sessionStorage.setItem(stateKey, input.value); else sessionStorage.removeItem(stateKey); } catch {}
+    filter();
+  });
+  el.querySelector(".ct-jump").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-to]"); if (!b) return;
+    const sec = document.getElementById(`ct-${b.dataset.to}`); if (!sec) return;
+    sec.querySelector("li:not([hidden]) a")?.focus({ preventScroll: true });
+    sec.scrollIntoView({ block: "start" });
+  });
+}
+
 async function laws(el) {
   const idx = await get("/api/laws/index.json");
   document.title = "The Law · CyberJudah";
-  el.innerHTML = `<article class="pg">${head("Handbook", "The Law")}${list(idx.map((p) => link(p.url, `Part ${p.n}: ${p.title}`, p.sections.map((s) => esc(s.title)).join(" · "))))}</article>`;
+  const parts = idx.slice().sort((x, y) => x.n - y.n);
+  const lawsIn = (p) => p.sections.reduce((n, s) => n + (s.laws || 0), 0);
+  const all = parts.reduce((n, p) => n + lawsIn(p), 0), secs = parts.reduce((n, p) => n + p.sections.length, 0);
+  catalog(el, {
+    eyebrow: "Handbook", title: "The Law", place: "Find a topic, like tithes or the Sabbath", jump: "Parts of the law",
+    sub: esc(`${parts.length} parts, ${secs} topics, ${all.toLocaleString("en-US")} laws, each with its scriptures.`),
+    groups: parts.map((p) => ({
+      id: `part-${p.n}`, short: String(p.n), label: `Part ${p.n}: ${p.title}`,
+      labelHtml: `<a href="${esc(p.url)}"><span class="ct-part">Part ${esc(p.n)}</span>${esc(p.title)}</a>`,
+      note: `${p.sections.length} topic${p.sections.length === 1 ? "" : "s"} · ${lawsIn(p)} laws`,
+      rows: p.sections.map((s) => ({ find: `${s.id} ${s.title} ${p.title}`, html: `<a class="ct-row" href="${esc(s.url)}"><span class="ct-code">${esc(s.id)}</span><span class="ct-main"><b>${esc(s.title)}</b></span><span class="ct-side">${esc(`${s.laws || 0} law${s.laws === 1 ? "" : "s"}`)}</span></a>` })),
+    })),
+  });
+  el.querySelector(".ct").classList.add("ct-law");
 }
+
 async function precepts(el) {
   const idx = await get("/api/precepts/index.json");
   document.title = "Precepts · CyberJudah";
-  el.innerHTML = `<article class="pg">${head("Index", "Precepts")}${list(idx.map((p) => link(p.url, p.title)))}</article>`;
+  // A to Z by title, "The" set aside, the way an index is kept.
+  const key = (t) => t.replace(/^(the|a|an)\s+/i, "").toLowerCase();
+  const rows = idx.slice().sort((x, y) => key(x.title).localeCompare(key(y.title)));
+  const letters = [...new Set(rows.map((r) => key(r.title).charAt(0).toUpperCase()))];
+  const refs = rows.reduce((n, r) => n + (r.refs || 0), 0);
+  catalog(el, {
+    eyebrow: "Index", title: "Precepts", place: "Find a precept, like faith or the Sabbath", jump: "Letters",
+    sub: esc(`${rows.length} precepts from A to Z, with ${refs.toLocaleString("en-US")} scriptures in all.`),
+    groups: letters.map((L) => ({
+      id: `l-${L}`, label: L,
+      rows: rows.filter((r) => key(r.title).charAt(0).toUpperCase() === L).map((r) => ({ find: r.title, html: `<a class="ct-row" href="${esc(r.url)}"><span class="ct-main"><b>${esc(r.title)}</b></span><span class="ct-side">${esc(`${r.refs || 0} scripture${r.refs === 1 ? "" : "s"}`)}</span></a>` })),
+      grid: true,
+    })),
+  });
+  el.querySelector(".ct").classList.add("ct-precepts");
 }
+
+const VERDICT = { death: "Death", plague: "Plague", exile: "Exile", captivity: "Captivity", curse: "Curse", restitution: "Restitution", spared: "Spared", reprieve: "Reprieve", temporal: "Judged in this life", unrecorded: "Not recorded", blessed: "Blessed", deferred: "Deferred" };
 async function cases(el) {
   const idx = await get("/api/cases/index.json");
   document.title = "Cases · CyberJudah";
-  el.innerHTML = `<article class="pg">${head("Judgments in the Scripture", "Cases")}${(idx.eras || []).map((era) => section(era, list((idx.cases || []).filter((c) => c.era === era).map((c) => link(c.url, c.name, esc(c.charge)))))).join("")}</article>`;
+  const all = idx.cases || [];
+  const eras = [...(idx.eras || []), ...new Set(all.map((c) => c.era).filter((e) => !(idx.eras || []).includes(e)))];
+  const bless = all.filter((c) => c.kind === "blessing").length;
+  catalog(el, {
+    eyebrow: "Judgments in the Scripture", title: "Cases", place: "Find a case by name, charge, verdict or topic", jump: "Eras",
+    sub: esc(`${all.length} cases in Bible order, from the Primeval world to the Apostles: ${all.length - bless} judgments and ${bless} blessings.`),
+    groups: eras.map((era) => ({
+      id: `era-${era.toLowerCase().replace(/[^a-z]+/g, "-")}`, label: era,
+      rows: all.filter((c) => c.era === era).sort((x, y) => String(x.code || "").localeCompare(String(y.code || ""))).map((c) => {
+        const v = VERDICT[c.verdict] || c.verdict || "";
+        return { find: `${c.code} ${c.name} ${c.charge} ${v} ${c.verdict} ${c.kind} ${(c.topics || []).join(" ")} ${era}`,
+          html: `<a class="ct-row ct-case" href="${esc(c.url)}"><span class="ct-code">${esc(c.code || "")}</span><span class="ct-main"><b>${esc(c.name)}</b><small>${esc(c.charge || "")}</small>${c.topics?.length ? `<span class="ct-tags">${c.topics.map((t) => `<i>${esc(t)}</i>`).join("")}</span>` : ""}</span>${v ? `<span class="ct-verdict v-${esc(c.verdict)}" title="${esc(idx.verdicts?.[c.verdict] || "")}">${esc(v)}</span>` : ""}</a>` };
+      }),
+    })),
+  });
+  el.querySelector(".ct").classList.add("ct-cases");
 }
 
 // ---------- drawing a page ----------
@@ -366,7 +487,7 @@ async function cases(el) {
 export async function drawPage(el, url = location) {
   const path = decodeURI(url.pathname);
   const params = new URLSearchParams(url.search);
-  document.getElementById("app")?.classList.remove("at-reader");
+  document.getElementById("app")?.classList.remove("at-reader", "at-bible");
   el.innerHTML = loading;
   for (const [re, fn] of ROUTES) {
     const m = path.match(re);
@@ -508,7 +629,7 @@ export async function openScripture(path, hash = "") {
 document.addEventListener("click", (e) => {
   const a = e.target.closest?.("a[href^='/bible/']");
   if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-  if (a.closest(".pg-sheet, .pg-chapter, .pg-books, .pg-chapters, .pg-pager")) return;
+  if (a.closest(".pg-sheet, .pg-chapter, .pg-books, .pg-chapters, .pg-pager, .bb-nav, .bb-side, .bb-chs, .sr-top")) return;
   const u = new URL(a.href, location.href);
   if (!SCRIPTURE.test(u.pathname)) return;
   e.preventDefault();
@@ -532,12 +653,386 @@ async function reader(el, slug, n, hash = "") {
   const b = bs.find((x) => x.slug === slug);
   const v = (hash || "").match(/^#v(\d+)(?:-(\d+))?$/);
   const src = `${READER}/bible/kjv/${encodeURIComponent(slug)}/${Number(n) || 1}${v ? `/${v[1]}${v[2] ? `-${v[2]}` : ""}` : ""}`;
-  document.title = `${b ? `${b.book} ${n}` : "The Bible"} · CyberJudah`;
-  el.innerHTML = `<div class="rd" role="dialog" aria-label="The Bible">
-    <div class="rd-bar"><button type="button" class="rd-back" data-rd-back aria-label="Back">${'<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg>'}<span>Back</span></button><b>The Bible</b><span class="rd-gap"></span></div>
+  const title = b ? `${b.book} ${Number(n) || 1}` : "The Bible";
+  document.title = `${title} · CyberJudah`;
+  try { localStorage.setItem("cj-bible", `/bible/${slug}/${Number(n) || 1}`); } catch {}
+  // The reader sits inside the site, under its header and above its tab bar, with a way back.
+  el.innerHTML = `<div class="rd" role="region" aria-label="The Bible">
+    <div class="rd-bar"><button type="button" class="rd-back" data-rd-back>${'<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg>'}<span>Back</span></button><b>${esc(title)}</b><a class="rd-all" href="/bible">Books</a></div>
     <iframe class="rd-frame" src="${esc(src)}" title="The Bible reader" allow="clipboard-write; autoplay; encrypted-media; fullscreen"></iframe></div>`;
   document.getElementById("app")?.classList.add("at-reader");
-  el.querySelector("[data-rd-back]").addEventListener("click", () => { if (history.length > 1) history.back(); else { history.pushState(null, "", "/"); dispatchEvent(new PopStateEvent("popstate")); } });
+  el.querySelector("[data-rd-back]").addEventListener("click", () => document.getElementById("back")?.click());
 }
 // Leaving the reader gives the page back its search field and tab bar.
 addEventListener("popstate", () => { if (!/^\/bible\/[a-z0-9-]+/.test(location.pathname)) document.getElementById("app")?.classList.remove("at-reader"); });
+
+// ---------- the Bible, native to the site (Bible Strong's reader, rebuilt here with our data) ----------
+// A chapter reads as one flowing text. Tap a verse to select it: its actions come up, and Study shows
+// what the classes taught on it, its cross-references and the Strong's of its words. The Strong's
+// switch makes every word a door to its Strong's entry. Teaching cards sit under the verses taught.
+
+const BOOK_ABBR = (name) => name;
+let bibleState = { strongs: (() => { try { return localStorage.getItem("cj-strongs") === "1"; } catch { return false; } })() };
+
+async function bibleReader(el, slug, n, hash = "") {
+  const ch = Number(n) || 1;
+  const [k, bs] = await Promise.all([get(`/api/kjv/${slug}/${ch}.json`), allBooks()]);
+  const b = bs.find((x) => x.slug === slug);
+  const count = b ? (b.chapters?.length ?? b.chapters) : ch;
+  const i = bs.indexOf(b);
+  const prev = ch > 1 ? `/bible/${slug}/${ch - 1}` : i > 0 ? `/bible/${bs[i - 1].slug}/${bs[i - 1].chapters?.length ?? bs[i - 1].chapters}` : "";
+  const next = ch < count ? `/bible/${slug}/${ch + 1}` : i >= 0 && i < bs.length - 1 ? `/bible/${bs[i + 1].slug}/1` : "";
+  const title = `${k.book} ${ch}`;
+  document.title = `${title} · CyberJudah`;
+  try { localStorage.setItem("cj-bible", `/bible/${slug}/${ch}`); } catch {}
+  document.getElementById("app")?.classList.add("at-bible");
+
+  const chev = (d) => `<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
+  const words = (v) => (v.words || []).map(([w, codes]) => codes?.length
+    ? `<span class="bb-w" data-s="${esc(codes.join(" "))}">${esc(w)}</span>` : esc(w)).join(" ");
+  el.innerHTML = `<div class="bb${bibleState.strongs ? " bb-strongs" : ""}">
+    <div class="bb-bar">
+      <button type="button" class="bb-back" data-bb-back aria-label="${history.state?.results ? "Back to results" : "Back"}">${chev("m15 6-6 6 6 6")}<span>${history.state?.results ? "Results" : ""}</span></button>
+      <button type="button" class="bb-pick" data-bb-pick aria-haspopup="dialog"><b>${esc(title)}</b><span>KJV</span></button>
+      <button type="button" class="bb-s" data-bb-strongs aria-pressed="${bibleState.strongs}" title="Strong's on every word">S</button>
+    </div>
+    <div class="bb-cols"><article class="bb-text" lang="en">
+      <header class="bb-head"><h1>${esc(k.book)}</h1><span class="bb-rule" aria-hidden="true"></span><p>Chapter ${ch}</p></header>
+      <div class="bb-verses">${k.verses.map((v) => `<span class="bb-v" id="v${v.verse}" data-v="${v.verse}" tabindex="0" role="button" aria-label="Verse ${v.verse}"><sup>${v.verse}</sup> <span class="bb-t">${words(v)}</span></span><span class="bb-after" data-after="${v.verse}"></span> `).join("")}</div>
+      <nav class="bb-nav">${prev ? `<a href="${prev}" data-replace class="bb-prev">${chev("m15 6-6 6 6 6")}<span>Previous</span></a>` : "<span></span>"}${next ? `<a href="${next}" data-replace class="bb-next"><span>Next</span>${chev("m9 6 6 6-6 6")}</a>` : "<span></span>"}</nav>
+      <div class="bb-cited"></div>
+    </article><aside class="bb-panel" aria-live="polite"><p class="bb-hint">Tap a verse to see what the classes taught on it, its cross-references and the Strong's of its words.</p></aside></div>
+    ${prev ? `<a class="bb-side bb-side-l" data-replace href="${prev}" aria-label="Previous chapter">${chev("m15 6-6 6 6 6")}</a>` : ""}${next ? `<a class="bb-side bb-side-r" data-replace href="${next}" aria-label="Next chapter">${chev("m9 6 6 6-6 6")}</a>` : ""}
+    <div class="bb-act" hidden><b class="bb-act-ref"></b><button type="button" data-act="study">Study</button><button type="button" data-act="copy">Copy</button><button type="button" data-act="share">Share</button><button type="button" class="bb-act-x" data-act="clear" aria-label="Clear the selection">✕</button></div>
+  </div>`;
+
+  const root = el.querySelector(".bb");
+  const panel = root.querySelector(".bb-panel");
+  const act = root.querySelector(".bb-act");
+  const wide = () => matchMedia("(min-width: 1024px)").matches;
+  let data = null; const sel = new Set();
+  const loaded = Promise.all([
+    get(`/api/concordance/${slug}/${ch}.json`).catch(() => ({})),
+    get(`/api/people/by-chapter/${slug}/${ch}.json`).catch(() => []),
+    get(`/api/places/by-chapter/${slug}/${ch}.json`).catch(() => []),
+    portraitSet(),
+    get(`/api/xref/${slug}/${ch}.json`).catch(() => ({})),
+  ]).then(([c, people, places, set, xref]) => (data = { c, people, places, set, xref }));
+
+  const ref = () => { const vs = [...sel].sort((a, b) => a - b); if (!vs.length) return ""; const runs = []; for (const v of vs) { const r = runs[runs.length - 1]; if (r && v === r[1] + 1) r[1] = v; else runs.push([v, v]); } return `${k.book} ${ch}:${runs.map(([a, z]) => a === z ? a : `${a}-${z}`).join(",")}`; };
+  const paint = () => {
+    for (const s of root.querySelectorAll(".bb-v")) s.classList.toggle("on", sel.has(Number(s.dataset.v)));
+    act.hidden = !sel.size; root.querySelector(".bb-act-ref").textContent = ref();
+    if (wide() && sel.size) study(Math.min(...sel));
+  };
+  const toggle = (v) => { if (sel.has(v)) sel.delete(v); else sel.add(v); paint(); };
+
+  // Study: the classes' teaching, cross-references and Strong's for a verse.
+  let studySheet;
+  async function study(v, tab = "teach") {
+    const host = wide() ? panel : (studySheet ??= sheetFor(root));
+    host.innerHTML = loading;
+    if (!wide() && !host.open) host.showModal();
+    await loaded;
+    const verse = k.verses.find((x) => x.verse === v);
+    const xs = (data.xref?.[v] || []);
+    const codes = [...new Set((verse?.words || []).flatMap(([, c]) => c || []))];
+    const tabs = [["teach", "Teaching"], ["xref", "Cross-references"], ["strongs", "Strong's"]];
+    const inner = `<header class="bb-ph"><b>${esc(k.book)} ${ch}:${v}</b>${wide() ? "" : `<button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button>`}</header>
+      <p class="bb-pv">${esc(verse?.text || "")}</p>
+      <div class="bb-tabs" role="tablist">${tabs.map(([id, l]) => `<button type="button" role="tab" data-tab="${id}" aria-selected="${id === tab}">${l}</button>`).join("")}</div>
+      <div class="bb-pbody"></div>`;
+    host.innerHTML = wide() ? inner : `<div class="pg-sheet-in bb-sheet">${inner}</div>`;
+    const body = host.querySelector(".bb-pbody");
+    const draw = async (t) => {
+      for (const b of host.querySelectorAll("[data-tab]")) b.setAttribute("aria-selected", String(b.dataset.tab === t));
+      if (t === "teach") body.innerHTML = verseDetail(data.c, data.people, data.places, v, data.set);
+      else if (t === "xref") {
+        if (!xs.length) { body.innerHTML = `<p class="pg-none">No cross-references for this verse.</p>`; return; }
+        body.innerHTML = loading;
+        const rows = await Promise.all(xs.slice(0, 30).map(async ([s, c, vv]) => { const kk = await get(`/api/kjv/${s}/${c}.json`).catch(() => null); const t = kk?.verses.find((x) => x.verse === vv); return `<a class="bb-xr" href="/bible/${esc(s)}/${c}#v${vv}"><b>${esc(kk?.book || s)} ${c}:${vv}</b><span>${esc(t?.text || "")}</span></a>`; }));
+        body.innerHTML = rows.join("");
+      } else {
+        if (!codes.length) { body.innerHTML = `<p class="pg-none">This verse has no Strong's numbers.</p>`; return; }
+        body.innerHTML = loading;
+        const rows = await Promise.all(codes.map((c) => get(`/api/strongs/${c}.json`).then((s) => strongRow(s, verse)).catch(() => "")));
+        body.innerHTML = rows.join("");
+      }
+    };
+    host.querySelector(".bb-tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-tab]"); if (b) draw(b.dataset.tab); });
+    draw(tab);
+  }
+  const strongRow = (s, verse) => {
+    const w = (verse?.words || []).filter(([, c]) => c?.includes(s.number)).map(([x]) => x.replace(/[.,;:!?]+$/, "")).join(", ");
+    return `<div class="bb-sg"><div class="bb-sg-h"><span class="bb-sg-n">${esc(s.number)}</span><b lang="${s.language === "Greek" ? "grc" : "he"}">${esc(s.lemma)}</b><i>${esc(s.xlit)}</i></div>${w ? `<p class="bb-sg-w">“${esc(w)}”</p>` : ""}<p>${esc(s.def || "")}</p>${s.kjv ? `<p class="bb-sg-k">KJV: ${esc(s.kjv)}</p>` : ""}</div>`;
+  };
+  async function strongSheet(codes) {
+    const host = wide() ? panel : (studySheet ??= sheetFor(root));
+    host.innerHTML = loading; if (!wide() && !host.open) host.showModal();
+    const rows = await Promise.all(codes.map((c) => get(`/api/strongs/${c}.json`).then((s) => strongRow(s, null)).catch(() => "")));
+    const inner = `<header class="bb-ph"><b>Strong's</b>${wide() ? "" : `<button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button>`}</header><div class="bb-pbody">${rows.join("")}</div>`;
+    host.innerHTML = wide() ? inner : `<div class="pg-sheet-in bb-sheet">${inner}</div>`;
+  }
+
+  root.querySelector(".bb-verses").addEventListener("click", (e) => {
+    const w = e.target.closest(".bb-w");
+    if (w && root.classList.contains("bb-strongs")) { strongSheet(w.dataset.s.split(" ")); return; }
+    const s = e.target.closest(".bb-v"); if (s) toggle(Number(s.dataset.v));
+    const card = e.target.closest(".bb-card"); if (card) study(Number(card.dataset.v));
+  });
+  root.querySelector(".bb-verses").addEventListener("keydown", (e) => { const s = e.target.closest(".bb-v"); if (s && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); toggle(Number(s.dataset.v)); } });
+  act.addEventListener("click", async (e) => {
+    const a = e.target.closest("[data-act]")?.dataset.act; if (!a) return;
+    const vs = [...sel].sort((x, y) => x - y);
+    const text = `${vs.map((v) => k.verses.find((x) => x.verse === v)?.text).join(" ")}\n${ref()} KJV`;
+    if (a === "study") study(vs[0]);
+    else if (a === "copy") { try { await navigator.clipboard.writeText(text); act.querySelector('[data-act="copy"]').textContent = "Copied"; setTimeout(() => { const c = act.querySelector('[data-act="copy"]'); if (c) c.textContent = "Copy"; }, 1500); } catch {} }
+    else if (a === "share") { const url = `${location.origin}/bible/${slug}/${ch}#v${vs[0]}`; if (navigator.share) navigator.share({ title: ref(), text, url }).catch(() => {}); else { try { await navigator.clipboard.writeText(url); } catch {} } }
+    else { sel.clear(); paint(); }
+  });
+  root.querySelector("[data-bb-strongs]").addEventListener("click", (e) => {
+    bibleState.strongs = !bibleState.strongs; try { localStorage.setItem("cj-strongs", bibleState.strongs ? "1" : "0"); } catch {}
+    root.classList.toggle("bb-strongs", bibleState.strongs); e.currentTarget.setAttribute("aria-pressed", String(bibleState.strongs));
+  });
+  root.querySelector("[data-bb-back]").addEventListener("click", () => document.getElementById("back")?.click());
+  root.querySelector("[data-bb-pick]").addEventListener("click", () => pickBook(root, bs, slug));
+
+  const want = (hash || "").match(/^#v(\d+)(?:-(\d+))?$/);
+  // A link to a verse opens the whole chapter there, the verse marked (not selected).
+  if (want) { const a = Number(want[1]), z = Number(want[2] || want[1]); for (let v = a; v <= z; v++) root.querySelector(`#v${v}`)?.classList.add("hl"); requestAnimationFrame(() => root.querySelector(`#v${a}`)?.scrollIntoView({ block: "center" })); }
+
+  await loaded;
+  verseMarks(root, k, slug, ch, data, wide, panel, () => (studySheet ??= sheetFor(root)));
+  const titles = await cardTitles();
+  // Teaching cards under the verses the classes taught, Bishops first, like the app's.
+  const done = new Set();
+  for (const v of k.verses) {
+    const t = teachingFor(data.c, v.verse);
+    if (t.commentary.length || t.precepts.length || t.read.length) root.querySelector(`#v${v.verse}`)?.classList.add("taught");
+    const first = t.commentary[0] || t.precepts[0]; if (!first) continue;
+    const key = `${first.note?.url}|${first.verses}`; if (done.has(key)) continue; done.add(key);
+    const end = Math.max(...String(first.verses || v.verse).split(/[,-]/).map(Number).filter(Boolean), v.verse);
+    const slot = root.querySelector(`[data-after="${Math.min(end, k.verses.length)}"]`); if (!slot || slot.childElementCount) continue;
+    const who = first.note?.teacher || "";
+    const text = first.points?.[0] || first.text || "";
+    const more = t.commentary.length + t.precepts.length - 1;
+    const split = /^\s*["“]?([^:"”]{6,160}?)["”]?:\s+([\s\S]+)$/.exec(text);
+    const snip = first.ref?.label ? `<q class="pg-scr">${esc(first.ref.label)}</q> ${esc(text)}` : split ? `<q class="pg-scr">${esc(split[1])}</q> ${esc(split[2])}` : esc(text);
+    const span = String(first.verses || v.verse), at = `${k.book} ${ch}:${span.replace("-", "–")}`;
+    const topic = cardTopic(titles, `${slug}/${ch}`, v.verse);
+    // The title: the passage's own words where a title is written for it, else the reference.
+    const title = topic ? (first.ref ? `Scriptures on “${topic}”` : topic.charAt(0).toUpperCase() + topic.slice(1)) : first.ref ? `Scriptures on ${at}` : at;
+    const meta = [topic ? at : "", who || "", more > 0 ? `${more} more` : ""].filter(Boolean).join(" · ");
+    slot.innerHTML = `<button type="button" class="bb-card" data-v="${v.verse}">${who ? avatarFor(data.set, who) : ""}<span class="bb-card-t"><b>${esc(title)}</b>${meta ? `<i>${esc(meta)}</i>` : ""}<span>${snip}</span></span></button>`;
+  }
+  // The cards above moved the text: bring a linked verse back into view.
+  if (want) root.querySelector(`#v${want[1]}`)?.scrollIntoView({ block: "center" });
+  // The chapter's notes, Bishops first.
+  const seen = new Set(); const cited = [];
+  for (const x of data.c.cited_by || []) { const u = x.url.split("#")[0]; if (seen.has(u)) continue; seen.add(u); cited.push(x); }
+  if (cited.length) root.querySelector(".bb-cited").innerHTML = section("Notes that open this chapter", list(cited.slice(0, 40).map((x) => link(x.url, x.label, x.verses ? `Verses ${esc(x.verses)}` : ""))));
+}
+// ---------- the reader's verse marks, as the CyberJudah app's reader draws them ----------
+// After a verse: the pictures of the classes that read it (keyed by the last verse they read), its
+// laws (Handbook of the Law) and precept topics. Before its text: a small "P" where the classes lined
+// up precepts with it (keyed by the first verse). All from the published chapter data and the laws
+// and precepts (verse-tags/<book>.json, scripts/build-verse-tags.mjs); nothing is written here.
+const VIDEO_ID = /^[A-Za-z0-9_-]{11}$/;
+const versesIn = (spec) => String(spec ?? "").split(/[,;]\s*/).flatMap((part) => {
+  const m = /^\s*(\d+)(?:\s*-\s*(\d+))?\s*$/.exec(part); if (!m) return [];
+  const a = Number(m[1]), z = Math.min(Number(m[2] || m[1]), a + 200);
+  return Array.from({ length: z - a + 1 }, (_, i) => a + i);
+});
+const clockSeconds = (ts) => String(ts || "").split(":").reduce((n, x) => n * 60 + (Number(x) || 0), 0);
+// A class's picture: the copy data.cyberjudah.io keeps (img/classes), else YouTube's (app.js).
+const thumb = (id) => `${DATA}/img/classes/${encodeURIComponent(id)}.jpg`;
+const thumbImg = (id) => `<img src="${thumb(id)}" data-yt="${esc(id)}" alt="" loading="lazy">`;
+let tagsP = new Map();
+const verseTags = (slug) => { if (!tagsP.has(slug)) tagsP.set(slug, fetch(`/verse-tags/${slug}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null)); return tagsP.get(slug); };
+
+// Every class that read each verse: those whose notes break it down first (Bishops first, newest
+// first), then every class the transcripts find reading it aloud. One picture per class and verse.
+function classesByVerse(c) {
+  const out = {}, seen = new Set(), newest = (a, b) => String(b.date || "").localeCompare(String(a.date || ""));
+  const moments = (c.moments || []).filter((m) => VIDEO_ID.test(m?.video || "") && Number.isFinite(m.t) && versesIn(m.verses).length)
+    .sort((a, b) => rank(a.teacher) - rank(b.teacher) || newest(a, b) || a.t - b.t);
+  for (const m of moments) { const end = Math.max(...versesIn(m.verses)); if (seen.has(`${end}:${m.video}`)) continue; seen.add(`${end}:${m.video}`); (out[end] ??= []).push({ ...m, title: m.label }); }
+  for (const [key, list] of Object.entries(c.read || {})) {
+    const v = Number(key); if (!Number.isInteger(v) || !Array.isArray(list)) continue;
+    const row = (out[v] ??= []), have = new Set(row.map((m) => m.video));
+    for (const r of list.slice().sort((a, b) => rank(a.teacher) - rank(b.teacher) || newest(a, b))) {
+      if (!VIDEO_ID.test(r?.video || "") || !Number.isFinite(r.t) || have.has(r.video)) continue;
+      have.add(r.video); row.push({ verses: String(v), title: r.title, url: r.url || "", date: r.date, video: r.video, t: r.t, ts: r.ts, teacher: r.teacher });
+    }
+    if (!row.length) delete out[v];
+  }
+  return out;
+}
+// The precepts lined up with each verse, by the first verse of each part (as the app keys its "P").
+function preceptsByVerse(c) {
+  const out = {};
+  for (const x of c.precepts || []) {
+    if (!x?.ref?.label || !x.note?.label) continue;
+    for (const part of String(x.verses || "").split(",")) { const first = versesIn(part)[0]; if (first) (out[first] ??= []).push(x); }
+  }
+  return out;
+}
+const preceptsOn = (c, v) => (c.precepts || []).filter((x) => x?.ref?.label && x.note?.label && versesIn(x.verses).includes(v))
+  .sort((a, b) => rank(a.note.teacher) - rank(b.note.teacher) || String(b.note.date || "").localeCompare(String(a.note.date || "")));
+
+async function verseMarks(root, k, slug, ch, data, wide, panel, sheet) {
+  const classes = classesByVerse(data.c), pv = preceptsByVerse(data.c);
+  const tags = await verseTags(slug), onVerse = tags?.chapters?.[ch] || {};
+  for (const v of k.verses) {
+    const span = root.querySelector(`#v${v.verse}`); if (!span) continue;
+    if (pv[v.verse]) span.querySelector(".bb-t")?.insertAdjacentHTML("beforebegin", `<button type="button" class="bb-mk bb-p" data-mk="p" data-v="${v.verse}" aria-label="Precepts for verse ${v.verse}">P</button>`);
+    const bits = [];
+    const cls = classes[v.verse];
+    if (cls?.length) bits.push(`<button type="button" class="bb-mk bb-deck" data-mk="classes" data-v="${v.verse}" aria-label="Classes that read verse ${v.verse}">${thumbImg(cls[0].video)}</button>`);
+    const keys = onVerse[v.verse] || [];
+    for (const [kind, icon] of [["p:", "layers"], ["l:", "law"]]) {
+      const ks = keys.filter((x) => x.startsWith(kind) && tags.tags[x]); if (!ks.length) continue;
+      bits.push(`<span class="bb-tags bb-tags-${kind[0]}"><i aria-hidden="true">${kind === "l:" ? "⚖" : "◈"}</i>${ks.map((x) => `<a class="bb-mk bb-tag" href="${esc(tags.tags[x][1])}">${kind === "l:" ? "Law " : ""}${esc(tags.tags[x][0])}</a>`).join("")}</span>`);
+    }
+    if (bits.length) span.insertAdjacentHTML("beforeend", `<span class="bb-marks">${bits.join("")}</span>`);
+  }
+  inThisChapter(root, k, ch, data, classes, wide, panel, sheet);
+  root.querySelector(".bb-verses").addEventListener("click", (e) => {
+    const b = e.target.closest(".bb-mk"); if (!b) return;
+    e.stopPropagation(); e.preventDefault();
+    // A law or precept topic opens its own page, in the site.
+    if (b.tagName === "A") { history.pushState({ inSite: true }, "", b.getAttribute("href")); dispatchEvent(new PopStateEvent("popstate")); scrollTo(0, 0); return; }
+    const v = Number(b.dataset.v), host = wide() ? panel : sheet();
+    if (b.dataset.mk === "classes") classesSheet(host, wide(), k, ch, v, classes[v] || []);
+    else preceptsSheet(host, wide(), k, ch, v, preceptsOn(data.c, v));
+    if (!wide() && !host.open) host.showModal();
+  }, true);
+}
+// After the last verse, as the app ends a chapter: its people, every class that taught or read it
+// (one deck: the classes with notes on it first, then those that read it aloud), and its places.
+async function inThisChapter(root, k, ch, data, classes, wide, panel, sheet) {
+  const seen = new Set(), all = Object.keys(classes).sort((a, b) => a - b).flatMap((v) => classes[v]).filter((m) => !seen.has(m.video) && seen.add(m.video));
+  const byRankNewest = (a, b) => rank(a.teacher) - rank(b.teacher) || String(b.date || "").localeCompare(String(a.date || ""));
+  const list = [...all.filter((m) => m.url && m.label).sort(byRankNewest), ...all.filter((m) => !(m.url && m.label)).sort(byRankNewest)];
+  const people = data.people || [], places = data.places || [];
+  if (!list.length && !people.length && !places.length) return;
+  const rows = await Promise.all(places.slice(0, 30).map((p) => get(`/api/places/${p.id}.json`).catch(() => null)));
+  const pins = rows.filter((r) => r?.pin).map((r) => ({ ...r.pin, name: r.name }));
+  const box = document.createElement("section"); box.className = "bb-in"; box.setAttribute("aria-label", "In this chapter");
+  box.innerHTML = `<div class="bb-in-h">In this chapter</div>
+    ${people.length ? `<p class="pg-chips">${people.map((p) => `<a class="pg-who" href="/people/${esc(p.id)}">${avatar(data.set, p.id, p.name, 24)}${esc(p.name)}</a>`).join("")}</p>` : ""}
+    ${list.length ? `<button type="button" class="bb-in-cls" data-v="0">${thumbImg(list[0].video)}<span><b>The classes on ${esc(k.book)} ${ch}</b><small>Every class that taught or read it</small></span></button>` : ""}
+    ${places.length ? `${await mapMany(pins)}<p class="pg-chips">${places.map((p) => `<a class="pg-who" href="/places/${esc(p.id)}"><span class="pg-av pg-av-place s24" aria-hidden="true"></span>${esc(p.name)}</a>`).join("")}</p>` : ""}`;
+  root.querySelector(".bb-verses").after(box);
+  for (const t of box.querySelectorAll(".pg-map text[font-size]")) { t.style.setProperty("font-size", `${t.getAttribute("font-size")}px`); t.style.setProperty("stroke-width", `${Number(t.getAttribute("font-size")) / 4.4}px`); }
+  box.querySelector(".bb-in-cls")?.addEventListener("click", () => {
+    const host = wide() ? panel : sheet();
+    classesSheet(host, wide(), k, ch, 0, list);
+    if (!wide() && !host.open) host.showModal();
+  });
+}
+const sheetFrame = (host, isWide, title, body) => {
+  const inner = `<header class="bb-ph"><b>${title}</b>${isWide ? "" : `<button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button>`}</header><div class="bb-pbody">${body}</div>`;
+  host.innerHTML = isWide ? inner : `<div class="pg-sheet-in bb-sheet">${inner}</div>`;
+};
+// Plays a class inside the sheet, at the moment given; the class's own page opens at that moment too.
+// "Open the class" carries the moment the inline video has reached (seeking included), read from the
+// player through the YouTube iframe API; the class page then plays on from there.
+function playIn(slot, { video, t, title, url, sub }) {
+  slot.hidden = false;
+  const start = Math.floor(t || 0);
+  slot.innerHTML = `<div class="bb-player"><iframe src="${esc(`${yt(video, start, true)}&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`)}" title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><p class="bb-play-t"><b>${esc(title)}</b><small>${sub}</small>${url ? `<a class="bb-open" href="${esc(url)}?t=${start}">Open the class</a>` : ""}</p>`;
+  const f = slot.querySelector("iframe"), open = slot.querySelector(".bb-open");
+  let now = start;
+  const listen = () => { try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: 1, channel: "widget" }), "*"); } catch {} };
+  const onMsg = (e) => {
+    if (!f.isConnected) { removeEventListener("message", onMsg); return; }
+    if (e.source !== f.contentWindow || !/^https:\/\/www\.youtube(-nocookie)?\.com$/.test(e.origin)) return;
+    let m; try { m = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch { return; }
+    const ct = m?.info?.currentTime; if (typeof ct === "number" && ct > 0) now = ct;
+    // Keep the link on the moment too, for a new tab or a copied link.
+    if (open && !open.matches(":active")) open.href = `${url}?t=${Math.floor(now)}`;
+  };
+  addEventListener("message", onMsg);
+  f.addEventListener("load", listen);
+  // Stop the inline copy so it never plays alongside the class page.
+  const pause = () => { try { f.contentWindow.postMessage(JSON.stringify({ event: "command", func: "pauseVideo", args: [] }), "*"); } catch {} };
+  if (open) {
+    open.addEventListener("click", (e) => { pause(); if (!(e.metaKey || e.ctrlKey || e.shiftKey)) open.href = `${url}?t=${Math.floor(now)}&play=1`; else open.href = `${url}?t=${Math.floor(now)}`; }, true);
+    open.addEventListener("auxclick", (e) => { if (e.button === 1) { pause(); open.href = `${url}?t=${Math.floor(now)}`; } }, true);
+  }
+  slot.scrollIntoView({ block: "nearest" });
+}
+function classesSheet(host, isWide, k, ch, v, list) {
+  const row = (m, i) => `<button type="button" class="bb-cls" data-i="${i}">${thumbImg(m.video)}<span><b>${esc(m.title || "Class")}</b><small>${meta(m.teacher, day(m.date), m.ts ? `from ${m.ts}` : "")}</small></span></button>`;
+  const taught = list.filter((m) => m.url && m.label), read = list.filter((m) => !(m.url && m.label));
+  const body = list.length ? `<div class="bb-play" hidden></div>${taught.length ? `<h3>${v ? "Classes that taught it" : "Classes with notes on it"}</h3>${taught.map((m) => row(m, list.indexOf(m))).join("")}` : ""}${read.length ? `<h3>${taught.length ? "Also read in class" : "Read in class"}</h3>${read.map((m) => row(m, list.indexOf(m))).join("")}` : ""}`
+    : `<p class="pg-none">No class has read this verse yet.</p>`;
+  sheetFrame(host, isWide, `Classes · ${esc(k.book)} ${ch}${v ? `:${v}` : ""}`, body);
+  host.querySelector(".bb-pbody").addEventListener("click", (e) => {
+    const b = e.target.closest(".bb-cls"); if (!b) return;
+    const m = list[Number(b.dataset.i)];
+    for (const x of host.querySelectorAll(".bb-cls")) x.classList.toggle("on", x === b);
+    playIn(host.querySelector(".bb-play"), { video: m.video, t: m.t, title: m.title, url: m.url, sub: meta(m.teacher, day(m.date), m.ts ? `from ${m.ts}` : "") });
+  });
+}
+async function preceptsSheet(host, isWide, k, ch, v, list) {
+  const verse = k.verses.find((x) => x.verse === v);
+  if (!list.length) { sheetFrame(host, isWide, `Precepts · ${esc(k.book)} ${ch}:${v}`, `<p class="pg-none">No precepts have been lined up with this verse yet.</p>`); return; }
+  sheetFrame(host, isWide, `Precepts · ${esc(k.book)} ${ch}:${v}`, loading);
+  // Each precept: the scripture read with the verse (in full), why it goes with it, and the class.
+  const texts = await Promise.all(list.map(async (x) => {
+    const m = /^\/bible\/([a-z0-9-]+)\/(\d+)/.exec(x.ref.url || ""); if (!m) return "";
+    const kk = await get(`/api/kjv/${m[1]}/${m[2]}.json`).catch(() => null); const vs = versesIn(x.ref.verses);
+    return (kk?.verses || []).filter((y) => vs.includes(y.verse)).map((y) => `<sup>${y.verse}</sup> ${esc(y.text)}`).join(" ");
+  }));
+  const videos = await Promise.all(list.map((x) => get(`/api/notes${String(x.note.url).replace(/[?#].*$/, "").replace(/\/$/, "")}.json`).then((d) => d.videoId || "").catch(() => "")));
+  const body = `<p class="bb-pv">${esc(verse?.text || "")}</p>` + list.map((x, i) => `<div class="bb-pc">
+      <a class="pg-ref-label" href="${esc(x.ref.url)}">${esc(x.ref.label)}</a>${texts[i] ? `<p class="bb-pc-kjv">${texts[i]}</p>` : ""}
+      ${x.point ? `<p class="bb-pc-pt">${esc(x.point)}</p>` : ""}${x.text ? `<p>${esc(x.text)}</p>` : ""}${x.why ? `<p>${esc(x.why)}</p>` : ""}
+      ${videos[i] ? `<button type="button" class="bb-cls" data-i="${i}">${thumbImg(videos[i])}<span><b>${esc(x.note.label)}</b><small>${meta(x.note.teacher, day(x.note.date), x.ts ? `from ${x.ts}` : "")}</small></span></button><div class="bb-play" hidden></div>`
+        : `<p class="pg-cite"><a class="pg-from" href="${esc(x.note.url)}${x.ts ? `?t=${clockSeconds(x.ts)}` : ""}">${esc(x.note.label)}</a> <small>${meta(x.note.teacher, day(x.note.date), x.ts)}</small></p>`}
+    </div>`).join("");
+  sheetFrame(host, isWide, `Precepts · ${esc(k.book)} ${ch}:${v}`, body);
+  host.querySelector(".bb-pbody").addEventListener("click", (e) => {
+    const b = e.target.closest(".bb-cls"); if (!b) return;
+    const i = Number(b.dataset.i), x = list[i];
+    playIn(b.nextElementSibling, { video: videos[i], t: clockSeconds(x.ts), title: x.note.label, url: x.note.url, sub: meta(x.note.teacher, day(x.note.date), x.ts ? `from ${x.ts}` : "") });
+  });
+}
+
+// Card titles per passage (card-titles.json): the passage's own KJV words, never a paraphrase.
+let titlesP;
+const cardTitles = () => (titlesP ??= fetch("/card-titles.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({})));
+function cardTopic(titles, key, v) {
+  for (const [range, t] of Object.entries(titles[key] || {})) { const [a, b] = range.split("-").map(Number); if (v >= a && v <= (b || a)) return t; }
+  return "";
+}
+// The Bishops' photos (public/teachers, the app's headshots); other teachers, their initial.
+const HEADSHOTS = new Set(["bishop-nathanyel", "bishop-yawasap", "bishop-kani"]);
+function avatarFor(set, teacher) {
+  const id = String(teacher).toLowerCase().trim().replace(/\s+/g, "-");
+  if (HEADSHOTS.has(id)) return `<img class="pg-av s24 bb-card-av" src="/teachers/${id}.jpg" alt="" width="24" height="24" loading="lazy">`;
+  return `<span class="pg-av pg-av-letter s24 bb-card-av" aria-hidden="true">${esc(initial(String(teacher).replace(/^(Bishop|Deacon|Captain|Elder)\s+/, "")))}</span>`;
+}
+function sheetFor(root) {
+  const d = document.createElement("dialog"); d.className = "pg-sheet bb-dlg"; root.append(d);
+  d.addEventListener("click", (e) => { if (e.target === d || e.target.closest("[data-close]")) d.close(); else if (e.target.closest("a")) d.close(); });
+  return d;
+}
+let pickDlg;
+function pickBook(root, bs, current) {
+  pickDlg ??= (() => { const d = document.createElement("dialog"); d.className = "pg-sheet bb-pickdlg"; document.querySelector(".tg.site")?.append(d); d.addEventListener("click", (e) => { if (e.target === d || e.target.closest("[data-close]")) d.close(); else if (e.target.closest("a")) d.close(); }); return d; })();
+  const groups = [...new Set(bs.map((b) => b.testament))];
+  const books = () => `<header class="bb-ph"><b>Books</b><button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button></header>
+    ${groups.map((g) => `<h3 class="bb-pg">${esc(g)}</h3><div class="bb-books">${bs.filter((b) => b.testament === g).map((b) => `<button type="button" data-book="${esc(b.slug)}"${b.slug === current ? ' class="on"' : ""}>${esc(b.book)}</button>`).join("")}</div>`).join("")}`;
+  pickDlg.innerHTML = `<div class="pg-sheet-in bb-sheet">${books()}</div>`;
+  pickDlg.onclick = (e) => {
+    const b = e.target.closest("[data-book]"); if (!b) return;
+    const bk = bs.find((x) => x.slug === b.dataset.book); const n = bk.chapters?.length ?? bk.chapters;
+    pickDlg.querySelector(".bb-sheet").innerHTML = `<header class="bb-ph"><button type="button" class="bb-pback" data-pback>‹ Books</button><b>${esc(bk.book)}</b><button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button></header><div class="bb-chs">${Array.from({ length: n }, (_, i) => `<a href="/bible/${esc(bk.slug)}/${i + 1}" data-replace>${i + 1}</a>`).join("")}</div>`;
+    pickDlg.querySelector("[data-pback]").onclick = (ev) => { ev.stopPropagation(); pickDlg.querySelector(".bb-sheet").innerHTML = books(); };
+  };
+  if (!pickDlg.open) pickDlg.showModal();
+  pickDlg.querySelector(".on")?.scrollIntoView({ block: "center" });
+}

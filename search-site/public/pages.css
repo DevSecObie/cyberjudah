@@ -173,8 +173,11 @@
   .tg.site .pg-cols-l { grid-template-columns: 400px minmax(0, 1fr); }
   .tg.site .pg-cols-m { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
   .tg.site .pg-cols-r { grid-template-columns: minmax(0, 1fr) 400px; }
-  .tg.site .pg-side { position: sticky; top: 96px; max-height: calc(100vh - 116px); overflow: auto; scrollbar-width: none; }
-  .tg.site .pg-side::-webkit-scrollbar { display: none; }
+  /* The side column scrolls with the page, so all of it can be read */
+  .tg.site .pg-side { position: static; }
+  /* A class's recording stays in view while the notes are read; what is under it scrolls past */
+  .tg.site .pg-note .pg-side { align-self: stretch; }
+  .tg.site .pg-note .pg-side .pg-video { position: sticky; top: 72px; z-index: 2; }
   .tg.site .pg-note .pg-main > :first-child, .tg.site .pg-cols .pg-main > .pg-sec:first-child { margin-top: 0; }
   .tg.site .pg-cols-r .pg-side .pg-sec:first-child { margin-top: 0; }
   .tg.site .pg-person .pg-side .pg-portrait { width: 200px; height: 200px; }
@@ -227,3 +230,6 @@
 .tg.site .rd-frame { flex: 1; width: 100%; border: 0; background: var(--hig-bg, #f2f2f7); }
 .tg.site.at-reader .tg-composer, .tg.site.at-reader .tg-modebar, .tg.site.at-reader .sr-brand { display: none !important; }
 html:has(.tg.site.at-reader) { overflow: hidden; }
+
+/* A law opened from a verse lands below the header. */
+.tg.site .pg-law { scroll-margin-top: 96px; }

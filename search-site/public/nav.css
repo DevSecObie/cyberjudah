@@ -1,0 +1,95 @@
+/* The site's map, the same on every screen.
+   Phone: a tab bar at the bottom (Search, the Bible, CyberJudah AI) and Back at the top of a page.
+   Computer: the brand and search field on the left of the top bar, the sections on the right,
+   and Back above a page. The Bible opens inside this frame, never over it. */
+
+/* Three tabs */
+.tg.site .tg-seg { grid-template-columns: repeat(3, 1fr) !important; }
+.tg.site .tg-seg .tg-seg-thumb { width: calc((100% - 8px) / 3) !important; translate: 0 0; }
+.tg.site .tg-seg.bible .tg-seg-thumb { translate: 100% 0; }
+.tg.site .tg-seg.ask .tg-seg-thumb { translate: 200% 0; }
+@media (max-width: 1023px) {
+  .tg.site .tg-modebar .tg-seg { width: 264px !important; }
+}
+
+/* Back */
+.tg.site .sr-back {
+  position: fixed; z-index: 30; display: inline-flex; align-items: center; gap: 2px;
+  height: 36px; padding: 0 14px 0 8px; border: 0.5px solid var(--hig-sep); border-radius: 999px;
+  background: color-mix(in srgb, var(--hig-cell) 82%, transparent);
+  -webkit-backdrop-filter: blur(16px) saturate(1.8); backdrop-filter: blur(16px) saturate(1.8);
+  color: var(--hig-blue); font: 500 16px/20px var(--hig-font); cursor: pointer;
+  box-shadow: 0 2px 10px -4px rgba(0, 0, 0, 0.25);
+}
+.tg.site .sr-back[hidden], .tg.site.at-reader .sr-back { display: none; }
+@media (max-width: 1023px) {
+  .tg.site .sr-back { top: calc(env(safe-area-inset-top) + 10px); left: 12px; }
+  .tg.site.at-page .pg-wrap { padding-top: calc(env(safe-area-inset-top) + 52px); }
+}
+@media (min-width: 1024px) {
+  .tg.site .sr-back { top: 72px; left: 24px; }
+  .tg.site.at-page .pg-wrap { padding-top: 52px; }
+}
+
+/* The sections, top right on a computer */
+.tg.site .sr-nav { display: none; }
+@media (min-width: 1024px) {
+  .tg.site .sr-nav {
+    position: fixed; top: 14px; right: 24px; z-index: 12; display: flex; gap: 4px; align-items: center;
+  }
+  .tg.site .sr-nav a {
+    padding: 7px 12px; border-radius: 999px; color: var(--hig-label); text-decoration: none;
+    font: 500 14px/18px var(--hig-font); opacity: 0.8;
+  }
+  .tg.site .sr-nav a:hover { opacity: 1; background: var(--hig-fill); }
+  .tg.site .sr-nav a[aria-current] { opacity: 1; color: var(--hig-blue); background: color-mix(in srgb, var(--hig-blue) 12%, transparent); }
+  .tg.site:not(.at-home) .tg-composer, .tg.site.at-ask .tg-composer { width: min(600px, 100vw - var(--gs-x) - 560px) !important; }
+  .tg.site.at-home:not(.at-ask) .sr-brand { display: flex; }
+}
+
+/* The Bible, inside the site */
+.tg.site .rd { position: fixed; z-index: 9; left: 0; right: 0; display: flex; flex-direction: column; background: var(--hig-bg); }
+.tg.site .rd-bar {
+  display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 8px; flex: none;
+  background: var(--hig-cell); border-bottom: 0.5px solid var(--hig-sep); color: var(--hig-label);
+  font: 600 17px/22px var(--hig-font);
+}
+.tg.site .rd-bar b { flex: 1; text-align: center; font-weight: 600; color: var(--hig-label); }
+.tg.site .rd-back, .tg.site .rd-all {
+  display: inline-flex; align-items: center; justify-content: flex-start; gap: 2px; width: 88px; height: 40px; padding: 0 4px;
+  border: 0; background: none; color: var(--hig-blue); font: 400 17px/22px var(--hig-font); cursor: pointer; text-decoration: none;
+}
+.tg.site .rd-all { justify-content: flex-end; padding-right: 8px; }
+.tg.site .rd-frame { flex: 1; width: 100%; border: 0; background: var(--hig-bg); }
+.tg.site.at-reader .tg-modebar { display: block !important; }
+.tg.site.at-reader .sr-brand { display: flex !important; }
+@media (max-width: 1023px) {
+  .tg.site .rd { top: env(safe-area-inset-top); bottom: calc(76px + env(safe-area-inset-bottom)); }
+  .tg.site.at-reader .sr-brand { display: none !important; }
+}
+@media (min-width: 1024px) {
+  .tg.site .rd { top: 64px; bottom: 0; border-top: 0.5px solid var(--hig-sep); }
+  .tg.site.at-reader .tg-modebar { display: none !important; }
+  .tg.site.at-reader .tg-composer { display: block !important; }
+}
+
+/* Phone: a glass strip behind Back, so a page's text never runs under it (the reader has its own bar) */
+@media (max-width: 1023px) {
+  .tg.site.at-page:not(.at-bible):not(.at-ask)::before {
+    content: ""; position: fixed; z-index: 29; top: 0; left: 0; right: 0; height: calc(env(safe-area-inset-top) + 56px);
+    background: color-mix(in srgb, var(--hig-bg) 84%, transparent); border-bottom: 0.5px solid var(--hig-sep);
+    -webkit-backdrop-filter: blur(18px) saturate(1.8); backdrop-filter: blur(18px) saturate(1.8); pointer-events: none;
+  }
+}
+
+/* CyberJudah AI: one field (the question box), nothing fading in as the answer is written,
+   and once a question is asked the conversation takes the screen. */
+.tg.site [data-chat] .tg-q > div, .tg.site [data-chat] .tg-a, .tg.site [data-chat] .sr-chat { animation: none !important; }
+.tg.site.at-ask.at-asked #ask .tg-hero { display: none; }
+@media (max-width: 1023px) {
+  .tg.site.at-ask .tg-composer { display: none !important; }
+  .tg.site.at-ask.at-asked #ask .sr-chat-log { max-height: calc(100dvh - 300px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); }
+}
+@media (min-width: 1024px) {
+  .tg.site.at-ask.at-asked #ask .sr-chat-log { max-height: calc(100dvh - 300px); }
+}

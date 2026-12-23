@@ -86,10 +86,52 @@ function topOf(groups, q) {
   return groups[0] ? { kind: groups[0].kind, h: groups[0].hits[0] } : null;
 }
 
+// "Genesis 1:1" finds Genesis 1:1, not 1:10-1:19 too: when the query names a verse or a range,
+// only those verses stay in the Scripture results (the chapter is one tap away).
+function exactRef(q) {
+  const m = /^\s*((?:[1-4]\s*)?[a-z][a-z. ]*?)\s+(\d+)\s*:\s*(\d+)(?:\s*-\s*(\d+))?\s*$/i.exec(q);
+  if (!m) return null;
+  return { book: m[1].replace(/\s+/g, " ").trim().toLowerCase(), ch: Number(m[2]), from: Number(m[3]), to: Number(m[4] || m[3]) };
+}
+function onlyExact(groups, q) {
+  const r = exactRef(q); if (!r) return groups;
+  return groups.map((g) => {
+    if (g.kind !== "verse") return g;
+    const keep = g.hits.filter((h) => { const t = /^(.*\S)\s+(\d+):(\d+)$/.exec(plain(h.title)); return t && t[1].toLowerCase() === r.book && Number(t[2]) === r.ch && Number(t[3]) >= r.from && Number(t[3]) <= r.to; });
+    return keep.length ? { ...g, hits: keep, total: keep.length, exact: true } : g;
+  });
+}
+
+// A misspelt word ("Mosis") is matched by the search as the word it meant ("Moses"): the words the
+// results mark show it. The page says so, and the person panel and AI prompts use the correction.
+function lev(a, b) {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  return d[a.length][b.length];
+}
+function correctionOf(q, groups) {
+  const seen = new Map();
+  for (const g of groups) for (const h of g.hits.slice(0, 4)) for (const m of `${h.title} ${h.snippet || ""}`.matchAll(/\u0001([^\u0002]+)\u0002/g)) {
+    for (const w of m[1].toLowerCase().match(/[a-z']+/g) || []) seen.set(w, (seen.get(w) || 0) + 1);
+  }
+  let changed = false;
+  const out = q.replace(/[A-Za-z']{3,}/g, (w) => {
+    const low = w.toLowerCase(); if (seen.has(low)) return w;
+    let best = "", n = 0;
+    for (const [t, c] of seen) { if (t.length < 3 || Math.abs(t.length - low.length) > 2) continue; const d = lev(low, t); if (d <= (low.length > 5 ? 2 : 1) && c > n) { best = t; n = c; } }
+    if (!best) return w;
+    changed = true;
+    return w[0] === w[0].toUpperCase() ? best[0].toUpperCase() + best.slice(1) : best;
+  });
+  return changed && out.toLowerCase() !== q.toLowerCase() ? out : "";
+}
+const meant = () => state.fixed || state.q;
+
 function topCard(top) {
   if (!top) return "";
   const { kind, h } = top;
-  if (kind === "verse") return `<a class="tg-ref sr-top" href="${esc(href(h.url))}"><span class="tg-ref-head">${marked(h.title)} <em>KJV</em></span><span class="tg-ref-text">${marked(h.snippet || "")}</span><span class="tg-ref-go">Read the chapter ${icon("chevron", 14)}</span></a>`;
+  if (kind === "verse") return `<a class="tg-ref sr-top" href="${esc(href(h.url))}"><span class="tg-ref-head">${marked(h.title)} <em>KJV</em></span> <span class="tg-ref-text">${marked(h.snippet || "")}</span> <span class="tg-ref-go">Read the whole chapter ${icon("chevron", 14)}</span></a>`;
   const meta = [h.teacher, day(h.date)].filter(Boolean).join(" · ");
   const snip = /\u0001/.test(h.snippet || "") ? `<span class="snip">${marked(h.snippet)}</span>` : "";
   return `<a class="tg-ref sr-top cls" href="${esc(href(h.url))}">${h.video ? `<span class="pic"><img src="${esc(thumb(h.video))}" alt="" loading="lazy"></span>` : ""}<span class="tg-ref-head">${esc(LABEL[kind] || "Top result")}</span><b>${marked(h.title)}</b>${meta ? `<small>${esc(meta)}</small>` : ""}${snip}<span class="tg-ref-go">Read the class notes ${icon("chevron", 14)}</span></a>`;
@@ -147,7 +189,7 @@ function turnHtml(t, i) {
   const body = t.error ? `<p class="tg-error">${esc(SAY[t.error] || SAY.default)} <a href="${esc(askLink(t.q))}" target="_blank" rel="noopener">Open in Telegram</a></p>`
     : answer ? `<div class="prose">${md(answer, t.sources)}</div>` : `<div class="uv-dots" role="status" aria-label="Loading"><i></i><i></i><i></i><i></i><i></i></div>`;
   const used = t.done && !t.error ? (t.sources || []).filter((s) => new RegExp(`\\[${s.n}\\]`).test(t.a)) : [];
-  const srcs = used.length ? `<ol class="sr-srcs">${used.map((s) => `<li value="${s.n}"><a href="${esc(href(s.url))}">${esc(s.title)}</a>${s.teacher ? ` <small>${esc(s.teacher)}</small>` : ""}</li>`).join("")}</ol>` : "";
+  const srcs = used.length ? `<div class="sr-srcs-h">Sources</div><ol class="sr-srcs">${used.map((s) => `<li><a href="${esc(href(s.url))}"><span class="sr-srcs-n">${s.n}</span><span class="sr-srcs-t"><b>${esc(s.title)}</b>${s.teacher ? `<small>${esc(s.teacher)}</small>` : ""}</span></a></li>`).join("")}</ol>` : "";
   const next = t.done && followups.length && i === chat.turns.length - 1 ? `<div class="sr-chat-ideas">${followups.map((f) => `<button type="button" data-ask="${esc(f)}" data-send="1">${esc(f)}</button>`).join("")}</div>` : "";
   return `<div class="tg-q"><div>${esc(t.q)}</div></div><div class="sr-ans" id="ans-${i}">${body}${srcs}</div>${next}`;
 }
@@ -165,10 +207,26 @@ function chatBox(q) {
 }
 function drawChat() {
   for (const el of document.querySelectorAll("[data-chat]")) {
-    const keep = el.querySelector("textarea")?.value || "";
-    el.innerHTML = chatBox(state.q);
+    const keep = el.querySelector("textarea")?.value || "", was = el.querySelector(".sr-chat-log")?.scrollTop;
+    el.innerHTML = chatBox(meant());
     el.querySelector("textarea").value = keep;
-    const log = el.querySelector(".sr-chat-log"); if (log) log.scrollTop = log.scrollHeight;
+    // A new question shows at the bottom; a finished answer stays where it is being read.
+    const log = el.querySelector(".sr-chat-log"); if (log) log.scrollTop = chat.busy || was === undefined ? log.scrollHeight : was;
+  }
+  $("app").classList.toggle("at-asked", chat.turns.length > 0);
+}
+
+// While an answer streams, only its text changes: the box, the field and the list keep their place,
+// so nothing flashes or jumps. The whole box is drawn again only when a turn starts or ends.
+function drawAnswer() {
+  const i = chat.turns.length - 1, t = chat.turns[i]; if (!t) return;
+  const { answer } = splitFollowups(t.a || "");
+  if (!answer) return;
+  for (const el of document.querySelectorAll(`[data-chat] #ans-${i}`)) {
+    let prose = el.querySelector(".prose");
+    if (!prose) { el.innerHTML = `<div class="prose"></div>`; prose = el.firstChild; }
+    prose.innerHTML = md(answer, t.sources);
+    const log = el.closest(".sr-chat-log"); if (log && log.scrollHeight - log.scrollTop - log.clientHeight < 80) log.scrollTop = log.scrollHeight;
   }
 }
 
@@ -187,7 +245,7 @@ async function sendAsk(question) {
       buf += dec.decode(value, { stream: true });
       const lines = buf.split("\n"); buf = lines.pop();
       for (const l of lines) { if (!l) continue; const m = JSON.parse(l); if (m.sources) turn.sources = m.sources; if (m.t) turn.a += m.t; }
-      if (Date.now() - last > 120) { last = Date.now(); drawChat(); }
+      if (Date.now() - last > 120) { last = Date.now(); drawAnswer(); }
     }
     if (!turn.a.trim()) turn.error = "default";
   } catch { turn.error = "default"; }
@@ -223,35 +281,50 @@ function pager(g) {
     + (g.total > (n + 1) * 20 ? `<button type="button" class="gs-more" data-page="${n + 1}">More results</button>` : "");
 }
 
+// A result in a Material 3 list: a leading picture or icon, the title, who and when, then a line or two.
+const KIND_ICON = { verse: "book", class: "book", captains: "book", study: "book", history: "book", encyclopedia: "book", precept: "check", law: "check", case: "arrowUpRight" };
+function item(kind, h) {
+  const meta = [h.teacher, day(h.date)].filter(Boolean).join(" · ");
+  const lead = h.video ? `<span class="rs-pic"><img src="${esc(thumb(h.video))}" alt="" loading="lazy"></span>` : `<span class="rs-ic" aria-hidden="true">${icon(KIND_ICON[kind] || "arrowUpRight", 20)}</span>`;
+  const text = kind === "verse" ? `<span class="rs-kjv">${marked(h.snippet || "")}</span>` : h.snippet && /\u0001/.test(h.snippet) ? `<span class="rs-snip">${marked(h.snippet)}</span>` : h.sub ? `<span class="rs-snip">${esc(h.sub)}</span>` : "";
+  return `<li><a class="rs-item" href="${esc(href(h.url))}">${lead}<span class="rs-body"><span class="rs-title">${marked(h.title)}${kind === "verse" ? ` <em>KJV</em>` : ""}</span>${meta ? `<span class="rs-meta">${esc(meta)}</span>` : ""}${text}</span></a></li>`;
+}
+
+// The results, as before the web-search look: one section per kind (Scripture, Classes, ...), each a
+// card of results with See all; inside one kind, its sort and teacher, pages, and the way back to all.
 function render() {
-  const { groups, kind, q } = state;
+  const { kind, q } = state;
+  const groups = onlyExact(state.groups, q);
+  state.fixed = kind ? state.fixed : correctionOf(q, groups);
   const box = $("results");
-  const tabs = [["", "All"], ...KINDS.filter(([k]) => kind === k || groups.some((g) => g.kind === k))];
   const teachers = (state.teachers = state.teacher && state.teachers.length ? state.teachers : kind === "class" || !kind ? [...new Set([...(groups.find((g) => g.kind === "class")?.teachers || []), ...(state.teacher ? [state.teacher] : [])])].sort(byTeacher) : []);
   let tools = "";
   if (kind && NOTES.has(kind)) {
-    tools += `<label class="gs-tool">Sort <select id="sort" aria-label="Sort"><option value=""${state.sort ? "" : " selected"}>Best match</option><option value="new"${state.sort ? " selected" : ""}>Newest</option></select></label>`;
-    if (kind === "class" && teachers.length) tools += `<label class="gs-tool">Teacher <select id="teacher" aria-label="Teacher">${["", ...teachers].map((t) => `<option value="${esc(t)}"${t === state.teacher ? " selected" : ""}>${esc(t || "Every teacher")}</option>`).join("")}</select></label>`;
+    tools += `<label class="rs-select"><span>Sort</span><select id="sort"><option value=""${state.sort ? "" : " selected"}>Best match</option><option value="new"${state.sort ? " selected" : ""}>Newest</option></select></label>`;
+    if (kind === "class" && teachers.length) tools += `<label class="rs-select"><span>Teacher</span><select id="teacher">${["", ...teachers].map((t) => `<option value="${esc(t)}"${t === state.teacher ? " selected" : ""}>${esc(t || "Every teacher")}</option>`).join("")}</select></label>`;
   }
-  const head = `<nav class="gs-tabs" aria-label="Limit the results to">${tabs.map(([k, l]) => `<button type="button" data-kind="${k}" class="${k === kind ? "on" : ""}" aria-pressed="${k === kind}">${esc(l)}</button>`).join("")}${webLink(q, "Web")}</nav>${tools ? `<div class="gs-tools">${tools}</div>` : ""}`;
-  const ask = `<a class="gs-ask" href="/" data-ask-instead>${icon("sparkle", 16)}<span>Ask CyberJudah AI: <b>${esc(q)}</b></span>${icon("chevron", 14)}</a>`;
-  if (!groups.length) { box.innerHTML = `<div class="gs">${head}<div class="gs-cols"><div class="gs-main"><p class="gs-none">Nothing in the library matches <b>${esc(q)}</b>${kind ? ` in ${esc(LABEL[kind] || kind)}` : ""}${state.teacher ? ` from ${esc(state.teacher)}` : ""}.</p><ul class="gs-tips"><li>Check the spelling.</li><li>Try fewer or other words.</li><li>Ask CyberJudah AI in your own words.</li><li>Or look outside the library.</li></ul><div class="gs-outs">${ask}${webLink(q, `Search the web for “${q}”`)}</div></div></div></div>`; return; }
+  const back = kind ? `<div class="rs-bar"><button type="button" class="rs-chip" data-kind="">${icon("chevron", 16, "rs-flip")}<span>All results</span></button>${tools}</div>` : "";
+  const ask = `<a class="gs-ask" href="/" data-ask-instead>${icon("sparkle", 16)}<span>Ask CyberJudah AI: <b>${esc(meant())}</b></span>${icon("chevron", 14)}</a>`;
+  const outs = `<div class="gs-outs">${ask}${webLink(q, `Search the web for “${q}”`)}</div>`;
+  if (!groups.length) { box.innerHTML = `<div class="gs rs">${back}<div class="gs-cols"><div class="gs-main"><div class="rs-empty"><p class="gs-none">Nothing in the library matches <b>${esc(q)}</b>${kind ? ` in ${esc(LABEL[kind] || kind)}` : ""}${state.teacher ? ` from ${esc(state.teacher)}` : ""}.</p><ul class="gs-tips"><li>Check the spelling.</li><li>Try fewer or other words.</li><li>Ask CyberJudah AI in your own words.</li><li>Or look outside the library.</li></ul></div>${outs}</div></div></div>`; return; }
   const top = kind ? null : topOf(groups, q);
-  let main = `<div class="gs-phone-top" data-kp-phone>${top?.kind === "verse" ? topCard(top) : ""}</div>`;
+  const fix = state.fixed ? `<p class="gs-fix">Showing results for <a href="/?${esc(new URLSearchParams({ q: state.fixed }))}"><b>${esc(state.fixed)}</b></a>. No exact match for <i>${esc(q)}</i>.</p>` : "";
+  const exact = groups.find((g) => g.kind === "verse")?.exact ? `<p class="gs-fix gs-exact">The exact verse${exactRef(q).to > exactRef(q).from ? "s" : ""} for <b>${esc(q)}</b>.</p>` : "";
+  let main = `${fix}${exact}<div class="gs-phone-top" data-kp-phone>${top?.kind === "verse" ? topCard(top) : ""}</div>`;
   for (const g of groups) {
-    const hits = g.hits;
-    if (!hits.length) continue;
-    main += hits.map((h) => result(g.kind, h)).join("");
-    if (!kind && g.total > hits.length) main += `<button type="button" class="gs-moreof" data-kind="${g.kind}">More from ${esc(g.label || LABEL[g.kind] || g.kind)} ›</button>`;
-    if (kind) main += pager(g);
+    if (!g.hits.length) continue;
+    const label = g.label || LABEL[g.kind] || g.kind;
+    const all = !kind && g.total > g.hits.length ? `<button type="button" class="rs-all" data-kind="${g.kind}" aria-label="See all ${esc(label)}">See all ${icon("chevron", 16)}</button>` : "";
+    const count = g.total ? `<span class="rs-count">${g.total.toLocaleString("en-US")}</span>` : "";
+    main += `<section class="rs-group g-${g.kind}" aria-labelledby="rs-h-${g.kind}"><header class="rs-head"><h2 id="rs-h-${g.kind}">${esc(label)}</h2>${count}${all}</header><ul class="rs-card">${g.hits.map((h) => item(g.kind, h)).join("")}</ul>${kind ? pager(g) : ""}</section>`;
   }
   if (state.source === "pagefind") main += `<p class="gs-note">The backup search is answering. Results are fuller when the main search is back.</p>`;
-  main += `<div class="gs-outs">${ask}${webLink(q, `Search the web for “${q}”`)}</div>`;
-  const side = `<div data-kp>${top && !kind ? topCard(top) : ""}</div><div class="gs-chat" data-chat>${chatBox(q)}</div>`;
-  box.innerHTML = `<div class="gs">${head}<div class="gs-cols"><div class="gs-main">${main}</div><aside class="gs-side" aria-label="About this search">${side}</aside></div></div>`;
+  main += outs;
+  const side = `<div data-kp>${top && !kind ? topCard(top) : ""}</div><div class="gs-chat" data-chat>${chatBox(meant())}</div>`;
+  box.innerHTML = `<div class="gs rs">${back}<div class="gs-cols"><div class="gs-main">${main}</div><aside class="gs-side" aria-label="About this search">${side}</aside></div></div>`;
   // A person or place named exactly gets a panel (fills in when its data arrives).
   const mine = seq;
-  if (!kind && !state.page) panelFor(q).then((html) => { if (!html || mine !== seq) return; for (const el of box.querySelectorAll("[data-kp], [data-kp-phone]")) el.innerHTML = html; }).catch(() => {});
+  if (!kind && !state.page) panelFor(meant()).then((html) => { if (!html || mine !== seq) return; for (const el of box.querySelectorAll("[data-kp], [data-kp-phone]")) el.innerHTML = html; }).catch(() => {});
 }
 
 const params = () => ({ q: state.q, ...(state.kind ? { kind: state.kind } : {}), ...(state.teacher ? { teacher: state.teacher } : {}), ...(state.sort ? { sort: state.sort } : {}) });
@@ -297,15 +370,20 @@ async function run(push = true) {
 const mergePage = (groups) => (state.groups.length && groups.length ? [{ ...groups[0], hits: [...state.groups[0].hits, ...groups[0].hits] }] : groups);
 
 function show(view) {
-  if (view !== "page") $("app").classList.remove("at-reader");
+  if (view !== "page") $("app").classList.remove("at-reader", "at-bible");
   if (view !== "page" && $("page")) $("page").hidden = true;
   $("app").classList.toggle("at-page", view === "page");
-  if (view === "page") { $("app").classList.remove("at-home", "at-results"); for (const id of ["home", "results", "ask"]) $(id).hidden = true; $("page").hidden = false; return; }
+  if (view === "page") { $("app").classList.remove("at-home", "at-results", "at-ask"); for (const id of ["home", "results", "ask"]) $(id).hidden = true; $("page").hidden = false; return; }
   $("app").classList.toggle("at-home", view === "home" || state.mode === "ask");
+  $("app").classList.toggle("at-ask", state.mode === "ask");
   $("app").classList.toggle("at-results", view === "results" && state.mode === "search");
   $("home").hidden = view !== "home" || state.mode !== "search";
   $("results").hidden = view !== "results" || state.mode !== "search";
   $("ask").hidden = state.mode !== "ask";
+  // On the home screen the search field sits in the page, under the name; everywhere else it is the fixed bar.
+  const home = view === "home" && state.mode === "search";
+  if (home && $("form").parentElement !== $("home-slot")) $("home-slot").append($("form"));
+  else if (!home && $("form").parentElement !== $("app")) $("app").append($("form"));
 }
 
 function setMode(mode) {
@@ -314,16 +392,45 @@ function setMode(mode) {
   $("mode-ask").setAttribute("aria-selected", mode === "ask");
   $("mode-search").classList.toggle("on", mode === "search");
   $("mode-ask").classList.toggle("on", mode === "ask");
-  $("seg").classList.toggle("ask", mode === "ask");
+
   $("q").placeholder = "Search the library";
   if (mode === "ask") drawChat();
   show(state.q ? "results" : "home");
+  syncTabs();
 }
 
+// The tab bar and the way back, the same on every screen: Search, the Bible, CyberJudah AI.
+function syncTabs() {
+  const tab = state.mode === "ask" ? "ask" : /^\/bible(\/|$)/.test(location.pathname) ? "bible" : "search";
+  for (const [id, on] of [["mode-search", tab === "search"], ["mode-bible", tab === "bible"], ["mode-ask", tab === "ask"]]) { $(id).classList.toggle("on", on); $(id).setAttribute("aria-selected", String(on)); }
+  $("seg").classList.toggle("ask", tab === "ask"); $("seg").classList.toggle("bible", tab === "bible");
+  for (const a of document.querySelectorAll(".sr-nav a")) a.toggleAttribute("aria-current", location.pathname === a.getAttribute("href") || location.pathname.startsWith(`${a.getAttribute("href")}/`));
+  $("back").hidden = !isPage(location.pathname) || state.mode === "ask";
+  const toResults = !!history.state?.results;
+  $("back").querySelector("span").textContent = toResults ? "Results" : "Back";
+  $("back").setAttribute("aria-label", toResults ? "Back to results" : "Back");
+  document.dispatchEvent(new CustomEvent("cj:back", { detail: { toResults } }));
+}
+const goTo = (url) => { markPlace(); keepResults(); history.pushState({ inSite: true }, "", url); route(); };
+
 // Suggestions under the field while typing, like a web search: the search runs on Enter or a pick.
-let timer, suggSeq = 0, active = -1;
+// Grouped by kind (recent, the search itself, people and places, pages, the web), every option with an id
+// for aria-activedescendant, the typed part plain and the rest bold, and a spoken count when they change.
+let timer, suggSeq = 0, active = -1, said = "";
 const sugg = $("sugg");
-const closeSugg = () => { sugg.hidden = true; sugg.innerHTML = ""; active = -1; $("q").setAttribute("aria-expanded", "false"); $("form").classList.remove("open"); };
+const closeSugg = () => { sugg.hidden = true; sugg.innerHTML = ""; sugg.style.minHeight = ""; active = -1; $("q").setAttribute("aria-expanded", "false"); $("q").removeAttribute("aria-activedescendant"); $("form").classList.remove("open", "loading"); said = ""; };
+const hl = (text, q) => {
+  const i = q ? text.toLowerCase().indexOf(q.toLowerCase()) : -1;
+  if (i < 0) return `<span class="gs-t"><b>${esc(text)}</b></span>`;
+  const b = (s) => (s ? `<b>${esc(s)}</b>` : "");
+  return `<span class="gs-t">${b(text.slice(0, i))}<span class="gs-typed">${esc(text.slice(i, i + q.length))}</span>${b(text.slice(i + q.length))}</span>`;
+};
+const announce = (n, q) => {
+  const t = n ? `${n} suggestion${n === 1 ? "" : "s"}${q ? ` for ${q}` : ""}. Use the up and down arrows to choose.` : "";
+  if (t !== said) { said = t; $("sugg-status").textContent = t; }
+};
+const syncClear = () => { $("q-clear").hidden = !$("q").value; };
+$("q-clear").addEventListener("click", () => { $("q").value = ""; syncClear(); $("q").focus(); suggest(); if (state.q) { state.q = ""; run(); } });
 async function quickTitles(q) {
   const res = await fetch(`/api/search?${new URLSearchParams({ q })}`);
   if (!res.ok) return [];
@@ -336,50 +443,92 @@ async function suggest() {
   const q = $("q").value.trim(); const mine = ++suggSeq;
   if (state.mode !== "search") return closeSugg();
   const recent = recentList().filter((r) => !q || (r.toLowerCase().startsWith(q.toLowerCase()) && r.toLowerCase() !== q.toLowerCase())).slice(0, q ? 3 : 6);
-  const draw = (names = [], titles = []) => {
+  let n = 0;
+  const opt = (tag, attrs, inner) => `<${tag} role="option" id="sg-${n++}" aria-selected="false" ${attrs}>${inner}</${tag}>`;
+  const group = (key, label, rows) => (rows.length ? `<div class="gs-sg" role="group" aria-labelledby="sgh-${key}"><div class="gs-sh" id="sgh-${key}" role="presentation">${esc(label)}</div>${rows.join("")}</div>` : "");
+  const go = (x) => opt("a", `class="gs-s gs-s-go" href="${esc(x.url)}"`, `${x.pic ? `<img class="gs-s-pic${x.kind === "people" ? " round" : ""}" src="${esc(x.pic)}" alt="">` : x.kind === "people" ? `<span class="gs-s-letter" aria-hidden="true">${esc(x.title.replace(/^(the|a|an)\s+/i, "").charAt(0).toUpperCase())}</span>` : `<span class="gs-s-tile" aria-hidden="true">${icon(x.kind === "places" ? "pin" : x.kind === "verse" ? "book" : "arrowUpRight", 16)}</span>`}<span>${hl(x.title, q)}<small>${esc(x.sub)}</small></span>`);
+  const draw = (names = [], titles = [], loading = false) => {
     if (mine !== suggSeq) return;
-    const rows = [
-      ...(q ? [`<button type="button" role="option" class="gs-s" data-sq="${esc(q)}">${icon("search", 16, "gs-s-ic")}<span><b>${esc(q)}</b></span></button>`] : []),
-      ...recent.map((r) => `<button type="button" role="option" class="gs-s" data-sq="${esc(r)}">${icon("clock", 16, "gs-s-ic")}<span>${esc(r)}</span></button>`),
-      ...[...names, ...titles.filter((t) => !names.some((n) => n.url === t.url))].map((x) => `<a role="option" class="gs-s gs-s-go" href="${esc(x.url)}">${x.pic ? `<img class="gs-s-pic${x.kind === "people" ? " round" : ""}" src="${esc(x.pic)}" alt="">` : x.kind === "people" ? `<span class="gs-s-letter" aria-hidden="true">${esc(x.title.replace(/^(the|a|an)\s+/i, "").charAt(0).toUpperCase())}</span>` : icon(x.kind === "places" ? "pin" : x.kind === "verse" ? "book" : "arrowUpRight", 16, "gs-s-ic")}<span><b>${esc(x.title)}</b><small>${esc(x.sub)}</small></span></a>`),
-      ...(q ? [`<a role="option" class="gs-s gs-s-web" href="${esc(WEB(q))}" target="_blank" rel="noopener noreferrer">${icon("globe", 16, "gs-s-ic")}<span><b>Search the web for “${esc(q)}”</b><small>Opens in a new tab</small></span></a>`] : []),
-    ];
-    if (!rows.length || document.activeElement !== $("q")) return closeSugg();
-    sugg.innerHTML = rows.join(""); sugg.hidden = false; active = -1; $("q").setAttribute("aria-expanded", "true"); $("form").classList.add("open");
+    n = 0;
+    const entities = names.slice(0, 3);
+    const pages = titles.filter((t) => !entities.some((e) => e.url === t.url)).slice(0, 5);
+    const html = [
+      q ? group("q", "Search", [opt("button", `type="button" class="gs-s" data-sq="${esc(q)}"`, `${icon("search", 16, "gs-s-ic")}<span><b>${esc(q)}</b><small>Search the Scripture and the classes</small></span>`)]) : "",
+      group("recent", "Recent searches", recent.map((r) => opt("div", `class="gs-s gs-s-recent" data-sq="${esc(r)}"`, `${icon("clock", 16, "gs-s-ic")}<span>${hl(r, q)}</span><button type="button" class="gs-s-x" tabindex="-1" data-forget-s="${esc(r)}" aria-label="Remove “${esc(r)}” from recent searches">${icon("close", 14)}</button>`))),
+      group("names", "People and places", entities.map(go)),
+      group("pages", "In the library", pages.map(go)),
+      q ? group("web", "Elsewhere", [opt("a", `class="gs-s gs-s-web" href="${esc(WEB(q))}" target="_blank" rel="noopener noreferrer"`, `${icon("globe", 16, "gs-s-ic")}<span><b>Search the web for “${esc(q)}”</b><small>Opens in a new tab</small></span>`)]) : "",
+    ].join("");
+    if (!n || document.activeElement !== $("q")) return closeSugg();
+    if (!sugg.hidden && loading) sugg.style.minHeight = `${sugg.offsetHeight}px`; else if (!loading) sugg.style.minHeight = "";
+    sugg.innerHTML = html; sugg.hidden = false; active = -1;
+    $("q").setAttribute("aria-expanded", "true"); $("q").removeAttribute("aria-activedescendant");
+    $("form").classList.add("open"); $("form").classList.toggle("loading", loading);
+    if (!loading) announce(n, q);
   };
-  draw();
+  draw([], [], q.length >= 2);
   if (q.length < 2) return;
   const [names, titles] = await Promise.all([nameSuggestions(q).catch(() => []), quickTitles(q).catch(() => [])]);
   draw(names, titles);
 }
+const setActive = (i) => {
+  const opts = [...sugg.querySelectorAll("[role=option]")];
+  active = i;
+  opts.forEach((o, k) => { o.classList.toggle("on", k === i); o.setAttribute("aria-selected", String(k === i)); });
+  const o = opts[i];
+  if (o) { $("q").setAttribute("aria-activedescendant", o.id); o.scrollIntoView({ block: "nearest" }); } else $("q").removeAttribute("aria-activedescendant");
+  return o;
+};
+const forgetRecent = (r) => { saveRecent(recentList().filter((x) => x !== r)); suggest(); };
 function searchFor(q) {
-  closeSugg(); $("q").value = q; remember(q);
+  closeSugg(); $("q").value = q; syncClear(); remember(q);
   clearTimeout(timer); state.q = q.trim(); state.kind = ""; state.teacher = ""; state.sort = ""; state.page = 0; run(); $("q").blur();
 }
-$("q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(suggest, 120); });
-$("q").addEventListener("focus", () => { warmNames(); suggest(); });
+let typed = "";
+$("q").addEventListener("input", () => { typed = $("q").value; syncClear(); clearTimeout(timer); timer = setTimeout(suggest, 120); });
+$("q").addEventListener("focus", () => { typed = $("q").value; warmNames(); suggest(); });
 $("q").addEventListener("blur", () => setTimeout(() => { if (!sugg.contains(document.activeElement)) closeSugg(); }, 150));
 $("q").addEventListener("keydown", (e) => {
-  const opts = [...sugg.querySelectorAll(".gs-s")];
+  const opts = [...sugg.querySelectorAll("[role=option]")];
   if (sugg.hidden || !opts.length) return;
   if (e.key === "ArrowDown" || e.key === "ArrowUp") {
     e.preventDefault();
     const n = opts.length;
-    active = e.key === "ArrowDown" ? (active + 1 >= n ? -1 : active + 1) : (active - 1 < -1 ? n - 1 : active - 1);
-    opts.forEach((o, i) => o.classList.toggle("on", i === active));
-    const o = opts[active]; if (o) $("q").value = o.dataset.sq ?? o.querySelector("b").textContent;
-  } else if (e.key === "Enter" && active >= 0 && opts[active].tagName === "A") { e.preventDefault(); const a = opts[active]; closeSugg(); if (a.target === "_blank") { open(a.href, "_blank", "noopener"); return; } history.pushState(null, "", a.getAttribute("href")); route(); }
-  else if (e.key === "Escape") { e.stopPropagation(); closeSugg(); }
+    const o = setActive(e.key === "ArrowDown" ? (active + 1 >= n ? -1 : active + 1) : (active - 1 < -1 ? n - 1 : active - 1));
+    // The field shows the highlighted search; moving past the last one brings back what was typed.
+    $("q").value = o?.dataset.sq ?? typed; syncClear();
+  } else if (e.key === "Enter" && active >= 0) {
+    e.preventDefault(); const o = opts[active];
+    if (o.dataset.sq !== undefined) { searchFor(o.dataset.sq); return; }
+    closeSugg(); if (o.target === "_blank") { open(o.href, "_blank", "noopener"); return; } goTo(o.getAttribute("href"));
+  } else if (e.key === "Delete" && e.shiftKey && active >= 0 && opts[active].classList.contains("gs-s-recent")) { e.preventDefault(); forgetRecent(opts[active].dataset.sq); }
+  else if (e.key === "Escape") { e.stopPropagation(); if (active >= 0) { $("q").value = typed; setActive(-1); } else closeSugg(); }
 });
 sugg.addEventListener("mousedown", (e) => e.preventDefault());
-sugg.addEventListener("click", (e) => { const b = e.target.closest("button[data-sq]"); if (b) searchFor(b.dataset.sq); else if (e.target.closest("a")) { closeSugg(); $("q").blur(); } });
+sugg.addEventListener("click", (e) => {
+  const x = e.target.closest("[data-forget-s]"); if (x) { forgetRecent(x.dataset.forgetS); return; }
+  const b = e.target.closest("[data-sq]"); if (b) searchFor(b.dataset.sq); else if (e.target.closest("a")) { closeSugg(); $("q").blur(); }
+});
 $("form").addEventListener("submit", (e) => { e.preventDefault(); searchFor($("q").value); });
-$("mode-search").addEventListener("click", () => setMode("search"));
+// Search: from a page back to the results (or home); tapped again on the results, home, like a tab tapped twice on iPhone.
+$("mode-search").addEventListener("click", () => {
+  if (isPage(location.pathname)) { if (state.mode !== "search") setMode("search"); goTo(state.q ? `/?${new URLSearchParams(params())}` : "/"); return; }
+  if (state.mode === "search" && location.search) { goTo("/"); return; }
+  setMode("search");
+});
 $("ai-pill").addEventListener("click", () => { const q = $("q").value.trim(); closeSugg(); setMode("ask"); if (q) sendAsk(q); });
 $("mode-ask").addEventListener("click", () => setMode("ask"));
+$("mode-bible").addEventListener("click", () => { if (state.mode === "ask") setMode("search"); goTo(localStorage.getItem("cj-bible") || "/bible"); });
+// Back: to the screen before, inside the site; from a page opened directly, to its section or home.
+$("back").addEventListener("click", () => {
+  if (history.state?.inSite) { history.back(); return; }
+  const p = location.pathname;
+  goTo(/^\/bible\/./.test(p) ? "/bible" : "/");
+});
 const pick = (e) => { const f = e.target.closest("button[data-forget]"); if (f) { saveRecent(recentList().filter((x) => x !== f.dataset.forget)); return; }
   const b = e.target.closest("button[data-q]"); if (!b) return; const q = b.dataset.q; remember(q); $("q").value = q; state = { ...state, q, kind: "", teacher: "", sort: "", page: 0 }; run(); };
 $("recent").addEventListener("click", pick);
+document.querySelector(".hm-try").addEventListener("click", (e) => { const b = e.target.closest("button[data-q]"); if (b) searchFor(b.dataset.q); });
 $("recent-clear").addEventListener("click", () => saveRecent([]));
 // A result opened or a search sent keeps the search; "/" goes to the field, Escape clears it.
 // The chat box lives in the results (wide screens) and in Ask AI mode: one set of handlers for both.
@@ -414,31 +563,65 @@ fetch(`${DATA}/api/stats.json`).then((r) => r.json()).then((s) => {
 }).catch(() => { $("latest").parentElement.hidden = true; });
 
 // A missing thumbnail is dropped (CSP allows no inline handlers).
-document.addEventListener("error", (e) => { if (e.target instanceof HTMLImageElement) e.target.remove(); }, true);
+// A picture that fails is taken away; a class picture first tries YouTube's own copy of it.
+document.addEventListener("error", (e) => {
+  const img = e.target; if (!(img instanceof HTMLImageElement)) return;
+  if (img.dataset.yt && !img.dataset.tried) { img.dataset.tried = "1"; img.src = `https://i.ytimg.com/vi/${encodeURIComponent(img.dataset.yt)}/mqdefault.jpg`; return; }
+  img.remove();
+}, true);
+
+// Back to results finds them as they were: the same query, filter, page and scroll position.
+let kept = null;
+const keepResults = () => { if ($("app").classList.contains("at-results")) kept = { search: location.search, groups: state.groups, source: state.source, page: state.page, fixed: state.fixed, y: scrollY, my: $("main").scrollTop }; };
 
 // One page app: the search, Ask AI, and a page for every result, moving between them without a reload.
+// Each screen keeps its own place: Back and Forward return to where it was left, a new screen opens at its top.
+history.scrollRestoration = "manual";
+let placeTimer = 0, putting = 0;
+const stopPutting = () => { clearInterval(putting); putting = 0; };
+const toTop = () => { scrollTo(0, 0); $("main").scrollTo(0, 0); };
+// Put a screen back where it was, again while pictures and maps above it take their room; a touch stops it.
+const putBack = (y = 0, my = 0) => {
+  stopPutting(); let tries = 0;
+  const put = () => { scrollTo(0, y); $("main").scrollTo(0, my); if (++tries > 30 || (Math.abs(scrollY - y) < 2 && Math.abs($("main").scrollTop - my) < 2 && tries > 4)) stopPutting(); };
+  put(); putting = setInterval(put, 100);
+};
+for (const ev of ["wheel", "touchstart", "keydown", "mousedown"]) addEventListener(ev, stopPutting, { passive: true, capture: true });
+const markPlace = () => { clearTimeout(placeTimer); history.replaceState({ ...(history.state || {}), y: scrollY, my: $("main").scrollTop }, ""); };
+addEventListener("scroll", () => { clearTimeout(placeTimer); if (!putting) placeTimer = setTimeout(markPlace, 200); }, { passive: true, capture: true });
 function route() {
   if (isPage(location.pathname)) {
     if (state.mode !== "search") setMode("search");
     show("page");
-    drawPage($("page"));
+    const at = history.state;
+    if (!location.hash) toTop();
+    drawPage($("page")).then(() => { if (at && at.y != null && !location.hash) putBack(at.y, at.my); });
+    syncTabs();
     return;
   }
   document.title = "CyberJudah · Search";
   const start = new URLSearchParams(location.search);
   state.q = (start.get("q") || "").trim(); state.kind = start.get("kind") || ""; state.teacher = start.get("teacher") || ""; state.sort = start.get("sort") === "new" ? "new" : ""; state.page = 0; state.groups = [];
-  $("q").value = state.q;
-  if (state.q) run(false); else show("home");
+  $("q").value = state.q; syncClear();
+  if (state.q && kept && kept.search === location.search) {
+    Object.assign(state, { groups: kept.groups, source: kept.source, page: kept.page });
+    show("results"); render();
+    putBack(kept.y, kept.my);
+  } else if (state.q) { toTop(); run(false); } else { show("home"); toTop(); }
+  syncTabs();
 }
 document.addEventListener("click", (e) => {
   const a = e.target.closest("a[href]");
   if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === "_blank") return;
-  if (a.hasAttribute("data-ask-instead")) { e.preventDefault(); const q = state.q; setMode("ask"); if (q) sendAsk(q); return; }
+  if (a.hasAttribute("data-ask-instead")) { e.preventDefault(); const q = meant(); setMode("ask"); if (q) sendAsk(q); return; }
   const u = new URL(a.href, location.href);
   if (u.origin !== location.origin || !(isPage(u.pathname) || u.pathname === "/")) return;
   e.preventDefault();
-  if (u.pathname === location.pathname && u.search === location.search && u.hash) { history.pushState(null, "", u); route(); return; }
-  history.pushState(null, "", u);
+  // A chapter turned inside the reader replaces its place, so Back still leads to the results.
+  if (a.hasAttribute("data-replace")) { history.replaceState(history.state, "", u); route(); return; }
+  const from = $("app").classList.contains("at-results") ? location.pathname + location.search : history.state?.from;
+  keepResults(); markPlace();
+  history.pushState({ inSite: true, ...(from ? { from } : {}), ...(from && $("app").classList.contains("at-results") ? { results: true } : {}) }, "", u);
   route();
 });
 addEventListener("popstate", route);
