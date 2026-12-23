@@ -19,3 +19,4 @@
 - Bible reader: the app reader's verse marks, native here: class pictures (the classes that read a verse, playing at that moment), the P for precepts (each with its scripture, teaching and class), and laws and precept topics linked to their pages (verse-tags/, scripts/build-verse-tags.mjs).
 - Bible reader: "In this chapter" (its people, every class that taught or read it, its places on the map), the Bishops' photos on teaching cards, and class pictures from data.cyberjudah.io's own copies.
 - Search site navigation: each screen keeps its scroll place for Back and Forward, a new screen opens at its top, the Search tab tapped on the results goes home, and phone pages get a bar behind Back.
+- CyberJudah AI: the library field leaves the AI screen on phones, the conversation takes the screen once a question is asked, and nothing fades in again when an answer finishes.

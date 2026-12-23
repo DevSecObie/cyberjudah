@@ -81,3 +81,15 @@
     -webkit-backdrop-filter: blur(18px) saturate(1.8); backdrop-filter: blur(18px) saturate(1.8); pointer-events: none;
   }
 }
+
+/* CyberJudah AI: one field (the question box), nothing fading in as the answer is written,
+   and once a question is asked the conversation takes the screen. */
+.tg.site [data-chat] .tg-q > div, .tg.site [data-chat] .tg-a, .tg.site [data-chat] .sr-chat { animation: none !important; }
+.tg.site.at-ask.at-asked #ask .tg-hero { display: none; }
+@media (max-width: 1023px) {
+  .tg.site.at-ask .tg-composer { display: none !important; }
+  .tg.site.at-ask.at-asked #ask .sr-chat-log { max-height: calc(100dvh - 300px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); }
+}
+@media (min-width: 1024px) {
+  .tg.site.at-ask.at-asked #ask .sr-chat-log { max-height: calc(100dvh - 300px); }
+}

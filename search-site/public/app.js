@@ -207,11 +207,13 @@ function chatBox(q) {
 }
 function drawChat() {
   for (const el of document.querySelectorAll("[data-chat]")) {
-    const keep = el.querySelector("textarea")?.value || "";
+    const keep = el.querySelector("textarea")?.value || "", was = el.querySelector(".sr-chat-log")?.scrollTop;
     el.innerHTML = chatBox(meant());
     el.querySelector("textarea").value = keep;
-    const log = el.querySelector(".sr-chat-log"); if (log) log.scrollTop = log.scrollHeight;
+    // A new question shows at the bottom; a finished answer stays where it is being read.
+    const log = el.querySelector(".sr-chat-log"); if (log) log.scrollTop = chat.busy || was === undefined ? log.scrollHeight : was;
   }
+  $("app").classList.toggle("at-asked", chat.turns.length > 0);
 }
 
 // While an answer streams, only its text changes: the box, the field and the list keep their place,
