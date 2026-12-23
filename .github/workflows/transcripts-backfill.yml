@@ -1,0 +1,115 @@
+name: Transcript Backfill
+
+# One long run that works through the IUIC channel queue without stopping, instead of one
+# channel per scheduled run. Channels go one at a time so pushes to main never race each other;
+# the fetch inside each channel is already parallel. It shares the harvest's concurrency group,
+# so it never runs alongside the hourly harvest.
+
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Stop starting new channels after this many minutes (max 330)"
+        default: "320"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: transcript-harvest
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    environment: automation
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          fetch-depth: 1
+          ref: main
+
+      - name: Install channel inventory tool
+        run: python3 -m pip install --upgrade yt-dlp
+
+      - name: Harvest the channel queue until time runs out
+        env:
+          TRANSCRIPTAPI_KEY: ${{ secrets.TRANSCRIPTAPI_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GJT: ${{ secrets.GJT }}
+          HARVEST_RAW_DIR: /tmp/transcriptapi-harvest-raw
+          MINUTES: ${{ inputs.minutes }}
+        run: |
+          set -u
+          case "$MINUTES" in ''|*[!0-9]*) MINUTES=320 ;; esac
+          [ "$MINUTES" -gt 330 ] && MINUTES=330
+          deadline=$(( $(date +%s) + MINUTES * 60 ))
+          failures=0
+          python3 scripts/history/channel_queue.py status
+          while [ "$(date +%s)" -lt "$deadline" ]; do
+            next=$(python3 scripts/history/channel_queue.py next --n 1)
+            if [ -z "$next" ]; then echo "Every channel in the queue is harvested."; break; fi
+            IFS=$'\t' read -r handle feed <<< "$next"
+            marker="dashboard/completed-sources/$handle.json"
+            before=$(git rev-parse HEAD)
+            echo "::group::$handle ($feed)"
+            python3 scripts/history/harvest.py --feed "$feed" --channel "$handle" --backend transcriptapi --listing-backend yt-dlp --limit 200 --push --recheck-nocaption-days -1 --completion-marker "$marker" || echo "::warning::Harvest of $handle exited with an error"
+            echo "::endgroup::"
+            # Progress is a new commit (transcripts pushed) or the channel's completion marker.
+            if [ -f "$marker" ] || [ "$(git rev-parse HEAD)" != "$before" ]; then
+              failures=0
+              continue
+            fi
+            failures=$((failures + 1))
+            echo "::warning::No progress on $handle ($failures in a row); skipping it for this run"
+            # Three channels in a row with no progress means the API or the push is refusing us.
+            if [ "$failures" -ge 3 ]; then echo "::error::Stopping after three channels in a row made no progress"; break; fi
+            # Park the channel for this run only, so it can't stall the queue.
+            mkdir -p /tmp/skipped dashboard/completed-sources
+            touch "/tmp/skipped/$handle"
+            echo '{"skipped_this_run": true}' > "$marker"
+          done
+          python3 scripts/history/channel_queue.py status
+          [ "$failures" -lt 3 ]
+
+      - name: Update transcript backlog dashboard
+        if: always()
+        env:
+          TRANSCRIPTAPI_KEY: ${{ secrets.TRANSCRIPTAPI_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          # Markers written only to skip a channel for this run are not real completions.
+          for f in /tmp/skipped/*; do [ -e "$f" ] && rm -f "dashboard/completed-sources/$(basename "$f").json"; done
+          mkdir -p dashboard
+          python3 scripts/history/dashboard.py --json dashboard/transcript-backlog.json --markdown /tmp/transcript-backlog.md --html /tmp/transcript-backlog.html
+          cat /tmp/transcript-backlog.md >> "$GITHUB_STEP_SUMMARY"
+          cp /tmp/transcript-backlog.md dashboard/transcript-backlog.md
+          cp /tmp/transcript-backlog.html dashboard/transcript-backlog.html
+
+      - name: Commit updated dashboard and completion markers
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [[ -z "$(git status --porcelain dashboard/transcript-backlog.md dashboard/transcript-backlog.json dashboard/transcript-backlog.html dashboard/completed-sources)" ]]; then
+            echo "No dashboard changes."
+            exit 0
+          fi
+
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add dashboard/transcript-backlog.md dashboard/transcript-backlog.json dashboard/transcript-backlog.html dashboard/completed-sources
+          git commit -m "chore: refresh transcript backlog dashboard [skip ci]"
+
+          for attempt in 1 2 3; do
+            if git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:${GITHUB_REF_NAME}; then
+              exit 0
+            fi
+            git pull --rebase "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "${GITHUB_REF_NAME}"
+            sleep $((attempt * 2))
+          done
+
+          echo "Dashboard push failed after 3 attempts."
+          exit 1
