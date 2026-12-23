@@ -409,7 +409,7 @@ function syncTabs() {
   $("back").setAttribute("aria-label", toResults ? "Back to results" : "Back");
   document.dispatchEvent(new CustomEvent("cj:back", { detail: { toResults } }));
 }
-const goTo = (url) => { history.pushState({ inSite: true }, "", url); route(); };
+const goTo = (url) => { markPlace(); keepResults(); history.pushState({ inSite: true }, "", url); route(); };
 
 // Suggestions under the field while typing, like a web search: the search runs on Enter or a pick.
 // Grouped by kind (recent, the search itself, people and places, pages, the web), every option with an id
@@ -508,7 +508,12 @@ sugg.addEventListener("click", (e) => {
   const b = e.target.closest("[data-sq]"); if (b) searchFor(b.dataset.sq); else if (e.target.closest("a")) { closeSugg(); $("q").blur(); }
 });
 $("form").addEventListener("submit", (e) => { e.preventDefault(); searchFor($("q").value); });
-$("mode-search").addEventListener("click", () => { if (isPage(location.pathname)) { if (state.mode !== "search") setMode("search"); goTo(state.q ? `/?${new URLSearchParams(params())}` : "/"); return; } setMode("search"); });
+// Search: from a page back to the results (or home); tapped again on the results, home, like a tab tapped twice on iPhone.
+$("mode-search").addEventListener("click", () => {
+  if (isPage(location.pathname)) { if (state.mode !== "search") setMode("search"); goTo(state.q ? `/?${new URLSearchParams(params())}` : "/"); return; }
+  if (state.mode === "search" && location.search) { goTo("/"); return; }
+  setMode("search");
+});
 $("ai-pill").addEventListener("click", () => { const q = $("q").value.trim(); closeSugg(); setMode("ask"); if (q) sendAsk(q); });
 $("mode-ask").addEventListener("click", () => setMode("ask"));
 $("mode-bible").addEventListener("click", () => { if (state.mode === "ask") setMode("search"); goTo(localStorage.getItem("cj-bible") || "/bible"); });
@@ -568,11 +573,27 @@ let kept = null;
 const keepResults = () => { if ($("app").classList.contains("at-results")) kept = { search: location.search, groups: state.groups, source: state.source, page: state.page, fixed: state.fixed, y: scrollY, my: $("main").scrollTop }; };
 
 // One page app: the search, Ask AI, and a page for every result, moving between them without a reload.
+// Each screen keeps its own place: Back and Forward return to where it was left, a new screen opens at its top.
+history.scrollRestoration = "manual";
+let placeTimer = 0, putting = 0;
+const stopPutting = () => { clearInterval(putting); putting = 0; };
+const toTop = () => { scrollTo(0, 0); $("main").scrollTo(0, 0); };
+// Put a screen back where it was, again while pictures and maps above it take their room; a touch stops it.
+const putBack = (y = 0, my = 0) => {
+  stopPutting(); let tries = 0;
+  const put = () => { scrollTo(0, y); $("main").scrollTo(0, my); if (++tries > 30 || (Math.abs(scrollY - y) < 2 && Math.abs($("main").scrollTop - my) < 2 && tries > 4)) stopPutting(); };
+  put(); putting = setInterval(put, 100);
+};
+for (const ev of ["wheel", "touchstart", "keydown", "mousedown"]) addEventListener(ev, stopPutting, { passive: true, capture: true });
+const markPlace = () => { clearTimeout(placeTimer); history.replaceState({ ...(history.state || {}), y: scrollY, my: $("main").scrollTop }, ""); };
+addEventListener("scroll", () => { clearTimeout(placeTimer); if (!putting) placeTimer = setTimeout(markPlace, 200); }, { passive: true, capture: true });
 function route() {
   if (isPage(location.pathname)) {
     if (state.mode !== "search") setMode("search");
     show("page");
-    drawPage($("page"));
+    const at = history.state;
+    if (!location.hash) toTop();
+    drawPage($("page")).then(() => { if (at && at.y != null && !location.hash) putBack(at.y, at.my); });
     syncTabs();
     return;
   }
@@ -583,10 +604,8 @@ function route() {
   if (state.q && kept && kept.search === location.search) {
     Object.assign(state, { groups: kept.groups, source: kept.source, page: kept.page });
     show("results"); render();
-    // Put the page back where it was, again once pictures above have taken their room.
-    const { y, my } = kept, put = () => { scrollTo(0, y); $("main").scrollTo(0, my); };
-    requestAnimationFrame(put); setTimeout(put, 120); setTimeout(put, 400);
-  } else if (state.q) run(false); else show("home");
+    putBack(kept.y, kept.my);
+  } else if (state.q) { toTop(); run(false); } else { show("home"); toTop(); }
   syncTabs();
 }
 document.addEventListener("click", (e) => {
@@ -599,7 +618,7 @@ document.addEventListener("click", (e) => {
   // A chapter turned inside the reader replaces its place, so Back still leads to the results.
   if (a.hasAttribute("data-replace")) { history.replaceState(history.state, "", u); route(); return; }
   const from = $("app").classList.contains("at-results") ? location.pathname + location.search : history.state?.from;
-  keepResults();
+  keepResults(); markPlace();
   history.pushState({ inSite: true, ...(from ? { from } : {}), ...(from && $("app").classList.contains("at-results") ? { results: true } : {}) }, "", u);
   route();
 });
