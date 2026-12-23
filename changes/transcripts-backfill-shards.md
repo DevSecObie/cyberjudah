@@ -1,0 +1,1 @@
+- Transcript Backfill now harvests up to 20 channels side by side: each shard fetches without pushing, and one final job folds every shard into main (scripts/history/merge_shards.py).

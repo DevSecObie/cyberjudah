@@ -1,30 +1,72 @@
 name: Transcript Backfill
 
-# One long run that works through the IUIC channel queue without stopping, instead of one
-# channel per scheduled run. Channels go one at a time so pushes to main never race each other;
-# the fetch inside each channel is already parallel. It shares the harvest's concurrency group,
-# so it never runs alongside the hourly harvest.
+# Harvests the next channels in the IUIC queue side by side. Each shard job fetches one
+# channel without pushing and uploads the files it wrote; one commit job then folds every
+# shard into main (scripts/history/merge_shards.py), so shards never race each other on
+# push. It shares the harvest's concurrency group, so it never runs beside the hourly harvest.
 
 on:
   workflow_dispatch:
     inputs:
+      shards:
+        description: "Channels to harvest at once (1-20)"
+        default: "10"
+        required: false
+      limit:
+        description: "Most transcripts to fetch per channel this run"
+        default: "3000"
+        required: false
       minutes:
-        description: "Stop starting new channels after this many minutes (max 330)"
-        default: "320"
+        description: "Minutes each shard may fetch before it stops and saves (max 320)"
+        default: "300"
         required: false
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: transcript-harvest
   cancel-in-progress: false
 
 jobs:
-  backfill:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      channels: ${{ steps.next.outputs.channels }}
+      minutes: ${{ steps.next.outputs.minutes }}
+      limit: ${{ steps.next.outputs.limit }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          fetch-depth: 1
+          ref: main
+      - id: next
+        env:
+          SHARDS: ${{ inputs.shards }}
+          LIMIT: ${{ inputs.limit }}
+          MINUTES: ${{ inputs.minutes }}
+        run: |
+          num() { case "$1" in ''|*[!0-9]*) echo "$2" ;; *) echo "$1" ;; esac; }
+          shards=$(num "$SHARDS" 10); [ "$shards" -lt 1 ] && shards=1; [ "$shards" -gt 20 ] && shards=20
+          limit=$(num "$LIMIT" 3000); [ "$limit" -lt 1 ] && limit=1
+          minutes=$(num "$MINUTES" 300); [ "$minutes" -gt 320 ] && minutes=320
+          python3 scripts/history/channel_queue.py status
+          channels=$(python3 scripts/history/channel_queue.py next --n "$shards" | python3 -c 'import json,sys; print(json.dumps([dict(zip(("handle","feed"),l.rstrip("\n").split("\t"))) for l in sys.stdin if l.strip()]))')
+          echo "channels=$channels" >> "$GITHUB_OUTPUT"
+          echo "limit=$limit" >> "$GITHUB_OUTPUT"
+          echo "minutes=$minutes" >> "$GITHUB_OUTPUT"
+          echo "$channels"
+
+  harvest:
+    needs: plan
+    if: needs.plan.outputs.channels != '[]'
     runs-on: ubuntu-latest
     environment: automation
-    timeout-minutes: 350
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        channel: ${{ fromJSON(needs.plan.outputs.channels) }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
@@ -34,82 +76,88 @@ jobs:
       - name: Install channel inventory tool
         run: python3 -m pip install --upgrade yt-dlp
 
-      - name: Harvest the channel queue until time runs out
+      - name: Harvest ${{ matrix.channel.handle }}
+        timeout-minutes: ${{ fromJSON(needs.plan.outputs.minutes) }}
+        continue-on-error: true
         env:
           TRANSCRIPTAPI_KEY: ${{ secrets.TRANSCRIPTAPI_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-          GJT: ${{ secrets.GJT }}
           HARVEST_RAW_DIR: /tmp/transcriptapi-harvest-raw
-          MINUTES: ${{ inputs.minutes }}
+          HANDLE: ${{ matrix.channel.handle }}
+          FEED: ${{ matrix.channel.feed }}
+          LIMIT: ${{ needs.plan.outputs.limit }}
         run: |
-          set -u
-          case "$MINUTES" in ''|*[!0-9]*) MINUTES=320 ;; esac
-          [ "$MINUTES" -gt 330 ] && MINUTES=330
-          deadline=$(( $(date +%s) + MINUTES * 60 ))
-          failures=0
-          python3 scripts/history/channel_queue.py status
-          while [ "$(date +%s)" -lt "$deadline" ]; do
-            next=$(python3 scripts/history/channel_queue.py next --n 1)
-            if [ -z "$next" ]; then echo "Every channel in the queue is harvested."; break; fi
-            IFS=$'\t' read -r handle feed <<< "$next"
-            marker="dashboard/completed-sources/$handle.json"
-            before=$(git rev-parse HEAD)
-            echo "::group::$handle ($feed)"
-            python3 scripts/history/harvest.py --feed "$feed" --channel "$handle" --backend transcriptapi --listing-backend yt-dlp --limit 200 --push --recheck-nocaption-days -1 --completion-marker "$marker" || echo "::warning::Harvest of $handle exited with an error"
-            echo "::endgroup::"
-            # Progress is a new commit (transcripts pushed) or the channel's completion marker.
-            if [ -f "$marker" ] || [ "$(git rev-parse HEAD)" != "$before" ]; then
-              failures=0
-              continue
-            fi
-            failures=$((failures + 1))
-            echo "::warning::No progress on $handle ($failures in a row); skipping it for this run"
-            # Three channels in a row with no progress means the API or the push is refusing us.
-            if [ "$failures" -ge 3 ]; then echo "::error::Stopping after three channels in a row made no progress"; break; fi
-            # Park the channel for this run only, so it can't stall the queue.
-            mkdir -p /tmp/skipped dashboard/completed-sources
-            touch "/tmp/skipped/$handle"
-            echo '{"skipped_this_run": true}' > "$marker"
-          done
-          python3 scripts/history/channel_queue.py status
-          [ "$failures" -lt 3 ]
+          python3 scripts/history/harvest.py --feed "$FEED" --channel "$HANDLE" --backend transcriptapi --listing-backend yt-dlp --limit "$LIMIT" --recheck-nocaption-days -1 --completion-marker "dashboard/completed-sources/$HANDLE.json"
 
-      - name: Update transcript backlog dashboard
+      - name: Save what this shard wrote
         if: always()
         env:
+          HANDLE: ${{ matrix.channel.handle }}
+        run: |
+          mkdir -p /tmp/shard
+          git add -A -- blog captains history data/sources/class-broadcasts.json dashboard/completed-sources
+          git diff --cached --name-only --diff-filter=d -z | xargs -0 -r cp --parents -t /tmp/shard
+          echo "$(git diff --cached --name-only | grep -c '/transcripts/' || true) transcripts from $HANDLE"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        if: always()
+        with:
+          name: shard-${{ strategy.job-index }}
+          path: /tmp/shard
+          if-no-files-found: ignore
+          retention-days: 3
+
+  commit:
+    needs: [plan, harvest]
+    if: always() && needs.plan.outputs.channels != '[]'
+    runs-on: ubuntu-latest
+    environment: automation
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          fetch-depth: 1
+          ref: main
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333  # v8.0.2
+        with:
+          pattern: shard-*
+          path: /tmp/shards
+
+      - name: Fold the shards into main
+        run: |
+          mkdir -p /tmp/shards
+          python3 scripts/history/merge_shards.py /tmp/shards
+
+      - name: Update transcript backlog dashboard
+        env:
           TRANSCRIPTAPI_KEY: ${{ secrets.TRANSCRIPTAPI_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
-          # Markers written only to skip a channel for this run are not real completions.
-          for f in /tmp/skipped/*; do [ -e "$f" ] && rm -f "dashboard/completed-sources/$(basename "$f").json"; done
           mkdir -p dashboard
           python3 scripts/history/dashboard.py --json dashboard/transcript-backlog.json --markdown /tmp/transcript-backlog.md --html /tmp/transcript-backlog.html
           cat /tmp/transcript-backlog.md >> "$GITHUB_STEP_SUMMARY"
           cp /tmp/transcript-backlog.md dashboard/transcript-backlog.md
           cp /tmp/transcript-backlog.html dashboard/transcript-backlog.html
 
-      - name: Commit updated dashboard and completion markers
-        if: always()
+      - name: Commit and push
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # The harvest's own token, so the push starts the data publish like an hourly harvest does.
+          GITHUB_TOKEN: ${{ secrets.GJT || secrets.GITHUB_TOKEN }}
         run: |
-          if [[ -z "$(git status --porcelain dashboard/transcript-backlog.md dashboard/transcript-backlog.json dashboard/transcript-backlog.html dashboard/completed-sources)" ]]; then
-            echo "No dashboard changes."
-            exit 0
-          fi
-
           git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add dashboard/transcript-backlog.md dashboard/transcript-backlog.json dashboard/transcript-backlog.html dashboard/completed-sources
-          git commit -m "chore: refresh transcript backlog dashboard [skip ci]"
-
-          for attempt in 1 2 3; do
-            if git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:${GITHUB_REF_NAME}; then
-              exit 0
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- blog captains history data/sources/class-broadcasts.json dashboard
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          n=$(git diff --cached --name-only --diff-filter=A | grep -c '/transcripts/' || true)
+          git commit -q -m "transcripts: backfill +$n from parallel shards"
+          for attempt in 1 2 3 4 5; do
+            if git push -q "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main; then
+              echo "pushed $n new transcripts"; exit 0
             fi
-            git pull --rebase "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "${GITHUB_REF_NAME}"
-            sleep $((attempt * 2))
+            git pull -q --rebase "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" main
+            sleep $((attempt * 3))
           done
-
-          echo "Dashboard push failed after 3 attempts."
+          echo "::error::Push failed after 5 attempts"
           exit 1
