@@ -1,6 +1,22 @@
 /* What a plain browser needs on top of the mini app's tg.css: Telegram's theme colours (the same
    light and dark values the mini app uses outside Telegram, src/lib/tma.ts), and the few places
    where this page uses a link or an input where the mini app uses a button or a textarea. */
+:root {
+  --tg-theme-bg-color: #ffffff; --tg-theme-secondary-bg-color: #efeff4; --tg-theme-section-bg-color: #ffffff;
+  --tg-theme-text-color: #000000; --tg-theme-hint-color: #8e8e93; --tg-theme-link-color: #007aff;
+  --tg-theme-button-color: #007aff; --tg-theme-button-text-color: #ffffff; --tg-theme-accent-text-color: #007aff;
+  --tg-theme-section-header-text-color: #6d6d72; --tg-theme-subtitle-text-color: #8e8e93;
+  --tg-theme-destructive-text-color: #ff3b30; --tg-theme-section-separator-color: #c8c7cc; --tg-theme-bottom-bar-bg-color: #f8f8f8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --tg-theme-bg-color: #17212b; --tg-theme-secondary-bg-color: #0e1621; --tg-theme-section-bg-color: #17212b;
+    --tg-theme-text-color: #f5f5f5; --tg-theme-hint-color: #708499; --tg-theme-link-color: #6ab3f3;
+    --tg-theme-button-color: #5288c1; --tg-theme-button-text-color: #ffffff; --tg-theme-accent-text-color: #6ab2f2;
+    --tg-theme-section-header-text-color: #6ab3f3; --tg-theme-subtitle-text-color: #708499;
+    --tg-theme-destructive-text-color: #ec3942; --tg-theme-section-separator-color: #0e1621; --tg-theme-bottom-bar-bg-color: #17212b;
+  }
+}
 html, body { background: var(--tg-theme-secondary-bg-color); }
 .tg.site { height: 100dvh; }
 .tg.site .tg-body { padding-bottom: 84px; }

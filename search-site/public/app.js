@@ -1,3 +1,4 @@
+import { liquidGlass } from "./liquid-glass.js";
 import { isPage, drawPage, panelFor, nameSuggestions, warmNames, homeShelf, homeExample } from "./pages.js";
 // The search page. Asks /api/search (Meilisearch); when that answers 503 or fails, searches
 // the Pagefind index that data.cyberjudah.io publishes, in the browser.
@@ -563,10 +564,6 @@ fetch(`${DATA}/api/stats.json`).then((r) => r.json()).then((s) => {
   $("latest").innerHTML = (s.recent || []).filter((n) => n.kind === "class").slice(0, 4).map((n) =>
     `<a class="tg-hit class" href="${esc(href(n.url))}">${n.thumb ? `<span class="thumb"><img src="${esc(DATA + n.thumb)}" alt="" loading="lazy"></span>` : `<span class="thumb none">${icon("book", 18)}</span>`}<span class="lines"><b>${esc(n.title)}</b><small>${esc([n.teacher, day(n.date)].filter(Boolean).join(" · "))}</small></span></a>`).join("");
   $("latest-box").hidden = !$("latest").children.length;
-  // The library's size, as counters under the search.
-  const hud = [["verses", "verses"], ["classes", "classes"], ["laws", "laws"], ["precepts", "precepts"], ["cases", "cases"]].filter(([k]) => Number.isFinite(s[k]));
-  $("hud").innerHTML = hud.map(([k, l]) => `<div><dt>${l}</dt><dd>${s[k].toLocaleString("en-US")}</dd></div>`).join("");
-  $("hud").hidden = !hud.length;
 }).catch(() => { $("latest-box").hidden = true; });
 
 // A missing thumbnail is dropped (CSP allows no inline handlers).
@@ -657,5 +654,6 @@ document.addEventListener("click", (e) => {
 });
 addEventListener("popstate", route);
 route();
+liquidGlass();
 homeShelf($("shelf"));
 homeExample($("example"));

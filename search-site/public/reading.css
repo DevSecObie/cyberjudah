@@ -11,20 +11,20 @@
   -webkit-backdrop-filter: blur(16px) saturate(1.8); backdrop-filter: blur(16px) saturate(1.8);
   box-shadow: 0 2px 10px -4px rgba(0, 0, 0, 0.25); font: 500 15px/20px var(--hig-font);
 }
-.tg.site .ra-top { display: grid; place-items: center; width: 44px; height: 44px; border-radius: var(--cj-r); cursor: pointer; right: 16px; bottom: calc(148px + env(safe-area-inset-bottom)); }
+.tg.site .ra-top { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 999px; cursor: pointer; right: 16px; bottom: calc(148px + env(safe-area-inset-bottom)); }
 .tg.site .ra-top[hidden], .tg.site .ra-place[hidden] { display: none; }
-.tg.site .ra-tool { display: inline-flex; align-items: center; justify-content: center; gap: 6px; flex: none; height: 36px; min-width: 36px; padding: 0 9px; border-radius: var(--cj-r); cursor: pointer; }
+.tg.site .ra-tool { display: inline-flex; align-items: center; justify-content: center; gap: 6px; flex: none; height: 36px; min-width: 36px; padding: 0 9px; border-radius: 999px; cursor: pointer; }
 .tg.site .ra-tool span { display: none; }
 .tg.site .ra-open { flex: 0 1 auto; min-width: 0; padding: 0 12px 0 10px; }
 .tg.site .ra-open span { display: inline; }
 .tg.site .ra-open span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .tg.site .ra-place {
   display: flex; align-items: center; left: 50%; translate: -50% 0; bottom: calc(148px + env(safe-area-inset-bottom));
-  max-width: calc(100vw - 96px); border-radius: var(--cj-r); padding: 0 4px 0 0;
+  max-width: calc(100vw - 96px); border-radius: 999px; padding: 0 4px 0 0;
 }
 .tg.site .ra-place-go { display: inline-flex; align-items: center; gap: 6px; min-width: 0; height: 40px; padding: 0 6px 0 14px; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
 .tg.site .ra-place-go span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.tg.site .ra-place-x { flex: none; width: 32px; height: 32px; border: 0; border-radius: var(--cj-r); background: none; color: var(--hig-label2); font-size: 13px; cursor: pointer; }
+.tg.site .ra-place-x { flex: none; width: 32px; height: 32px; border: 0; border-radius: 999px; background: none; color: var(--hig-label2); font-size: 13px; cursor: pointer; }
 .tg.site .ra-top:focus-visible, .tg.site .ra-tool:focus-visible, .tg.site .ra-find button:focus-visible, .tg.site .ra-place button:focus-visible, .tg.site .ra-list a:focus-visible { outline: 2px solid var(--hig-blue); outline-offset: 2px; }
 
 /* The list of sections */
@@ -52,7 +52,7 @@
   /* The recording and the list stay in view together beside the notes */
   .tg.site .pg-note .pg-side .ra-stick { display: flex; flex-direction: column; gap: 16px; position: sticky; top: 72px; z-index: 2; max-height: calc(100vh - 96px); padding-bottom: 16px; background: var(--hig-bg); }
   .tg.site .pg-note .pg-side .ra-stick .pg-video { position: relative; top: auto; flex: none; margin: 0; }
-  .tg.site .ra-toc { display: flex; flex-direction: column; min-height: 0; padding: 14px 8px 10px 14px; border-radius: var(--cj-r); background: var(--hig-cell); border: 0.5px solid var(--hig-sep); }
+  .tg.site .ra-toc { display: flex; flex-direction: column; min-height: 0; padding: 14px 8px 10px 14px; border-radius: 16px; background: var(--hig-cell); border: 0.5px solid var(--hig-sep); }
   .tg.site .ra-toc h2 { margin: 0 0 8px; font: 600 13px/18px var(--hig-font); letter-spacing: 0.04em; text-transform: uppercase; color: var(--hig-label2); }
   .tg.site .ra-toc .ra-list { position: relative; overflow-y: auto; min-height: 0; padding-right: 6px; }
   .tg.site .ra-toc .ra-list a { padding: 6px 10px; font-size: 14px; line-height: 19px; }
@@ -61,7 +61,7 @@
 
 /* Find on this page */
 .tg.site .ra-find {
-  display: flex; align-items: center; gap: 2px; height: 44px; padding: 0 4px 0 12px; border-radius: var(--cj-r); color: var(--hig-label);
+  display: flex; align-items: center; gap: 2px; height: 44px; padding: 0 4px 0 12px; border-radius: 999px; color: var(--hig-label);
   top: calc(env(safe-area-inset-top) + 6px); left: 12px; right: 12px; z-index: 32;
 }
 .tg.site .ra-find[hidden] { display: none; }
@@ -70,10 +70,10 @@
 .tg.site .ra-find input { flex: 1; min-width: 0; height: 40px; padding: 0 8px; border: 0; outline: 0; background: none; color: var(--hig-label); font: 400 17px/22px var(--hig-font); -webkit-appearance: none; appearance: none; }
 .tg.site .ra-find input::-webkit-search-cancel-button { display: none; }
 .tg.site .ra-find-none { flex: none; padding: 0 6px; color: var(--hig-label2); font: 400 13px/18px var(--hig-font); white-space: nowrap; }
-.tg.site .ra-find button { display: grid; place-items: center; flex: none; width: 36px; height: 36px; border: 0; border-radius: var(--cj-r); background: none; color: var(--hig-blue); cursor: pointer; }
+.tg.site .ra-find button { display: grid; place-items: center; flex: none; width: 36px; height: 36px; border: 0; border-radius: 999px; background: none; color: var(--hig-blue); cursor: pointer; }
 .tg.site .ra-find .ra-find-x { color: var(--hig-label2); font-size: 14px; }
-.tg.site mark.ra-hit { background: color-mix(in srgb, #fcee0a 30%, transparent); color: inherit; border-radius: 3px; }
-.tg.site mark.ra-hit.cur { background: var(--cj-magenta); color: #000; box-shadow: 0 0 0 2px var(--cj-magenta); }
+.tg.site mark.ra-hit { background: color-mix(in srgb, #ffd60a 55%, transparent); color: inherit; border-radius: 3px; }
+.tg.site mark.ra-hit.cur { background: #ff9f0a; color: #000; box-shadow: 0 0 0 2px #ff9f0a; }
 
 /* CyberJudah AI asked about one class: a sheet over the page */
 .tg.site .ra-ai .pg-sheet-in { max-height: 88vh; min-height: 50vh; }
@@ -82,14 +82,14 @@
 .tg.site .ra-ai .tg-a-head { display: none; }
 .tg.site .ra-ai .sr-chat-log { max-height: none; }
 .tg.site .ra-ai-of { margin: 0; padding: 0 20px 8px; color: var(--hig-label2); font: 400 14px/19px var(--hig-font); }
-@media (min-width: 1024px) { .pg-sheet.ra-ai[open] { align-items: center; } .tg.site .ra-ai .pg-sheet-in { max-width: 760px; border-radius: var(--cj-r); } }
+@media (min-width: 1024px) { .pg-sheet.ra-ai[open] { align-items: center; } .tg.site .ra-ai .pg-sheet-in { max-width: 760px; border-radius: 22px; } }
 
 @media (min-width: 1024px) {
   .tg.site .ra-find { top: 72px; left: auto; right: 28px; width: 420px; }
   /* Find and Ask AI sit with the recording and the list */
   .tg.site .ra-row { display: flex; gap: 10px; flex: none; }
   .tg.site .ra-btn {
-    display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex: 1; height: 40px; padding: 0 14px; border-radius: var(--cj-r); cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex: 1; height: 40px; padding: 0 14px; border-radius: 999px; cursor: pointer;
     border: 0.5px solid var(--hig-sep); background: var(--hig-cell); color: var(--hig-blue); font: 500 15px/20px var(--hig-font); white-space: nowrap;
   }
   .tg.site .ra-btn:hover { background: color-mix(in srgb, var(--hig-blue) 8%, var(--hig-cell)); }

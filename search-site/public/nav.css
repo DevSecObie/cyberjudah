@@ -15,7 +15,7 @@
 /* Back */
 .tg.site .sr-back {
   position: fixed; z-index: 30; display: inline-flex; align-items: center; gap: 2px;
-  height: 36px; padding: 0 14px 0 8px; border: 0.5px solid var(--hig-sep); border-radius: var(--cj-r);
+  height: 36px; padding: 0 14px 0 8px; border: 0.5px solid var(--hig-sep); border-radius: 999px;
   background: color-mix(in srgb, var(--hig-cell) 82%, transparent);
   -webkit-backdrop-filter: blur(16px) saturate(1.8); backdrop-filter: blur(16px) saturate(1.8);
   color: var(--hig-blue); font: 500 16px/20px var(--hig-font); cursor: pointer;
@@ -38,7 +38,7 @@
     position: fixed; top: 14px; right: 24px; z-index: 12; display: flex; gap: 4px; align-items: center;
   }
   .tg.site .sr-nav a {
-    padding: 7px 10px; border-radius: var(--cj-r); color: var(--hig-label); text-decoration: none;
+    padding: 7px 10px; border-radius: 999px; color: var(--hig-label); text-decoration: none;
     font: 500 14px/18px var(--hig-font); opacity: 0.8;
   }
   .tg.site .sr-nav a:hover { opacity: 1; background: var(--hig-fill); }
