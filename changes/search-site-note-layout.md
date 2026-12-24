@@ -1,0 +1,1 @@
+- Search site: on a note page the notes come first. The scriptures a class opens and its people and places fold under the recording, the side column stays in place as one piece on a desktop, and the top bar no longer shows text through it.

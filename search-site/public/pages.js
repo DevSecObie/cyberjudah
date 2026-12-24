@@ -114,12 +114,14 @@ async function note(el, path, params) {
   const opens = body.match(/<span class="opens">[\s\S]*?<\/span>/)?.[0] || "";
   if (opens) body = body.replace(opens, "");
   // Arriving from a class already playing in the reader (play=1): play on from that moment.
-  const side = `${d.videoId ? video(d.videoId, t, t > 0 && params.get("play") === "1") : ""}${opens ? `<div class="pg-body pg-opens">${opens}</div>` : ""}<div class="pg-where"></div>`;
+  const side = `${d.videoId ? video(d.videoId, t, t > 0 && params.get("play") === "1") : ""}<div class="pg-extras">${opens ? `<details class="pg-fold"><summary>Scriptures opened</summary><div class="pg-body pg-opens">${opens}</div></details>` : ""}<details class="pg-fold" hidden><summary>People and places</summary><div class="pg-where"></div></details></div>`;
   el.innerHTML = `<article class="pg pg-note">${head(eyebrow, d.title, sub)}<div class="pg-cols"><aside class="pg-side">${side}</aside><div class="pg-body pg-main">${body}</div></div></article>`;
   document.title = `${d.title} · CyberJudah`;
   // play=1 is for this arrival only: a reload or a shared link opens paused at the moment.
   if (params.get("play")) { const u = new URL(location.href); u.searchParams.delete("play"); history.replaceState(history.state, "", u); }
-  whereIn(el.querySelector(".pg-where"), d.body).catch(() => {});
+  // The people and places fold shows once there is something in it.
+  const where = el.querySelector(".pg-where");
+  whereIn(where, d.body).then(() => { if (where.children.length) where.parentElement.hidden = false; }).catch(() => {});
   // Arriving at a moment, a section or a place Back remembers is not the time to offer an older place.
   readingAids(el.querySelector(".pg-note"), path.replace(/\/$/, ""), { resume: !t && !location.hash && history.state?.y == null, title: d.title, ask: true });
   el.querySelector(".pg-main").addEventListener("click", (e) => {
