@@ -1339,7 +1339,36 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
     if (whole && !canSpeak) float.querySelector("[data-listen]")?.removeAttribute("hidden");
     bibleAudio().then((all) => { track = all[`${slug}/${ch}`] || null; if (track && !canSpeak) float.querySelector("[data-listen]")?.removeAttribute("hidden"); });
     const mark = (v) => { for (const s of root.querySelectorAll(".bb-v.reading")) s.classList.remove("reading"); if (v) { const s = root.querySelector(`#v${v}`); s?.classList.add("reading"); s?.scrollIntoView({ block: "center", behavior: "smooth" }); } };
-    const stop = () => { reading = 0; if (player) { player.pause(); player = null; } if (canSpeak) speechSynthesis.cancel(); mark(0); float.querySelector("[data-listen]")?.setAttribute("aria-pressed", "false"); };
+    // The player bar while a recording plays: back and forward ten seconds, pause, speed, repeat, a sleep timer.
+    const SPEEDS = [1, 1.25, 1.5, 2, 0.75], SLEEPS = [0, 5, 10, 15, 30];
+    const ctl = { speed: Number(localStorage.getItem("cj-bible-speed")) || 1, loop: false, sleep: 0, timer: 0 };
+    const bar = document.createElement("div"); bar.className = "bb-player"; bar.hidden = true; bar.setAttribute("role", "group"); bar.setAttribute("aria-label", "Listening");
+    const ico = (d) => `<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+    const drawBar = () => {
+      const paused = !player || player.paused;
+      bar.innerHTML = `<button type="button" data-p="back" aria-label="Back ten seconds">${ico('<path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/>')}</button>
+        <button type="button" data-p="toggle" class="bb-player-main" aria-label="${paused ? "Play" : "Pause"}">${paused ? ico('<path d="M8 5v14l11-7z" fill="currentColor"/>') : ico('<path d="M8 5v14M16 5v14"/>')}</button>
+        <button type="button" data-p="fwd" aria-label="Forward ten seconds">${ico('<path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/>')}</button>
+        <button type="button" data-p="speed" class="bb-player-t" aria-label="Speed">${ctl.speed}×</button>
+        <button type="button" data-p="loop" aria-pressed="${ctl.loop}" aria-label="Repeat this chapter">${ico('<path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/>')}</button>
+        <button type="button" data-p="sleep" class="bb-player-t" aria-pressed="${!!ctl.sleep}" aria-label="Sleep timer">${ctl.sleep ? `${ctl.sleep}m` : ico('<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>')}</button>
+        <button type="button" data-p="close" aria-label="Stop listening">${ico('<path d="M6 6l12 12M18 6 6 18"/>')}</button>`;
+    };
+    bar.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-p]"); if (!b || !player) return; const a = b.dataset.p;
+      if (a === "back") player.currentTime = Math.max(0, player.currentTime - 10);
+      else if (a === "fwd") player.currentTime = Math.min(player.duration || 1e9, player.currentTime + 10);
+      else if (a === "toggle") { if (player.paused) player.play().catch(() => {}); else player.pause(); }
+      else if (a === "speed") { ctl.speed = SPEEDS[(SPEEDS.indexOf(ctl.speed) + 1) % SPEEDS.length]; player.playbackRate = ctl.speed; localStorage.setItem("cj-bible-speed", ctl.speed); }
+      else if (a === "loop") { ctl.loop = !ctl.loop; player.loop = ctl.loop; }
+      else if (a === "sleep") { ctl.sleep = SLEEPS[(SLEEPS.indexOf(ctl.sleep) + 1) % SLEEPS.length]; clearTimeout(ctl.timer); if (ctl.sleep) ctl.timer = setTimeout(() => stop(), ctl.sleep * 60000); }
+      else if (a === "close") { stop(); return; }
+      drawBar();
+    });
+    root.append(bar);
+    // A class video playing on the page stops while the chapter is read.
+    const hushVideos = () => { for (const f of document.querySelectorAll("iframe")) { let h = ""; try { h = new URL(f.src).hostname; } catch {} if (/(^|\.)youtube(-nocookie)?\.com$/.test(h)) { try { f.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}', "*"); } catch {} } } };
+    const stop = () => { reading = 0; clearTimeout(ctl.timer); ctl.sleep = 0; bar.hidden = true; root.classList.remove("bb-playing"); if (player) { player.pause(); player = null; } if (canSpeak) speechSynthesis.cancel(); mark(0); float.querySelector("[data-listen]")?.setAttribute("aria-pressed", "false"); };
     const say = (i) => {
       const v = k.verses[i]; if (!v || !reading || !root.isConnected) { if (canSpeak && reading) stop(); return; }
       const u = new SpeechSynthesisUtterance(v.text); u.lang = "en"; u.rate = 0.95; const turn = reading;
@@ -1351,6 +1380,9 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
       let at = 0;
       a.addEventListener("loadedmetadata", () => { if (first[1] > 0.5) a.currentTime = first[1]; }, { once: true });
       if (timed) a.addEventListener("timeupdate", () => { const t = a.currentTime, v = timed.v.find((x) => t >= x[1] && t < x[2]); if (v && v[0] !== at && reading === turn) { at = v[0]; mark(at); } });
+      a.playbackRate = ctl.speed; a.loop = ctl.loop; hushVideos();
+      for (const ev of ["play", "pause"]) a.addEventListener(ev, () => { if (player === a) drawBar(); });
+      a.addEventListener("playing", () => { if (player === a) { bar.hidden = false; root.classList.add("bb-playing"); drawBar(); } }, { once: true });
       a.addEventListener("ended", () => { if (reading === turn) stop(); });
       a.addEventListener("error", () => { if (reading !== turn) return; player = null; if (timed && whole) { track = null; play(from); track = timed; } else if (canSpeak) say(from); else stop(); });   // no recording after all: the whole-chapter reading, then the device's voice
       a.play().catch(() => {});
