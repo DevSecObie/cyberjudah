@@ -3,6 +3,7 @@
 // contract in engine/README.md): Bible chapters with what the classes taught on each verse,
 // class / study / history / encyclopedia notes, the law handbook, precepts, cases and topics.
 import { marked } from "./vendor/marked.esm.js";
+import { readingAids } from "./reading.js";
 
 const DATA = "https://data.cyberjudah.io";
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -107,6 +108,8 @@ async function note(el, path, params) {
   // play=1 is for this arrival only: a reload or a shared link opens paused at the moment.
   if (params.get("play")) { const u = new URL(location.href); u.searchParams.delete("play"); history.replaceState(history.state, "", u); }
   whereIn(el.querySelector(".pg-where"), d.body).catch(() => {});
+  // Arriving at a moment, a section or a place Back remembers is not the time to offer an older place.
+  readingAids(el.querySelector(".pg-note"), path.replace(/\/$/, ""), { resume: !t && !location.hash && history.state?.y == null });
   el.querySelector(".pg-main").addEventListener("click", (e) => {
     const b = e.target.closest(".pg-time"); if (!b) return;
     const f = el.querySelector(".pg-video iframe"); if (!f) return;

@@ -76,7 +76,8 @@
 /* Phone: a glass strip behind Back, so a page's text never runs under it (the reader has its own bar) */
 @media (max-width: 1023px) {
   .tg.site.at-page:not(.at-bible):not(.at-ask)::before {
-    content: ""; position: fixed; z-index: 29; top: 0; left: 0; right: 0; height: calc(env(safe-area-inset-top) + 56px);
+    content: ""; display: block; position: fixed; z-index: 29; inset: 0 0 auto 0; height: calc(env(safe-area-inset-top) + 56px);
+    -webkit-mask-image: none; mask-image: none;
     background: color-mix(in srgb, var(--hig-bg) 84%, transparent); border-bottom: 0.5px solid var(--hig-sep);
     -webkit-backdrop-filter: blur(18px) saturate(1.8); backdrop-filter: blur(18px) saturate(1.8); pointer-events: none;
   }
