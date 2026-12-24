@@ -91,3 +91,8 @@
 .tg.site .gl-links a { color: var(--hig-blue); text-decoration: none; font-size: 15px; }
 .tg.site .gl-taught { display: block; margin-top: 8px; text-align: left; }
 .tg.site .ct-quiet .ct-count, .tg.site .ct-quiet .ct-n { display: none; }
+
+/* Home: one set of section links (the tiles), and a line on the two ways to look things up */
+@media (min-width: 1024px) { .tg.site.at-home:not(.at-ask) .sr-nav { display: none; } }
+.tg.site .hm-how { max-width: 34rem; margin: 14px auto 0; font: 400 14px/20px var(--hig-font); color: var(--hm-sub); }
+.tg.site .hm-how + .hm-try { margin-top: 14px; }

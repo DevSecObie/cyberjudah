@@ -563,7 +563,8 @@ $("results").addEventListener("click", (e) => {
 fetch(`${DATA}/api/stats.json`).then((r) => r.json()).then((s) => {
   $("latest").innerHTML = (s.recent || []).filter((n) => n.kind === "class").slice(0, 4).map((n) =>
     `<a class="tg-hit class" href="${esc(href(n.url))}">${n.thumb ? `<span class="thumb"><img src="${esc(DATA + n.thumb)}" alt="" loading="lazy"></span>` : `<span class="thumb none">${icon("book", 18)}</span>`}<span class="lines"><b>${esc(n.title)}</b><small>${esc([n.teacher, day(n.date)].filter(Boolean).join(" · "))}</small></span></a>`).join("");
-}).catch(() => { $("latest").parentElement.hidden = true; });
+  $("latest-box").hidden = !$("latest").children.length;
+}).catch(() => { $("latest-box").hidden = true; });
 
 // A missing thumbnail is dropped (CSP allows no inline handlers).
 // A picture that fails is taken away; a class picture first tries YouTube's own copy of it.
