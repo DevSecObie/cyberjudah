@@ -1,0 +1,1 @@
+- Search site: library books open in a page reader that shows the scanned pages, with page thumbnails, zoom, jump to a page, full screen and a switch to plain text. The book page uses the full width on a desktop.
