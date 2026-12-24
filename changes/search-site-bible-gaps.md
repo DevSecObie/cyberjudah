@@ -1,0 +1,1 @@
+- Search site: the Bible reader shows the words of Jesus Christ in red (ranges built from public-domain King James markup, with a setting to turn the colour off), and adds a floating previous, listen and next bar on phones, a menu for settings, history, a chapter bookmark and listening, a font choice, sheets that drag taller or closed, and press and drag to pick several verses.

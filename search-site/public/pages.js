@@ -1047,6 +1047,7 @@ const BB_THEMES = [["auto", "Auto"], ["day", "Day"], ["night", "Night"]];
 const BB_DAY = [["light", "White"], ["sepia", "Sepia"]], BB_NIGHT = [["dark", "Dark"], ["black", "Black"]];
 const BB_LOOKS = ["light", "sepia", "dark", "black"];
 const BB_COLORS = ["y", "g", "b", "p"];
+const BB_FONTS = [["serif", "Serif", ""], ["sans", "Sans", 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'], ["round", "Rounded", 'ui-rounded, "SF Pro Rounded", "Nunito", system-ui, sans-serif'], ["mono", "Mono", 'ui-monospace, "SF Mono", Menlo, Consolas, monospace']];
 const BB_ICONS = {
   study: '<path d="M4 5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h14"/>',
   xref: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
@@ -1072,9 +1073,13 @@ const pageTheme = (f) => { const h = document.documentElement, t = lookOf(f); fo
 const saved_ = () => { try { return JSON.parse(localStorage.getItem("cj-bible-saved") || "[]"); } catch { return []; } };
 const marked_ = () => { try { return JSON.parse(localStorage.getItem("cj-bible-marks") || "{}"); } catch { return {}; } };
 
+// Where the words of Jesus Christ fall, by chapter and verse (scripts/build-red-letter.py).
+let redLetter;
+const RED_BOOKS = new Set(["matthew", "mark", "luke", "john", "acts", "1-corinthians", "2-corinthians", "1-timothy", "revelation"]);
+const redFor = (slug, ch) => !RED_BOOKS.has(slug) ? Promise.resolve({}) : (redLetter ??= fetch("/red-letter.json").then((r) => r.ok ? r.json() : {}).catch(() => ({}))).then((all) => all[`${slug}/${ch}`] || {});
 async function bibleReader(el, slug, n, hash = "", peek = false) {
   const ch = Number(n) || 1;
-  const [k, bs] = await Promise.all([get(`/api/kjv/${slug}/${ch}.json`), allBooks()]);
+  const [k, bs, red] = await Promise.all([get(`/api/kjv/${slug}/${ch}.json`), allBooks(), redFor(slug, ch)]);
   const b = bs.find((x) => x.slug === slug);
   const count = b ? (b.chapters?.length ?? b.chapters) : ch;
   const i = bs.indexOf(b);
@@ -1086,14 +1091,24 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
   if (!peek) document.getElementById("app")?.classList.add("at-bible");
 
   const chev = (d) => `<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
-  const words = (v) => (v.words || []).map(([w, codes]) => codes?.length
-    ? `<span class="bb-w" data-s="${esc(codes.join(" "))}">${esc(w)}</span>` : esc(w)).join(" ");
+  // A phrase's words, the ones Jesus Christ spoke wrapped for the red colour. at counts words through the verse.
+  const inRed = (runs, i) => runs.some(([a, z]) => i >= a && i <= z);
+  const phrase = (w, runs, at) => {
+    const ws = String(w).split(/\s+/).filter(Boolean); if (!runs?.length) { at.n += ws.length; return esc(w); }
+    let out = "", open = false;
+    ws.forEach((x, j) => { const r = inRed(runs, at.n + j); if (r && !open) { out += '<span class="bb-red">'; open = true; } else if (!r && open) { out = out.replace(/ $/, "") + "</span> "; open = false; } out += esc(x) + (j < ws.length - 1 ? " " : ""); });
+    at.n += ws.length; return open ? out + "</span>" : out;
+  };
+  const words = (v) => { const runs = red[v.verse], at = { n: 0 }; return (v.words || []).map(([w, codes]) => codes?.length
+    ? `<span class="bb-w" data-s="${esc(codes.join(" "))}">${phrase(w, runs, at)}</span>` : phrase(w, runs, at)).join(" "); };
   el.innerHTML = `<div class="bb${bibleState.strongs ? " bb-strongs" : ""}">
     <div class="bb-bar">
       <button type="button" class="bb-back" data-bb-back aria-label="${history.state?.results ? "Back to results" : "Back"}">${chev("m15 6-6 6 6 6")}<span>${history.state?.results ? "Results" : ""}</span></button>
       <button type="button" class="bb-pick" data-bb-pick aria-haspopup="dialog"><b>${esc(title)}</b><span>KJV</span></button>
       <button type="button" class="bb-s bb-aa" data-bb-aa aria-haspopup="dialog" aria-label="Reading settings" title="Reading settings">Aa</button>
       <button type="button" class="bb-s" data-bb-strongs aria-pressed="${bibleState.strongs}" title="Strong's on every word">S</button>
+      <button type="button" class="bb-s bb-more" data-bb-more aria-haspopup="menu" aria-expanded="false" aria-label="More" title="More"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg></button>
+      <div class="bb-menu" role="menu" hidden><button type="button" role="menuitem" data-menu="aa">Font and settings</button><button type="button" role="menuitem" data-menu="history">History</button><button type="button" role="menuitem" data-menu="mark">Add a bookmark</button><button type="button" role="menuitem" data-menu="listen">Listen to this chapter</button></div>
     </div>
     <div class="bb-cols"><article class="bb-text" lang="en">
       <header class="bb-head"><h1>${esc(k.book)}</h1><span class="bb-rule" aria-hidden="true"></span><p>Chapter ${ch}</p></header>
@@ -1250,7 +1265,8 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
   const applyPrefs = () => {
     const f = bibleState.prefs;
     root.style.setProperty("--bb-fs", `${BB_SIZES[f.size] || 20}px`); root.style.setProperty("--bb-lh", String(BB_GAPS[f.gap] || 1.8));
-    root.classList.toggle("bb-lines", !!f.lines); root.classList.toggle("bb-just", !!f.just);
+    root.classList.toggle("bb-lines", !!f.lines); root.classList.toggle("bb-just", !!f.just); root.classList.toggle("bb-nored", f.red === false);
+    const face = BB_FONTS.find(([x]) => x === f.font)?.[2]; if (face) root.style.setProperty("--bb-font", face); else root.style.removeProperty("--bb-font");
     if (!peek) pageTheme(f);
   };
   applyPrefs();
@@ -1262,9 +1278,11 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
         <div class="bb-set-row"><span>Theme</span><div class="bb-seg">${BB_THEMES.map(([x, l]) => `<button type="button" data-set="theme" data-v="${x}" aria-pressed="${(f.theme || "auto") === x}">${l}</button>`).join("")}</div></div>
         <div class="bb-set-row"><span>Day colour</span><div class="bb-swatches">${BB_DAY.map(([x, l]) => `<button type="button" class="bb-swatch bb-swatch-${x}" data-set="day" data-v="${x}" aria-pressed="${(f.day || "light") === x}" aria-label="${l}" title="${l}"></button>`).join("")}</div></div>
         <div class="bb-set-row"><span>Night colour</span><div class="bb-swatches">${BB_NIGHT.map(([x, l]) => `<button type="button" class="bb-swatch bb-swatch-${x}" data-set="night" data-v="${x}" aria-pressed="${(f.night || "dark") === x}" aria-label="${l}" title="${l}"></button>`).join("")}</div></div>
+        <div class="bb-set-row bb-set-col"><span>Font</span><div class="bb-seg">${BB_FONTS.map(([x, l]) => `<button type="button" class="bb-face-${x}" data-set="font" data-v="${x}" aria-pressed="${(f.font || "serif") === x}">${l}</button>`).join("")}</div></div>
         <div class="bb-set-row"><span>Text size</span><div class="bb-step"><button type="button" data-set="size" data-d="-1" aria-label="Smaller text"${f.size <= 0 ? " disabled" : ""}>A</button><b class="bb-pct">${Math.round((BB_SIZES[f.size] || 20) / 20 * 100)}%</b><button type="button" class="big" data-set="size" data-d="1" aria-label="Larger text"${f.size >= BB_SIZES.length - 1 ? " disabled" : ""}>A</button></div></div>
         <div class="bb-set-row"><span>Line spacing</span><div class="bb-seg">${["Close", "Normal", "Open"].map((x, i) => `<button type="button" data-set="gap" data-v="${i}" aria-pressed="${f.gap === i}">${x}</button>`).join("")}</div></div>
         <div class="bb-set-row"><span>Text alignment</span><div class="bb-seg"><button type="button" data-set="just" data-v="0" aria-pressed="${!f.just}">Left</button><button type="button" data-set="just" data-v="1" aria-pressed="${!!f.just}">Justified</button></div></div>
+        <div class="bb-set-row"><span>Words of Jesus Christ in red</span><div class="bb-seg"><button type="button" data-set="red" data-v="1" aria-pressed="${f.red !== false}">On</button><button type="button" data-set="red" data-v="0" aria-pressed="${f.red === false}">Off</button></div></div>
         <div class="bb-set-row"><span>Verses</span><div class="bb-seg"><button type="button" data-set="lines" data-v="0" aria-pressed="${!f.lines}">Continuous</button><button type="button" data-set="lines" data-v="1" aria-pressed="${!!f.lines}">Line by line</button></div></div></div>`;
     };
     draw(); if (!d.open) d.showModal();
@@ -1273,13 +1291,75 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
       const key = b.dataset.set;
       if (key === "size") f.size = Math.min(BB_SIZES.length - 1, Math.max(0, f.size + Number(b.dataset.d)));
       else if (key === "gap") f.gap = Number(b.dataset.v);
-      else if (key === "theme" || key === "day" || key === "night") f[key] = b.dataset.v;
+      else if (key === "theme" || key === "day" || key === "night" || key === "font") f[key] = b.dataset.v;
       else f[key] = b.dataset.v === "1";
       try { localStorage.setItem("cj-bible-prefs", JSON.stringify(f)); } catch {}
       applyPrefs(); draw(); d.querySelector(`[data-set="${key}"][aria-pressed="true"]`)?.focus();
     };
   });
+  dragSheet(act, () => act, () => { sel.clear(); paint(); });
+  // Press and hold a verse, then drag: every verse the finger passes joins the selection.
+  let dragging = false, justDragged = false;
+  {
+    const box = root.querySelector(".bb-verses"); let timer = 0, anchor = 0, base = null, px = 0, py = 0;
+    const at = (t) => Number(document.elementFromPoint(t.clientX, t.clientY)?.closest?.(".bb-v")?.dataset.v || 0);
+    box.addEventListener("touchstart", (e) => {
+      const s = e.target.closest(".bb-v"); if (!s || e.touches.length > 1) return;
+      px = e.touches[0].clientX; py = e.touches[0].clientY;
+      timer = setTimeout(() => { dragging = true; anchor = Number(s.dataset.v); base = new Set(sel); sel.add(anchor); paint(); navigator.vibrate?.(8); }, 380);
+    }, { passive: true });
+    box.addEventListener("touchmove", (e) => {
+      const t = e.touches[0];
+      if (!dragging) { if (Math.abs(t.clientX - px) > 10 || Math.abs(t.clientY - py) > 10) clearTimeout(timer); return; }
+      e.preventDefault(); const v = at(t); if (!v) return;
+      sel.clear(); for (const x of base) sel.add(x); for (let i = Math.min(anchor, v); i <= Math.max(anchor, v); i++) sel.add(i);
+      for (const s of root.querySelectorAll(".bb-v")) s.classList.toggle("on", sel.has(Number(s.dataset.v)));
+      root.querySelector(".bb-act-ref").textContent = ref();
+    }, { passive: false });
+    const done = () => { clearTimeout(timer); if (dragging) { dragging = false; justDragged = true; setTimeout(() => (justDragged = false), 400); paint(); } };
+    box.addEventListener("touchend", done); box.addEventListener("touchcancel", done);
+    box.addEventListener("click", (e) => { if (justDragged) { e.stopImmediatePropagation(); e.preventDefault(); } }, true);
+    box.addEventListener("contextmenu", (e) => { if (dragging || justDragged) e.preventDefault(); });
+  }
   if (!peek) {
+    // The floating bar on a phone: previous chapter, listen, next chapter.
+    const prevA = root.querySelector(".bb-prev"), nextA = root.querySelector(".bb-next"), canSpeak = "speechSynthesis" in window;
+    const float = document.createElement("div"); float.className = "bb-float";
+    float.innerHTML = `${prevA ? `<a href="${prevA.getAttribute("href")}" data-replace aria-label="Previous chapter">${chev("m15 6-6 6 6 6")}</a>` : "<span></span>"}${canSpeak ? `<button type="button" data-listen aria-pressed="false" aria-label="Listen to this chapter"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg></button>` : ""}${nextA ? `<a href="${nextA.getAttribute("href")}" data-replace aria-label="Next chapter">${chev("m9 6 6 6-6 6")}</a>` : "<span></span>"}`;
+    root.append(float);
+    // Listen: the device's own voice reads the chapter, verse by verse.
+    let reading = 0;
+    const mark = (v) => { for (const s of root.querySelectorAll(".bb-v.reading")) s.classList.remove("reading"); if (v) { const s = root.querySelector(`#v${v}`); s?.classList.add("reading"); s?.scrollIntoView({ block: "center", behavior: "smooth" }); } };
+    const stop = () => { reading = 0; speechSynthesis.cancel(); mark(0); float.querySelector("[data-listen]")?.setAttribute("aria-pressed", "false"); };
+    const say = (i) => {
+      const v = k.verses[i]; if (!v || !reading || !root.isConnected) { if (canSpeak && reading) stop(); return; }
+      const u = new SpeechSynthesisUtterance(v.text); u.lang = "en"; u.rate = 0.95; const turn = reading;
+      u.onend = () => { if (reading === turn) say(i + 1); }; u.onerror = () => { if (reading === turn) stop(); };
+      mark(v.verse); speechSynthesis.speak(u);
+    };
+    const listen = () => { if (!canSpeak) return; if (reading) { stop(); return; } reading = Date.now(); float.querySelector("[data-listen]")?.setAttribute("aria-pressed", "true"); const from = sel.size ? k.verses.findIndex((x) => x.verse === Math.min(...sel)) : 0; say(Math.max(0, from)); };
+    float.querySelector("[data-listen]")?.addEventListener("click", listen);
+    if (canSpeak) { speechSynthesis.cancel(); addEventListener("pagehide", () => speechSynthesis.cancel(), { once: true }); addEventListener("popstate", () => speechSynthesis.cancel(), { once: true }); float.addEventListener("click", (e) => { if (e.target.closest("a")) speechSynthesis.cancel(); }); }
+    // The ⋮ menu
+    const more = root.querySelector("[data-bb-more]"), menu = root.querySelector(".bb-menu");
+    if (!canSpeak) menu.querySelector('[data-menu="listen"]').remove();
+    const shut = () => { menu.hidden = true; more.setAttribute("aria-expanded", "false"); };
+    root.append(menu);  // out of the bar, which clips what hangs below it
+    more.addEventListener("click", (e) => { e.stopPropagation(); menu.hidden = !menu.hidden; const r = more.getBoundingClientRect(); menu.style.setProperty("top", `${r.bottom + 8}px`); menu.style.setProperty("right", `${Math.max(8, innerWidth - r.right)}px`); more.setAttribute("aria-expanded", String(!menu.hidden)); if (!menu.hidden) menu.querySelector("button")?.focus(); });
+    root.addEventListener("click", (e) => { if (!menu.hidden && !e.target.closest(".bb-menu")) shut(); });
+    menu.addEventListener("keydown", (e) => { if (e.key === "Escape") { shut(); more.focus(); } });
+    menu.addEventListener("click", (e) => {
+      const m = e.target.closest("[data-menu]")?.dataset.menu; if (!m) return; shut();
+      if (m === "aa") root.querySelector("[data-bb-aa]").click();
+      else if (m === "history") root.querySelector("[data-bb-pick]").click();
+      else if (m === "listen") listen();
+      else if (m === "mark") {
+        const list = saved_(), path = `/bible/${slug}/${ch}`;
+        if (!list.some((x) => x.path === path)) list.unshift({ path, ref: `${k.book} ${ch}`, text: String(k.verses[0]?.text || "").slice(0, 120) });
+        try { localStorage.setItem("cj-bible-saved", JSON.stringify(list.slice(0, 200))); } catch {}
+        more.classList.add("done"); setTimeout(() => more.classList.remove("done"), 1200);
+      }
+    });
     // Left and right arrow keys turn the chapter; so does a sideways swipe on a phone.
     const turn = (d) => root.querySelector(d < 0 ? ".bb-prev" : ".bb-next")?.click();
     const onKey = (e) => {
@@ -1293,7 +1373,7 @@ async function bibleReader(el, slug, n, hash = "", peek = false) {
     page.addEventListener("touchstart", (e) => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
     page.addEventListener("touchend", (e) => {
       const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
-      if (Math.abs(dx) > 90 && Math.abs(dy) < 40 && !String(getSelection?.() || "")) turn(dx > 0 ? -1 : 1);
+      if (!dragging && !justDragged && Math.abs(dx) > 90 && Math.abs(dy) < 40 && !String(getSelection?.() || "")) turn(dx > 0 ? -1 : 1);
     }, { passive: true });
   }
   root.querySelector("[data-bb-pick]").addEventListener("click", () => pickBook(root, bs, slug));
@@ -1522,14 +1602,34 @@ function avatarFor(set, teacher) {
   if (HEADSHOTS.has(id)) return `<img class="pg-av s24 bb-card-av" src="/teachers/${id}.jpg" alt="" width="24" height="24" loading="lazy">`;
   return `<span class="pg-av pg-av-letter s24 bb-card-av" aria-hidden="true">${esc(initial(String(teacher).replace(/^(Bishop|Deacon|Captain|Elder)\s+/, "")))}</span>`;
 }
+// A sheet follows the finger: pull it down to close it, push it up to make it tall.
+function dragSheet(host, inner, close) {
+  let y0 = null, dy = 0, box = null;
+  host.addEventListener("pointerdown", (e) => {
+    box = inner(); if (!box || matchMedia("(min-width: 1024px)").matches) return;
+    const top = box.getBoundingClientRect().top;
+    if (e.clientY - top > 56 || e.target.closest("button, a, input, textarea")) return;
+    y0 = e.clientY; dy = 0; box.style.setProperty("transition", "none"); try { host.setPointerCapture(e.pointerId); } catch {}
+  });
+  host.addEventListener("pointermove", (e) => { if (y0 === null) return; dy = e.clientY - y0; if (dy > 0) box.style.setProperty("translate", `0 ${dy}px`); });
+  const end = () => {
+    if (y0 === null) return; y0 = null;
+    box.style.removeProperty("transition"); box.style.removeProperty("translate");
+    if (dy > 90) close(); else if (dy < -40) box.classList.add("tall"); else if (dy > 30) box.classList.remove("tall");
+  };
+  host.addEventListener("pointerup", end); host.addEventListener("pointercancel", end);
+  // A drag is not a tap on what lies under the finger when it lifts.
+  host.addEventListener("click", (e) => { if (Math.abs(dy) > 12) { dy = 0; e.stopImmediatePropagation(); e.preventDefault(); } }, true);
+}
 function sheetFor(root) {
   const d = document.createElement("dialog"); d.className = "pg-sheet bb-dlg"; root.append(d);
+  dragSheet(d, () => d.querySelector(".pg-sheet-in"), () => d.close());
   d.addEventListener("click", (e) => { if (e.target === d || e.target.closest("[data-close]")) d.close(); else if (e.target.closest("a")) d.close(); });
   return d;
 }
 let pickDlg;
 function pickBook(root, bs, current) {
-  pickDlg ??= (() => { const d = document.createElement("dialog"); d.className = "pg-sheet bb-pickdlg"; document.querySelector(".tg.site")?.append(d); d.addEventListener("click", (e) => { if (e.target === d || e.target.closest("[data-close]")) d.close(); else if (e.target.closest("a")) d.close(); }); return d; })();
+  pickDlg ??= (() => { const d = document.createElement("dialog"); d.className = "pg-sheet bb-pickdlg"; document.querySelector(".tg.site")?.append(d); dragSheet(d, () => d.querySelector(".pg-sheet-in"), () => d.close()); d.addEventListener("click", (e) => { if (e.target === d || e.target.closest("[data-close]")) d.close(); else if (e.target.closest("a")) d.close(); }); return d; })();
   const groups = [...new Set(bs.map((b) => b.testament))];
   const marks = saved_(), recent = recent_();
   const chapters = (bk) => { const n = bk.chapters?.length ?? bk.chapters; return `<div class="bb-chs">${Array.from({ length: n }, (_, i) => `<a href="/bible/${esc(bk.slug)}/${i + 1}" data-ch>${i + 1}</a>`).join("")}</div>`; };

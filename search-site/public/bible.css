@@ -323,3 +323,40 @@ html.bb-th-black .tg.site .bb { --bb-gold: #e0b44c; }
 .tg.site .bb-step { align-items: center; } .tg.site .bb-pct { min-width: 46px; text-align: center; font: 500 14px/1 var(--hig-font); color: var(--hig-label2); }
 @media (max-width: 1023px) { .tg.site .bb-act { z-index: 200; } }
 @media (max-width: 1023px) { .tg.site.bb-pick .tg-modebar { display: none; } }
+
+/* The ⋮ menu */
+.tg.site .bb-bar { position: sticky; }
+.tg.site .bb-more.done { background: var(--hig-blue); color: #fff; }
+.tg.site .bb-menu { position: fixed; top: 60px; right: 10px; z-index: 30; display: grid; min-width: 220px; padding: 6px; border-radius: 14px; background: var(--hig-cell); border: 0.5px solid var(--hig-sep); box-shadow: 0 12px 36px -12px rgba(0, 0, 0, 0.4); }
+.tg.site .bb-menu[hidden] { display: none; }
+.tg.site .bb-menu button { padding: 11px 12px; border: 0; border-radius: 9px; background: none; color: var(--hig-label); font: 400 16px/20px var(--hig-font); text-align: left; cursor: pointer; }
+.tg.site .bb-menu button:hover, .tg.site .bb-menu button:focus-visible { background: var(--hig-fill); outline: 0; }
+/* Fonts */
+.tg.site .bb-verses { font-family: var(--bb-font, var(--bb-serif)); }
+.tg.site .bb-face-sans { font-family: system-ui, sans-serif; } .tg.site .bb-face-round { font-family: ui-rounded, "SF Pro Rounded", system-ui, sans-serif; } .tg.site .bb-face-mono { font-family: ui-monospace, Menlo, monospace; } .tg.site .bb-face-serif { font-family: var(--bb-serif); }
+/* The floating bar: previous, listen, next */
+.tg.site .bb-float { display: none; }
+@media (max-width: 1023px) {
+  .tg.site .bb-float { position: fixed; left: 50%; translate: -50% 0; bottom: calc(84px + env(safe-area-inset-bottom)); z-index: 19; display: flex; align-items: center; gap: 4px; padding: 4px; border-radius: 999px; background: color-mix(in srgb, var(--hig-cell) 86%, transparent); border: 0.5px solid var(--hig-sep); -webkit-backdrop-filter: blur(18px) saturate(1.8); backdrop-filter: blur(18px) saturate(1.8); box-shadow: 0 6px 22px -10px rgba(0, 0, 0, 0.4); }
+  .tg.site .bb-float > * { display: grid; place-items: center; width: 44px; height: 38px; border: 0; border-radius: 999px; background: none; color: var(--hig-label); cursor: pointer; }
+  .tg.site .bb-float [aria-pressed="true"] { background: var(--hig-blue); color: #fff; }
+  .tg.site .bb-picking .bb-float { display: none; }
+  .tg.site .bb-text { padding-bottom: 150px; }
+}
+.tg.site .bb-v.reading .bb-t { text-decoration: underline; text-decoration-color: var(--bb-gold); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+/* Sheets that drag */
+.tg.site .bb-dlg .pg-sheet-in, .tg.site .bb-pickdlg .pg-sheet-in { touch-action: pan-y; }
+@media (max-width: 1023px) {
+  .tg.site .bb-dlg .pg-sheet-in::before, .tg.site .bb-pickdlg .pg-sheet-in::before { content: ""; display: block; flex: none; width: 36px; height: 5px; margin: -6px auto 8px; border-radius: 3px; background: var(--hig-label3); }
+  .tg.site .pg-sheet-in.tall { max-height: 96vh; min-height: 96vh; }
+  .tg.site .bb-act { touch-action: none; }
+  .tg.site .bb-act.tall .bb-act-row { flex-wrap: wrap; }
+}
+@media (pointer: coarse) { .tg.site .bb-verses { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; } }
+
+/* The words of Jesus Christ */
+.tg.site .bb { --bb-redc: #c1121f; }
+html.bb-th-dark .tg.site .bb, html.bb-th-black .tg.site .bb { --bb-redc: #ff6b6b; }
+@media (prefers-color-scheme: dark) { html:not(.bb-th-light):not(.bb-th-sepia) .tg.site .bb { --bb-redc: #ff6b6b; } }
+.tg.site .bb:not(.bb-nored) .bb-red { color: var(--bb-redc); }
+@media print { .tg.site .bb .bb-red { color: #a00 !important; } }
