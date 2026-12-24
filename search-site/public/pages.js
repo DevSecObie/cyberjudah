@@ -534,6 +534,22 @@ async function bookShelves(el) {
   el.querySelector(".ct").classList.add("ct-quiet");
 }
 
+// One real example on the home page: a verse, what a Bishop taught on it, and the moment in the class.
+export async function homeExample(el, slug = "genesis", ch = 49, v = 10) {
+  if (!el) return;
+  try {
+    const [k, c] = await Promise.all([get(`/api/kjv/${slug}/${ch}.json`), get(`/api/concordance/${slug}/${ch}.json`)]);
+    const verse = (k.verses || []).find((x) => Number(x.verse) === v), t = teachingFor(c, v).commentary.find((x) => x.points?.length && x.note?.url);
+    if (!verse || !t) throw new Error("none");
+    const ref = `${k.book} ${ch}:${v}`;
+    el.innerHTML = `<div class="hm-head"><h2 id="hm-ex-h">What you'll find</h2><a href="/bible/${esc(slug)}/${ch}#v${v}">Open the chapter</a></div>
+      <div class="hm-ex"><a class="hm-ex-ref" href="/bible/${esc(slug)}/${ch}#v${v}">${esc(ref)}</a><p class="pg-kjv">${esc(verse.text)}</p>
+      <div class="hm-ex-said">${avatarFor(await portraitSet(), t.note.teacher)}<div><b>${esc(t.note.teacher || "")}</b><small>${esc(t.note.label)}${t.note.date ? ` · ${esc(day(t.note.date))}` : ""}</small>${pointHtml(t.points[0])}
+      <a class="hm-ex-at" href="${esc(`${t.note.url}?t=${Number(t.t) || 0}`)}"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Hear it at ${esc(t.ts || clockOf(Number(t.t) || 0))}</a></div></div></div>`;
+    el.hidden = false;
+  } catch { el.hidden = true; }
+}
+
 // The library on the home page: a row of covers, and all of them a tap away.
 export async function homeShelf(el) {
   if (!el) return;

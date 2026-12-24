@@ -1,5 +1,5 @@
 import { liquidGlass } from "./liquid-glass.js";
-import { isPage, drawPage, panelFor, nameSuggestions, warmNames, homeShelf } from "./pages.js";
+import { isPage, drawPage, panelFor, nameSuggestions, warmNames, homeShelf, homeExample } from "./pages.js";
 // The search page. Asks /api/search (Meilisearch); when that answers 503 or fails, searches
 // the Pagefind index that data.cyberjudah.io publishes, in the browser.
 const DATA = "https://data.cyberjudah.io";
@@ -656,3 +656,4 @@ addEventListener("popstate", route);
 route();
 liquidGlass();
 homeShelf($("shelf"));
+homeExample($("example"));

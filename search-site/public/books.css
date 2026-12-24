@@ -96,3 +96,17 @@
 @media (min-width: 1024px) { .tg.site.at-home:not(.at-ask) .sr-nav { display: none; } }
 .tg.site .hm-how { max-width: 34rem; margin: 14px auto 0; font: 400 14px/20px var(--hig-font); color: var(--hm-sub); }
 .tg.site .hm-how + .hm-try { margin-top: 14px; }
+
+/* Home: one real example, kinds on the starter searches, and the key that jumps to search */
+.tg.site .hm-ex { padding: 16px; border: 1px solid var(--hm-line); border-radius: 18px; background: var(--hm-card); }
+.tg.site .hm-ex-ref { font: 600 15px/20px var(--hig-font); color: var(--hm-focus); text-decoration: none; }
+.tg.site .hm-ex .pg-kjv { margin: 6px 0 14px; font-size: 18px; line-height: 1.6; }
+.tg.site .hm-ex-said { display: flex; gap: 10px; align-items: flex-start; padding-top: 14px; border-top: 1px solid var(--hm-line); }
+.tg.site .hm-ex-said > div { min-width: 0; }
+.tg.site .hm-ex-said b { display: block; font: 600 15px/20px var(--hig-font); color: var(--hm-ink); }
+.tg.site .hm-ex-said small { display: block; font: 400 13px/18px var(--hig-font); color: var(--hm-sub); }
+.tg.site .hm-ex-said p { margin: 8px 0 0; font: 400 16px/24px var(--hig-font); color: var(--hm-ink); }
+.tg.site .hm-ex-at { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; margin-top: 10px; padding: 0 14px; border-radius: 18px; background: color-mix(in srgb, var(--hm-focus) 12%, transparent); color: var(--hm-focus); font: 600 14px/18px var(--hig-font); text-decoration: none; }
+.tg.site .hm-try button small { margin-right: 7px; font: 500 12px/1 var(--hig-font); color: var(--hm-sub); }
+.tg.site .hm-key { display: none; }
+@media (min-width: 1024px) and (hover: hover) { .tg.site .hm-key { display: inline-grid; place-items: center; min-width: 22px; height: 22px; margin-right: 8px; padding: 0 6px; border: 1px solid var(--hig-sep); border-radius: 6px; font: 500 12px/1 var(--hig-font); color: var(--hig-label2); } .tg.site .tg-input:focus-within .hm-key { display: none; } }
