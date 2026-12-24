@@ -1,0 +1,40 @@
+/* Export: the button on each page, its sheet, and the layout a page prints (or saves as PDF) in. */
+.tg.site .pg-export { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; margin-top: 12px; padding: 0 14px; border: 0; border-radius: 18px; background: var(--hig-fill); color: var(--hig-blue); font: 600 14px/18px var(--hig-font); cursor: pointer; }
+.tg.site .bkr-bar .pg-export, .tg.site .bb-bar .pg-export { margin-top: 0; }
+.tg.site .bkr-bar .pg-export span, .tg.site .bb-bar .pg-export span { display: none; }
+.tg.site .bb-bar .pg-export { width: 36px; padding: 0; justify-content: center; border-radius: 50%; }
+.tg.site .pg-export:hover { background: color-mix(in srgb, var(--hig-blue) 14%, transparent); }
+.tg.site .pg-export:focus-visible, .tg.site .ex-row:focus-visible { outline: 2px solid var(--hig-blue); outline-offset: 2px; }
+.tg.site .ex-list { display: flex; flex-direction: column; padding: 8px 12px 4px; overflow: auto; }
+.tg.site .ex-row { display: flex; align-items: center; gap: 14px; min-height: 60px; padding: 8px 10px; border: 0; border-radius: 14px; background: none; color: var(--hig-label); text-align: left; cursor: pointer; }
+.tg.site .ex-row:hover { background: var(--hig-fill); }
+.tg.site .ex-row svg { flex: none; color: var(--hig-blue); }
+.tg.site .ex-row b { display: block; font: 600 16px/21px var(--hig-font); }
+.tg.site .ex-row small { display: block; font: 400 13px/18px var(--hig-font); color: var(--hig-label2); }
+.tg.site .ex-said { min-height: 20px; margin: 0; padding: 0 22px calc(14px + env(safe-area-inset-bottom)); font: 500 14px/20px var(--hig-font); color: var(--hig-label2); }
+@media (min-width: 1024px) { .pg-sheet.ex-sheet[open] { align-items: center; } .tg.site .ex-sheet .pg-sheet-in { max-width: 460px; border-radius: 22px; } }
+
+@media print {
+  @page { margin: 18mm 16mm; }
+  html, body, .tg.site, .tg.site .tg-body, .tg.site .pg-wrap { background: #fff !important; color: #000 !important; height: auto !important; overflow: visible !important; position: static !important; }
+  .tg.site .sr-brand, .tg.site .sr-nav, .tg.site .sr-back, .tg.site .tg-modebar, .tg.site .tg-composer, .tg.site .ra, .tg.site .ra-stick .ra-row, .tg.site .ra-toc, .tg.site .ra-tools, .tg.site .pg-video, .tg.site .pg-export, .tg.site .bk-ask, .tg.site .bk-acts, .tg.site .bk-nav, .tg.site .bkr-bar, .tg.site .bkr-rail, .tg.site .ct-tools, .tg.site .ct-jump, .tg.site .bk-go, .tg.site .bb-bar, .tg.site .bb-panel, .tg.site .bb-side, .tg.site .bb-act, .tg.site .bb-nav, .tg.site .bb-after, .tg.site .bb-cited, .tg.site .bb-marks, .tg.site .bb-mk, .tg.site .bb-cls, .tg.site::before, .tg.site::after, dialog { display: none !important; }
+  .tg.site .tg-body { padding: 0 !important; }
+  .tg.site .pg-wrap { max-width: none !important; padding: 0 !important; margin: 0 !important; }
+  .tg.site .bb, .tg.site .bb-cols { display: block !important; position: static !important; height: auto !important; overflow: visible !important; padding: 0 !important; }
+  .tg.site .bb-text { max-width: none !important; font-size: 12pt !important; }
+  .tg.site .pg, .tg.site .pg *, .tg.site .bb-text, .tg.site .bb-text * { color: #000 !important; background: none !important; box-shadow: none !important; text-shadow: none !important; }
+  .tg.site .pg-cols, .tg.site .bk-cols, .tg.site .bkr-body { display: block !important; }
+  .tg.site .pg-side, .tg.site .bk-aside { position: static !important; max-height: none !important; overflow: visible !important; }
+  .tg.site .pg h1 { font-size: 24pt !important; line-height: 1.15 !important; }
+  .tg.site .pg-body, .tg.site .bk-text { font: 11.5pt/1.55 Georgia, "Times New Roman", serif !important; }
+  .tg.site .pg-kjv, .tg.site .pg-body blockquote, .tg.site q.pg-scr { color: #5a4300 !important; }
+  .tg.site .pg a { text-decoration: none !important; }
+  .tg.site .pg h2, .tg.site .pg h3 { break-after: avoid; }
+  .tg.site .pg p, .tg.site .pg li, .tg.site .pg blockquote, .tg.site .pg-ref, .tg.site .bk-moment { break-inside: avoid; }
+  .tg.site .bk-moments, .tg.site .bkr-strip { display: block !important; overflow: visible !important; height: auto !important; max-height: none !important; margin: 0 !important; }
+  .tg.site .bk-moment { width: auto !important; max-width: none !important; margin-bottom: 12pt; }
+  .tg.site .bk-thumb { display: none !important; }
+  .tg.site .bkr-pg { width: 100% !important; height: auto !important; padding: 0 !important; break-after: page; }
+  .tg.site .bkr-pg img { max-height: 250mm !important; width: auto !important; max-width: 100% !important; aspect-ratio: auto !important; }
+  .tg.site .pg::after, .tg.site .bb-text::after { content: "From " attr(data-source); display: block !important; margin-top: 18pt; padding-top: 8pt; border-top: 0.5pt solid #999; font: 9pt/1.4 Helvetica, Arial, sans-serif; color: #555 !important; }
+}

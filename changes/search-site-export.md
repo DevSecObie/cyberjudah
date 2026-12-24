@@ -1,0 +1,1 @@
+- Search site: an Export button on every page. Save as PDF through a print layout, download Markdown or plain text, copy the text, copy the link, or share.

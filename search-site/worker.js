@@ -17,7 +17,7 @@ const SECURITY = {
     "default-src 'self'",
     "script-src 'self' https://data.cyberjudah.io 'wasm-unsafe-eval'",
     "connect-src 'self' https://data.cyberjudah.io",
-    "img-src 'self' data: https://data.cyberjudah.io https://img.youtube.com https://i.ytimg.com",
+    "img-src 'self' data: https://data.cyberjudah.io https://img.youtube.com https://i.ytimg.com https://archive.org https://*.archive.org",
     "frame-src https://www.youtube-nocookie.com https://web.cyberjudah.io",
     "style-src 'self'",
     "frame-ancestors 'none'", "base-uri 'none'", "form-action 'self'",
