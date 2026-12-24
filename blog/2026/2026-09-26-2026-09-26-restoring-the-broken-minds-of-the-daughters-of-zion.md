@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 
 ## Scriptures Opened
 
-*[[10:23](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=623s)]* **In The News: Wisdom of the week: the bull, the dog, the pig and the owner** — Information distortion: by the time a word passes through four or five people it is something else; ask the person before you judge, because last week's lesson came back to him as something he never said.
+*[[10:46](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=646s)]* **In The News: Wisdom of the week: the bull, the dog, the pig and the owner** — Information distortion: by the time a word passes through four or five people it is something else; ask the person before you judge, because last week's lesson came back to him as something he never said.
 
 *[[19:13](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=1153s)]* **In The News: The thumbnail film for the class** — The serpent still speaks to the daughters of Zion through the screen, the music and the movement: you do not need a man, a home or the laws of God; and the fruit is homes divided and fathers pushed out. What is broken can be restored.
 
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 
 *[[32:41](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=1961s)]* **In The News: A mother filming the day she gives her seven-year-old up for adoption** — She feels nothing, is buying an RV and calls herself a free woman: that is the state of mind some sisters carry in with them.
 
-**[Hosea 4:6-8](/bible/hosea/4#v6)**  *[[35:08](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=2108s)]*
+**[Hosea 4:6-8](/bible/hosea/4#v6)**  *[[35:09](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=2109s)]*
 
 > <sup>[6](/bible/hosea/4#v6)</sup> My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children.
 
@@ -61,7 +61,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 - They set their heart on their iniquity: the heart is the mind, and it means you hear the scriptures and do not want to change; the same people then and now.
 
 
-**[Isaiah 29:13,16](/bible/isaiah/29#v13)**  *[[37:43](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=2263s)]*
+**[Isaiah 29:13,16](/bible/isaiah/29#v13)**  *[[38:18](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=2298s)]*
 
 - Our people draw near with the mouth and honour him with the lips, but the heart is far from him: you hear every Sabbath online and do nothing.
 
@@ -74,7 +74,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 - Your turning of things upside down shall be esteemed as the potter's clay: the Lord will turn it back the way it should be, and he does it through the men he sent to restore the sisters' broken minds.
 
 
-**[Isaiah 30:8-13](/bible/isaiah/30#v8)**  *[[42:59](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=2579s)]*
+**[Isaiah 30:8-13](/bible/isaiah/30#v8)**  *[[42:56](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=2576s)]*
 
 > <sup>[8](/bible/isaiah/30#v8)</sup> Now go, write it before them in a table, and note it in a book, that it may be for the time to come for ever and ever:
 >
@@ -97,14 +97,14 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 - Because they despise this word and trust in oppression, everything the white man taught, and want to stay there, this iniquity shall be as a breach ready to fall.
 
 
-**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[47:13](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=2833s)]*
+**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[47:35](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=2855s)]*
 
 > <sup>[29](/bible/deuteronomy/33#v29)</sup> Happy art thou, O Israel: who is like unto thee, O people saved by the Lord, the shield of thy help, and who is the sword of thy excellency! and thine enemies shall be found liars unto thee; and thou shalt tread upon their high places.
 
 - Thine enemies shall be found liars unto thee: everything that was taught to us was lies, meant to destroy us, and you cannot pick some of it to hold on to.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[48:06](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=2886s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[48:17](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=2897s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
@@ -115,7 +115,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 
 *[[49:56](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=2996s)]* **In The News: The eugenics tree and the Willie Lynch letter, brought by Captain Yahn** — The eugenics congresses of 1912 to 1932 in New York studied race crossing and how to control our people; the letter says to test the female in every way because she is the most important factor for good economics; postpartum depression did not exist in Jamaica or Haiti, and the point of last week was to see how deep Esau went so the sisters would believe him over the Bible.
 
-**[1 Timothy 2:15](/bible/1-timothy/2#v15)**  *[[55:55](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=3355s)]*
+**[1 Timothy 2:15](/bible/1-timothy/2#v15)**  *[[56:36](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=3396s)]*
 
 > <sup>[15](/bible/1-timothy/2#v15)</sup> Notwithstanding she shall be saved in childbearing, if they continue in faith and charity and holiness with sobriety.
 
@@ -131,7 +131,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 - Give none occasion to the adversary to speak reproachfully: the sisters are supposed to be a light to the world, not a voice for a woman who murdered her children.
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:00:26](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=3626s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:00:36](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=3636s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -140,7 +140,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 - Thy desire shall be to thy husband and he shall rule over thee: respect and honour your husband and have children, and that is being saved in childbearing.
 
 
-**[Genesis 35:16-18](/bible/genesis/35#v16)**  *[[1:03:09](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=3789s)]*
+**[Genesis 35:16-18](/bible/genesis/35#v16)**  *[[1:03:51](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=3831s)]*
 
 > <sup>[16](/bible/genesis/35#v16)</sup> And they journeyed from Beth–el; and there was but a little way to come to Ephrath: and Rachel travailed, and she had hard labour.
 >
@@ -153,7 +153,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 - She named him Ben-oni, son of my sorrow, with her last breath, and Jacob called him Benjamin, son of the right hand: he did not let her dying emotion name his son.
 
 
-**[Genesis 30:1-3](/bible/genesis/30#v1)**  *[[1:10:10](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=4210s)]*
+**[Genesis 30:1-3](/bible/genesis/30#v1)**  *[[1:11:07](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=4267s)]*
 
 - Rachel was favoured and beautiful, and beautiful women have issues and use their beauty to control brothers; she envied her sister and was depressed because she had no children.
 
@@ -168,14 +168,14 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 > <sup>[3](/bible/genesis/30#v3)</sup> And she said, Behold my maid Bilhah, go in unto her; and she shall bear upon my knees, that I may also have children by her.
 
 
-**[Matthew 12:37](/bible/matthew/12#v37)**  *[[1:13:03](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=4383s)]*
+**[Matthew 12:37](/bible/matthew/12#v37)**  *[[1:13:13](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=4393s)]*
 
 > <sup>[37](/bible/matthew/12#v37)</sup> For by thy words thou shalt be justified, and by thy words thou shalt be condemned.
 
 - By thy words thou shalt be condemned: you can call judgment on yourself, so be careful what you say and what you call to yourself, including the word depression.
 
 
-**[Proverbs 4:20-24](/bible/proverbs/4#v20)**  *[[1:15:58](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=4558s)]*
+**[Proverbs 4:20-24](/bible/proverbs/4#v20)**  *[[1:15:47](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=4547s)]*
 
 - Keep the words in the midst of thine heart, for they are life and health to all your flesh.
 
@@ -194,7 +194,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 > <sup>[24](/bible/proverbs/4#v24)</sup> Put away from thee a froward mouth, and perverse lips put far from thee.
 
 
-**[Proverbs 23:7](/bible/proverbs/23#v7)**  *[[1:18:42](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=4722s)]*
+**[Proverbs 23:7](/bible/proverbs/23#v7)**  *[[1:19:01](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=4741s)]*
 
 > <sup>[7](/bible/proverbs/23#v7)</sup> For as he thinketh in his heart, so is he: Eat and drink, saith he to thee; but his heart is not with thee.
 
@@ -205,7 +205,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 - Esau added the word depression to postpartum for psychological warfare and to sell medication; the difficulties after birth are real, but a husband cannot let his wife use them as an excuse to be evil in the house, and it is his job to guard her mind.
 
 
-**[Sirach 30:21-24](/bible/sirach/30#v21)**  *[[1:23:32](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=5012s)]*
+**[Sirach 30:21-24](/bible/sirach/30#v21)**  *[[1:23:37](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=5017s)]*
 
 > <sup>[21](/bible/sirach/30#v21)</sup> Give not over thy mind to heaviness, and afflict not thyself in thine own counsel.
 
@@ -226,21 +226,21 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 > <sup>[24](/bible/sirach/30#v24)</sup> Envy and wrath shorten the life, and carefulness bringeth age before the time.
 
 
-**[Proverbs 17:22](/bible/proverbs/17#v22)**  *[[1:30:39](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=5439s)]*
+**[Proverbs 17:22](/bible/proverbs/17#v22)**  *[[1:30:27](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=5427s)]*
 
 > <sup>[22](/bible/proverbs/17#v22)</sup> A merry heart doeth good like a medicine: but a broken spirit drieth the bones.
 
 - A merry heart doeth good like a medicine; a broken spirit dries the bones and makes you sick, even to mental illness.
 
 
-**[Nehemiah 8:10](/bible/nehemiah/8#v10)**  *[[1:30:39](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=5439s)]*
+**[Nehemiah 8:10](/bible/nehemiah/8#v10)**  *[[1:31:07](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=5467s)]*
 
 > <sup>[10](/bible/nehemiah/8#v10)</sup> Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the Lord is your strength.
 
 - The joy of the Lord is your strength: if you are always depressed you have no joy in the Lord; find joy, find something you love doing, and do not sit in the house saying woe is me.
 
 
-**[Proverbs 29:18](/bible/proverbs/29#v18)**  *[[1:37:19](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=5839s)]*
+**[Proverbs 29:18](/bible/proverbs/29#v18)**  *[[1:37:48](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=5868s)]*
 
 > <sup>[18](/bible/proverbs/29#v18)</sup> Where there is no vision, the people perish: but he that keepeth the law, happy is he.
 
@@ -251,7 +251,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 - Young sisters, learn herbs, learn Esau's medicine, learn to deliver children; terrible times are coming and you will bring forth the young prophets. Instead of hating the seer, set these things up and take them to another level.
 
 
-**[Psalms 50:21](/bible/psalms/50#v21)**  *[[1:38:21](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=5901s)]*
+**[Psalms 50:21](/bible/psalms/50#v21)**  *[[1:38:52](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=5932s)]*
 
 > <sup>[21](/bible/psalms/50#v21)</sup> These things hast thou done, and I kept silence; thou thoughtest that I was altogether such an one as thyself: but I will reprove thee, and set them in order before thine eyes.
 
@@ -260,7 +260,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 - Order is the household, men, woman, children, and it is also our own schools, our own doctors and medical teams, like the Black Panthers' clinics; the East Coast support system for sisters has to be much stronger, and love your neighbour as yourself makes it real.
 
 
-**[Deuteronomy 24:5](/bible/deuteronomy/24#v5)**  *[[1:42:42](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=6162s)]*
+**[Deuteronomy 24:5](/bible/deuteronomy/24#v5)**  *[[1:43:11](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=6191s)]*
 
 > <sup>[5](/bible/deuteronomy/24#v5)</sup> When a man hath taken a new wife, he shall not go out to war, neither shall he be charged with any business: but he shall be free at home one year, and shall cheer up his wife which he hath taken.
 
@@ -271,7 +271,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 - Take her out from time to time; help as much as you can, because the grandmother and the sisters who used to surround a new mother are not there and it is often the two of you alone; that stretch is a strain on her.
 
 
-**[Genesis 26:8](/bible/genesis/26#v8)**  *[[1:48:25](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=6505s)]*
+**[Genesis 26:8](/bible/genesis/26#v8)**  *[[1:49:08](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=6548s)]*
 
 > <sup>[8](/bible/genesis/26#v8)</sup> And it came to pass, when he had been there a long time, that Abimelech king of the Philistines looked out at a window, and saw, and, behold, Isaac was sporting with Rebekah his wife.
 
@@ -280,7 +280,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 - When she asks if she is fat after the birth, the answer is not yes; you are the one she trusts, and your word is what cheers her.
 
 
-**[Colossians 3:19](/bible/colossians/3#v19)**  *[[1:52:23](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=6743s)]*
+**[Colossians 3:19](/bible/colossians/3#v19)**  *[[1:53:10](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=6790s)]*
 
 > <sup>[19](/bible/colossians/3#v19)</sup> Husbands, love your wives, and be not bitter against them.
 
@@ -289,7 +289,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 - A womb needs time to heal, and what you work out between you is between you; kids change a marriage, and it is now about growth. These are the difficulties the brothers have to navigate and overcome.
 
 
-**[Ecclesiastes 9:9](/bible/ecclesiastes/9#v9)**  *[[1:55:13](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=6913s)]*
+**[Ecclesiastes 9:9](/bible/ecclesiastes/9#v9)**  *[[1:56:06](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=6966s)]*
 
 > <sup>[9](/bible/ecclesiastes/9#v9)</sup> Live joyfully with the wife whom thou lovest all the days of the life of thy vanity, which he hath given thee under the sun, all the days of thy vanity: for that is thy portion in this life, and in thy labour which thou takest under the sun.
 
@@ -298,7 +298,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 - She was eight and a half months pregnant on a ladder painting the kitchen, he shouted, she cried; the hormones and the emotion are real, and the man has to be patient and apologise, but a sister cannot use her hormones to be evil or disrespectful.
 
 
-**[Deuteronomy 28:28-29](/bible/deuteronomy/28#v28)**  *[[2:01:40](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=7300s)]*
+**[Deuteronomy 28:28-29](/bible/deuteronomy/28#v28)**  *[[2:02:19](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=7339s)]*
 
 > <sup>[28](/bible/deuteronomy/28#v28)</sup> The Lord shall smite thee with madness, and blindness, and astonishment of heart:
 
@@ -309,14 +309,14 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 > <sup>[29](/bible/deuteronomy/28#v29)</sup> And thou shalt grope at noonday, as the blind gropeth in darkness, and thou shalt not prosper in thy ways: and thou shalt be only oppressed and spoiled evermore, and no man shall save thee.
 
 
-**[Matthew 4:24](/bible/matthew/4#v24)**  *[[2:04:24](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=7464s)]*
+**[Matthew 4:24](/bible/matthew/4#v24)**  *[[2:04:46](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=7486s)]*
 
 > <sup>[24](/bible/matthew/4#v24)</sup> And his fame went throughout all Syria: and they brought unto him all sick people that were taken with divers diseases and torments, and those which were possessed with devils, and those which were lunatick, and those that had the palsy; and he healed them.
 
 - They brought to Christ the sick, those possessed with devils, the lunatic and those with the palsy: what Esau calls mental illness today, the Bible calls devils and unclean spirits.
 
 
-**[Matthew 17:14-21](/bible/matthew/17#v14)**  *[[2:05:20](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=7520s)]*
+**[Matthew 17:14-21](/bible/matthew/17#v14)**  *[[2:06:03](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=7563s)]*
 
 > <sup>[14](/bible/matthew/17#v14)</sup> And when they were come to the multitude, there came to him a certain man, kneeling down to him, and saying,
 >
@@ -345,7 +345,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 - Do not get off your medication if your faith is not there; men will rise up among us whom God will use to heal the sick, the autistic and those who lost their minds, and it will shock many.
 
 
-**[Luke 4:18](/bible/luke/4#v18)**  *[[2:21:35](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=8495s)]*
+**[Luke 4:18](/bible/luke/4#v18)**  *[[2:21:47](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=8507s)]*
 
 > <sup>[18](/bible/luke/4#v18)</sup> The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised,
 
@@ -356,7 +356,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 - Liberal sisters have crept in unawares and wait to marry a brother; one who had been a lesbian married, hated the brother and the baby, and went back. Those offended by last week's lesson can leave, because what was said is that postpartum is not to be used to justify evil.
 
 
-**[Psalms 147:3](/bible/psalms/147#v3)**  *[[2:29:29](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=8969s)]*
+**[Psalms 147:3](/bible/psalms/147#v3)**  *[[2:30:20](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=9020s)]*
 
 > <sup>[3](/bible/psalms/147#v3)</sup> He healeth the broken in heart, and bindeth up their wounds.
 
@@ -365,14 +365,14 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 - A man who lost his mind, chased by police, hearing and seeing things, fasted five days with him; the bishop said he was crazy, and you would never tell it now. God heals mental illness, but stay on your medication until your faith is there, and someone who comes around acting crazy is put out of the school.
 
 
-**[Wisdom of Solomon 16:12](/bible/wisdom-of-solomon/16#v12)**  *[[2:32:55](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=9175s)]*
+**[Wisdom of Solomon 16:12](/bible/wisdom-of-solomon/16#v12)**  *[[2:33:40](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=9220s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/16#v12)</sup> For it was neither herb, nor mollifying plaister, that restored them to health: but thy word, O Lord, which healeth all things.
 
 - It was neither herb nor mollifying plaster that restored them to health, but thy word, O Lord, which healeth all things: all things means all things, and a sister with postpartum difficulties is healed by the word, not licensed by them to be evil.
 
 
-**[Matthew 9:20-22](/bible/matthew/9#v20)**  *[[2:35:55](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=9355s)]*
+**[Matthew 9:20-22](/bible/matthew/9#v20)**  *[[2:36:13](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=9373s)]*
 
 > <sup>[20](/bible/matthew/9#v20)</sup> And, behold, a woman, which was diseased with an issue of blood twelve years, came behind him, and touched the hem of his garment:
 >
@@ -389,7 +389,7 @@ tags: ["IUIC in the ClassRoom", "faith", "health", "marriage-family", "mental-he
 
 ## In Closing
 
-*[[2:36:48](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=9408s)]* Sisters, get your mind right, and let's build this nation.
+*[[2:37:20](https://www.youtube.com/watch?v=yRPiKi_Q6LU&t=9440s)]* Sisters, get your mind right, and let's build this nation.
 
 ## Announcements & References
 

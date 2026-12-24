@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "christ", "heaven-hell", "passover-feasts", "sab
 
 ## Introduction
 
-*[[9:34](https://www.youtube.com/watch?v=W71b00kgk0E&t=574s)]* On the first night of the feast of tabernacles, kept in the booths in the wilderness, the Deacon taught what the feast is a shadow of: Israel brought out of America back into the wilderness to dwell in booths again, and the goodly boughs that stand for the immortal body, the heavenly tabernacle, lost after Adam's sin and given back on the eighth day.
+*[[11:47](https://www.youtube.com/watch?v=W71b00kgk0E&t=707s)]* On the first night of the feast of tabernacles, kept in the booths in the wilderness, the Deacon taught what the feast is a shadow of: Israel brought out of America back into the wilderness to dwell in booths again, and the goodly boughs that stand for the immortal body, the heavenly tabernacle, lost after Adam's sin and given back on the eighth day.
 
 ## Scriptures Opened
 
-**[Psalms 50:19-21](/bible/psalms/50#v19)**  *[[15:59](https://www.youtube.com/watch?v=W71b00kgk0E&t=959s)]*
+**[Psalms 50:19-21](/bible/psalms/50#v19)**  *[[16:03](https://www.youtube.com/watch?v=W71b00kgk0E&t=963s)]*
 
 > <sup>[19](/bible/psalms/50#v19)</sup> Thou givest thy mouth to evil, and thy tongue frameth deceit.
 >
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "christ", "heaven-hell", "passover-feasts", "sab
 - The kingdom of heaven is about order and structure, so stop being late, take your life serious and learn order now.
 
 
-**[Jeremiah 16:13-16](/bible/jeremiah/16#v13)**  *[[24:27](https://www.youtube.com/watch?v=W71b00kgk0E&t=1467s)]*
+**[Jeremiah 16:13-16](/bible/jeremiah/16#v13)**  *[[24:32](https://www.youtube.com/watch?v=W71b00kgk0E&t=1472s)]*
 
 > <sup>[13](/bible/jeremiah/16#v13)</sup> Therefore will I cast you out of this land into a land that ye know not, neither ye nor your fathers; and there shall ye serve other gods day and night; where I will not shew you favour.
 >
@@ -61,7 +61,7 @@ tags: ["IUIC in the ClassRoom", "christ", "heaven-hell", "passover-feasts", "sab
 - Being brought back into our land is what deliverance, the so-called rapture, is about.
 
 
-**[Ezekiel 20:33-38](/bible/ezekiel/20#v33)**  *[[27:50](https://www.youtube.com/watch?v=W71b00kgk0E&t=1670s)]*
+**[Ezekiel 20:33-38](/bible/ezekiel/20#v33)**  *[[27:55](https://www.youtube.com/watch?v=W71b00kgk0E&t=1675s)]*
 
 > <sup>[33](/bible/ezekiel/20#v33)</sup> As I live, saith the Lord God, surely with a mighty hand, and with a stretched out arm, and with fury poured out, will I rule over you:
 >
@@ -112,7 +112,7 @@ tags: ["IUIC in the ClassRoom", "christ", "heaven-hell", "passover-feasts", "sab
     In that day Christ is the fountain for sin; the idols, false prophets and unclean spirit are cut off, and a son that prophesies lies is put to death by his own parents.
 
 
-**[Zechariah 14:16-19](/bible/zechariah/14#v16)**  *[[45:13](https://www.youtube.com/watch?v=W71b00kgk0E&t=2713s)]*
+**[Zechariah 14:16-19](/bible/zechariah/14#v16)**  *[[45:17](https://www.youtube.com/watch?v=W71b00kgk0E&t=2717s)]*
 
 > <sup>[16](/bible/zechariah/14#v16)</sup> And it shall come to pass, that every one that is left of all the nations which came against Jerusalem shall even go up from year to year to worship the King, the Lord of hosts, and to keep the feast of tabernacles.
 >
@@ -145,7 +145,7 @@ tags: ["IUIC in the ClassRoom", "christ", "heaven-hell", "passover-feasts", "sab
     In the last days Israel is established above every nation and all nations flow to it, but first they must be judged and rebuked.
 
 
-**[1 Corinthians 10:1-10](/bible/1-corinthians/10#v1)**  *[[58:01](https://www.youtube.com/watch?v=W71b00kgk0E&t=3481s)]*
+**[1 Corinthians 10:1-10](/bible/1-corinthians/10#v1)**  *[[58:03](https://www.youtube.com/watch?v=W71b00kgk0E&t=3483s)]*
 
 > <sup>[1](/bible/1-corinthians/10#v1)</sup> Moreover, brethren, I would not that ye should be ignorant, how that all our fathers were under the cloud, and all passed through the sea;
 >
@@ -242,7 +242,7 @@ tags: ["IUIC in the ClassRoom", "christ", "heaven-hell", "passover-feasts", "sab
     The enemies who would not have him reign are the rebels in the wilderness that will not listen to the men Christ sets up.
 
 
-**[Colossians 2:16-17](/bible/colossians/2#v16)**  *[[1:19:36](https://www.youtube.com/watch?v=W71b00kgk0E&t=4776s)]*
+**[Colossians 2:16-17](/bible/colossians/2#v16)**  *[[1:19:39](https://www.youtube.com/watch?v=W71b00kgk0E&t=4779s)]*
 
 > <sup>[16](/bible/colossians/2#v16)</sup> Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days:
 >
@@ -259,7 +259,7 @@ tags: ["IUIC in the ClassRoom", "christ", "heaven-hell", "passover-feasts", "sab
     There are wondrous things in the law, even in how we keep tabernacles, and God must open your eyes to see them; none of the feasts were commanded for no reason.
 
 
-**[Leviticus 23:1-3](/bible/leviticus/23#v1)**  *[[1:22:12](https://www.youtube.com/watch?v=W71b00kgk0E&t=4932s)]*
+**[Leviticus 23:1-3](/bible/leviticus/23#v1)**  *[[1:22:14](https://www.youtube.com/watch?v=W71b00kgk0E&t=4934s)]*
 
 > <sup>[1](/bible/leviticus/23#v1)</sup> And the Lord spake unto Moses, saying,
 >
@@ -302,7 +302,7 @@ tags: ["IUIC in the ClassRoom", "christ", "heaven-hell", "passover-feasts", "sab
     Believers enter into rest, a certain place; the rest that remains to the people of God is the kingdom, where we cease from our works.
 
 
-**[2 Peter 1:14-15](/bible/2-peter/1#v14)**  *[[1:31:34](https://www.youtube.com/watch?v=W71b00kgk0E&t=5494s)]*
+**[2 Peter 1:14-15](/bible/2-peter/1#v14)**  *[[1:31:36](https://www.youtube.com/watch?v=W71b00kgk0E&t=5496s)]*
 
 > <sup>[14](/bible/2-peter/1#v14)</sup> Knowing that shortly I must put off this my tabernacle, even as our Lord Jesus Christ hath shewed me.
 >
@@ -313,7 +313,7 @@ tags: ["IUIC in the ClassRoom", "christ", "heaven-hell", "passover-feasts", "sab
 - Christ showed him he was going to die; this flesh must die to put off the tabernacle, which scripture calls transfiguration.
 
 
-**[Leviticus 23:34-36](/bible/leviticus/23#v34)**  *[[1:33:29](https://www.youtube.com/watch?v=W71b00kgk0E&t=5609s)]*
+**[Leviticus 23:34-36](/bible/leviticus/23#v34)**  *[[1:33:33](https://www.youtube.com/watch?v=W71b00kgk0E&t=5613s)]*
 
 > <sup>[34](/bible/leviticus/23#v34)</sup> Speak unto the children of Israel, saying, The fifteenth day of this seventh month shall be the feast of tabernacles for seven days unto the Lord.
 >
@@ -328,7 +328,7 @@ tags: ["IUIC in the ClassRoom", "christ", "heaven-hell", "passover-feasts", "sab
 - The first day and the eighth day are holy convocations; what those two days mean comes later in the class.
 
 
-**[Leviticus 23:39-41](/bible/leviticus/23#v39)**  *[[1:35:06](https://www.youtube.com/watch?v=W71b00kgk0E&t=5706s)]*
+**[Leviticus 23:39-41](/bible/leviticus/23#v39)**  *[[1:35:10](https://www.youtube.com/watch?v=W71b00kgk0E&t=5710s)]*
 
 > <sup>[39](/bible/leviticus/23#v39)</sup> Also in the fifteenth day of the seventh month, when ye have gathered in the fruit of the land, ye shall keep a feast unto the Lord seven days: on the first day shall be a sabbath, and on the eighth day shall be a sabbath.
 >
@@ -496,7 +496,7 @@ tags: ["IUIC in the ClassRoom", "christ", "heaven-hell", "passover-feasts", "sab
 
 ## In Closing
 
-*[[2:22:06](https://www.youtube.com/watch?v=W71b00kgk0E&t=8526s)]* God shall wipe away all tears and there shall be no more death, because we got back our tabernacle from heaven. Happy tabernacles.
+*[[2:22:17](https://www.youtube.com/watch?v=W71b00kgk0E&t=8537s)]* God shall wipe away all tears and there shall be no more death, because we got back our tabernacle from heaven. Happy tabernacles.
 
 ## Announcements & References
 

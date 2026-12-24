@@ -64,7 +64,7 @@ Then the article on the trad wives, dated August 10th, 2025. Notice the writer i
 
 <div class="reading">
 
-Reading from an article dated August 10th, 2025, *Would You Be Happier as a Trad Wife? The Research Behind the Trad Wife Movement*  *[[19:46](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=1186s)]*
+Reading from an article dated August 10th, 2025, *Would You Be Happier as a Trad Wife? The Research Behind the Trad Wife Movement*  *[[19:54](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=1194s)]*
 
 > The recent media coverage of social media mega-influencer Hannah Neilman of the Ballerina Farm has brought the trad wife movement into the spotlight and raised the question of whether women like Hannah are as happy as they portray themselves on social media. Could this life really be a blissful escape from the modern grind? Or is it all a facade? Are these women really happy in their traditional marriages? Or have they been manipulated into a life of thankless unpaid labor?
 
@@ -165,7 +165,7 @@ Reading from an article dated August 10th, 2025, *Would You Be Happier as a Trad
 
 ## Scriptures Opened
 
-**[Genesis 2:18](/bible/genesis/2#v18)**  *[[33:32](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=2012s)]*
+**[Genesis 2:18](/bible/genesis/2#v18)**  *[[34:19](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=2059s)]*
 
 > <sup>[18](/bible/genesis/2#v18)</sup> And the Lord God said, It is not good that the man should be alone; I will make him an help meet for him.
 
@@ -181,7 +181,7 @@ Reading from an article dated August 10th, 2025, *Would You Be Happier as a Trad
 
 - Her strength operates with order. She has her role, she has her strength, she has her gifts that God gave her to fulfil in the nation and in the marriage, but it has to be with order.
 
-**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[38:28](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=2308s)]*
+**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[39:08](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=2348s)]*
 
 > <sup>[3](/bible/1-corinthians/11#v3)</sup> But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God.
 
@@ -279,7 +279,7 @@ Reading from a graphic of a wife at work on her husband  *[[48:32](https://www.y
 
 </div>
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[49:01](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=2941s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[49:09](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=2949s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -291,7 +291,7 @@ Reading from a graphic of a wife at work on her husband  *[[48:32](https://www.y
 
 - The article stated the trad wife said that I do not have to think. The man leads, the woman follows. It does not get any simpler than that. You complicate it. When you go away from that, marriages suffer, because it is against nature as God intended marriage to be.
 
-**[Ephesians 1:9-10](/bible/ephesians/1#v9)**  *[[52:04](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=3124s)]*
+**[Ephesians 1:9-10](/bible/ephesians/1#v9)**  *[[52:10](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=3130s)]*
 
 > <sup>[9](/bible/ephesians/1#v9)</sup> Having made known unto us the mystery of his will, according to his good pleasure which he hath purposed in himself:
 
@@ -327,7 +327,7 @@ Reading from a graphic of a wife at work on her husband  *[[48:32](https://www.y
 
 > <sup>[24](/bible/ephesians/5#v24)</sup> Therefore as the church is subject unto Christ, so let the wives be to their own husbands in every thing.
 
-**[Ephesians 5:33](/bible/ephesians/5#v33)**  *[[57:39](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=3459s)]*
+**[Ephesians 5:33](/bible/ephesians/5#v33)**  *[[58:11](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=3491s)]*
 
 > <sup>[33](/bible/ephesians/5#v33)</sup> Nevertheless let every one of you in particular so love his wife even as himself; and the wife see that she reverence her husband.
 
@@ -335,7 +335,7 @@ Reading from a graphic of a wife at work on her husband  *[[48:32](https://www.y
 
 <div class="reading">
 
-Reading from a dictionary entry on submission  *[[58:32](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=3512s)]*
+Reading from a dictionary entry on submission  *[[58:34](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=3514s)]*
 
 > Submission. An act or instance of submitting or yielding control to a more powerful or authoritative entity.
 
@@ -372,7 +372,7 @@ Reading from a dictionary entry on reverence  *[[1:01:04](https://www.youtube.co
 </div>
 
 
-**[Genesis 31:35](/bible/genesis/31#v35)**  *[[1:03:24](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=3804s)]*
+**[Genesis 31:35](/bible/genesis/31#v35)**  *[[1:03:45](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=3825s)]*
 
 > <sup>[35](/bible/genesis/31#v35)</sup> And she said to her father, Let it not displease my lord that I cannot rise up before thee; for the custom of women is upon me. And he searched, but found not the images.
 
@@ -422,7 +422,7 @@ Reading from a dictionary entry on cleave  *[[1:08:59](https://www.youtube.com/w
 
 </div>
 
-**[Genesis 2:24](/bible/genesis/2#v24)**  *[[1:09:22](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=4162s)]*
+**[Genesis 2:24](/bible/genesis/2#v24)**  *[[1:09:25](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=4165s)]*
 
 > <sup>[24](/bible/genesis/2#v24)</sup> Therefore shall a man leave his father and his mother, and shall cleave unto his wife: and they shall be one flesh.
 
@@ -437,7 +437,7 @@ Reading from a dictionary entry on cleave  *[[1:08:59](https://www.youtube.com/w
 
 - The point really being is that the husband and wife function as one. They are supposed to be a team. What it really means to cleave is that one affects the other, whether for good or whether for bad.
 
-**[Ephesians 5:31-33](/bible/ephesians/5#v31)**  *[[1:11:57](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=4317s)]*
+**[Ephesians 5:31-33](/bible/ephesians/5#v31)**  *[[1:12:10](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=4330s)]*
 
 - For this cause shall a man leave his father and mother, and shall be joined unto his wife, and they two shall be one flesh. So he is basically paraphrasing what we read in Genesis.
 
@@ -457,7 +457,7 @@ Reading from a dictionary entry on cleave  *[[1:08:59](https://www.youtube.com/w
 
 > <sup>[33](/bible/ephesians/5#v33)</sup> Nevertheless let every one of you in particular so love his wife even as himself; and the wife see that she reverence her husband.
 
-**[1 Peter 3:1-2](/bible/1-peter/3#v1)**  *[[1:14:22](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=4462s)]*
+**[1 Peter 3:1-2](/bible/1-peter/3#v1)**  *[[1:15:14](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=4514s)]*
 
 > <sup>[1](/bible/1-peter/3#v1)</sup> Likewise, ye wives, be in subjection to your own husbands; that, if any obey not the word, they also may without the word be won by the conversation of the wives;
 >
@@ -479,7 +479,7 @@ Reading from a dictionary entry on cleave  *[[1:08:59](https://www.youtube.com/w
 
 - Blame not before thou hast examined the truth: understand first, and then rebuke. A husband should understand his wife, inasmuch as we should understand the motivations of why people do certain things — then we are better equipped to make judgment. So we should want to understand.
 
-**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[1:18:50](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=4730s)]*
+**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[1:19:46](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=4786s)]*
 
 > <sup>[7](/bible/1-peter/3#v7)</sup> Likewise, ye husbands, dwell with them according to knowledge, giving honour unto the wife, as unto the weaker vessel, and as being heirs together of the grace of life; that your prayers be not hindered.
 
@@ -495,7 +495,7 @@ Reading from a dictionary entry on cleave  *[[1:08:59](https://www.youtube.com/w
 
 - So it does not mean you give the same energy back. But do not add to the situation, because usually when that happens it is because you feel hurt. So you react like a little child in your immaturity, and you try to hurt her back, and now you create this cycle, and what you have done is widen the division in the home and given place to the devil.
 
-**[Ephesians 4:26-27](/bible/ephesians/4#v26)**  *[[1:21:02](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=4862s)]*
+**[Ephesians 4:26-27](/bible/ephesians/4#v26)**  *[[1:21:39](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=4899s)]*
 
 > <sup>[26](/bible/ephesians/4#v26)</sup> Be ye angry, and sin not: let not the sun go down upon your wrath:
 >
@@ -515,7 +515,7 @@ Reading from a dictionary entry on cleave  *[[1:08:59](https://www.youtube.com/w
 
 - It is another saying that Bishop Nathanyel has when it comes to judgments: if you take the feelings out of it and you take the emotions out of it and you go by what the scripture says, then it all makes sense. I know it is easier said than done, especially when it is people close to you. A lot of times we will do judgment, we want to understand why somebody did something, and then they still get judged, because that is order, that is the way God said things have got to be. But what understanding does is open the door of compassion for us to try to gain you back.
 
-**[Proverbs 14:1](/bible/proverbs/14#v1)**  *[[1:25:01](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=5101s)]*
+**[Proverbs 14:1](/bible/proverbs/14#v1)**  *[[1:25:26](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=5126s)]*
 
 > <sup>[1](/bible/proverbs/14#v1)</sup> Every wise woman buildeth her house: but the foolish plucketh it down with her hands.
 
@@ -529,13 +529,13 @@ Reading from a dictionary entry on cleave  *[[1:08:59](https://www.youtube.com/w
 
 - So what you have got to ask yourself is, what am I building? Not, what did it take for me to respond this way to the man that is supposed to be my head, whom I am supposed to reverence and submit to as unto the Lord. What am I building right now? Because once you understand it, now you need to make the choice: am I going to build, or am I going to tear down? And as a wife and helpmeet, to be a pillar of rest means you do not let that thing get torn down, and you certainly do not do it yourself.
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:27:34](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=5254s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:28:25](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=5305s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
 - Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates? Christ is in you except you are reprobate. Meaning that spirit is there, but you have to take these steps to see which one is going to show forth in action.
 
-**[Galatians 6:4](/bible/galatians/6#v4)**  *[[1:28:25](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=5305s)]*
+**[Galatians 6:4](/bible/galatians/6#v4)**  *[[1:28:58](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=5338s)]*
 
 > <sup>[4](/bible/galatians/6#v4)</sup> But let every man prove his own work, and then shall he have rejoicing in himself alone, and not in another.
 
@@ -545,7 +545,7 @@ Reading from a dictionary entry on cleave  *[[1:08:59](https://www.youtube.com/w
 
 - You can be one hundred percent right about the problem and wrong in your response to the problem. Again, it is not justification. It does not excuse it.
 
-**[1 Peter 3:3-4](/bible/1-peter/3#v3)**  *[[1:29:18](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=5358s)]*
+**[1 Peter 3:3-4](/bible/1-peter/3#v3)**  *[[1:30:24](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=5424s)]*
 
 > <sup>[3](/bible/1-peter/3#v3)</sup> Whose adorning let it not be that outward adorning of plaiting the hair, and of wearing of gold, or of putting on of apparel;
 >
@@ -563,7 +563,7 @@ Reading from a dictionary entry on cleave  *[[1:08:59](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from a dictionary entry on self-discipline  *[[1:32:51](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=5571s)]*
+Reading from a dictionary entry on self-discipline  *[[1:32:48](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=5568s)]*
 
 > Self-discipline: discipline and training of oneself,
 
@@ -607,7 +607,7 @@ Reading from a passage pulled up on submission and sarcasm  *[[1:38:28](https://
 
 </div>
 
-**[Sirach 26:13-16](/bible/sirach/26#v13)**  *[[1:39:08](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=5948s)]*
+**[Sirach 26:13-16](/bible/sirach/26#v13)**  *[[1:39:31](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=5971s)]*
 
 > <sup>[13](/bible/sirach/26#v13)</sup> The grace of a wife delighteth her husband, and her discretion will fatten his bones.
 >
@@ -677,7 +677,7 @@ Reading from a dictionary entry on grace and gracious  *[[1:43:03](https://www.y
 
 - Discreet means prudent and discerning: you are able to speak and act with sound judgment. You learn not to be sarcastic, not to be questioning, not to be disrespectful. Silent goes into quiet and peaceable: you are not always arguing, you do not want to quarrel, you are not ruled by the need to say something. It does not mean mute — now if your husband likes mute, adapt to him. Loving means showing affection, goodwill and devoted care to your husband, however he likes to be cared for. You have got to learn that, not the way you think. Well instructed means your mind and your spirit is governed by those principles, by those commandments. Shamefaced: having a proper sense of shame, not brazen — you are not shamefaced when you start talking all extra and aggressive. Faithful means trustworthy, loyal, dependable to him. Continent goes into being self-disciplined, self-controlled and restrained, especially in your appetites, your passions and your conduct. And orderly: well-arranged and disciplined, including the ordering of the house. It is a very rare man that is all right with a messy home. Most men are built for order. That is why we like to see the schools a certain way, we like to see our homes a certain way.
 
-**[Proverbs 31:26](/bible/proverbs/31#v26)**  *[[1:48:28](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=6508s)]*
+**[Proverbs 31:26](/bible/proverbs/31#v26)**  *[[1:49:10](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=6550s)]*
 
 > <sup>[26](/bible/proverbs/31#v26)</sup> She openeth her mouth with wisdom; and in her tongue is the law of kindness.
 
@@ -685,7 +685,7 @@ Reading from a dictionary entry on grace and gracious  *[[1:43:03](https://www.y
 
 - It did not say kindness. It said the law of kindness. That is your chaste conversation coupled with fear. This is your requirement as a wife to her husband. It is disciplined speech versus that uncontrolled, contentious tongue that you have.
 
-**[Sirach 26:24-26](/bible/sirach/26#v24)**  *[[1:49:22](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=6562s)]*
+**[Sirach 26:24-26](/bible/sirach/26#v24)**  *[[1:50:35](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=6635s)]*
 
 > <sup>[24](/bible/sirach/26#v24)</sup> A dishonest woman contemneth shame: but an honest woman will reverence her husband.
 >
@@ -727,7 +727,7 @@ Reading from the same graphic, on the contrary spirit · read by Tobias  *[[1:53
 
 </div>
 
-**[Proverbs 21:9](/bible/proverbs/21#v9)**  *[[1:54:15](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=6855s)]*
+**[Proverbs 21:9](/bible/proverbs/21#v9)**  *[[1:54:57](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=6897s)]*
 
 > <sup>[9](/bible/proverbs/21#v9)</sup> It is better to dwell in a corner of the housetop, than with a brawling woman in a wide house.
 
@@ -735,13 +735,13 @@ Reading from the same graphic, on the contrary spirit · read by Tobias  *[[1:53
 
 - That is why you know brothers be like, damn, I have got to go home. That is foul, that you have got to deal with that. And you have not got an attic, you have got a one-bedroom apartment — so you are sitting on the corner of the couch as far away from her as possible.
 
-**[Proverbs 25:24](/bible/proverbs/25#v24)**  *[[1:55:06](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=6906s)]*
+**[Proverbs 25:24](/bible/proverbs/25#v24)**  *[[1:54:57](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=6897s)]*
 
 > <sup>[24](/bible/proverbs/25#v24)</sup> It is better to dwell in the corner of the housetop, than with a brawling woman and in a wide house.
 
 - It is better to dwell in the corner of the housetop, than with a brawling woman and in a wide house. Oh, there it is again. Why are almost exactly the same words written twice? Because it is twice as nice, to understand that that is facts. That is the truth.
 
-**[Proverbs 27:15-16](/bible/proverbs/27#v15)**  *[[1:55:58](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=6958s)]*
+**[Proverbs 27:15-16](/bible/proverbs/27#v15)**  *[[1:56:22](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=6982s)]*
 
 > <sup>[15](/bible/proverbs/27#v15)</sup> A continual dropping in a very rainy day and a contentious woman are alike.
 >
@@ -761,7 +761,7 @@ Reading from a dictionary entry on contentious  *[[1:57:02](https://www.youtube.
 
 </div>
 
-**[Proverbs 30:21-23](/bible/proverbs/30#v21)**  *[[1:58:04](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=7084s)]*
+**[Proverbs 30:21-23](/bible/proverbs/30#v21)**  *[[1:59:28](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=7168s)]*
 
 > <sup>[21](/bible/proverbs/30#v21)</sup> For three things the earth is disquieted, and for four which it cannot bear:
 >
@@ -859,7 +859,7 @@ Reading from a dictionary entry on odious  *[[2:00:18](https://www.youtube.com/w
 >
 > <sup>[25](/bible/proverbs/31#v25)</sup> Strength and honour are her clothing; and she shall rejoice in time to come.
 
-**[1 Samuel 25:32-33](/bible/1-samuel/25#v32)**  *[[2:09:45](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=7785s)]*
+**[1 Samuel 25:32-33](/bible/1-samuel/25#v32)**  *[[2:10:02](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=7802s)]*
 
 > <sup>[32](/bible/1-samuel/25#v32)</sup> And David said to Abigail, Blessed be the Lord God of Israel, which sent thee this day to meet me:
 >
@@ -877,7 +877,7 @@ Reading from a dictionary entry on odious  *[[2:00:18](https://www.youtube.com/w
 
 - And then the argument was, well, what if the husband is wrong? What if he is in sin? That goes back to what I said earlier: the subjection in all things is not that he can tell you to sin. That is the one line, and it makes sense — it says obey God. But it is funny how they will use that and say I have got to listen to my husband who said do this, which was a sin, but then will not apply the behaviours, the laws she needs to apply as a wife, and therefore she is in sin. It is a sin, sisters, if you do not apply the laws of a wife. Every time you are disrespectful to him, every time you speak out of turn, every time you abandon those principles, you are in sin. And remember, you do not justify sin. There is no context for justification of sin.
 
-**[Ephesians 5:23-26](/bible/ephesians/5#v23)**  *[[2:11:37](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=7897s)]*
+**[Ephesians 5:23-26](/bible/ephesians/5#v23)**  *[[2:12:37](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=7957s)]*
 
 > <sup>[23](/bible/ephesians/5#v23)</sup> For the husband is the head of the wife, even as Christ is the head of the church: and he is the saviour of the body.
 
@@ -925,7 +925,7 @@ Reading from a graphic summary of the husband's and the wife's responsibilities 
 
 </div>
 
-**[Ephesians 6:10-12](/bible/ephesians/6#v10)**  *[[2:17:21](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=8241s)]*
+**[Ephesians 6:10-12](/bible/ephesians/6#v10)**  *[[2:19:38](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=8378s)]*
 
 > <sup>[10](/bible/ephesians/6#v10)</sup> Finally, my brethren, be strong in the Lord, and in the power of his might.
 >
@@ -945,7 +945,7 @@ Reading from a graphic summary of the husband's and the wife's responsibilities 
 
 - So we have to maintain and hold up that unity and that oneness in Christ. We have to stand for the brotherhood. We have to stand for ourselves as individuals. We have to stand not just for our individual marriages, but for marriage — especially in this world. Remember the article about the trad wives? The only reason that is even a thing is because people have fornication and whoring heavy in the earth.
 
-**[Ephesians 6:13-16](/bible/ephesians/6#v13)**  *[[2:21:45](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=8505s)]*
+**[Ephesians 6:13-16](/bible/ephesians/6#v13)**  *[[2:22:31](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=8551s)]*
 
 > <sup>[13](/bible/ephesians/6#v13)</sup> Wherefore take unto you the whole armour of God, that ye may be able to withstand in the evil day, and having done all, to stand.
 >
@@ -965,7 +965,7 @@ Reading from a graphic summary of the husband's and the wife's responsibilities 
 
 - Above all, taking the shield of faith, wherewith ye shall be able to quench all the fiery darts of the wicked. Think about the shields. Individually they protect you, they stop all those darts. But one of the things they were famous for was the phalanx — in Rome they call it the testudo, the same thing as the Greek phalanx. Those shields could defend the individual, but in such a way that when we are unified it created a wall, an armed body of believers, a shell. Remember the movie 300 when they did that shell with all the shields. He is giving you that visual against those fiery darts of division, doubt, accusation, all the things we have read up until this point that divide us. He says, no, everybody keep their shield.
 
-**[Ephesians 6:17](/bible/ephesians/6#v17)**  *[[2:26:48](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=8808s)]*
+**[Ephesians 6:17](/bible/ephesians/6#v17)**  *[[2:26:59](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=8819s)]*
 
 > <sup>[17](/bible/ephesians/6#v17)</sup> And take the helmet of salvation, and the sword of the Spirit, which is the word of God:
 
@@ -973,7 +973,7 @@ Reading from a graphic summary of the husband's and the wife's responsibilities 
 
 - And the sword of the Spirit, which is the word of God. Overall, the word of God exposes and strikes down lies.
 
-**[Hebrews 4:12](/bible/hebrews/4#v12)**  *[[2:27:38](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=8858s)]*
+**[Hebrews 4:12](/bible/hebrews/4#v12)**  *[[2:27:55](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=8875s)]*
 
 > <sup>[12](/bible/hebrews/4#v12)</sup> For the word of God is quick, and powerful, and sharper than any twoedged sword, piercing even to the dividing asunder of soul and spirit, and of the joints and marrow, and is a discerner of the thoughts and intents of the heart.
 
@@ -987,7 +987,7 @@ Reading from a graphic summary of the husband's and the wife's responsibilities 
 
 - Remember, we started all the way in the beginning: examine yourself whether you be in the faith. It says Christ is in there, unless you are reprobate, meaning void of God and understanding. You talk about living by the word of God, but you do not.
 
-**[Ephesians 6:18](/bible/ephesians/6#v18)**  *[[2:29:37](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=8977s)]*
+**[Ephesians 6:18](/bible/ephesians/6#v18)**  *[[2:29:41](https://www.youtube.com/watch?v=BcG8X9aUt8s&t=8981s)]*
 
 > <sup>[18](/bible/ephesians/6#v18)</sup> Praying always with all prayer and supplication in the Spirit, and watching thereunto with all perseverance and supplication for all saints;
 

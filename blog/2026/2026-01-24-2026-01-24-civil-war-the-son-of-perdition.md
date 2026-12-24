@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "anger", "egypt"
 
 ## Scriptures Opened
 
-**[Obadiah 1:1](/bible/obadiah/1#v1)**  *[[8:03](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=483s)]*
+**[Obadiah 1:1](/bible/obadiah/1#v1)**  *[[8:22](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=502s)]*
 
 > <sup>[1](/bible/obadiah/1#v1)</sup> The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "anger", "egypt"
 - God made the land small among the heathen and greatly despised. The pride of their heart says, who shall bring me down?
 
 
-**[Isaiah 14:3](/bible/isaiah/14#v3)**  *[[10:03](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=603s)]*
+**[Isaiah 14:3](/bible/isaiah/14#v3)**  *[[11:00](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=660s)]*
 
 > <sup>[3](/bible/isaiah/14#v3)</sup> And it shall come to pass in the day that the Lord shall give thee rest from thy sorrow, and from thy fear, and from the hard bondage wherein thou wast made to serve,
 
@@ -39,7 +39,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "anger", "egypt"
 - America is the golden city, the richest nation, and the oppressor. It will oppress all nations, Europe included, not only the Israelites within it.
 
 
-**[Jeremiah 50:23](/bible/jeremiah/50#v23)**  *[[12:52](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=772s)]*
+**[Jeremiah 50:23](/bible/jeremiah/50#v23)**  *[[13:25](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=805s)]*
 
 > <sup>[23](/bible/jeremiah/50#v23)</sup> How is the hammer of the whole earth cut asunder and broken! how is Babylon become a desolation among the nations!
 
@@ -52,7 +52,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "anger", "egypt"
     Babylon hath been a golden cup in the Lord's hand; the nations have drunken of her wine, therefore the nations are mad.
 
 
-**[Revelation 17:16](/bible/revelation/17#v16)**  *[[18:36](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=1116s)]*
+**[Revelation 17:16](/bible/revelation/17#v16)**  *[[18:55](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=1135s)]*
 
 > <sup>[16](/bible/revelation/17#v16)</sup> And the ten horns which thou sawest upon the beast, these shall hate the whore, and shall make her desolate and naked, and shall eat her flesh, and burn her with fire.
 
@@ -63,7 +63,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "anger", "egypt"
 
 *[[22:19](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=1339s)]* **In The News: A British opposition leader calls Trump a gangster and a bully for threatening tariffs on Britain and seven European allies unless he gets Greenland; a European lawmaker calls for a United States of Europe with its own army.** — Revelation 17:16 says the ten horns shall hate the whore. The alliance between Europe and America is falling apart as prophesied.
 
-**[Acts 18:1](/bible/acts/18#v1)**  *[[27:46](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=1666s)]*
+**[Acts 18:1](/bible/acts/18#v1)**  *[[28:22](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=1702s)]*
 
 > <sup>[1](/bible/acts/18#v1)</sup> After these things Paul departed from Athens, and came to Corinth;
 
@@ -78,7 +78,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "anger", "egypt"
     Paul calls Priscilla and Aquila his helpers, who laid down their own necks for his life.
 
 
-**[Luke 12:7](/bible/luke/12#v7)**  *[[34:55](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=2095s)]*
+**[Luke 12:7](/bible/luke/12#v7)**  *[[35:15](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=2115s)]*
 
 > <sup>[7](/bible/luke/12#v7)</sup> But even the very hairs of your head are all numbered. Fear not therefore: ye are of more value than many sparrows.
 
@@ -99,7 +99,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "anger", "egypt"
 
 *[[1:00:28](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=3628s)]* **In The News: Federal crews remove plaques about the nine people George Washington enslaved at the President's House in Philadelphia.** — It was never only about Mexicans or Venezuelans. The affliction will reach all twelve tribes, and Judah will bring them together.
 
-**[Isaiah 30:1](/bible/isaiah/30#v1)**  *[[1:03:54](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=3834s)]*
+**[Isaiah 30:1](/bible/isaiah/30#v1)**  *[[1:04:23](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=3863s)]*
 
 > <sup>[1](/bible/isaiah/30#v1)</sup> Woe to the rebellious children, saith the Lord, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin:
 
@@ -112,7 +112,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "anger", "egypt"
 
 *[[1:09:27](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=4167s)]* **In The News: A white preacher says 90 to 95 percent of Black churches are heretical and Black Christians should find a white church.** — This is the oppressor Black Christians trust in. Isaiah 30:12 calls it trusting in oppression.
 
-**[Isaiah 30:20](/bible/isaiah/30#v20)**  *[[1:12:31](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=4351s)]*
+**[Isaiah 30:20](/bible/isaiah/30#v20)**  *[[1:13:05](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=4385s)]*
 
 > <sup>[20](/bible/isaiah/30#v20)</sup> And though the Lord give you the bread of adversity, and the water of affliction, yet shall not thy teachers be removed into a corner any more, but thine eyes shall see thy teachers:
 
@@ -121,7 +121,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "anger", "egypt"
 - In their affliction the people will hear, this is the way, walk ye in it. They will cast away their silver crosses and golden Jesus pieces as a menstruous cloth. Anger at what is happening must go into teaching.
 
 
-**[Isaiah 19:1](/bible/isaiah/19#v1)**  *[[1:19:15](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=4755s)]*
+**[Isaiah 19:1](/bible/isaiah/19#v1)**  *[[1:20:08](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=4808s)]*
 
 > <sup>[1](/bible/isaiah/19#v1)</sup> The burden of Egypt. Behold, the Lord rideth upon a swift cloud, and shall come into Egypt: and the idols of Egypt shall be moved at his presence, and the heart of Egypt shall melt in the midst of it.
 
@@ -136,7 +136,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "anger", "egypt"
 
 *[[1:53:20](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=6800s)]* **In The News: Reports say California may withhold federal taxes if Trump cuts its funding, a poll finds most Californians think the state would do better alone, and blue states discuss a soft secession.** — State against state is forming. Israel chooses neither party but the Lord's side.
 
-**[Daniel 2:40](/bible/daniel/2#v40)**  *[[2:04:07](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=7447s)]*
+**[Daniel 2:40](/bible/daniel/2#v40)**  *[[2:05:04](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=7504s)]*
 
 > <sup>[40](/bible/daniel/2#v40)</sup> And the fourth kingdom shall be strong as iron: forasmuch as iron breaketh in pieces and subdueth all things: and as iron that breaketh all these, shall it break in pieces and bruise.
 
@@ -149,7 +149,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "anger", "egypt"
     Every kingdom divided against itself is brought to desolation; if Satan be divided against himself, how shall his kingdom stand?
 
 
-**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[2:11:34](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=7894s)]*
+**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[2:11:46](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=7906s)]*
 
 > <sup>[4](/bible/isaiah/14#v4)</sup> That thou shalt take up this proverb against the king of Babylon, and say, How hath the oppressor ceased! the golden city ceased!
 
@@ -158,7 +158,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "anger", "egypt"
 - Thou hast destroyed thy land and slain thy people. America will kill its own citizens in civil war, as in the 1860s, and will kill Israel's teachers too.
 
 
-**[Jeremiah 51:35](/bible/jeremiah/51#v35)**  *[[2:20:33](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=8433s)]*
+**[Jeremiah 51:35](/bible/jeremiah/51#v35)**  *[[2:21:04](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=8464s)]*
 
 > <sup>[35](/bible/jeremiah/51#v35)</sup> The violence done to me and to my flesh be upon Babylon, shall the inhabitant of Zion say; and my blood upon the inhabitants of Chaldea, shall Jerusalem say.
 
@@ -173,7 +173,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "anger", "egypt"
     Flee from the land of the north; deliver thyself, O Zion, that dwellest with the daughter of Babylon.
 
 
-**[Jeremiah 51:46](/bible/jeremiah/51#v46)**  *[[2:24:25](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=8665s)]*
+**[Jeremiah 51:46](/bible/jeremiah/51#v46)**  *[[2:25:11](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=8711s)]*
 
 > <sup>[46](/bible/jeremiah/51#v46)</sup> And lest your heart faint, and ye fear for the rumour that shall be heard in the land; a rumour shall both come one year, and after that in another year shall come a rumour, and violence in the land, ruler against ruler.
 
@@ -188,7 +188,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "anger", "egypt"
     Ye shall hear of wars and rumours of wars.
 
 
-**[2 Esdras 15:16](/bible/2-esdras/15#v16)**  *[[2:28:55](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=8935s)]*
+**[2 Esdras 15:16](/bible/2-esdras/15#v16)**  *[[2:29:23](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=8963s)]*
 
 > <sup>[16](/bible/2-esdras/15#v16)</sup> For there shall be sedition among men, and invading one another; they shall not regard their kings nor princes, and the course of their actions shall stand in their power.
 
@@ -222,7 +222,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "anger", "egypt"
 
 ## In Closing
 
-*[[2:38:16](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=9496s)]* Civil war is coming to this place before God pours out his wrath. Prepare your mind and spirit, deliver your soul, and choose the Lord's side.
+*[[2:38:59](https://www.youtube.com/watch?v=V9oc-I5QZjQ&t=9539s)]* Civil war is coming to this place before God pours out his wrath. Prepare your mind and spirit, deliver your soul, and choose the Lord's side.
 
 ## Announcements & References
 

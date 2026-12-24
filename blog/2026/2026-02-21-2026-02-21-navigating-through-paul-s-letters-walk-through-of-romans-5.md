@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "passover-feasts", "purpose",
 
 ## Scriptures Opened
 
-**[2 Peter 3:15-18](/bible/2-peter/3#v15)**  *[[6:39](https://www.youtube.com/watch?v=OKnkK-FyKyQ&t=399s)]*
+**[2 Peter 3:15-18](/bible/2-peter/3#v15)**  *[[8:12](https://www.youtube.com/watch?v=OKnkK-FyKyQ&t=492s)]*
 
 > <sup>[15](/bible/2-peter/3#v15)</sup> And account that the longsuffering of our Lord is salvation; even as our beloved brother Paul also according to the wisdom given unto him hath written unto you;
 >
@@ -50,7 +50,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "passover-feasts", "purpose",
     Witnessing both to small and great, saying none other things than those which the prophets and Moses did say should come. Acts 28:23: persuading them concerning Jesus out of the law of Moses and out of the prophets. Paul's letters are 99.9 percent law and prophets; the rest, like the unbelieving wife departing, is the wisdom given him for that time, because under Moses she got death.
 
 
-**[Romans 4:1-8](/bible/romans/4#v1)**  *[[14:41](https://www.youtube.com/watch?v=OKnkK-FyKyQ&t=881s)]*
+**[Romans 4:1-8](/bible/romans/4#v1)**  *[[14:45](https://www.youtube.com/watch?v=OKnkK-FyKyQ&t=885s)]*
 
 > <sup>[1](/bible/romans/4#v1)</sup> What shall we say then that Abraham our father, as pertaining to the flesh, hath found?
 >
@@ -87,7 +87,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "passover-feasts", "purpose",
     He that despised Moses' law died without mercy under two or three witnesses. Under Moses there was no grace: sins like breaking the Sabbath, homosexuality, and idolatry had no animal, and refusing to sacrifice at all meant death. You were indebted to continual offerings.
 
 
-**[Romans 4:19-25](/bible/romans/4#v19)**  *[[32:28](https://www.youtube.com/watch?v=OKnkK-FyKyQ&t=1948s)]*
+**[Romans 4:19-25](/bible/romans/4#v19)**  *[[32:26](https://www.youtube.com/watch?v=OKnkK-FyKyQ&t=1946s)]*
 
 > <sup>[19](/bible/romans/4#v19)</sup> And being not weak in faith, he considered not his own body now dead, when he was about an hundred years old, neither yet the deadness of Sara’s womb:
 >
@@ -142,7 +142,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "passover-feasts", "purpose",
     In the Lord shall all the seed of Israel be justified, and shall glory. Not all the seed of Israel and anybody else, not the good nations, not the individual heathens with black friends. My righteous servant justifies many by dying on the cross for all twelve tribes.
 
 
-**[Romans 5:1-11](/bible/romans/5#v1)**  *[[46:23](https://www.youtube.com/watch?v=OKnkK-FyKyQ&t=2783s)]*
+**[Romans 5:1-11](/bible/romans/5#v1)**  *[[46:48](https://www.youtube.com/watch?v=OKnkK-FyKyQ&t=2808s)]*
 
 > <sup>[1](/bible/romans/5#v1)</sup> Therefore being justified by faith, we have peace with God through our Lord Jesus Christ:
 >
@@ -197,11 +197,11 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "passover-feasts", "purpose",
     They brought forth the he goats for the sin offering, and the priests killed them, and they made reconciliation with their blood upon the altar, to make an atonement for all Israel, for the king commanded the burnt offering and the sin offering for all Israel. All twelve, because Hezekiah was bringing them back together, with the strangers who showed up for Passover. Reconciliation and atonement were through animals, and Christ's body replaced them; atonement, reconciliation, and justification are three words for the same thing, for the same people, with the same God.
 
 
-*[[59:23](https://www.youtube.com/watch?v=OKnkK-FyKyQ&t=3563s)]* **In The News: The dictionary entry for atonement: reparation for a wrong or injury; in Christian theology the reconciliation of God and humankind; from the English at onement.** — Here comes the nonsense: God was never at one with all humankind. At-one-ment is joining two sticks together, the two kingdoms of Ephesians 2:14, back into one.
+*[[59:29](https://www.youtube.com/watch?v=OKnkK-FyKyQ&t=3569s)]* **In The News: The dictionary entry for atonement: reparation for a wrong or injury; in Christian theology the reconciliation of God and humankind; from the English at onement.** — Here comes the nonsense: God was never at one with all humankind. At-one-ment is joining two sticks together, the two kingdoms of Ephesians 2:14, back into one.
 
-*[[1:03:23](https://www.youtube.com/watch?v=OKnkK-FyKyQ&t=3803s)]* **In The News: The thesaurus for reconciliation: the restoration of friendly relations; reuniting, reunion, reconcilement, appeasement, propitiation, resolution, settlement, agreement, harmonization.** — Restoration, reunion, reuniting. Propitiation is in the Bible too. You cannot reunite with someone you were never united with.
+*[[1:03:25](https://www.youtube.com/watch?v=OKnkK-FyKyQ&t=3805s)]* **In The News: The thesaurus for reconciliation: the restoration of friendly relations; reuniting, reunion, reconcilement, appeasement, propitiation, resolution, settlement, agreement, harmonization.** — Restoration, reunion, reuniting. Propitiation is in the Bible too. You cannot reunite with someone you were never united with.
 
-**[Romans 3:8-20](/bible/romans/3#v8)**  *[[1:05:15](https://www.youtube.com/watch?v=OKnkK-FyKyQ&t=3915s)]*
+**[Romans 3:8-20](/bible/romans/3#v8)**  *[[1:06:18](https://www.youtube.com/watch?v=OKnkK-FyKyQ&t=3978s)]*
 
 > <sup>[8](/bible/romans/3#v8)</sup> And not rather, (as we be slanderously reported, and as some affirm that we say,) Let us do evil, that good may come? whose damnation is just.
 >
@@ -393,7 +393,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "passover-feasts", "purpose",
 
 ## In Closing
 
-*[[2:03:22](https://www.youtube.com/watch?v=OKnkK-FyKyQ&t=7402s)]* I could wish that myself were accursed from Christ for my brethren, my kinsmen according to the flesh, who are Israelites: to whom pertaineth the adoption, the atonement and reconciliation, and the glory, the justification of Isaiah 45, and the covenants, and the giving of the law, and the service of God, and the promises of Abraham, Isaac, and Jacob; whose are the fathers, and of whom as concerning the flesh Christ came, who is over all, God blessed for ever. Christ came for Israel. Shalom, happy Sabbath.
+*[[2:03:28](https://www.youtube.com/watch?v=OKnkK-FyKyQ&t=7408s)]* I could wish that myself were accursed from Christ for my brethren, my kinsmen according to the flesh, who are Israelites: to whom pertaineth the adoption, the atonement and reconciliation, and the glory, the justification of Isaiah 45, and the covenants, and the giving of the law, and the service of God, and the promises of Abraham, Isaac, and Jacob; whose are the fathers, and of whom as concerning the flesh Christ came, who is over all, God blessed for ever. Christ came for Israel. Shalom, happy Sabbath.
 
 ## Announcements & References
 

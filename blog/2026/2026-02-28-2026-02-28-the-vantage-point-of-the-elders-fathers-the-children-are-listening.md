@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "discipline", "faith", "sexual-purity"]
 
 ## Introduction
 
-*[[5:41](https://www.youtube.com/watch?v=e6T83y297Cc&t=341s)]* The vantage point of the elders and fathers, part two: the children are listening. Continuing last week's class, Bishop Yawasap explains why the elders pass down their experience filtered through the Bible: the enemy's objective was always to cut the fathers off so every generation starts from the bottom, and Christianity did to the black mind what chattel slavery failed to do. The elders' job is to set up organizational foundations, real institutions where faith is validated by works, to operate as a nation now while the Lord rises up to the prey, to seize the time, to be warriors against sinful impulses in the sanctuary, and to guard the daughters and discipline the sons. Footage from the Bronx basement drills, the Saving Sarah's Daughters seminar in Cameroon, the Rasheem Carter rally, and the marriages done right shows the results of the children listening.
+*[[7:20](https://www.youtube.com/watch?v=e6T83y297Cc&t=440s)]* The vantage point of the elders and fathers, part two: the children are listening. Continuing last week's class, Bishop Yawasap explains why the elders pass down their experience filtered through the Bible: the enemy's objective was always to cut the fathers off so every generation starts from the bottom, and Christianity did to the black mind what chattel slavery failed to do. The elders' job is to set up organizational foundations, real institutions where faith is validated by works, to operate as a nation now while the Lord rises up to the prey, to seize the time, to be warriors against sinful impulses in the sanctuary, and to guard the daughters and discipline the sons. Footage from the Bronx basement drills, the Saving Sarah's Daughters seminar in Cameroon, the Rasheem Carter rally, and the marriages done right shows the results of the children listening.
 
 ## Scriptures Opened
 
-*[[6:52](https://www.youtube.com/watch?v=e6T83y297Cc&t=412s)]* **In The News: Last week's thumbnail, The Fathers Have Spoken, and today's, The Children Are Listening.** — The elders and fathers are the leadership and counsellors bringing their experience and the historical accounts to the new generation so they do not repeat our mistakes. That is what nationhood is about: educating the next wave of leaders, families, and nation.
+*[[7:39](https://www.youtube.com/watch?v=e6T83y297Cc&t=459s)]* **In The News: Last week's thumbnail, The Fathers Have Spoken, and today's, The Children Are Listening.** — The elders and fathers are the leadership and counsellors bringing their experience and the historical accounts to the new generation so they do not repeat our mistakes. That is what nationhood is about: educating the next wave of leaders, families, and nation.
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[15:42](https://www.youtube.com/watch?v=e6T83y297Cc&t=942s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[16:06](https://www.youtube.com/watch?v=e6T83y297Cc&t=966s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "faith", "sexual-purity"]
 - Bishop Nathanyel said in his interviews that IUIC began because our people need spiritual correction from the Bible, the commandments, not a carnal movement. Our minds were sickened in slavery and had to be rebooted and transformed, and the only thing that transforms is the laws of God. We stand on the elders' shoulders, and really on the shoulders of Christ, and now you are to stand on ours and take this gospel further.
 
 
-**[James 2:14-17](/bible/james/2#v14)**  *[[27:04](https://www.youtube.com/watch?v=e6T83y297Cc&t=1624s)]*
+**[James 2:14-17](/bible/james/2#v14)**  *[[27:43](https://www.youtube.com/watch?v=e6T83y297Cc&t=1663s)]*
 
 > <sup>[14](/bible/james/2#v14)</sup> What doth it profit, my brethren, though a man say he hath faith, and have not works? can faith save him?
 >
@@ -63,7 +63,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "faith", "sexual-purity"]
     Faith is the substance of things hoped for, the evidence of things not seen. Substance is what you can touch. The student crossing campus with his T-squares and architect tubes has no degree yet, but the works of his mind tell you where he is going; that is how faith is validated by action. The Lord called the earth earth while it was without form and void because it existed in his mind, then the Spirit moved on the elements and formed it, and he compared the light to what he imagined and saw that it was good. Sisters do the same in the mirror, and walk away when the image matches the one in their mind. That is the power we have, and our elders were cut off from teaching us basics like that.
 
 
-**[Zephaniah 3:8](/bible/zephaniah/3#v8)**  *[[41:59](https://www.youtube.com/watch?v=e6T83y297Cc&t=2519s)]*
+**[Zephaniah 3:8](/bible/zephaniah/3#v8)**  *[[42:36](https://www.youtube.com/watch?v=e6T83y297Cc&t=2556s)]*
 
 > <sup>[8](/bible/zephaniah/3#v8)</sup> Therefore wait ye upon me, saith the Lord, until the day that I rise up to the prey: for my determination is to gather the nations, that I may assemble the kingdoms, to pour upon them mine indignation, even all my fierce anger: for all the earth shall be devoured with the fire of my jealousy.
 
@@ -99,7 +99,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "faith", "sexual-purity"]
 
 *[[1:13:06](https://www.youtube.com/watch?v=e6T83y297Cc&t=4386s)]* **In The News: A captain on the 1960s film How to Sell to the Negro.** — The sales psychologists said negroes have lacked recognition, so give them recognition and they will buy anything. That is why we kill each other over sneakers and jackets: I am validated because I have this on, and nothing if I take it off. We spend trillions and do not own a factory to make toilet paper.
 
-**[Exodus 22:2](/bible/exodus/22#v2)**  *[[1:18:47](https://www.youtube.com/watch?v=e6T83y297Cc&t=4727s)]*
+**[Exodus 22:2](/bible/exodus/22#v2)**  *[[1:19:04](https://www.youtube.com/watch?v=e6T83y297Cc&t=4744s)]*
 
 > <sup>[2](/bible/exodus/22#v2)</sup> If a thief be found breaking up, and be smitten that he die, there shall no blood be shed for him.
 
@@ -129,7 +129,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "faith", "sexual-purity"]
 
 *[[1:29:27](https://www.youtube.com/watch?v=e6T83y297Cc&t=5367s)]* **In The News: A video of children trapped in a grocery store after stealing, cursing and threatening to break the door.** — A mother and a father produced that. Without laws and guidance, if you marry the wrong man or woman, this is who you bail out of booking. That is what unclean children look like, and many end up in the psychiatric hospital's quiet room or dead before twenty. Prove properly; if you will not guide children, do not have them.
 
-**[Leviticus 19:29](/bible/leviticus/19#v29)**  *[[1:38:03](https://www.youtube.com/watch?v=e6T83y297Cc&t=5883s)]*
+**[Leviticus 19:29](/bible/leviticus/19#v29)**  *[[1:38:28](https://www.youtube.com/watch?v=e6T83y297Cc&t=5908s)]*
 
 > <sup>[29](/bible/leviticus/19#v29)</sup> Do not prostitute thy daughter, to cause her to be a whore; lest the land fall to whoredom, and the land become full of wickedness.
 
@@ -150,7 +150,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "faith", "sexual-purity"]
 
 *[[1:53:36](https://www.youtube.com/watch?v=e6T83y297Cc&t=6816s)]* **In The News: The Saving Sarah's Daughters seminar with high school girls in Yaoundé, Cameroon: modesty, emotional management, promiscuity, marriage, broken homes, self-confidence, skin bleaching, and jealousy, answered from the scriptures.** — A little girl holding the flyer under her chin, fully engaged. The girls looked at the covered sisters from the States like aliens and kept them outside two more hours asking questions. If we were a group of faith and no works, this word would never have reached her.
 
-*[[1:59:37](https://www.youtube.com/watch?v=e6T83y297Cc&t=7177s)]* **In The News: Drone pictures of the long train of brothers in the streets, and a graphic of the iceberg.** — Most of these men were slated to be drug dealers, murderers, locked up, homosexuals, and baby daddies. You see the finished product, not the dedication, habits, sacrifice, failure, and persistence beneath the tip of the iceberg over decades.
+*[[1:59:39](https://www.youtube.com/watch?v=e6T83y297Cc&t=7179s)]* **In The News: Drone pictures of the long train of brothers in the streets, and a graphic of the iceberg.** — Most of these men were slated to be drug dealers, murderers, locked up, homosexuals, and baby daddies. You see the finished product, not the dedication, habits, sacrifice, failure, and persistence beneath the tip of the iceberg over decades.
 
 *[[2:03:29](https://www.youtube.com/watch?v=e6T83y297Cc&t=7409s)]* **In The News: Footage from the basement on Pauling Avenue in the Bronx: Captain Shem drilling brothers. No man should be able to break you by getting in your head; this is supposed to be uncomfortable; when I look at column three I should see one face; everybody on the deck, we move together.** — This is where the thousands in the street started. Standing at attention hardens you against impulses so that physical discipline transcends to mental and spiritual discipline; one brother out of line and everybody feels it, because what you do affects everybody else. He was personifying sin, trying to get in your head. Mothers, do not be afraid to send your sons into this.
 
@@ -158,7 +158,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "faith", "sexual-purity"]
 
 *[[2:18:38](https://www.youtube.com/watch?v=e6T83y297Cc&t=8318s)]* **In The News: The Rasheem Carter rally in Taylorsville, Mississippi, and the medical examiner unable to determine a cause of death.** — The brothers jumped out of the cars and got into formation, and a sister from Houston whose nephew was also killed ran after them live on TikTok, overwhelmed to see black men on one accord. His mother Tiffany Carter was left a sawed-open skull and cannot give him a proper burial. He would be thirty this year. Whether in the truth or not, he is an Israelite. We are also against the violence we do to each other.
 
-*[[2:22:40](https://www.youtube.com/watch?v=e6T83y297Cc&t=8560s)]* **In The News: The IUIC recruitment video: the revolution will be televised, but first it must start within, in the mind; building back our families, communities, and nation; saving our daughters and molding our boys; an organized nation, not an organization.** — Join the movement, join the mission, join the fight.
+*[[2:24:09](https://www.youtube.com/watch?v=e6T83y297Cc&t=8649s)]* **In The News: The IUIC recruitment video: the revolution will be televised, but first it must start within, in the mind; building back our families, communities, and nation; saving our daughters and molding our boys; an organized nation, not an organization.** — Join the movement, join the mission, join the fight.
 
 *[[2:28:37](https://www.youtube.com/watch?v=e6T83y297Cc&t=8917s)]* **In The News: Pictures of marriages done right, rolling as the class closes.** — People taken from the dregs and set right according to the Bible, with a nation behind them to counsel when there is trouble in the flesh. This is what brothers and sisters should aspire to, and what is ahead when we follow the commandments.
 
@@ -181,7 +181,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "faith", "sexual-purity"]
 
 ## In Closing
 
-*[[2:28:37](https://www.youtube.com/watch?v=e6T83y297Cc&t=8917s)]* The vantage point of the elders and fathers has been spoken, and now the children are listening. These marriages were done right, people taken from the dregs and set right according to the Bible, with a nation behind them to counsel and bring solutions when there is trouble in the flesh. That is what a nation is; we have been used to individual thinking and never educated to operate as one. This is what is ahead of us when we follow God's commandments. When you turn your back on this and lie on the Bible to please your sin, we cannot help you; let the Lord deal with you, and when your mind is right we can take it from there. This work is too serious to get emotional about this brother or that sister. If you want to deal right, we will deal right; otherwise move, we have work to do.
+*[[2:28:55](https://www.youtube.com/watch?v=e6T83y297Cc&t=8935s)]* The vantage point of the elders and fathers has been spoken, and now the children are listening. These marriages were done right, people taken from the dregs and set right according to the Bible, with a nation behind them to counsel and bring solutions when there is trouble in the flesh. That is what a nation is; we have been used to individual thinking and never educated to operate as one. This is what is ahead of us when we follow God's commandments. When you turn your back on this and lie on the Bible to please your sin, we cannot help you; let the Lord deal with you, and when your mind is right we can take it from there. This work is too serious to get emotional about this brother or that sister. If you want to deal right, we will deal right; otherwise move, we have work to do.
 
 ## Announcements & References
 

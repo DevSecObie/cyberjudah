@@ -21,7 +21,7 @@ What a warm reception coming back to Babylon the great. The name of today's less
 
 ## Scriptures Opened
 
-**[Matthew 1:17, 21](/bible/matthew/1#v17)**  *[[16:56](https://www.youtube.com/watch?v=93fP6cddXrs&t=1016s)]*
+**[Matthew 1:17, 21](/bible/matthew/1#v17)**  *[[17:08](https://www.youtube.com/watch?v=93fP6cddXrs&t=1028s)]*
 
 > <sup>[17](/bible/matthew/1#v17)</sup> So all the generations from Abraham to David are fourteen generations; and from David until the carrying away into Babylon are fourteen generations; and from the carrying away into Babylon unto Christ are fourteen generations.
 >
@@ -30,13 +30,13 @@ What a warm reception coming back to Babylon the great. The name of today's less
 - All the generations from Abraham to David are fourteen generations, from David until the carrying away into Babylon fourteen generations, and from the carrying away into Babylon unto Christ fourteen generations. Prior to the Babylonian captivity you had the Assyrian captivity, and from Babylon to Christ you have the Persia Media captivity, the Greek captivity, and then Rome. Christ was born in the Roman captivity.
 - Thou shalt call his name Jesus, for he shall save his people from their sins. Why did we need saving? Because of the captivities: sin is the reason we went into Babylon, into Persia Media, into Greece, and finally into Rome. Sin has always been our problem.
 
-**[Matthew 15:24](/bible/matthew/15#v24)**  *[[18:56](https://www.youtube.com/watch?v=93fP6cddXrs&t=1136s)]*
+**[Matthew 15:24](/bible/matthew/15#v24)**  *[[19:03](https://www.youtube.com/watch?v=93fP6cddXrs&t=1143s)]*
 
 > <sup>[24](/bible/matthew/15#v24)</sup> But he answered and said, I am not sent but unto the lost sheep of the house of Israel.
 
 - I am not sent but unto the lost sheep of the house of Israel. That verse proves he came for the Israelites, the same way the angel said he shall save his people. There are no contradictions in the book; the contradictions come from the doctrines of men.
 
-**[Matthew 24:29-31](/bible/matthew/24#v29)**  *[[19:37](https://www.youtube.com/watch?v=93fP6cddXrs&t=1177s)]*
+**[Matthew 24:29-31](/bible/matthew/24#v29)**  *[[19:50](https://www.youtube.com/watch?v=93fP6cddXrs&t=1190s)]*
 
 > <sup>[29](/bible/matthew/24#v29)</sup> Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light, and the stars shall fall from heaven, and the powers of the heavens shall be shaken:
 
@@ -54,7 +54,7 @@ What a warm reception coming back to Babylon the great. The name of today's less
 >
 > <sup>[31](/bible/matthew/24#v31)</sup> And he shall send his angels with a great sound of a trumpet, and they shall gather together his elect from the four winds, from one end of heaven to the other.
 
-**[Psalms 50:4-5](/bible/psalms/50#v4)**  *[[21:32](https://www.youtube.com/watch?v=93fP6cddXrs&t=1292s)]*
+**[Psalms 50:4-5](/bible/psalms/50#v4)**  *[[22:31](https://www.youtube.com/watch?v=93fP6cddXrs&t=1351s)]*
 
 > <sup>[4](/bible/psalms/50#v4)</sup> He shall call to the heavens from above, and to the earth, that he may judge his people.
 
@@ -70,7 +70,7 @@ What a warm reception coming back to Babylon the great. The name of today's less
 
 > <sup>[5](/bible/psalms/50#v5)</sup> Gather my saints together unto me; those that have made a covenant with me by sacrifice.
 
-**[Isaiah 43:3-7](/bible/isaiah/43#v3)**  *[[23:38](https://www.youtube.com/watch?v=93fP6cddXrs&t=1418s)]*
+**[Isaiah 43:3-7](/bible/isaiah/43#v3)**  *[[23:54](https://www.youtube.com/watch?v=93fP6cddXrs&t=1434s)]*
 
 > <sup>[3](/bible/isaiah/43#v3)</sup> For I am the Lord thy God, the Holy One of Israel, thy Saviour: I gave Egypt for thy ransom, Ethiopia and Seba for thee.
 
@@ -120,7 +120,7 @@ What a warm reception coming back to Babylon the great. The name of today's less
 >
 > <sup>[15](/bible/acts/2#v15)</sup> For these are not drunken, as ye suppose, seeing it is but the third hour of the day.
 
-**[Acts 20:1-5](/bible/acts/20#v1)**  *[[29:42](https://www.youtube.com/watch?v=93fP6cddXrs&t=1782s)]*
+**[Acts 20:1-5](/bible/acts/20#v1)**  *[[29:59](https://www.youtube.com/watch?v=93fP6cddXrs&t=1799s)]*
 
 > <sup>[1](/bible/acts/20#v1)</sup> And after the uproar was ceased, Paul called unto him the disciples, and embraced them, and departed for to go into Macedonia.
 >
@@ -141,14 +141,14 @@ What a warm reception coming back to Babylon the great. The name of today's less
 
 - This is what the churches stay confused on. The Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, even wood and stone. We would worship wood, the wooden cross, and the stone of the Kaaba. This scattering was the result of breaking God's commandments.
 
-**[James 1:1](/bible/james/1#v1)**  *[[32:06](https://www.youtube.com/watch?v=93fP6cddXrs&t=1926s)]*
+**[James 1:1](/bible/james/1#v1)**  *[[32:16](https://www.youtube.com/watch?v=93fP6cddXrs&t=1936s)]*
 
 > <sup>[1](/bible/james/1#v1)</sup> James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting.
 
 - James writes to the twelve tribes which are scattered abroad. Even in the New Testament it tells you the twelve tribes were scattered; they would not be sitting in the land of Israel.
 - Captain Shay said it in the war room: what we did this past Passover is like throwing a stone into the water. We land in these countries and teach the gospel, and there is a spiritual ripple effect. You might not be able to see it, but the effects will be made manifest.
 
-**[Psalms 106:34-35](/bible/psalms/106#v34)**  *[[32:35](https://www.youtube.com/watch?v=93fP6cddXrs&t=1955s)]*
+**[Psalms 106:34-35](/bible/psalms/106#v34)**  *[[33:08](https://www.youtube.com/watch?v=93fP6cddXrs&t=1988s)]*
 
 > <sup>[34](/bible/psalms/106#v34)</sup> They did not destroy the nations, concerning whom the Lord commanded them:
 
@@ -156,7 +156,7 @@ What a warm reception coming back to Babylon the great. The name of today's less
 
 > <sup>[35](/bible/psalms/106#v35)</sup> But were mingled among the heathen, and learned their works.
 
-**[Isaiah 11:10-12](/bible/isaiah/11#v10)**  *[[34:07](https://www.youtube.com/watch?v=93fP6cddXrs&t=2047s)]*
+**[Isaiah 11:10-12](/bible/isaiah/11#v10)**  *[[34:10](https://www.youtube.com/watch?v=93fP6cddXrs&t=2050s)]*
 
 > <sup>[10](/bible/isaiah/11#v10)</sup> And in that day there shall be a root of Jesse, which shall stand for an ensign of the people; to it shall the Gentiles seek: and his rest shall be glorious.
 >
@@ -168,7 +168,7 @@ What a warm reception coming back to Babylon the great. The name of today's less
 - The Lord shall set his hand again the second time to recover the remnant of his people from Assyria, from Egypt, from Pathros in Sudan, from Cush in Ethiopia, from Elam toward Iran, Pakistan, and India, from Shinar in Iraq, from Hamath in Syria, and from the islands of the sea: Puerto Rico, Jamaica, Haiti, and the thousands of inhabited Melanesian islands.
 - Verse 12 identifies the Gentiles of verse 10: he shall assemble the outcasts of Israel, and gather together the dispersed of Judah from the four corners of the earth. Saying that the people in the land today are our people is erroneous and non biblical.
 
-**[Zephaniah 3:10-13](/bible/zephaniah/3#v10)**  *[[36:19](https://www.youtube.com/watch?v=93fP6cddXrs&t=2179s)]*
+**[Zephaniah 3:10-13](/bible/zephaniah/3#v10)**  *[[36:22](https://www.youtube.com/watch?v=93fP6cddXrs&t=2182s)]*
 
 - From beyond the rivers of Ethiopia my suppliants, even the daughter of my dispersed. Beyond the Blue Nile is West Africa, South Africa, North Africa: a large portion of the scattered are on the continent of Africa.
 
@@ -192,7 +192,7 @@ What a warm reception coming back to Babylon the great. The name of today's less
 >
 > <sup>[13](/bible/zephaniah/3#v13)</sup> The remnant of Israel shall not do iniquity, nor speak lies; neither shall a deceitful tongue be found in their mouth: for they shall feed and lie down, and none shall make them afraid.
 
-**[Isaiah 42:22-25](/bible/isaiah/42#v22)**  *[[39:39](https://www.youtube.com/watch?v=93fP6cddXrs&t=2379s)]*
+**[Isaiah 42:22-25](/bible/isaiah/42#v22)**  *[[39:43](https://www.youtube.com/watch?v=93fP6cddXrs&t=2383s)]*
 
 > <sup>[22](/bible/isaiah/42#v22)</sup> But this is a people robbed and spoiled; they are all of them snared in holes, and they are hid in prison houses: they are for a prey, and none delivereth; for a spoil, and none saith, Restore.
 >
@@ -208,7 +208,7 @@ What a warm reception coming back to Babylon the great. The name of today's less
 
 <div class="reading">
 
-Reading from *The Jewish Mystique* by Ernest van den Haag · read by Captain Uri  *[[42:16](https://www.youtube.com/watch?v=93fP6cddXrs&t=2536s)]*
+Reading from *The Jewish Mystique* by Ernest van den Haag · read by Captain Uri  *[[42:28](https://www.youtube.com/watch?v=93fP6cddXrs&t=2548s)]*
 
 > Negroes lacked all of these intangible but immensely important advantages. They did not share a common language, religion, history, or culture.
 
@@ -278,7 +278,7 @@ Reading from *The Jewish Mystique* by Ernest van den Haag · read by Captain Uri
 
 </div>
 
-**[John 14:26](/bible/john/14#v26)**  *[[48:23](https://www.youtube.com/watch?v=93fP6cddXrs&t=2903s)]*
+**[John 14:26](/bible/john/14#v26)**  *[[48:26](https://www.youtube.com/watch?v=93fP6cddXrs&t=2906s)]*
 
 > <sup>[26](/bible/john/14#v26)</sup> But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.
 
@@ -291,7 +291,7 @@ Reading from *The Jewish Mystique* by Ernest van den Haag · read by Captain Uri
 
     If ye love me, keep my commandments. The Holy Spirit causes us to remember these things; if you do not remember them, the Spirit is not on you.
 
-**[Isaiah 44:1-5](/bible/isaiah/44#v1)**  *[[50:00](https://www.youtube.com/watch?v=93fP6cddXrs&t=3000s)]*
+**[Isaiah 44:1-5](/bible/isaiah/44#v1)**  *[[50:03](https://www.youtube.com/watch?v=93fP6cddXrs&t=3003s)]*
 
 - Hear, O Jacob my servant, and Israel whom I have chosen. Fear not: I will pour water upon him that is thirsty. Thirsty for what? For the truth.
 
@@ -315,7 +315,7 @@ Reading from *The Jewish Mystique* by Ernest van den Haag · read by Captain Uri
 >
 > <sup>[5](/bible/isaiah/44#v5)</sup> One shall say, I am the Lord’s; and another shall call himself by the name of Jacob; and another shall subscribe with his hand unto the Lord, and surname himself by the name of Israel.
 
-**[Zechariah 2:6-8](/bible/zechariah/2#v6)**  *[[52:35](https://www.youtube.com/watch?v=93fP6cddXrs&t=3155s)]*
+**[Zechariah 2:6-8](/bible/zechariah/2#v6)**  *[[52:46](https://www.youtube.com/watch?v=93fP6cddXrs&t=3166s)]*
 
 > <sup>[6](/bible/zechariah/2#v6)</sup> Ho, ho, come forth, and flee from the land of the north, saith the Lord: for I have spread you abroad as the four winds of the heaven, saith the Lord.
 
@@ -341,7 +341,7 @@ Reading from *The Jewish Mystique* by Ernest van den Haag · read by Captain Uri
 
 - He that toucheth you toucheth the apple of his eye: we are God's favorite.
 
-**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)**  *[[55:34](https://www.youtube.com/watch?v=93fP6cddXrs&t=3334s)]*
+**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)**  *[[55:39](https://www.youtube.com/watch?v=93fP6cddXrs&t=3339s)]*
 
 > <sup>[7](/bible/deuteronomy/33#v7)</sup> And this is the blessing of Judah: and he said, Hear, Lord, the voice of Judah, and bring him unto his people: let his hands be sufficient for him; and be thou an help to him from his enemies.
 
@@ -353,7 +353,7 @@ Reading from *The Jewish Mystique* by Ernest van den Haag · read by Captain Uri
 
 - The Lord also shall save the tents of Judah first. So the springing up like grass of Isaiah 44 starts with Judah, and per Deuteronomy 33 Judah goes out, researches, studies, and teaches the other tribes where they are located.
 
-**[Romans 10:14-15](/bible/romans/10#v14)**  *[[57:11](https://www.youtube.com/watch?v=93fP6cddXrs&t=3431s)]*
+**[Romans 10:14-15](/bible/romans/10#v14)**  *[[58:03](https://www.youtube.com/watch?v=93fP6cddXrs&t=3483s)]*
 
 > <sup>[14](/bible/romans/10#v14)</sup> How then shall they call on him in whom they have not believed? and how shall they believe in him of whom they have not heard? and how shall they hear without a preacher?
 >
@@ -370,7 +370,7 @@ Reading from *The Jewish Mystique* by Ernest van den Haag · read by Captain Uri
 - How shall they hear without a preacher? Preacher means prophet, one who foretells. And how shall they preach, except they be sent? That is what this Passover has been all about. Brothers do not realize the impact: you come from another country and teach a people that they are the Israelites, and even if it does not set in that night, it marinates in their souls; there is a spiritual ripple effect.
 - We only send brothers with a good name in this truth. Some brothers went to other countries and disgraced themselves, gossiping and stirring up murmuring, and were demoted, and one was put out. As it is written, how beautiful are the feet of them that preach the gospel of peace, and bring glad tidings of good things: you are the Israelites; Christ died for you and is coming back to save you. That is good news.
 
-**[Matthew 10:5-7](/bible/matthew/10#v5)**  *[[1:01:32](https://www.youtube.com/watch?v=93fP6cddXrs&t=3692s)]*
+**[Matthew 10:5-7](/bible/matthew/10#v5)**  *[[1:01:39](https://www.youtube.com/watch?v=93fP6cddXrs&t=3699s)]*
 
 > <sup>[5](/bible/matthew/10#v5)</sup> These twelve Jesus sent forth, and commanded them, saying, Go not into the way of the Gentiles, and into any city of the Samaritans enter ye not:
 
@@ -392,7 +392,7 @@ Reading from *The Jewish Mystique* by Ernest van den Haag · read by Captain Uri
 >
 > <sup>[7](/bible/matthew/10#v7)</sup> And as ye go, preach, saying, The kingdom of heaven is at hand.
 
-**[2 Chronicles 17:5-9](/bible/2-chronicles/17#v5)**  *[[1:04:51](https://www.youtube.com/watch?v=93fP6cddXrs&t=3891s)]*
+**[2 Chronicles 17:5-9](/bible/2-chronicles/17#v5)**  *[[1:04:55](https://www.youtube.com/watch?v=93fP6cddXrs&t=3895s)]*
 
 > <sup>[5](/bible/2-chronicles/17#v5)</sup> Therefore the Lord stablished the kingdom in his hand; and all Judah brought to Jehoshaphat presents; and he had riches and honour in abundance.
 >
@@ -409,7 +409,7 @@ Reading from *The Jewish Mystique* by Ernest van den Haag · read by Captain Uri
 
 <div class="reading">
 
-Reading from *The Lost Tribes a Myth* by Allen H. Godbey, written in 1930  *[[1:06:54](https://www.youtube.com/watch?v=93fP6cddXrs&t=4014s)]*
+Reading from *The Lost Tribes a Myth* by Allen H. Godbey, written in 1930  *[[1:07:04](https://www.youtube.com/watch?v=93fP6cddXrs&t=4024s)]*
 
 > These facts have a peculiar significance when the presence of Judaism among American Negroes
 
@@ -510,7 +510,7 @@ Reading from a text on Sierra Leone, shown on the screen  *[[1:18:19](https://ww
 
 <div class="reading">
 
-Reading from *The Land of the Heart of Livingstone, or The Genius of the Bantu*, written in 1920  *[[1:21:46](https://www.youtube.com/watch?v=93fP6cddXrs&t=4906s)]*
+Reading from *The Land of the Heart of Livingstone, or The Genius of the Bantu*, written in 1920  *[[1:21:53](https://www.youtube.com/watch?v=93fP6cddXrs&t=4913s)]*
 
 > Seligman proposed three pure races: the Hamite, the Bushmen, and the Negro.
 >
@@ -535,7 +535,7 @@ Reading from *The Land of the Heart of Livingstone, or The Genius of the Bantu*,
 
 <div class="reading">
 
-Reading from *The Flaming Torch in Darkest Africa*, written in 1898 · read by Captain Uri  *[[1:36:39](https://www.youtube.com/watch?v=93fP6cddXrs&t=5799s)]*
+Reading from *The Flaming Torch in Darkest Africa*, written in 1898 · read by Captain Uri  *[[1:36:52](https://www.youtube.com/watch?v=93fP6cddXrs&t=5812s)]*
 
 > The custom to this day of some of the tribes of living in booths constructed from the branches of trees at a certain season of the year, observing ceremonies identical with those of the children of Israel; the liberation of a … in the wilderness to carry away the transgressions of the people; the practice of circumcision so general among the Zulus, seemed to link them with the period following the Exodus. The traditional history of Abyssinia connects it with that of the Jews a thousand years before Christ, when it records the visit of the Queen of Sheba to King Solomon.
 >
@@ -548,7 +548,7 @@ Reading from *The Flaming Torch in Darkest Africa*, written in 1898 · read by C
 
 <div class="reading">
 
-Reading from *A Tribute for the Negro: Being a Vindication of the Moral, Intellectual, and Religious Capabilities of the Coloured Portion of Mankind* by Wilson Armistead, written in 1848  *[[1:39:59](https://www.youtube.com/watch?v=93fP6cddXrs&t=5999s)]*
+Reading from *A Tribute for the Negro: Being a Vindication of the Moral, Intellectual, and Religious Capabilities of the Coloured Portion of Mankind* by Wilson Armistead, written in 1848  *[[1:40:16](https://www.youtube.com/watch?v=93fP6cddXrs&t=6016s)]*
 
 > A remarkable fact in the history of Loango, in the Empire of Congo,
 
@@ -565,7 +565,7 @@ Reading from *A Tribute for the Negro: Being a Vindication of the Moral, Intelle
 
 <div class="reading">
 
-Reading from *General History of Africa*, Africa from the 16th to the 18th century · read by Captain Uri  *[[1:48:54](https://www.youtube.com/watch?v=93fP6cddXrs&t=6534s)]*
+Reading from *General History of Africa*, Africa from the 16th to the 18th century · read by Captain Uri  *[[1:49:03](https://www.youtube.com/watch?v=93fP6cddXrs&t=6543s)]*
 
 > The Sidis of Janjira descended from Africans who arrived from Gujarat in 1489.
 
@@ -584,7 +584,7 @@ Reading from *General History of Africa*, Africa from the 16th to the 18th centu
 
 <div class="reading">
 
-Reading from *The Jews: A Study of Race and Environment* by Maurice Fishberg, written in 1911  *[[1:55:06](https://www.youtube.com/watch?v=93fP6cddXrs&t=6906s)]*
+Reading from *The Jews: A Study of Race and Environment* by Maurice Fishberg, written in 1911  *[[1:55:15](https://www.youtube.com/watch?v=93fP6cddXrs&t=6915s)]*
 
 > It is stated that the Falashas are not the only Jews of Negro race. Bastian speaks of Negro Jews living on the Loango coast in western Africa. They are called there
 
@@ -617,7 +617,7 @@ Reading from *The Jews: A Study of Race and Environment* by Maurice Fishberg, wr
 
 <div class="reading">
 
-Reading from the *Compact Zondervan Bible Dictionary*, on King James, read in the mission video from Suriname  *[[1:59:39](https://www.youtube.com/watch?v=93fP6cddXrs&t=7179s)]*
+Reading from the *Compact Zondervan Bible Dictionary*, on King James, read in the mission video from Suriname  *[[1:59:44](https://www.youtube.com/watch?v=93fP6cddXrs&t=7184s)]*
 
 > Several months after he ascended the throne of England, he authorized a new translation of the Bible.
 
@@ -626,7 +626,7 @@ Reading from the *Compact Zondervan Bible Dictionary*, on King James, read in th
 
 <div class="reading">
 
-Reading from *Jews in Africa* · read by Captain Uri  *[[2:01:35](https://www.youtube.com/watch?v=93fP6cddXrs&t=7295s)]*
+Reading from *Jews in Africa* · read by Captain Uri  *[[2:01:42](https://www.youtube.com/watch?v=93fP6cddXrs&t=7302s)]*
 
 > In Mali, several thousand people in Timbuktu claim some form of Jewish ancestry. Moors and Jews fleeing persecution in Spain
 
@@ -703,7 +703,7 @@ Reading from the twelve tribes chart, shown on the screen  *[[2:08:57](https://w
 </div>
 
 
-**[Acts 10:1-2](/bible/acts/10#v1)**  *[[2:10:15](https://www.youtube.com/watch?v=93fP6cddXrs&t=7815s)]*
+**[Acts 10:1-2](/bible/acts/10#v1)**  *[[2:10:17](https://www.youtube.com/watch?v=93fP6cddXrs&t=7817s)]*
 
 > <sup>[1](/bible/acts/10#v1)</sup> There was a certain man in Cesarea called Cornelius, a centurion of the band called the Italian band,
 >
@@ -711,7 +711,7 @@ Reading from the twelve tribes chart, shown on the screen  *[[2:08:57](https://w
 
 - A certain man in Caesarea called Cornelius, a centurion of the Italian band. People read that and assume he was of another race; he was not. Caesarea was a city in the land of Manasseh. And he was a devout man, one that feared God with all his house, which gave much alms to the people, and prayed to God alway. This is not another race; this is Israel.
 
-**[Acts 13:46](/bible/acts/13#v46)**  *[[2:12:12](https://www.youtube.com/watch?v=93fP6cddXrs&t=7932s)]*
+**[Acts 13:46](/bible/acts/13#v46)**  *[[2:12:15](https://www.youtube.com/watch?v=93fP6cddXrs&t=7935s)]*
 
 > <sup>[46](/bible/acts/13#v46)</sup> Then Paul and Barnabas waxed bold, and said, It was necessary that the word of God should first have been spoken to you: but seeing ye put it from you, and judge yourselves unworthy of everlasting life, lo, we turn to the Gentiles.
 
@@ -723,7 +723,7 @@ Reading from the twelve tribes chart, shown on the screen  *[[2:08:57](https://w
 
     The land of Zabulon, and the land of Nephthalim, by the way of the sea, beyond Jordan, Galilee of the Gentiles. The scripture calls the northern kingdom Gentiles.
 
-**[Acts 10:11-14, 28, 34-36](/bible/acts/10#v11)**  *[[2:13:15](https://www.youtube.com/watch?v=93fP6cddXrs&t=7995s)]*
+**[Acts 10:11-14, 28, 34-36](/bible/acts/10#v11)**  *[[2:13:20](https://www.youtube.com/watch?v=93fP6cddXrs&t=8000s)]*
 
 > <sup>[11](/bible/acts/10#v11)</sup> And saw heaven opened, and a certain vessel descending unto him, as it had been a great sheet knit at the four corners, and let down to the earth:
 >
@@ -751,7 +751,7 @@ Reading from the twelve tribes chart, shown on the screen  *[[2:08:57](https://w
 
 - Of a truth I perceive that God is no respecter of persons: but in every nation he that feareth him, and worketh righteousness, is accepted with him. A Christian will stop you right there, but read verse 36: the word which God sent unto the children of Israel, preaching peace by Jesus Christ. That verse tells you who Cornelius and his kinfolk are: the children of Israel, in every nation where they were scattered.
 
-**[Acts 15:15-17](/bible/acts/15#v15)**  *[[2:16:05](https://www.youtube.com/watch?v=93fP6cddXrs&t=8165s)]*
+**[Acts 15:15-17](/bible/acts/15#v15)**  *[[2:16:14](https://www.youtube.com/watch?v=93fP6cddXrs&t=8174s)]*
 
 > <sup>[15](/bible/acts/15#v15)</sup> And to this agree the words of the prophets; as it is written,
 >
@@ -764,7 +764,7 @@ Reading from the twelve tribes chart, shown on the screen  *[[2:08:57](https://w
 
 <div class="reading">
 
-Reading from *The Solomon Islands and Their Natives* by H. B. Guppy, written in 1887  *[[2:17:49](https://www.youtube.com/watch?v=93fP6cddXrs&t=8269s)]*
+Reading from *The Solomon Islands and Their Natives* by H. B. Guppy, written in 1887  *[[2:17:57](https://www.youtube.com/watch?v=93fP6cddXrs&t=8277s)]*
 
 > It is, however, probable, as we learn from Abi Roshan, that some rumor of an island abounding in wealth and inhabited by Jews, which was reported to have been lately seen by the English 700 leagues west of Peru, had led to the fitting out of this expedition. Not unlikely, stories of the wealth of the missing islands of Mandana have been revived by the arrival in India of some ship that had come upon them in her track across the Pacific. And the reference to their being populated by Jews may be readily understood when I allude to the fact that the form of the nose in one out of every five Solomon Islanders, and in truth in many Papuans, gives the face quite a Jewish cast.
 
@@ -775,7 +775,7 @@ Reading from *The Solomon Islands and Their Natives* by H. B. Guppy, written in 
 
 <div class="reading">
 
-Reading from *Christopher Columbus and the Participation of the Jews in the Spanish and Portuguese Discoveries*  *[[2:19:54](https://www.youtube.com/watch?v=93fP6cddXrs&t=8394s)]*
+Reading from *Christopher Columbus and the Participation of the Jews in the Spanish and Portuguese Discoveries*  *[[2:20:05](https://www.youtube.com/watch?v=93fP6cddXrs&t=8405s)]*
 
 > Mingled in South America with Jews of the ten tribes.
 
@@ -784,7 +784,7 @@ Reading from *Christopher Columbus and the Participation of the Jews in the Span
 </div>
 
 
-**[Acts 8:26-31](/bible/acts/8#v26)**  *[[2:23:42](https://www.youtube.com/watch?v=93fP6cddXrs&t=8622s)]*
+**[Acts 8:26-31](/bible/acts/8#v26)**  *[[2:23:44](https://www.youtube.com/watch?v=93fP6cddXrs&t=8624s)]*
 
 > <sup>[26](/bible/acts/8#v26)</sup> And the angel of the Lord spake unto Philip, saying, Arise, and go toward the south unto the way that goeth down from Jerusalem unto Gaza, which is desert.
 >
@@ -801,7 +801,7 @@ Reading from *Christopher Columbus and the Participation of the Jews in the Span
 - A man of Ethiopia, a eunuch of great authority under Candace queen of the Ethiopians, had come to Jerusalem to worship and was reading the prophet Esaias in his chariot. Remember, at this point they were preaching to none but the Jews only; this man was a Jew.
 - Philip asked, Understandest thou what thou readest? And he said, How can I, except some man should guide me? That is a profound statement.
 
-**[Ecclesiasticus 6:32-37](/bible/sirach/6#v32)**  *[[2:25:04](https://www.youtube.com/watch?v=93fP6cddXrs&t=8704s)]*
+**[Ecclesiasticus 6:32-37](/bible/sirach/6#v32)**  *[[2:25:09](https://www.youtube.com/watch?v=93fP6cddXrs&t=8709s)]*
 
 > <sup>[32](/bible/sirach/6#v32)</sup> My son, if thou wilt, thou shalt be taught: and if thou wilt apply thy mind, thou shalt be prudent.
 
@@ -819,7 +819,7 @@ Reading from *Christopher Columbus and the Participation of the Jews in the Span
 >
 > <sup>[37](/bible/sirach/6#v37)</sup> Let thy mind be upon the ordinances of the Lord and meditate continually in his commandments: he shall establish thine heart, and give thee wisdom at thine owns desire.
 
-**[1 Peter 5:2-3](/bible/1-peter/5#v2)**  *[[2:27:00](https://www.youtube.com/watch?v=93fP6cddXrs&t=8820s)]*
+**[1 Peter 5:2-3](/bible/1-peter/5#v2)**  *[[2:27:04](https://www.youtube.com/watch?v=93fP6cddXrs&t=8824s)]*
 
 > <sup>[2](/bible/1-peter/5#v2)</sup> Feed the flock of God which is among you, taking the oversight thereof, not by constraint, but willingly; not for filthy lucre, but of a ready mind;
 >
@@ -828,7 +828,7 @@ Reading from *Christopher Columbus and the Participation of the Jews in the Span
 - Feed the flock of God, taking the oversight thereof, not by constraint, but willingly; not for filthy lucre, but of a ready mind. Nobody is forced to do this work. If you do not want to travel, be that local prophet; if you do not want rank, be a member; that is fine. God only wants those with a willing mind.
 - Neither as being lords over God's heritage, but being ensamples to the flock. We are not in this truth to rule and dominate brothers and sisters or control their lives; be an example to the flock.
 
-**[Ecclesiasticus 38:31-34](/bible/sirach/38#v31)**  *[[2:28:15](https://www.youtube.com/watch?v=93fP6cddXrs&t=8895s)]*
+**[Ecclesiasticus 38:31-34](/bible/sirach/38#v31)**  *[[2:28:21](https://www.youtube.com/watch?v=93fP6cddXrs&t=8901s)]*
 
 > <sup>[31](/bible/sirach/38#v31)</sup> All these trust to their hands: and every one is wise in his work.
 >
@@ -881,7 +881,7 @@ Reading from *Christopher Columbus and the Participation of the Jews in the Span
 
 <div class="reading">
 
-Reading from the *Biblical and Theological Dictionary*, put together in 1857, under Prophets and Preaching · read by Captain Uri  *[[2:39:57](https://www.youtube.com/watch?v=93fP6cddXrs&t=9597s)]*
+Reading from the *Biblical and Theological Dictionary*, put together in 1857, under Prophets and Preaching · read by Captain Uri  *[[2:40:20](https://www.youtube.com/watch?v=93fP6cddXrs&t=9620s)]*
 
 > Godwin observes that for the propagation of learning, colleges and schools were in divers places erected for the prophets. The first intimation we have in Scripture of these schools is in 1st Samuel chapter 10 and verse 5, where we read of a company of prophets coming down from the high place with a psaltery, a tabret, a pipe and a harp before them, and they did prophesy. They are supposed to be the students in a college of prophets at …, or the hill, as we render it, of God.
 
@@ -963,7 +963,7 @@ Reading from the *Biblical and Theological Dictionary*, put together in 1857, un
 
 </div>
 
-**[Ezra 4:1-5](/bible/ezra/4#v1)**  *[[2:48:20](https://www.youtube.com/watch?v=93fP6cddXrs&t=10100s)]*
+**[Ezra 4:1-5](/bible/ezra/4#v1)**  *[[2:48:23](https://www.youtube.com/watch?v=93fP6cddXrs&t=10103s)]*
 
 > <sup>[1](/bible/ezra/4#v1)</sup> Now when the adversaries of Judah and Benjamin heard that the children of the captivity builded the temple unto the Lord God of Israel;
 >
@@ -978,7 +978,7 @@ Reading from the *Biblical and Theological Dictionary*, put together in 1857, un
 - When the adversaries of Judah and Benjamin heard that the children of the captivity builded the temple, they came saying, Let us build with you: for we seek your God, as ye do. The scripture calls them adversaries before they even speak; the forefathers discerned in the spirit that these were not friends.
 - Zerubbabel and Jeshua answered, Ye have nothing to do with us to build an house unto our God; but we ourselves together will build. Then the people of the land weakened the hands of the people of Judah, and troubled them in building, and hired counsellors against them to frustrate their purpose.
 
-**[1 Esdras 5:70-73](/bible/1-esdras/5#v70)**  *[[2:50:11](https://www.youtube.com/watch?v=93fP6cddXrs&t=10211s)]*
+**[1 Esdras 5:70-73](/bible/1-esdras/5#v70)**  *[[2:50:18](https://www.youtube.com/watch?v=93fP6cddXrs&t=10218s)]*
 
 > <sup>[70](/bible/1-esdras/5#v70)</sup> Then Zorobabel and Jesus and the chief of the families of Israel said unto them, It is not for us and you to build together an house unto the Lord our God.
 >
@@ -994,7 +994,7 @@ Reading from the *Biblical and Theological Dictionary*, put together in 1857, un
 
 <div class="reading">
 
-Reading from *Racial Matters: The FBI's Secret File on Black America, 1960-1972* by Kenneth O'Reilly · read by Captain Uri  *[[2:51:49](https://www.youtube.com/watch?v=93fP6cddXrs&t=10309s)]*
+Reading from *Racial Matters: The FBI's Secret File on Black America, 1960-1972* by Kenneth O'Reilly · read by Captain Uri  *[[2:51:58](https://www.youtube.com/watch?v=93fP6cddXrs&t=10318s)]*
 
 > These informants reported on obscure community activists who might become agitators for violent protest, and they allowed the bureau to position itself ahead of the growth of these groups and leaders, to record their development and demise.
 

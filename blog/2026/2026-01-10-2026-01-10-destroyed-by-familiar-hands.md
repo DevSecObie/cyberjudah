@@ -21,14 +21,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "deceit", "leader
 
 ## Scriptures Opened
 
-**[Ecclesiastes 1:9](/bible/ecclesiastes/1#v9)**  *[[7:29](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=449s)]*
+**[Ecclesiastes 1:9](/bible/ecclesiastes/1#v9)**  *[[7:34](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=454s)]*
 
 > <sup>[9](/bible/ecclesiastes/1#v9)</sup> The thing that hath been, it is that which shall be; and that which is done is that which shall be done: and there is no new thing under the sun.
 
 - There is no new thing under the sun. What America has done before, it will do again until Christ comes.
 
 
-**[Psalms 41:9](/bible/psalms/41#v9)**  *[[9:04](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=544s)]*
+**[Psalms 41:9](/bible/psalms/41#v9)**  *[[9:29](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=569s)]*
 
 > <sup>[9](/bible/psalms/41#v9)</sup> Yea, mine own familiar friend, in whom I trusted, which did eat of my bread, hath lifted up his heel against me.
 
@@ -50,7 +50,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "deceit", "leader
 - The earth swallowed them and fire consumed the 250 princes. Rising against the men God sent is rising against God.
 
 
-**[Psalms 55:12](/bible/psalms/55#v12)**  *[[35:15](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=2115s)]*
+**[Psalms 55:12](/bible/psalms/55#v12)**  *[[35:55](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=2155s)]*
 
 > <sup>[12](/bible/psalms/55#v12)</sup> For it was not an enemy that reproached me; then I could have borne it: neither was it he that hated me that did magnify himself against me; then I would have hid myself from him:
 
@@ -65,7 +65,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "deceit", "leader
     The words of his mouth were smoother than butter, but war was in his heart.
 
 
-**[Proverbs 27:6](/bible/proverbs/27#v6)**  *[[41:40](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=2500s)]*
+**[Proverbs 27:6](/bible/proverbs/27#v6)**  *[[41:27](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=2487s)]*
 
 > <sup>[6](/bible/proverbs/27#v6)</sup> Faithful are the wounds of a friend; but the kisses of an enemy are deceitful.
 
@@ -110,7 +110,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "deceit", "leader
 
 *[[1:17:11](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=4631s)]* **In The News: A chart of the UN Security Council's five permanent members with veto power.** — Even if every nation votes against America, it answers to no law.
 
-**[Isaiah 46:8](/bible/isaiah/46#v8)**  *[[1:22:22](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=4942s)]*
+**[Isaiah 46:8](/bible/isaiah/46#v8)**  *[[1:22:18](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=4938s)]*
 
 > <sup>[8](/bible/isaiah/46#v8)</sup> Remember this, and shew yourselves men: bring it again to mind, O ye transgressors.
 
@@ -123,7 +123,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "deceit", "leader
     Shall there be evil in a city, and the Lord hath not done it? He revealeth his secret unto his servants the prophets.
 
 
-**[Jeremiah 51:10](/bible/jeremiah/51#v10)**  *[[1:25:10](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=5110s)]*
+**[Jeremiah 51:10](/bible/jeremiah/51#v10)**  *[[1:25:52](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=5152s)]*
 
 > <sup>[10](/bible/jeremiah/51#v10)</sup> The Lord hath brought forth our righteousness: come, and let us declare in Zion the work of the Lord our God.
 
@@ -138,14 +138,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "deceit", "leader
     Ye shall hear of wars and rumours of wars: see that ye be not troubled.
 
 
-**[Habakkuk 1:6](/bible/habakkuk/1#v6)**  *[[1:33:07](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=5587s)]*
+**[Habakkuk 1:6](/bible/habakkuk/1#v6)**  *[[1:33:21](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=5601s)]*
 
 > <sup>[6](/bible/habakkuk/1#v6)</sup> For, lo, I raise up the Chaldeans, that bitter and hasty nation, which shall march through the breadth of the land, to possess the dwellingplaces that are not theirs.
 
 - I raise up the Chaldeans, that bitter and hasty nation, to possess dwelling places that are not theirs. They took Maduro and then demanded fifty million barrels of oil.
 
 
-**[Psalms 55:20](/bible/psalms/55#v20)**  *[[1:37:39](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=5859s)]*
+**[Psalms 55:20](/bible/psalms/55#v20)**  *[[1:38:12](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=5892s)]*
 
 > <sup>[20](/bible/psalms/55#v20)</sup> He hath put forth his hands against such as be at peace with him: he hath broken his covenant.
 
@@ -160,7 +160,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "deceit", "leader
     The wicked go astray as soon as they be born, speaking lies.
 
 
-**[Habakkuk 2:4](/bible/habakkuk/2#v4)**  *[[1:42:25](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=6145s)]*
+**[Habakkuk 2:4](/bible/habakkuk/2#v4)**  *[[1:42:53](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=6173s)]*
 
 > <sup>[4](/bible/habakkuk/2#v4)</sup> Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.
 
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "deceit", "leader
 
 *[[1:48:45](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=6525s)]* **In The News: An explainer says Iran's protests began over the economy after years of sanctions, and declassified CIA papers describe using agitators and propaganda to stir populations.** — The embargo destroys the economy, then the CIA stirs the people to rise and asks them to call for help.
 
-**[Isaiah 47:1](/bible/isaiah/47#v1)**  *[[2:00:23](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=7223s)]*
+**[Isaiah 47:1](/bible/isaiah/47#v1)**  *[[2:00:24](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=7224s)]*
 
 > <sup>[1](/bible/isaiah/47#v1)</sup> Come down, and sit in the dust, O virgin daughter of Babylon, sit on the ground: there is no throne, O daughter of the Chaldeans: for thou shalt no more be called tender and delicate.
 
@@ -186,7 +186,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "deceit", "leader
     I will shew the nations thy nakedness, and the kingdoms thy shame.
 
 
-**[Psalms 137:1](/bible/psalms/137#v1)**  *[[2:12:52](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=7972s)]*
+**[Psalms 137:1](/bible/psalms/137#v1)**  *[[2:12:38](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=7958s)]*
 
 > <sup>[1](/bible/psalms/137#v1)</sup> By the rivers of Babylon, there we sat down, yea, we wept, when we remembered Zion.
 
@@ -195,7 +195,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "deceit", "leader
 - O daughter of Babylon, who art to be destroyed, happy shall he be that rewardeth thee.
 
 
-**[Exodus 15:3](/bible/exodus/15#v3)**  *[[2:15:18](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=8118s)]*
+**[Exodus 15:3](/bible/exodus/15#v3)**  *[[2:15:26](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=8126s)]*
 
 > <sup>[3](/bible/exodus/15#v3)</sup> The Lord is a man of war: the Lord is his name.
 
@@ -208,7 +208,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "deceit", "leader
     Fear not, thou worm Jacob; I will help thee, saith the Lord and thy redeemer.
 
 
-**[2 Corinthians 10:3](/bible/2-corinthians/10#v3)**  *[[2:19:53](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=8393s)]*
+**[2 Corinthians 10:3](/bible/2-corinthians/10#v3)**  *[[2:19:46](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=8386s)]*
 
 > <sup>[3](/bible/2-corinthians/10#v3)</sup> For though we walk in the flesh, we do not war after the flesh:
 
@@ -233,7 +233,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "deceit", "leader
 
 ## In Closing
 
-*[[2:21:25](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=8485s)]* The weapons of our warfare are not carnal but mighty through God. Get your mind right, build yourself up, and trust the Lord, the man of war, to bring down the daughter of Babylon.
+*[[2:21:33](https://www.youtube.com/watch?v=tmB8z0qSYo4&t=8493s)]* The weapons of our warfare are not carnal but mighty through God. Get your mind right, build yourself up, and trust the Lord, the man of war, to bring down the daughter of Babylon.
 
 ---
 

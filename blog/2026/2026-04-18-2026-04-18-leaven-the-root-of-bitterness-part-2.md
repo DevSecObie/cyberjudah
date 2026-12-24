@@ -23,13 +23,13 @@ We are going into the fourth day of the feast of unleavened bread, and tonight c
 
 ## Scriptures Opened
 
-**[1 John 2:14](/bible/1-john/2#v14)**  *[[13:04](https://www.youtube.com/watch?v=D6rveJsP3f8&t=784s)]*
+**[1 John 2:14](/bible/1-john/2#v14)**  *[[13:07](https://www.youtube.com/watch?v=D6rveJsP3f8&t=787s)]*
 
 > <sup>[14](/bible/1-john/2#v14)</sup> I have written unto you, fathers, because ye have known him that is from the beginning. I have written unto you, young men, because ye are strong, and the word of God abideth in you, and ye have overcome the wicked one.
 
 - I have written unto you, young men, because ye are strong, and the word of God abideth in you, and ye have overcome the wicked one. The wicked one is Satan. This whole thing is about overcoming the wicked one, because that root of bitterness that comes to brothers and defiles them, guess who plays on it, who whispers things in your mind to cause that bitterness to grow? Satan. Back then the young men knew how to fight Satan; today you have to learn how to fight this war and where the war begins.
 
-**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[14:41](https://www.youtube.com/watch?v=D6rveJsP3f8&t=881s)]*
+**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[14:44](https://www.youtube.com/watch?v=D6rveJsP3f8&t=884s)]*
 
 > <sup>[8](/bible/1-peter/5#v8)</sup> Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:
 
@@ -37,7 +37,7 @@ We are going into the fourth day of the feast of unleavened bread, and tonight c
 - Your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour. Satan's job is to devour you, to destroy you. How does he devour you with the root of bitterness? The same way he did it to Cain: when Cain's sacrifice was not accepted, Satan put that hatred spirit on him and played on it, and Cain ended up hating his brother, killing him, and becoming a servant of Satan, because he gave in to the root of bitterness and envy.
 - Pay attention to the things people say to you, because Satan can use people to plant an evil seed in your mind. A brother or sister comes gossiping, telling you this person said this about you: they are planting a seed, and now you become bitter toward that person. When somebody comes to you like that, ask them: what did you say when they said that? Did you correct that person? And why would they feel comfortable saying that to you about me? If they feel comfortable saying things about me to you, I have to watch you too. That is the state of mind you have to have, because that is what Satan does: he plants seeds.
 
-**[1 Corinthians 9:26-27](/bible/1-corinthians/9#v26)**  *[[17:56](https://www.youtube.com/watch?v=D6rveJsP3f8&t=1076s)]*
+**[1 Corinthians 9:26-27](/bible/1-corinthians/9#v26)**  *[[18:05](https://www.youtube.com/watch?v=D6rveJsP3f8&t=1085s)]*
 
 > <sup>[26](/bible/1-corinthians/9#v26)</sup> I therefore so run, not as uncertainly; so fight I, not as one that beateth the air:
 
@@ -51,7 +51,7 @@ We are going into the fourth day of the feast of unleavened bread, and tonight c
 
 > <sup>[27](/bible/1-corinthians/9#v27)</sup> But I keep under my body, and bring it into subjection: lest that by any means, when I have preached to others, I myself should be a castaway.
 
-**[Romans 7:20-25](/bible/romans/7#v20)**  *[[27:06](https://www.youtube.com/watch?v=D6rveJsP3f8&t=1626s)]*
+**[Romans 7:20-25](/bible/romans/7#v20)**  *[[27:09](https://www.youtube.com/watch?v=D6rveJsP3f8&t=1629s)]*
 
 - If you do things you are not supposed to do, it is no more you that do it, but sin that dwelleth in you. I find then a law, that, when I would do good, evil is present with me: evil is present with all of us, all the time. When you want to do good, Satan is always there too, tempting you and trying to destroy you.
 
@@ -91,13 +91,13 @@ We are going into the fourth day of the feast of unleavened bread, and tonight c
 >
 > <sup>[25](/bible/romans/7#v25)</sup> I thank God through Jesus Christ our Lord. So then with the mind I myself serve the law of God; but with the flesh the law of sin.
 
-**[Acts 5:3](/bible/acts/5#v3)**  *[[39:50](https://www.youtube.com/watch?v=D6rveJsP3f8&t=2390s)]*
+**[Acts 5:3](/bible/acts/5#v3)**  *[[39:54](https://www.youtube.com/watch?v=D6rveJsP3f8&t=2394s)]*
 
 > <sup>[3](/bible/acts/5#v3)</sup> But Peter said, Ananias, why hath Satan filled thine heart to lie to the Holy Ghost, and to keep back part of the price of the land?
 
 - But Peter said, Ananias, why hath Satan filled thine heart to lie to the Holy Ghost? The war always starts in the mind, and Satan is the one who puts these things there. The thought came into his mind: you do not have to tell the apostles how much you really sold the land for. He could have said, no, I cannot think like that; but he gave in to the thought, and then he went and lied to the apostles. That is how Satan attacks: he whispers things in your mind, and if you are not careful and vigilant and paying attention to your thoughts, you will defile yourself and get caught up in sin.
 
-**[1 Samuel 18:6-9](/bible/1-samuel/18#v6)**  *[[41:26](https://www.youtube.com/watch?v=D6rveJsP3f8&t=2486s)]*
+**[1 Samuel 18:6-9](/bible/1-samuel/18#v6)**  *[[41:28](https://www.youtube.com/watch?v=D6rveJsP3f8&t=2488s)]*
 
 - David returned from the slaughter of the Philistines, and the women came out of all cities of Israel, singing and dancing: Saul hath slain his thousands, and David his ten thousands. Satan was there too, and Satan went to Saul: you hear that?
 
@@ -177,7 +177,7 @@ We are going into the fourth day of the feast of unleavened bread, and tonight c
 >
 > <sup>[25](/bible/1-samuel/26#v25)</sup> Then Saul said to David, Blessed be thou, my son David: thou shalt both do great things, and also shalt still prevail. So David went on his way, and Saul returned to his place.
 
-**[Leviticus 19:17-18](/bible/leviticus/19#v17)**  *[[1:02:55](https://www.youtube.com/watch?v=D6rveJsP3f8&t=3775s)]*
+**[Leviticus 19:17-18](/bible/leviticus/19#v17)**  *[[1:02:59](https://www.youtube.com/watch?v=D6rveJsP3f8&t=3779s)]*
 
 > <sup>[17](/bible/leviticus/19#v17)</sup> Thou shalt not hate thy brother in thine heart: thou shalt in any wise rebuke thy neighbour, and not suffer sin upon him.
 
@@ -197,7 +197,7 @@ We are going into the fourth day of the feast of unleavened bread, and tonight c
 - Forgive thy neighbour the hurt that he hath done unto thee, so shall thy sins also be forgiven when thou prayest. We will do things that hurt each other from time to time; your spouse will do things that hurt you from time to time. Why does it say the hurt? Because it hurts, and you do not really want to forgive; it is hard. But you have to do what God says and get rid of that pride, because if you do not forgive them, it turns into bitterness. And it is not talking about forgiving only the small things you want to forgive; it is talking about the stuff that really hurt. King David forgave Saul for trying to kill him.
 - One man beareth hatred against another, and doth he seek pardon from the Lord? You are bearing grudges and bitterness toward your spouse and talking about how you love God: you are phony and you are fake.
 
-**[Colossians 3:19](/bible/colossians/3#v19)**  *[[1:11:40](https://www.youtube.com/watch?v=D6rveJsP3f8&t=4300s)]*
+**[Colossians 3:19](/bible/colossians/3#v19)**  *[[1:11:59](https://www.youtube.com/watch?v=D6rveJsP3f8&t=4319s)]*
 
 > <sup>[19](/bible/colossians/3#v19)</sup> Husbands, love your wives, and be not bitter against them.
 
@@ -207,7 +207,7 @@ We are going into the fourth day of the feast of unleavened bread, and tonight c
 - There are levels to the bitterness. There is a low form between spouses over small disappointments; that can be fixed easily and you are smiling again the next day. Then there is the other type of bitterness that is really hatred, where a brother hates his wife; that is the bitterness that destroys marriages, and if it is in you, examine yourself.
 - Women mostly become bitter from correction: when you get on them and tell them what they did was wrong, they become bitter about it. Sisters, you have to work on that bitterness too, and listen to your husband in all things; be like Sarah, who listened to Abraham even when he was wrong. Do not try to prove yourself right; be quiet, and go to the Lord and pray.
 
-**[1 Corinthians 13:4-5](/bible/1-corinthians/13#v4)**  *[[1:19:08](https://www.youtube.com/watch?v=D6rveJsP3f8&t=4748s)]*
+**[1 Corinthians 13:4-5](/bible/1-corinthians/13#v4)**  *[[1:19:29](https://www.youtube.com/watch?v=D6rveJsP3f8&t=4769s)]*
 
 > <sup>[4](/bible/1-corinthians/13#v4)</sup> Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up,
 
@@ -217,7 +217,7 @@ We are going into the fourth day of the feast of unleavened bread, and tonight c
 
 > <sup>[5](/bible/1-corinthians/13#v5)</sup> Doth not behave itself unseemly, seeketh not her own, is not easily provoked, thinketh no evil;
 
-**[Ecclesiasticus 28:7-8](/bible/sirach/28#v7)**  *[[1:21:05](https://www.youtube.com/watch?v=D6rveJsP3f8&t=4865s)]*
+**[Ecclesiasticus 28:7-8](/bible/sirach/28#v7)**  *[[1:21:07](https://www.youtube.com/watch?v=D6rveJsP3f8&t=4867s)]*
 
 > <sup>[7](/bible/sirach/28#v7)</sup> Remember the commandments, and bear no malice to thy neighbour: remember the covenant of the Highest, and wink at ignorance.
 
@@ -227,7 +227,7 @@ We are going into the fourth day of the feast of unleavened bread, and tonight c
 
 - Abstain from strife, and thou shalt diminish thy sins: for a furious man will kindle strife. Strife is the arguing. When you see brothers and sisters arguing and striving all the time, that is evil among them. Abstaining from strife is how you diminish your sins.
 
-**[Ecclesiasticus 19:13-17](/bible/sirach/19#v13)**  *[[1:23:58](https://www.youtube.com/watch?v=D6rveJsP3f8&t=5038s)]*
+**[Ecclesiasticus 19:13-17](/bible/sirach/19#v13)**  *[[1:24:00](https://www.youtube.com/watch?v=D6rveJsP3f8&t=5040s)]*
 
 > <sup>[13](/bible/sirach/19#v13)</sup> Admonish a friend, it may be he hath not done it: and if he have done it, that he do it no more.
 >
@@ -245,7 +245,7 @@ We are going into the fourth day of the feast of unleavened bread, and tonight c
 - There is one that slippeth in his speech, but not from his heart: sometimes brothers and sisters slip in their speech and say something offensive, but they were not trying to offend or hurt you; there was no evil behind it. God reads their mind, but your mind takes it as evil, and now you have bitterness inside toward a person who meant nothing. And who is he that hath not offended with his tongue? Every one of us can offend with the tongue from time to time.
 - Admonish thy neighbour before thou threaten him; and not being angry, give place to the law of the most High. You cannot be angry, wanting to fight somebody; you go to that person and try to fix it.
 
-**[Matthew 18:33-35](/bible/matthew/18#v33)**  *[[1:28:48](https://www.youtube.com/watch?v=D6rveJsP3f8&t=5328s)]*
+**[Matthew 18:33-35](/bible/matthew/18#v33)**  *[[1:28:47](https://www.youtube.com/watch?v=D6rveJsP3f8&t=5327s)]*
 
 > <sup>[33](/bible/matthew/18#v33)</sup> Shouldest not thou also have had compassion on thy fellowservant, even as I had pity on thee?
 >
@@ -256,7 +256,7 @@ We are going into the fourth day of the feast of unleavened bread, and tonight c
 - So likewise shall my heavenly Father do also unto you, if ye from your hearts forgive not every one his brother their trespasses. You have to forgive from your heart; it has to be real, not fake. Some of you say, I forgive you, and then go to the next person: you know what that sister did to me? You never really forgave. God reads your heart; he can tell if you really forgave someone.
 - That goes for you spouses too. When the scripture says love thy neighbour, your neighbour is your spouse, your brother, your sister. Sisters, if your husband did something to you, forgive him from your heart; brothers, if your wife did something to you, forgive her from your heart. Otherwise Satan will use it, and bitterness rises up in your mind.
 
-**[Matthew 5:44](/bible/matthew/5#v44)**  *[[1:31:22](https://www.youtube.com/watch?v=D6rveJsP3f8&t=5482s)]*
+**[Matthew 5:44](/bible/matthew/5#v44)**  *[[1:31:25](https://www.youtube.com/watch?v=D6rveJsP3f8&t=5485s)]*
 
 > <sup>[44](/bible/matthew/5#v44)</sup> But I say unto you, Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you;
 

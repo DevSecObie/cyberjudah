@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "false-religion", "unity"
 
 ## Scriptures Opened
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[6:18](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=378s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[6:45](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=405s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "false-religion", "unity"
     The Father of mercies and the God of all comfort, who comforteth us in all our tribulation, that we may be able to comfort them which are in any trouble.
 
 
-**[1 Corinthians 1:10](/bible/1-corinthians/1#v10)**  *[[9:55](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=595s)]*
+**[1 Corinthians 1:10](/bible/1-corinthians/1#v10)**  *[[9:52](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=592s)]*
 
 > <sup>[10](/bible/1-corinthians/1#v10)</sup> Now I beseech you, brethren, by the name of our Lord Jesus Christ, that ye all speak the same thing, and that there be no divisions among you; but that ye be perfectly joined together in the same mind and in the same judgment.
 
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "false-religion", "unity"
     When the seventh month was come, the people gathered themselves together as one man to Jerusalem.
 
 
-**[Ephesians 4:3-13](/bible/ephesians/4#v3)**  *[[12:38](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=758s)]*
+**[Ephesians 4:3-13](/bible/ephesians/4#v3)**  *[[12:40](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=760s)]*
 
 > <sup>[3](/bible/ephesians/4#v3)</sup> Endeavouring to keep the unity of the Spirit in the bond of peace.
 >
@@ -84,7 +84,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "false-religion", "unity"
 - All this unity is for the perfecting of the saints, for the work of the ministry, for the edifying of the body of Christ: the repentance of your people.
 
 
-**[Psalms 2:1-3](/bible/psalms/2#v1)**  *[[15:23](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=923s)]*
+**[Psalms 2:1-3](/bible/psalms/2#v1)**  *[[16:01](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=961s)]*
 
 > <sup>[1](/bible/psalms/2#v1)</sup> Why do the heathen rage, and the people imagine a vain thing?
 >
@@ -101,7 +101,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "false-religion", "unity"
 
 *[[16:21](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=981s)]* **In The News: The Epstein files released over the last several days, implicating the kings of the earth in evil with children, blood and worse.** — These are the kings of the earth of Psalm 2 who set themselves against the Lord and his anointed. Prince Andrew, Trump and Clinton walk free where we would be under the jail, and they are against the purple and gold, which makes every one of us a target.
 
-**[Isaiah 22:17-18](/bible/isaiah/22#v17)**  *[[20:30](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=1230s)]*
+**[Isaiah 22:17-18](/bible/isaiah/22#v17)**  *[[20:40](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=1240s)]*
 
 > <sup>[17](/bible/isaiah/22#v17)</sup> Behold, the Lord will carry thee away with a mighty captivity, and will surely cover thee.
 >
@@ -112,7 +112,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "false-religion", "unity"
 - There shalt thou die, in a land you do not know, as a slave and a subject.
 
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[22:17](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=1337s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[23:05](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=1385s)]*
 
 > <sup>[4](/bible/jeremiah/17#v4)</sup> And thou, even thyself, shalt discontinue from thine heritage that I gave thee; and I will cause thee to serve thine enemies in the land which thou knowest not: for ye have kindled a fire in mine anger, which shall burn for ever.
 
@@ -139,7 +139,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "false-religion", "unity"
     Give us seed unto our heart, and culture to our understanding. Culture is heritage.
 
 
-**[Psalms 137:5-6](/bible/psalms/137#v5)**  *[[28:34](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=1714s)]*
+**[Psalms 137:5-6](/bible/psalms/137#v5)**  *[[29:24](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=1764s)]*
 
 > <sup>[5](/bible/psalms/137#v5)</sup> If I forget thee, O Jerusalem, let my right hand forget her cunning.
 >
@@ -164,7 +164,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "false-religion", "unity"
     This book of the law shall not depart out of thy mouth, but thou shalt meditate therein day and night. The law is what belongs in your mouth; instead, Christians call the burning mountain a meteorite.
 
 
-**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[36:07](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=2167s)]*
+**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[36:21](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=2181s)]*
 
 > <sup>[13](/bible/isaiah/29#v13)</sup> Wherefore the Lord said, Forasmuch as this people draw near me with their mouth, and with their lips do honour me, but have removed their heart far from me, and their fear toward me is taught by the precept of men:
 
@@ -173,7 +173,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "false-religion", "unity"
 - Their fear toward me is taught by the precept of men. The way you understand fearing the Lord was taught by the white man: the laws are done away, so nobody fears anything. If our people feared God, there would be a line out the door on the Sabbath.
 
 
-**[Psalms 83:2-4](/bible/psalms/83#v2)**  *[[38:48](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=2328s)]*
+**[Psalms 83:2-4](/bible/psalms/83#v2)**  *[[38:42](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=2322s)]*
 
 > <sup>[2](/bible/psalms/83#v2)</sup> For, lo, thine enemies make a tumult: and they that hate thee have lifted up the head.
 
@@ -188,7 +188,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "false-religion", "unity"
 
 *[[42:26](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=2546s)]* **In The News: A pastor preaching from the barber's chair mid-haircut.** — That is the Black pastor today: soft, sweet and squishy, and he is leading people. The leaders of this people cause them to err.
 
-**[Isaiah 9:16](/bible/isaiah/9#v16)**  *[[44:23](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=2663s)]*
+**[Isaiah 9:16](/bible/isaiah/9#v16)**  *[[44:45](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=2685s)]*
 
 > <sup>[16](/bible/isaiah/9#v16)</sup> For the leaders of this people cause them to err; and they that are led of them are destroyed.
 
@@ -225,7 +225,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "false-religion", "unity"
 
 <div class="reading">
 
-Reading from a news report on a South Fulton father, on the screen  *[[55:02](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=3302s)]*
+Reading from a news report on a South Fulton father, on the screen  *[[55:05](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=3305s)]*
 
 > South Fulton Dad says he put antifreeze in newborn's milk to not pay child support, documents show.
 
@@ -263,13 +263,13 @@ Reading from a write-up on Dum Diversas, on the screen  *[[1:01:59](https://www.
 
 *[[1:08:04](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=4084s)]* **In The News: Jamal Bryant publicly scolds a grandmother who brought twelve hundred dollars to his thousand-dollar seed line for not listening; in another clip he describes his past relationships as a sprinkling of everything, men and women, and wanting to lie down next to somebody; a young man has since accused him of twelve years of sexual abuse.** — This is cold pimping, and he is teaching Black people. Notice he never says a woman, only somebody.
 
-*[[1:11:56](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=4316s)]* **In The News: Pastor James David Manning says that if Jesus is Black, heaven is a ghetto, and that without the white man we would all be dead.** — Uncle Ruckus in the flesh. These leaders have the Black community in chaos.
+*[[1:12:16](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=4336s)]* **In The News: Pastor James David Manning says that if Jesus is Black, heaven is a ghetto, and that without the white man we would all be dead.** — Uncle Ruckus in the flesh. These leaders have the Black community in chaos.
 
 *[[1:12:42](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=4362s)]* **In The News: Jamal Bryant defends his wife's skin-toned dress at a fundraiser, calling critics petty and small-minded; his wife says there is no manual for being a bishop's wife and that she is multidimensional.** — There is a manual: it is called the Bible, which says a woman should dress modestly. When checked, he doubled down instead of repenting, which is the example his congregants follow when we tell them on the street to repent.
 
 *[[1:18:23](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=4703s)]* **In The News: Jamal Bryant preaching that eighty-five percent of Jesus's life he was out of order.** — That is blasphemy, and not one Black Christian got up and walked out.
 
-**[Numbers 16:1-35](/bible/numbers/16#v1)**  *[[1:19:24](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=4764s)]*
+**[Numbers 16:1-35](/bible/numbers/16#v1)**  *[[1:20:11](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=4811s)]*
 
 > <sup>[1](/bible/numbers/16#v1)</sup> Now Korah, the son of Izhar, the son of Kohath, the son of Levi, and Dathan and Abiram, the sons of Eliab, and On, the son of Peleth, sons of Reuben, took men:
 >
@@ -356,7 +356,7 @@ Reading from a write-up on Dum Diversas, on the screen  *[[1:01:59](https://www.
     Gamaliel warned the council with examples: Theudas boasted himself to be somebody and four hundred joined him, and he was slain and all who obeyed him scattered; Judas of Galilee drew away much people, and he perished and all who obeyed him were dispersed.
 
 
-**[Hosea 9:7-9](/bible/hosea/9#v7)**  *[[1:24:21](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=5061s)]*
+**[Hosea 9:7-9](/bible/hosea/9#v7)**  *[[1:24:48](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=5088s)]*
 
 > <sup>[7](/bible/hosea/9#v7)</sup> The days of visitation are come, the days of recompence are come; Israel shall know it: the prophet is a fool, the spiritual man is mad, for the multitude of thine iniquity, and the great hatred.
 >
@@ -381,7 +381,7 @@ Reading from a headline on Juanita Bynum, on the screen  *[[1:27:11](https://www
 
 </div>
 
-**[Jeremiah 23:1-15](/bible/jeremiah/23#v1)**  *[[1:27:53](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=5273s)]*
+**[Jeremiah 23:1-15](/bible/jeremiah/23#v1)**  *[[1:27:48](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=5268s)]*
 
 > <sup>[1](/bible/jeremiah/23#v1)</sup> Woe be unto the pastors that destroy and scatter the sheep of my pasture! saith the Lord.
 >
@@ -444,7 +444,7 @@ Reading from a headline on Juanita Bynum, on the screen  *[[1:27:11](https://www
     A conspiracy of her prophets, like a roaring lion ravening the prey: they have devoured souls, taken the treasure, made many widows; her priests have violated my law, put no difference between the holy and profane, and hid their eyes from my sabbaths; her princes are wolves shedding blood and destroying souls to get dishonest gain. They blurred the line so everything is grey, and the Black congregant is the prey.
 
 
-**[Matthew 23:32-34](/bible/matthew/23#v32)**  *[[1:35:56](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=5756s)]*
+**[Matthew 23:32-34](/bible/matthew/23#v32)**  *[[1:36:37](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=5797s)]*
 
 > <sup>[32](/bible/matthew/23#v32)</sup> Fill ye up then the measure of your fathers.
 >
@@ -493,14 +493,14 @@ Reading from a headline on Juanita Bynum, on the screen  *[[1:27:11](https://www
     Judas complained about Mary's ointment not because he cared for the poor but because he was a thief with the bag. And because many Jews believed on Jesus by reason of Lazarus, the chief priests consulted to put Lazarus also to death. That is next-level evil, and it is what they will do to us.
 
 
-**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[1:42:27](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=6147s)]*
+**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[1:42:46](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=6166s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
 - Let no man deceive you: the day of the Lord shall not come except there come a falling away first, Israel into slavery, and that man of sin be revealed. Christ does not return until that man is revealed as the wicked on the earth.
 
 
-**[Jeremiah 3:12-15](/bible/jeremiah/3#v12)**  *[[1:43:22](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=6202s)]*
+**[Jeremiah 3:12-15](/bible/jeremiah/3#v12)**  *[[1:44:04](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=6244s)]*
 
 > <sup>[12](/bible/jeremiah/3#v12)</sup> Go and proclaim these words toward the north, and say, Return, thou backsliding Israel, saith the Lord; and I will not cause mine anger to fall upon you: for I am merciful, saith the Lord, and I will not keep anger for ever.
 >
@@ -515,7 +515,7 @@ Reading from a headline on Juanita Bynum, on the screen  *[[1:27:11](https://www
 - Turn, O backsliding children, for I am married unto you; I will take you one of a city and two of a family and bring you to Zion, and I will give you pastors according to mine heart, which shall feed you with knowledge and understanding. Not pastors according to the white man; men who can break the word down. On Clubhouse the Christian pastors wing it and do not know the scriptures they are asked about.
 
 
-**[Jeremiah 25:28-31](/bible/jeremiah/25#v28)**  *[[1:46:44](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=6404s)]*
+**[Jeremiah 25:28-31](/bible/jeremiah/25#v28)**  *[[1:47:50](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=6470s)]*
 
 > <sup>[28](/bible/jeremiah/25#v28)</sup> And it shall be, if they refuse to take the cup at thine hand to drink, then shalt thou say unto them, Thus saith the Lord of hosts; Ye shall certainly drink.
 >
@@ -530,7 +530,7 @@ Reading from a headline on Juanita Bynum, on the screen  *[[1:27:11](https://www
 - I will call for a sword upon all the inhabitants of the earth; prophesy against them, not for them. The Lord shall roar from on high, for he hath a controversy with the nations, the white man, the East Indian, the Arab, the Chinese, and he will give them that are wicked to the sword. The Lord wants you separated from the spirit of America before that judgment.
 
 
-**[Job 18:5-21](/bible/job/18#v5)**  *[[1:51:35](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=6695s)]*
+**[Job 18:5-21](/bible/job/18#v5)**  *[[1:52:18](https://www.youtube.com/watch?v=1VlT_mXYuaU&t=6738s)]*
 
 > <sup>[5](/bible/job/18#v5)</sup> Yea, the light of the wicked shall be put out, and the spark of his fire shall not shine.
 >

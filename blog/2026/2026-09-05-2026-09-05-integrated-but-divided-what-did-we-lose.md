@@ -42,7 +42,7 @@ Yeah, we back. We back. We in this building. Shalom, brothers. Shalom, sisters. 
 - Let us open up with Luke. I want you to meditate on this scripture as this is going. Listen to what Jesus Christ said, the black messiah said. You are going to see exactly what Christ meant when he said this.
 
 
-**[Luke 11:17-19](/bible/luke/11#v17)**  *[[10:44](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=644s)]*
+**[Luke 11:17-19](/bible/luke/11#v17)**  *[[11:24](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=684s)]*
 
 > <sup>[17](/bible/luke/11#v17)</sup> But he, knowing their thoughts, said unto them, Every kingdom divided against itself is brought to desolation; and a house divided against a house falleth.
 >
@@ -138,7 +138,7 @@ The hangings.
 
 ## Scriptures Opened
 
-**[Zechariah 11:5](/bible/zechariah/11#v5)**  *[[33:00](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=1980s)]*
+**[Zechariah 11:5](/bible/zechariah/11#v5)**  *[[33:31](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=2011s)]*
 
 > <sup>[5](/bible/zechariah/11#v5)</sup> Whose possessors slay them, and hold themselves not guilty: and they that sell them say, Blessed be the Lord; for I am rich: and their own shepherds pity them not.
 
@@ -146,7 +146,7 @@ The hangings.
 
 - And they that sell them say, Blessed be the Lord; for I am rich: and their own shepherds pity them not. Their own shepherds pity them not.
 
-**[Revelation 12:10](/bible/revelation/12#v10)**  *[[34:00](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=2040s)]*
+**[Revelation 12:10](/bible/revelation/12#v10)**  *[[34:19](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=2059s)]*
 
 > <sup>[10](/bible/revelation/12#v10)</sup> And I heard a loud voice saying in heaven, Now is come salvation, and strength, and the kingdom of our God, and the power of his Christ: for the accuser of our brethren is cast down, which accused them before our God day and night.
 
@@ -156,7 +156,7 @@ The hangings.
 
 - Is cast down. Is what? Cast down.
 
-**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[34:57](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=2097s)]*
+**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[37:19](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=2239s)]*
 
 > <sup>[17](/bible/lamentations/4#v17)</sup> As for us, our eyes as yet failed for our vain help: in our watching we have watched for a nation that could not save us.
 
@@ -181,7 +181,7 @@ The hangings.
 - And they are not going to say nothing.
 
 
-**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[42:17](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=2537s)]*
+**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[42:27](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=2547s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -189,7 +189,7 @@ The hangings.
 
 - Listen. The Most High has to reveal the white man. Because some of us, our head is too deep in the white man's rectum. The Most High has to show you, because some of you still underestimate who this man is. Some of you have no idea how evil this man is. Oh, you are going to learn. You are going to learn today how evil these people are.
 
-**[Deuteronomy 32:39](/bible/deuteronomy/32#v39)**  *[[43:12](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=2592s)]*
+**[Deuteronomy 32:39](/bible/deuteronomy/32#v39)**  *[[44:04](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=2644s)]*
 
 > <sup>[39](/bible/deuteronomy/32#v39)</sup> See now that I, even I, am he, and there is no god with me: I kill, and I make alive; I wound, and I heal: neither is there any that can deliver out of my hand.
 
@@ -207,7 +207,7 @@ The hangings.
 
 - And guess what? If you are on our enemy's side, you are our enemies too. We pray for God to put you to death too. Until our brothers and sisters repent, they are our enemies. Because you are going to be surprised how many of them are going to put us to death. You are going to be surprised how many of our people want to kill us right now. All because we say Jesus Christ is a black man. All because we say salvation is only for the twelve tribes. All because we said, brother, get married, get a job, have children, take care of your family, take care of your kids — we hated by it. Sister, stop being a hoe, get a husband, get married, build a family — we hated by it. So even our own people, until they repent, they are our enemies also. Keep that in mind.
 
-**[Isaiah 30:1](/bible/isaiah/30#v1)**  *[[47:08](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=2828s)]*
+**[Isaiah 30:1](/bible/isaiah/30#v1)**  *[[47:49](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=2869s)]*
 
 > <sup>[1](/bible/isaiah/30#v1)</sup> Woe to the rebellious children, saith the Lord, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin:
 
@@ -215,13 +215,13 @@ The hangings.
 
 - And that cover with a covering, but not of my spirit, that they may add sin to sin. So what did we do? We add evil to evil. Add sin to sin.
 
-**[Isaiah 30:6](/bible/isaiah/30#v6)**  *[[48:16](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=2896s)]*
+**[Isaiah 30:6](/bible/isaiah/30#v6)**  *[[48:13](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=2893s)]*
 
 > <sup>[6](/bible/isaiah/30#v6)</sup> The burden of the beasts of the south: into the land of trouble and anguish, from whence come the young and old lion, the viper and fiery flying serpent, they will carry their riches upon the shoulders of young asses, and their treasures upon the bunches of camels, to a people that shall not profit them.
 
 - The burden of the beasts of the south: into the land of trouble and anguish, from whence come the young and old lion, the viper and fiery flying serpent, they will carry their riches upon the shoulders of young asses, and their treasures upon the bunches of camels, to a people that shall not profit them. To a people that shall not profit them.
 
-**[Isaiah 30:9-12](/bible/isaiah/30#v9)**  *[[48:40](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=2920s)]*
+**[Isaiah 30:9-12](/bible/isaiah/30#v9)**  *[[48:37](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=2917s)]*
 
 > <sup>[9](/bible/isaiah/30#v9)</sup> That this is a rebellious people, lying children, children that will not hear the law of the Lord:
 >
@@ -348,7 +348,7 @@ The five dollar Indian.
 - So you might say to yourself, well, that was a long time ago. Have you been watching the news? What is going on in New York right now? The so-called Jews are stealing black people's homes with fake documents. That is still going on today. If you think I am lying, watch the news. Making fake papers, fake documents, to steal black people's homes in New York right now. Nothing new under the sun.
 
 
-**[Leviticus 20:24-26](/bible/leviticus/20#v24)**  *[[1:17:57](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=4677s)]*
+**[Leviticus 20:24-26](/bible/leviticus/20#v24)**  *[[1:18:36](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=4716s)]*
 
 - But I have said unto you, Ye shall inherit their land, and I will give it unto you to possess it, a land that floweth with milk and honey. I am the Lord your God, which have separated you from other people. What did God do? Separated you from other people. God separated us from other people. God do not want us with them, right?
 
@@ -366,7 +366,7 @@ The five dollar Indian.
 
 > <sup>[26](/bible/leviticus/20#v26)</sup> And ye shall be holy unto me: for I the Lord am holy, and have severed you from other people, that ye should be mine.
 
-**[Exodus 19:5-6](/bible/exodus/19#v5)**  *[[1:19:51](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=4791s)]*
+**[Exodus 19:5-6](/bible/exodus/19#v5)**  *[[1:20:30](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=4830s)]*
 
 - Now therefore, if ye will obey my voice indeed, and keep my covenant, then ye shall be a peculiar treasure. We are going to be what? A peculiar treasure.
 
@@ -382,7 +382,7 @@ The five dollar Indian.
 
 > <sup>[6](/bible/exodus/19#v6)</sup> And ye shall be unto me a kingdom of priests, and an holy nation. These are the words which thou shalt speak unto the children of Israel.
 
-**[Exodus 23:31-33](/bible/exodus/23#v31)**  *[[1:21:40](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=4900s)]*
+**[Exodus 23:31-33](/bible/exodus/23#v31)**  *[[1:21:50](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=4910s)]*
 
 > <sup>[31](/bible/exodus/23#v31)</sup> And I will set thy bounds from the Red sea even unto the sea of the Philistines, and from the desert unto the river: for I will deliver the inhabitants of the land into your hand; and thou shalt drive them out before thee.
 
@@ -398,7 +398,7 @@ The five dollar Indian.
 
 - This is why I want segregation to come back. God said they should not live in your land. They are going to make you sin against me, and you are going to go worshipping their gods. That is what God said. I do not know about you. I do not want these animals near my house. I do not want them near me.
 
-**[Exodus 34:12-16](/bible/exodus/34#v12)**  *[[1:23:36](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=5016s)]*
+**[Exodus 34:12-16](/bible/exodus/34#v12)**  *[[1:23:39](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=5019s)]*
 
 - I am showing you segregation is in the Bible, because some of you said, oh no, no, no, God changed. There is no more segregation. We all are one. One love. To hell with your one love.
 
@@ -424,7 +424,7 @@ The five dollar Indian.
 >
 > <sup>[16](/bible/exodus/34#v16)</sup> And thou take of their daughters unto thy sons, and their daughters go a whoring after their gods, and make thy sons go a whoring after their gods.
 
-**[Deuteronomy 7:1-8](/bible/deuteronomy/7#v1)**  *[[1:29:56](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=5396s)]*
+**[Deuteronomy 7:1-8](/bible/deuteronomy/7#v1)**  *[[1:30:43](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=5443s)]*
 
 > <sup>[1](/bible/deuteronomy/7#v1)</sup> When the Lord thy God shall bring thee into the land whither thou goest to possess it, and hath cast out many nations before thee, the Hittites, and the Girgashites, and the Amorites, and the Canaanites, and the Perizzites, and the Hivites, and the Jebusites, seven nations greater and mightier than thou;
 >
@@ -462,7 +462,7 @@ The five dollar Indian.
 
 - And because he would keep the oath which he had sworn unto your fathers, hath the Lord brought you out with a mighty hand, and redeemed you out of the house of bondmen.
 
-**[Deuteronomy 14:2](/bible/deuteronomy/14#v2)**  *[[1:34:12](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=5652s)]*
+**[Deuteronomy 14:2](/bible/deuteronomy/14#v2)**  *[[1:32:06](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=5526s)]*
 
 > <sup>[2](/bible/deuteronomy/14#v2)</sup> For thou art an holy people unto the Lord thy God, and the Lord hath chosen thee to be a peculiar people unto himself, above all the nations that are upon the earth.
 
@@ -472,7 +472,7 @@ The five dollar Indian.
 
 - How many times does God have to say the same thing? We above. We above. We above. But the black man, the Hispanic man, the Native American man, they cannot see it. No, we equal. No, we are not equal. There is no equality.
 
-**[Nehemiah 10:28-30](/bible/nehemiah/10#v28)**  *[[1:35:05](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=5705s)]*
+**[Nehemiah 10:28-30](/bible/nehemiah/10#v28)**  *[[1:35:43](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=5743s)]*
 
 > <sup>[28](/bible/nehemiah/10#v28)</sup> And the rest of the people, the priests, the Levites, the porters, the singers, the Nethinims, and all they that had separated themselves from the people of the lands unto the law of God, their wives, their sons, and their daughters, every one having knowledge, and having understanding;
 >
@@ -490,7 +490,7 @@ The five dollar Indian.
 
 - Oh, you cannot tell a negro that today. You definitely cannot tell a Christian that today. What? I am not going to leave my white woman. You cannot tell a Christian that today. But that is what the Bible said. We separated ourselves from them.
 
-**[Psalms 4:3](/bible/psalms/4#v3)**  *[[1:37:40](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=5860s)]*
+**[Psalms 4:3](/bible/psalms/4#v3)**  *[[1:37:47](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=5867s)]*
 
 > <sup>[3](/bible/psalms/4#v3)</sup> But know that the Lord hath set apart him that is godly for himself: the Lord will hear when I call unto him.
 
@@ -545,7 +545,7 @@ The five dollar Indian.
 - Because I am telling you, this system was not created for you to be successful. The system was created to destroy you. And that is exactly what happened. Now here come the Israelites. We try to build it. Some of you is against us. Me, when I look at this thing, I am laughing. I do not feel sorry. This thing must happen. And I am telling you right now, brothers, sisters, get ready. It is going to get worse. What you see right now is just — you think I am joking? This is what God says.
 
 
-**[Jeremiah 30:7](/bible/jeremiah/30#v7)**  *[[1:54:17](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=6857s)]*
+**[Jeremiah 30:7](/bible/jeremiah/30#v7)**  *[[1:55:11](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=6911s)]*
 
 > <sup>[7](/bible/jeremiah/30#v7)</sup> Alas! for that day is great, so that none is like it: it is even the time of Jacob’s trouble; but he shall be saved out of it.
 
@@ -572,7 +572,7 @@ The five dollar Indian.
 
 - That is why I tell you, you got to look at the root of the problem. Stop thinking the white man is stupid. They are not stupid. Stop thinking they created this thing because they love you, they want to help you. That is not why they created it. They created it to destroy you mentally.
 
-**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[2:02:18](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=7338s)]*
+**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[2:02:58](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=7378s)]*
 
 > <sup>[17](/bible/leviticus/26#v17)</sup> And I will set my face against you, and ye shall be slain before your enemies: they that hate you shall reign over you; and ye shall flee when none pursueth you.
 
@@ -607,7 +607,7 @@ The five dollar Indian.
 ### The law for the poor
 
 
-**[Deuteronomy 15:10-11](/bible/deuteronomy/15#v10)**  *[[2:10:43](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=7843s)]*
+**[Deuteronomy 15:10-11](/bible/deuteronomy/15#v10)**  *[[2:11:31](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=7891s)]*
 
 - Listen, brothers and sisters, we always had poor people in the midst of us, and there are always going to be there, right? This is the law that God set up.
 
@@ -619,13 +619,13 @@ The five dollar Indian.
 
 > <sup>[11](/bible/deuteronomy/15#v11)</sup> For the poor shall never cease out of the land: therefore I command thee, saying, Thou shalt open thine hand wide unto thy brother, to thy poor, and to thy needy, in thy land.
 
-**[Psalms 37:25](/bible/psalms/37#v25)**  *[[2:11:40](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=7900s)]*
+**[Psalms 37:25](/bible/psalms/37#v25)**  *[[2:12:09](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=7929s)]*
 
 > <sup>[25](/bible/psalms/37#v25)</sup> I have been young, and now am old; yet have I not seen the righteous forsaken, nor his seed begging bread.
 
 - I have been young, and now am old; yet have I not seen the righteous forsaken, nor his seed begging bread. Begging bread. Why? Because the Most High God always sets somebody to come and help.
 
-**[Deuteronomy 15:7-8](/bible/deuteronomy/15#v7)**  *[[2:12:25](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=7945s)]*
+**[Deuteronomy 15:7-8](/bible/deuteronomy/15#v7)**  *[[2:12:58](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=7978s)]*
 
 > <sup>[7](/bible/deuteronomy/15#v7)</sup> If there be among you a poor man of one of thy brethren within any of thy gates in thy land which the Lord thy God giveth thee, thou shalt not harden thine heart, nor shut thine hand from thy poor brother:
 >
@@ -637,7 +637,7 @@ The five dollar Indian.
 
 - So that is the law for the poor. He said, if there is a poor brother or sister in the midst of us, God commanded us to help them. That is the law.
 
-**[Sirach 11:17-19](/bible/sirach/11#v17)**  *[[2:15:25](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=8125s)]*
+**[Sirach 11:17-19](/bible/sirach/11#v17)**  *[[2:16:03](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=8163s)]*
 
 > <sup>[17](/bible/sirach/11#v17)</sup> The gift of the Lord remaineth with the ungodly, and his favour bringeth prosperity for ever.
 >
@@ -661,7 +661,7 @@ The five dollar Indian.
 
 - As a matter of fact, some of you, you so ignorant, you say, you know what, I do not even want my children to go to a black school. I want to live next to white folks. I want to chill with white folks. I want to eat at a white restaurant. Some black people think like that. Believe it or not, the system co-opted you. So that is what the Most High is saying. You do not know what is going to happen tomorrow.
 
-**[Matthew 19:17-24](/bible/matthew/19#v17)**  *[[2:19:45](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=8385s)]*
+**[Matthew 19:17-24](/bible/matthew/19#v17)**  *[[2:20:23](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=8423s)]*
 
 > <sup>[17](/bible/matthew/19#v17)</sup> And he said unto him, Why callest thou me good? there is none good but one, that is, God: but if thou wilt enter into life, keep the commandments.
 
@@ -698,7 +698,7 @@ The five dollar Indian.
 > <sup>[24](/bible/matthew/19#v24)</sup> And again I say unto you, It is easier for a camel to go through the eye of a needle, than for a rich man to enter into the kingdom of God.
 
 
-**[Acts 11:28-30](/bible/acts/11#v28)**  *[[2:25:18](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=8718s)]*
+**[Acts 11:28-30](/bible/acts/11#v28)**  *[[2:25:36](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=8736s)]*
 
 > <sup>[28](/bible/acts/11#v28)</sup> And there stood up one of them named Agabus, and signified by the spirit that there should be great dearth throughout all the world: which came to pass in the days of Claudius Cesar.
 >
@@ -718,7 +718,7 @@ The five dollar Indian.
 
 - Bishop put in place that every single school in IUIC should have a pantry. Every single school, not only here in America. I remember when we went to Passover in Liberia. I told the brothers, hey, let me see your pantry. They did not have a lot of stuff in there, but they had one. Every school should have a pantry to help brothers and sisters with food. That is the least we can do. Make sure you do not go hungry.
 
-**[Acts 2:44-47](/bible/acts/2#v44)**  *[[2:28:33](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=8913s)]*
+**[Acts 2:44-47](/bible/acts/2#v44)**  *[[2:29:03](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=8943s)]*
 
 > <sup>[44](/bible/acts/2#v44)</sup> And all that believed were together, and had all things common;
 >
@@ -738,7 +738,7 @@ The five dollar Indian.
 
 - Praising God — give glory to the Most High — and having favour with all the people. And the Lord added to the church daily such as should be saved. What did God do? Added to the church daily. God blessed them. God adding to the church daily.
 
-**[Acts 6:1-3](/bible/acts/6#v1)**  *[[2:31:05](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=9065s)]*
+**[Acts 6:1-3](/bible/acts/6#v1)**  *[[2:31:36](https://www.youtube.com/watch?v=nx0AUmr2DM0&t=9096s)]*
 
 > <sup>[1](/bible/acts/6#v1)</sup> And in those days, when the number of the disciples was multiplied, there arose a murmuring of the Grecians against the Hebrews, because their widows were neglected in the daily ministration.
 >

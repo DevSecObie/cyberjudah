@@ -25,11 +25,11 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 
 *[[14:20](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=860s)]* **In The News: Footage from the Congo** — What the work looks like on the other side of the world; a documentary is coming.
 
-*[[16:07](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=967s)]* **In The News: The class title video** — From the streets of America to the cities of Europe, blood shed by our own, and all of it spoken of long ago.
+*[[16:35](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=995s)]* **In The News: The class title video** — From the streets of America to the cities of Europe, blood shed by our own, and all of it spoken of long ago.
 
-*[[19:44](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=1184s)]* **In The News: A stabbing in a chicken shop on Brixton Road** — A seventy-year-old stabbed, two suspects wanted. That is what our society deals with, and not only among the youth.
+*[[20:34](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=1234s)]* **In The News: A stabbing in a chicken shop on Brixton Road** — A seventy-year-old stabbed, two suspects wanted. That is what our society deals with, and not only among the youth.
 
-**[Hosea 4:1-2](/bible/hosea/4#v1)**  *[[21:51](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=1311s)]*
+**[Hosea 4:1-2](/bible/hosea/4#v1)**  *[[22:02](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=1322s)]*
 
 > <sup>[1](/bible/hosea/4#v1)</sup> Hear the word of the Lord, ye children of Israel: for the Lord hath a controversy with the inhabitants of the land, because there is no truth, nor mercy, nor knowledge of God in the land.
 >
@@ -44,7 +44,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 - Blood toucheth blood is continuous, uninterrupted violence. That is what a lot of our people specialise in, and it is not a new thing that sprung up.
 
 
-**[2 Kings 15:8-10](/bible/2-kings/15#v8)**  *[[25:25](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=1525s)]*
+**[2 Kings 15:8-10](/bible/2-kings/15#v8)**  *[[25:22](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=1522s)]*
 
 > <sup>[8](/bible/2-kings/15#v8)</sup> In the thirty and eighth year of Azariah king of Judah did Zachariah the son of Jeroboam reign over Israel in Samaria six months.
 >
@@ -61,7 +61,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 - Six months in power, then killed publicly. The mindset of our people was the same back then as the mindset in the street video played at the top of the class.
 
 
-**[2 Kings 10:28-30](/bible/2-kings/10#v28)**  *[[27:15](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=1635s)]*
+**[2 Kings 10:28-30](/bible/2-kings/10#v28)**  *[[28:19](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=1699s)]*
 
 > <sup>[28](/bible/2-kings/10#v28)</sup> Thus Jehu destroyed Baal out of Israel.
 >
@@ -76,7 +76,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 - Count the four on the chart: Jehoahaz, Joash, Jeroboam the second, and Zachariah. Then Shallum came and executed him. The prophecy came to pass to the fourth generation and that was the end of the dynasty.
 
 
-**[2 Kings 15:13-16](/bible/2-kings/15#v13)**  *[[29:53](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=1793s)]*
+**[2 Kings 15:13-16](/bible/2-kings/15#v13)**  *[[30:34](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=1834s)]*
 
 > <sup>[13](/bible/2-kings/15#v13)</sup> Shallum the son of Jabesh began to reign in the nine and thirtieth year of Uzziah king of Judah; and he reigned a full month in Samaria.
 >
@@ -97,7 +97,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 - Six months you have a king, then one month you have a king. Imagine the chaos in a nation that unstable, where the people did not know who their king was. That is the continuous uninterrupted violence Hosea was prophesying about.
 
 
-**[2 Kings 8:12](/bible/2-kings/8#v12)**  *[[35:17](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=2117s)]*
+**[2 Kings 8:12](/bible/2-kings/8#v12)**  *[[36:26](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=2186s)]*
 
 > <sup>[12](/bible/2-kings/8#v12)</sup> And Hazael said, Why weepeth my lord? And he answered, Because I know the evil that thou wilt do unto the children of Israel: their strong holds wilt thou set on fire, and their young men wilt thou slay with the sword, and wilt dash their children, and rip up their women with child.
 
@@ -108,7 +108,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 - That is what our forefathers adopted and turned on their own people. How evil were we? We were worse than the damn heathen.
 
 
-**[Hosea 13:16](/bible/hosea/13#v16)**  *[[37:17](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=2237s)]*
+**[Hosea 13:16](/bible/hosea/13#v16)**  *[[37:32](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=2252s)]*
 
 > <sup>[16](/bible/hosea/13#v16)</sup> Samaria shall become desolate; for she hath rebelled against her God: they shall fall by the sword: their infants shall be dashed in pieces, and their women with child shall be ripped up.
 
@@ -119,7 +119,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 - They have always wanted to wipe out our generations, back to Egypt and on to the time of Christ. Their rise to power coincides with our demise, and in those days we sank lower than the nations around us.
 
 
-**[2 Kings 15:17](/bible/2-kings/15#v17)**  *[[39:56](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=2396s)]*
+**[2 Kings 15:17](/bible/2-kings/15#v17)**  *[[40:51](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=2451s)]*
 
 > <sup>[17](/bible/2-kings/15#v17)</sup> In the nine and thirtieth year of Azariah king of Judah began Menahem the son of Gadi to reign over Israel, and reigned ten years in Samaria.
 
@@ -128,7 +128,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 - Ten years: a ten-year stint of evil towards our own people, and he got there by taking out Shallum.
 
 
-**[2 Kings 15:23-26](/bible/2-kings/15#v23)**  *[[41:02](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=2462s)]*
+**[2 Kings 15:23-26](/bible/2-kings/15#v23)**  *[[40:56](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=2456s)]*
 
 > <sup>[23](/bible/2-kings/15#v23)</sup> In the fiftieth year of Azariah king of Judah Pekahiah the son of Menahem began to reign over Israel in Samaria, and reigned two years.
 >
@@ -168,7 +168,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 - Hoshea was the last king before the Assyrian captivity; jump two chapters on to chapter 17 and you read the captivity itself. You can see the trend of how our forefathers the kings were towards one another, that lust for power.
 
 
-**[Ecclesiastes 1:9](/bible/ecclesiastes/1#v9)**  *[[49:02](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=2942s)]*
+**[Ecclesiastes 1:9](/bible/ecclesiastes/1#v9)**  *[[49:16](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=2956s)]*
 
 > <sup>[9](/bible/ecclesiastes/1#v9)</sup> The thing that hath been, it is that which shall be; and that which is done is that which shall be done: and there is no new thing under the sun.
 
@@ -181,7 +181,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 - There is no new thing under the sun, and that is why the prophets are back again teaching Israel: thus saith the Lord, keep my commandments and live. Our job is to wake up the twelve tribes and let them know, thou shalt not hate thy brother in thine heart. Then we will not have to be burying one another like this.
 
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[51:05](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=3065s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[51:51](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=3111s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 - Do not tell yourself those were the olden days, Bible days, and we are good now because of the year on the calendar. It is the same today as it was back then.
 
 
-**[Hosea 4:3](/bible/hosea/4#v3)**  *[[52:35](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=3155s)]*
+**[Hosea 4:3](/bible/hosea/4#v3)**  *[[53:07](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=3187s)]*
 
 > <sup>[3](/bible/hosea/4#v3)</sup> Therefore shall the land mourn, and every one that dwelleth therein shall languish, with the beasts of the field, and with the fowls of heaven; yea, the fishes of the sea also shall be taken away.
 
@@ -209,7 +209,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
     Thou shalt discontinue from thine heritage that I gave thee, and I will cause thee to serve thine enemies in the land which thou knowest not. That is the lawsuit the Lord took out against the nation: you serve your enemies, you forget who you are, and you walk around blind.
 
 
-**[Genesis 4:10](/bible/genesis/4#v10)**  *[[55:02](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=3302s)]*
+**[Genesis 4:10](/bible/genesis/4#v10)**  *[[55:32](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=3332s)]*
 
 > <sup>[10](/bible/genesis/4#v10)</sup> And he said, What hast thou done? the voice of thy brother’s blood crieth unto me from the ground.
 
@@ -247,7 +247,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 - Only Jotham the youngest was left, for he hid himself. The Lord preserved one of them for a purpose.
 
 
-**[Judges 9:22-25](/bible/judges/9#v22)**  *[[1:02:28](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=3748s)]*
+**[Judges 9:22-25](/bible/judges/9#v22)**  *[[1:02:55](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=3775s)]*
 
 > <sup>[22](/bible/judges/9#v22)</sup> When Abimelech had reigned three years over Israel,
 >
@@ -272,7 +272,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
     Hymenaeus and Alexander, whom I have delivered unto Satan, that they may learn not to blaspheme: the Lord delivers people to the devil. If you have that murderous spirit on you, you need to check that spirit, because he can mark you and hand you over.
 
 
-**[Micah 7:1-5](/bible/micah/7#v1)**  *[[1:07:19](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=4039s)]*
+**[Micah 7:1-5](/bible/micah/7#v1)**  *[[1:07:45](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=4065s)]*
 
 > <sup>[1](/bible/micah/7#v1)</sup> Woe is me! for I am as when they have gathered the summer fruits, as the grapegleanings of the vintage: there is no cluster to eat: my soul desired the firstripe fruit.
 >
@@ -297,9 +297,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 
 *[[1:11:17](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=4277s)]* **In The News: A machete fight in public** — What is so important that men have to fight like that in the street with blades?
 
-*[[1:13:00](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=4380s)]* **In The News: School children fighting** — This is the UK: knives are ninety per cent of what people carry here. One in the wrong place and it is a fatality, and foolishness starts from young.
+*[[1:14:22](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=4462s)]* **In The News: School children fighting** — This is the UK: knives are ninety per cent of what people carry here. One in the wrong place and it is a fatality, and foolishness starts from young.
 
-**[Hosea 6:1-8](/bible/hosea/6#v1)**  *[[1:14:56](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=4496s)]*
+**[Hosea 6:1-8](/bible/hosea/6#v1)**  *[[1:15:32](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=4532s)]*
 
 > <sup>[1](/bible/hosea/6#v1)</sup> Come, and let us return unto the Lord: for he hath torn, and he will heal us; he hath smitten, and he will bind us up.
 >
@@ -359,7 +359,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
     The slayer dwells in that city until he stand before the congregation for judgment and until the death of the high priest, then he returns to his own house. Kedesh in Galilee in mount Naphtali, Shechem in mount Ephraim, and Kirjath-arba which is Hebron: the places of refuge the Lord gave us, and the roads to them are where the priests lay in wait.
 
 
-**[Wisdom of Solomon 14:9-12](/bible/wisdom-of-solomon/14#v9)**  *[[1:26:56](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=5216s)]*
+**[Wisdom of Solomon 14:9-12](/bible/wisdom-of-solomon/14#v9)**  *[[1:28:06](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=5286s)]*
 
 > <sup>[9](/bible/wisdom-of-solomon/14#v9)</sup> For the ungodly and his ungodliness are both alike hateful unto God.
 >
@@ -382,7 +382,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 - Sports is one of them. Nobody says you cannot play sport to keep fit, but when you will not keep the Sabbath because the World Cup or the Super Bowl is on, when you cannot go to camp or the fly mission because of a game, it has taken over your life.
 
 
-**[2 Maccabees 4:13-14](/bible/2-maccabees/4#v13)**  *[[1:37:51](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=5871s)]*
+**[2 Maccabees 4:13-14](/bible/2-maccabees/4#v13)**  *[[1:37:58](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=5878s)]*
 
 > <sup>[13](/bible/2-maccabees/4#v13)</sup> Now such was the height of Greek fashions, and increase of heathenish manners, through the exceeding profaneness of Jason, that ungodly wretch, and no high priest;
 >
@@ -399,7 +399,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 - Some of you have children aspiring to those things right now. All of it is going to come to nought at some point.
 
 
-**[John 14:26](/bible/john/14#v26)**  *[[1:42:14](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=6134s)]*
+**[John 14:26](/bible/john/14#v26)**  *[[1:43:36](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=6216s)]*
 
 > <sup>[26](/bible/john/14#v26)</sup> But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.
 
@@ -412,7 +412,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 - A lot of us slide back into it, and some envy one another. That is why we have to stay strong, stay focused, stay diligent and stay locked in: it is a fight, and we are warring for the hearts and the minds of our people.
 
 
-**[1 Corinthians 15:33](/bible/1-corinthians/15#v33)**  *[[1:45:07](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=6307s)]*
+**[1 Corinthians 15:33](/bible/1-corinthians/15#v33)**  *[[1:45:34](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=6334s)]*
 
 > <sup>[33](/bible/1-corinthians/15#v33)</sup> Be not deceived: evil communications corrupt good manners.
 
@@ -423,7 +423,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 - They want their name to ring bells like the rappers. The drill music glorifies the killing, and it entices their spirit and riles them up; people who were not even bad before are corrupted into joining a gang so they can sing the song and mean it.
 
 
-**[Proverbs 1:10-19](/bible/proverbs/1#v10)**  *[[1:46:36](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=6396s)]*
+**[Proverbs 1:10-19](/bible/proverbs/1#v10)**  *[[1:47:09](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=6429s)]*
 
 > <sup>[10](/bible/proverbs/1#v10)</sup> My son, if sinners entice thee, consent thou not.
 >
@@ -458,7 +458,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 - They lay wait for their own blood. It is always our own people we are looking to kill and always our own that is dying, and all the while we are saying stop black on black crime, black power.
 
 
-**[Proverbs 1:23-30](/bible/proverbs/1#v23)**  *[[1:50:21](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=6621s)]*
+**[Proverbs 1:23-30](/bible/proverbs/1#v23)**  *[[1:51:03](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=6663s)]*
 
 > <sup>[23](/bible/proverbs/1#v23)</sup> Turn you at my reproof: behold, I will pour out my spirit unto you, I will make known my words unto you.
 
@@ -487,7 +487,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 > <sup>[30](/bible/proverbs/1#v30)</sup> They would none of my counsel: they despised all my reproof.
 
 
-**[Wisdom of Solomon 14:27](/bible/wisdom-of-solomon/14#v27)**  *[[1:53:38](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=6818s)]*
+**[Wisdom of Solomon 14:27](/bible/wisdom-of-solomon/14#v27)**  *[[1:54:26](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=6866s)]*
 
 > <sup>[27](/bible/wisdom-of-solomon/14#v27)</sup> For the worshipping of idols not to be named is the beginning, the cause, and the end, of all evil.
 
@@ -503,7 +503,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "idolatry", "sexual-purity", "youth
 
 ## In Closing
 
-*[[1:54:39](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=6879s)]* As a community we need to put that to bed and stop doing it. That is why we are out on the streets teaching; that is what we do. Brothers and sisters out there, stay strong, stay safe, keep doing the work, support the booster club, travel or put yourself in a position to travel, and let us keep pushing forward with this.
+*[[1:54:58](https://www.youtube.com/watch?v=CO-THOc-IhQ&t=6898s)]* As a community we need to put that to bed and stop doing it. That is why we are out on the streets teaching; that is what we do. Brothers and sisters out there, stay strong, stay safe, keep doing the work, support the booster club, travel or put yourself in a position to travel, and let us keep pushing forward with this.
 
 ## Announcements & References
 

@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "islam-arabs", "persecution"]
 
 ## Introduction
 
-*[[4:05](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=245s)]* So, as y'all know, it's the 9:00 a.m. class. This is the beginner's class. This is the class where we go over basic topics to cover, to edify you all. Brothers, the nation is growing. So IUIC has grown so big that the rotation for 9:00 a.m. class stretches like three to four months. That's how much we've grown.
+*[[4:52](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=292s)]* So, as y'all know, it's the 9:00 a.m. class. This is the beginner's class. This is the class where we go over basic topics to cover, to edify you all. Brothers, the nation is growing. So IUIC has grown so big that the rotation for 9:00 a.m. class stretches like three to four months. That's how much we've grown.
 
 ## Scriptures Opened
 
@@ -31,11 +31,11 @@ tags: ["IUIC in the ClassRoom", "false-religion", "islam-arabs", "persecution"]
 
 *[[15:52](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=952s)]* **In The News: A clip of a man named Carlo told "This is the first time I see a black Carlo"** — The class is called The Final Call: The Message to the Black Man. When we say the message to the black man, we're also talking about Hispanics too. You know, Puerto Ricans are black. Dominicans are black. Mexicans are black. Argentinians are black. **Captain Abiel:** So the reason why Latinos be doing that is because they want to be separate. They want to maintain their culture. It's a cultural thing. But your skin is black. You have black roots and people want to stem away from that. The Israelite root is what you have. So much mental destruction, so much atrocities that happened to us, no one wants to associate to black people.
 
-*[[18:05](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=1085s)]* So now we're going to talk about our brothers. This class is going to, Lord's will, inspire our brothers to repentance. Y'all remember when Islam was big. Y'all saw when Islam was big. But y'all saw the works that Malcolm X, that the Muslims was putting in the streets. Y'all saw it in New York, some of y'all that saw it, whatever city you're in. The Nation of Islam was putting in a lot of work. Why? Because they understood there was a race problem in America. But what happened was, they thought that becoming a Muslim was the truth for the black man. But what we realize now, we know that's not our religion.
+*[[18:14](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=1094s)]* So now we're going to talk about our brothers. This class is going to, Lord's will, inspire our brothers to repentance. Y'all remember when Islam was big. Y'all saw when Islam was big. But y'all saw the works that Malcolm X, that the Muslims was putting in the streets. Y'all saw it in New York, some of y'all that saw it, whatever city you're in. The Nation of Islam was putting in a lot of work. Why? Because they understood there was a race problem in America. But what happened was, they thought that becoming a Muslim was the truth for the black man. But what we realize now, we know that's not our religion.
 
-*[[19:22](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=1162s)]* So right now what we're going to do is, let's go into a little history. Let's touch on the Arabs. So today we're going to talk to our Muslim brothers. You Shiite Muslims, you Sunni Muslims, you NOI Muslims, we want y'all to listen to this class and listen to what we have to say, what God has to say in the scriptures.
+*[[19:19](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=1159s)]* So right now what we're going to do is, let's go into a little history. Let's touch on the Arabs. So today we're going to talk to our Muslim brothers. You Shiite Muslims, you Sunni Muslims, you NOI Muslims, we want y'all to listen to this class and listen to what we have to say, what God has to say in the scriptures.
 
-**[Deuteronomy 32:16-17](/bible/deuteronomy/32#v16)**  *[[20:03](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=1203s)]*
+**[Deuteronomy 32:16-17](/bible/deuteronomy/32#v16)**  *[[20:21](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=1221s)]*
 
 > <sup>[16](/bible/deuteronomy/32#v16)</sup> They provoked him to jealousy with strange gods, with abominations provoked they him to anger.
 >
@@ -46,14 +46,14 @@ tags: ["IUIC in the ClassRoom", "false-religion", "islam-arabs", "persecution"]
 - So remember, Christianity is a false religion. We know Cesare Borgia, all of that is BS. But today we're going to focus on our Muslim brothers. So a lot of the scriptures we're going to be focused on is dealing with the Islamic religion.
 
 
-**[Exodus 20:3](/bible/exodus/20#v3)**  *[[21:29](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=1289s)]*
+**[Exodus 20:3](/bible/exodus/20#v3)**  *[[21:35](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=1295s)]*
 
 > <sup>[3](/bible/exodus/20#v3)</sup> Thou shalt have no other gods before me.
 
 - Thou shalt have no other gods before me: Now, to our Muslim brothers, they may say, well, Allah is our God. Allah is the one true God. Really? Is that truth? Let's see. Allah. Is Allah the God that we are supposed to be serving? No.
 
 
-**[Deuteronomy 4:28](/bible/deuteronomy/4#v28)**  *[[22:07](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=1327s)]*
+**[Deuteronomy 4:28](/bible/deuteronomy/4#v28)**  *[[22:26](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=1346s)]*
 
 > <sup>[28](/bible/deuteronomy/4#v28)</sup> And there ye shall serve gods, the work of men’s hands, wood and stone, which neither see, nor hear, nor eat, nor smell.
 
@@ -68,7 +68,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "islam-arabs", "persecution"]
 
 <div class="reading">
 
-Reading from Reading from *Slavery in the Arab World* by Murray Gordon, "The Attitude of Islam towards Slavery"  *[[24:28](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=1468s)]*
+Reading from Reading from *Slavery in the Arab World* by Murray Gordon, "The Attitude of Islam towards Slavery"  *[[24:42](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=1482s)]*
 
 > Pre-Islamic Arabia and Egypt were terminal points of well-traveled slave trade circuit.
 
@@ -97,7 +97,7 @@ Reading from Reading from *Slavery in the Arab World* by Murray Gordon, "The Att
 
 <div class="reading">
 
-Reading from Reading from *The History of the Jews from the Destruction of Jerusalem to the Present Time  *[[26:18](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=1578s)]*
+Reading from Reading from *The History of the Jews from the Destruction of Jerusalem to the Present Time  *[[26:28](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=1588s)]*
 
 > 609 AD. Muhammad, the famous Arabian impostor, appeared in the early part of the 7th century, and established a new religion.
 
@@ -179,7 +179,7 @@ Reading from Reading from *From Babylon to Timbuktu*, on Islam and Judaism  *[[3
 </div>
 
 
-**[Deuteronomy 28:36](/bible/deuteronomy/28#v36)**  *[[39:32](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=2372s)]*
+**[Deuteronomy 28:36](/bible/deuteronomy/28#v36)**  *[[39:36](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=2376s)]*
 
 > <sup>[36](/bible/deuteronomy/28#v36)</sup> The Lord shall bring thee, and thy king which thou shalt set over thee, unto a nation which neither thou nor thy fathers have known; and there shalt thou serve other gods, wood and stone.
 
@@ -190,14 +190,14 @@ Reading from Reading from *From Babylon to Timbuktu*, on Islam and Judaism  *[[3
 - So remember, Islam started 622 AD approximately. And from 639 to 709 AD, they conquered North Africa. Because remember, Islam is a violent religion. They had to kill a lot of our people.
 
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[40:37](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=2437s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[40:42](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=2442s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
 - And the Lord shall scatter thee among all people: We were scattered among all people. Because of what, brothers? Because of slavery. How did they transport us to different countries? Slave ships.
 
 
-**[Ezekiel 20:32](/bible/ezekiel/20#v32)**  *[[41:20](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=2480s)]*
+**[Ezekiel 20:32](/bible/ezekiel/20#v32)**  *[[41:24](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=2484s)]*
 
 > <sup>[32](/bible/ezekiel/20#v32)</sup> And that which cometh into your mind shall not be at all, that ye say, We will be as the heathen, as the families of the countries, to serve wood and stone.
 
@@ -214,7 +214,7 @@ Reading from Reading from *From Babylon to Timbuktu*, on Islam and Judaism  *[[3
 - **A brother:** Okay, this is an actual tapestry of black people in slavery being sold. I got to find the reference on it, but basically what's happening is that these brothers over here, they're being sold to the merchant that's on the right. And then the men up there, they're basically just putting the balances and making sure that they're getting a good deal on these good slaves over here.
 
 
-**[Psalms 83:2-6](/bible/psalms/83#v2)**  *[[44:37](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=2677s)]*
+**[Psalms 83:2-6](/bible/psalms/83#v2)**  *[[44:50](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=2690s)]*
 
 > <sup>[2](/bible/psalms/83#v2)</sup> For, lo, thine enemies make a tumult: and they that hate thee have lifted up the head.
 
@@ -237,7 +237,7 @@ Reading from Reading from *From Babylon to Timbuktu*, on Islam and Judaism  *[[3
 - Guess what? All them African countries where they embrace Islam, guess what they still doing to our people? Slavery. In Morocco, in Libya. But I thought it's all one in Allah. I thought they embrace Muslims. As long as you believe in Allah, they're going to embrace you. No. No. Yemen, Saudi Arabia. Islam is the religion of our oppressors. Christianity is the religion of our oppressors. So a lot of our brothers, when they get locked up and they go to prison, what do they become for protection? A Muslim. A Muslim.
 
 
-**[Leviticus 26:1](/bible/leviticus/26#v1)**  *[[47:43](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=2863s)]*
+**[Leviticus 26:1](/bible/leviticus/26#v1)**  *[[47:46](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=2866s)]*
 
 > <sup>[1](/bible/leviticus/26#v1)</sup> Ye shall make you no idols nor graven image, neither rear you up a standing image, neither shall ye set up any image of stone in your land, to bow down unto it: for I am the Lord your God.
 
@@ -250,14 +250,14 @@ Reading from Reading from *From Babylon to Timbuktu*, on Islam and Judaism  *[[3
 
 *[[50:16](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=3016s)]* **In The News: The short How Arabs Invaded North Africa: Arabs enslaving Africans more than 700 years before the Europeans, from the invasion of Egypt in 639 AD** — But eventually, guess what? The Arabs came over and took over. That's why today in North Africa, Morocco is what? Arabs. Libya is what? Arabs. Egypt is what? Arabs. So those people that they took were who? A lot of them was our people. Remember, by this time we had already left. We already left and we came into these areas. We had already left Jerusalem. This is why we must know our history. Brothers, sisters too. Read and know your history, so you can explain this. Because guess what? We are growing as a nation. The spotlight is on us. The media is trying their best for the world to not know who we are, but they could only do so much. This truth is going to grow further than what we see it.
 
-**[Jeremiah 2:27](/bible/jeremiah/2#v27)**  *[[53:47](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=3227s)]*
+**[Jeremiah 2:27](/bible/jeremiah/2#v27)**  *[[53:50](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=3230s)]*
 
 > <sup>[27](/bible/jeremiah/2#v27)</sup> Saying to a stock, Thou art my father; and to a stone, Thou hast brought me forth: for they have turned their back unto me, and not their face: but in the time of their trouble they will say, Arise, and save us.
 
 - to a stone, Thou hast brought me forth: Remember, this Bible said don't worship wood and stone. Why does it say, saying to a stone, thou hast brought me forth? Because as a Muslim, you have to make a what, brothers? A Hajj. And you have to go and visit that Kaaba stone. That is part of the tenets of Islam. The Bible says do not do this. This is idolatry.
 
 
-**[Jeremiah 3:2](/bible/jeremiah/3#v2)**  *[[54:25](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=3265s)]*
+**[Jeremiah 3:2](/bible/jeremiah/3#v2)**  *[[54:27](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=3267s)]*
 
 > <sup>[2](/bible/jeremiah/3#v2)</sup> Lift up thine eyes unto the high places, and see where thou hast not been lien with. In the ways hast thou sat for them, as the Arabian in the wilderness; and thou hast polluted the land with thy whoredoms and with thy wickedness.
 
@@ -266,7 +266,7 @@ Reading from Reading from *From Babylon to Timbuktu*, on Islam and Judaism  *[[3
 - So we sat and learned from the Arabians. What did the Arabians teach us, brothers? Islam. That's what they taught us.
 
 
-**[Joel 3:1-3](/bible/joel/3#v1)**  *[[55:01](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=3301s)]*
+**[Joel 3:1-3](/bible/joel/3#v1)**  *[[55:18](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=3318s)]*
 
 > <sup>[1](/bible/joel/3#v1)</sup> For, behold, in those days, and in that time, when I shall bring again the captivity of Judah and Jerusalem,
 
@@ -285,7 +285,7 @@ Reading from Reading from *From Babylon to Timbuktu*, on Islam and Judaism  *[[3
 - Tyre and Zidon represents the Hamitic nations, the Africans that sold our people. Because guess what people are saying? "I thought we were African." No, we're not African. We are not African. Say it again. People say black people sold black people. No, it was the Africans that sold the Jews.
 
 
-**[Exodus 11:7](/bible/exodus/11#v7)**  *[[59:06](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=3546s)]*
+**[Exodus 11:7](/bible/exodus/11#v7)**  *[[59:08](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=3548s)]*
 
 > <sup>[7](/bible/exodus/11#v7)</sup> But against any of the children of Israel shall not a dog move his tongue, against man or beast: that ye may know how that the Lord doth put a difference between the Egyptians and Israel.
 
@@ -298,7 +298,7 @@ Reading from Reading from *From Babylon to Timbuktu*, on Islam and Judaism  *[[3
 - So we got more grounds to cover, brothers. We got to get passports. We got to get y'all brothers to travel, to go and teach and gather the twelve tribes of Israel. Don't say, "Oh, I'm too old." You ain't too old, right? You ain't too old. You still alive, right? Moses was 80 years old. Go out and do the work. Even if it's 20 minutes. We need to do this work.
 
 
-**[Joel 3:4-6](/bible/joel/3#v4)**  *[[1:03:58](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=3838s)]*
+**[Joel 3:4-6](/bible/joel/3#v4)**  *[[1:04:00](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=3840s)]*
 
 > <sup>[4](/bible/joel/3#v4)</sup> Yea, and what have ye to do with me, O Tyre, and Zidon, and all the coasts of Palestine? will ye render me a recompence? and if ye recompense me, swiftly and speedily will I return your recompence upon your own head;
 
@@ -313,19 +313,19 @@ Reading from Reading from *From Babylon to Timbuktu*, on Islam and Judaism  *[[3
 - So now we just touched on the history. That's the history that most of your Muslim brothers in the street, they will not talk to you about that. Most of your Muslim brothers will not talk to you about that history. They won't go into the evils that the Arabs did and are doing to our brothers. Why? Because it's going to make Islam look bad. And remember, they're there to tell you that Islam is the chosen religion. And it's not. This is the chosen religion. He picked the children of Israel. The Bible is the source.
 
 
-*[[1:05:34](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=3934s)]* So now, let's transition, brothers. Now let's come up in time to the 60s. Let's deal with the Nation of Islam. Now we're going to deal with the NOI, right? Our brothers that joined the NOI, why did they join NOI? Black unity. They understood Christianity is not the way. They understood that. They knew, I'm searching for truth. I know my people, we are the chosen ones. I don't know what the truth is, but I know it ain't Christianity. That's why they joined the Nation of Islam, and they taught their children, they taught their wives, and this is what they believe. And their most famous minister was Malcolm X. Message to the Black Man. So this is Message to the Black Man. It came out, I believe, 1965.
+*[[1:05:30](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=3930s)]* So now, let's transition, brothers. Now let's come up in time to the 60s. Let's deal with the Nation of Islam. Now we're going to deal with the NOI, right? Our brothers that joined the NOI, why did they join NOI? Black unity. They understood Christianity is not the way. They understood that. They knew, I'm searching for truth. I know my people, we are the chosen ones. I don't know what the truth is, but I know it ain't Christianity. That's why they joined the Nation of Islam, and they taught their children, they taught their wives, and this is what they believe. And their most famous minister was Malcolm X. Message to the Black Man. So this is Message to the Black Man. It came out, I believe, 1965.
 
-*[[1:06:50](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4010s)]* Malcolm X was in prison from February 1946 to August 1952. So at one point now, to go back to Malcolm, there has always been a war with black families to keep the household together. These brothers said, "This is going to help the black man. This is what's going to help them out. So I bring that up because, Bishop, when I first met Bishop, he had mentioned, I read his book, remember, Understandest Thou What Thou Readest? That was one of Bishop's first books. I read that. And Bishop, when we would talk, conversation, he said, "Hey, you should read Malcolm X's book, The Autobiography of Malcolm X. I said, all right, I'mma read it. But when I learned this, it was like a light bulb. Now I wanted to read. Now I'm like, what is this? Because all my life, when I heard the Bible, it was Jesus is white.
+*[[1:07:03](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4023s)]* Malcolm X was in prison from February 1946 to August 1952. So at one point now, to go back to Malcolm, there has always been a war with black families to keep the household together. These brothers said, "This is going to help the black man. This is what's going to help them out. So I bring that up because, Bishop, when I first met Bishop, he had mentioned, I read his book, remember, Understandest Thou What Thou Readest? That was one of Bishop's first books. I read that. And Bishop, when we would talk, conversation, he said, "Hey, you should read Malcolm X's book, The Autobiography of Malcolm X. I said, all right, I'mma read it. But when I learned this, it was like a light bulb. Now I wanted to read. Now I'm like, what is this? Because all my life, when I heard the Bible, it was Jesus is white.
 
-*[[1:09:30](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4170s)]* My grandmother said, "You have to worship Jesus. Jesus is the way." This is what I grew up hearing. So now I hear the truth. I'm bringing it to my family. Look, Christ is black. And none of my family repented. None of them repented. But I still teach them. But Lord's will. You never know. Some of them may repent, right?
+*[[1:09:52](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4192s)]* My grandmother said, "You have to worship Jesus. Jesus is the way." This is what I grew up hearing. So now I hear the truth. I'm bringing it to my family. Look, Christ is black. And none of my family repented. None of them repented. But I still teach them. But Lord's will. You never know. Some of them may repent, right?
 
-*[[1:11:10](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4270s)]* So Bishop said, "You should read Malcolm X's book. I read it. I said, "Wow, this book is excellent. So now let's show pictures of Malcolm X. So Malcolm X was in prison, right, from 46 to 52. He learned Islam. He learned Islam while in prison. Malcolm X put in a lot of work. Lot of work. So let's give a round of applause to those that see the transition of what Malcolm X was doing and what IUIC is doing today. Y'all have seen the transition. You got to think about it. Our people at this time, they really thought this was the way.
+*[[1:11:17](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4277s)]* So Bishop said, "You should read Malcolm X's book. I read it. I said, "Wow, this book is excellent. So now let's show pictures of Malcolm X. So Malcolm X was in prison, right, from 46 to 52. He learned Islam. He learned Islam while in prison. Malcolm X put in a lot of work. Lot of work. So let's give a round of applause to those that see the transition of what Malcolm X was doing and what IUIC is doing today. Y'all have seen the transition. You got to think about it. Our people at this time, they really thought this was the way.
 
 *[[1:13:12](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4392s)]* **In The News: A scene from the film Malcolm X: "We wouldn't have a racial problem if..."** — Now, Malcolm X made Islam extremely popular. The Lord blessed him with the gift of oratory. He was a great orator.
 
 <div class="reading">
 
-Reading from Reading from *The Autobiography of Malcolm X  *[[1:13:45](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4425s)]*
+Reading from Reading from *The Autobiography of Malcolm X  *[[1:13:46](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4426s)]*
 
 > I thought it was outrageous that our small temple still had some empty seats.
 
@@ -346,7 +346,7 @@ Reading from Reading from *The Autobiography of Malcolm X  *[[1:13:45](https://w
 </div>
 
 
-**[Isaiah 51:20](/bible/isaiah/51#v20)**  *[[1:15:34](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4534s)]*
+**[Isaiah 51:20](/bible/isaiah/51#v20)**  *[[1:15:37](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4537s)]*
 
 > <sup>[20](/bible/isaiah/51#v20)</sup> Thy sons have fainted, they lie at the head of all the streets, as a wild bull in a net: they are full of the fury of the Lord, the rebuke of thy God.
 
@@ -357,23 +357,23 @@ Reading from Reading from *The Autobiography of Malcolm X  *[[1:13:45](https://w
 
 <div class="reading">
 
-Reading from Reading from *The Autobiography of Malcolm X  *[[1:16:52](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4612s)]*
+Reading from Reading from *The Autobiography of Malcolm X  *[[1:16:51](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4611s)]*
 
 > I said I disagreed, that I thought we should go out into the streets and get more Muslims into the fold. All my life, as you know, I had been an activist. I had been impatient.
 
 </div>
 
 
-*[[1:17:50](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4670s)]* **In The News: Malcolm X: "You are Lazarus. You are the dry bones. You are the prodigal son. You are the lost sheep."** — Notice he said the dry bones in the valley. What's he referring to? Ezekiel 37. So he's referencing the Holy Bible. Lazarus is from what? The Bible. He's representing Lazarus, talking to who? The Israelite. Black people. Why did Malcolm X say that? He knew something. He knew something, but he could not fully piece it together. The Lord used him. He put his life on the line. Notice now he's quoting the Bible that we use, that the media wants to put a blackout on us. Because the Lord, this was his mission. The Lord said, "This is what I'mma use you for. You're going to make it easier on the Israelites later."
+*[[1:20:00](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4800s)]* **In The News: Malcolm X: "You are Lazarus. You are the dry bones. You are the prodigal son. You are the lost sheep."** — Notice he said the dry bones in the valley. What's he referring to? Ezekiel 37. So he's referencing the Holy Bible. Lazarus is from what? The Bible. He's representing Lazarus, talking to who? The Israelite. Black people. Why did Malcolm X say that? He knew something. He knew something, but he could not fully piece it together. The Lord used him. He put his life on the line. Notice now he's quoting the Bible that we use, that the media wants to put a blackout on us. Because the Lord, this was his mission. The Lord said, "This is what I'mma use you for. You're going to make it easier on the Israelites later."
 
-**[Galatians 4:18](/bible/galatians/4#v18)**  *[[1:21:39](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4899s)]*
+**[Galatians 4:18](/bible/galatians/4#v18)**  *[[1:21:42](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4902s)]*
 
 > <sup>[18](/bible/galatians/4#v18)</sup> But it is good to be zealously affected always in a good thing, and not only when I am present with you.
 
 - good to be zealously affected always in a good thing: So we saw the spirit that he had on him. He had zeal.
 
 
-**[2 Esdras 7:28-30](/bible/2-esdras/7#v28)**  *[[1:22:02](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4922s)]*
+**[2 Esdras 7:28-30](/bible/2-esdras/7#v28)**  *[[1:22:05](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4925s)]*
 
 > <sup>[28](/bible/2-esdras/7#v28)</sup> For my son Jesus shall be revealed with those that be with him, and they that remain shall rejoice within four hundred years.
 >
@@ -386,7 +386,7 @@ Reading from Reading from *The Autobiography of Malcolm X  *[[1:16:52](https://w
 - The world would descend into the dark ages. The truth would not be taught. So what would happen? There would be a thirst for knowledge. There would be a thirst for knowledge. Because the true understanding of who we are, the Bible said it would not be taught anymore.
 
 
-**[Amos 8:11-12](/bible/amos/8#v11)**  *[[1:23:17](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=4997s)]*
+**[Amos 8:11-12](/bible/amos/8#v11)**  *[[1:23:20](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=5000s)]*
 
 > <sup>[11](/bible/amos/8#v11)</sup> Behold, the days come, saith the Lord God, that I will send a famine in the land, not a famine of bread, nor a thirst for water, but of hearing the words of the Lord:
 
@@ -397,7 +397,7 @@ Reading from Reading from *The Autobiography of Malcolm X  *[[1:16:52](https://w
 - they shall run to and fro to seek the word of the Lord, and shall not find it: They would not find it, because the truth lies in the Bible the way the Israelites are teaching it. This is the true understanding.
 
 
-**[Ezekiel 37:1-8](/bible/ezekiel/37#v1)**  *[[1:24:26](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=5066s)]*
+**[Ezekiel 37:1-8](/bible/ezekiel/37#v1)**  *[[1:24:39](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=5079s)]*
 
 > <sup>[1](/bible/ezekiel/37#v1)</sup> The hand of the Lord was upon me, and carried me out in the spirit of the Lord, and set me down in the midst of the valley which was full of bones,
 >
@@ -428,7 +428,7 @@ Reading from Reading from *The Autobiography of Malcolm X  *[[1:16:52](https://w
 - So guess what? When the Muslim brothers, our brothers, were in the street, they taught family, right? They taught raise your children, right? They taught discipline, right? They taught structure, but there was no breath. But it was a form of identity. Does the Bible deal with family? Yes, it does. Remember, Malcolm X did not fully understand. He did not fully understand.
 
 
-**[Colossians 3:18-21](/bible/colossians/3#v18)**  *[[1:29:15](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=5355s)]*
+**[Colossians 3:18-21](/bible/colossians/3#v18)**  *[[1:29:19](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=5359s)]*
 
 > <sup>[18](/bible/colossians/3#v18)</sup> Wives, submit yourselves unto your own husbands, as it is fit in the Lord.
 
@@ -445,7 +445,7 @@ Reading from Reading from *The Autobiography of Malcolm X  *[[1:16:52](https://w
 - Fathers, provoke not your children to anger: NOI understood that there was a problem between fathers and children, but they did not know how to use the Bible to address it. That's our job. Family is important.
 
 
-**[Sirach 25:1](/bible/sirach/25#v1)**  *[[1:31:09](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=5469s)]*
+**[Sirach 25:1](/bible/sirach/25#v1)**  *[[1:31:13](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=5473s)]*
 
 > <sup>[1](/bible/sirach/25#v1)</sup> In three things I was beautified, and stood up beautiful both before God and men: the unity of brethren, the love of neighbours, a man and a wife that agree together.
 
@@ -499,7 +499,7 @@ Reading from Reading from the IUIC history website, on the civil rights movement
 </div>
 
 
-*[[1:41:15](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=6075s)]* **In The News: Malcolm X on marriage: "What kind of man want a wife today who can't hold a conversation?"** — He's talking about wives. Read, so you know how to talk to your husband. Read. Read the scriptures. Watch the class. Have a conversation about what you learned in class. We're able to show it out of the Bible. The Bible teaches about family. No man want to come home after 8 hours or 16 hours to talk about how hard the day was with you changing the diaper, with how much cleaning you had to do. It doesn't mean that wives don't play a major role, but women have to learn how to speak to their husbands. Learn how to reach his intellect. This is what keeps the family together. Speaking about the Bible. He said the reason why you're having trouble in your house is because you can't have an intelligent adult conversation. This is true. Fighting, not studying together, not reading together, holding on to grudges. So it's the same way when we come into the school. Your husband, the men, they want to talk about what they learned from class with Bishop, the deacons. That's not how a woman wins her husband over. It's through respect, love, peace. Your husband, when he come home from camp, talk about his camp video. It don't matter if it only got 250 views. You talk about how the video was good, because guess what? The Lord used him to go out and teach the people. Use the respect and love on why the Most High called your husband in, to encourage him.
+*[[1:40:54](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=6054s)]* **In The News: Malcolm X on marriage: "What kind of man want a wife today who can't hold a conversation?"** — He's talking about wives. Read, so you know how to talk to your husband. Read. Read the scriptures. Watch the class. Have a conversation about what you learned in class. We're able to show it out of the Bible. The Bible teaches about family. No man want to come home after 8 hours or 16 hours to talk about how hard the day was with you changing the diaper, with how much cleaning you had to do. It doesn't mean that wives don't play a major role, but women have to learn how to speak to their husbands. Learn how to reach his intellect. This is what keeps the family together. Speaking about the Bible. He said the reason why you're having trouble in your house is because you can't have an intelligent adult conversation. This is true. Fighting, not studying together, not reading together, holding on to grudges. So it's the same way when we come into the school. Your husband, the men, they want to talk about what they learned from class with Bishop, the deacons. That's not how a woman wins her husband over. It's through respect, love, peace. Your husband, when he come home from camp, talk about his camp video. It don't matter if it only got 250 views. You talk about how the video was good, because guess what? The Lord used him to go out and teach the people. Use the respect and love on why the Most High called your husband in, to encourage him.
 
 **[Proverbs 14:1](/bible/proverbs/14#v1)**  *[[1:45:30](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=6330s)]*
 
@@ -508,14 +508,14 @@ Reading from Reading from the IUIC history website, on the civil rights movement
 - Every wise woman buildeth her house: You sisters have to learn, as wives, as Israelite women, to build your house. That's why you get around senior women. You get around them. You speak to them. Learn how to build your house.
 
 
-**[Sirach 26:13](/bible/sirach/26#v13)**  *[[1:46:04](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=6364s)]*
+**[Sirach 26:13](/bible/sirach/26#v13)**  *[[1:46:07](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=6367s)]*
 
 > <sup>[13](/bible/sirach/26#v13)</sup> The grace of a wife delighteth her husband, and her discretion will fatten his bones.
 
 - her discretion will fatten his bones: So discreet is where discretion comes from. It comes from the word discreet, meaning know how to speak, know when to speak, know how to cheer up your husband. Because the Lord have called these men, us. He calls us what? Gold. Gold. The Israelite man, according to the Bible, God says that man is gold. That's what the Lord says. We don't need to go to no other book. This is the true book. This book says the black man is gold.
 
 
-**[Isaiah 13:12-13](/bible/isaiah/13#v12)**  *[[1:46:54](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=6414s)]*
+**[Isaiah 13:12-13](/bible/isaiah/13#v12)**  *[[1:47:10](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=6430s)]*
 
 > <sup>[12](/bible/isaiah/13#v12)</sup> I will make a man more precious than fine gold; even a man than the golden wedge of Ophir.
 
@@ -528,13 +528,13 @@ Reading from Reading from the IUIC history website, on the civil rights movement
 > <sup>[13](/bible/isaiah/13#v13)</sup> Therefore I will shake the heavens, and the earth shall remove out of her place, in the wrath of the Lord of hosts, and in the day of his fierce anger.
 
 
-*[[1:49:24](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=6564s)]* **In The News: Khalid Muhammad: "I do not have a Jewish friend. I am the black Jew." and "We are the true Jews. The true Hebrews."** — That's a member, when he was alive, Lord rest his soul, of the NOI. And he said, "I am a black Jew." Where did Khalid Muhammad learn this? He learned it from us. He learned it from the elders of the Bishop. The Nation of Islam saw us in the street teaching, and they use what they learned from us. From us. Where did they learn this from? From the works that the elders of the Bishop was putting in, that Bishop Yawasap was putting in when they were younger, and he learned.
+*[[1:49:23](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=6563s)]* **In The News: Khalid Muhammad: "I do not have a Jewish friend. I am the black Jew." and "We are the true Jews. The true Hebrews."** — That's a member, when he was alive, Lord rest his soul, of the NOI. And he said, "I am a black Jew." Where did Khalid Muhammad learn this? He learned it from us. He learned it from the elders of the Bishop. The Nation of Islam saw us in the street teaching, and they use what they learned from us. From us. Where did they learn this from? From the works that the elders of the Bishop was putting in, that Bishop Yawasap was putting in when they were younger, and he learned.
 
-*[[1:50:45](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=6645s)]* Now, I called Bishop Yawasap last week, because I remember, look, I'm throwing another story for y'all. I'm with Bishop, and we at his house. We're watching, because he got the old tapes. Tazapawan was teaching. That's what Bishop Yawasap said. His name was Tazapawan. He was going in. Khalid Muhammad is on the video. The brother, I don't know if he was reading Jeremiah 8 or what it was, a color scripture. He was going in, and Khalid Muhammad's trying to talk, and they going back and forth. Bishop Nathanyel and Bishop Yawasap was there. Y'all remember Khalid Muhammad said, "You Israelites, you got the knowledge, but you're too brutish with it." And Bishop Nathanyel said in class, he said he always filed that, when Khalid Muhammad said that. Brute meaning you're too hard with it. Now we seen how the level of understanding has increased.
+*[[1:50:46](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=6646s)]* Now, I called Bishop Yawasap last week, because I remember, look, I'm throwing another story for y'all. I'm with Bishop, and we at his house. We're watching, because he got the old tapes. Tazapawan was teaching. That's what Bishop Yawasap said. His name was Tazapawan. He was going in. Khalid Muhammad is on the video. The brother, I don't know if he was reading Jeremiah 8 or what it was, a color scripture. He was going in, and Khalid Muhammad's trying to talk, and they going back and forth. Bishop Nathanyel and Bishop Yawasap was there. Y'all remember Khalid Muhammad said, "You Israelites, you got the knowledge, but you're too brutish with it." And Bishop Nathanyel said in class, he said he always filed that, when Khalid Muhammad said that. Brute meaning you're too hard with it. Now we seen how the level of understanding has increased.
 
 <div class="reading">
 
-Reading from Reading from a snapshot on Khalid Muhammad  *[[1:52:55](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=6775s)]*
+Reading from Reading from a snapshot on Khalid Muhammad  *[[1:52:52](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=6772s)]*
 
 > Khalid Abdul Muhammad was demoted and suspended from the Nation of Islam in February 1994 by leader Louis Farrakhan.
 
@@ -543,7 +543,7 @@ Reading from Reading from a snapshot on Khalid Muhammad  *[[1:52:55](https://www
 </div>
 
 
-*[[1:53:26](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=6806s)]* **In The News: Louis Farrakhan: "There are people in America like the children of Israel. Who are those people?"** — He said, "Who? And the crowd said, "We are. Another famous leader of the Nation of Islam, quoting the Bible. The Quran cannot be the book. The two most popular leaders and speakers of the Nation of Islam resorted to the Bible. This is the source. So now the two leaders, these great leaders, quoted the Bible. So why not we go to that book that they quoted? That book says we're the Jews. We're the Israelites. So we should be following the source. Remember, Muhammad copied what he saw the Israelites doing. The source always goes back to the Bible.
+*[[1:53:22](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=6802s)]* **In The News: Louis Farrakhan: "There are people in America like the children of Israel. Who are those people?"** — He said, "Who? And the crowd said, "We are. Another famous leader of the Nation of Islam, quoting the Bible. The Quran cannot be the book. The two most popular leaders and speakers of the Nation of Islam resorted to the Bible. This is the source. So now the two leaders, these great leaders, quoted the Bible. So why not we go to that book that they quoted? That book says we're the Jews. We're the Israelites. So we should be following the source. Remember, Muhammad copied what he saw the Israelites doing. The source always goes back to the Bible.
 
 <div class="reading">
 
@@ -567,7 +567,7 @@ Reading from Reading from a snapshot on Khalid Muhammad  *[[1:55:00](https://www
 - the synagogue of Satan: That's thus saith the Lord. We got to use what the Bible says, and they can't get you.
 
 
-**[Revelation 3:9](/bible/revelation/3#v9)**  *[[1:56:44](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7004s)]*
+**[Revelation 3:9](/bible/revelation/3#v9)**  *[[1:56:47](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7007s)]*
 
 > <sup>[9](/bible/revelation/3#v9)</sup> Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee.
 
@@ -596,40 +596,40 @@ Reading from Reading from a snapshot on Professor Griff  *[[2:00:16](https://www
 
 - Once again, who got upset, brothers? Amalek. Amalek. Why? Because they understand that the truth was coming out, that they are not the Jews. They tried to contain it.
 
-- *[[2:00:51](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7251s)]* So now let's talk about us. Now let's talk about the Israelites. How does this all tie in to us today? We showed the works, what he spoke about with wives, children, family. A lot of things we say, very similar. But guess what? They didn't understand how to explain the true source, the Bible. They did not understand how to do that.
+- *[[2:00:48](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7248s)]* So now let's talk about us. Now let's talk about the Israelites. How does this all tie in to us today? We showed the works, what he spoke about with wives, children, family. A lot of things we say, very similar. But guess what? They didn't understand how to explain the true source, the Bible. They did not understand how to do that.
 
 </div>
 
 
-**[1 Corinthians 4:9](/bible/1-corinthians/4#v9)**  *[[2:01:46](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7306s)]*
+**[1 Corinthians 4:9](/bible/1-corinthians/4#v9)**  *[[2:01:49](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7309s)]*
 
 > <sup>[9](/bible/1-corinthians/4#v9)</sup> For I think that God hath set forth us the apostles last, as it were appointed to death: for we are made a spectacle unto the world, and to angels, and to men.
 
 - God hath set forth us the apostles last: We were meant to be last. That's what it was. The Lord said, "I'mma save them last. I'mma save them last." That's why now everybody's talking about us, the Israelites, the marches, the Israelites, what we're doing. So that means what? In the last days, who would be back on the earth, brothers? The apostles. They will be back on the earth in the last days. They will be back.
 
 
-**[John 10:27](/bible/john/10#v27)**  *[[2:03:15](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7395s)]*
+**[John 10:27](/bible/john/10#v27)**  *[[2:03:19](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7399s)]*
 
 > <sup>[27](/bible/john/10#v27)</sup> My sheep hear my voice, and I know them, and they follow me:
 
 - My sheep hear my voice: We're God's sheep. We heard God's voice. Some of y'all are former Muslims. Some of y'all are former Christians. But we heard God's voice, that we are the true Jews.
 
 
-**[Luke 14:21](/bible/luke/14#v21)**  *[[2:03:53](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7433s)]*
+**[Luke 14:21](/bible/luke/14#v21)**  *[[2:03:58](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7438s)]*
 
 > <sup>[21](/bible/luke/14#v21)</sup> So that servant came, and shewed his lord these things. Then the master of the house being angry said to his servant, Go out quickly into the streets and lanes of the city, and bring in hither the poor, and the maimed, and the halt, and the blind.
 
 - bring in hither the poor: Do you know the honor it is to be used to bring somebody in? That's what I want to be used for. To be used to bring somebody in. You understand? Our job is to bring people in. You being used. You sisters being used. Because guess what? When you hand a flyer, that flyer could change their life, because you bringing them in. That's what we want to be used for, to save lives.
 
 
-**[James 5:20](/bible/james/5#v20)**  *[[2:05:15](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7515s)]*
+**[James 5:20](/bible/james/5#v20)**  *[[2:05:20](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7520s)]*
 
 > <sup>[20](/bible/james/5#v20)</sup> Let him know, that he which converteth the sinner from the error of his way shall save a soul from death, and shall hide a multitude of sins.
 
 - he which converteth the sinner: That's what we're out here to do. To convert sinners. Remember, it says to bring in. That's your job, to bring in. To bring in into what? The sanctuary of God. To this truth.
 
 
-**[Psalms 73:15-17](/bible/psalms/73#v15)**  *[[2:06:02](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7562s)]*
+**[Psalms 73:15-17](/bible/psalms/73#v15)**  *[[2:06:06](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7566s)]*
 
 > <sup>[15](/bible/psalms/73#v15)</sup> If I say, I will speak thus; behold, I should offend against the generation of thy children.
 >
@@ -642,7 +642,7 @@ Reading from Reading from a snapshot on Professor Griff  *[[2:00:16](https://www
 - In order for them to come in, somebody got to bring them in. Somebody has to bring them in.
 
 
-**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[2:07:33](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7653s)]*
+**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[2:07:38](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7658s)]*
 
 > <sup>[22](/bible/isaiah/42#v22)</sup> But this is a people robbed and spoiled; they are all of them snared in holes, and they are hid in prison houses: they are for a prey, and none delivereth; for a spoil, and none saith, Restore.
 
@@ -651,7 +651,7 @@ Reading from Reading from a snapshot on Professor Griff  *[[2:00:16](https://www
 - We want to be used. I want to be used for good. Aren't you tired of sin? Aren't you tired, when you feel weak because you gave in to your sin? Ain't you tired of that? So do you want to be used for good? So why you keep making excuses, and you ain't doing nothing for the body all week? You want to be used for good? Start putting in the brick. Start putting in the work. I don't care how old you are. You think God cares about that? Is there a law in the Bible that said, the Lord say, "Hey, don't teach anybody that's 85 and over, because they can't do the work no more"? He was 77 years old doing MO. Osha was doing MO at 77 years old. So you can't tell me age is a reason.
 
 
-**[Zechariah 9:12-13](/bible/zechariah/9#v12)**  *[[2:09:32](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7772s)]*
+**[Zechariah 9:12-13](/bible/zechariah/9#v12)**  *[[2:09:37](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7777s)]*
 
 > <sup>[12](/bible/zechariah/9#v12)</sup> Turn you to the strong hold, ye prisoners of hope: even to day do I declare that I will render double unto thee;
 
@@ -662,14 +662,14 @@ Reading from Reading from a snapshot on Professor Griff  *[[2:00:16](https://www
 > <sup>[13](/bible/zechariah/9#v13)</sup> When I have bent Judah for me, filled the bow with Ephraim, and raised up thy sons, O Zion, against thy sons, O Greece, and made thee as the sword of a mighty man.
 
 
-**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[2:10:59](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7859s)]*
+**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[2:11:02](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7862s)]*
 
 > <sup>[5](/bible/jeremiah/1#v5)</sup> Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations.
 
 - before thou camest forth out of the womb I sanctified thee: I created you. I knew thee. I already knew your name. I already knew your name. And he told the angels how old you would be when you came into the truth. So some of y'all older brothers, y'all said, "Man, I wish I was your age. No. The Lord said it wasn't meant for you to come at that age. You had to be ripened. The Lord said, "I need you to come in at 43. I need you to come in at 12. I need you to be born into the truth. I need you to come in at 91. Why? I don't know. That's the Lord's choice.
 
 
-**[Isaiah 49:1-2](/bible/isaiah/49#v1)**  *[[2:12:11](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7931s)]*
+**[Isaiah 49:1-2](/bible/isaiah/49#v1)**  *[[2:12:20](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=7940s)]*
 
 > <sup>[1](/bible/isaiah/49#v1)</sup> Listen, O isles, unto me; and hearken, ye people, from far; The Lord hath called me from the womb; from the bowels of my mother hath he made mention of my name.
 
@@ -680,14 +680,14 @@ Reading from Reading from a snapshot on Professor Griff  *[[2:00:16](https://www
 - in his quiver hath he hid me: The Lord got us like this, in the shadow of it. He's covering you. The Lord said, "I'm not going to show the world what I got." I got a weapon. I got an Osha. I got a Reuben. I got a Shamgar. I got all these brothers. I'mma hide them, because if I let you see him, he gonna convert. He's gonna unleash on you. You understand? We are weapons. The Lord said, I got to hide you in the shadow of my hand. And the Lord turned you into a weapon. Weapons.
 
 
-**[Proverbs 11:30](/bible/proverbs/11#v30)**  *[[2:15:05](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=8105s)]*
+**[Proverbs 11:30](/bible/proverbs/11#v30)**  *[[2:15:09](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=8109s)]*
 
 > <sup>[30](/bible/proverbs/11#v30)</sup> The fruit of the righteous is a tree of life; and he that winneth souls is wise.
 
 - he that winneth souls is wise: That's the weapon. You have the potential to convert sinners. That makes you dangerous. You have the potential to have a brother or sister change his life. The Bible says when one sinner repents, the angels rejoice. The angels rejoice. When one sinner repents.
 
 
-**[Luke 15:7](/bible/luke/15#v7)**  *[[2:15:42](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=8142s)]*
+**[Luke 15:7](/bible/luke/15#v7)**  *[[2:15:55](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=8155s)]*
 
 > <sup>[7](/bible/luke/15#v7)</sup> I say unto you, that likewise joy shall be in heaven over one sinner that repenteth, more than over ninety and nine just persons, which need no repentance.
 
@@ -698,7 +698,7 @@ Reading from Reading from a snapshot on Professor Griff  *[[2:00:16](https://www
     Likewise, I say unto you, there is joy in the presence of the angels of God over one sinner that repenteth. Over one sinner that repents. You see that? The heavenly host, the angels, are happy when you change your life, when you get it together. Y'all understand that?
 
 
-**[Proverbs 11:30](/bible/proverbs/11#v30)**  *[[2:17:05](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=8225s)]*
+**[Proverbs 11:30](/bible/proverbs/11#v30)**  *[[2:17:07](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=8227s)]*
 
 > <sup>[30](/bible/proverbs/11#v30)</sup> The fruit of the righteous is a tree of life; and he that winneth souls is wise.
 
@@ -707,7 +707,7 @@ Reading from Reading from a snapshot on Professor Griff  *[[2:00:16](https://www
 - We fishers of men. We fishers of men. Whenever we were traveling, I remember, before we really blew up, Captain Hananiah and I, Captain Barnabas, we stop at a gas station. You know what Captain Hananiah and Captain Barnabas are doing? We over there getting Doritos, chips. They grab flyers. Fishers of men at a gas station. Bishop didn't say do that. They did that on their own. That's what fishers do. You take every opportunity to help somebody change their life. That's a fisher. You are on duty all day. That's what a fisher does.
 
 
-**[Proverbs 25:15](/bible/proverbs/25#v15)**  *[[2:17:41](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=8261s)]*
+**[Proverbs 25:15](/bible/proverbs/25#v15)**  *[[2:18:47](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=8327s)]*
 
 > <sup>[15](/bible/proverbs/25#v15)</sup> By long forbearing is a prince persuaded, and a soft tongue breaketh the bone.
 
@@ -777,7 +777,7 @@ Reading from Reading from a snapshot on Professor Griff  *[[2:00:16](https://www
 > <sup>[17](/bible/isaiah/21#v17)</sup> And the residue of the number of archers, the mighty men of the children of Kedar, shall be diminished: for the Lord God of Israel hath spoken it.
 
 
-**[Revelation 14:12-13](/bible/revelation/14#v12)**  *[[2:30:04](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=9004s)]*
+**[Revelation 14:12-13](/bible/revelation/14#v12)**  *[[2:30:07](https://www.youtube.com/watch?v=CiL1d9RUSfE&t=9007s)]*
 
 > <sup>[12](/bible/revelation/14#v12)</sup> Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.
 

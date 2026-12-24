@@ -21,9 +21,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "islam-arabs", "nations", "pe
 
 ## Scriptures Opened
 
-*[[11:26](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=686s)]* **In The News: The class thumbnail: The Real Reason Iran Was Attacked.** — Crazy things are happening on the earth this week and my spirit is burning to prophesy. Some of you think you know why; tonight we hit you with something heavy.
+*[[11:58](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=718s)]* **In The News: The class thumbnail: The Real Reason Iran Was Attacked.** — Crazy things are happening on the earth this week and my spirit is burning to prophesy. Some of you think you know why; tonight we hit you with something heavy.
 
-**[Ezra 1:1-3](/bible/ezra/1#v1)**  *[[12:19](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=739s)]*
+**[Ezra 1:1-3](/bible/ezra/1#v1)**  *[[13:20](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=800s)]*
 
 > <sup>[1](/bible/ezra/1#v1)</sup> Now in the first year of Cyrus king of Persia, that the word of the Lord by the mouth of Jeremiah might be fulfilled, the Lord stirred up the spirit of Cyrus king of Persia, that he made a proclamation throughout all his kingdom, and put it also in writing, saying,
 >
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "islam-arabs", "nations", "pe
 - In the first year of Cyrus king of Persia the Lord stirred up his spirit to proclaim that the Lord God of heaven had given him all the kingdoms of the earth and charged him to build him an house at Jerusalem. The Persians ruled the whole earth at one point, and Cyrus let Israel go up out of the seventy years in Babylon to rebuild the temple. To understand why Iran was attacked you have to know who the Persians are today.
 
 
-*[[14:25](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=865s)]* **In The News: An image of the statue of Daniel 2.** — The head of gold is Babylon, the arms of silver the Medes and Persians, then the Greeks, then Rome, of which America and Europe are the extension. The Persians ruled before the Greeks.
+*[[15:09](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=909s)]* **In The News: An image of the statue of Daniel 2.** — The head of gold is Babylon, the arms of silver the Medes and Persians, then the Greeks, then Rome, of which America and Europe are the extension. The Persians ruled before the Greeks.
 
 *[[16:56](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=1016s)]* **In The News: An article on Iran officially changing its name from Persia on March 21, 1935.** — Reza Pahlavi asked foreign missions to use the native term Iran instead of the Western-centric Persia. When you read Cyrus king of Persia, you are reading about Iran.
 
@@ -50,7 +50,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "islam-arabs", "nations", "pe
 
 *[[39:21](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=2361s)]* **In The News: Trump announcing the strikes on Iran: we are doing this not for now but for the future, so America's children will never be threatened by a nuclear-armed Iran.** — Not for now, for the future. Somebody understands something. Keep that in mind for Daniel 8:23.
 
-**[Daniel 12:1,8-10](/bible/daniel/12#v1)**  *[[41:58](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=2518s)]*
+**[Daniel 12:1,8-10](/bible/daniel/12#v1)**  *[[41:51](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=2511s)]*
 
 > <sup>[1](/bible/daniel/12#v1)</sup> And at that time shall Michael stand up, the great prince which standeth for the children of thy people: and there shall be a time of trouble, such as never was since there was a nation even to that same time: and at that time thy people shall be delivered, every one that shall be found written in the book.
 >
@@ -67,7 +67,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "islam-arabs", "nations", "pe
 - The wicked shall do wickedly, and none of the wicked shall understand. Everybody online has an opinion about what is happening, but God says none of the wicked will understand.
 
 
-**[Daniel 8:23](/bible/daniel/8#v23)**  *[[45:29](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=2729s)]*
+**[Daniel 8:23](/bible/daniel/8#v23)**  *[[45:30](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=2730s)]*
 
 > <sup>[23](/bible/daniel/8#v23)</sup> And in the latter time of their kingdom, when the transgressors are come to the full, a king of fierce countenance, and understanding dark sentences, shall stand up.
 
@@ -84,7 +84,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "islam-arabs", "nations", "pe
     I will open my mouth in a parable; I will utter dark sayings of old. The dark sentences are the prophecies the prophets wrote in parables about the last days. The wicked do not understand them, our people do not, but the one percent in high places do.
 
 
-**[Revelation 12:12](/bible/revelation/12#v12)**  *[[52:15](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=3135s)]*
+**[Revelation 12:12](/bible/revelation/12#v12)**  *[[53:02](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=3182s)]*
 
 > <sup>[12](/bible/revelation/12#v12)</sup> Therefore rejoice, ye heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time.
 
@@ -115,7 +115,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "islam-arabs", "nations", "pe
     He shall flee from the iron weapon, and the bow of steel shall strike him through; the glittering sword cometh out of his gall. The iron weapon and bow of steel are ballistic and nuclear missiles, glittering as they fly. The heaven shall reveal his iniquity, which the Lord is doing now, and the earth shall rise up against him: all the kings of the earth will rise against America and Israel because of the oppression.
 
 
-**[Isaiah 14:4-6](/bible/isaiah/14#v4)**  *[[1:09:13](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=4153s)]*
+**[Isaiah 14:4-6](/bible/isaiah/14#v4)**  *[[1:09:59](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=4199s)]*
 
 > <sup>[4](/bible/isaiah/14#v4)</sup> That thou shalt take up this proverb against the king of Babylon, and say, How hath the oppressor ceased! the golden city ceased!
 >
@@ -130,7 +130,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "islam-arabs", "nations", "pe
 - Iran will not win this war; one of America's crazy bombs, not even a nuclear one, and it is done. But there will be no regime change, only a truce in a few weeks after the nuclear sites are bombed, and the people will hate America more. They think they are buying time, but the Lord is behind all of it.
 
 
-**[Isaiah 13:17-20](/bible/isaiah/13#v17)**  *[[1:13:03](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=4383s)]*
+**[Isaiah 13:17-20](/bible/isaiah/13#v17)**  *[[1:13:29](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=4409s)]*
 
 > <sup>[17](/bible/isaiah/13#v17)</sup> Behold, I will stir up the Medes against them, which shall not regard silver; and as for gold, they shall not delight in it.
 >
@@ -149,7 +149,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "islam-arabs", "nations", "pe
 - Babylon, the glory of kingdoms, shall be as when God overthrew Sodom and Gomorrah; it shall never be inhabited. Ancient Babylon was not destroyed with brimstone and fire and that land is still inhabited, so this dark sentence is about the future. The righteous understand it, and so, to some extent, do the people who gave Trump the order.
 
 
-**[2 Esdras 15:28-30](/bible/2-esdras/15#v28)**  *[[1:22:45](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=4965s)]*
+**[2 Esdras 15:28-30](/bible/2-esdras/15#v28)**  *[[1:22:59](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=4979s)]*
 
 > <sup>[28](/bible/2-esdras/15#v28)</sup> Behold an horrible vision, and the appearance thereof from the east:
 >
@@ -166,13 +166,13 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "islam-arabs", "nations", "pe
 - With great power shall they come, and join battle with them, and shall waste a portion of the land of the Assyrians. Their missile factories and nuclear sites are being destroyed today, but they will build it back. Iran already defends the Arabs over Islam, telling them we are the only ones fighting while you stay quiet, and this week hit every US base and communications post across the Arab countries. Together they will waste a portion of the land of Israel with a nuclear bomb, and that is why Israel works to keep them divided.
 
 
-*[[1:34:12](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=5652s)]* **In The News: Tucker Carlson: Qatar and Saudi Arabia arrested Mossad agents planning bombings in those countries.** — Why would Israel bomb two Gulf countries Iran is already attacking? Because Israel wants to hurt Qatar, the UAE, Saudi Arabia, Bahrain, Oman, and Kuwait too, and blame Iran. Keep the Arabs divided from the Carmanians. God also does not want them united yet, because we need to get ourselves together.
+*[[1:34:22](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=5662s)]* **In The News: Tucker Carlson: Qatar and Saudi Arabia arrested Mossad agents planning bombings in those countries.** — Why would Israel bomb two Gulf countries Iran is already attacking? Because Israel wants to hurt Qatar, the UAE, Saudi Arabia, Bahrain, Oman, and Kuwait too, and blame Iran. Keep the Arabs divided from the Carmanians. God also does not want them united yet, because we need to get ourselves together.
 
 *[[1:36:22](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=5782s)]* **In The News: Iran's foreign minister telling Saudi Arabia it did not strike their oil refinery, and a driver in Dubai showing rockets flying over the port from the opposite direction of Iran.** — Everybody over there knows what is taking place: the Mossad shooting at Saudi Arabia and blaming Iran. Make sure the Arabs do not unite with the Carmanians.
 
 *[[1:38:13](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=5893s)]* **In The News: An article on the wild boar in Iranian Scythian culture, with photos of the artifacts.** — The boar appears on gold plaques, weapon fittings, jewelry, and warrior tattoos, representing ferocity, courage, martial strength, victory, and divine guardianship, associated with warrior deities and the spirit of triumph. That is why 2 Esdras 15:30 says the Carmanians go forth as the wild boars of the wood.
 
-**[Daniel 11:14](/bible/daniel/11#v14)**  *[[1:43:11](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=6191s)]*
+**[Daniel 11:14](/bible/daniel/11#v14)**  *[[1:43:51](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=6231s)]*
 
 > <sup>[14](/bible/daniel/11#v14)</sup> And in those times there shall many stand up against the king of the south: also the robbers of thy people shall exalt themselves to establish the vision; but they shall fall.
 
@@ -185,7 +185,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "islam-arabs", "nations", "pe
     He shall cause the sacrifice and the oblation to cease, and for the overspreading of abominations he shall make it desolate, even until the consummation. Antiochus stopped Israel from serving God and destroyed the people. The Greeks, and the white man after them, are the abomination that maketh desolate.
 
 
-**[Matthew 24:3-9,15,21](/bible/matthew/24#v3)**  *[[1:46:24](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=6384s)]*
+**[Matthew 24:3-9,15,21](/bible/matthew/24#v3)**  *[[1:46:57](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=6417s)]*
 
 > <sup>[3](/bible/matthew/24#v3)</sup> And as he sat upon the mount of Olives, the disciples came unto him privately, saying, Tell us, when shall these things be? and what shall be the sign of thy coming, and of the end of the world?
 >
@@ -216,7 +216,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "islam-arabs", "nations", "pe
 
 *[[1:58:00](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=7080s)]* **In The News: Tucker Carlson pressing a Christian Zionist on Genesis 15, the land from the Euphrates to the Nile, who answers it would be fine if Israel took it all.** — That is the vision Daniel 11:14 says they exalt themselves to establish: greater Israel, parts of Egypt, Saudi Arabia, Lebanon, and Syria, the map IDF soldiers wear on their shoulder. They shall fall. When they start killing Egyptians, Saudis, and Qataris and taking Syria, all Arabs will unite, and the Persians will join them.
 
-**[Isaiah 26:10-11](/bible/isaiah/26#v10)**  *[[2:00:34](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=7234s)]*
+**[Isaiah 26:10-11](/bible/isaiah/26#v10)**  *[[2:01:23](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=7283s)]*
 
 > <sup>[10](/bible/isaiah/26#v10)</sup> Let favour be shewed to the wicked, yet will he not learn righteousness: in the land of uprightness will he deal unjustly, and will not behold the majesty of the Lord.
 >
@@ -241,7 +241,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "islam-arabs", "nations", "pe
     Shall they not rise up suddenly that shall bite thee, and awake that shall vex thee, the sleeper cells, and thou shalt be for booties unto them? Because thou hast spoiled many nations, all the remnant of the people shall spoil thee, because of men's blood and the violence of the land. Venezuela, Cuba, Iran, Nigeria; seven countries bombed in one year. They negotiate while they bomb you, and the strike on the Ayatollah killed his children, nephews, and brother-in-law too. Now it is the Department of War, with AI programmed to kill and to surveil citizens.
 
 
-**[1 Thessalonians 5:1-5](/bible/1-thessalonians/5#v1)**  *[[2:09:56](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=7796s)]*
+**[1 Thessalonians 5:1-5](/bible/1-thessalonians/5#v1)**  *[[2:10:57](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=7857s)]*
 
 > <sup>[1](/bible/1-thessalonians/5#v1)</sup> But of the times and the seasons, brethren, ye have no need that I write unto you.
 >
@@ -262,11 +262,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "islam-arabs", "nations", "pe
 
 *[[2:13:04](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=7984s)]* **In The News: A Hebrew word study on Amalek: a people who lick blood.** — Remember what Amalek did unto thee, Deuteronomy 25:17. The name is read as a people who lick blood, which is Ezekiel 35:6, since thou hast not hated blood.
 
-*[[2:15:18](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=8118s)]* **In The News: Trump in 2011 saying a president will start a war with Iran because he has no ability to negotiate, cut to Trump in 2026 announcing major combat operations in Iran.** — Everything he said about Biden he is now doing himself. Iran said they would rather go the diplomatic way. He changed because the people above him told him to bomb Iran's nuclear facilities and missiles and set them back ten or fifteen years, because they know their time is short.
+*[[2:15:29](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=8129s)]* **In The News: Trump in 2011 saying a president will start a war with Iran because he has no ability to negotiate, cut to Trump in 2026 announcing major combat operations in Iran.** — Everything he said about Biden he is now doing himself. Iran said they would rather go the diplomatic way. He changed because the people above him told him to bomb Iran's nuclear facilities and missiles and set them back ten or fifteen years, because they know their time is short.
 
 *[[2:20:09](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=8409s)]* **In The News: Footage of missiles falling.** — That is what the prophets saw: stars falling from heaven, intercontinental ballistic missiles, Matthew 24:29.
 
-**[Matthew 24:29-30](/bible/matthew/24#v29)**  *[[2:20:09](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=8409s)]*
+**[Matthew 24:29-30](/bible/matthew/24#v29)**  *[[2:20:20](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=8420s)]*
 
 - Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light. With bombs dropping everywhere you will not see sun or moon, like the Canada wildfire smoke over New York two years ago.
 
@@ -309,7 +309,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "islam-arabs", "nations", "pe
 
 ## In Closing
 
-*[[2:27:19](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=8839s)]* The truth of why Iran was attacked is that they are trying to stop God's prophecy from being fulfilled, or at least slow it down. But Isaiah 14 says his counsel shall stand; they will not be able to stop anything. Iran will develop nuclear warheads, the Arabs will eventually all unite, and they will be brought down in the valley of Jehoshaphat. Pay attention to what is happening in this earth: this is the last days, and it is time to prepare mentally and physically. It could be ten years, it could be twenty, but the day of the Lord is not coming on us as a thief; as things happen you will know how close it is.
+*[[2:28:04](https://www.youtube.com/watch?v=HcXv7k6Zk5k&t=8884s)]* The truth of why Iran was attacked is that they are trying to stop God's prophecy from being fulfilled, or at least slow it down. But Isaiah 14 says his counsel shall stand; they will not be able to stop anything. Iran will develop nuclear warheads, the Arabs will eventually all unite, and they will be brought down in the valley of Jehoshaphat. Pay attention to what is happening in this earth: this is the last days, and it is time to prepare mentally and physically. It could be ten years, it could be twenty, but the day of the Lord is not coming on us as a thief; as things happen you will know how close it is.
 
 ## Announcements & References
 

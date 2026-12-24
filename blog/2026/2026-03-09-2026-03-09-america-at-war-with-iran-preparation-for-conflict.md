@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "nations", "prophecy", "repen
 
 *[[22:35](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=1355s)]* **In The News: The intro video made by Hezekiah from Arizona: plagues on the nations, soldiers sweeping a sector, and a call to join forces because the demonic nation must pay.** — Shout out to Hezekiah from AZ. Today's topic: America versus Iran, preparations for conflict.
 
-**[Sirach 24:32-34](/bible/sirach/24#v32)**  *[[24:50](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=1490s)]*
+**[Sirach 24:32-34](/bible/sirach/24#v32)**  *[[26:07](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=1567s)]*
 
 > <sup>[32](/bible/sirach/24#v32)</sup> I will yet make doctrine to shine as the morning, and will send forth her light afar off.
 >
@@ -66,7 +66,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "nations", "prophecy", "repen
     Be ye strong and let not your hands be weak, for your work shall be rewarded. When Asa heard the prophecy of Oded he took courage and put away the abominable idols out of all the land. That is what prophecy is for: courage to let go of idols and secret sins. As the war unfolds, more Israelites repent and wake up.
 
 
-**[Ezra 7:10](/bible/ezra/7#v10)**  *[[33:31](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=2011s)]*
+**[Ezra 7:10](/bible/ezra/7#v10)**  *[[34:02](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=2042s)]*
 
 > <sup>[10](/bible/ezra/7#v10)</sup> For Ezra had prepared his heart to seek the law of the Lord, and to do it, and to teach in Israel statutes and judgments.
 
@@ -93,7 +93,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "nations", "prophecy", "repen
     Son of man, I have made thee a watchman unto the house of Israel; hear the word at my mouth and give them warning from me. To the teachers and the brothers in the MOV program: not the Bishop, the deacons, or the captains made you a watchman. The Lord called you to warn Israel to repent.
 
 
-**[Habakkuk 2:1-3](/bible/habakkuk/2#v1)**  *[[38:37](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=2317s)]*
+**[Habakkuk 2:1-3](/bible/habakkuk/2#v1)**  *[[39:10](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=2350s)]*
 
 - I will stand upon my watch and set me upon the tower and watch to see what he will say unto me. The watchman is awake and paying attention to the signs of the times. The world is scared and people are dropping dead wanting to know what will happen; let us see what the Lord says.
 
@@ -106,7 +106,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "nations", "prophecy", "repen
 > <sup>[3](/bible/habakkuk/2#v3)</sup> For the vision is yet for an appointed time, but at the end it shall speak, and not lie: though it tarry, wait for it; because it will surely come, it will not tarry.
 
 
-**[2 Esdras 15:20-21](/bible/2-esdras/15#v20)**  *[[41:03](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=2463s)]*
+**[2 Esdras 15:20-21](/bible/2-esdras/15#v20)**  *[[41:22](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=2482s)]*
 
 > <sup>[20](/bible/2-esdras/15#v20)</sup> Behold, saith God, I will call together all the kings of the earth to reverence me, which are from the rising of the sun, from the south, from the east, and Libanus; to turn themselves one against another, and repay the things that they have done to them.
 >
@@ -127,17 +127,17 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "nations", "prophecy", "repen
     I will stir up the Medes against them, which shall not regard silver, and as for gold, they shall not delight in it. They do not want money; they want vengeance. That is why Trump says this is for the future.
 
 
-*[[43:37](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=2617s)]* **In The News: President Trump announces major combat operations in Iran: American heroes may be lost, we may have casualties, but we are doing this not for now, we are doing this for the future.** — Why for the future? Isaiah 13:17: I will stir up the Medes against them, who regard not silver or gold. America knows the prophecy says Iran will be stirred up against them.
+*[[44:13](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=2653s)]* **In The News: President Trump announces major combat operations in Iran: American heroes may be lost, we may have casualties, but we are doing this not for now, we are doing this for the future.** — Why for the future? Isaiah 13:17: I will stir up the Medes against them, who regard not silver or gold. America knows the prophecy says Iran will be stirred up against them.
 
-*[[46:25](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=2785s)]* **In The News: A timeline: 2020, a US drone kills General Qassem Soleimani in Baghdad and Iran hits US bases; 2021-22, Biden's nuclear talks fail as Iran enriches to sixty percent; 2023, Iran-backed groups attack US bases after October 7; 2024, accusations of Iranian plots against Trump; 2025, US and Israeli strikes on nuclear sites; February 2026, large-scale attacks and the reported death of Ayatollah Khamenei.** — Soleimani was uniting the Houthis, Hamas, and Hezbollah, so Trump took him out before leaving office. The Muslim world regarded the Ayatollah like the pope; oppression unites, and in their arrogance they have only made him a martyr and Iran more powerful.
+*[[46:34](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=2794s)]* **In The News: A timeline: 2020, a US drone kills General Qassem Soleimani in Baghdad and Iran hits US bases; 2021-22, Biden's nuclear talks fail as Iran enriches to sixty percent; 2023, Iran-backed groups attack US bases after October 7; 2024, accusations of Iranian plots against Trump; 2025, US and Israeli strikes on nuclear sites; February 2026, large-scale attacks and the reported death of Ayatollah Khamenei.** — Soleimani was uniting the Houthis, Hamas, and Hezbollah, so Trump took him out before leaving office. The Muslim world regarded the Ayatollah like the pope; oppression unites, and in their arrogance they have only made him a martyr and Iran more powerful.
 
 *[[49:05](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=2945s)]* **In The News: News of Iran's president Raisi, the foreign minister, and seven others killed in a helicopter crash in heavy fog, while Israel was at war with Hamas.** — That was no accident.
 
-*[[50:43](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=3043s)]* **In The News: Trump says he is not happy with the negotiations because Iran will not say the words no nuclear weapon and wants to enrich twenty or thirty percent.** — During the negotiations America and Israel dropped the bomb. You cannot trust the white man, all the way back to when he stole America.
+*[[50:52](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=3052s)]* **In The News: Trump says he is not happy with the negotiations because Iran will not say the words no nuclear weapon and wants to enrich twenty or thirty percent.** — During the negotiations America and Israel dropped the bomb. You cannot trust the white man, all the way back to when he stole America.
 
 *[[51:28](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=3088s)]* **In The News: Footage of Iranian missiles striking Tel Aviv while Arabs celebrate, then an explainer on the Fattah 2 hypersonic missile: a solid-fuel booster, a glide vehicle that re-enters at Mach 5 to Mach 20 and manoeuvres unpredictably with aerodynamic surfaces and a hydrazine-powered nozzle, leaving Iron Dome, Arrow, and David's Sling almost no time to intercept.** — Iran said these were their older missiles. With navy ships offshore, bases in Iraq and Jordan, and Israeli jets all shooting, Iran still penetrates. A missile that adjusts its course mid-flight is the technology our forefathers saw in vision; the Lord put the spirit on the scientists to develop it. That is why you see the dragon tails over Israeli skies.
 
-**[1 Corinthians 1:21](/bible/1-corinthians/1#v21)**  *[[57:24](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=3444s)]*
+**[1 Corinthians 1:21](/bible/1-corinthians/1#v21)**  *[[58:02](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=3482s)]*
 
 > <sup>[21](/bible/1-corinthians/1#v21)</sup> For after that in the wisdom of God the world by wisdom knew not God, it pleased God by the foolishness of preaching to save them that believe.
 
@@ -146,9 +146,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "nations", "prophecy", "repen
 - When we see this war we rejoice, our faith increases, and we draw closer to Christ's return by drawing closer to each other, fellowshipping, fasting, and praying more.
 
 
-*[[59:55](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=3595s)]* **In The News: Clips of the Fattah 2 launch, the Khorramshahr 4, Kheibar, and Fateh missiles, and the strike on Iran's international airport; a map of the American bases Iran has hit in Israel, Saudi Arabia, Iraq, and Jordan; a casualty chart; a report that America bombed a school and killed 165 schoolgirls; and a cluster ballistic missile that splits into eighty.** — Don't blink or you miss it, and these are ballistic, not nuclear. Iran is fighting multiple countries, which shows much prophecy remains: the Arab world has not united and is against Iran, and terrorism must still rise. The casualty numbers are scaled down as psychological warfare. Bombing a school is wicked as hell. How does the Iron Dome stop a cluster of eighty?
+*[[1:00:30](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=3630s)]* **In The News: Clips of the Fattah 2 launch, the Khorramshahr 4, Kheibar, and Fateh missiles, and the strike on Iran's international airport; a map of the American bases Iran has hit in Israel, Saudi Arabia, Iraq, and Jordan; a casualty chart; a report that America bombed a school and killed 165 schoolgirls; and a cluster ballistic missile that splits into eighty.** — Don't blink or you miss it, and these are ballistic, not nuclear. Iran is fighting multiple countries, which shows much prophecy remains: the Arab world has not united and is against Iran, and terrorism must still rise. The casualty numbers are scaled down as psychological warfare. Bombing a school is wicked as hell. How does the Iron Dome stop a cluster of eighty?
 
-**[2 Esdras 15:28-30](/bible/2-esdras/15#v28)**  *[[1:02:45](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=3765s)]*
+**[2 Esdras 15:28-30](/bible/2-esdras/15#v28)**  *[[1:03:36](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=3816s)]*
 
 > <sup>[28](/bible/2-esdras/15#v28)</sup> Behold an horrible vision, and the appearance thereof from the east:
 >
@@ -161,7 +161,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "nations", "prophecy", "repen
 - This is not fulfilled yet. The Arab world must unite, and right now it is against Iran; terrorism must still rise. This is a birthing pain, and it is getting closer.
 
 
-**[2 Esdras 11:38-42](/bible/2-esdras/11#v38)**  *[[1:06:19](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=3979s)]*
+**[2 Esdras 11:38-42](/bible/2-esdras/11#v38)**  *[[1:07:07](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=4027s)]*
 
 > <sup>[38](/bible/2-esdras/11#v38)</sup> Hear thou, I will talk with thee, and the Highest shall say unto thee,
 >
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "nations", "prophecy", "repen
     Through his policy also he shall cause craft to prosper in his hand, and he shall magnify himself in his heart. The policy is the wine of Jeremiah 51:7.
 
 
-**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[1:10:48](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=4248s)]*
+**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[1:11:42](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=4302s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 >
@@ -231,7 +231,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "nations", "prophecy", "repen
 
 *[[1:23:28](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=5008s)]* **In The News: A clip of a toxic girlfriend trying to run her ex over with a car after he says he is going out with the boys.** — Some brothers are married to unbelieving women cooking pork next to the lawful food and refuse to leave; we cannot raise you to a soldier while you will not apply the scriptures. It is not just Dominicans; Judah and Benjamin women are not right either. There is no love among our people, and we fall into the lawless list of 1 Timothy 1:9.
 
-**[Proverbs 25:15](/bible/proverbs/25#v15)**  *[[1:25:30](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=5130s)]*
+**[Proverbs 25:15](/bible/proverbs/25#v15)**  *[[1:26:38](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=5198s)]*
 
 > <sup>[15](/bible/proverbs/25#v15)</sup> By long forbearing is a prince persuaded, and a soft tongue breaketh the bone.
 
@@ -240,7 +240,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "nations", "prophecy", "repen
 - A soft tongue is a wise response: somebody is angry and you answer with peace, and that breaks the bone. Brooklyn and DC want to respond more aggressively; the captain is from PG County. Remember you were once in that spot, and the only reason we are in the building is that the Lord opened our eyes.
 
 
-**[Isaiah 28:23-29](/bible/isaiah/28#v23)**  *[[1:30:10](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=5410s)]*
+**[Isaiah 28:23-29](/bible/isaiah/28#v23)**  *[[1:30:13](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=5413s)]*
 
 > <sup>[23](/bible/isaiah/28#v23)</sup> Give ye ear, and hear my voice; hearken, and hear my speech.
 >
@@ -285,7 +285,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "nations", "prophecy", "repen
     When the Samaritans would not receive Christ, James and John wanted to call down fire as Elijah did, and he rebuked them: ye know not what manner of spirit ye are of. Know what spirit to be in with people in the street, and sisters too, because brothers do the work and sisters undo it by not saying shalom when the people come in. Represent this truth with professionalism; map out whom you can reach the moment you enter a room. You do not have to be a soldier: an 83-year-old brother in New York hands out fifty flyers a week and got his home health aide wearing dresses. Be fishers of men, because war is imminent.
 
 
-**[Zechariah 9:1-16](/bible/zechariah/9#v1)**  *[[1:44:55](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=6295s)]*
+**[Zechariah 9:1-16](/bible/zechariah/9#v1)**  *[[1:45:25](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=6325s)]*
 
 > <sup>[1](/bible/zechariah/9#v1)</sup> The burden of the word of the Lord in the land of Hadrach, and Damascus shall be the rest thereof: when the eyes of man, as of all the tribes of Israel, shall be toward the Lord.
 >
@@ -349,7 +349,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "nations", "prophecy", "repen
 
 ## In Closing
 
-*[[1:50:54](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=6654s)]* Turn you to the stronghold, ye prisoners of hope; even today do I declare that I will render double unto thee. When I have bent Judah for me, filled the bow with Ephraim, and raised up thy sons, O Zion, against thy sons, O Greece, and made thee as the sword of a mighty man, the Lord shall be seen over them, his arrow shall go forth as the lightning, and the Lord God shall blow the trumpet and go with whirlwinds of the south. Twelve tribes, worldwide.
+*[[1:50:31](https://www.youtube.com/watch?v=mjYPN6fe6DY&t=6631s)]* Turn you to the stronghold, ye prisoners of hope; even today do I declare that I will render double unto thee. When I have bent Judah for me, filled the bow with Ephraim, and raised up thy sons, O Zion, against thy sons, O Greece, and made thee as the sword of a mighty man, the Lord shall be seen over them, his arrow shall go forth as the lightning, and the Lord God shall blow the trumpet and go with whirlwinds of the south. Twelve tribes, worldwide.
 
 ---
 

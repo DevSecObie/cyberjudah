@@ -29,7 +29,7 @@ Reading from *Check*, the opening video  *[[0:00](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from the thumbnail  *[[2:49](https://www.youtube.com/watch?v=5UuToCN9Irg&t=169s)]*
+Reading from the thumbnail  *[[2:35](https://www.youtube.com/watch?v=5UuToCN9Irg&t=155s)]*
 
 > This is the dream, baby. God bless America. We got everything we need. That's right, babe. This can never end.
 >
@@ -39,7 +39,7 @@ Reading from the thumbnail  *[[2:49](https://www.youtube.com/watch?v=5UuToCN9Irg
 
 </div>
 
-*[[4:18](https://www.youtube.com/watch?v=5UuToCN9Irg&t=258s)]* Check, check. Let's rise and face Jerusalem. Y'all got a song ready? Men of Israel, blow trumpets. Trumpets down.
+*[[4:34](https://www.youtube.com/watch?v=5UuToCN9Irg&t=274s)]* Check, check. Let's rise and face Jerusalem. Y'all got a song ready? Men of Israel, blow trumpets. Trumpets down.
 
 > It's the book of Psalms, chapter 121. I will lift up mine eyes to the hills, from whence cometh my help. My help cometh from the Lord, which made heaven and earth. He will not suffer thy foot to be moved. He that keepeth thee will not slumber. Behold, he that keepeth Israel shall neither slumber nor sleep. The Lord is thy keeper. The Lord is thy shade upon thy right hand. The sun shall not smite thee by day, nor the moon by night. The Lord shall preserve thee from all evil. He shall preserve thy soul. The Lord shall preserve thy going out and thy coming in from this time forth and even for evermore.
 >
@@ -49,22 +49,22 @@ Reading from the thumbnail  *[[2:49](https://www.youtube.com/watch?v=5UuToCN9Irg
 >
 > We also ask, Father God, let your spirit flow to Deacon Malachi, Father God, that is bringing out this your word, Father God, to your people. We ask, Father God, you open the spiritual understanding of your people, Father God, so that they can receive this word, so that they can repent, so we all can glorify and praise that holy name with one mind, one spirit. We also ask, Father God, you send death and destruction upon our enemy. Avenge our blood, Father God, for we can't stand against them, Father God. But O Lord, with your strength, Father God, you can. We ask, Father God, you send more death, destruction and more confusion amongst them as we gather in your Torah over Israel. We also ask, Father God, that you'll send your angels to the brothers that's out there, Father God, in the front line that are preaching your word, gathering your elects, Father God. Have mercy upon them. And we glorify your name by saying, Hallelujah. Hallelujah. Hallelujah. And in the name of Jesus Christ we pray. We thank thee. Amen.
 
-*[[7:21](https://www.youtube.com/watch?v=5UuToCN9Irg&t=441s)]* Men of Israel, sons of God, patient saints, sons of God, hand salute. Most High bless. Salute down. Face sisters. To the honourable daughters of Sarah, we say shalom. Most High bless.
+*[[7:40](https://www.youtube.com/watch?v=5UuToCN9Irg&t=460s)]* Men of Israel, sons of God, patient saints, sons of God, hand salute. Most High bless. Salute down. Face sisters. To the honourable daughters of Sarah, we say shalom. Most High bless.
 
 All praises to the Most High. You know, we in the building. We in the building. As y'all can see, I'm in a different — oh my gosh, y'all got the thing up there. Okay. They already know where I'm at. My enemies already know where I'm at. It's all good though.
 
-*[[8:27](https://www.youtube.com/watch?v=5UuToCN9Irg&t=507s)]* Anyways, so first and foremost, all praise to the Most High. We made it to another Sabbath. Also, may the Lord watch over the bishops and deacons and officers and the brothers, wherever y'all at putting in that work. May the Lord watch over you all, man.
+*[[8:30](https://www.youtube.com/watch?v=5UuToCN9Irg&t=510s)]* Anyways, so first and foremost, all praise to the Most High. We made it to another Sabbath. Also, may the Lord watch over the bishops and deacons and officers and the brothers, wherever y'all at putting in that work. May the Lord watch over you all, man.
 
 **A lot of things is taking place in the world, and the topic I'm going to touch on today is world economic collapse and trusting in uncertain riches.**
 
 Trusting in uncertain riches. World economic collapse. Some of you all like, damn man, every time this dude teach he teaching about debt and destruction and famine and bad things. Some people probably like, yo, Deacon always talking about death and destruction, man. Listen, when you read the scriptures, it says this is what the prophets prophesied of. Let me get that in Jeremiah.
 
-*[[9:25](https://www.youtube.com/watch?v=5UuToCN9Irg&t=565s)]* Oh, I see him in the building, man. All praises. I see Haim in the building. Shout out to you Connecticut brothers, man. Shout out to my one-eyed brethren in the back there.
+*[[9:41](https://www.youtube.com/watch?v=5UuToCN9Irg&t=581s)]* Oh, I see him in the building, man. All praises. I see Haim in the building. Shout out to you Connecticut brothers, man. Shout out to my one-eyed brethren in the back there.
 
 ## Scriptures Opened
 
 
-**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[9:25](https://www.youtube.com/watch?v=5UuToCN9Irg&t=565s)]*
+**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[10:18](https://www.youtube.com/watch?v=5UuToCN9Irg&t=618s)]*
 
 > <sup>[8](/bible/jeremiah/28#v8)</sup> The prophets that have been before me and before thee of old prophesied both against many countries, and against great kingdoms, of war, and of evil, and of pestilence.
 
@@ -80,7 +80,7 @@ Trusting in uncertain riches. World economic collapse. Some of you all like, dam
 
 <div class="reading">
 
-Reading from the thumbnail, played again  *[[12:06](https://www.youtube.com/watch?v=5UuToCN9Irg&t=726s)]*
+Reading from the thumbnail, played again  *[[12:34](https://www.youtube.com/watch?v=5UuToCN9Irg&t=754s)]*
 
 > This is the dream, baby. God bless America. We got everything we need. That's right, babe. This can never end.
 >
@@ -98,7 +98,7 @@ Reading from the thumbnail, played again  *[[12:06](https://www.youtube.com/watc
 
 </div>
 
-*[[14:06](https://www.youtube.com/watch?v=5UuToCN9Irg&t=846s)]* I'm going to start, I'm going to touch on us trusting in uncertain riches.
+*[[14:20](https://www.youtube.com/watch?v=5UuToCN9Irg&t=860s)]* I'm going to start, I'm going to touch on us trusting in uncertain riches.
 
 Now, we as a people, right, we always live beyond our means. That's one thing I realise with our people. We live above our means. Some of you all — because America society is built on debt. That's what the society is built on: debt and credit. The whole fiat system is built on basically debt. So a lot of you all got credit cards and you all live beyond your means.
 
@@ -106,16 +106,16 @@ Now, we as a people, right, we always live beyond our means. That's one thing I 
 
 Because why? This whole — you take out credit cards, you take out this and that and you end up losing everything, man. It's hard to obtain, is hard to maintain. A lot of y'all live above your means.
 
-*[[16:04](https://www.youtube.com/watch?v=5UuToCN9Irg&t=964s)]* The time that is coming — okay, guess what? You brothers and sisters got to learn to live below your means. Below your means. All this excess stuff that you see you all got here in Babylon, you got to learn to live without all of that, because the time that's coming, you got to learn to live without all of that.
+*[[16:16](https://www.youtube.com/watch?v=5UuToCN9Irg&t=976s)]* The time that is coming — okay, guess what? You brothers and sisters got to learn to live below your means. Below your means. All this excess stuff that you see you all got here in Babylon, you got to learn to live without all of that, because the time that's coming, you got to learn to live without all of that.
 
 I telling you all, I grew up cooking outside. I grew up using a latrine, doodooing outside. That's how I grew up. I grew up drinking water from the spring right down the street. The spring bringing out water non-stop, it don't stop, just bringing it out of the ground. That's how I grew up. And guess what? I was happy growing up like that. Happy growing up digging yam, picking bananas from the backyard and cooking outside. Some of y'all might watch that and be like, ah, that's bad living. No.
 
-*[[16:57](https://www.youtube.com/watch?v=5UuToCN9Irg&t=1017s)]* You all comfortable here in America. But let me tell you all something. The way how Babylon is set up is going to change. That comfort that a lot of you all have, it's going to change. Because a lot of you all have been living beyond your means. All those liberal things that these liberal people gave you — black woman here, they gave you food stamps, they gave you social security. All these systems that you see got set up here in Babylon that make you all comfortable, you all will lose all of it. I'm telling you all that's what is about to happen.
+*[[17:16](https://www.youtube.com/watch?v=5UuToCN9Irg&t=1036s)]* You all comfortable here in America. But let me tell you all something. The way how Babylon is set up is going to change. That comfort that a lot of you all have, it's going to change. Because a lot of you all have been living beyond your means. All those liberal things that these liberal people gave you — black woman here, they gave you food stamps, they gave you social security. All these systems that you see got set up here in Babylon that make you all comfortable, you all will lose all of it. I'm telling you all that's what is about to happen.
 
 Now, let me get in your affliction.
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[17:44](https://www.youtube.com/watch?v=5UuToCN9Irg&t=1064s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[18:19](https://www.youtube.com/watch?v=5UuToCN9Irg&t=1099s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
@@ -139,7 +139,7 @@ Now, let me get in your affliction.
 
 - I'm telling you all things is going to get bad, and worse and worse and worse. So it's about preparing for what's coming. So God going to force us to come together.
 
-*[[21:21](https://www.youtube.com/watch?v=5UuToCN9Irg&t=1281s)]* Now I want you to go to Matthew 6 and 19. Trusting in uncertain riches. Some of you all got millions of dollars in your account. Well, I don't think anybody that's amongst us right now got millions of dollars, we all poor. But some of y'all online listening got millions of dollars in your account. And you comfortable. Some of y'all might get a couple hundreds of thousand in your account and you comfortable. You got the house, the car, everything you want you got. You are living comfortably here in Babylon. Now let me show you all some things.
+*[[21:18](https://www.youtube.com/watch?v=5UuToCN9Irg&t=1278s)]* Now I want you to go to Matthew 6 and 19. Trusting in uncertain riches. Some of you all got millions of dollars in your account. Well, I don't think anybody that's amongst us right now got millions of dollars, we all poor. But some of y'all online listening got millions of dollars in your account. And you comfortable. Some of y'all might get a couple hundreds of thousand in your account and you comfortable. You got the house, the car, everything you want you got. You are living comfortably here in Babylon. Now let me show you all some things.
 
 
 **[Matthew 6:19-20](/bible/matthew/6#v19)**  *[[22:11](https://www.youtube.com/watch?v=5UuToCN9Irg&t=1331s)]*
@@ -194,7 +194,7 @@ Now, let me get in your affliction.
 
 - No matter whatever little you have, some of you all might be giving five dollars a week because that's what you can give. I'm talking about those of y'all that's poor, and you're like, damn, that's all I could give. Guess what? That's you storing up riches in heaven. That's how you store up riches, by helping us financially in this truth.
 
-**[Matthew 6:20-21](/bible/matthew/6#v20)**  *[[28:41](https://www.youtube.com/watch?v=5UuToCN9Irg&t=1721s)]*
+**[Matthew 6:20-21](/bible/matthew/6#v20)**  *[[28:47](https://www.youtube.com/watch?v=5UuToCN9Irg&t=1727s)]*
 
 > <sup>[20](/bible/matthew/6#v20)</sup> But lay up for yourselves treasures in heaven, where neither moth nor rust doth corrupt, and where thieves do not break through nor steal:
 
@@ -210,7 +210,7 @@ Now, let me get in your affliction.
 
 - So if you love this world and your treasure is this world, your job or whatever, that's where your mind going to be, in your job, in whatever your treasure is. But if your treasure is the kingdom of heaven, you going to be occupying that. That's where you going to be occupying yourself in.
 
-**[Matthew 6:22-24](/bible/matthew/6#v22)**  *[[30:27](https://www.youtube.com/watch?v=5UuToCN9Irg&t=1827s)]*
+**[Matthew 6:22-24](/bible/matthew/6#v22)**  *[[31:07](https://www.youtube.com/watch?v=5UuToCN9Irg&t=1867s)]*
 
 > <sup>[22](/bible/matthew/6#v22)</sup> The light of the body is the eye: if therefore thine eye be single, thy whole body shall be full of light.
 
@@ -252,7 +252,7 @@ Now, let me get in your affliction.
 
 - Ye cannot serve God and mammon. Mammon is money. You cannot serve money.
 
-**[Matthew 6:25-32](/bible/matthew/6#v25)**  *[[39:22](https://www.youtube.com/watch?v=5UuToCN9Irg&t=2362s)]*
+**[Matthew 6:25-32](/bible/matthew/6#v25)**  *[[39:27](https://www.youtube.com/watch?v=5UuToCN9Irg&t=2367s)]*
 
 > <sup>[25](/bible/matthew/6#v25)</sup> Therefore I say unto you, Take no thought for your life, what ye shall eat, or what ye shall drink; nor yet for your body, what ye shall put on. Is not the life more than meat, and the body than raiment?
 
@@ -292,7 +292,7 @@ Now, let me get in your affliction.
 
 - That's how white people worry: I got to go to college, I finish this, and by the time I meet forty I'm going to start having my kids. That's how white people think. The Gentiles and them worry about these things. But we are not to worry about these things, man. Trusting in uncertain riches.
 
-**[1 John 2:15-16](/bible/1-john/2#v15)**  *[[46:13](https://www.youtube.com/watch?v=5UuToCN9Irg&t=2773s)]*
+**[1 John 2:15-16](/bible/1-john/2#v15)**  *[[46:22](https://www.youtube.com/watch?v=5UuToCN9Irg&t=2782s)]*
 
 > <sup>[15](/bible/1-john/2#v15)</sup> Love not the world, neither the things that are in the world. If any man love the world, the love of the Father is not in him.
 
@@ -310,7 +310,7 @@ Now, let me get in your affliction.
 
 - Is not of the Father, but is of the world. Stop, you sisters, stop stressing your husband out because you want to keep up with the Joneses. Because you got the pride of life. You want to live nice. You want to show off to everybody, to show what you accomplished in your life. Soon none of that crap is going to matter.
 
-**[Matthew 6:32-34](/bible/matthew/6#v32)**  *[[48:47](https://www.youtube.com/watch?v=5UuToCN9Irg&t=2927s)]*
+**[Matthew 6:32-34](/bible/matthew/6#v32)**  *[[48:53](https://www.youtube.com/watch?v=5UuToCN9Irg&t=2933s)]*
 
 > <sup>[32](/bible/matthew/6#v32)</sup> (For after all these things do the Gentiles seek:) for your heavenly Father knoweth that ye have need of all these things.
 
@@ -340,7 +340,7 @@ Now, let me get in your affliction.
 
 - Sufficient unto the day is the evil thereof. Every day we wake up, some bad stuff happen, man. I'm tired of this crap. But that's part of life. There's always something bad happen. That's life though. Bad things happen. But guess what? We got to live it. Every day is sufficient; the evil that happened in that day is enough for itself. Stop worrying about stuff, man.
 
-**[Luke 21:34-36](/bible/luke/21#v34)**  *[[53:38](https://www.youtube.com/watch?v=5UuToCN9Irg&t=3218s)]*
+**[Luke 21:34-36](/bible/luke/21#v34)**  *[[54:03](https://www.youtube.com/watch?v=5UuToCN9Irg&t=3243s)]*
 
 > <sup>[34](/bible/luke/21#v34)</sup> And take heed to yourselves, lest at any time your hearts be overcharged with surfeiting, and drunkenness, and cares of this life, and so that day come upon you unawares.
 
@@ -362,7 +362,7 @@ Now, let me get in your affliction.
 
 - Watch ye therefore. And pray always, that ye may be accounted worthy to escape all these things that shall come to pass, and to stand before the Son of man.
 
-**[Luke 12:13-20](/bible/luke/12#v13)**  *[[58:36](https://www.youtube.com/watch?v=5UuToCN9Irg&t=3516s)]*
+**[Luke 12:13-20](/bible/luke/12#v13)**  *[[59:06](https://www.youtube.com/watch?v=5UuToCN9Irg&t=3546s)]*
 
 > <sup>[13](/bible/luke/12#v13)</sup> And one of the company said unto him, Master, speak to my brother, that he divide the inheritance with me.
 >
@@ -400,7 +400,7 @@ Now, let me get in your affliction.
 
 - So you always got to put your trust in God and not riches.
 
-**[Matthew 13:22](/bible/matthew/13#v22)**  *[[1:02:49](https://www.youtube.com/watch?v=5UuToCN9Irg&t=3769s)]*
+**[Matthew 13:22](/bible/matthew/13#v22)**  *[[1:03:14](https://www.youtube.com/watch?v=5UuToCN9Irg&t=3794s)]*
 
 > <sup>[22](/bible/matthew/13#v22)</sup> He also that received seed among the thorns is he that heareth the word; and the care of this world, and the deceitfulness of riches, choke the word, and he becometh unfruitful.
 
@@ -420,7 +420,7 @@ Now, let me get in your affliction.
 
 - And you become unfruitful. Meaning it take you out. You going back into the world. Satan destroy you. You are took out. You lost the battle. We see a lot of people left the truth. A lot of people: why I left IUIC. You left because you couldn't endure. That's what it is. You left because you were not one of the elect.
 
-**[Sirach 18:25](/bible/sirach/18#v25)**  *[[1:07:09](https://www.youtube.com/watch?v=5UuToCN9Irg&t=4029s)]*
+**[Sirach 18:25](/bible/sirach/18#v25)**  *[[1:08:35](https://www.youtube.com/watch?v=5UuToCN9Irg&t=4115s)]*
 
 > <sup>[25](/bible/sirach/18#v25)</sup> When thou hast enough, remember the time of hunger: and when thou art rich, think upon poverty and need.
 
@@ -436,16 +436,16 @@ Now, let me get in your affliction.
 
 - And that's what I'm going to go over with you all. Some of y'all will lose everything. And remember Christ said we got to be willing to lose everything for the kingdom and for his name's sake. A lot of y'all will lose a lot.
 
-*[[1:10:48](https://www.youtube.com/watch?v=5UuToCN9Irg&t=4248s)]* There is a financial collapse that's about to take place, and I think it's organised by the higher-ups in society. There's no way Trump is that stupid. You feel what I'm saying? There's no way Trump is that stupid. I think the economic collapse that's about to happen, it's being engineered and forced to bring in the one world order, the one digital currency that everybody going to use, because the US dollar is losing its power. It's losing its dominance in the world. So they have to create something to replace it. So that's what we see taking place.
+*[[1:11:29](https://www.youtube.com/watch?v=5UuToCN9Irg&t=4289s)]* There is a financial collapse that's about to take place, and I think it's organised by the higher-ups in society. There's no way Trump is that stupid. You feel what I'm saying? There's no way Trump is that stupid. I think the economic collapse that's about to happen, it's being engineered and forced to bring in the one world order, the one digital currency that everybody going to use, because the US dollar is losing its power. It's losing its dominance in the world. So they have to create something to replace it. So that's what we see taking place.
 
-*[[1:11:53](https://www.youtube.com/watch?v=5UuToCN9Irg&t=4313s)]* So I'm going to touch on some scriptures and show you all what taking place, and show you all some videos. You do not trust in uncertain riches, because the riches that you have today, it's not really real money. It's not riches. You see that bank account you got with the numbers inside there? That doesn't worth nothing.
+*[[1:12:17](https://www.youtube.com/watch?v=5UuToCN9Irg&t=4337s)]* So I'm going to touch on some scriptures and show you all what taking place, and show you all some videos. You do not trust in uncertain riches, because the riches that you have today, it's not really real money. It's not riches. You see that bank account you got with the numbers inside there? That doesn't worth nothing.
 
-*[[1:12:50](https://www.youtube.com/watch?v=5UuToCN9Irg&t=4370s)]* What kind of money system we got today? Let me go back in history a little. What is the money system we got today? What's this right here? Fiat currency, all the way to the bottom.
+*[[1:12:48](https://www.youtube.com/watch?v=5UuToCN9Irg&t=4368s)]* What kind of money system we got today? Let me go back in history a little. What is the money system we got today? What's this right here? Fiat currency, all the way to the bottom.
 
 
 <div class="reading">
 
-Reading from a video explaining fiat currency  *[[1:12:50](https://www.youtube.com/watch?v=5UuToCN9Irg&t=4370s)]*
+Reading from a video explaining fiat currency  *[[1:13:23](https://www.youtube.com/watch?v=5UuToCN9Irg&t=4403s)]*
 
 > Fiat currency. Fiat currency is a type of money that is created by a government and is not backed by a physical commodity like silver or gold.
 
@@ -459,7 +459,7 @@ Reading from a video explaining fiat currency  *[[1:12:50](https://www.youtube.c
 
 <div class="reading">
 
-Reading from a second video on fiat currency  *[[1:14:44](https://www.youtube.com/watch?v=5UuToCN9Irg&t=4484s)]*
+Reading from a second video on fiat currency  *[[1:15:08](https://www.youtube.com/watch?v=5UuToCN9Irg&t=4508s)]*
 
 > You've heard the phrase fiat currency. But what does it actually mean? The word fiat is Latin and it means by decree or by declaration. It means something is so because the government says that it is so.
 
@@ -471,7 +471,7 @@ Reading from a second video on fiat currency  *[[1:14:44](https://www.youtube.co
 
 <div class="reading">
 
-Reading from a video on the Great Depression  *[[1:16:22](https://www.youtube.com/watch?v=5UuToCN9Irg&t=4582s)]*
+Reading from a video on the Great Depression  *[[1:16:58](https://www.youtube.com/watch?v=5UuToCN9Irg&t=4618s)]*
 
 > October 29th, 1929, Black Tuesday. The stock market crashed, wiping out billions in wealth overnight and triggering the worst economic crisis in history. Banks collapsed, leaving millions without their life savings. Panic spread as businesses closed, sending the country into financial ruin. Unemployment skyrocketed to 25 per cent. Once thriving businesses shut their doors, and families struggled just to put food on the table. As if the economic crisis wasn't enough, the Dust Bowl devastated farmland, forcing thousands of families to flee in search of work. Homelessness soared. Hoovervilles, named after President Herbert Hoover, became symbols of suffering and government inaction. In 1933 Franklin D. Roosevelt took office.
 
@@ -487,7 +487,7 @@ Reading from a video on the Great Depression  *[[1:16:22](https://www.youtube.co
 
 <div class="reading">
 
-Reading from a video on the forty hour work week  *[[1:19:19](https://www.youtube.com/watch?v=5UuToCN9Irg&t=4759s)]*
+Reading from a video on the forty hour work week  *[[1:19:55](https://www.youtube.com/watch?v=5UuToCN9Irg&t=4795s)]*
 
 > In 1926 they discovered the perfect trap. Forty hours keeps you alive, but too tired to escape. Henry Ford ran the numbers. He tested different work schedules and found the sweet spot. Forty hours — not because it's optimal for productivity, because it's optimal for control. Let's do the math.
 
@@ -501,7 +501,7 @@ Reading from a video on the forty hour work week  *[[1:19:19](https://www.youtub
 
 </div>
 
-*[[1:21:27](https://www.youtube.com/watch?v=5UuToCN9Irg&t=4887s)]* Now let me show you all this. Your job — what are they paying you for, brethren? Pastor Mike, to the brother right here. What are they paying you for?
+*[[1:22:03](https://www.youtube.com/watch?v=5UuToCN9Irg&t=4923s)]* Now let me show you all this. Your job — what are they paying you for, brethren? Pastor Mike, to the brother right here. What are they paying you for?
 
 - **A brother:** You mean what I do for work, sir?
 
@@ -529,14 +529,14 @@ Reading from a video on the forty hour work week  *[[1:19:19](https://www.youtub
 
 - You won't be at that job, because you work for how many years and they retire you when you sixty, right? When your life force is done, your life is over, they said you could retire now because you about to drop dead anyways. So they are paying you for your life. We still slaves. They just set up the system different.
 
-- *[[1:25:30](https://www.youtube.com/watch?v=5UuToCN9Irg&t=5130s)]* When you get paid, all that money going right back in bills. I don't know if it's just me alone, man, I be playing catch-up on them bills. When you get paid, all the money going right back in the bills. That was by design, to keep us in a trap.
+- *[[1:25:34](https://www.youtube.com/watch?v=5UuToCN9Irg&t=5134s)]* When you get paid, all that money going right back in bills. I don't know if it's just me alone, man, I be playing catch-up on them bills. When you get paid, all the money going right back in the bills. That was by design, to keep us in a trap.
 
 - So we have become wage slaves. This is a new form of sharecropping on another level. We have become wage slaves and we give them our life force, our life. Because the time that we give them, that's your life you're giving them. You work a year, five days a week, twelve hours a day, you give them six months of your life. Six months that you will never get back. That's time. That's years going by and you becoming older and older and older.
 
 
 <div class="reading">
 
-Reading from the rat race, and the illusion of happiness  *[[1:26:26](https://www.youtube.com/watch?v=5UuToCN9Irg&t=5186s)]*
+Reading from the rat race, and the illusion of happiness  *[[1:27:09](https://www.youtube.com/watch?v=5UuToCN9Irg&t=5229s)]*
 
 > The illusion of happiness. I am love. You are the medication for happiness.
 
@@ -550,7 +550,7 @@ Reading from the rat race, and the illusion of happiness  *[[1:26:26](https://ww
 
 <div class="reading">
 
-Reading from a clip of a Christian being asked, ten trillion dollars or ten minutes with Jesus  *[[1:29:35](https://www.youtube.com/watch?v=5UuToCN9Irg&t=5375s)]*
+Reading from a clip of a Christian being asked, ten trillion dollars or ten minutes with Jesus  *[[1:30:06](https://www.youtube.com/watch?v=5UuToCN9Irg&t=5406s)]*
 
 > Ten trillion dollars or ten minutes with Jesus? Give me the ten trillion dollars. Cause I'mma give Jesus ten per cent. Stop the cap. And me and Jesus good. I'm with Jesus all the time. He walks with me. He texts with me. He the one set the ten trillion up. Give me them ten trillion. I'm going to be on the altar Tuesday. Father God, let me get that scripture.
 
@@ -558,7 +558,7 @@ Reading from a clip of a Christian being asked, ten trillion dollars or ten minu
 
 </div>
 
-**[Sirach 10:9-10](/bible/sirach/10#v9)**  *[[1:30:32](https://www.youtube.com/watch?v=5UuToCN9Irg&t=5432s)]*
+**[Sirach 10:9-10](/bible/sirach/10#v9)**  *[[1:31:05](https://www.youtube.com/watch?v=5UuToCN9Irg&t=5465s)]*
 
 > <sup>[9](/bible/sirach/10#v9)</sup> Why is earth and ashes proud? There is not a more wicked thing than a covetous man: for such an one setteth his own soul to sale; because while he liveth he casteth away his bowels.
 
@@ -570,12 +570,12 @@ Reading from a clip of a Christian being asked, ten trillion dollars or ten minu
 
 - He that is to day a king, to morrow shall die.
 
-*[[1:32:24](https://www.youtube.com/watch?v=5UuToCN9Irg&t=5544s)]* So in 1929 there was a great depression that took place under Hoover, I think that's was his name. Trump say he don't want to fall into that same category too. But this is what was done in 1971. You all got to understand the history behind the US dollar. What happened in 1971?
+*[[1:31:57](https://www.youtube.com/watch?v=5UuToCN9Irg&t=5517s)]* So in 1929 there was a great depression that took place under Hoover, I think that's was his name. Trump say he don't want to fall into that same category too. But this is what was done in 1971. You all got to understand the history behind the US dollar. What happened in 1971?
 
 
 <div class="reading">
 
-Reading from the 1971 address suspending the convertibility of the dollar into gold  *[[1:32:24](https://www.youtube.com/watch?v=5UuToCN9Irg&t=5544s)]*
+Reading from the 1971 address suspending the convertibility of the dollar into gold  *[[1:32:21](https://www.youtube.com/watch?v=5UuToCN9Irg&t=5541s)]*
 
 > Accordingly, I have directed the Secretary of the Treasury to take the action necessary to defend the dollar against the speculators. I have directed Secretary Connally to suspend temporarily the convertibility of the dollar into gold or other reserve assets, except in amounts and conditions determined to be in the interest of monetary stability and in the best interest of the United States. Now, what does this action — which is very technical — what does it mean for you?
 
@@ -591,7 +591,7 @@ Reading from the 1971 address suspending the convertibility of the dollar into g
 
 <div class="reading">
 
-Reading from a documentary on the 401k  *[[1:35:13](https://www.youtube.com/watch?v=5UuToCN9Irg&t=5713s)]*
+Reading from a documentary on the 401k  *[[1:35:46](https://www.youtube.com/watch?v=5UuToCN9Irg&t=5746s)]*
 
 > In fact, the 401k plans that have become the primary source of retirement income for sixty million Americans were never designed to be retirement plans in the first place. They were created in the late 1970s as a savings plan and tax shelter for ordinary Americans. The idea was that workers would make voluntary contributions and employers would match a portion of them. The taxes would be deferred until the employee reached the age of fifty-nine and a half. It was supposed to supplement the two traditional income streams for retirees, social security and pensions — one leg of a three-legged stool that would support American workers into their golden years. But it didn't turn out that way.
 >
@@ -607,7 +607,7 @@ Reading from a documentary on the 401k  *[[1:35:13](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from a video on the dollar as a Ponzi structure  *[[1:38:57](https://www.youtube.com/watch?v=5UuToCN9Irg&t=5937s)]*
+Reading from a video on the dollar as a Ponzi structure  *[[1:39:29](https://www.youtube.com/watch?v=5UuToCN9Irg&t=5969s)]*
 
 > After the US dollar became pure debt in 1971, the system transformed into a classic total Ponzi structure. And every Ponzi scheme requires two key things: new money, and confidence.
 
@@ -627,7 +627,7 @@ Reading from a video on the dollar as a Ponzi structure  *[[1:38:57](https://www
 
 <div class="reading">
 
-Reading from a video on the two devastating events coming  *[[1:43:05](https://www.youtube.com/watch?v=5UuToCN9Irg&t=6185s)]*
+Reading from a video on the two devastating events coming  *[[1:43:03](https://www.youtube.com/watch?v=5UuToCN9Irg&t=6183s)]*
 
 > We're going to have two devastating events hitting us in the next few years. They have already started, so we're just going to see the end of it. But the end of course is going to happen exponentially, which means that your dollar or your euro or your yen is going to go down also at a very fast pace. So your money will become even more worthless than it is now. And remember, as I said, it's gone down by 99 per cent already since 1971. But the final one per cent starts now, and of course that one per cent fall from now is 100 per cent from here. So that is one disaster that is going to hit ordinary people, and everybody will be affected. Of course, if you have gold you'll be compensated, because the value of gold is going to remain constant as it always has been.
 
@@ -641,7 +641,7 @@ Reading from a video on the two devastating events coming  *[[1:43:05](https://w
 
 </div>
 
-**[Obadiah 1:2](/bible/obadiah/1#v2)**  *[[1:44:38](https://www.youtube.com/watch?v=5UuToCN9Irg&t=6278s)]*
+**[Obadiah 1:2](/bible/obadiah/1#v2)**  *[[1:45:42](https://www.youtube.com/watch?v=5UuToCN9Irg&t=6342s)]*
 
 > <sup>[2](/bible/obadiah/1#v2)</sup> Behold, I have made thee small among the heathen: thou art greatly despised.
 
@@ -649,12 +649,12 @@ Reading from a video on the two devastating events coming  *[[1:43:05](https://w
 
 - America and Israel will do stuff to collapse the world economy. What they did to Iran right now — guess who that affecting? That will collapse the world economy. That's what I want you all to understand.
 
-*[[1:46:35](https://www.youtube.com/watch?v=5UuToCN9Irg&t=6395s)]* What you see going on right now with Iran, the Strait of Hormuz being closed. Trump is trying to make a deal. Why is he trying to make a deal with Iran and so forth? Because what Iran and the Houthi rebels are doing, it's affecting the world economy.
+*[[1:46:27](https://www.youtube.com/watch?v=5UuToCN9Irg&t=6387s)]* What you see going on right now with Iran, the Strait of Hormuz being closed. Trump is trying to make a deal. Why is he trying to make a deal with Iran and so forth? Because what Iran and the Houthi rebels are doing, it's affecting the world economy.
 
 
 <div class="reading">
 
-Reading from a video on Iran, Japan and the US bond market  *[[1:46:35](https://www.youtube.com/watch?v=5UuToCN9Irg&t=6395s)]*
+Reading from a video on Iran, Japan and the US bond market  *[[1:46:58](https://www.youtube.com/watch?v=5UuToCN9Irg&t=6418s)]*
 
 > Iran has the US exactly where they want them. Trump just cancelled all attacks against Iran — not because he's winning, because he has to. US debt is currently sitting just below forty trillion dollars. Thirty-year Treasury yields have just hit the exact level right before the global financial crisis. But this time it's worse. Japan, the largest foreign holder of US debt, is breaking. The yen just hit forty-year lows, and Japan burned through fifty-nine billion dollars in one day trying to save it. A drowning country sells what it owns, and Japan owns American debt. So on Friday the US Treasury did something it hasn't done since 1998. It sold euros to buy yen. Not to save Japan — to save themselves. To stop Japan from dumping treasuries into the worst bond market in over two decades. The last time America intervened to save the yen, stocks dumped twenty per cent. The yen carry trade unwind is now accelerating. The US simply can't afford this war, and Iran knows it.
 
@@ -676,7 +676,7 @@ Reading from a video on Iran, Japan and the US bond market  *[[1:46:35](https://
 
 <div class="reading">
 
-Reading from a video on China shutting down retail paper gold trading  *[[1:52:54](https://www.youtube.com/watch?v=5UuToCN9Irg&t=6774s)]*
+Reading from a video on China shutting down retail paper gold trading  *[[1:52:49](https://www.youtube.com/watch?v=5UuToCN9Irg&t=6769s)]*
 
 > In less than twenty-four hours, one of the biggest gold markets in the world will change the rules. On July 24th several of China's biggest banks are shutting down retail paper gold trading, forcing —
 
@@ -698,7 +698,7 @@ Reading from a video on China shutting down retail paper gold trading  *[[1:52:5
 
 <div class="reading">
 
-Reading from a video on operating outside the system  *[[1:58:17](https://www.youtube.com/watch?v=5UuToCN9Irg&t=7097s)]*
+Reading from a video on operating outside the system  *[[1:58:06](https://www.youtube.com/watch?v=5UuToCN9Irg&t=7086s)]*
 
 > The moment government flips that kill switch, the people who stay connected are the ones who know how to operate outside the system. Because they've created that network beforehand. They've prepared.
 
@@ -708,7 +708,7 @@ Reading from a video on operating outside the system  *[[1:58:17](https://www.yo
 
 <div class="reading">
 
-Reading from a video on the mathematics of the collapse  *[[1:59:12](https://www.youtube.com/watch?v=5UuToCN9Irg&t=7152s)]*
+Reading from a video on the mathematics of the collapse  *[[1:59:00](https://www.youtube.com/watch?v=5UuToCN9Irg&t=7140s)]*
 
 > The system is going to collapse simply because of math. Every door you walk through is complete and total financial collapse, which in today's world —
 
@@ -726,7 +726,7 @@ Reading from a video on the mathematics of the collapse  *[[1:59:12](https://www
 
 <div class="reading">
 
-Reading from a video on private equity and the 401k bailout  *[[2:01:38](https://www.youtube.com/watch?v=5UuToCN9Irg&t=7298s)]*
+Reading from a video on private equity and the 401k bailout  *[[2:01:56](https://www.youtube.com/watch?v=5UuToCN9Irg&t=7316s)]*
 
 > We're about to bail them all out with our 401ks, which is kind of horrifying. How does that work? Well, right now in the United States the private equity firms have overleveraged all of the companies that they've acquired. They're stuck with like four trillion dollars worth of assets they can't sell, which is effectively going to put themselves out of business. So what they did was they went to the Trump administration, they asked for a bailout. He gave them an executive order that gave them access to our 401ks. And now the Department of Labor is trying to pass a rule that would give the fund managers immunity from us suing them if they lose all of our money badly investing it in private equity and private credit markets. And private credit markets are private equity, they're just shadow banks. So private equity firms don't just buy stuff, they also loan money as if they were a bank, with uncollateralised assets without liquidity flows. And they overleveraged themselves into tech, and now data centres, and now they're in big trouble. And so all of these private credit issuers, which are private equity firms generally, have had to halt withdrawals out of their funds because they're out of money.
 
@@ -736,7 +736,7 @@ Reading from a video on private equity and the 401k bailout  *[[2:01:38](https:/
 
 <div class="reading">
 
-Reading from a video on Fed Now  *[[2:03:55](https://www.youtube.com/watch?v=5UuToCN9Irg&t=7435s)]*
+Reading from a video on Fed Now  *[[2:03:31](https://www.youtube.com/watch?v=5UuToCN9Irg&t=7411s)]*
 
 > Goodbye Zelle, goodbye PayPal, goodbye Venmo. Every app that you have on your phone that is a payment processor, say goodbye, and welcome to Fed Now. Fed Now should be launching in July, July 1st or so.
 
@@ -746,7 +746,7 @@ Reading from a video on Fed Now  *[[2:03:55](https://www.youtube.com/watch?v=5Uu
 
 <div class="reading">
 
-Reading from a video on dedollarisation  *[[2:04:54](https://www.youtube.com/watch?v=5UuToCN9Irg&t=7494s)]*
+Reading from a video on dedollarisation  *[[2:04:28](https://www.youtube.com/watch?v=5UuToCN9Irg&t=7468s)]*
 
 > It's not just war, but it's going to be access pretty soon. Access you have or don't have. And just because you have a good salary now doesn't mean anything when there's dedollarisation. So when the dollar does finally collapse — cause there's thirty-nine trillion of it — it's going to take out the whole world, not just you. And the more prepared you are for that, the better your future is going to be. And that's what Monique and I are committed to telling you: where we think assets are flowing to and where they're leaving.
 
@@ -760,7 +760,7 @@ Reading from a video on dedollarisation  *[[2:04:54](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from a video on how the collapse will unfold  *[[2:05:53](https://www.youtube.com/watch?v=5UuToCN9Irg&t=7553s)]*
+Reading from a video on how the collapse will unfold  *[[2:06:11](https://www.youtube.com/watch?v=5UuToCN9Irg&t=7571s)]*
 
 > This will happen on a Friday. Remember I told you this. On a Friday you'll hear about a collapse happening. Saturday morning you'll go to the bank, banks will be closed, ATMs will not work. You will not have access to cash, and you'll hear there's a financial collapse. Within three days the stores will be emptied. That's a proven fact. If you remember back to Covid, and they didn't cut the money off, people were fist fighting in the aisles of the stores within days over toilet paper. Imagine what they're going to do when there's no access to cash and food. Three days, stores will be wiped out. Then you're going to start to see looting, rioting, stuff of that nature. During that period, from the time they cut the cash off to the time they come out and say, hey guys, we're going to save everybody from these evils —
 
@@ -774,10 +774,10 @@ Reading from a video on how the collapse will unfold  *[[2:05:53](https://www.yo
 
 </div>
 
-*[[2:09:16](https://www.youtube.com/watch?v=5UuToCN9Irg&t=7756s)]* Now, what can you do? What should you do? Is Deacon just trying to get everybody paranoid and scared? I'm going to show you all what God said to do. What should we do?
+*[[2:09:56](https://www.youtube.com/watch?v=5UuToCN9Irg&t=7796s)]* Now, what can you do? What should you do? Is Deacon just trying to get everybody paranoid and scared? I'm going to show you all what God said to do. What should we do?
 
 
-**[Isaiah 33:6](/bible/isaiah/33#v6)**  *[[2:09:16](https://www.youtube.com/watch?v=5UuToCN9Irg&t=7756s)]*
+**[Isaiah 33:6](/bible/isaiah/33#v6)**  *[[2:10:18](https://www.youtube.com/watch?v=5UuToCN9Irg&t=7818s)]*
 
 > <sup>[6](/bible/isaiah/33#v6)</sup> And wisdom and knowledge shall be the stability of thy times, and strength of salvation: the fear of the Lord is his treasure.
 
@@ -799,10 +799,10 @@ Reading from a video on how the collapse will unfold  *[[2:05:53](https://www.yo
 
 - Behold, their valiant ones shall cry without. Their valiant one going to cry, without. Why? Because they have no food. They ain't have nothing. They have no ways or means to take care of themselves.
 
-*[[2:13:49](https://www.youtube.com/watch?v=5UuToCN9Irg&t=8029s)]* But from there, I want you to go to Ezekiel 28. Now I'm going to show you all some. This is going into Tyrus, but Tyrus here is talking about America. It's talking about back then, Tyrus, but it's twofold. It's going into America also.
+*[[2:14:18](https://www.youtube.com/watch?v=5UuToCN9Irg&t=8058s)]* But from there, I want you to go to Ezekiel 28. Now I'm going to show you all some. This is going into Tyrus, but Tyrus here is talking about America. It's talking about back then, Tyrus, but it's twofold. It's going into America also.
 
 
-**[Ezekiel 28:1-5](/bible/ezekiel/28#v1)**  *[[2:14:43](https://www.youtube.com/watch?v=5UuToCN9Irg&t=8083s)]*
+**[Ezekiel 28:1-5](/bible/ezekiel/28#v1)**  *[[2:14:50](https://www.youtube.com/watch?v=5UuToCN9Irg&t=8090s)]*
 
 > <sup>[1](/bible/ezekiel/28#v1)</sup> The word of the Lord came again unto me, saying,
 >
@@ -842,7 +842,7 @@ Reading from a video on how the collapse will unfold  *[[2:05:53](https://www.yo
 
 - By thy great wisdom, and by thy traffic hast thou increased thy riches. So through their wisdom and their traffic they have increased their riches. That going into the IMF, that's going into the trade and so forth. That's how America increase her riches, through her technology. Because you know America is the number one weapon seller on the earth, right? That's how they get rich too.
 
-**[Revelation 18:3](/bible/revelation/18#v3)**  *[[2:23:42](https://www.youtube.com/watch?v=5UuToCN9Irg&t=8622s)]*
+**[Revelation 18:3](/bible/revelation/18#v3)**  *[[2:24:04](https://www.youtube.com/watch?v=5UuToCN9Irg&t=8644s)]*
 
 > <sup>[3](/bible/revelation/18#v3)</sup> For all nations have drunk of the wine of the wrath of her fornication, and the kings of the earth have committed fornication with her, and the merchants of the earth are waxed rich through the abundance of her delicacies.
 
@@ -850,7 +850,7 @@ Reading from a video on how the collapse will unfold  *[[2:05:53](https://www.yo
 
 - Through the abundance of her delicacies, they are rich. So as I said, China became rich by trading with America. All nations got rich by trading with America. Well, except for who? Africa. They kept us poor over there. They said, don't allow these … to rise up, man.
 
-**[Revelation 18:17](/bible/revelation/18#v17)**  *[[2:24:40](https://www.youtube.com/watch?v=5UuToCN9Irg&t=8680s)]*
+**[Revelation 18:17](/bible/revelation/18#v17)**  *[[2:25:01](https://www.youtube.com/watch?v=5UuToCN9Irg&t=8701s)]*
 
 > <sup>[17](/bible/revelation/18#v17)</sup> For in one hour so great riches is come to nought. And every shipmaster, and all the company in ships, and sailors, and as many as trade by sea, stood afar off,
 
@@ -860,10 +860,10 @@ Reading from a video on how the collapse will unfold  *[[2:05:53](https://www.yo
 
 - Guess what? That crypto stuff that you all see the other day where a lot of y'all make money off of it — guess what? The CIA set that up. America been planning this for a while.
 
-*[[2:25:30](https://www.youtube.com/watch?v=5UuToCN9Irg&t=8730s)]* Now I want you to go to Revelation 13, and I'm going to close it off with this one. Revelation 13, about buying and selling.
+*[[2:25:46](https://www.youtube.com/watch?v=5UuToCN9Irg&t=8746s)]* Now I want you to go to Revelation 13, and I'm going to close it off with this one. Revelation 13, about buying and selling.
 
 
-**[Revelation 13:16-17](/bible/revelation/13#v16)**  *[[2:25:30](https://www.youtube.com/watch?v=5UuToCN9Irg&t=8730s)]*
+**[Revelation 13:16-17](/bible/revelation/13#v16)**  *[[2:26:12](https://www.youtube.com/watch?v=5UuToCN9Irg&t=8772s)]*
 
 > <sup>[16](/bible/revelation/13#v16)</sup> And he causeth all, both small and great, rich and poor, free and bond, to receive a mark in their right hand, or in their foreheads:
 
@@ -893,11 +893,11 @@ Reading from a video on how the collapse will unfold  *[[2:05:53](https://www.yo
 
 ## In Closing
 
-*[[2:32:14](https://www.youtube.com/watch?v=5UuToCN9Irg&t=9134s)]* So this system: there will be a global economic collapse. All the nations going to hate America for it. America going to come out on top after that collapse. I just want you all to understand that.
+*[[2:32:09](https://www.youtube.com/watch?v=5UuToCN9Irg&t=9129s)]* So this system: there will be a global economic collapse. All the nations going to hate America for it. America going to come out on top after that collapse. I just want you all to understand that.
 
 Some of you all might get back some of your 401k and stuff, but America will come out on top. But the nations will be angry for that collapse, because America is behind the cause of that. And they're going to set up a system where everybody got to fall into that system to buy and sell. That's the system that they're going to set up. And it's going to be aimed at us.
 
-*[[2:33:49](https://www.youtube.com/watch?v=5UuToCN9Irg&t=9229s)]* That global collapse going to affect Europe very bad. Everybody going to feel it very bad. But America will come out on top. That's what I could tell you all.
+*[[2:34:17](https://www.youtube.com/watch?v=5UuToCN9Irg&t=9257s)]* That global collapse going to affect Europe very bad. Everybody going to feel it very bad. But America will come out on top. That's what I could tell you all.
 
 So I hope you all got some out of that lesson. You all stay tuned. Make sure you all prepare for what's coming. Shalom. Most High and Christ bless.
 

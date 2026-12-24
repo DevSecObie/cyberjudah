@@ -52,7 +52,7 @@ Reading from a statement by Professor William Jacobson on the SPLC, shown in the
 
 <div class="reading">
 
-Reading from a short article on the co-founder of the Southern Poverty Law Center, shown in the defense video from 10, 11 years ago  *[[35:00](https://www.youtube.com/watch?v=tsdO9OrUI54&t=2100s)]*
+Reading from a short article on the co-founder of the Southern Poverty Law Center, shown in the defense video from 10, 11 years ago  *[[35:10](https://www.youtube.com/watch?v=tsdO9OrUI54&t=2110s)]*
 
 > The co-founder of the Southern Poverty Law Center, a deep-pocketed left-wing civil rights organization, was fired on Wednesday. Morris Dees, a prominent lawyer who founded the SPLC in 1971, was reportedly forced out due to workplace misconduct. Though the organization didn't specify what that misconduct was, the Los Angeles Times reported in a letter signed by about two dozen employees and sent to management and the board of directors before the news broke of these firing, said that they were concerned that the internal allegations of mistreatment, sexual harassment, gender discrimination, and racism threatened the moral authority of this organization and our integrity along with it.
 
@@ -119,7 +119,7 @@ Reading from a short article on the co-founder of the Southern Poverty Law Cente
 
 - Christ started his own ministry; he did not join with the church when he walked the earth. Matthew 10:5: these twelve Jesus sent forth, saying, Go not into the way of the Gentiles, but go rather to the lost sheep of the house of Israel. Why were we lost? Cuz we broke covenant. And as ye go, preach, saying, The kingdom of heaven is at hand. That's God's plan for the Israelite man, and that's the only way we'll stand: by telling our people, you're not black, you're not Hispanic, you're not West Indian, you're not Haitian, you're not African; you are the lost sheep of the house of Israel.
 
-**[Deuteronomy 28:1-6](/bible/deuteronomy/28#v1)**  *[[56:35](https://www.youtube.com/watch?v=tsdO9OrUI54&t=3395s)]*
+**[Deuteronomy 28:1-6](/bible/deuteronomy/28#v1)**  *[[56:37](https://www.youtube.com/watch?v=tsdO9OrUI54&t=3397s)]*
 
 - God wanted the twelve tribes of Israel to be the nation above all nations of the earth. First they had to define their worth: hearken diligently unto the voice of the Lord thy God, to observe and to do all his commandments.
 
@@ -149,7 +149,7 @@ Reading from a short article on the co-founder of the Southern Poverty Law Cente
 - Cursed shalt thou be in the city: that's why in your cities right now there's drugs, violence, alcoholism, domestic violence, police brutality, gangbanging, mental illness; the rents going up and up and our salaries stay down.
 - Cursed shalt thou be in the field: we own no more fields, and when we was in the fields, what were we doing? Picking cotton, sugarcane, tobacco. They sent us into mines in Africa and mutilated workers who didn't meet the quota. They massacred the Native American Indians that were here before and broke all the treaties with them. Ain't nothing changed; the only thing that's changed is when we tell you this is what it says in the Bible, you look at it strange.
 
-**[Deuteronomy 28:30-32](/bible/deuteronomy/28#v30)**  *[[1:00:39](https://www.youtube.com/watch?v=tsdO9OrUI54&t=3639s)]*
+**[Deuteronomy 28:30-32](/bible/deuteronomy/28#v30)**  *[[1:00:40](https://www.youtube.com/watch?v=tsdO9OrUI54&t=3640s)]*
 
 > <sup>[30](/bible/deuteronomy/28#v30)</sup> Thou shalt betroth a wife, and another man shall lie with her: thou shalt build an house, and thou shalt not dwell therein: thou shalt plant a vineyard, and shalt not gather the grapes thereof.
 
@@ -168,7 +168,7 @@ Reading from a short article on the co-founder of the Southern Poverty Law Cente
 
 <div class="reading">
 
-Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](https://www.youtube.com/watch?v=tsdO9OrUI54&t=3915s)]*
+Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:19](https://www.youtube.com/watch?v=tsdO9OrUI54&t=3919s)]*
 
 > Five IHOP locations in the Bronx, New York, are testing a new menu featuring braised oxtails as of April 26th.
 
@@ -223,7 +223,7 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 
 > <sup>[50](/bible/deuteronomy/28#v50)</sup> A nation of fierce countenance, which shall not regard the person of the old, nor shew favour to the young:
 
-**[1 Kings 2:1-4](/bible/1-kings/2#v1)**  *[[1:16:55](https://www.youtube.com/watch?v=tsdO9OrUI54&t=4615s)]*
+**[1 Kings 2:1-4](/bible/1-kings/2#v1)**  *[[1:17:02](https://www.youtube.com/watch?v=tsdO9OrUI54&t=4622s)]*
 
 - King David, about to die, charged Solomon his son. Be thou strong therefore, and shew thyself a man: how do we define strong? And keep the charge of the Lord thy God, to walk in his ways, to keep his statutes, and his commandments, and his judgments, and his testimonies. That's the only way you identify someone that's strong.
 
@@ -241,7 +241,7 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 
 - To walk before me in truth: because America's fake. They're prospering because you're not prospering; as long as they have you in their power, they will continue to devour. There shall not fail thee a man upon the throne of Israel: the throne is how we rule. That's why they destroy our leaders and get rid of our teachers, cuz they know once you got men teaching this, a kingdom is being established. That's why they reprogram our black women to make them feel empowered and strong, so they could do everything wrong.
 
-**[Genesis 3:1-5](/bible/genesis/3#v1)**  *[[1:20:42](https://www.youtube.com/watch?v=tsdO9OrUI54&t=4842s)]*
+**[Genesis 3:1-5](/bible/genesis/3#v1)**  *[[1:20:44](https://www.youtube.com/watch?v=tsdO9OrUI54&t=4844s)]*
 
 > <sup>[1](/bible/genesis/3#v1)</sup> Now the serpent was more subtil than any beast of the field which the Lord God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of every tree of the garden?
 >
@@ -257,7 +257,7 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 - How was Satan able to deceive? He promised her she would be on a god-like level. She didn't need nothing; she was in paradise, and her husband was a god. But Satan saw something inside of women where you can take control of their emotions and pull them away from God's devotion.
 - That's why Satan targeted Eve in the garden: this is how you disrupt the balance of life. By telling women that they could be stronger than what God designed them to be, to pull them out of their God-given divine nature. That's how you start a war: you take women out of their divine nature and write checks to them that you cannot cash. They're following Satan today, cuz America's doing the same thing.
 
-**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[1:23:27](https://www.youtube.com/watch?v=tsdO9OrUI54&t=5007s)]*
+**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[1:23:29](https://www.youtube.com/watch?v=tsdO9OrUI54&t=5009s)]*
 
 > <sup>[12](/bible/isaiah/3#v12)</sup> As for my people, children are their oppressors, and women rule over them. O my people, they which lead thee cause thee to err, and destroy the way of thy paths.
 
@@ -265,7 +265,7 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 - And women rule over them: women want to be in a position of power, full control. The court system is designed for them, the legal system is designed for them, the benefits are designed for them, and that's what makes them feel empowered: now I am a strong black woman.
 - O my people, they which lead thee cause thee to err: God is supposed to lead us, but a system is leading us now. The system started with Adam and Eve in the garden. Satan took Eve out of her God-given divine nature and turned her against God, against her husband, and against the nation. So now, through God's teaching, we got to bring our women back.
 
-**[1 Timothy 2:11-15](/bible/1-timothy/2#v11)**  *[[1:25:15](https://www.youtube.com/watch?v=tsdO9OrUI54&t=5115s)]*
+**[1 Timothy 2:11-15](/bible/1-timothy/2#v11)**  *[[1:27:21](https://www.youtube.com/watch?v=tsdO9OrUI54&t=5241s)]*
 
 - What inspired this class: every day except the Sabbath we do the Clubhouse room, Biblical Smoke, open to the public, and the women come in the room very disrespectful. These are Christian women that say, I'm washed in the blood of Jesus, I'm born again and saved, but they don't know how to behave. All they want to do is argue and be combative.
 
@@ -287,7 +287,7 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 
 - Destruction is coming here, as you read in Amos chapter 9 verse 8, and you strong independent black women who don't want to listen to what God got to say, judgment is coming your way.
 
-**[1 Corinthians 14:34-35](/bible/1-corinthians/14#v34)**  *[[1:31:46](https://www.youtube.com/watch?v=tsdO9OrUI54&t=5506s)]*
+**[1 Corinthians 14:34-35](/bible/1-corinthians/14#v34)**  *[[1:31:48](https://www.youtube.com/watch?v=tsdO9OrUI54&t=5508s)]*
 
 > <sup>[34](/bible/1-corinthians/14#v34)</sup> Let your women keep silence in the churches: for it is not permitted unto them to speak; but they are commanded to be under obedience, as also saith the law.
 
@@ -303,7 +303,7 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 
 - Video shown in class: a woman in Maryland shot at a man in a gas station, then went live to announce it, saying the police have no authority on her earth, that she steals everything, and quoting scripture the whole time. This is how far we've fallen, because the women don't listen to God when he's calling. They arrested her that week.
 
-**[Isaiah 3:16-25](/bible/isaiah/3#v16)**  *[[1:42:08](https://www.youtube.com/watch?v=tsdO9OrUI54&t=6128s)]*
+**[Isaiah 3:16-25](/bible/isaiah/3#v16)**  *[[1:42:10](https://www.youtube.com/watch?v=tsdO9OrUI54&t=6130s)]*
 
 > <sup>[16](/bible/isaiah/3#v16)</sup> Moreover the Lord saith, Because the daughters of Zion are haughty, and walk with stretched forth necks and wanton eyes, walking and mincing as they go, and making a tinkling with their feet:
 
@@ -333,7 +333,7 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 
 - Thy men shall fall by the sword, and thy mighty in the war: on top of bringing the women down low, he said, I'm going to get your men also. The other nations enslaved us, changed us, and renamed us with the sword. So now the black woman looks at us as weak, inferior, a nobody. This is why we have to train them to look at us through God's eyes. You women are not strong by yourself: Eve was great in the garden because Adam was mighty.
 
-**[2 Kings 9:1-25](/bible/2-kings/9#v1)**  *[[1:49:12](https://www.youtube.com/watch?v=tsdO9OrUI54&t=6552s)]*
+**[2 Kings 9:1-25](/bible/2-kings/9#v1)**  *[[1:49:15](https://www.youtube.com/watch?v=tsdO9OrUI54&t=6555s)]*
 
 > <sup>[1](/bible/2-kings/9#v1)</sup> And Elisha the prophet called one of the children of the prophets, and said unto him, Gird up thy loins, and take this box of oil in thine hand, and go to Ramoth–gilead:
 >
@@ -414,7 +414,7 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 - Jehu lifted up his face to the window and said, Who is on my side? Who? And two or three eunuchs looked out, and he said, Throw her down. They went to bury her, but they found no more of her than the skull, and the feet, and the palms of her hands: exactly as God had spoken by his servant Elijah the Tishbite. This is the stuff they will never read in the Christian church.
 - This is history of what happened, and there's also prophecy concerning what God says about the rebellious now. God is not with these emotions; God don't care if it's a woman. You put yourself in the wrong position against his instruction for the nation, God will address it.
 
-**[2 Kings 8:26-29](/bible/2-kings/8#v26)**  *[[2:07:56](https://www.youtube.com/watch?v=tsdO9OrUI54&t=7676s)]*
+**[2 Kings 8:26-29](/bible/2-kings/8#v26)**  *[[2:08:09](https://www.youtube.com/watch?v=tsdO9OrUI54&t=7689s)]*
 
 > <sup>[26](/bible/2-kings/8#v26)</sup> Two and twenty years old was Ahaziah when he began to reign; and he reigned one year in Jerusalem. And his mother’s name was Athaliah, the daughter of Omri king of Israel.
 >
@@ -426,7 +426,7 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 
 - Another wicked woman that used the men around her to manipulate the people of Israel: Athaliah. Her son Ahaziah reigned one year in Jerusalem, and he walked in the way of the house of Ahab, and did evil in the sight of the Lord, for he was the son in law of the house of Ahab.
 
-**[2 Kings 11:1-8](/bible/2-kings/11#v1)**  *[[2:09:42](https://www.youtube.com/watch?v=tsdO9OrUI54&t=7782s)]*
+**[2 Kings 11:1-8](/bible/2-kings/11#v1)**  *[[2:09:46](https://www.youtube.com/watch?v=tsdO9OrUI54&t=7786s)]*
 
 > <sup>[1](/bible/2-kings/11#v1)</sup> And when Athaliah the mother of Ahaziah saw that her son was dead, she arose and destroyed all the seed royal.
 >
@@ -464,7 +464,7 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 - Athaliah rent her clothes and cried, Treason, Treason. She just killed all the royal seed, and when they anoint the rightful king, she screams treason. When you try to restore order, that's how some women look at you, like it's treason against them; they don't see that they're out of order.
 - Jehoiada the priest commanded, Have her forth without the ranges, and him that followeth her kill with the sword; let her not be slain in the house of the Lord. And they laid hands on her, and by the way the horses came into the king's house, there was she slain. That was the restoring of order: twice in the history, when wicked women rose up in power to devour, God sent men of the Lord to remove them for not listening to what God got to say.
 
-**[1 Samuel 25:25-43](/bible/1-samuel/25#v25)**  *[[2:17:15](https://www.youtube.com/watch?v=tsdO9OrUI54&t=8235s)]*
+**[1 Samuel 25:25-43](/bible/1-samuel/25#v25)**  *[[2:17:39](https://www.youtube.com/watch?v=tsdO9OrUI54&t=8259s)]*
 
 > <sup>[25](/bible/1-samuel/25#v25)</sup> Let not my lord, I pray thee, regard this man of Belial, even Nabal: for as his name is, so is he; Nabal is his name, and folly is with him: but I thine handmaid saw not the young men of my lord, whom thou didst send.
 >
@@ -511,7 +511,7 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 - She told Nabal nothing till the morning light, cuz he was drunk; when the wine was gone out of him and she told him, his heart died within him, and about ten days after, the Lord smote Nabal that he died. Sometimes you got to let God handle your beef. Like with the SPLC, the Lord is going to return their wickedness on their own head.
 - David sent and communed with Abigail, to take her to him to wife, and she bowed herself and said, let thine handmaid be a servant to wash the feet of the servants of my lord. Even attached to a wicked man, she still was in a place of humility. Some of you are not wicked; you're getting the title because of who you're attached to. Read your Bible and make your decision; draw your strength from the scripture.
 
-**[Ezra 9:12-15](/bible/ezra/9#v12)**  *[[2:31:16](https://www.youtube.com/watch?v=tsdO9OrUI54&t=9076s)]*
+**[Ezra 9:12-15](/bible/ezra/9#v12)**  *[[2:31:19](https://www.youtube.com/watch?v=tsdO9OrUI54&t=9079s)]*
 
 - Video shown in class: a compilation of people who bragged about abandoning their own people to marry into another race and came to violent ends, with the commentary: go date outside of your race if you're entitled to, but the type of person that disrespects their own race to uplift another is the worst type of person.
 
@@ -527,7 +527,7 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 >
 > <sup>[15](/bible/ezra/9#v15)</sup> O Lord God of Israel, thou art righteous: for we remain yet escaped, as it is this day: behold, we are before thee in our trespasses: for we cannot stand before thee because of this.
 
-**[Proverbs 14:1](/bible/proverbs/14#v1)**  *[[2:34:38](https://www.youtube.com/watch?v=tsdO9OrUI54&t=9278s)]*
+**[Proverbs 14:1](/bible/proverbs/14#v1)**  *[[2:34:41](https://www.youtube.com/watch?v=tsdO9OrUI54&t=9281s)]*
 
 > <sup>[1](/bible/proverbs/14#v1)</sup> Every wise woman buildeth her house: but the foolish plucketh it down with her hands.
 
@@ -539,19 +539,19 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 
 - A gracious woman retaineth honour: and strong men retain riches. The way strong men do things to keep their riches, a gracious woman will retain her honor, and her honor is dependent on her being obedient to God's laws.
 
-**[Ecclesiasticus 7:19](/bible/sirach/7#v19)**  *[[2:35:32](https://www.youtube.com/watch?v=tsdO9OrUI54&t=9332s)]*
+**[Ecclesiasticus 7:19](/bible/sirach/7#v19)**  *[[2:35:36](https://www.youtube.com/watch?v=tsdO9OrUI54&t=9336s)]*
 
 > <sup>[19](/bible/sirach/7#v19)</sup> Forego not a wise and good woman: for her grace is above gold.
 
 - Forgo not a wise and good woman: for her grace is above gold. When you have a wise woman according to the scriptures, the grace God has bestowed upon her is more valuable than gold.
 
-**[Proverbs 12:4](/bible/proverbs/12#v4)**  *[[2:36:01](https://www.youtube.com/watch?v=tsdO9OrUI54&t=9361s)]*
+**[Proverbs 12:4](/bible/proverbs/12#v4)**  *[[2:36:03](https://www.youtube.com/watch?v=tsdO9OrUI54&t=9363s)]*
 
 > <sup>[4](/bible/proverbs/12#v4)</sup> A virtuous woman is a crown to her husband: but she that maketh ashamed is as rottenness in his bones.
 
 - A virtuous woman is a crown to her husband: but she that maketh ashamed is as rottenness in his bones. Video played in class: a married woman announcing that she hates men, that her marriage is not patriarchal but matriarchal, that it's a girl's world and her husband just lives in it, and that women deciding to decenter men entirely is something she applauds. I just wanted y'all to know that women like this exist, and the video got a lot of likes. Only a weak man lets a woman come and say that; some of you men are married to strong independent women cuz you're weak, and they control how you think.
 
-**[Proverbs 31:10-15](/bible/proverbs/31#v10)**  *[[2:42:06](https://www.youtube.com/watch?v=tsdO9OrUI54&t=9726s)]*
+**[Proverbs 31:10-15](/bible/proverbs/31#v10)**  *[[2:42:08](https://www.youtube.com/watch?v=tsdO9OrUI54&t=9728s)]*
 
 - Who can find a virtuous woman? Cuz there's no more of them; it's these strong independent women now. For her price is far above rubies: if you find a woman that matches what virtue is, value her.
 
@@ -571,7 +571,7 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 >
 > <sup>[15](/bible/proverbs/31#v15)</sup> She riseth also while it is yet night, and giveth meat to her household, and a portion to her maidens.
 
-**[Wisdom of Solomon 4:1-6](/bible/wisdom-of-solomon/4#v1)**  *[[2:44:02](https://www.youtube.com/watch?v=tsdO9OrUI54&t=9842s)]*
+**[Wisdom of Solomon 4:1-6](/bible/wisdom-of-solomon/4#v1)**  *[[2:44:05](https://www.youtube.com/watch?v=tsdO9OrUI54&t=9845s)]*
 
 - Some of you women don't have kids or a husband, and people make you feel like you're nothing. Better it is to have no children, and to have virtue: for the memorial thereof is immortal, because it is known with God and with men. You could be a woman with no kids and no husband and still have your virtue; that's going to get you the kingdom. Some of you are single for a reason; don't rush into a relationship cuz you see other people in one.
 
@@ -593,21 +593,21 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 
 - For children begotten of unlawful beds are witnesses of wickedness against their parents in their trial: even what they call in vitro with strange DNA from a sperm bank, taking another man's seed and not caring where it came from, that's not according to God.
 
-**[Ecclesiasticus 4:10](/bible/sirach/4#v10)**  *[[2:50:31](https://www.youtube.com/watch?v=tsdO9OrUI54&t=10231s)]*
+**[Ecclesiasticus 4:10](/bible/sirach/4#v10)**  *[[2:50:39](https://www.youtube.com/watch?v=tsdO9OrUI54&t=10239s)]*
 
 > <sup>[10](/bible/sirach/4#v10)</sup> Be as a father unto the fatherless, and instead of an husband unto their mother: so shalt thou be as the son of the most High, and he shall love thee more than thy mother doth.
 
 - This is for you women in this truth that are single mothers, not by choice or because you didn't know the truth. I'm not tearing you down; I was tearing down the strong independent woman that says, I don't need no man, I can raise these kids by myself.
 - Be as a father unto the fatherless, and instead of an husband unto their mother: so shalt thou be as the son of the most High. The righteous men in this truth are thinking like this: be role models to the children that don't have a man of God in their life. Let the men groom your children so they'll be successful serving God and won't be a statistic. Don't just think, I need to find a baby daddy; if it happens, fine, but that should not be the first thing on your mind. And you men should not be trying to take advantage of the women that are single mothers.
 
-**[Proverbs 31:30](/bible/proverbs/31#v30)**  *[[2:52:17](https://www.youtube.com/watch?v=tsdO9OrUI54&t=10337s)]*
+**[Proverbs 31:30](/bible/proverbs/31#v30)**  *[[2:52:20](https://www.youtube.com/watch?v=tsdO9OrUI54&t=10340s)]*
 
 > <sup>[30](/bible/proverbs/31#v30)</sup> Favour is deceitful, and beauty is vain: but a woman that feareth the Lord, she shall be praised.
 
 - Favour is deceitful, and beauty is vain: but a woman that feareth the Lord, she shall be praised. In the world you may get favor because of your beauty, but it's deceitful, and your beauty is vanity cuz eventually you're going to get old. A woman that feareth the Lord shall be praised till the day that she dies.
 - A lot of these strong independent women on social media, everything is about their body and all they want is attention. But the woman of God is praised because of her attributes of God.
 
-**[1 Peter 3:3-4](/bible/1-peter/3#v3)**  *[[2:53:25](https://www.youtube.com/watch?v=tsdO9OrUI54&t=10405s)]*
+**[1 Peter 3:3-4](/bible/1-peter/3#v3)**  *[[2:53:39](https://www.youtube.com/watch?v=tsdO9OrUI54&t=10419s)]*
 
 > <sup>[3](/bible/1-peter/3#v3)</sup> Whose adorning let it not be that outward adorning of plaiting the hair, and of wearing of gold, or of putting on of apparel;
 
@@ -619,7 +619,7 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 
 - Even if your beauty fades or you get old in this truth, God is going to restore it back to you. You can't get that in the world; the world's industry destroys women with surgery after surgery chasing a manufactured standard of beauty.
 
-**[Ecclesiasticus 36:22-23](/bible/sirach/36#v22)**  *[[2:57:10](https://www.youtube.com/watch?v=tsdO9OrUI54&t=10630s)]*
+**[Ecclesiasticus 36:22-23](/bible/sirach/36#v22)**  *[[2:57:12](https://www.youtube.com/watch?v=tsdO9OrUI54&t=10632s)]*
 
 > <sup>[22](/bible/sirach/36#v22)</sup> The beauty of a woman cheereth the countenance, and a man loveth nothing better.
 
@@ -629,7 +629,7 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 
 > <sup>[23](/bible/sirach/36#v23)</sup> If there be kindness, meekness, and comfort, in her tongue, then is not her husband like other men.
 
-**[Ezekiel 13:17-21](/bible/ezekiel/13#v17)**  *[[3:03:10](https://www.youtube.com/watch?v=tsdO9OrUI54&t=10990s)]*
+**[Ezekiel 13:17-21](/bible/ezekiel/13#v17)**  *[[3:03:12](https://www.youtube.com/watch?v=tsdO9OrUI54&t=10992s)]*
 
 > <sup>[17](/bible/ezekiel/13#v17)</sup> Likewise, thou son of man, set thy face against the daughters of thy people, which prophesy out of their own heart; and prophesy thou against them,
 >
@@ -646,7 +646,7 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 - Behold, I am against your pillows, and I will tear them from your arms, and will let the souls go: how? With us teaching the right doctrine, freeing our people from these evil examples of what strong is supposed to be.
 - And ye shall know that I am the Lord: you're going to find out who God is when his men are raised up before you, teaching against the things America has taught you and against these lying religious denominations.
 
-**[Isaiah 13:12-15](/bible/isaiah/13#v12)**  *[[3:08:07](https://www.youtube.com/watch?v=tsdO9OrUI54&t=11287s)]*
+**[Isaiah 13:12-15](/bible/isaiah/13#v12)**  *[[3:08:10](https://www.youtube.com/watch?v=tsdO9OrUI54&t=11290s)]*
 
 > <sup>[12](/bible/isaiah/13#v12)</sup> I will make a man more precious than fine gold; even a man than the golden wedge of Ophir.
 
@@ -662,7 +662,7 @@ Reading from a news item on IHOP in the Bronx, shown on the screen  *[[1:05:15](
 
 - Every one that is found shall be thrust through: when this prophecy unfolds, you better make sure you're on the right side.
 
-**[Isaiah 32:9-17](/bible/isaiah/32#v9)**  *[[3:10:09](https://www.youtube.com/watch?v=tsdO9OrUI54&t=11409s)]*
+**[Isaiah 32:9-17](/bible/isaiah/32#v9)**  *[[3:10:13](https://www.youtube.com/watch?v=tsdO9OrUI54&t=11413s)]*
 
 > <sup>[9](/bible/isaiah/32#v9)</sup> Rise up, ye women that are at ease; hear my voice, ye careless daughters; give ear unto my speech.
 

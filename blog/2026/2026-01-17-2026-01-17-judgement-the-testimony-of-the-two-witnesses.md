@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "justice", "the-law"]
 
 ## Scriptures Opened
 
-**[Matthew 24:4](/bible/matthew/24#v4)**  *[[5:26](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=326s)]*
+**[Matthew 24:4](/bible/matthew/24#v4)**  *[[6:01](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=361s)]*
 
 > <sup>[4](/bible/matthew/24#v4)</sup> And Jesus answered and said unto them, Take heed that no man deceive you.
 
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "justice", "the-law"]
     Yet greater evils than those which thou hast seen happen shall be done hereafter.
 
 
-**[1 Peter 4:12](/bible/1-peter/4#v12)**  *[[9:01](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=541s)]*
+**[1 Peter 4:12](/bible/1-peter/4#v12)**  *[[9:52](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=592s)]*
 
 > <sup>[12](/bible/1-peter/4#v12)</sup> Beloved, think it not strange concerning the fiery trial which is to try you, as though some strange thing happened unto you:
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "justice", "the-law"]
 - Judgment must begin at the house of God: if the righteous scarcely be saved, where shall the ungodly and the sinner appear? Righteous men will die too.
 
 
-**[Micah 2:10](/bible/micah/2#v10)**  *[[15:36](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=936s)]*
+**[Micah 2:10](/bible/micah/2#v10)**  *[[16:11](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=971s)]*
 
 > <sup>[10](/bible/micah/2#v10)</sup> Arise ye, and depart; for this is not your rest: because it is polluted, it shall destroy you, even with a sore destruction.
 
@@ -60,7 +60,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "justice", "the-law"]
 
 *[[25:23](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=1523s)]* **In The News: A Minneapolis family is caught in tear gas after a game; their six-month-old is pulled from the car unresponsive. A US citizen is beaten, dropped at a Walmart, and a Brooklyn Park man who immigrated legally is handcuffed for the first time in his life.** — These are the waters of affliction. God is letting it happen so his people seek him early.
 
-**[Job 36:15](/bible/job/36#v15)**  *[[33:04](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=1984s)]*
+**[Job 36:15](/bible/job/36#v15)**  *[[33:21](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=2001s)]*
 
 > <sup>[15](/bible/job/36#v15)</sup> He delivereth the poor in his affliction, and openeth their ears in oppression.
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "justice", "the-law"]
     When he slew them, then they sought him, and they returned and enquired early after God.
 
 
-**[Isaiah 30:20](/bible/isaiah/30#v20)**  *[[37:36](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=2256s)]*
+**[Isaiah 30:20](/bible/isaiah/30#v20)**  *[[37:51](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=2271s)]*
 
 > <sup>[20](/bible/isaiah/30#v20)</sup> And though the Lord give you the bread of adversity, and the water of affliction, yet shall not thy teachers be removed into a corner any more, but thine eyes shall see thy teachers:
 
@@ -88,7 +88,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "justice", "the-law"]
 
 *[[45:20](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=2720s)]* **In The News: A man vows to shoot any ICE agent who approaches him, others call for armed escorts for immigrants, and he later retracts, saying he meant equal force.** — This is not the way. Every armed movement failed; it only gives the government its Insurrection Act. The word of God is what changes the people.
 
-**[Deuteronomy 19:15](/bible/deuteronomy/19#v15)**  *[[53:04](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=3184s)]*
+**[Deuteronomy 19:15](/bible/deuteronomy/19#v15)**  *[[54:00](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=3240s)]*
 
 > <sup>[15](/bible/deuteronomy/19#v15)</sup> One witness shall not rise up against a man for any iniquity, or for any sin, in any sin that he sinneth: at the mouth of two witnesses, or at the mouth of three witnesses, shall the matter be established.
 
@@ -97,7 +97,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "justice", "the-law"]
 - If a false witness rises up, the judges make diligent inquisition. Whatever he thought to do to his brother shall be done to him, and so evil is put away from Israel.
 
 
-**[2 Chronicles 19:5](/bible/2-chronicles/19#v5)**  *[[59:10](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=3550s)]*
+**[2 Chronicles 19:5](/bible/2-chronicles/19#v5)**  *[[59:43](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=3583s)]*
 
 > <sup>[5](/bible/2-chronicles/19#v5)</sup> And he set judges in the land throughout all the fenced cities of Judah, city by city,
 
@@ -106,7 +106,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "justice", "the-law"]
 - Do not judge someone because you hate them, and do not bend judgment for a friend who gives you gifts.
 
 
-**[Psalms 101:5](/bible/psalms/101#v5)**  *[[1:16:04](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=4564s)]*
+**[Psalms 101:5](/bible/psalms/101#v5)**  *[[1:16:59](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=4619s)]*
 
 > <sup>[5](/bible/psalms/101#v5)</sup> Whoso privily slandereth his neighbour, him will I cut off: him that hath an high look and a proud heart will not I suffer.
 
@@ -133,7 +133,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "justice", "the-law"]
 
 *[[1:25:41](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=5141s)]* **In The News: IUIC's legal notice demanding retraction of defamatory statements and warning of legal action.** — False witness is slander. Those who spread lies about the ministry will have to prove them.
 
-**[Luke 6:27](/bible/luke/6#v27)**  *[[1:35:20](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=5720s)]*
+**[Luke 6:27](/bible/luke/6#v27)**  *[[1:35:43](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=5743s)]*
 
 > <sup>[27](/bible/luke/6#v27)</sup> But I say unto you which hear, Love your enemies, do good to them which hate you,
 
@@ -142,7 +142,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "justice", "the-law"]
 - When brethren who oppose you confront you on the corner, greet them and go teach somewhere else. Paul persecuted Stephen and later repented.
 
 
-**[Matthew 18:15](/bible/matthew/18#v15)**  *[[1:42:58](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=6178s)]*
+**[Matthew 18:15](/bible/matthew/18#v15)**  *[[1:43:38](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=6218s)]*
 
 > <sup>[15](/bible/matthew/18#v15)</sup> Moreover if thy brother shall trespass against thee, go and tell him his fault between thee and him alone: if he shall hear thee, thou hast gained thy brother.
 
@@ -160,7 +160,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "justice", "the-law"]
 - A city that rejected them had its dust wiped off against it, and it shall be more tolerable for Sodom in the judgment. When they went out, Christ beheld Satan fall as lightning.
 
 
-**[Revelation 11:3](/bible/revelation/11#v3)**  *[[1:59:06](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=7146s)]*
+**[Revelation 11:3](/bible/revelation/11#v3)**  *[[1:59:16](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=7156s)]*
 
 > <sup>[3](/bible/revelation/11#v3)</sup> And I will give power unto my two witnesses, and they shall prophesy a thousand two hundred and threescore days, clothed in sackcloth.
 
@@ -177,7 +177,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "justice", "the-law"]
     For thy help will I send my servants Esaias and Jeremy.
 
 
-**[Isaiah 43:9](/bible/isaiah/43#v9)**  *[[2:03:31](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=7411s)]*
+**[Isaiah 43:9](/bible/isaiah/43#v9)**  *[[2:03:19](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=7399s)]*
 
 > <sup>[9](/bible/isaiah/43#v9)</sup> Let all the nations be gathered together, and let the people be assembled: who among them can declare this, and shew us former things? let them bring forth their witnesses, that they may be justified: or let them hear, and say, It is truth.
 
@@ -194,7 +194,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "justice", "the-law"]
     Fill Zion with thine unspeakable oracles; give testimony unto those that thou hast possessed from the beginning.
 
 
-**[Revelation 1:2](/bible/revelation/1#v2)**  *[[2:08:14](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=7694s)]*
+**[Revelation 1:2](/bible/revelation/1#v2)**  *[[2:08:55](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=7735s)]*
 
 > <sup>[2](/bible/revelation/1#v2)</sup> Who bare record of the word of God, and of the testimony of Jesus Christ, and of all things that he saw.
 
@@ -213,7 +213,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "justice", "the-law"]
     They shall call them, The border of wickedness.
 
 
-**[2 Thessalonians 2:7](/bible/2-thessalonians/2#v7)**  *[[2:12:55](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=7975s)]*
+**[2 Thessalonians 2:7](/bible/2-thessalonians/2#v7)**  *[[2:13:03](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=7983s)]*
 
 > <sup>[7](/bible/2-thessalonians/2#v7)</sup> For the mystery of iniquity doth already work: only he who now letteth will let, until he be taken out of the way.
 
@@ -232,7 +232,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "justice", "the-law"]
     Ye shall be brought before governors and kings for my sake, for a testimony against them and the Gentiles.
 
 
-**[2 Esdras 11:37](/bible/2-esdras/11#v37)**  *[[2:21:49](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=8509s)]*
+**[2 Esdras 11:37](/bible/2-esdras/11#v37)**  *[[2:21:51](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=8511s)]*
 
 > <sup>[37](/bible/2-esdras/11#v37)</sup> And I beheld, and lo, as it were a roaring lion chased out of the wood: and I saw that he sent out a man’s voice unto the eagle, and said,
 
@@ -247,7 +247,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "justice", "the-law"]
     They overcame him by the blood of the Lamb, and by the word of their testimony.
 
 
-**[Revelation 11:5](/bible/revelation/11#v5)**  *[[2:31:01](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=9061s)]*
+**[Revelation 11:5](/bible/revelation/11#v5)**  *[[2:31:59](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=9119s)]*
 
 > <sup>[5](/bible/revelation/11#v5)</sup> And if any man will hurt them, fire proceedeth out of their mouth, and devoureth their enemies: and if any man will hurt them, he must in this manner be killed.
 
@@ -266,7 +266,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "justice", "the-law"]
     The dragon went to make war with the remnant of her seed, which keep the commandments of God.
 
 
-**[Revelation 15:5](/bible/revelation/15#v5)**  *[[2:38:40](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=9520s)]*
+**[Revelation 15:5](/bible/revelation/15#v5)**  *[[2:39:09](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=9549s)]*
 
 > <sup>[5](/bible/revelation/15#v5)</sup> And after that I looked, and, behold, the temple of the tabernacle of the testimony in heaven was opened:
 
@@ -279,7 +279,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "justice", "the-law"]
     Surely the Lord God will do nothing, but he revealeth his secret unto his servants the prophets.
 
 
-**[Zechariah 4:7](/bible/zechariah/4#v7)**  *[[2:44:49](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=9889s)]*
+**[Zechariah 4:7](/bible/zechariah/4#v7)**  *[[2:44:51](https://www.youtube.com/watch?v=xVwQNhmyxFw&t=9891s)]*
 
 > <sup>[7](/bible/zechariah/4#v7)</sup> Who art thou, O great mountain? before Zerubbabel thou shalt become a plain: and he shall bring forth the headstone thereof with shoutings, crying, Grace, grace unto it.
 

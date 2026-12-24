@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "repentance", "the-law", "wisdom",
 
 ## Scriptures Opened
 
-**[Psalms 111:10](/bible/psalms/111#v10)**  *[[10:56](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=656s)]*
+**[Psalms 111:10](/bible/psalms/111#v10)**  *[[11:31](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=691s)]*
 
 > <sup>[10](/bible/psalms/111#v10)</sup> The fear of the Lord is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever.
 
@@ -36,9 +36,9 @@ tags: ["IUIC in the ClassRoom", "leadership", "repentance", "the-law", "wisdom",
 
 *[[14:08](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=848s)]* **In The News: A camp leader says there is nothing wrong with a man having more than one woman because biologically men have an outie and women have an innie, so men were bred to dominate more than one woman.** — Shame on the brother, and triple shame on whoever watched it and nodded. That head is an unsolved Rubik's cube. When you cannot answer biblically you start freestyling.
 
-*[[17:25](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=1045s)]* **In The News: Another says there are multiple wives in the New Testament because Paul in 1 Corinthians 5 chastises the Corinthians about a man's son sleeping with his wife, not about the man having more than one wife.** — That is a lie; 1 Corinthians 5 says nothing of the kind. If you will not read multiple wives into chapter 5, when will you acknowledge Paul addressing them in chapter 7 and in the bishop and deacon being the husband of one wife? Never.
+*[[17:22](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=1042s)]* **In The News: Another says there are multiple wives in the New Testament because Paul in 1 Corinthians 5 chastises the Corinthians about a man's son sleeping with his wife, not about the man having more than one wife.** — That is a lie; 1 Corinthians 5 says nothing of the kind. If you will not read multiple wives into chapter 5, when will you acknowledge Paul addressing them in chapter 7 and in the bishop and deacon being the husband of one wife? Never.
 
-**[Romans 3:3-4](/bible/romans/3#v3)**  *[[19:07](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=1147s)]*
+**[Romans 3:3-4](/bible/romans/3#v3)**  *[[19:29](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=1169s)]*
 
 > <sup>[3](/bible/romans/3#v3)</sup> For what if some did not believe? shall their unbelief make the faith of God without effect?
 >
@@ -57,7 +57,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "repentance", "the-law", "wisdom",
 
 *[[20:14](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=1214s)]* **In The News: Asked whether Joseph's father was Heli or Jacob, a leader answers both: Jacob by the flesh and Heli by levirate law, because Heli and Jacob were brothers, and adds that listening is an art.** — Nowhere does the Bible say Jacob and Heli were brothers. Luke 3:23 says as was supposed the son of Joseph; the as was supposed was about Joseph, not Heli. Reading Matthew 1:15 against Luke 3:23-24 shows two different bloodlines: Matthew follows Joseph, whose father was Jacob, son of Matthan, son of Eleazar; Luke follows Mary, naming her husband in her place, whose line runs Heli, Matthat, Levi, Melchi. Somebody was supposed to say shut your lip and pull the script.
 
-**[Matthew 1:1-16](/bible/matthew/1#v1)**  *[[25:09](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=1509s)]*
+**[Matthew 1:1-16](/bible/matthew/1#v1)**  *[[26:06](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=1566s)]*
 
 > <sup>[1](/bible/matthew/1#v1)</sup> The book of the generation of Jesus Christ, the son of David, the son of Abraham.
 >
@@ -106,7 +106,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "repentance", "the-law", "wisdom",
     Jesus began to be about thirty years of age, being as was supposed the son of Joseph, which was the son of Heli, of Matthat, of Levi, of Melchi. As was supposed refers to Joseph. Heli's line has no Eleazar or Matthan, so it is a different bloodline: Luke follows Mary from her cousin Elisabeth onward and names her husband in her place, which is why no woman is named in Luke 3 while women are named in Matthew 1. Not knowing something does not make you an idiot; pick up the phone and ask a bishop or deacon. Making it up does.
 
 
-**[2 Peter 2:14-15](/bible/2-peter/2#v14)**  *[[33:21](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=2001s)]*
+**[2 Peter 2:14-15](/bible/2-peter/2#v14)**  *[[33:56](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=2036s)]*
 
 > <sup>[14](/bible/2-peter/2#v14)</sup> Having eyes full of adultery, and that cannot cease from sin; beguiling unstable souls: an heart they have exercised with covetous practices; cursed children:
 >
@@ -167,7 +167,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "repentance", "the-law", "wisdom",
 
 *[[54:39](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=3279s)]* **In The News: Asked to break down Romans 3:27, a leader in dark sunglasses indoors says the key is that deeds and works are what you have done, past tense, while faith is what you do, and illustrates it by a father coming home and asking his son and wife to show their deeds.** — He is guessing. If you come home interviewing your wife like that you have a supervisor and an employee, not a marriage. As is the judge, so are his officers.
 
-**[Romans 3:27-28](/bible/romans/3#v27)**  *[[59:30](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=3570s)]*
+**[Romans 3:27-28](/bible/romans/3#v27)**  *[[1:00:19](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=3619s)]*
 
 > <sup>[27](/bible/romans/3#v27)</sup> Where is boasting then? It is excluded. By what law? of works? Nay: but by the law of faith.
 >
@@ -204,7 +204,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "repentance", "the-law", "wisdom",
     Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth; but shun profane and vain babblings. He embarrassed himself and his organization, and nobody junior to him corrected him. Here, if a captain says something crazy, a captain junior to him corrects him, because there are checks and balances.
 
 
-**[1 John 4:1](/bible/1-john/4#v1)**  *[[1:07:20](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=4040s)]*
+**[1 John 4:1](/bible/1-john/4#v1)**  *[[1:08:03](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=4083s)]*
 
 > <sup>[1](/bible/1-john/4#v1)</sup> Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
 
@@ -229,7 +229,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "repentance", "the-law", "wisdom",
 
 *[[1:19:38](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=4778s)]* **In The News: An Atlanta pastor says we do not make it rain on strippers, we only reverence one stripper, the one who took off glory and got naked on a cross, Jesus, who puts bread in my pocket, and the congregation cheers.** — He lowered the King of kings to a woman selling her body in a club, and nobody said not my Jesus. Give them Christ returning to set up his kingdom and they say not my Jesus. That is how you know Jesus is black: he is coming back to answer every hard speech to their face.
 
-**[Jude 1:14-15](/bible/jude/1#v14)**  *[[1:21:20](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=4880s)]*
+**[Jude 1:14-15](/bible/jude/1#v14)**  *[[1:22:10](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=4930s)]*
 
 > <sup>[14](/bible/jude/1#v14)</sup> And Enoch also, the seventh from Adam, prophesied of these, saying, Behold, the Lord cometh with ten thousands of his saints,
 >
@@ -288,7 +288,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "repentance", "the-law", "wisdom",
 
 ## In Closing
 
-*[[1:46:52](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=6412s)]* You are going to hell, every last one of you, if you do not get right; straight facts. We might be petty, but we love you. Repent and seek ye the kingdom now.
+*[[1:47:02](https://www.youtube.com/watch?v=YYnF3f_6x1g&t=6422s)]* You are going to hell, every last one of you, if you do not get right; straight facts. We might be petty, but we love you. Repent and seek ye the kingdom now.
 
 ## Announcements & References
 

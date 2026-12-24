@@ -40,14 +40,14 @@ Yeah, you all can give me some bombs today. I ain't going to starve you all on t
 
 ## In The News
 
-Trump in the catering cart.  *[[39:15](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=2355s)]*
+Trump in the catering cart.  *[[0:00](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=0s)]*
 
 - Before we do Daniel, let me play a video. Let me give you an example of the decadence. Now, what are you all looking at? This is what you call world leadership. When you talk about world leadership, Trump is the king of the planet right now. You all understand what I mean? America is the superpower. They have got bombs to bomb anybody at any moment they want to. That means you have got the power. But look at how the Most High is bringing decadence to this whole system.
 - The clip: Iran has this man hiding in catering carts. Flying to Turkey in a catering cart. Amazing. Iran has the American president having to hide in catering carts. Yeah, okay, we are projecting strength, America is respected again. Right. Watch what they do, not what they say. Watch what they do. Hide in catering carts while saying that America is respected again and he is powerful and just so much stronger than all these other presidents. I do not remember Obama ever having to hide in a catering cart during negotiations with Iran. Do you?
 - Like you said, the intelligence must be real. He went to Turkey and the intelligence was that Iran is coming for you. So guess what, they had to switch things up, switch up planes, put him in a cart, all types of crazy stuff to get him out of there.
 - Now, remember, this is the time of decadence. America is not going to be great like how it used to be no more. It is a time of decadence. And because America knows they have got but a short time, wrath is going to come down on the whole world. That is what you all see we are living in right now.
 
-The Save America Act.  *[[41:55](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=2515s)]*
+The Save America Act.  *[[0:00](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=0s)]*
 
 - Put up the Save America Act. Yes, I know what you are thinking, and they try to play it off. So they are trying to make you think that it is about elections. Six things to know about the Save America Act. So before we even get into it, what intrigued me was: when does the president or officials have to put out any kind of statement about saving its own country, when you are the superpower of the planet? There is something very heavy about that statement in itself. You are saying something without really saying it.
 - They are trying to make you think that it is about voter fraud and all that. That is what this so-called document is about. But in reality — and they even spelled it out with the acronym. They even got the SAVE, like it is an acronym. Look at it. Read it. The Safeguard American Voter Eligibility. You see how they try to change it around, try to make you think that it was about voter registration and all of that.
@@ -63,7 +63,7 @@ The Save America Act.  *[[41:55](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=2
 - And you all know in the law that the US military cannot be on the soil. So what is Trump doing? Trump said, I am going to federalise and make the federal government a military. The federal government has got billions of dollars in funding right now. They are hiring everybody. Once you are white and you hate … and hate Hispanics and hate Mexicans, you could join ICE, you understand me? You could become a federal agent. Remember what the scripture says: the Lord will remove far from us another army. That is what you will see taking place.
 - And he does not give a damn about a lot of them either. He is talking about, yeah, white power and all that. Trump cares about money. Trump cares about the people that have got the big dollars. All them poor people working in them abandoned steel mills and all that, they ain't going to get a thing.
 
-Bush invades Panama against the vote of the United Nations.  *[[48:43](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=2923s)]*
+Bush invades Panama against the vote of the United Nations.  *[[0:00](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=0s)]*
 
 - It has never been about voting. Let me mention something real quick to take you a little bit of recent history. When Bush — I am talking about the father Bush — when he went to invade Panama, they had a court decision, where all of the United Nations said no and they went anyway. So voting did not change it. They still went in and destroyed the Panamanians. And it was a flagrant violation of international law. And Bush went in there anyway to destroy those people. Did you all know that?
 - So we are in the days of decadence. That is where we are at. We are in the days of this kingdom's fall, and we better recognise where we are at. It has got a green light on it and it is going down.
@@ -77,7 +77,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 ## Scriptures Opened
 
 
-**[Matthew 6:9](/bible/matthew/6#v9)**  *[[7:26](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=446s)]*
+**[Matthew 6:9](/bible/matthew/6#v9)**  *[[7:39](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=459s)]*
 
 > <sup>[9](/bible/matthew/6#v9)</sup> After this manner therefore pray ye: Our Father which art in heaven, Hallowed be thy name.
 
@@ -103,7 +103,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
     Thy will be done in earth. And the Lord's will will be done in earth, because this is the will that we want. I delight to do thy will, O my God: yea, thy law is within my heart. The laws of God are within our hearts. So we want what God wants. That is why he says be ye perfect. He is telling us to be perfect, even as our Father is perfect. So the objective is for us to become one with him. Our objective is to become one with Christ, one with the Most High, one with the angels. That is the hierarchy that the Most High is setting up. We are his heirs. We are his ambassadors on this earth. And that is why he gave us the name Israel. We are the prince of him. We are the prince of his power. That is us. That is not anybody else. That is us.
 
-**[Matthew 6:10](/bible/matthew/6#v10)**  *[[10:48](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=648s)]*
+**[Matthew 6:10](/bible/matthew/6#v10)**  *[[11:15](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=675s)]*
 
 > <sup>[10](/bible/matthew/6#v10)</sup> Thy kingdom come. Thy will be done in earth, as it is in heaven.
 
@@ -111,7 +111,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - So if the will of God is going to be done in this earth, and there is a will that is here already, that means this will has got to be destroyed. You all understand? Two kings cannot sit on the same throne. So there is a will that is happening right now that is not the will of God. I mean, it is the will of God in terms of the wicked. Let me give you an example. It is the will of God in that sense, because he is the Almighty. But there is a time period.
 
-**[Job 9:24](/bible/job/9#v24)**  *[[11:39](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=699s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[12:13](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=733s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -121,7 +121,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - He covereth the faces of the judges thereof. The Most High made the provision for all of us to be covered so that this man could rule. I am just going to make it simple for you so you can really get it.
 
-**[Romans 9:22](/bible/romans/9#v22)**  *[[13:14](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=794s)]*
+**[Romans 9:22](/bible/romans/9#v22)**  *[[13:32](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=812s)]*
 
 > <sup>[22](/bible/romans/9#v22)</sup> What if God, willing to shew his wrath, and to make his power known, endured with much longsuffering the vessels of wrath fitted to destruction:
 
@@ -151,7 +151,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - You have got to stick by these commandments. The Most High said, Come out from among them and be ye separate. Gather yourselves together. Organise and prepare for your kingdom that is coming while he brings this kingdom down. That is the message of this class. Learn how to organise. Learn how to work among ourselves as we work with our Father, the Most High. That is what we have to do. We have to concentrate on that level. And we have to mature to that kind of understanding. We have to mature to that kind of organisation.
 
-**[2 Esdras 6:7-10](/bible/2-esdras/6#v7)**  *[[21:53](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=1313s)]*
+**[2 Esdras 6:7-10](/bible/2-esdras/6#v7)**  *[[22:10](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=1330s)]*
 
 > <sup>[7](/bible/2-esdras/6#v7)</sup> Then answered I and said, What shall be the parting asunder of the times? or when shall be the end of the first, and the beginning of it that followeth?
 >
@@ -169,7 +169,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - And the beginning of it that followeth. When is going to be the beginning of our kingdom, where we can lean back, where we could rejoice? Let the saints rejoice in glory, like Psalms 149 says. When is that coming for us? That is what we want to know. That is what the prophets are asking. And the beginning of the kingdom that followeth. Thy will be done in earth. That is what we were asking for.
 
-**[Matthew 24:3](/bible/matthew/24#v3)**  *[[24:58](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=1498s)]*
+**[Matthew 24:3](/bible/matthew/24#v3)**  *[[25:10](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=1510s)]*
 
 > <sup>[3](/bible/matthew/24#v3)</sup> And as he sat upon the mount of Olives, the disciples came unto him privately, saying, Tell us, when shall these things be? and what shall be the sign of thy coming, and of the end of the world?
 
@@ -183,7 +183,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - So we are not trying to stay here. We are trying to exponentially mature into the nation that the Lord needs us to be, so that we could properly inherit the kingdom. That is the whole purpose. We have got to learn how to be that organised nation in the midst of this kingdom here.
 
-**[Matthew 24:30-33](/bible/matthew/24#v30)**  *[[27:11](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=1631s)]*
+**[Matthew 24:30-33](/bible/matthew/24#v30)**  *[[27:56](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=1676s)]*
 
 > <sup>[30](/bible/matthew/24#v30)</sup> And then shall appear the sign of the Son of man in heaven: and then shall all the tribes of the earth mourn, and they shall see the Son of man coming in the clouds of heaven with power and great glory.
 >
@@ -209,7 +209,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - So likewise ye, when ye shall see all these things, know that it is near, even at the doors. When you start seeing the decadence of this society, know that the tribulation and the destruction is near, even at the doors. Even at the doors. That is what you are looking at now. That is what is going on now. That is what is happening all over this planet.
 
-**[2 Esdras 6:7-10](/bible/2-esdras/6#v7)**  *[[31:02](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=1862s)]*
+**[2 Esdras 6:7-10](/bible/2-esdras/6#v7)**  *[[31:33](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=1893s)]*
 
 > <sup>[7](/bible/2-esdras/6#v7)</sup> Then answered I and said, What shall be the parting asunder of the times? or when shall be the end of the first, and the beginning of it that followeth?
 >
@@ -240,7 +240,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 - The hand of man is betwixt the heel and the hand. The hand of man is the nations. The hand of man, the nations, is between the heel and the hand. So between the rulership of Esau and the rulership of Jacob, the nations are in the middle. In other words, they ain't never going to be running this whole planet earth. That is the point. They are always going to be subject to one or the other. They ain't never going to rule anything. So the whole thing about the Japanese ruling, the Chinese, none of that at all. The only people that are going to completely dominate was Esau. And the Lord gave him that power for his glory, to destroy him. And then he is going to give us the power to rule this planet earth in righteousness forever. That is how it goes.
 
 
-**[Daniel 2:44](/bible/daniel/2#v44)**  *[[56:28](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=3388s)]*
+**[Daniel 2:44](/bible/daniel/2#v44)**  *[[57:01](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=3421s)]*
 
 > <sup>[44](/bible/daniel/2#v44)</sup> And in the days of these kings shall the God of heaven set up a kingdom, which shall never be destroyed: and the kingdom shall not be left to other people, but it shall break in pieces and consume all these kingdoms, and it shall stand for ever.
 
@@ -256,7 +256,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
     I beheld till the thrones were cast down. Daniel said he looked in the visions and he saw when the thrones — these same kingdoms that we are reading about here in the second chapter, he is bringing it out again in the seventh chapter with the dream. I beheld till the thrones were cast down, until the rulerships were destroyed. And the Ancient of days did sit. And God's judgment sat. Christ's judgment sat. And the Ancient of days, that is the Most High. Did sit. That is telling you something right there. Did sit. He had a body in order for him to sit. He had legs. He had a garment on. He sat down. And he had hair on his head. Whose garment was white as snow. He had a garment on because he had a body. You are talking about something, God does not have a body. Celestial bodies. God has that. If he had on a garment, he had a body. And the hair of his head — and if he had hair on his head, he had to have a body. In order for you to recognise that he sat down, you had to see him looking like a human, so you can understand. I know the Most High is the Most High, but he had a form for us to be able to describe him. He did not say he was a lizard. He did not say that he was some other creature. He said that he sat down and judged. So he had to be looking like a man type of figure, so you can understand. Like Exodus says, the Lord is a man of war. So he is looking like a man figure with all his power. The Ancient of days, meaning he was here before days began. That is the Most High. Whose garment was white as snow. He was not like a ghost or a sheet flying in the wind. He had a garment on that was on his body. And the hair of his head like the pure wool. Like the pure negro hair. Like the pure wool. That is our king. That is our creator. And his son looks just like him. So that is what is coming to us. So Daniel was looking and he saw these four great kings destroyed. He saw them destroyed, and then the Most High sat down and opened up the books and judged them. That is how that goes.
 
-**[Daniel 2:44](/bible/daniel/2#v44)**  *[[1:01:27](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=3687s)]*
+**[Daniel 2:44](/bible/daniel/2#v44)**  *[[1:02:05](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=3725s)]*
 
 > <sup>[44](/bible/daniel/2#v44)</sup> And in the days of these kings shall the God of heaven set up a kingdom, which shall never be destroyed: and the kingdom shall not be left to other people, but it shall break in pieces and consume all these kingdoms, and it shall stand for ever.
 
@@ -266,7 +266,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - But it shall break in pieces and consume all these kingdoms. And consume and destroy all these kingdoms. Destroy them all. That is what Christ is going to do. That is what the disciples were asking about. That is what the apostles were asking about. I am taking you back to when I started speaking. All of what we were asking for, we were looking for this. In the days of these kingdoms, we are looking to build while we are still here. Not to add on to this, but to prepare us for the kingdom that is coming.
 
-**[Obadiah 1:1](/bible/obadiah/1#v1)**  *[[1:03:47](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=3827s)]*
+**[Obadiah 1:1](/bible/obadiah/1#v1)**  *[[1:04:54](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=3894s)]*
 
 > <sup>[1](/bible/obadiah/1#v1)</sup> The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.
 
@@ -287,7 +287,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 - That is the exact answer. Give the brother a hand. That is the exact answer. See, I knew you could do it. So what should be their mission? To stop us from teaching. Right? Because if they could stop this teaching from going out, they could rule a little bit longer. The more we talk, the worse it gets. The more we bring out prophecies and show the world who this man really is, the worse it gets. So that is where the persecution is going to come from. They do not want this.
 - That is why the black preachers are going crazy now, because they are sending them up to go after the Israelites. That is what they are doing. What is the name? The Tatumites. Tatum. Pam. All them dudes. Let me calm down a little bit. They are sending them up. They say, listen, I need you negroes, you negroes that I paid, that I gave big churches to, that gave you this and gave you that — send more of them negroes to make sure that the Israelites do not wake up. So that is why they are out here cutting up now, these black preachers.
 
-**[Habakkuk 2:6](/bible/habakkuk/2#v6)**  *[[1:11:19](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=4279s)]*
+**[Habakkuk 2:6](/bible/habakkuk/2#v6)**  *[[1:11:28](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=4288s)]*
 
 > <sup>[6](/bible/habakkuk/2#v6)</sup> Shall not all these take up a parable against him, and a taunting proverb against him, and say, Woe to him that increaseth that which is not his! how long? and to him that ladeth himself with thick clay!
 
@@ -297,13 +297,13 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - And say, Woe to him that increaseth that which is not his. Woe be unto him that increaseth that which is not his. Everywhere he has gone, he stole. Everybody is going to be like, yes, that does not belong to you. You are the evil. You are the wicked. Get out of my land. That is where all that talk is coming from.
 
-**[Obadiah 1:1](/bible/obadiah/1#v1)**  *[[1:12:47](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=4367s)]*
+**[Obadiah 1:1](/bible/obadiah/1#v1)**  *[[1:12:42](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=4362s)]*
 
 > <sup>[1](/bible/obadiah/1#v1)</sup> The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.
 
 - The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen. And the ambassador is sent among the heathen. That is the other part of the rumour. But I am dealing with the rumour where we are bringing out the truth about him. And that is what is bothering these preachers. That is what is bothering Esau mainly, and it is bothering his minions, the black preachers that serve Esau, that serve Christianity.
 
-**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[1:14:52](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=4492s)]*
+**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[1:15:35](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=4535s)]*
 
 > <sup>[8](/bible/jeremiah/28#v8)</sup> The prophets that have been before me and before thee of old prophesied both against many countries, and against great kingdoms, of war, and of evil, and of pestilence.
 
@@ -319,7 +319,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - So we prophesied about war. And of evil. That is what we are doing now. We are bringing it out. They do not want to hear this. And of pestilence. And of sicknesses and pestilence. All kinds of things are happening now, because our people are still playing with sin. Our people are still playing with evil, lying, deceit. So they have to hear that the Most High is about to bring judgment.
 
-**[Jeremiah 51:6](/bible/jeremiah/51#v6)**  *[[1:17:48](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=4668s)]*
+**[Jeremiah 51:6](/bible/jeremiah/51#v6)**  *[[1:18:18](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=4698s)]*
 
 > <sup>[6](/bible/jeremiah/51#v6)</sup> Flee out of the midst of Babylon, and deliver every man his soul: be not cut off in her iniquity; for this is the time of the Lord’s vengeance; he will render unto her a recompence.
 
@@ -345,7 +345,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
     Wherefore come out from among them. Saying the same thing. Come out from among them. And be ye separate. Separate your thinking from their thinking. You are not supposed to be hanging around them, hanging out with them. That is wrong. I do not give a damn what they tell you. That is wrong. The Lord did not bring us over here for us to be hanging with them and all of that. I know that sounds like some serious racist talk, but you are the victims of every level of racism. So what is wrong with you? We are the victims of every racist attack. But yet when we say stay away from them, all of a sudden we are racist. My sons end up dead messing around with you, and I am worrying about your feelings? And touch not the unclean thing. Because if you continue to mess around in these philosophies, messing around with their religions, with their politics, messing with any of that stuff, the Bible says that it shall pollute you. And I will receive you. So we will be received in the Most High's nation. That is what he is saying. And will be a Father unto you, and ye shall be my sons and daughters, saith the Lord Almighty. In other words, he is building that kingdom when you come away from them. That is the organisation right there. And like the scriptures say, some will lose mothers, some will lose sons, daughters, fathers. You will lose these things, but when you come into this truth you will gain them sevenfold, tenfold. Come out from among them, that is what the Bible said. And ye shall be my sons and daughters, because I am gathering you up. Like Zephaniah said, I am gathering you up, and what you lost you are going to gain it all back again.
 
-**[Jeremiah 51:6-12](/bible/jeremiah/51#v6)**  *[[1:24:37](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=5077s)]*
+**[Jeremiah 51:6-12](/bible/jeremiah/51#v6)**  *[[1:24:52](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=5092s)]*
 
 > <sup>[6](/bible/jeremiah/51#v6)</sup> Flee out of the midst of Babylon, and deliver every man his soul: be not cut off in her iniquity; for this is the time of the Lord’s vengeance; he will render unto her a recompence.
 >
@@ -390,7 +390,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 - You cannot be sitting at home learning how to be a nation. I mean, you can learn and repent, but until you actually come inside the body and actually deal with your brothers and sisters, deal with the systems, deal with the order, deal with all of the acts and the things that we do — that is when you are going to really learn how to be a nation. You understand? You are not going to really get the full impact of that over a programme, as we are teaching online. Like you all are online right now and you all are not fellowshipping. You are just online watching, and you ain't made that step as yet. The only time we could be that is we have got to come together. That is a commandment. Gather yourselves together.
 - So what I am speaking on is about how we have to get our minds right to prepare you for the embarking, to prepare you for the onboarding, to prepare you for the welcome home, to prepare you for the getting yourselves together, so that you can really experience that welcome home, so you can really experience that nation building. That is what I am talking about in this lesson. That part there, the exponential maturation, is going to fully develop once you come inside. We are giving you tidbits of it now so you can know what we are about, which is excellent. But before you do that, you have to get your minds right to prepare you for what Christ is about to bring on this earth. That is what is television worthy, if you will.
 
-**[Jeremiah 51:7-12](/bible/jeremiah/51#v7)**  *[[1:35:01](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=5701s)]*
+**[Jeremiah 51:7-12](/bible/jeremiah/51#v7)**  *[[1:35:06](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=5706s)]*
 
 > <sup>[7](/bible/jeremiah/51#v7)</sup> Babylon hath been a golden cup in the Lord’s hand, that made all the earth drunken: the nations have drunken of her wine; therefore the nations are mad.
 
@@ -432,7 +432,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 > <sup>[12](/bible/jeremiah/51#v12)</sup> Set up the standard upon the walls of Babylon, make the watch strong, set up the watchmen, prepare the ambushes: for the Lord hath both devised and done that which he spake against the inhabitants of Babylon.
 
-**[Jeremiah 51:13](/bible/jeremiah/51#v13)**  *[[1:43:25](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=6205s)]*
+**[Jeremiah 51:13](/bible/jeremiah/51#v13)**  *[[1:43:27](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=6207s)]*
 
 > <sup>[13](/bible/jeremiah/51#v13)</sup> O thou that dwellest upon many waters, abundant in treasures, thine end is come, and the measure of thy covetousness.
 
@@ -444,7 +444,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - Thine end is come. Thy end is come. Meaning that is the end of them. Jeremiah is saying, thy end has already happened. He is explaining that it is already destroyed. Just like in Isaiah 34.
 
-**[Isaiah 34:1-5](/bible/isaiah/34#v1)**  *[[1:44:14](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=6254s)]*
+**[Isaiah 34:1-5](/bible/isaiah/34#v1)**  *[[1:44:50](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=6290s)]*
 
 > <sup>[1](/bible/isaiah/34#v1)</sup> Come near, ye nations, to hear; and hearken, ye people: let the earth hear, and all that is therein; the world, and all things that come forth of it.
 >
@@ -474,7 +474,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - When we read there that God's sword shall be bathed in heaven — this is what Isaiah saw too. The reason why this is important is because people say, oh, there was war in heaven, Lucifer. No, it is talking about in the future. But the prophets saw it already. So what they saw was Christ fighting America and Europe. You all understand, that is the war. That is the war that it is talking about, and the Lord destroying them. The prophets saw that and recorded it for us to know what is going to happen.
 
-**[Jeremiah 51:13-14](/bible/jeremiah/51#v13)**  *[[1:48:32](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=6512s)]*
+**[Jeremiah 51:13-14](/bible/jeremiah/51#v13)**  *[[1:49:07](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=6547s)]*
 
 > <sup>[13](/bible/jeremiah/51#v13)</sup> O thou that dwellest upon many waters, abundant in treasures, thine end is come, and the measure of thy covetousness.
 >
@@ -502,7 +502,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - Now hold it. That now means he is free. Now I am not bound no more. Now that number has come in. You all understand what I am saying? That is what that now is. Now means I am free to get loose. I am no longer held back, because the prophecies have been met. Let us read that somewhere else. We are coming back here.
 
-**[Revelation 12:9-10](/bible/revelation/12#v9)**  *[[1:52:26](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=6746s)]*
+**[Revelation 12:9-10](/bible/revelation/12#v9)**  *[[1:52:57](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=6777s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 >
@@ -522,13 +522,13 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - And the power of his Christ: for the accuser of our brethren is cast down. For the accuser of our brethren, that lied on us, is destroyed.
 
-**[Isaiah 42:14](/bible/isaiah/42#v14)**  *[[1:56:04](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=6964s)]*
+**[Isaiah 42:14](/bible/isaiah/42#v14)**  *[[1:56:21](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=6981s)]*
 
 > <sup>[14](/bible/isaiah/42#v14)</sup> I have long time holden my peace; I have been still, and refrained myself: now will I cry like a travailing woman; I will destroy and devour at once.
 
 - I have long time holden my peace; I have been still, and refrained myself: now will I cry like a travailing woman. Now will I cry, after the great red dragon is brought down. Now will I cry like a travailing woman. I will destroy and devour at once. That is what is going to happen.
 
-**[Hosea 1:10](/bible/hosea/1#v10)**  *[[2:03:02](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=7382s)]*
+**[Hosea 1:10](/bible/hosea/1#v10)**  *[[2:03:48](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=7428s)]*
 
 > <sup>[10](/bible/hosea/1#v10)</sup> Yet the number of the children of Israel shall be as the sand of the sea, which cannot be measured nor numbered; and it shall come to pass, that in the place where it was said unto them, Ye are not my people, there it shall be said unto them, Ye are the sons of the living God.
 
@@ -552,7 +552,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - There it shall be said unto them, Ye are the sons of the living God. There it shall be said unto you that you are the sons and daughters of the living God. You are going to learn that, because the prophets again are going to be out here teaching you. And because we are teaching you that, our enemies are angry, because we are undoing the damage of what they did to you, mainly in Christianity. Christianity — we are sitting up there clapping with a Bible and we do not learn anything about ourselves at all, and still have got white supremacy on your mind, talking about something that is Jesus, and you are learning nothing about yourselves, nothing about your condition, nothing about your deliverance, nothing about anything that pertains to our salvation. Nothing at all. It is so bad we cannot even talk about resolution. We cannot even talk about getting recompense. We cannot even talk about being delivered, without you feeling ashamed. That is what a bad influence can do to you.
 
-**[Wisdom of Solomon 7:22-25](/bible/wisdom-of-solomon/7#v22)**  *[[2:06:52](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=7612s)]*
+**[Wisdom of Solomon 7:22-25](/bible/wisdom-of-solomon/7#v22)**  *[[2:08:04](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=7684s)]*
 
 > <sup>[22](/bible/wisdom-of-solomon/7#v22)</sup> For wisdom, which is the worker of all things, taught me: for in her is an understanding spirit holy, one only, manifold, subtil, lively, clear, undefiled, plain, not subject to hurt, loving the thing that is good quick, which cannot be letted, ready to do good,
 >
@@ -577,7 +577,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 - For wisdom is more moving than any motion. A lot of people do not think that wisdom is powerful. We think strength comes from everything else but wisdom. When you have a mind of wisdom, you can do anything. When you can think — you really have got to ponder on how powerful the mind is. If you could get God's wisdom to operate in your thinking, the whole planet can change. Everything that is on this planet is a result of thought. So if our enemies have caused us to look at ourselves as nothing, we become that, and everything behind that is destroyed. This breath has to come in and change that, and we have to undo all that damage. And that is the greatness that is just waiting to come out when we do that.
 - She passeth and goeth through all things by reason of her pureness. For she is the breath of the power of God. For she, this wisdom, is the breath of the power of God. And a pure influence. And this breath, this wisdom, is a pure influence, flowing from the glory of the Almighty.
 
-**[Ezekiel 37:7-10](/bible/ezekiel/37#v7)**  *[[2:12:36](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=7956s)]*
+**[Ezekiel 37:7-10](/bible/ezekiel/37#v7)**  *[[2:13:16](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=7996s)]*
 
 - Now this breath again, how it is going to change us to make us ready to become those exponentially mature brothers and sisters in this nation.
 
@@ -597,7 +597,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 >
 > <sup>[10](/bible/ezekiel/37#v10)</sup> So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army.
 
-**[Revelation 14:12](/bible/revelation/14#v12)**  *[[2:15:39](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=8139s)]*
+**[Revelation 14:12](/bible/revelation/14#v12)**  *[[2:16:19](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=8179s)]*
 
 > <sup>[12](/bible/revelation/14#v12)</sup> Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.
 
@@ -607,7 +607,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - And the faith of Jesus. So you have got to have both. Without faith, you cannot please God. It says that in the Bible. We cannot please the Lord if we do not have faith. Because faith is so important. If you do not have faith, you will give up. If you have faith in what you are aspiring to, there is no stopping you once that faith is there. Because your faith — listen good — your faith will turn on the works. You cannot say that you have faith and you do not work towards it. Like the Bible says, faith without works is dead. But if you have got that faith, that unyielding faith, everything that you do will be according to that faith, and you will do it because you believe in it. That is my point.
 
-**[Mark 10:17-19](/bible/mark/10#v17)**  *[[2:17:19](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=8239s)]*
+**[Mark 10:17-19](/bible/mark/10#v17)**  *[[2:17:54](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=8274s)]*
 
 > <sup>[17](/bible/mark/10#v17)</sup> And when he was gone forth into the way, there came one running, and kneeled to him, and asked him, Good Master, what shall I do that I may inherit eternal life?
 >
@@ -627,7 +627,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - Defraud not. Do not lie to each other. Honour thy father and mother.
 
-**[Matthew 19:16-22](/bible/matthew/19#v16)**  *[[2:20:04](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=8404s)]*
+**[Matthew 19:16-22](/bible/matthew/19#v16)**  *[[2:20:13](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=8413s)]*
 
 - The same incident was recorded by St Matthew.
 
@@ -663,7 +663,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 > <sup>[22](/bible/matthew/19#v22)</sup> But when the young man heard that saying, he went away sorrowful: for he had great possessions.
 
-**[1 Peter 4:12-19](/bible/1-peter/4#v12)**  *[[2:24:06](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=8646s)]*
+**[1 Peter 4:12-19](/bible/1-peter/4#v12)**  *[[2:24:31](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=8671s)]*
 
 > <sup>[12](/bible/1-peter/4#v12)</sup> Beloved, think it not strange concerning the fiery trial which is to try you, as though some strange thing happened unto you:
 
@@ -715,7 +715,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 >
 > <sup>[19](/bible/1-peter/4#v19)</sup> Wherefore let them that suffer according to the will of God commit the keeping of their souls to him in well doing, as unto a faithful Creator.
 
-**[Jeremiah 29:5-7](/bible/jeremiah/29#v5)**  *[[2:32:32](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=9152s)]*
+**[Jeremiah 29:5-7](/bible/jeremiah/29#v5)**  *[[2:32:40](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=9160s)]*
 
 > <sup>[5](/bible/jeremiah/29#v5)</sup> Build ye houses, and dwell in them; and plant gardens, and eat the fruit of them;
 >
@@ -731,7 +731,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - And seek the peace of the city whither I have caused you to be carried away captives, and pray unto the Lord for it: for in the peace thereof shall ye have peace. So when I am bringing this part about, and seek the peace of the city, this does not mean watering down the Bible. This does not mean half preach it. This does not mean dilute it. This does not mean to water it down like the way these black pastors do. They water down the word of God. They lie on the word of God because they are trying to appease Esau. We cannot do that. We have got to teach the Bible the way it is. And if it upsets you, it upsets you. Too bad. It has got to come out the way it has got to come out.
 
-**[Deuteronomy 23:7](/bible/deuteronomy/23#v7)**  *[[2:33:56](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=9236s)]*
+**[Deuteronomy 23:7](/bible/deuteronomy/23#v7)**  *[[2:34:31](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=9271s)]*
 
 > <sup>[7](/bible/deuteronomy/23#v7)</sup> Thou shalt not abhor an Edomite; for he is thy brother: thou shalt not abhor an Egyptian; because thou wast a stranger in his land.
 
@@ -745,13 +745,13 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - But here is the reason why I wanted to bring this out. Notice that the Lord is a mastermind. You ready for this one? The Lord is a mastermind. He put Esau and Egypt in the same verse. Why? Revelation 11:8 is one. The other one is Romans 9.
 
-**[Romans 9:13](/bible/romans/9#v13)**  *[[2:36:15](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=9375s)]*
+**[Romans 9:13](/bible/romans/9#v13)**  *[[2:37:02](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=9422s)]*
 
 > <sup>[13](/bible/romans/9#v13)</sup> As it is written, Jacob have I loved, but Esau have I hated.
 
 - Who is this chapter talking about? As it is written, Jacob have I loved, but Esau have I hated. So the subject matter is about Esau.
 
-**[Romans 9:17-18](/bible/romans/9#v17)**  *[[2:37:15](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=9435s)]*
+**[Romans 9:17-18](/bible/romans/9#v17)**  *[[2:37:23](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=9443s)]*
 
 > <sup>[17](/bible/romans/9#v17)</sup> For the scripture saith unto Pharaoh, Even for this same purpose have I raised thee up, that I might shew my power in thee, and that my name might be declared throughout all the earth.
 >
@@ -765,7 +765,7 @@ Bush invades Panama against the vote of the United Nations.  *[[48:43](https://w
 
 - Therefore hath he mercy on whom he will have mercy, and whom he will he hardeneth. And he chose to harden Pharaoh's heart. And he has chosen to harden Trump's heart, harden Babylon the Great's heart, harden their heart where they are proud, just go kicking over people's land, taking them. God has got them thinking that way. So you cannot stop him from being the anointed cherub. You cannot stop him from being the devil. You cannot. The Lord made him that way.
 
-**[Revelation 11:8-13](/bible/revelation/11#v8)**  *[[2:39:26](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=9566s)]*
+**[Revelation 11:8-13](/bible/revelation/11#v8)**  *[[2:39:39](https://www.youtube.com/watch?v=k7yNCvKWhYw&t=9579s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 >

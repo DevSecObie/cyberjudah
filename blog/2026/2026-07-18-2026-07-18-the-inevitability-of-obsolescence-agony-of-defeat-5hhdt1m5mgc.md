@@ -25,7 +25,7 @@ The stream joins the class already in progress, mid-teaching on Joseph's brother
 
 ## Scriptures Opened
 
-**[Acts 7:9](/bible/acts/7#v9)**  *[[0:00](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=0s)]*
+**[Acts 7:9](/bible/acts/7#v9)**  *[[0:42](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=42s)]*
 
 > <sup>[9](/bible/acts/7#v9)</sup> And the patriarchs, moved with envy, sold Joseph into Egypt: but God was with him,
 
@@ -35,7 +35,7 @@ The stream joins the class already in progress, mid-teaching on Joseph's brother
 - Envy caused Joseph's brothers to persecute the person that God appointed to save them. Because we don't know who's who, cuz we all believe in regeneration. These same other camps that hate our guts, they believe in regeneration as well, because that's scriptural. You don't know if it's King David that you calling a gay or a, you don't know if it's Solomon back on the earth, Samuel, Hezekiah, Zephaniah, Paul, Peter, John the Revelator back today. These same people that you hating on, those are the prophets of the Lord, and you just don't know.
 - So would you much rather try to walk in the fruits of the spirit now, or wait till Christ come back and check you and tell you all this time you were slandering David, you were slandering Zephaniah, you were slandering Habakkuk? And after he tells you that, what do you think is going to happen? Death. Your head is going to be on a stake, like Ivan the Terrible, so-called Dracula. That's what Christ is going to do. And that's rightfully so, because when that door of grace was open for you to repent, you denied it and you continued in that anger and envy.
 
-**[Exodus 1:7-22](/bible/exodus/1#v7)**  *[[4:12](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=252s)]*
+**[Exodus 1:7-22](/bible/exodus/1#v7)**  *[[4:45](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=285s)]*
 
 - This new Pharaoh over Egypt knew not Joseph and his great works. And he feared that the children of Israel would take over, because they became fruitful and increased abundantly and multiplied. He feared that he and his people would become obsolete.
 
@@ -77,13 +77,13 @@ The stream joins the class already in progress, mid-teaching on Joseph's brother
 >
 > <sup>[22](/bible/exodus/1#v22)</sup> And Pharaoh charged all his people, saying, Every son that is born ye shall cast into the river, and every daughter ye shall save alive.
 
-**[Acts 8:4](/bible/acts/8#v4)**  *[[8:31](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=511s)]*
+**[Acts 8:4](/bible/acts/8#v4)**  *[[9:26](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=566s)]*
 
 > <sup>[4](/bible/acts/8#v4)</sup> Therefore they that were scattered abroad went every where preaching the word.
 
 - Persecution never stops us. We either multiply, and if we're scattered, it still causes God's words to increase. Same thing during the time of the apostles: even when we're scattered, it's for God's purpose to spread the word. That's the faith that we walk by, that God is on our side no matter what. No matter what we face as a congregation or personal in our lives, it's for a reason. God is on our side if we're doing right by him.
 
-**[1 Samuel 13:14](/bible/1-samuel/13#v14)**  *[[8:31](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=511s)]*
+**[1 Samuel 13:14](/bible/1-samuel/13#v14)**  *[[10:21](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=621s)]*
 
 > <sup>[14](/bible/1-samuel/13#v14)</sup> But now thy kingdom shall not continue: the Lord hath sought him a man after his own heart, and the Lord hath commanded him to be captain over his people, because thou hast not kept that which the Lord commanded thee.
 
@@ -91,7 +91,7 @@ The stream joins the class already in progress, mid-teaching on Joseph's brother
 - And guess what? The house of Saul is back here today. We see them on social media. You got the house of David and you got the house of Saul back here today. No new thing under the sun.
 - Because thou hast not kept that which the Lord commanded thee: you're not keeping his laws. You're defiling doctrine, coming up with your new understanding.
 
-**[1 Samuel 15:22-23](/bible/1-samuel/15#v22)**  *[[8:31](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=511s)]*
+**[1 Samuel 15:22-23](/bible/1-samuel/15#v22)**  *[[10:21](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=621s)]*
 
 > <sup>[22](/bible/1-samuel/15#v22)</sup> And Samuel said, Hath the Lord as great delight in burnt offerings and sacrifices, as in obeying the voice of the Lord? Behold, to obey is better than sacrifice, and to hearken than the fat of rams.
 >
@@ -101,7 +101,7 @@ The stream joins the class already in progress, mid-teaching on Joseph's brother
 - Saul became obsolete as God's chosen, but he wasn't removed from his throne so quickly. It happened in the process of time, because right after this, instead of repenting and acknowledging his envy and hatred, he went to go and try to kill King David. He forgot everything that Samuel told him, forgot everything that God told Samuel to tell him, and was still moved with envy and anger, cuz he didn't check it. When that thing grows, it's like a cancer, a tumor. You're consumed with it. It metastasized; now it's all over Saul's spirit.
 - That's why that envy and hatred, brothers, is not something to play with, because it manifests itself in many of these congregations, these black Hebrew Israelite camps.
 
-**[1 Samuel 16:1, 12-15](/bible/1-samuel/16#v1)**  *[[12:52](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=772s)]*
+**[1 Samuel 16:1, 12-15](/bible/1-samuel/16#v1)**  *[[15:02](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=902s)]*
 
 > <sup>[12](/bible/1-samuel/16#v12)</sup> And he sent, and brought him in. Now he was ruddy, and withal of a beautiful countenance, and goodly to look to. And the Lord said, Arise, anoint him: for this is he.
 >
@@ -185,14 +185,14 @@ The stream joins the class already in progress, mid-teaching on Joseph's brother
 - You know why we're reading this? Cuz I seen a video a couple of years ago: a brother, he was not with IUIC, he just happened to have the color purple. But because we live rent free in many of these brothers' minds and these other congregations, they assumed that the brother was with us. Before the brother could even ask a question, they was like, oh, you must be with them purple niggas. It's the same thing that we're reading here. That's what happens when you move with that spirit.
 - So we see what happened: Saul accused Ahimelech and the priests of conspiracy. After that, Doeg killed 85 priests, and the city of Nob was destroyed. All because of hatred and envy.
 
-**[John 15:20](/bible/john/15#v20)**  *[[29:39](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=1779s)]*
+**[John 15:20](/bible/john/15#v20)**  *[[30:37](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=1837s)]*
 
 > <sup>[20](/bible/john/15#v20)</sup> Remember the word that I said unto you, The servant is not greater than his lord. If they have persecuted me, they will also persecute you; if they have kept my saying, they will keep yours also.
 
 - King David was not greater than Christ. And guess what? We're not greater than Christ either. So we will be persecuted. We'll be persecuted by our own kinsmen, and we will be persecuted by the heathens as well. That's what Jacob's trouble is about.
 - A lot of times we read this and we think it's just the heathens, these churches, these different denominations. No, it's not just limited to that. It's also talking about black, dusty Hebrew Israelites.
 
-**[1 Samuel 24:4-7](/bible/1-samuel/24#v4)**  *[[29:39](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=1779s)]*
+**[1 Samuel 24:4-7](/bible/1-samuel/24#v4)**  *[[31:27](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=1887s)]*
 
 > <sup>[4](/bible/1-samuel/24#v4)</sup> And the men of David said unto him, Behold the day of which the Lord said unto thee, Behold, I will deliver thine enemy into thine hand, that thou mayest do to him as it shall seem good unto thee. Then David arose, and cut off the skirt of Saul’s robe privily.
 >
@@ -365,7 +365,7 @@ The stream joins the class already in progress, mid-teaching on Joseph's brother
 
 - So you had people at that time being imprisoned for false accusations from their own brethren. The officials at that time accused Jeremiah of weakening the people, and they placed him in dungeons, all from being falsely accused of defecting to the Chaldeans and wrongfully imprisoned.
 
-**[2 Chronicles 36:15-16](/bible/2-chronicles/36#v15)**  *[[1:03:17](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=3797s)]*
+**[2 Chronicles 36:15-16](/bible/2-chronicles/36#v15)**  *[[1:03:22](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=3802s)]*
 
 > <sup>[15](/bible/2-chronicles/36#v15)</sup> And the Lord God of their fathers sent to them by his messengers, rising up betimes, and sending; because he had compassion on his people, and on his dwelling place:
 >
@@ -373,14 +373,14 @@ The stream joins the class already in progress, mid-teaching on Joseph's brother
 
 - And so is the same thing in this time where we're being mocked. The Israelite movement is being mocked. Those of you who got a chance to watch Fix Your Face last night with Deacon Abiyah: he showed the Awards. That's a great award. I like that; that's clever. And many of our people unfortunately in these days fall under that category of being coons for Babylon, and they tend to try to mock the prophets of the Lord, not knowing that we are really the prophets of the Lord. Cuz what you get in IUIC, what you get in Israel, you're not going to get in these different denominations. All you're going to get is a washed up white supremacist ideology.
 
-**[Nehemiah 9:26](/bible/nehemiah/9#v26)**  *[[1:03:17](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=3797s)]*
+**[Nehemiah 9:26](/bible/nehemiah/9#v26)**  *[[1:04:53](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=3893s)]*
 
 > <sup>[26](/bible/nehemiah/9#v26)</sup> Nevertheless they were disobedient, and rebelled against thee, and cast thy law behind their backs, and slew thy prophets which testified against them to turn them to thee, and they wrought great provocations.
 
 - So many of us cast the laws behind our backs. That's our people today in the Christian church.
 - We know that's something definitely that the heathens are capable of. But we shouldn't be moving like that as brothers in the faith, as Israelites in the faith. Because if you're moving with that spirit, you're not in the faith. We shouldn't expect for brothers who profess themselves as Israelites to move with that anger, hatred, to where you would want to get physical with your brothers and possibly put them to death. That's something that we have to check in ourselves. And that spirit, like I said, is going to grow. So don't be shocked. Do not be shocked.
 
-**[Matthew 23:29-36](/bible/matthew/23#v29)**  *[[1:03:17](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=3797s)]*
+**[Matthew 23:29-36](/bible/matthew/23#v29)**  *[[1:04:53](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=3893s)]*
 
 - You built the tombs of the prophets, but you are the children of them which killed the prophets. What is Christ saying here? Officer Kim: Christ is saying that they regenerated to do the same thing again. Same demons back on the earth. Same demons here in 2026. No matter where we go, they on our coattail. No matter what we do that's good, they look at it as evil. They are stuck in that lot. They can't move to the left, they can't move to the right, they can't even go back. They have to keep going straight forward on that narrow path of death, that narrow path of envy and of hatred. They can't stop. It's embedded in them. That's their lot. The same thing with the Pharisees and scribes.
 
@@ -424,7 +424,7 @@ The stream joins the class already in progress, mid-teaching on Joseph's brother
 
 > <sup>[55](/bible/acts/7#v55)</sup> But he, being full of the Holy Ghost, looked up stedfastly into heaven, and saw the glory of God, and Jesus standing on the right hand of God,
 
-**[John 3:1-2](/bible/john/3#v1)**  *[[1:11:56](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=4316s)]*
+**[John 3:1-2](/bible/john/3#v1)**  *[[1:12:26](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=4346s)]*
 
 > <sup>[1](/bible/john/3#v1)</sup> There was a man of the Pharisees, named Nicodemus, a ruler of the Jews:
 >
@@ -432,7 +432,7 @@ The stream joins the class already in progress, mid-teaching on Joseph's brother
 
 - How do we know it's more than just Nicodemus? You had Joseph of Arimathaea; we read in Acts 15 about some of the other Pharisees. He said, we know. So there was a plethora of Pharisees that knew that Christ was of God and he was a teacher of God, that he was the Messiah. Some of them became secret followers of Christ, and many of them, even though they knew it, still went against Christ, even though they knew that he was the anointed and they would become obsolete. That agony of defeat was killing them inside.
 
-**[John 12:42-43](/bible/john/12#v42)**  *[[1:11:56](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=4316s)]*
+**[John 12:42-43](/bible/john/12#v42)**  *[[1:13:51](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=4431s)]*
 
 > <sup>[42](/bible/john/12#v42)</sup> Nevertheless among the chief rulers also many believed on him; but because of the Pharisees they did not confess him, lest they should be put out of the synagogue:
 >
@@ -441,7 +441,7 @@ The stream joins the class already in progress, mid-teaching on Joseph's brother
 - We know this, brothers and sisters in some of these congregations that see the evils going on, the evil being spoken of our leadership here. They see it. They want to bounce. Some of them want to speak on the evil. But because of the fear: lest they should be put out of the synagogue. They don't want to be put out.
 - For they loved the praise of men more than the praise of God. That's the point. Instead of the praise of God, they love the praise of men. Having men's admiration in mind for advantage.
 
-**[Matthew 21:33-45](/bible/matthew/21#v33)**  *[[1:11:56](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=4316s)]*
+**[Matthew 21:33-45](/bible/matthew/21#v33)**  *[[1:13:51](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=4431s)]*
 
 > <sup>[33](/bible/matthew/21#v33)</sup> Hear another parable: There was a certain householder, which planted a vineyard, and hedged it round about, and digged a winepress in it, and built a tower, and let it out to husbandmen, and went into a far country:
 >
@@ -521,7 +521,7 @@ The stream joins the class already in progress, mid-teaching on Joseph's brother
 
     Then came together unto him the Pharisees and certain of the scribes, which came from Jerusalem. Same thing done yesterday is being done this very day.
 
-**[Matthew 27:17-18](/bible/matthew/27#v17)**  *[[1:24:46](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=5086s)]*
+**[Matthew 27:17-18](/bible/matthew/27#v17)**  *[[1:26:51](https://www.youtube.com/watch?v=5HhDt1m5mGc&t=5211s)]*
 
 > <sup>[17](/bible/matthew/27#v17)</sup> Therefore when they were gathered together, Pilate said unto them, Whom will ye that I release unto you? Barabbas, or Jesus which is called Christ?
 >

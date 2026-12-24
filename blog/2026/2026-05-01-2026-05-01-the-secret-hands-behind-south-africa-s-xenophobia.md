@@ -25,20 +25,20 @@ The opening prayer asked the Most High to protect the leaders and the brothers t
 
 ## Scriptures Opened
 
-**[Numbers 10:10](/bible/numbers/10#v10)**  *[[9:31](https://www.youtube.com/watch?v=PrZE7A1aloo&t=571s)]*
+**[Numbers 10:10](/bible/numbers/10#v10)**  *[[9:33](https://www.youtube.com/watch?v=PrZE7A1aloo&t=573s)]*
 
 > <sup>[10](/bible/numbers/10#v10)</sup> Also in the day of your gladness, and in your solemn days, and in the beginnings of your months, ye shall blow with the trumpets over your burnt offerings, and over the sacrifices of your peace offerings; that they may be to you for a memorial before your God: I am the Lord your God.
 
 - In the day of your gladness, and in your solemn days, and in the beginnings of your months. The beginning of our months is the new moon, also called the days of our gladness. On these days we are supposed to be happy, not sorrowful.
 
-**[Nehemiah 8:10](/bible/nehemiah/8#v10)**  *[[10:26](https://www.youtube.com/watch?v=PrZE7A1aloo&t=626s)]*
+**[Nehemiah 8:10](/bible/nehemiah/8#v10)**  *[[10:29](https://www.youtube.com/watch?v=PrZE7A1aloo&t=629s)]*
 
 > <sup>[10](/bible/nehemiah/8#v10)</sup> Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the Lord is your strength.
 
 - Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the Lord is your strength. The joy of the Lord is where we get our strength.
 - When you read the whole history, they were there from morning to afternoon being taught the law, and when they heard the law they started crying, sorrowful for all the evil they had been doing. Nehemiah told them, do not be sorrowful; the joy of the Lord is your strength. So for you brothers and sisters that are always sorrowful, that's an evil spirit, because the only way you get strength is from having joy in the Lord.
 
-**[Luke 10:38-42](/bible/luke/10#v38)**  *[[12:29](https://www.youtube.com/watch?v=PrZE7A1aloo&t=749s)]*
+**[Luke 10:38-42](/bible/luke/10#v38)**  *[[12:31](https://www.youtube.com/watch?v=PrZE7A1aloo&t=751s)]*
 
 > <sup>[38](/bible/luke/10#v38)</sup> Now it came to pass, as they went, that he entered into a certain village: and a certain woman named Martha received him into her house.
 >
@@ -53,14 +53,14 @@ The opening prayer asked the Most High to protect the leaders and the brothers t
 - Mary sat at Jesus' feet and heard his word: she was learning the scriptures, hearing all that wisdom coming from Christ. Martha was cumbered about much serving, like a lot of you sisters get caught up in the kitchen serving. That's a good work; the scripture says if you give the prophets even a cup of water, you get your blessing.
 - But Christ said, Martha, Martha, thou art careful and troubled about many things: but one thing is needful, and Mary hath chosen that good part, which shall not be taken away from her. The good part is learning wisdom. The serving is good, but the best part is learning the wisdom, and as you learn and understand these scriptures, that can never be taken away from you.
 
-**[Ecclesiasticus 40:20](/bible/sirach/40#v20)**  *[[15:52](https://www.youtube.com/watch?v=PrZE7A1aloo&t=952s)]*
+**[Ecclesiasticus 40:20](/bible/sirach/40#v20)**  *[[16:43](https://www.youtube.com/watch?v=PrZE7A1aloo&t=1003s)]*
 
 > <sup>[20](/bible/sirach/40#v20)</sup> Wine and musick rejoice the heart: but the love of wisdom is above them both.
 
 - Wine and musick rejoice the heart: but the love of wisdom is above them both. When you drink some wine your heart is merry; on the feast days we play music and everybody dances and has fun. But above them both is wisdom.
 - So the joy of the Lord is not just having fun on the feast days. That same joy you have for wine and music, you are supposed to have in learning wisdom. That's why every feast day and every new moon we go over the scriptures; this is supposed to be the better part. You're not supposed to be sitting there asking why the class is two hours. You are supposed to be excited, because you're learning things that haven't been taught for over 2,000 years or were forgotten. If you don't have joy in learning the wisdom of God, you have to pray and ask God for it. You should be around the brothers, and a brother pulls a scripture, and you say, let me write that down and put that in my notes.
 
-**[Wisdom of Solomon 10:5](/bible/wisdom-of-solomon/10#v5)**  *[[25:31](https://www.youtube.com/watch?v=PrZE7A1aloo&t=1531s)]*
+**[Wisdom of Solomon 10:5](/bible/wisdom-of-solomon/10#v5)**  *[[25:33](https://www.youtube.com/watch?v=PrZE7A1aloo&t=1533s)]*
 
 > <sup>[5](/bible/wisdom-of-solomon/10#v5)</sup> Moreover, the nations in their wicked conspiracy being confounded, she found out the righteous, and preserved him blameless unto God, and kept him strong against his tender compassion toward his son.
 
@@ -76,7 +76,7 @@ The opening prayer asked the Most High to protect the leaders and the brothers t
 - Woe unto them that seek deep to hide their counsel from the Lord, and their works are in the dark, and they say, Who seeth us? and who knoweth us? There are people seeking to hide the evil they are doing. In the dark means the way these operatives operate: the CIA and Mossad will go into a country, murder leaders, and cause civil unrest, and they think nobody sees what they are doing.
 - Surely your turning of things upside down shall be esteemed as the potter's clay. The potter has the power to turn things back the way they are supposed to be.
 
-**[Psalms 64:2-6](/bible/psalms/64#v2)**  *[[28:27](https://www.youtube.com/watch?v=PrZE7A1aloo&t=1707s)]*
+**[Psalms 64:2-6](/bible/psalms/64#v2)**  *[[28:31](https://www.youtube.com/watch?v=PrZE7A1aloo&t=1711s)]*
 
 - Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity. The wicked have secret councils, so we want God to hide us from them.
 
@@ -108,13 +108,13 @@ The opening prayer asked the Most High to protect the leaders and the brothers t
 
 > <sup>[14](/bible/habakkuk/3#v14)</sup> Thou didst strike through with his staves the head of his villages: they came out as a whirlwind to scatter me: their rejoicing was as to devour the poor secretly.
 
-**[Obadiah 1:6](/bible/obadiah/1#v6)**  *[[35:24](https://www.youtube.com/watch?v=PrZE7A1aloo&t=2124s)]*
+**[Obadiah 1:6](/bible/obadiah/1#v6)**  *[[35:27](https://www.youtube.com/watch?v=PrZE7A1aloo&t=2127s)]*
 
 > <sup>[6](/bible/obadiah/1#v6)</sup> How are the things of Esau searched out! how are his hidden things sought up!
 
 - How are the things of Esau searched out! how are his hidden things sought up! The hidden things are what he is doing and hiding from the world. Who has to bring it out? We do. We are the ones that have to search out the hidden things; God puts his spirit on us and we go forth and reveal him.
 
-**[2 Thessalonians 2:8](/bible/2-thessalonians/2#v8)**  *[[37:25](https://www.youtube.com/watch?v=PrZE7A1aloo&t=2245s)]*
+**[2 Thessalonians 2:8](/bible/2-thessalonians/2#v8)**  *[[37:28](https://www.youtube.com/watch?v=PrZE7A1aloo&t=2248s)]*
 
 > <sup>[8](/bible/2-thessalonians/2#v8)</sup> And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming:
 
@@ -147,14 +147,14 @@ Videos played in class, the history:
 - What you see taking place right now is the same thing they were doing in 1989. They paid and trained black South Africans to fight their own people, and painted it to the world as black-on-black crime: they can't govern their own country.
 - Street clip: men saying that if the immigrants don't go, their shops will be looted. A British woman asks, I'm also a foreigner in your country; does that mean you'd attack me? They answer no. So they're going after people that look like themselves only. These are the ones being paid to attack immigrants so South Africans look violent.
 
-**[Matthew 12:25](/bible/matthew/12#v25)**  *[[1:16:24](https://www.youtube.com/watch?v=PrZE7A1aloo&t=4584s)]*
+**[Matthew 12:25](/bible/matthew/12#v25)**  *[[1:16:29](https://www.youtube.com/watch?v=PrZE7A1aloo&t=4589s)]*
 
 > <sup>[25](/bible/matthew/12#v25)</sup> And Jesus knew their thoughts, and said unto them, Every kingdom divided against itself is brought to desolation; and every city or house divided against itself shall not stand:
 
 - Every kingdom divided against itself is brought to desolation; and every city or house divided against itself shall not stand. This is what the white man always does, and this is what he's doing to South Africa. Mossad and the CIA are trying to turn all the other African countries, Nigeria, Ghana, Zimbabwe, against South Africa.
 - How are they doing it? Paid agents. A lot of the people you see rising up, marching, and beating people in the streets are paid agents. You have some people that are just following it, saying they're taking my job, but there are culprits behind it, to destabilize South Africa and weaken BRICS. Any nation divided shall not stand, so South Africa is about to fall; that's the plan.
 
-**[Isaiah 14:12](/bible/isaiah/14#v12)**  *[[1:18:09](https://www.youtube.com/watch?v=PrZE7A1aloo&t=4689s)]*
+**[Isaiah 14:12](/bible/isaiah/14#v12)**  *[[1:18:06](https://www.youtube.com/watch?v=PrZE7A1aloo&t=4686s)]*
 
 > <sup>[12](/bible/isaiah/14#v12)</sup> How art thou fallen from heaven, O Lucifer, son of the morning! how art thou cut down to the ground, which didst weaken the nations!
 
@@ -186,7 +186,7 @@ Videos played in class, the takeover:
 - Clip on the Cape Town wall: the settler class controlling Cape Town is spending about 7 million dollars to wall South African communities away from a major road, calling it safety. Cape Town generates 10 percent of South Africa's entire GDP, and with the Red Sea in conflict, global shipping is rerouting around the Cape, making it the most strategically valuable coastline on earth; whoever controls Cape Town controls the southern gateway of an entire continent. The Belgians handed identity cards to the Hutu and Tutsi, two peoples who had lived together for centuries, and told them they were enemies; the British pitted the Igbo against the Yoruba, the Fante against the Ashanti, to prevent a unified African resistance. Every ethnic conflict on the continent has the fingerprints of a settler class that knew it couldn't take African land from a united people. Today the targets are Xhosa and Zulu, township against township, African immigrant against South African. A unified Africa is the greatest threat the settler class has ever faced: divide, destabilize, annex. What they are testing in South Africa, they intend to scale across the continent.
 - Remember the Israeli diplomats were put out over an undisclosed visit near the Eastern Cape. Cape Town is becoming one of the most important strategic shipping points right now because the Red Sea is cut off. It's all about weakening BRICS.
 
-**[2 Esdras 16:49-52](/bible/2-esdras/16#v49)**  *[[1:52:31](https://www.youtube.com/watch?v=PrZE7A1aloo&t=6751s)]*
+**[2 Esdras 16:49-52](/bible/2-esdras/16#v49)**  *[[1:52:34](https://www.youtube.com/watch?v=PrZE7A1aloo&t=6754s)]*
 
 > <sup>[49](/bible/2-esdras/16#v49)</sup> Like as a whore envieth a right honest and virtuous woman:
 >
@@ -200,7 +200,7 @@ Videos played in class, the takeover:
 - When he cometh that shall defend him that diligently searcheth out every sin upon earth. What is our job, brothers? To diligently search out every sin upon the earth. Every sin and wickedness the white man is hiding, our job is to search it out. And how are we able to see these things? The spirit of God shows it to us.
 - For yet a little, and iniquity shall be taken away out of the earth, and righteousness shall reign among you.
 
-**[Amos 3:3-11](/bible/amos/3#v3)**  *[[1:55:33](https://www.youtube.com/watch?v=PrZE7A1aloo&t=6933s)]*
+**[Amos 3:3-11](/bible/amos/3#v3)**  *[[1:55:34](https://www.youtube.com/watch?v=PrZE7A1aloo&t=6934s)]*
 
 - Shall a trumpet be blown in the city, and the people not be afraid? The trumpet is us teaching. What are we telling the people is going to take place on this earth? Oppression is coming.
 

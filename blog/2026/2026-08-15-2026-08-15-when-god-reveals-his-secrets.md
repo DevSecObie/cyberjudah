@@ -38,7 +38,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 
 ## Scriptures Opened
 
-**[Deuteronomy 28:1-5](/bible/deuteronomy/28#v1)**  *[[12:56](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=776s)]*
+**[Deuteronomy 28:1-5](/bible/deuteronomy/28#v1)**  *[[13:30](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=810s)]*
 
 > <sup>[1](/bible/deuteronomy/28#v1)</sup> And it shall come to pass, if thou shalt hearken diligently unto the voice of the Lord thy God, to observe and to do all his commandments which I command thee this day, that the Lord thy God will set thee on high above all nations of the earth:
 >
@@ -68,7 +68,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 
 - The increase of thy kine, and the flocks of thy sheep. Blessed shall be thy basket and thy store. They stole our sheep from us, and our basket and our stores, our finances. It was taken from us, all because we did not keep this covenant, as it says in verse 15.
 
-**[Deuteronomy 28:15-16](/bible/deuteronomy/28#v15)**  *[[16:10](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=970s)]*
+**[Deuteronomy 28:15-16](/bible/deuteronomy/28#v15)**  *[[16:22](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=982s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 >
@@ -113,7 +113,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 - The clip continues: put it in a book. Now that we are reading, we are finding everything that you hid. And you might destroy thousands of books, but that little bit that we did learn has sparked the minds of millions.
 - All praises to the Most High. But the one book that they do not want us to look in is what we are going to go into now. The mysteries of God.
 
-**[Deuteronomy 29:18-29](/bible/deuteronomy/29#v18)**  *[[30:53](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=1853s)]*
+**[Deuteronomy 29:18-29](/bible/deuteronomy/29#v18)**  *[[31:10](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=1870s)]*
 
 > <sup>[18](/bible/deuteronomy/29#v18)</sup> Lest there should be among you man, or woman, or family, or tribe, whose heart turneth away this day from the Lord our God, to go and serve the gods of these nations; lest there should be among you a root that beareth gall and wormwood;
 >
@@ -201,7 +201,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 - That it is not sown, nor beareth, nor any grass groweth therein. So no grass, nothing is going to be able to bear here any more. But when you read Jeremiah 51, it says the same thing. So when it says the secret things belong unto the Lord and it is revealed unto us, that is the secret that he just explained in Deuteronomy 29. We are going to come here into Egypt, a lot of our people will not repent, and the Lord is going to destroy them, and this place is going to be destroyed with brimstone and fire. Just like how God destroyed Sodom and Gomorrah.
 - Just like Deacon Malachi said: is there any church teaching this? We just read it in the Bible. No church will teach this. They will not touch it. And they will get mad at us if we bring it out, because it is a secret. That is not what their seminary school set them up to teach. They set them up to teach theology and prosperity, not to go in the Bible and read about the chosen people of God, and tell you that God brought them into a covenant, that they were going to break that covenant, that God was going to get angry with them and scatter them through the four corners of the earth, as it says in Deuteronomy chapter 28:64. They are not teaching you this, and this is crazy. And then they get mad at us for bringing it out and showing it to the people.
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[48:18](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=2898s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[48:41](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=2921s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -217,7 +217,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 
 - Even wood and stone. The wooden cross with the white image of Jesus Christ, and the stone to simulate what the Arabs did to us. The biggest slave port, Zanzibar, where they forced us to bow down to a rock and they called that our God. That is why you have got black people now, they go to prison and now all of a sudden they are Muslim and do not know a thing about the Quran. They do not even know that the same Arab people that enslaved them, chained them and renamed them gave them that religion, from a book that came 600 years after the Bible was complete. All of a sudden you have got this new explosion of negroes challenging us about the Bible. And we know more about their Quran than they know about our Bible.
 
-**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[51:17](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=3077s)]*
+**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[52:39](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=3159s)]*
 
 > <sup>[19](/bible/psalms/147#v19)</sup> He sheweth his word unto Jacob, his statutes and his judgments unto Israel.
 >
@@ -229,7 +229,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 
 - He hath not dealt so with any nation. God did not show these secrets to the other nations. And as for his judgments — and as for what is written in the Bible, the judgments — they have not known them. They do not know them. God never brought them into a covenant. Praise ye the Lord.
 
-**[Joel 2:27-31](/bible/joel/2#v27)**  *[[52:53](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=3173s)]*
+**[Joel 2:27-31](/bible/joel/2#v27)**  *[[53:22](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=3202s)]*
 
 > <sup>[27](/bible/joel/2#v27)</sup> And ye shall know that I am in the midst of Israel, and that I am the Lord your God, and none else: and my people shall never be ashamed.
 >
@@ -253,7 +253,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 
 - Before the great and terrible day of the Lord come. Is the church telling you that there is a great and terrible day coming, or are they telling you everything is going to be all right? Turn to your neighbour and say, God is good all the time. Are they telling you about a great day coming with fire and blood, the great and terrible day? Never did I hear that in the church. All I heard was, Sister Betty, all you have got to do is just sow a seed of a thousand dollars and the Lord will multiply that seed and a blessing shall be poured out. They are not telling you this stuff. This stuff is a secret. Only we can speak it. They are lying to you in those churches. And you all love those churches with onions and gravy and ham hocks and fat back and whatever unlawful food they have got in there. You all love it. You all do not want what God gave you to save you.
 
-**[Amos 3:1-14](/bible/amos/3#v1)**  *[[56:12](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=3372s)]*
+**[Amos 3:1-14](/bible/amos/3#v1)**  *[[56:41](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=3401s)]*
 
 > <sup>[1](/bible/amos/3#v1)</sup> Hear this word that the Lord hath spoken against you, O children of Israel, against the whole family which I brought up from the land of Egypt, saying,
 >
@@ -563,7 +563,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 
 > <sup>[24](/bible/joshua/2#v24)</sup> And they said unto Joshua, Truly the Lord hath delivered into our hands all the land; for even all the inhabitants of the country do faint because of us.
 
-**[Genesis 12:1-3](/bible/genesis/12#v1)**  *[[1:32:00](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=5520s)]*
+**[Genesis 12:1-3](/bible/genesis/12#v1)**  *[[1:33:18](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=5598s)]*
 
 - We are going to give you some examples of the secrets of the Most High.
 
@@ -577,7 +577,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 >
 > <sup>[3](/bible/genesis/12#v3)</sup> And I will bless them that bless thee, and curse him that curseth thee: and in thee shall all families of the earth be blessed.
 
-**[Genesis 18:1-15](/bible/genesis/18#v1)**  *[[1:33:48](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=5628s)]*
+**[Genesis 18:1-15](/bible/genesis/18#v1)**  *[[1:34:19](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=5659s)]*
 
 > <sup>[1](/bible/genesis/18#v1)</sup> And the Lord appeared unto him in the plains of Mamre: and he sat in the tent door in the heat of the day;
 
@@ -729,7 +729,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 
 > <sup>[5](/bible/isaiah/13#v5)</sup> They come from a far country, from the end of heaven, even the Lord, and the weapons of his indignation, to destroy the whole land.
 
-**[Isaiah 13:19-21](/bible/isaiah/13#v19)**  *[[1:48:28](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=6508s)]*
+**[Isaiah 13:19-21](/bible/isaiah/13#v19)**  *[[1:49:04](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=6544s)]*
 
 - And Babylon, the glory of kingdoms, the beauty of the Chaldees' excellency, shall be as when God overthrew Sodom and Gomorrah. Because he burned that place up. America is modern-day Babylon. America is going to get burned up when God turns it up. And they do not know it. They are clueless. This is a secret. We understand this. We understand that there was an ancient Babylon taken over by the Persians and the Medes. Now there is a spiritual Babylon that is going to be just like when God overthrew Sodom and Gomorrah. He burned them up with fire.
 
@@ -809,7 +809,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 >
 > <sup>[37](/bible/luke/17#v37)</sup> And they answered and said unto him, Where, Lord? And he said unto them, Wheresoever the body is, thither will the eagles be gathered together.
 
-**[2 Peter 2:1-5](/bible/2-peter/2#v1)**  *[[1:59:59](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=7199s)]*
+**[2 Peter 2:1-5](/bible/2-peter/2#v1)**  *[[2:00:52](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=7252s)]*
 
 > <sup>[1](/bible/2-peter/2#v1)</sup> But there were false prophets also among the people, even as there shall be false teachers among you, who privily shall bring in damnable heresies, even denying the Lord that bought them, and bring upon themselves swift destruction.
 >
@@ -1081,7 +1081,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 
 - And Samuel told him every whit, and hid nothing from him. And he said, It is the Lord: let him do what seemeth him good. So he is ready to die because he did not correct his kids. He said, this is of God, just let him do it. I would have given my sons an exclusive whooping after I heard what Samuel said. You just heard from another priest, your God is about to tear your house up. So this was just crazy to me when I read it, when he already was speaking to Eli and he would not listen. Then he told Samuel, look, I am going to go and do this to him. And then Samuel was scared to tell him what he heard. The Most High will deal with men exclusively, in a place where he does not deal with somebody else the same way.
 
-**[Daniel 2:1-9](/bible/daniel/2#v1)**  *[[2:33:02](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9182s)]*
+**[Daniel 2:1-9](/bible/daniel/2#v1)**  *[[2:33:23](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9203s)]*
 
 - And in the second year of the reign of Nebuchadnezzar, Nebuchadnezzar dreamed dreams, wherewith his spirit was troubled, and his sleep brake from him. Then the king commanded to call the magicians, and the astrologers, and the sorcerers, and the Chaldeans, for to shew the king his dreams. So they came and stood before the king.
 
@@ -1115,7 +1115,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 
 - But if ye will not make known unto me the dream, there is but one decree for you: for ye have prepared lying and corrupt words to speak before me, till the time be changed.
 
-**[Daniel 2:13-19](/bible/daniel/2#v13)**  *[[2:35:18](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9318s)]*
+**[Daniel 2:13-19](/bible/daniel/2#v13)**  *[[2:35:46](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9346s)]*
 
 - And the decree went forth that the wise men should be slain; and they sought Daniel and his fellows to be slain.
 
@@ -1141,7 +1141,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 >
 > <sup>[19](/bible/daniel/2#v19)</sup> Then was the secret revealed unto Daniel in a night vision. Then Daniel blessed the God of heaven.
 
-**[Daniel 2:31-32](/bible/daniel/2#v31)**  *[[2:37:28](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9448s)]*
+**[Daniel 2:31-32](/bible/daniel/2#v31)**  *[[2:37:37](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9457s)]*
 
 > <sup>[31](/bible/daniel/2#v31)</sup> Thou, O king, sawest, and behold a great image. This great image, whose brightness was excellent, stood before thee; and the form thereof was terrible.
 >
@@ -1149,7 +1149,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 
 - Thou, O king, sawest, and behold a great image. This great image, whose brightness was excellent, stood before thee; and the form thereof was terrible. This image's head was of fine gold, his breast and his arms of silver, his belly and his thighs of brass. So he is seeing the empires of the world: the Babylonians, the Persians and the Medes, the Greeks, and Rome.
 
-**[Daniel 2:45-49](/bible/daniel/2#v45)**  *[[2:38:25](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9505s)]*
+**[Daniel 2:45-49](/bible/daniel/2#v45)**  *[[2:38:35](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9515s)]*
 
 > <sup>[45](/bible/daniel/2#v45)</sup> Forasmuch as thou sawest that the stone was cut out of the mountain without hands, and that it brake in pieces the iron, the brass, the clay, the silver, and the gold; the great God hath made known to the king what shall come to pass hereafter: and the dream is certain, and the interpretation thereof sure.
 >
@@ -1173,7 +1173,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 
 - But Daniel sat in the gate of the king. So it is good when the Lord reveals secrets to you, especially when you could interpret a dream, because a lot of people have dreams. Imagine the dream was so bad with the king, he said, I am killing everybody if you cannot explain this dream to me. And a lot of times we have dreams and they mess us up.
 
-**[2 Esdras 12:36-38](/bible/2-esdras/12#v36)**  *[[2:41:24](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9684s)]*
+**[2 Esdras 12:36-38](/bible/2-esdras/12#v36)**  *[[2:41:34](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9694s)]*
 
 - Look what the Lord said about Ezra.
 
@@ -1187,7 +1187,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 
 > <sup>[38](/bible/2-esdras/12#v38)</sup> And teach them to the wise of the people, whose hearts thou knowest may comprehend and keep these secrets.
 
-**[2 Esdras 14:26](/bible/2-esdras/14#v26)**  *[[2:42:20](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9740s)]*
+**[2 Esdras 14:26](/bible/2-esdras/14#v26)**  *[[2:42:12](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9732s)]*
 
 > <sup>[26](/bible/2-esdras/14#v26)</sup> And when thou hast done, some things shalt thou publish, and some things shalt thou shew secretly to the wise: to morrow this hour shalt thou begin to write.
 
@@ -1195,7 +1195,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 
 - And when thou hast done, some things shalt thou publish, and some things shalt thou shew secretly to the wise. These are the secrets of the Most High. Everybody is not going to know everything we know. That is how the Lord wants it.
 
-**[Sirach 48:22-25](/bible/sirach/48#v22)**  *[[2:42:40](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9760s)]*
+**[Sirach 48:22-25](/bible/sirach/48#v22)**  *[[2:42:37](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9757s)]*
 
 > <sup>[22](/bible/sirach/48#v22)</sup> For Ezekias had done the thing that pleased the Lord, and was strong in the ways of David his father, as Esay the prophet, who was great and faithful in his vision, had commanded him.
 >
@@ -1211,7 +1211,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 
 - So that is what a true prophet does. Comfort the people that mourn, and explain to them the secret things. There is no ministry like what we are doing here, where we are going into the Bible and showing you secret things while the world is falling apart.
 
-**[Matthew 13:1-3](/bible/matthew/13#v1)**  *[[2:43:13](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9793s)]*
+**[Matthew 13:1-3](/bible/matthew/13#v1)**  *[[2:43:50](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9830s)]*
 
 > <sup>[1](/bible/matthew/13#v1)</sup> The same day went Jesus out of the house, and sat by the sea side.
 >
@@ -1221,7 +1221,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 
 - The same day went Jesus out of the house, and sat by the sea side. And great multitudes were gathered together unto him, so that he went into a ship, and sat; and the whole multitude stood on the shore. And he spake many things unto them in parables. In what? In parables. Christ spoke in parables, to the point where his disciples started to question him.
 
-**[Matthew 13:10-11](/bible/matthew/13#v10)**  *[[2:44:08](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9848s)]*
+**[Matthew 13:10-11](/bible/matthew/13#v10)**  *[[2:44:12](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9852s)]*
 
 > <sup>[10](/bible/matthew/13#v10)</sup> And the disciples came, and said unto him, Why speakest thou unto them in parables?
 >
@@ -1239,7 +1239,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 
 - Where was that written in the scripture? Because he said, I will open my mouth in a parable. He said that is what the prophet said.
 
-**[Psalms 78:1-8](/bible/psalms/78#v1)**  *[[2:44:55](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9895s)]*
+**[Psalms 78:1-8](/bible/psalms/78#v1)**  *[[2:45:24](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=9924s)]*
 
 > <sup>[1](/bible/psalms/78#v1)</sup> Give ear, O my people, to my law: incline your ears to the words of my mouth.
 
@@ -1271,7 +1271,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 >
 > <sup>[8](/bible/psalms/78#v8)</sup> And might not be as their fathers, a stubborn and rebellious generation; a generation that set not their heart aright, and whose spirit was not stedfast with God.
 
-**[Mark 4:33-34](/bible/mark/4#v33)**  *[[2:48:39](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=10119s)]*
+**[Mark 4:33-34](/bible/mark/4#v33)**  *[[2:48:49](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=10129s)]*
 
 > <sup>[33](/bible/mark/4#v33)</sup> And with many such parables spake he the word unto them, as they were able to hear it.
 >
@@ -1283,7 +1283,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 
 - So that is why we get mad at you men when we are together and we are like, why are you not around? The Bishop is dropping gems. The deacons are dropping gems. And we are expounding on things in the scriptures that most people do not know. You brothers that are off to the side, we already see when you try to hide. Your spirit is not in that place where you want to be like, I want to know it. We can see those spirits that are off to the side. They do not really want to come in and be like, I want these things to be expounded to me, like it was with Christ. When we are alone, you all have got some special time alone with the bishops, with the deacons. Embrace it. Christ expounded to them when they were alone, because most of the people do not understand this stuff.
 
-**[Romans 16:25-27](/bible/romans/16#v25)**  *[[2:50:15](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=10215s)]*
+**[Romans 16:25-27](/bible/romans/16#v25)**  *[[2:50:32](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=10232s)]*
 
 - Now to him that is of power to stablish you according to my gospel, and the preaching of Jesus Christ. We are established to understand that Jesus Christ, the black Messiah, died to save us from our sins.
 
@@ -1329,7 +1329,7 @@ Now, most of your churches, they do not know the secrets. Or else you would not 
 
 > <sup>[7](/bible/1-corinthians/2#v7)</sup> But we speak the wisdom of God in a mystery, even the hidden wisdom, which God ordained before the world unto our glory:
 
-**[1 Corinthians 4:1-8](/bible/1-corinthians/4#v1)**  *[[2:54:58](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=10498s)]*
+**[1 Corinthians 4:1-8](/bible/1-corinthians/4#v1)**  *[[2:55:25](https://www.youtube.com/watch?v=e_p4gPwtBGA&t=10525s)]*
 
 - Let a man so account of us, as of the ministers of Christ, and stewards of the mysteries of God. That is who we are. We are declaring the mysteries of God. We are the stewards.
 

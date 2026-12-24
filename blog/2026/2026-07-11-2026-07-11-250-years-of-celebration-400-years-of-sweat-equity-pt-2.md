@@ -107,7 +107,7 @@ Last week we opened Revelation 17 on the eighth head, which is of the seven. The
 
 > <sup>[6](/bible/revelation/12#v6)</sup> And the woman fled into the wilderness, where she hath a place prepared of God, that they should feed her there a thousand two hundred and threescore days.
 
-**[Revelation 12:14](/bible/revelation/12#v14)**  *[[52:43](https://www.youtube.com/watch?v=C5q-raZJyNA&t=3163s)]*
+**[Revelation 12:14](/bible/revelation/12#v14)**  *[[52:46](https://www.youtube.com/watch?v=C5q-raZJyNA&t=3166s)]*
 
 > <sup>[14](/bible/revelation/12#v14)</sup> And to the woman were given two wings of a great eagle, that she might fly into the wilderness, into her place, where she is nourished for a time, and times, and half a time, from the face of the serpent.
 
@@ -132,7 +132,7 @@ Last week we opened Revelation 17 on the eighth head, which is of the seven. The
 
 <div class="reading">
 
-Reading from the Jewish Encyclopedia, entry Arzareth, by Morris Jastrow Jr. and Kaufmann Kohler  *[[1:10:54](https://www.youtube.com/watch?v=C5q-raZJyNA&t=4254s)]*
+Reading from the Jewish Encyclopedia, entry Arzareth, by Morris Jastrow Jr. and Kaufmann Kohler  *[[1:10:57](https://www.youtube.com/watch?v=C5q-raZJyNA&t=4257s)]*
 
 > The name of the land beyond the great river, far away from the habitation of man, in which the ten tribes of Israel will dwell, observing the laws of Moses until the time of the restoration,
 
@@ -154,7 +154,7 @@ Reading from the Jewish Encyclopedia, entry Arzareth, by Morris Jastrow Jr. and 
 
 </div>
 
-**[2 Esdras 13:40-46](/bible/2-esdras/13#v40)**  *[[1:15:00](https://www.youtube.com/watch?v=C5q-raZJyNA&t=4500s)]*
+**[2 Esdras 13:40-46](/bible/2-esdras/13#v40)**  *[[1:15:01](https://www.youtube.com/watch?v=C5q-raZJyNA&t=4501s)]*
 
 > <sup>[40](/bible/2-esdras/13#v40)</sup> Those are the ten tribes, which were carried away prisoners out of their own land in the time of Osea the king, whom Salmanasar the king of Assyria led away captive, and he carried them over the waters, and so came they into another land.
 >
@@ -203,7 +203,7 @@ Reading from *They Came Before Columbus: The African Presence in Ancient America
 
 </div>
 
-**[Zechariah 9:6](/bible/zechariah/9#v6)**  *[[1:23:28](https://www.youtube.com/watch?v=C5q-raZJyNA&t=5008s)]*
+**[Zechariah 9:6](/bible/zechariah/9#v6)**  *[[1:23:48](https://www.youtube.com/watch?v=C5q-raZJyNA&t=5028s)]*
 
 > <sup>[6](/bible/zechariah/9#v6)</sup> And a bastard shall dwell in Ashdod, and I will cut off the pride of the Philistines.
 
@@ -211,7 +211,7 @@ Reading from *They Came Before Columbus: The African Presence in Ancient America
 
 <div class="reading">
 
-Reading from *They Came Before Columbus: The African Presence in Ancient America* by Ivan Van Sertima, continued  *[[1:24:09](https://www.youtube.com/watch?v=C5q-raZJyNA&t=5049s)]*
+Reading from *They Came Before Columbus: The African Presence in Ancient America* by Ivan Van Sertima, continued  *[[1:24:10](https://www.youtube.com/watch?v=C5q-raZJyNA&t=5050s)]*
 
 > Brilliantly, I think he has demonstrated that there is far more to black history than the slave trade. There is no question but that the book is a landmark.
 
@@ -255,7 +255,7 @@ Reading from an on-screen definition of Semitic  *[[1:27:08](https://www.youtube
 
 <div class="reading">
 
-Reading from *They Came Before Columbus: The African Presence in Ancient America* by Ivan Van Sertima, continued  *[[1:28:57](https://www.youtube.com/watch?v=C5q-raZJyNA&t=5337s)]*
+Reading from *They Came Before Columbus: The African Presence in Ancient America* by Ivan Van Sertima, continued  *[[1:29:13](https://www.youtube.com/watch?v=C5q-raZJyNA&t=5353s)]*
 
 > Negroid boy holding up pre-Columbian altar with trophy heads. Costa Rica.
 
@@ -271,7 +271,7 @@ Reading from *They Came Before Columbus: The African Presence in Ancient America
 
 <div class="reading">
 
-Reading from on-screen text on King Solomon and the star of Molech  *[[1:30:37](https://www.youtube.com/watch?v=C5q-raZJyNA&t=5437s)]*
+Reading from on-screen text on King Solomon and the star of Molech  *[[1:30:36](https://www.youtube.com/watch?v=C5q-raZJyNA&t=5436s)]*
 
 > King Solomon dealt with witchcraft and star of Molech.
 >
@@ -289,7 +289,7 @@ Reading from on-screen text on King Solomon and the star of Molech  *[[1:30:37](
 
 </div>
 
-**[1 Kings 11:1-9](/bible/1-kings/11#v1)**  *[[1:32:28](https://www.youtube.com/watch?v=C5q-raZJyNA&t=5548s)]*
+**[1 Kings 11:1-9](/bible/1-kings/11#v1)**  *[[1:32:33](https://www.youtube.com/watch?v=C5q-raZJyNA&t=5553s)]*
 
 - King Solomon loved many strange women, of the nations concerning which the Lord said, Ye shall not go in to them, neither shall they come in unto you: for surely they will turn away your heart after their gods. It did not say maybe; it said surely. That is why we are not supposed to be dealing with the other nations.
 
@@ -315,7 +315,7 @@ Reading from on-screen text on King Solomon and the star of Molech  *[[1:30:37](
 >
 > <sup>[9](/bible/1-kings/11#v9)</sup> And the Lord was angry with Solomon, because his heart was turned from the Lord God of Israel, which had appeared unto him twice,
 
-**[Song of Solomon 8:6](/bible/song-of-solomon/8#v6)**  *[[1:39:05](https://www.youtube.com/watch?v=C5q-raZJyNA&t=5945s)]*
+**[Song of Solomon 8:6](/bible/song-of-solomon/8#v6)**  *[[1:39:08](https://www.youtube.com/watch?v=C5q-raZJyNA&t=5948s)]*
 
 > <sup>[6](/bible/song-of-solomon/8#v6)</sup> Set me as a seal upon thine heart, as a seal upon thine arm: for love is strong as death; jealousy is cruel as the grave: the coals thereof are coals of fire, which hath a most vehement flame.
 
@@ -346,7 +346,7 @@ Reading from on-screen text on King Solomon and the star of Molech  *[[1:30:37](
 
     Hurt not the earth, neither the sea, nor the trees, till we have sealed the servants of our God in their foreheads. And there were sealed an hundred and forty and four thousand of all the tribes of the children of Israel. What is the seal? Go right back to Isaiah 8:16: the law, in the forehead, in the mind.
 
-**[Ecclesiastes 12:8-14](/bible/ecclesiastes/12#v8)**  *[[1:47:50](https://www.youtube.com/watch?v=C5q-raZJyNA&t=6470s)]*
+**[Ecclesiastes 12:8-14](/bible/ecclesiastes/12#v8)**  *[[1:49:03](https://www.youtube.com/watch?v=C5q-raZJyNA&t=6543s)]*
 
 > <sup>[8](/bible/ecclesiastes/12#v8)</sup> Vanity of vanities, saith the preacher; all is vanity.
 >
@@ -372,7 +372,7 @@ Now I'm going to the other book: The History of the American Indians by James Ad
 
 <div class="reading">
 
-Reading from *The History of the American Indians* by James Adair  *[[1:56:46](https://www.youtube.com/watch?v=C5q-raZJyNA&t=7006s)]*
+Reading from *The History of the American Indians* by James Adair  *[[1:56:45](https://www.youtube.com/watch?v=C5q-raZJyNA&t=7005s)]*
 
 > There was about 30 years ago a remnant of a nation or subdivided tribe of Indians called Kanaai, which resembles the Hebrew proper name
 
@@ -466,7 +466,7 @@ Reading from *Lost Tribes and Promised Lands*, on a lost tribe discovered in New
 
 </div>
 
-**[Mark 12:29](/bible/mark/12#v29)**  *[[2:06:38](https://www.youtube.com/watch?v=C5q-raZJyNA&t=7598s)]*
+**[Mark 12:29](/bible/mark/12#v29)**  *[[2:06:39](https://www.youtube.com/watch?v=C5q-raZJyNA&t=7599s)]*
 
 > <sup>[29](/bible/mark/12#v29)</sup> And Jesus answered him, The first of all the commandments is, Hear, O Israel; The Lord our God is one Lord:
 
@@ -524,7 +524,7 @@ This is the book Puerto Rico, the Flame of Resistance. I don't even think you ca
 
 <div class="reading">
 
-Reading from *Puerto Rico: The Flame of Resistance* · read by Eli  *[[2:14:05](https://www.youtube.com/watch?v=C5q-raZJyNA&t=8045s)]*
+Reading from *Puerto Rico: The Flame of Resistance* · read by Eli  *[[2:15:27](https://www.youtube.com/watch?v=C5q-raZJyNA&t=8127s)]*
 
 > There's an old Latin American legend about a foreign tyrant
 

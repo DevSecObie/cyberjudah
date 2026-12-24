@@ -145,7 +145,7 @@ Officer Carmela on Mississippi — Patient Saints Radio.
 
 ## Scriptures Opened
 
-**[Leviticus 26:36](/bible/leviticus/26#v36)**  *[[40:35](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=2435s)]*
+**[Leviticus 26:36](/bible/leviticus/26#v36)**  *[[41:24](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=2484s)]*
 
 > <sup>[36](/bible/leviticus/26#v36)</sup> And upon them that are left alive of you I will send a faintness into their hearts in the lands of their enemies; and the sound of a shaken leaf shall chase them; and they shall flee, as fleeing from a sword; and they shall fall when none pursueth.
 
@@ -157,7 +157,7 @@ Officer Carmela on Mississippi — Patient Saints Radio.
 
 - So you look around and you see who is representing scared people here. You got a whole sea of us coming into your town. Your babies never seen it. I have seen sisters crying. Brothers is like, yo, I cannot believe this. That is the work of the Lord that is doing that thing. But they have never seen that before. And then they feel afraid, because they know that someone is actually seeking the welfare of the people.
 
-**[Wisdom of Solomon 6:24](/bible/wisdom-of-solomon/6#v24)**  *[[43:12](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=2592s)]*
+**[Wisdom of Solomon 6:24](/bible/wisdom-of-solomon/6#v24)**  *[[43:47](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=2627s)]*
 
 > <sup>[24](/bible/wisdom-of-solomon/6#v24)</sup> But the multitude of the wise is the welfare of the world: and a wise king is the upholding of the people.
 
@@ -165,7 +165,7 @@ Officer Carmela on Mississippi — Patient Saints Radio.
 
 - But the multitude of the wise is the welfare of the world, and a wise king is the upholding of the people. That ain't it.
 
-**[2 Maccabees 14:14-15](/bible/2-maccabees/14#v14)**  *[[44:08](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=2648s)]*
+**[2 Maccabees 14:14-15](/bible/2-maccabees/14#v14)**  *[[44:21](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=2661s)]*
 
 > <sup>[14](/bible/2-maccabees/14#v14)</sup> Then the heathen, that had fled out of Judea from Judas, came to Nicanor by flocks, thinking the harm and calamities of the Jews to be their welfare.
 >
@@ -179,7 +179,7 @@ Officer Carmela on Mississippi — Patient Saints Radio.
 
 - I cannot find the scripture that I want. Everybody calling out different scriptures. Did anybody find the one that used those words?
 
-**[Nehemiah 2:10](/bible/nehemiah/2#v10)**  *[[45:54](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=2754s)]*
+**[Nehemiah 2:10](/bible/nehemiah/2#v10)**  *[[46:17](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=2777s)]*
 
 > <sup>[10](/bible/nehemiah/2#v10)</sup> When Sanballat the Horonite, and Tobiah the servant, the Ammonite, heard of it, it grieved them exceedingly that there was come a man to seek the welfare of the children of Israel.
 
@@ -195,7 +195,7 @@ Officer Carmela on Mississippi — Patient Saints Radio.
 
 - So when we go to these areas, we are seeking the welfare of the people. And our enemies do not want that. That is the reason why they try to ban us on YouTube. They try to ban us with the different platforms, and lie on us and say that we are about hating and this and that and the other.
 
-**[Zechariah 9:12](/bible/zechariah/9#v12)**  *[[50:53](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=3053s)]*
+**[Zechariah 9:12](/bible/zechariah/9#v12)**  *[[51:36](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=3096s)]*
 
 > <sup>[12](/bible/zechariah/9#v12)</sup> Turn you to the strong hold, ye prisoners of hope: even to day do I declare that I will render double unto thee;
 
@@ -205,7 +205,7 @@ Officer Carmela on Mississippi — Patient Saints Radio.
 
 - The stronghold is what is going to sustain us.
 
-**[Isaiah 33:6](/bible/isaiah/33#v6)**  *[[51:20](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=3080s)]*
+**[Isaiah 33:6](/bible/isaiah/33#v6)**  *[[51:51](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=3111s)]*
 
 > <sup>[6](/bible/isaiah/33#v6)</sup> And wisdom and knowledge shall be the stability of thy times, and strength of salvation: the fear of the Lord is his treasure.
 
@@ -215,7 +215,7 @@ Officer Carmela on Mississippi — Patient Saints Radio.
 
 - The only thing that is going to sustain us through these trials is the commandments. And the commandment is for us to gather together in unity and keep Christ's commandments.
 
-**[Revelation 14:12](/bible/revelation/14#v12)**  *[[51:54](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=3114s)]*
+**[Revelation 14:12](/bible/revelation/14#v12)**  *[[52:42](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=3162s)]*
 
 > <sup>[12](/bible/revelation/14#v12)</sup> Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.
 
@@ -225,7 +225,7 @@ Officer Carmela on Mississippi — Patient Saints Radio.
 
 - The Bible says it is a righteous thing to recompense tribulation to them that trouble you. So we want that, but we are civilised in going after it.
 
-**[Romans 12:18](/bible/romans/12#v18)**  *[[52:44](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=3164s)]*
+**[Romans 12:18](/bible/romans/12#v18)**  *[[53:24](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=3204s)]*
 
 > <sup>[18](/bible/romans/12#v18)</sup> If it be possible, as much as lieth in you, live peaceably with all men.
 
@@ -273,7 +273,7 @@ Situational awareness — the skit.
 
 - So make sure we are teaching our teenagers, our daughters, our kids to be mindful of their surroundings at all times. You still in that damn phone, girl — put that damn phone up. A little comic relief, but you get the point.
 
-**[Zechariah 9:12-13](/bible/zechariah/9#v12)**  *[[1:02:39](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=3759s)]*
+**[Zechariah 9:12-13](/bible/zechariah/9#v12)**  *[[1:02:47](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=3767s)]*
 
 > <sup>[12](/bible/zechariah/9#v12)</sup> Turn you to the strong hold, ye prisoners of hope: even to day do I declare that I will render double unto thee;
 >
@@ -293,7 +293,7 @@ Situational awareness — the skit.
 
 - The Most High is going to make the nation of Israel the sword of a mighty man. That is in the Psalms.
 
-**[Psalms 149:5-9](/bible/psalms/149#v5)**  *[[1:05:07](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=3907s)]*
+**[Psalms 149:5-9](/bible/psalms/149#v5)**  *[[1:05:46](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=3946s)]*
 
 > <sup>[5](/bible/psalms/149#v5)</sup> Let the saints be joyful in glory: let them sing aloud upon their beds.
 
@@ -329,7 +329,7 @@ Situational awareness — the skit.
 
 - So we are being patient. Now I am going to say something that is really going to blow the socks off of everything. Like you saw my sister walking around — even though it was a skit, a lot of our brothers and sisters going to get caught out here because they walking around here with their head in the tulips. Yes, we got the commandments of God. We better keep all that with us. But the commandments of God tell you how to move, tell you where to go and where not to go. You are sheep in the midst of wolves. Do you not recognise that?
 
-**[Luke 22:36](/bible/luke/22#v36)**  *[[1:11:05](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=4265s)]*
+**[Luke 22:36](/bible/luke/22#v36)**  *[[1:10:59](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=4259s)]*
 
 > <sup>[36](/bible/luke/22#v36)</sup> Then said he unto them, But now, he that hath a purse, let him take it, and likewise his scrip: and he that hath no sword, let him sell his garment, and buy one.
 
@@ -391,7 +391,7 @@ Reading from *From Babylon to Timbuktu*  *[[1:16:02](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from *They Stole It, But You Must Return It* by Dr. Richard Williams, Chapter Four, “What Did White America Do to the Black Father?”  *[[1:20:49](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=4849s)]*
+Reading from *They Stole It, But You Must Return It* by Dr. Richard Williams, Chapter Four, “What Did White America Do to the Black Father?”  *[[1:20:52](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=4852s)]*
 
 > Blacks came from a country where many men were warriors and family heads.
 
@@ -411,7 +411,7 @@ Reading from *They Stole It, But You Must Return It* by Dr. Richard Williams, Ch
 
 </div>
 
-**[2 Corinthians 2:15-16](/bible/2-corinthians/2#v15)**  *[[1:24:33](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=5073s)]*
+**[2 Corinthians 2:15-16](/bible/2-corinthians/2#v15)**  *[[1:24:54](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=5094s)]*
 
 > <sup>[15](/bible/2-corinthians/2#v15)</sup> For we are unto God a sweet savour of Christ, in them that are saved, and in them that perish:
 >
@@ -431,7 +431,7 @@ Reading from *They Stole It, But You Must Return It* by Dr. Richard Williams, Ch
 
 <div class="reading">
 
-Reading from *They Stole It, But You Must Return It* by Dr. Richard Williams, Chapter Four, continued  *[[1:27:41](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=5261s)]*
+Reading from *They Stole It, But You Must Return It* by Dr. Richard Williams, Chapter Four, continued  *[[1:27:47](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=5267s)]*
 
 > could bring the highest economic return for white America.
 
@@ -469,7 +469,7 @@ Reading from a book on the seasoning of slaves, the section “To Make a Slave�
 
 </div>
 
-**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[1:33:38](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=5618s)]*
+**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[1:33:39](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=5619s)]*
 
 > <sup>[7](/bible/ecclesiastes/7#v7)</sup> Surely oppression maketh a wise man mad; and a gift destroyeth the heart.
 
@@ -511,7 +511,7 @@ Reading from a book on the seasoning of slaves, the section “To Make a Slave�
 
 <div class="reading">
 
-Reading from a definition of drapetomania  *[[1:42:18](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=6138s)]*
+Reading from a definition of drapetomania  *[[1:42:30](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=6150s)]*
 
 > Drapetomania is a historical pseudoscientific diagnosis
 
@@ -527,7 +527,7 @@ Reading from a definition of drapetomania  *[[1:42:18](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from a book on the seasoning of slaves, the section “To Make a Slave”, continued  *[[1:43:29](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=6209s)]*
+Reading from a book on the seasoning of slaves, the section “To Make a Slave”, continued  *[[1:43:32](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=6212s)]*
 
 > It turned captive men into things, their captives into beasts. The wise slave master never took seriously the belief that my people were natural-born slaves.
 
@@ -565,7 +565,7 @@ Reading from a book on the seasoning of slaves, the section “To Make a Slave�
 
 </div>
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:51:14](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=6674s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:49:11](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=6551s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -679,7 +679,7 @@ Reading from a search result on *The Pit and the Pendulum*  *[[2:09:13](https://
 
 </div>
 
-**[Revelation 12:12](/bible/revelation/12#v12)**  *[[2:12:55](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=7975s)]*
+**[Revelation 12:12](/bible/revelation/12#v12)**  *[[2:13:10](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=7990s)]*
 
 > <sup>[12](/bible/revelation/12#v12)</sup> Therefore rejoice, ye heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time.
 
@@ -689,7 +689,7 @@ Reading from a search result on *The Pit and the Pendulum*  *[[2:09:13](https://
 
 - How does he know that he has but a short time? Because the numbers are increasing. That is why — the 144,000. That number is about to be reached. And every time another brother comes into the gospel and repents, and the Most High said, this is another one of my saints, this is another one of my saints — that number is closing in on him. So that pendulum is coming to cut his behind in two.
 
-**[Revelation 7:1-4](/bible/revelation/7#v1)**  *[[2:13:45](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=8025s)]*
+**[Revelation 7:1-4](/bible/revelation/7#v1)**  *[[2:14:03](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=8043s)]*
 
 > <sup>[1](/bible/revelation/7#v1)</sup> And after these things I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, nor on the sea, nor on any tree.
 >
@@ -757,7 +757,7 @@ J. Edgar Hoover: negro unity.
 
 <div class="reading">
 
-Reading from an NBC News article, *Trump claim brings new pain to relatives of lynching victims*  *[[2:22:34](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=8554s)]*
+Reading from an NBC News article, *Trump claim brings new pain to relatives of lynching victims*  *[[2:22:59](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=8579s)]*
 
 > President Donald Trump's claim that the impeachment inquiry is a lynching struck a painful chord for black people whose relatives died in racist lynchings.
 
@@ -865,7 +865,7 @@ Reading from the United Nations definition of genocide  *[[2:29:55](https://www.
 
 <div class="reading">
 
-Reading from a definition of soft genocide  *[[2:36:40](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=9400s)]*
+Reading from a definition of soft genocide  *[[2:36:42](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=9402s)]*
 
 > Soft genocide is a descriptive term used to characterize slow, indirect
 
@@ -945,7 +945,7 @@ The truth behind social media.
 
 - So all of this is done to keep you in a stupor, to keep you from being useful for the Lord.
 
-**[Zephaniah 2:2-3](/bible/zephaniah/2#v2)**  *[[2:47:54](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=10074s)]*
+**[Zephaniah 2:2-3](/bible/zephaniah/2#v2)**  *[[2:48:27](https://www.youtube.com/watch?v=RtKx6aQEzDM&t=10107s)]*
 
 > <sup>[2](/bible/zephaniah/2#v2)</sup> Before the decree bring forth, before the day pass as the chaff, before the fierce anger of the Lord come upon you, before the day of the Lord’s anger come upon you.
 >

@@ -69,7 +69,7 @@ The hell? Unprofitable children. Unprofitable. Now you all know some of your kid
 
 ## Scriptures Opened
 
-**[Proverbs 22:6](/bible/proverbs/22#v6)**  *[[13:01](https://www.youtube.com/watch?v=I3EWylin-Oo&t=781s)]*
+**[Proverbs 22:6](/bible/proverbs/22#v6)**  *[[13:09](https://www.youtube.com/watch?v=I3EWylin-Oo&t=789s)]*
 
 > <sup>[6](/bible/proverbs/22#v6)</sup> Train up a child in the way he should go: and when he is old, he will not depart from it.
 
@@ -77,7 +77,7 @@ The hell? Unprofitable children. Unprofitable. Now you all know some of your kid
 
 - Sometimes your child makes a decision as they get older. They become teenagers. They become adults at twenty. They will say, I do not want to follow that way. But that is their decision.
 
-**[Proverbs 20:11](/bible/proverbs/20#v11)**  *[[13:37](https://www.youtube.com/watch?v=I3EWylin-Oo&t=817s)]*
+**[Proverbs 20:11](/bible/proverbs/20#v11)**  *[[13:41](https://www.youtube.com/watch?v=I3EWylin-Oo&t=821s)]*
 
 > <sup>[11](/bible/proverbs/20#v11)</sup> Even a child is known by his doings, whether his work be pure, and whether it be right.
 
@@ -91,7 +91,7 @@ The hell? Unprofitable children. Unprofitable. Now you all know some of your kid
 
 - The thing that gets me is when parents lie for their kids. When parents make believe they did not know that daughter was a hoochie mama. They did not know that boy was a thief. You knew that boy was a thief. Hell, he is stealing from you. Now he come to congregation, he is stealing. He at school, he is stealing. But I did not know. No, you did know. You saw all the signs. You have seen your kids. People have told you about your child. And the women — people have complained to you about your kid. And you, oh no, I do not hear nothing. No, no, no, no, no.
 
-**[Sirach 26:10](/bible/sirach/26#v10)**  *[[15:28](https://www.youtube.com/watch?v=I3EWylin-Oo&t=928s)]*
+**[Sirach 26:10](/bible/sirach/26#v10)**  *[[15:45](https://www.youtube.com/watch?v=I3EWylin-Oo&t=945s)]*
 
 > <sup>[10](/bible/sirach/26#v10)</sup> If thy daughter be shameless, keep her in straitly, lest she abuse herself through overmuch liberty.
 
@@ -101,7 +101,7 @@ The hell? Unprofitable children. Unprofitable. Now you all know some of your kid
 
 - Our forefathers were not perfect men or perfect women. They let their daughter Dinah just walk around and she got snatched up by a Hamite.
 
-**[Sirach 16:1-3](/bible/sirach/16#v1)**  *[[16:18](https://www.youtube.com/watch?v=I3EWylin-Oo&t=978s)]*
+**[Sirach 16:1-3](/bible/sirach/16#v1)**  *[[16:32](https://www.youtube.com/watch?v=I3EWylin-Oo&t=992s)]*
 
 > <sup>[1](/bible/sirach/16#v1)</sup> Desire not a multitude of unprofitable children, neither delight in ungodly sons.
 >
@@ -121,7 +121,7 @@ The hell? Unprofitable children. Unprofitable. Now you all know some of your kid
 
 - And better it is to die without children. It is better to die without ever having children than to have them that are ungodly. Than to have a bunch of ungodly kids. Why? Because they are going to bring shame to you. They will bring shame to you. You will be all on the news.
 
-**[Job 1:1-5](/bible/job/1#v1)**  *[[21:49](https://www.youtube.com/watch?v=I3EWylin-Oo&t=1309s)]*
+**[Job 1:1-5](/bible/job/1#v1)**  *[[22:06](https://www.youtube.com/watch?v=I3EWylin-Oo&t=1326s)]*
 
 > <sup>[1](/bible/job/1#v1)</sup> There was a man in the land of Uz, whose name was Job; and that man was perfect and upright, and one that feared God, and eschewed evil.
 >
@@ -145,7 +145,7 @@ The hell? Unprofitable children. Unprofitable. Now you all know some of your kid
 
 - Now, there is something very odd about that. Job was sending up sacrifices, saying, perhaps my sons have sinned. Job knew exactly what his kids were doing. Watch.
 
-**[Job 1:18-19](/bible/job/1#v18)**  *[[23:26](https://www.youtube.com/watch?v=I3EWylin-Oo&t=1406s)]*
+**[Job 1:18-19](/bible/job/1#v18)**  *[[23:29](https://www.youtube.com/watch?v=I3EWylin-Oo&t=1409s)]*
 
 > <sup>[18](/bible/job/1#v18)</sup> While he was yet speaking, there came also another, and said, Thy sons and thy daughters were eating and drinking wine in their eldest brother’s house:
 >
@@ -157,7 +157,7 @@ The hell? Unprofitable children. Unprofitable. Now you all know some of your kid
 
 - Now watch this.
 
-**[Job 7:20-21](/bible/job/7#v20)**  *[[24:03](https://www.youtube.com/watch?v=I3EWylin-Oo&t=1443s)]*
+**[Job 7:20-21](/bible/job/7#v20)**  *[[24:09](https://www.youtube.com/watch?v=I3EWylin-Oo&t=1449s)]*
 
 > <sup>[20](/bible/job/7#v20)</sup> I have sinned; what shall I do unto thee, O thou preserver of men? why hast thou set me as a mark against thee, so that I am a burden to myself?
 >
@@ -191,7 +191,7 @@ The hell? Unprofitable children. Unprofitable. Now you all know some of your kid
 
 - You all see that? Everybody knew what Job's children were doing. And that is why Job was sacrificing. But he turned a blind eye to it. Maybe they cursed God while they were drunk and drinking. Job knew what they was doing.
 
-**[1 Samuel 1:3](/bible/1-samuel/1#v3)**  *[[25:24](https://www.youtube.com/watch?v=I3EWylin-Oo&t=1524s)]*
+**[1 Samuel 1:3](/bible/1-samuel/1#v3)**  *[[25:39](https://www.youtube.com/watch?v=I3EWylin-Oo&t=1539s)]*
 
 > <sup>[3](/bible/1-samuel/1#v3)</sup> And this man went up out of his city yearly to worship and to sacrifice unto the Lord of hosts in Shiloh. And the two sons of Eli, Hophni and Phinehas, the priests of the Lord, were there.
 
@@ -199,7 +199,7 @@ The hell? Unprofitable children. Unprofitable. Now you all know some of your kid
 
 - So the high priest Eli had two sons named Hophni and Phinehas. Watch this.
 
-**[1 Samuel 2:12](/bible/1-samuel/2#v12)**  *[[26:01](https://www.youtube.com/watch?v=I3EWylin-Oo&t=1561s)]*
+**[1 Samuel 2:12](/bible/1-samuel/2#v12)**  *[[26:09](https://www.youtube.com/watch?v=I3EWylin-Oo&t=1569s)]*
 
 > <sup>[12](/bible/1-samuel/2#v12)</sup> Now the sons of Eli were sons of Belial; they knew not the Lord.
 
@@ -207,7 +207,7 @@ The hell? Unprofitable children. Unprofitable. Now you all know some of your kid
 
 - See that? The high priest's sons were children of Belial, meaning wicked kids. They were wicked sons.
 
-**[1 Samuel 2:22-24](/bible/1-samuel/2#v22)**  *[[26:19](https://www.youtube.com/watch?v=I3EWylin-Oo&t=1579s)]*
+**[1 Samuel 2:22-24](/bible/1-samuel/2#v22)**  *[[26:22](https://www.youtube.com/watch?v=I3EWylin-Oo&t=1582s)]*
 
 > <sup>[22](/bible/1-samuel/2#v22)</sup> Now Eli was very old, and heard all that his sons did unto all Israel; and how they lay with the women that assembled at the door of the tabernacle of the congregation.
 >
@@ -223,7 +223,7 @@ The hell? Unprofitable children. Unprofitable. Now you all know some of your kid
 
 - Now watch this.
 
-**[1 Samuel 2:15-16](/bible/1-samuel/2#v15)**  *[[27:02](https://www.youtube.com/watch?v=I3EWylin-Oo&t=1622s)]*
+**[1 Samuel 2:15-16](/bible/1-samuel/2#v15)**  *[[27:07](https://www.youtube.com/watch?v=I3EWylin-Oo&t=1627s)]*
 
 > <sup>[15](/bible/1-samuel/2#v15)</sup> Also before they burnt the fat, the priest’s servant came, and said to the man that sacrificed, Give flesh to roast for the priest; for he will not have sodden flesh of thee, but raw.
 >

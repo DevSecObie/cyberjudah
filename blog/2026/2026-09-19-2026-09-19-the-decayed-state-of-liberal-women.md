@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "mental-health", "women"]
 
 ## Introduction
 
-*[[6:05](https://www.youtube.com/watch?v=8g97RjyrRSE&t=365s)]* Blessings. Happy Sabbath. But today I'm going to touch on the decayed state of these liberal women. As I said, I think Netanyahu just signed, trying to sign some law trying to take away people's citizenship if they speak against Israel and so forth, you know. Look, it seems like that the war in Russia and Ukraine might expand to Europe. Okay, so hey, I keep telling you all the times that we are living in. We keep letting you all know these is the last days. Society is going to change. Everything is going to change. Things going to get worse and worse and worse. What time we are living in, brothers and sisters? What does the Bible call it? The beginning of sorrows. It's enough sorrow and pain coming on this earth, man.
+*[[6:58](https://www.youtube.com/watch?v=8g97RjyrRSE&t=418s)]* Blessings. Happy Sabbath. But today I'm going to touch on the decayed state of these liberal women. As I said, I think Netanyahu just signed, trying to sign some law trying to take away people's citizenship if they speak against Israel and so forth, you know. Look, it seems like that the war in Russia and Ukraine might expand to Europe. Okay, so hey, I keep telling you all the times that we are living in. We keep letting you all know these is the last days. Society is going to change. Everything is going to change. Things going to get worse and worse and worse. What time we are living in, brothers and sisters? What does the Bible call it? The beginning of sorrows. It's enough sorrow and pain coming on this earth, man.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from Wisdom for the week  *[[10:30](https://www.youtube.com/watch?v=8g97RjyrRSE&t=630s)]*
+Reading from Wisdom for the week  *[[10:47](https://www.youtube.com/watch?v=8g97RjyrRSE&t=647s)]*
 
 > A king kept two horses. One he fed every day and never rode. The other he rode every day through rain and stone. The fed horse grew heavy and beautiful. The ridden horse grew thin and scarred. Then war came. The king went to the stable and chose. He rode the thin one. The beautiful horse was left behind. Comfort makes you look strong. Struggle makes you be strong. Your hard days aren't punishment. They're training.
 
@@ -36,7 +36,7 @@ Reading from Wisdom for the week  *[[10:30](https://www.youtube.com/watch?v=8g97
 </div>
 
 
-**[James 1:2-4](/bible/james/1#v2)**  *[[13:00](https://www.youtube.com/watch?v=8g97RjyrRSE&t=780s)]*
+**[James 1:2-4](/bible/james/1#v2)**  *[[13:41](https://www.youtube.com/watch?v=8g97RjyrRSE&t=821s)]*
 
 > <sup>[2](/bible/james/1#v2)</sup> My brethren, count it all joy when ye fall into divers temptations;
 
@@ -51,7 +51,7 @@ Reading from Wisdom for the week  *[[10:30](https://www.youtube.com/watch?v=8g97
 - But let patience have her perfect work: So when you go through struggles, you learn to become a better person. God put you through struggles, different struggles in life, to mold you and to train you and to train your spirit.
 
 
-**[Sirach 2:5](/bible/sirach/2#v5)**  *[[14:33](https://www.youtube.com/watch?v=8g97RjyrRSE&t=873s)]*
+**[Sirach 2:5](/bible/sirach/2#v5)**  *[[14:36](https://www.youtube.com/watch?v=8g97RjyrRSE&t=876s)]*
 
 > <sup>[5](/bible/sirach/2#v5)</sup> For gold is tried in the fire, and acceptable men in the furnace of adversity.
 
@@ -62,7 +62,7 @@ Reading from Wisdom for the week  *[[10:30](https://www.youtube.com/watch?v=8g97
 - It says that hard times create strong men, and strong men create good times, and good times, meaning comforts, it creates what? Weak men. So the brother that struggle, the brother that go through hard things, guess what? It make him stronger. The brother that's comfortable, and the good time and so forth, guess what? It make you weak.
 
 
-**[Matthew 18:1-4](/bible/matthew/18#v1)**  *[[15:30](https://www.youtube.com/watch?v=8g97RjyrRSE&t=930s)]*
+**[Matthew 18:1-4](/bible/matthew/18#v1)**  *[[16:00](https://www.youtube.com/watch?v=8g97RjyrRSE&t=960s)]*
 
 > <sup>[1](/bible/matthew/18#v1)</sup> At the same time came the disciples unto Jesus, saying, Who is the greatest in the kingdom of heaven?
 
@@ -85,7 +85,7 @@ Reading from Wisdom for the week  *[[10:30](https://www.youtube.com/watch?v=8g97
 > <sup>[4](/bible/matthew/18#v4)</sup> Whosoever therefore shall humble himself as this little child, the same is greatest in the kingdom of heaven.
 
 
-**[Luke 22:31-32](/bible/luke/22#v31)**  *[[21:20](https://www.youtube.com/watch?v=8g97RjyrRSE&t=1280s)]*
+**[Luke 22:31-32](/bible/luke/22#v31)**  *[[21:32](https://www.youtube.com/watch?v=8g97RjyrRSE&t=1292s)]*
 
 > <sup>[31](/bible/luke/22#v31)</sup> And the Lord said, Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat:
 >
@@ -96,25 +96,25 @@ Reading from Wisdom for the week  *[[10:30](https://www.youtube.com/watch?v=8g97
 - So the point I want here is that even at that time, Peter was not converted as yet. Okay, conversion take time. Okay, when we read about the apostles, what they had become, okay, it took time for them to become the person that they became. Okay, they became great leaders. But in the beginning, guess what? They were what? Students. And they had to learn what? They had to learn humility. They had to learn to get rid of pride. All of that they had to learn in the beginning. They had to be converted.
 
 
-*[[22:35](https://www.youtube.com/watch?v=8g97RjyrRSE&t=1355s)]* **In The News: The class thumbnail video: "The decayed state of the liberal women. Rise up, ye women that are at ease."** — Brothers read my mind where I'm going to go with the lesson.
+*[[24:16](https://www.youtube.com/watch?v=8g97RjyrRSE&t=1456s)]* **In The News: The class thumbnail video: "The decayed state of the liberal women. Rise up, ye women that are at ease."** — Brothers read my mind where I'm going to go with the lesson.
 
-*[[24:41](https://www.youtube.com/watch?v=8g97RjyrRSE&t=1481s)]* So the decayed state of liberal women. Now some things I'm going to touch on, some of you sisters going to get offended, you know, but you need it. Our people been lied to. Our people been destroyed. And what you all must understand is what you have been taught, and your way of thinking here in Babylon, is wrong. It's wrong and it's off. Now for the last sixty years, for the last sixty years, after Lyndon B. Johnson gave the civil rights, we got civil rights and so forth, there was a war. There have been a war going on for the last sixty years. And that war was to destroy the black community, okay? To destroy us. And they were successful, to an extent, in destroying our people. They were very successful, okay? Ever since the sixties, think about it. Ever since the sixties, a war, the war was waged on our mothers, it was waged on our sisters.
+*[[24:20](https://www.youtube.com/watch?v=8g97RjyrRSE&t=1460s)]* So the decayed state of liberal women. Now some things I'm going to touch on, some of you sisters going to get offended, you know, but you need it. Our people been lied to. Our people been destroyed. And what you all must understand is what you have been taught, and your way of thinking here in Babylon, is wrong. It's wrong and it's off. Now for the last sixty years, for the last sixty years, after Lyndon B. Johnson gave the civil rights, we got civil rights and so forth, there was a war. There have been a war going on for the last sixty years. And that war was to destroy the black community, okay? To destroy us. And they were successful, to an extent, in destroying our people. They were very successful, okay? Ever since the sixties, think about it. Ever since the sixties, a war, the war was waged on our mothers, it was waged on our sisters.
 
-*[[26:00](https://www.youtube.com/watch?v=8g97RjyrRSE&t=1560s)]* When you examine your life and the way that you think, and how you think and so forth, the civil rights and democracy and liberal, that liberal way of thinking, it have destroyed them generations. It have destroyed mothers. It have destroyed daughters, and it have destroyed children. Those three, I put it as three generations. Them three generations. A lot of daughters out there right now is destroyed. Women in their twenties is destroyed. A lot of women in their thirties and forties is destroyed. A lot of women in their sixties and seventies, they are destroyed mentally. I want all of you all to think about it. All you brothers, think about it. Think about your mother. Is your mother divorced? Is your mother living by herself? How many husband did your mother have? Those of you brothers that might be in your forties like me: my mother was divorced. She was divorced. She divorced my father when I was young. And she remarried two other times. Guess what? My grandmother only was married once. You feel what I'm saying? And my grandmother was born in 1919, before all that civil rights liberal garbage.
+*[[26:30](https://www.youtube.com/watch?v=8g97RjyrRSE&t=1590s)]* When you examine your life and the way that you think, and how you think and so forth, the civil rights and democracy and liberal, that liberal way of thinking, it have destroyed them generations. It have destroyed mothers. It have destroyed daughters, and it have destroyed children. Those three, I put it as three generations. Them three generations. A lot of daughters out there right now is destroyed. Women in their twenties is destroyed. A lot of women in their thirties and forties is destroyed. A lot of women in their sixties and seventies, they are destroyed mentally. I want all of you all to think about it. All you brothers, think about it. Think about your mother. Is your mother divorced? Is your mother living by herself? How many husband did your mother have? Those of you brothers that might be in your forties like me: my mother was divorced. She was divorced. She divorced my father when I was young. And she remarried two other times. Guess what? My grandmother only was married once. You feel what I'm saying? And my grandmother was born in 1919, before all that civil rights liberal garbage.
 
-*[[27:46](https://www.youtube.com/watch?v=8g97RjyrRSE&t=1666s)]* Even my sisters, some of you sisters that's my age, you might be in your forties. How many kids you got? Are you married? You got kids and you're not married. You probably was married when you was young, but you are divorced. Why are you divorced? What happened to our people? Because before the sixties, that wasn't happening. Is a war that's being waged against us. And these young girls, look how you see how they move. They killing babies, having abortions. And hey, you know, our women, their mind have decayed. Our women, they have been taught liberal garbage, and Esau is using them to destroy the black community.
+*[[28:18](https://www.youtube.com/watch?v=8g97RjyrRSE&t=1698s)]* Even my sisters, some of you sisters that's my age, you might be in your forties. How many kids you got? Are you married? You got kids and you're not married. You probably was married when you was young, but you are divorced. Why are you divorced? What happened to our people? Because before the sixties, that wasn't happening. Is a war that's being waged against us. And these young girls, look how you see how they move. They killing babies, having abortions. And hey, you know, our women, their mind have decayed. Our women, they have been taught liberal garbage, and Esau is using them to destroy the black community.
 
-*[[29:53](https://www.youtube.com/watch?v=8g97RjyrRSE&t=1793s)]* But you know what a lot of these sisters going to say? You know what a lot of them say? "It's his fault. He wasn't right. He was evil." You know, that's what a lot of women say, right? But in the beginning they were telling him how much they love him, and they spread their leg for him and all of that, and have all them kids by him. But now she got rid of him, and she want to start over again, and she's looking for a new husband. That way of thinking is a liberal way of thinking, and it's wrong. No matter what, once you marry a man, no matter what you and that man go through, you don't supposed to leave him. Because sometime the brother might not be treating you right. But guess what? You still got to work through that. A lot of these women, they leave their husband and they become single parents. As I said, it been happening for three generations now. Our mothers is destroyed, because my mother, she was a single mother. You all have kids for men, and you not marrying these men. You baby mamas. Okay, a lot of sisters my age, they are baby mamas. You not marrying the men. All they do, they promiscuous.
+*[[29:50](https://www.youtube.com/watch?v=8g97RjyrRSE&t=1790s)]* But you know what a lot of these sisters going to say? You know what a lot of them say? "It's his fault. He wasn't right. He was evil." You know, that's what a lot of women say, right? But in the beginning they were telling him how much they love him, and they spread their leg for him and all of that, and have all them kids by him. But now she got rid of him, and she want to start over again, and she's looking for a new husband. That way of thinking is a liberal way of thinking, and it's wrong. No matter what, once you marry a man, no matter what you and that man go through, you don't supposed to leave him. Because sometime the brother might not be treating you right. But guess what? You still got to work through that. A lot of these women, they leave their husband and they become single parents. As I said, it been happening for three generations now. Our mothers is destroyed, because my mother, she was a single mother. You all have kids for men, and you not marrying these men. You baby mamas. Okay, a lot of sisters my age, they are baby mamas. You not marrying the men. All they do, they promiscuous.
 
-*[[31:39](https://www.youtube.com/watch?v=8g97RjyrRSE&t=1899s)]* Why is this happening? It was warfare. They brought Section 8 in our community. They give the woman Section 8 for the woman to think that, yo, I don't need no men no more. They give you sisters jobs, high-paying jobs. Okay, you went to college, you got a college degree, and nothing is wrong with having a college degree and having an education and making money. If you could make money, make money. But when women make money, they leave. They take it as, I don't need a man. This is how liberal women think. "You can't tell me nothing." So now you don't want your man to guide you and rule over you as God commanded, or tell you what to do. You and him get into an argument. "I'm leaving." "I'm making enough money to take care of myself." So that's the warfare that been going on, that been destroying the black community. A lot of you women, you all have that liberal way of thinking, the liberal ideals, that feminism, all of that crap.
+*[[31:49](https://www.youtube.com/watch?v=8g97RjyrRSE&t=1909s)]* Why is this happening? It was warfare. They brought Section 8 in our community. They give the woman Section 8 for the woman to think that, yo, I don't need no men no more. They give you sisters jobs, high-paying jobs. Okay, you went to college, you got a college degree, and nothing is wrong with having a college degree and having an education and making money. If you could make money, make money. But when women make money, they leave. They take it as, I don't need a man. This is how liberal women think. "You can't tell me nothing." So now you don't want your man to guide you and rule over you as God commanded, or tell you what to do. You and him get into an argument. "I'm leaving." "I'm making enough money to take care of myself." So that's the warfare that been going on, that been destroying the black community. A lot of you women, you all have that liberal way of thinking, the liberal ideals, that feminism, all of that crap.
 
 *[[32:50](https://www.youtube.com/watch?v=8g97RjyrRSE&t=1970s)]* **In The News: Dr. Umar Johnson on the women's liberation movement pulling black women out of the Black Panther Party after Dr. King was killed** — So, what can we do, brothers and sisters? Because it's up to us to change the mind state of our people. Wasn't we united before, before the civil rights? We were united. But that's why I tell you all, was warfare going on. Was warfare to divide the black household.
 
-*[[36:35](https://www.youtube.com/watch?v=8g97RjyrRSE&t=2195s)]* Now, what I could tell you all is, hey, a lot of sisters, a lot of you sisters that trust in the white men during the civil rights, y'all went, he gave y'all degrees and so forth. Now, a lot of y'all, a lot of women is losing their jobs. Okay? A lot of women, you independent womans that says you don't need no man, it's hard for you to get a job now. Okay. So, all that civil rights stuff, the liberal stuff that these liberals was pushing for the last sixty years, it's coming to an end. It's coming to an end. And that liberal stuff that they've been pushing, that's what helped decay the black woman. It separated her from her men, and make her hate her children, hate having kids, and chasing a career.
+*[[36:52](https://www.youtube.com/watch?v=8g97RjyrRSE&t=2212s)]* Now, what I could tell you all is, hey, a lot of sisters, a lot of you sisters that trust in the white men during the civil rights, y'all went, he gave y'all degrees and so forth. Now, a lot of y'all, a lot of women is losing their jobs. Okay? A lot of women, you independent womans that says you don't need no man, it's hard for you to get a job now. Okay. So, all that civil rights stuff, the liberal stuff that these liberals was pushing for the last sixty years, it's coming to an end. It's coming to an end. And that liberal stuff that they've been pushing, that's what helped decay the black woman. It separated her from her men, and make her hate her children, hate having kids, and chasing a career.
 
-*[[37:25](https://www.youtube.com/watch?v=8g97RjyrRSE&t=2245s)]* So now, as I said, for the last sixty years war have been being waged on the black community, right? And the war that was being waged on us, they've been exploiting our weakness, right? What is our weakness? What is the black man weakness that Esau been exploiting? What is the black man weakness? **A brother:** The black man's weakness is the black woman. Okay, that's our weakness. Y'all understand? That's black man weakness, is woman. The black woman. That's your weakness. Yes. And guess who understand that? The white man. Okay.
+*[[37:46](https://www.youtube.com/watch?v=8g97RjyrRSE&t=2266s)]* So now, as I said, for the last sixty years war have been being waged on the black community, right? And the war that was being waged on us, they've been exploiting our weakness, right? What is our weakness? What is the black man weakness that Esau been exploiting? What is the black man weakness? **A brother:** The black man's weakness is the black woman. Okay, that's our weakness. Y'all understand? That's black man weakness, is woman. The black woman. That's your weakness. Yes. And guess who understand that? The white man. Okay.
 
-**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[38:33](https://www.youtube.com/watch?v=8g97RjyrRSE&t=2313s)]*
+**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[38:59](https://www.youtube.com/watch?v=8g97RjyrRSE&t=2339s)]*
 
 > <sup>[7](/bible/1-peter/3#v7)</sup> Likewise, ye husbands, dwell with them according to knowledge, giving honour unto the wife, as unto the weaker vessel, and as being heirs together of the grace of life; that your prayers be not hindered.
 
@@ -137,7 +137,7 @@ Reading from Wisdom for the week  *[[10:30](https://www.youtube.com/watch?v=8g97
 - So a strong woman will support her husband. An independent woman, guess what she will do. She will oppress her husband. She will argue with him. She wouldn't want to listen to him. And she going to ultimately leave him, trying to seek happiness. So, that's the difference between a strong woman and an independent woman. A strong woman, and the independent woman is the liberal woman, which a lot of you sisters, you all grew up with that way of thinking. You all grew up with that way of thinking, and your mother taught you that way of thinking. Not your grandmother. She was good. Your grandmother was good, before the sixties. But you see all these women that been around from 1960s to now, for these last couple decades, they are destroyed. Their mind is destroyed. You're going to find one, two, one, two that think, you know, but the majority of these women, their mind is destroyed.
 
 
-**[Wisdom of Solomon 14:22-25](/bible/wisdom-of-solomon/14#v22)**  *[[44:10](https://www.youtube.com/watch?v=8g97RjyrRSE&t=2650s)]*
+**[Wisdom of Solomon 14:22-25](/bible/wisdom-of-solomon/14#v22)**  *[[44:52](https://www.youtube.com/watch?v=8g97RjyrRSE&t=2692s)]*
 
 > <sup>[22](/bible/wisdom-of-solomon/14#v22)</sup> Moreover this was not enough for them, that they erred in the knowledge of God; but whereas they lived in the great war of ignorance, those so great plagues called they peace.
 
@@ -164,7 +164,7 @@ Reading from Wisdom for the week  *[[10:30](https://www.youtube.com/watch?v=8g97
 - corruption, unfaithfulness, tumults, perjury: So all of these things take place because of what? Because of these liberal ideas, these liberal women following Christianity, following no father in the house rule and all of that.
 
 
-**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[49:37](https://www.youtube.com/watch?v=8g97RjyrRSE&t=2977s)]*
+**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[50:30](https://www.youtube.com/watch?v=8g97RjyrRSE&t=3030s)]*
 
 > <sup>[12](/bible/isaiah/3#v12)</sup> As for my people, children are their oppressors, and women rule over them. O my people, they which lead thee cause thee to err, and destroy the way of thy paths.
 
@@ -207,7 +207,7 @@ Reading from Wisdom for the week  *[[10:30](https://www.youtube.com/watch?v=8g97
 - For the worshipping of idols not to be named: All of this is from the worshiping of idols. That's why I says it start with Christianity, democracy, and being a damn liberal. All of that fall under one. Because all of these liberal womanist Christians, okay, from the worshiping of idols, not to be named, is the beginning, the cause and the end of all evil. That's why there's so much evil in the black community, because we worship idols. We worship white Jesus. We worship idolatry, which is Christianity. White Jesus. That's why there's so much problems in our community. So now we hate ourselves. We hate our people. Okay, Christianity tell you you could be promiscuous. You could divorce. And, you know, yeah, man, you could be a homosexual.
 
 
-**[Ezekiel 13:17](/bible/ezekiel/13#v17)**  *[[1:00:37](https://www.youtube.com/watch?v=8g97RjyrRSE&t=3637s)]*
+**[Ezekiel 13:17](/bible/ezekiel/13#v17)**  *[[1:00:49](https://www.youtube.com/watch?v=8g97RjyrRSE&t=3649s)]*
 
 > <sup>[17](/bible/ezekiel/13#v17)</sup> Likewise, thou son of man, set thy face against the daughters of thy people, which prophesy out of their own heart; and prophesy thou against them,
 
@@ -222,7 +222,7 @@ Reading from Wisdom for the week  *[[10:30](https://www.youtube.com/watch?v=8g97
 
 *[[1:05:31](https://www.youtube.com/watch?v=8g97RjyrRSE&t=3931s)]* **In The News: A woman who left a husband paying all the bills, to find clarity for herself** — This is the state of mind of the decayed black woman. You have a man, he paying all the bills, taking care of you and the family, but you like, "Oh, he's not enough. I'm not satisfied. I need to find myself and I need clarity." A woman — I'm telling you all, this is how these dumb, stupid black women think today. These liberal women. And guess what? I know you sisters did the same, but you have repented. You know, you left your husband. Okay? Because you thought was some better out there. Okay? Get to find out was no better out there. This next man you marry, he did the same thing the man you leave did. He did the same thing to you.
 
-*[[1:07:35](https://www.youtube.com/watch?v=8g97RjyrRSE&t=4055s)]* **In The News: A man saying you cannot make these women happy** — That's some good stuff right there. You want a woman that going to help you build the kingdom. You understand? You want a woman that going to help build your dreams. You feel what I'm saying? That going to help you establish the kingdom of heaven. She's a help meet. Now, a lot of sisters, they don't want to take accountability. They don't want no responsibility. We got a lot of work to do, brothers.
+*[[1:07:29](https://www.youtube.com/watch?v=8g97RjyrRSE&t=4049s)]* **In The News: A man saying you cannot make these women happy** — That's some good stuff right there. You want a woman that going to help you build the kingdom. You understand? You want a woman that going to help build your dreams. You feel what I'm saying? That going to help you establish the kingdom of heaven. She's a help meet. Now, a lot of sisters, they don't want to take accountability. They don't want no responsibility. We got a lot of work to do, brothers.
 
 **[Genesis 2:18](/bible/genesis/2#v18)**  *[[1:08:30](https://www.youtube.com/watch?v=8g97RjyrRSE&t=4110s)]*
 
@@ -233,7 +233,7 @@ Reading from Wisdom for the week  *[[10:30](https://www.youtube.com/watch?v=8g97
 
 *[[1:09:18](https://www.youtube.com/watch?v=8g97RjyrRSE&t=4158s)]* **In The News: A woman of thirty-one divorcing her husband of thirteen years because she fell out of love** — So, I'm telling you, that's — you see how she thinking? She leave her husband. She with this brother ever since eighteen, because "we outgrew. "We grew past each other. We outgrew each other. I know what that — she outgrew him. That's the liberal way of thinking. That's how you liberal. That's what the civil rights did to our people. If that is happening across the board in the black community, what you think going to happen? You have households with sons being grown up, no father in the house. Sons without fathers. You got baby mama. You all understand what I'm saying? And these things help destroy a community.
 
-**[Isaiah 32:5-6](/bible/isaiah/32#v5)**  *[[1:12:47](https://www.youtube.com/watch?v=8g97RjyrRSE&t=4367s)]*
+**[Isaiah 32:5-6](/bible/isaiah/32#v5)**  *[[1:12:56](https://www.youtube.com/watch?v=8g97RjyrRSE&t=4376s)]*
 
 > <sup>[5](/bible/isaiah/32#v5)</sup> The vile person shall be no more called liberal, nor the churl said to be bountiful.
 
@@ -246,11 +246,11 @@ Reading from Wisdom for the week  *[[10:30](https://www.youtube.com/watch?v=8g97
 - to practise hypocrisy: To practice hypocrisy, because they are a bunch of hypocrites. They are a bunch of hypocrites. And everything these liberals set up, it's against God.
 
 
-*[[1:13:43](https://www.youtube.com/watch?v=8g97RjyrRSE&t=4423s)]* Now, what does the word liberal mean? You sisters, you say you want to be liberated. The white man have told you that you are liberated from your man. You don't listen to him. You the only woman that want to be liberated from your man. It make no damn sense.
+*[[1:14:05](https://www.youtube.com/watch?v=8g97RjyrRSE&t=4445s)]* Now, what does the word liberal mean? You sisters, you say you want to be liberated. The white man have told you that you are liberated from your man. You don't listen to him. You the only woman that want to be liberated from your man. It make no damn sense.
 
 <div class="reading">
 
-Reading from Liberal, defined  *[[1:13:43](https://www.youtube.com/watch?v=8g97RjyrRSE&t=4423s)]*
+Reading from Liberal, defined  *[[1:14:48](https://www.youtube.com/watch?v=8g97RjyrRSE&t=4488s)]*
 
 > Liberal. Number one: inclined to be open to ideas and ways of behaving that are not conventional or traditional.
 
@@ -263,7 +263,7 @@ Reading from Liberal, defined  *[[1:13:43](https://www.youtube.com/watch?v=8g97R
 </div>
 
 
-**[Isaiah 32:7-9](/bible/isaiah/32#v7)**  *[[1:17:08](https://www.youtube.com/watch?v=8g97RjyrRSE&t=4628s)]*
+**[Isaiah 32:7-9](/bible/isaiah/32#v7)**  *[[1:17:36](https://www.youtube.com/watch?v=8g97RjyrRSE&t=4656s)]*
 
 > <sup>[7](/bible/isaiah/32#v7)</sup> The instruments also of the churl are evil: he deviseth wicked devices to destroy the poor with lying words, even when the needy speaketh right.
 
@@ -284,7 +284,7 @@ Reading from Liberal, defined  *[[1:13:43](https://www.youtube.com/watch?v=8g97R
 
 <div class="reading">
 
-Reading from Lindsay Clancy  *[[1:20:27](https://www.youtube.com/watch?v=8g97RjyrRSE&t=4827s)]*
+Reading from Lindsay Clancy  *[[1:21:09](https://www.youtube.com/watch?v=8g97RjyrRSE&t=4869s)]*
 
 > The woman is named Lindsay Clancy. The incident: she was charged with strangling her three young children, Cora, 5, Dawson, 3, and Callan, 8 months, in Duxbury, Massachusetts. The defense: her defense attorneys argued that she suffered from severe postpartum psychosis and should not be held criminally responsible.
 
@@ -307,9 +307,9 @@ Reading from Lindsay Clancy  *[[1:20:27](https://www.youtube.com/watch?v=8g97Rjy
 
 *[[1:36:02](https://www.youtube.com/watch?v=8g97RjyrRSE&t=5762s)]* **In The News: Clancy in court as the medical examiner testifies** — Don't believe these women when they cry, man. Don't give a crap about all your tears. You don't murder three of your kids. Your three kids, and you crying. So, brothers, don't be falling for these women and their tears. Shut the hell up. You going to jail. You killed them babies, you know.
 
-*[[1:36:49](https://www.youtube.com/watch?v=8g97RjyrRSE&t=5809s)]* **In The News: Supporters of Lindsay Clancy in pink outside the courthouse** — But let me tell you all something. The reason why a lot of you black women, and you women, support what Lindsay Clancy did: because a lot of y'all is the same damn way, man. A lot of you women been killing your babies in these abortion clinics. Y'all is the same damn way. Damn. That's why a lot of you are supporters and blame it on postpartum.
+*[[1:36:45](https://www.youtube.com/watch?v=8g97RjyrRSE&t=5805s)]* **In The News: Supporters of Lindsay Clancy in pink outside the courthouse** — But let me tell you all something. The reason why a lot of you black women, and you women, support what Lindsay Clancy did: because a lot of y'all is the same damn way, man. A lot of you women been killing your babies in these abortion clinics. Y'all is the same damn way. Damn. That's why a lot of you are supporters and blame it on postpartum.
 
-**[Ezekiel 16:44-45](/bible/ezekiel/16#v44)**  *[[1:38:09](https://www.youtube.com/watch?v=8g97RjyrRSE&t=5889s)]*
+**[Ezekiel 16:44-45](/bible/ezekiel/16#v44)**  *[[1:38:17](https://www.youtube.com/watch?v=8g97RjyrRSE&t=5897s)]*
 
 - Remember I said a lot of you black women is just like Lindsay Clancy. She ain't lying. You hate your kids. You hate your kids, and you murderers, committing abortions, going Planned Parenthood and killing your kids. You just like her.
 
@@ -322,7 +322,7 @@ Reading from Lindsay Clancy  *[[1:20:27](https://www.youtube.com/watch?v=8g97Rjy
 - that lotheth her husband and her children: That's the black woman. That hate her husband. This is why there is so much divorce in our community today, because our sisters hate their husbands. Y'all understand? These liberal women hate their husbands. And she hate her children. That's what you see taking place. These women hate their husbands and they hate their children.
 
 
-**[Psalms 106:37-38](/bible/psalms/106#v37)**  *[[1:39:58](https://www.youtube.com/watch?v=8g97RjyrRSE&t=5998s)]*
+**[Psalms 106:37-38](/bible/psalms/106#v37)**  *[[1:40:15](https://www.youtube.com/watch?v=8g97RjyrRSE&t=6015s)]*
 
 > <sup>[37](/bible/psalms/106#v37)</sup> Yea, they sacrificed their sons and their daughters unto devils,
 
@@ -347,7 +347,7 @@ Reading from Lindsay Clancy  *[[1:20:27](https://www.youtube.com/watch?v=8g97Rjy
 
 <div class="reading">
 
-Reading from Postpartum depression, defined  *[[1:47:50](https://www.youtube.com/watch?v=8g97RjyrRSE&t=6470s)]*
+Reading from Postpartum depression, defined  *[[1:48:46](https://www.youtube.com/watch?v=8g97RjyrRSE&t=6526s)]*
 
 > Postpartum: the period of time immediately following childbirth.
 >
@@ -382,7 +382,7 @@ Reading from Postpartum depression, defined  *[[1:47:50](https://www.youtube.com
 </div>
 
 
-**[Leviticus 12:1-4](/bible/leviticus/12#v1)**  *[[1:56:13](https://www.youtube.com/watch?v=8g97RjyrRSE&t=6973s)]*
+**[Leviticus 12:1-4](/bible/leviticus/12#v1)**  *[[1:56:46](https://www.youtube.com/watch?v=8g97RjyrRSE&t=7006s)]*
 
 > <sup>[1](/bible/leviticus/12#v1)</sup> And the Lord spake unto Moses, saying,
 >
@@ -421,7 +421,7 @@ Reading from Postpartum depression, defined  *[[1:47:50](https://www.youtube.com
 - How a woman should feel when she have a baby.
 
 
-**[Psalms 113:9](/bible/psalms/113#v9)**  *[[2:07:08](https://www.youtube.com/watch?v=8g97RjyrRSE&t=7628s)]*
+**[Psalms 113:9](/bible/psalms/113#v9)**  *[[2:07:28](https://www.youtube.com/watch?v=8g97RjyrRSE&t=7648s)]*
 
 > <sup>[9](/bible/psalms/113#v9)</sup> He maketh the barren woman to keep house, and to be a joyful mother of children. Praise ye the Lord.
 
@@ -432,7 +432,7 @@ Reading from Postpartum depression, defined  *[[1:47:50](https://www.youtube.com
 - He maketh the barren woman to keep house: Ain't nothing wrong in keeping house, in taking care of your house and so forth.
 
 
-**[John 16:21](/bible/john/16#v21)**  *[[2:09:02](https://www.youtube.com/watch?v=8g97RjyrRSE&t=7742s)]*
+**[John 16:21](/bible/john/16#v21)**  *[[2:09:08](https://www.youtube.com/watch?v=8g97RjyrRSE&t=7748s)]*
 
 > <sup>[21](/bible/john/16#v21)</sup> A woman when she is in travail hath sorrow, because her hour is come: but as soon as she is delivered of the child, she remembereth no more the anguish, for joy that a man is born into the world.
 
@@ -455,13 +455,13 @@ Reading from Postpartum depression, defined  *[[1:47:50](https://www.youtube.com
 
 *[[2:12:55](https://www.youtube.com/watch?v=8g97RjyrRSE&t=7975s)]* **In The News: Videos on the folic acid in prenatal vitamins and postpartum depression** — So, you know, a lot of you sisters be depressed and so forth during pregnancy. It's them stuff that Esau is giving you, man. You go to the hospital, a lot of them pills and stuff they giving you, that's the reason why some of you come be freaking depressed. So what they do, those prenatal vitamins that they give you? "Oh, take these vitamins." You're supposed to be getting vitamins from the food, right? But they give you prenatal vitamins. Why they giving you vitamins, and you have to take vitamins? Because the baby that's growing in you, it draw all the vitamins and minerals out of your body. Like what I explained concerning a seed being planted in the ground. So they give you the vitamin, but they put something in the vitamin that cause you to depress. I'm showing you Esau is a devil, man. Because you taking them crazy vitamins, them prescription stuff. But naturally, a woman don't supposed to be like that after she give birth. Was there anything as postpartum depression before they bring about them vitamin stuff? It's after, it's in the nineties they make that law. So I'm telling you all, pay attention. The white man is the devil. If you feel like killing yourself, it might be them damn vitamins you taking.
 
-*[[2:17:21](https://www.youtube.com/watch?v=8g97RjyrRSE&t=8241s)]* Now, what I could say is, listen, we have the Birth of a Nation set up. You sisters that's going to school to be midwives, doulas, some of y'all is doctors and nurses: listen, we need you all to bring back, to understand these things and get into these things, and teach it to the sisters. Let them know the type of food they should eat after pregnancy, the right vitamins that they need, that they could get from what food and so forth. The herbs that they use to heal their body, you know what I mean? You all teach — you sisters that is in the field, learn these stuff and teach it to the sisters, because that knowledge is gone. And now sisters coming up in here talking about they got postpartum depression. I don't want to hear that crap.
+*[[2:17:13](https://www.youtube.com/watch?v=8g97RjyrRSE&t=8233s)]* Now, what I could say is, listen, we have the Birth of a Nation set up. You sisters that's going to school to be midwives, doulas, some of y'all is doctors and nurses: listen, we need you all to bring back, to understand these things and get into these things, and teach it to the sisters. Let them know the type of food they should eat after pregnancy, the right vitamins that they need, that they could get from what food and so forth. The herbs that they use to heal their body, you know what I mean? You all teach — you sisters that is in the field, learn these stuff and teach it to the sisters, because that knowledge is gone. And now sisters coming up in here talking about they got postpartum depression. I don't want to hear that crap.
 
 *[[2:19:23](https://www.youtube.com/watch?v=8g97RjyrRSE&t=8363s)]* So anyways, so it's nutrient deficient. That's the reason why your body feel the way it would feel. The food you eating, they don't have what? Nutrients. They don't have the nutrients. But, as I said, sisters should not be talking about killing themselves. Now, postpartum is Leviticus 12. The days of her purification. The days after she gave birth, which is forty days or eighty days. In them forty days, eighty days, she was nursed back to health. The sister was nursed back to health by her family and so forth. She was put in a separate place, where a woman dealt with her. She couldn't even go around her husband. For them forty days, she was put in a special place where midwives and so forth came and took care of her and nursed her back to health.
 
 *[[2:21:09](https://www.youtube.com/watch?v=8g97RjyrRSE&t=8469s)]* **In The News: A mother telling her son to choose the woman who has been with ten men over the virgin** — Is there any wrong in teaching her everything? No. This is how these liberal black women think, man. That's the liberal state of mind. That's why you see, guess what? Some young men, the first time they go and sleep with someone, they catch AIDS, or catch diseases. But the mother, you could tell she probably is a hoe. That's why she talking like that. Because she tell her that she's not experienced, so he should deal with the woman that been sexing a bunch of dudes, that got experience. That's an evil way that she thinking there. Our people is destroyed and evil. Who don't want a virgin, man?
 
-**[Deuteronomy 22:28-29](/bible/deuteronomy/22#v28)**  *[[2:23:57](https://www.youtube.com/watch?v=8g97RjyrRSE&t=8637s)]*
+**[Deuteronomy 22:28-29](/bible/deuteronomy/22#v28)**  *[[2:24:09](https://www.youtube.com/watch?v=8g97RjyrRSE&t=8649s)]*
 
 > <sup>[28](/bible/deuteronomy/22#v28)</sup> If a man find a damsel that is a virgin, which is not betrothed, and lay hold on her, and lie with her, and they be found;
 
@@ -474,7 +474,7 @@ Reading from Postpartum depression, defined  *[[1:47:50](https://www.youtube.com
 - The way how this woman talk about sex — sex is not something that, you see how people loosely have sex with all type of different people today. That's wrong. Okay. Sex was ordained for a man and a woman that get married, and only between them that's supposed to be done. The way how today a woman having sex with this man, and next year she's with another man and having sex with another man, or you brothers having sex with this woman and that woman and that woman — brothers, sex is not what you think it is. It's not just about pleasure. Okay, when you take a woman virginity, I'm going to show you all some about that. But sex is not just about pleasure. Is something spiritual behind it. That's why the Bible says what? Both become what? One.
 
 
-**[Deuteronomy 22:13-17](/bible/deuteronomy/22#v13)**  *[[2:25:33](https://www.youtube.com/watch?v=8g97RjyrRSE&t=8733s)]*
+**[Deuteronomy 22:13-17](/bible/deuteronomy/22#v13)**  *[[2:26:02](https://www.youtube.com/watch?v=8g97RjyrRSE&t=8762s)]*
 
 > <sup>[13](/bible/deuteronomy/22#v13)</sup> If any man take a wife, and go in unto her, and hate her,
 
@@ -493,7 +493,7 @@ Reading from Postpartum depression, defined  *[[1:47:50](https://www.youtube.com
 - they shall spread the cloth before the elders of the city: So it was a cloth. What was on that cloth? Blood.
 
 
-**[Deuteronomy 22:20-21](/bible/deuteronomy/22#v20)**  *[[2:27:18](https://www.youtube.com/watch?v=8g97RjyrRSE&t=8838s)]*
+**[Deuteronomy 22:20-21](/bible/deuteronomy/22#v20)**  *[[2:27:45](https://www.youtube.com/watch?v=8g97RjyrRSE&t=8865s)]*
 
 > <sup>[20](/bible/deuteronomy/22#v20)</sup> But if this thing be true, and the tokens of virginity be not found for the damsel:
 
@@ -512,7 +512,7 @@ Reading from Postpartum depression, defined  *[[1:47:50](https://www.youtube.com
 - Now, let me show you all why God gave a woman a hymen. That's what it's called, a hymen, right? Okay. Why did God create a woman with that?
 
 
-**[Malachi 2:14](/bible/malachi/2#v14)**  *[[2:31:54](https://www.youtube.com/watch?v=8g97RjyrRSE&t=9114s)]*
+**[Malachi 2:14](/bible/malachi/2#v14)**  *[[2:32:43](https://www.youtube.com/watch?v=8g97RjyrRSE&t=9163s)]*
 
 > <sup>[14](/bible/malachi/2#v14)</sup> Yet ye say, Wherefore? Because the Lord hath been witness between thee and the wife of thy youth, against whom thou hast dealt treacherously: yet is she thy companion, and the wife of thy covenant.
 
@@ -523,14 +523,14 @@ Reading from Postpartum depression, defined  *[[1:47:50](https://www.youtube.com
 - the wife of thy covenant: So she is your companion. And she is the wife of what? Thy covenant. She is the wife. You brothers that marry a woman, she falling under your covenant. She is the wife of your covenant.
 
 
-**[Hebrews 9:18](/bible/hebrews/9#v18)**  *[[2:33:52](https://www.youtube.com/watch?v=8g97RjyrRSE&t=9232s)]*
+**[Hebrews 9:18](/bible/hebrews/9#v18)**  *[[2:34:28](https://www.youtube.com/watch?v=8g97RjyrRSE&t=9268s)]*
 
 > <sup>[18](/bible/hebrews/9#v18)</sup> Whereupon neither the first testament was dedicated without blood.
 
 - Whereupon neither the first testament was dedicated without blood: The first covenant was dedicated with what, brothers? Blood. Moses killed the lambs and he sprinkled the blood. A covenant is a what? Promise or agreement. It was established with what? With blood.
 
 
-**[Matthew 26:28](/bible/matthew/26#v28)**  *[[2:34:54](https://www.youtube.com/watch?v=8g97RjyrRSE&t=9294s)]*
+**[Matthew 26:28](/bible/matthew/26#v28)**  *[[2:35:01](https://www.youtube.com/watch?v=8g97RjyrRSE&t=9301s)]*
 
 > <sup>[28](/bible/matthew/26#v28)</sup> For this is my blood of the new testament, which is shed for many for the remission of sins.
 
@@ -541,7 +541,7 @@ Reading from Postpartum depression, defined  *[[1:47:50](https://www.youtube.com
 - I wanted to go into restoring you sisters, but I'm not going to be able to touch on it. Going into how you are going to be restored. I wanted to touch on some things concerning that, but that's a whole class in itself.
 
 
-**[Malachi 2:14-16](/bible/malachi/2#v14)**  *[[2:36:52](https://www.youtube.com/watch?v=8g97RjyrRSE&t=9412s)]*
+**[Malachi 2:14-16](/bible/malachi/2#v14)**  *[[2:37:39](https://www.youtube.com/watch?v=8g97RjyrRSE&t=9459s)]*
 
 > <sup>[14](/bible/malachi/2#v14)</sup> Yet ye say, Wherefore? Because the Lord hath been witness between thee and the wife of thy youth, against whom thou hast dealt treacherously: yet is she thy companion, and the wife of thy covenant.
 
@@ -556,7 +556,7 @@ Reading from Postpartum depression, defined  *[[1:47:50](https://www.youtube.com
 - he hateth putting away: God hate putting away. You don't supposed to put away the woman that you marry. You all understand why God hate it? Because you and that woman fall under a blood covenant. That woman is part of you. You are part of her. You cannot just put her away. The same way the Lord can't just get rid of Israel, because of that oath he made with us, that he made with our fathers. God can't just get rid of us. You know that he can't, because of the promise he made to our fathers. He's going to have mercy on us.
 
 
-**[Matthew 19:9](/bible/matthew/19#v9)**  *[[2:39:24](https://www.youtube.com/watch?v=8g97RjyrRSE&t=9564s)]*
+**[Matthew 19:9](/bible/matthew/19#v9)**  *[[2:39:37](https://www.youtube.com/watch?v=8g97RjyrRSE&t=9577s)]*
 
 > <sup>[9](/bible/matthew/19#v9)</sup> And I say unto you, Whosoever shall put away his wife, except it be for fornication, and shall marry another, committeth adultery: and whoso marrieth her which is put away doth commit adultery.
 
@@ -569,7 +569,7 @@ Reading from Postpartum depression, defined  *[[1:47:50](https://www.youtube.com
 
 ## In Closing
 
-*[[2:42:15](https://www.youtube.com/watch?v=8g97RjyrRSE&t=9735s)]* So now I'm going to close it off there. Lord's will, you all get something out of that lesson.
+*[[2:42:11](https://www.youtube.com/watch?v=8g97RjyrRSE&t=9731s)]* So now I'm going to close it off there. Lord's will, you all get something out of that lesson.
 
 ---
 

@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 
 ## Scriptures Opened
 
-**[2 Chronicles 34:22-24](/bible/2-chronicles/34#v22)**  *[[11:37](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=697s)]*
+**[2 Chronicles 34:22-24](/bible/2-chronicles/34#v22)**  *[[12:42](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=762s)]*
 
 > <sup>[22](/bible/2-chronicles/34#v22)</sup> And Hilkiah, and they that the king had appointed, went to Huldah the prophetess, the wife of Shallum the son of Tikvath, the son of Hasrah, keeper of the wardrobe; (now she dwelt in Jerusalem in the college:) and they spake to her to that effect.
 >
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 - Brothers, listen: there are woman prophets. They are called prophetesses.
 
 
-**[Exodus 15:20](/bible/exodus/15#v20)**  *[[13:46](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=826s)]*
+**[Exodus 15:20](/bible/exodus/15#v20)**  *[[12:42](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=762s)]*
 
 > <sup>[20](/bible/exodus/15#v20)</sup> And Miriam the prophetess, the sister of Aaron, took a timbrel in her hand; and all the women went out after her with timbrels and with dances.
 
@@ -47,7 +47,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 - This is to give an understanding of a prophetess, what her role is, and how God used them.
 
 
-**[Judges 4:4](/bible/judges/4#v4)**  *[[14:43](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=883s)]*
+**[Judges 4:4](/bible/judges/4#v4)**  *[[13:00](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=780s)]*
 
 > <sup>[4](/bible/judges/4#v4)</sup> And Deborah, a prophetess, the wife of Lapidoth, she judged Israel at that time.
 
@@ -58,7 +58,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 - From the beginning Adam was a god on the earth, so his wife was a goddess, living forever; but there was an order with that. She was under Adam.
 
 
-**[Isaiah 8:3](/bible/isaiah/8#v3)**  *[[15:47](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=947s)]*
+**[Isaiah 8:3](/bible/isaiah/8#v3)**  *[[16:08](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=968s)]*
 
 > <sup>[3](/bible/isaiah/8#v3)</sup> And I went unto the prophetess; and she conceived, and bare a son. Then said the Lord to me, Call his name Maher–shalal–hash–baz.
 
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 - The spirit God put on the leaders is falling on all of you, which is the Holy Spirit. So brothers, don't be bugging and talking about there is no such thing as a woman prophet.
 
 
-**[Matthew 19:4-5](/bible/matthew/19#v4)**  *[[18:06](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=1086s)]*
+**[Matthew 19:4-5](/bible/matthew/19#v4)**  *[[18:15](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=1095s)]*
 
 > <sup>[4](/bible/matthew/19#v4)</sup> And he answered and said unto them, Have ye not read, that he which made them at the beginning made them male and female,
 >
@@ -84,7 +84,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 - He is going to teach you the scriptures, teach you prophecy, and let you know what is going to happen.
 
 
-**[Acts 21:8-10](/bible/acts/21#v8)**  *[[19:01](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=1141s)]*
+**[Acts 21:8-10](/bible/acts/21#v8)**  *[[19:26](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=1166s)]*
 
 > <sup>[8](/bible/acts/21#v8)</sup> And the next day we that were of Paul’s company departed, and came unto Cesarea: and we entered into the house of Philip the evangelist, which was one of the seven; and abode with him.
 >
@@ -101,7 +101,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 - All of you sisters all over the world learning from the bishops and the deacons are prophetesses. If you understand that America is Mystery Babylon the Great and what is coming on this earth, you are a prophetess.
 
 
-**[Joel 2:28-31](/bible/joel/2#v28)**  *[[20:49](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=1249s)]*
+**[Joel 2:28-31](/bible/joel/2#v28)**  *[[21:39](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=1299s)]*
 
 - That's the time we living in right now: God is pouring his spirit, the Holy Spirit, on the bishops, and it trickles down to the deacons, to you brothers, and to all of you sisters. That's why you are here.
 
@@ -122,7 +122,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 > <sup>[31](/bible/joel/2#v31)</sup> The sun shall be turned into darkness, and the moon into blood, before the great and the terrible day of the Lord come.
 
 
-**[Numbers 12:1-4](/bible/numbers/12#v1)**  *[[25:15](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=1515s)]*
+**[Numbers 12:1-4](/bible/numbers/12#v1)**  *[[25:01](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=1501s)]*
 
 > <sup>[1](/bible/numbers/12#v1)</sup> And Miriam and Aaron spake against Moses because of the Ethiopian woman whom he had married: for he had married an Ethiopian woman.
 >
@@ -151,7 +151,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
     She had to be shut out seven days and checked for making herself equal to her brother, and to Aaron too; sisters must be shamefaced, do not test us, don't challenge the men.
 
 
-**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[32:59](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=1979s)]*
+**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[33:28](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=2008s)]*
 
 > <sup>[12](/bible/isaiah/3#v12)</sup> As for my people, children are their oppressors, and women rule over them. O my people, they which lead thee cause thee to err, and destroy the way of thy paths.
 
@@ -164,7 +164,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 - They which lead thee cause thee to err: who is leading the men? Woman. That's what happens when you listen to and follow woman; they destroy the way of your paths.
 
 
-**[Jeremiah 44:15-22](/bible/jeremiah/44#v15)**  *[[34:55](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=2095s)]*
+**[Jeremiah 44:15-22](/bible/jeremiah/44#v15)**  *[[35:27](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=2127s)]*
 
 - An example of how they destroy us: We will not hearken unto thee. The same spirit is on the black woman today; we come and speak to y'all in the name of the Lord and you say, I'm not listening to you.
 
@@ -193,7 +193,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 - Therefore is your land a desolation: when you listen to and follow the Americanized black woman, the Negropian, a negro that acts like a European, she will destroy the way of your paths.
 
 
-**[Ezekiel 13:17-20](/bible/ezekiel/13#v17)**  *[[41:12](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=2472s)]*
+**[Ezekiel 13:17-20](/bible/ezekiel/13#v17)**  *[[42:40](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=2560s)]*
 
 - God commands us to set our face against the daughters of our people. Not because the Lord hates woman, but because of Isaiah 3:12: the woman leading the men causes God's people to err, and they were burning incense to idols.
 
@@ -214,7 +214,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 > <sup>[20](/bible/ezekiel/13#v20)</sup> Wherefore thus saith the Lord God; Behold, I am against your pillows, wherewith ye there hunt the souls to make them fly, and I will tear them from your arms, and will let the souls go, even the souls that ye hunt to make them fly.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[48:13](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=2893s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[48:32](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=2912s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -274,7 +274,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 > <sup>[39](/bible/matthew/23#v39)</sup> For I say unto you, Ye shall not see me henceforth, till ye shall say, Blessed is he that cometh in the name of the Lord.
 
 
-**[Isaiah 32:8-13](/bible/isaiah/32#v8)**  *[[59:07](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=3547s)]*
+**[Isaiah 32:8-13](/bible/isaiah/32#v8)**  *[[59:50](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=3590s)]*
 
 - What was done in ancient Israel is the same thing being done here in America: our women were ruling over us in our land.
 
@@ -301,11 +301,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 > <sup>[13](/bible/isaiah/32#v13)</sup> Upon the land of my people shall come up thorns and briers; yea, upon all the houses of joy in the joyous city:
 
 
-*[[1:05:41](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=3941s)]* **In The News: A report that the Department of Justice is dropping 57 school desegregation cases, most of them in the South** — The liberal things are failing: the desegregation laws the black woman trusted in, the education she says the white man gave her, are coming to an end.
+*[[1:06:42](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=4002s)]* **In The News: A report that the Department of Justice is dropping 57 school desegregation cases, most of them in the South** — The liberal things are failing: the desegregation laws the black woman trusted in, the education she says the white man gave her, are coming to an end.
 
 *[[1:08:24](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=4104s)]* **In The News: A report on the White House cutting hundreds of thousands of people from Obamacare health plans, with JD Vance on rooting out fraud** — The free Medicaid and healthcare are being cut and tied to work; all the liberal things shall fail, and God is doing it to make the women that are at ease rise up.
 
-**[Isaiah 3:16-26](/bible/isaiah/3#v16)**  *[[1:10:04](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=4204s)]*
+**[Isaiah 3:16-26](/bible/isaiah/3#v16)**  *[[1:11:01](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=4261s)]*
 
 - The daughters of Zion are haughty, proud, with stretched forth necks and wanton, lustful eyes: that's the spirit on black women here in America; they think they the crap.
 
@@ -342,7 +342,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 > <sup>[26](/bible/isaiah/3#v26)</sup> And her gates shall lament and mourn; and she being desolate shall sit upon the ground.
 
 
-**[Jeremiah 50:16](/bible/jeremiah/50#v16)**  *[[1:17:16](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=4636s)]*
+**[Jeremiah 50:16](/bible/jeremiah/50#v16)**  *[[1:18:04](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=4684s)]*
 
 > <sup>[16](/bible/jeremiah/50#v16)</sup> Cut off the sower from Babylon, and him that handleth the sickle in the time of harvest: for fear of the oppressing sword they shall turn every one to his people, and they shall flee every one to his own land.
 
@@ -353,7 +353,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 - They shall flee every one to his own land: it is going to get so bad here in Babylon that everybody is going to try to run back to their people.
 
 
-**[Job 36:15](/bible/job/36#v15)**  *[[1:19:03](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=4743s)]*
+**[Job 36:15](/bible/job/36#v15)**  *[[1:19:09](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=4749s)]*
 
 > <sup>[15](/bible/job/36#v15)</sup> He delivereth the poor in his affliction, and openeth their ears in oppression.
 
@@ -362,7 +362,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 - A lot of these black women running around careless will have their ears opened in oppression as Esau starts coming down hard on them, and they will say these guys were talking the truth.
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:20:02](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=4802s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:20:09](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=4809s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
@@ -373,7 +373,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 - What is going to cause the black woman in America to rise up, as in Isaiah 32? Oppression, the oppressing sword you can see being risen up right now.
 
 
-**[Matthew 24:3-8](/bible/matthew/24#v3)**  *[[1:21:01](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=4861s)]*
+**[Matthew 24:3-8](/bible/matthew/24#v3)**  *[[1:21:08](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=4868s)]*
 
 - Before Christ returns you shall hear of wars and rumors of wars, nation against nation and kingdom against kingdom.
 
@@ -394,9 +394,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 - These are the beginning of sorrows: what you see happening in the world right now is just the beginning.
 
 
-*[[1:22:43](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=4963s)]* **In The News: A CNN report that the US military is preparing to deploy the MOAB, the mother of all bombs, against Iran** — Wars and rumors of wars, the beginning of sorrows; that bomb was created for China too.
+*[[1:23:34](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=5014s)]* **In The News: A CNN report that the US military is preparing to deploy the MOAB, the mother of all bombs, against Iran** — Wars and rumors of wars, the beginning of sorrows; that bomb was created for China too.
 
-**[Isaiah 19:1-2](/bible/isaiah/19#v1)**  *[[1:24:40](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=5080s)]*
+**[Isaiah 19:1-2](/bible/isaiah/19#v1)**  *[[1:25:18](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=5118s)]*
 
 > <sup>[1](/bible/isaiah/19#v1)</sup> The burden of Egypt. Behold, the Lord rideth upon a swift cloud, and shall come into Egypt: and the idols of Egypt shall be moved at his presence, and the heart of Egypt shall melt in the midst of it.
 >
@@ -415,7 +415,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 
 *[[1:29:21](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=5361s)]* **In The News: Elon Musk's former partner saying she was offered $40 million not to speak, and that he texted her they need a legion of children before the civil war** — Elon is not crazy; he knows a civil war is coming and is preparing, and may be stoking it. But it is not him causing it: God is the one behind it (Isaiah 19:2).
 
-**[1 Corinthians 7:24-32](/bible/1-corinthians/7#v24)**  *[[1:34:02](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=5642s)]*
+**[1 Corinthians 7:24-32](/bible/1-corinthians/7#v24)**  *[[1:34:37](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=5677s)]*
 
 - This shows what happened in the time of the apostles and what is going to happen today when the many days of trouble come.
 
@@ -452,7 +452,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 > <sup>[32](/bible/1-corinthians/7#v32)</sup> But I would have you without carefulness. He that is unmarried careth for the things that belong to the Lord, how he may please the Lord:
 
 
-**[2 Esdras 16:32-48](/bible/2-esdras/16#v32)**  *[[1:41:01](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=6061s)]*
+**[2 Esdras 16:32-48](/bible/2-esdras/16#v32)**  *[[1:42:07](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=6127s)]*
 
 > <sup>[32](/bible/2-esdras/16#v32)</sup> And the earth shall be laid waste, and the fields thereof shall wax old, and her ways and all her paths shall grow full of thorns, because no man shall travel therethrough.
 >
@@ -503,7 +503,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 > <sup>[48](/bible/2-esdras/16#v48)</sup> The more will I be angry with them for their sin, saith the Lord.
 
 
-**[Isaiah 32:1-10](/bible/isaiah/32#v1)**  *[[2:03:00](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=7380s)]*
+**[Isaiah 32:1-10](/bible/isaiah/32#v1)**  *[[2:03:34](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=7414s)]*
 
 > <sup>[1](/bible/isaiah/32#v1)</sup> Behold, a king shall reign in righteousness, and princes shall rule in judgment.
 
@@ -572,7 +572,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 > <sup>[10](/bible/isaiah/32#v10)</sup> Many days and years shall ye be troubled, ye careless women: for the vintage shall fail, the gathering shall not come.
 
 
-**[Isaiah 4:1-2](/bible/isaiah/4#v1)**  *[[2:20:14](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=8414s)]*
+**[Isaiah 4:1-2](/bible/isaiah/4#v1)**  *[[2:20:46](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=8446s)]*
 
 - That one man is Bishop Nathanyel, Bishop Kani, the deacons, the captains: seven women shall take hold of the leaders, like the widows the leaders took care of in the time of the apostles. It's not talking about us having sex with you all and marrying you all.
 
@@ -663,7 +663,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "leadership", "prophecy", "wa
 
 ## In Closing
 
-*[[2:39:23](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=9563s)]* In that day, it's now, brothers; it's already beginning. The reproach is taken away when sisters repent and keep God's commandments. That's the only way your reproach is going to be taken away: you have to change and keep God's commandments, and that man is going to teach you. Sisters, brothers, you all want to escape, you all got to keep the commandments.
+*[[2:39:29](https://www.youtube.com/watch?v=sKz9EEvapQ8&t=9569s)]* In that day, it's now, brothers; it's already beginning. The reproach is taken away when sisters repent and keep God's commandments. That's the only way your reproach is going to be taken away: you have to change and keep God's commandments, and that man is going to teach you. Sisters, brothers, you all want to escape, you all got to keep the commandments.
 
 ---
 

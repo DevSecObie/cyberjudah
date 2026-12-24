@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "satan"]
 
 ## Introduction
 
-*[[6:41](https://www.youtube.com/watch?v=82pXYTvNmkU&t=401s)]* Well, I pray everybody is in the spirit. Week after tabernacles, man. All praise to the father. I pray everybody had an excellent time and that's what really sparked today's class. We had an excellent time. We had a great time. For those who are here, for those who remember, had an excellent time at tabernacles with the family. It was definitely an honor to be amongst you men. So, all praise to the most high for that thing right there.
+*[[7:06](https://www.youtube.com/watch?v=82pXYTvNmkU&t=426s)]* Well, I pray everybody is in the spirit. Week after tabernacles, man. All praise to the father. I pray everybody had an excellent time and that's what really sparked today's class. We had an excellent time. We had a great time. For those who are here, for those who remember, had an excellent time at tabernacles with the family. It was definitely an honor to be amongst you men. So, all praise to the most high for that thing right there.
 
 ## Scriptures Opened
 
@@ -25,7 +25,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "satan"]
 
 *[[10:02](https://www.youtube.com/watch?v=82pXYTvNmkU&t=602s)]* **In The News: Bishop Kani at the 2026 southeast region tabernacles: a hurricane on the first day, and everyone came together** — Being that example, helping people get out the mud. It was a collective effort. Everybody had to pitch in, man. Everybody had to pitch in. But that shows what? That shows that family. That shows that unity. The brotherhood.
 
-**[Hebrews 13:1](/bible/hebrews/13#v1)**  *[[10:45](https://www.youtube.com/watch?v=82pXYTvNmkU&t=645s)]*
+**[Hebrews 13:1](/bible/hebrews/13#v1)**  *[[11:04](https://www.youtube.com/watch?v=82pXYTvNmkU&t=664s)]*
 
 > <sup>[1](/bible/hebrews/13#v1)</sup> Let brotherly love continue.
 
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "satan"]
 - Let brotherly love continue: The unity was at an all-time high and that was just in the southeast, but I know those in the Northeast, West Coast, London, Puerto Rico, I know everybody had an excellent time.
 
 
-**[1 Thessalonians 4:9](/bible/1-thessalonians/4#v9)**  *[[15:29](https://www.youtube.com/watch?v=82pXYTvNmkU&t=929s)]*
+**[1 Thessalonians 4:9](/bible/1-thessalonians/4#v9)**  *[[16:03](https://www.youtube.com/watch?v=82pXYTvNmkU&t=963s)]*
 
 > <sup>[9](/bible/1-thessalonians/4#v9)</sup> But as touching brotherly love ye need not that I write unto you: for ye yourselves are taught of God to love one another.
 
@@ -59,7 +59,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "satan"]
 - To love one another: To do what? To love one another. It says, "Ye yourselves are taught of God." Does this mean that you don't need a teacher? Uh-uh. It's not what it's talking about.
 
 
-**[2 Thessalonians 2:1](/bible/2-thessalonians/2#v1)**  *[[16:15](https://www.youtube.com/watch?v=82pXYTvNmkU&t=975s)]*
+**[2 Thessalonians 2:1](/bible/2-thessalonians/2#v1)**  *[[16:49](https://www.youtube.com/watch?v=82pXYTvNmkU&t=1009s)]*
 
 > <sup>[1](/bible/2-thessalonians/2#v1)</sup> Now we beseech you, brethren, by the coming of our Lord Jesus Christ, and by our gathering together unto him,
 
@@ -68,7 +68,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "satan"]
 - Unto him: Unto who? Unto Christ. So when it says let brotherly love continue, we should want to be around each other all the time. The spirit of Christ is in the midst. The spirit of Christ is in you. The spirit of Christ is on you. And because we're all likeminded. We're all believers. We don't like the separation. We want to continue to be amongst each other. Because we get built up. Iron sharpened iron, right? We love the camaraderie. But believe it or not, there are some people who would rather be somewhere else. Cuz they don't have the spirit of Christ. It's that simple.
 
 
-**[Genesis 49:10](/bible/genesis/49#v10)**  *[[18:32](https://www.youtube.com/watch?v=82pXYTvNmkU&t=1112s)]*
+**[Genesis 49:10](/bible/genesis/49#v10)**  *[[19:06](https://www.youtube.com/watch?v=82pXYTvNmkU&t=1146s)]*
 
 > <sup>[10](/bible/genesis/49#v10)</sup> The sceptre shall not depart from Judah, nor a lawgiver from between his feet, until Shiloh come; and unto him shall the gathering of the people be.
 
@@ -79,7 +79,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "satan"]
 - Shall the gathering of the people be: So, these classes, these classes are to do what? To build. For us to examine ourselves and to see where we measure up and stack up in the whole big picture. Cuz I know a lot of times we always talk about, man, I can't wait to the kingdom come. It's like, all right, but you don't like nobody, but you always stand off. You don't have the spirit of Christ in you, but look at me. I'm ultra Israelite, mighty this and that.
 
 
-**[Sirach 21:7](/bible/sirach/21#v7)**  *[[20:04](https://www.youtube.com/watch?v=82pXYTvNmkU&t=1204s)]*
+**[Sirach 21:7](/bible/sirach/21#v7)**  *[[20:33](https://www.youtube.com/watch?v=82pXYTvNmkU&t=1233s)]*
 
 > <sup>[7](/bible/sirach/21#v7)</sup> An eloquent man is known far and near; but a man of understanding knoweth when he slippeth.
 
@@ -101,7 +101,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "satan"]
 
 <div class="reading">
 
-Reading from Definition of unction (read on screen)  *[[22:06](https://www.youtube.com/watch?v=82pXYTvNmkU&t=1326s)]*
+Reading from Definition of unction (read on screen)  *[[22:20](https://www.youtube.com/watch?v=82pXYTvNmkU&t=1340s)]*
 
 > Unction. The act of anointing as a rite of consecration or healing. Something used for anointing, ointment, unguent. Religious or spiritual fervor or the expression of such fervor.
 
@@ -110,7 +110,7 @@ Reading from Definition of unction (read on screen)  *[[22:06](https://www.youtu
 </div>
 
 
-**[1 John 2:27](/bible/1-john/2#v27)**  *[[24:29](https://www.youtube.com/watch?v=82pXYTvNmkU&t=1469s)]*
+**[1 John 2:27](/bible/1-john/2#v27)**  *[[24:30](https://www.youtube.com/watch?v=82pXYTvNmkU&t=1470s)]*
 
 > <sup>[27](/bible/1-john/2#v27)</sup> But the anointing which ye have received of him abideth in you, and ye need not that any man teach you: but as the same anointing teacheth you of all things, and is truth, and is no lie, and even as it hath taught you, ye shall abide in him.
 
@@ -121,7 +121,7 @@ Reading from Definition of unction (read on screen)  *[[22:06](https://www.youtu
 - Ye shall abide in him: Right? You shall abide in who? Christ. And not what? Animal sacrifice. So don't let anybody's bad example take you away from this truth. Okay? Be very very mindful now going into that brotherhood. We're still on that note.
 
 
-**[1 John 3:14](/bible/1-john/3#v14)**  *[[25:58](https://www.youtube.com/watch?v=82pXYTvNmkU&t=1558s)]*
+**[1 John 3:14](/bible/1-john/3#v14)**  *[[26:08](https://www.youtube.com/watch?v=82pXYTvNmkU&t=1568s)]*
 
 > <sup>[14](/bible/1-john/3#v14)</sup> We know that we have passed from death unto life, because we love the brethren. He that loveth not his brother abideth in death.
 
@@ -132,7 +132,7 @@ Reading from Definition of unction (read on screen)  *[[22:06](https://www.youtu
 - Because we love the brethren: There you go. That's how we know if we in the truth, family. If we have the love for the brethren. Every day we're talking to the brethren. Every day we're trying to go over the scriptures. Every day we trying to draw near. But when that love is not there though, a lot of people don't want to talk ABOUT THAT. They don't want to talk about the truth when they're going through things and now they find themselves withdrawing from everybody. You understand? You know why? Because he started to revert back into that old man.
 
 
-**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[25:58](https://www.youtube.com/watch?v=82pXYTvNmkU&t=1558s)]*
+**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[26:28](https://www.youtube.com/watch?v=82pXYTvNmkU&t=1588s)]*
 
 > <sup>[16](/bible/proverbs/21#v16)</sup> The man that wandereth out of the way of understanding shall remain in the congregation of the dead.
 
@@ -153,7 +153,7 @@ Reading from Definition of unction (read on screen)  *[[22:06](https://www.youtu
 - Shall remain in the congregation of the dead: You see that? But when you don't do that, guess what? You're in a congregation of the dead. All right? You are in a congregation of the dead.
 
 
-**[Titus 3:3-5](/bible/titus/3#v3)**  *[[28:55](https://www.youtube.com/watch?v=82pXYTvNmkU&t=1735s)]*
+**[Titus 3:3-5](/bible/titus/3#v3)**  *[[29:04](https://www.youtube.com/watch?v=82pXYTvNmkU&t=1744s)]*
 
 > <sup>[3](/bible/titus/3#v3)</sup> For we ourselves also were sometimes foolish, disobedient, deceived, serving divers lusts and pleasures, living in malice and envy, hateful, and hating one another.
 
@@ -184,7 +184,7 @@ Reading from Definition of unction (read on screen)  *[[22:06](https://www.youtu
 - According to his mercy he saved us: Right? He saved us. He called us into this truth.
 
 
-**[Proverbs 18:1-2](/bible/proverbs/18#v1)**  *[[35:47](https://www.youtube.com/watch?v=82pXYTvNmkU&t=2147s)]*
+**[Proverbs 18:1-2](/bible/proverbs/18#v1)**  *[[36:24](https://www.youtube.com/watch?v=82pXYTvNmkU&t=2184s)]*
 
 > <sup>[1](/bible/proverbs/18#v1)</sup> Through desire a man, having separated himself, seeketh and intermeddleth with all wisdom.
 
@@ -205,7 +205,7 @@ Reading from Definition of unction (read on screen)  *[[22:06](https://www.youtu
 - But that his heart may discover itself: Ah, but now we really know what it is. It's all about you. And you think that you know better and instead of trusting in the Lord to fix, or to use this Bible as a coping mechanism, you revert back to that old brother or that old sister. The title is if you leave now, you were never with us. Well, these are the signs on how you end up leaving the truth. These are the steps. These are the precursors right here. If you don't love the brotherhood and unity, if you don't love fellowshipping and gathering together, that is a red flag right there. All that unity going on, you at your tent like this. That's not good. That's not good. It's like, well, I was on a security shift this whole time. Okay. So, you literally came to tabernacles just to be on security and then sit at your tent. When you get off, go be amongst the people, the brothers.
 
 
-**[Galatians 6:10](/bible/galatians/6#v10)**  *[[41:25](https://www.youtube.com/watch?v=82pXYTvNmkU&t=2485s)]*
+**[Galatians 6:10](/bible/galatians/6#v10)**  *[[41:50](https://www.youtube.com/watch?v=82pXYTvNmkU&t=2510s)]*
 
 > <sup>[10](/bible/galatians/6#v10)</sup> As we have therefore opportunity, let us do good unto all men, especially unto them who are of the household of faith.
 
@@ -214,7 +214,7 @@ Reading from Definition of unction (read on screen)  *[[22:06](https://www.youtu
 - Especially unto them who are of the household of faith: Y'all see that? It says especially to them who are of the household of faith. So the Lord, he wants us to be stand up individuals, right? But especially to those who are of the household of faith. Meaning they believe in Christ like you. So if he believe in Christ, she believe in Christ and you say you believe in Christ, why don't you want to BE AROUND HIM? These are things, these are things we got to think about.
 
 
-**[Hebrews 10:25](/bible/hebrews/10#v25)**  *[[42:13](https://www.youtube.com/watch?v=82pXYTvNmkU&t=2533s)]*
+**[Hebrews 10:25](/bible/hebrews/10#v25)**  *[[42:39](https://www.youtube.com/watch?v=82pXYTvNmkU&t=2559s)]*
 
 > <sup>[25](/bible/hebrews/10#v25)</sup> Not forsaking the assembling of ourselves together, as the manner of some is; but exhorting one another: and so much the more, as ye see the day approaching.
 
@@ -235,7 +235,7 @@ Reading from Definition of unction (read on screen)  *[[22:06](https://www.youtu
     You read Jeremiah 49:20, says the least of the flock shall draw them out. Talking about America, right?
 
 
-**[Hebrews 3:12-14](/bible/hebrews/3#v12)**  *[[45:52](https://www.youtube.com/watch?v=82pXYTvNmkU&t=2752s)]*
+**[Hebrews 3:12-14](/bible/hebrews/3#v12)**  *[[46:28](https://www.youtube.com/watch?v=82pXYTvNmkU&t=2788s)]*
 
 > <sup>[12](/bible/hebrews/3#v12)</sup> Take heed, brethren, lest there be in any of you an evil heart of unbelief, in departing from the living God.
 
@@ -264,7 +264,7 @@ Reading from Definition of unction (read on screen)  *[[22:06](https://www.youtu
 - If we hold the beginning of our confidence stedfast unto the end: Bishop Nathanyel had a quote some years ago. He says, "We build and we battle." Meaning, brothers and sisters, we got to keep what? Building together, going out, flying missions, camp, growing in unity, growing in brotherhood. But guess what? Offenses are going to come, right? So, we build and then temptations are going to come, right? So, we got to do what? Build and run? No. Build and separate? No. We have to build and battle. That's the mentality. That's the type of mindset that we must have. That's the type of mindset that we must have in order to keep this thing going so we can endure until the end.
 
 
-**[Isaiah 58:9](/bible/isaiah/58#v9)**  *[[48:23](https://www.youtube.com/watch?v=82pXYTvNmkU&t=2903s)]*
+**[Isaiah 58:9](/bible/isaiah/58#v9)**  *[[48:36](https://www.youtube.com/watch?v=82pXYTvNmkU&t=2916s)]*
 
 > <sup>[9](/bible/isaiah/58#v9)</sup> Then shalt thou call, and the Lord shall answer; thou shalt cry, and he shall say, Here I am. If thou take away from the midst of thee the yoke, the putting forth of the finger, and speaking vanity;
 
@@ -279,7 +279,7 @@ Reading from Definition of unction (read on screen)  *[[22:06](https://www.youtu
 
 <div class="reading">
 
-Reading from Definition of avoidance coping (read on screen)  *[[1:02:00](https://www.youtube.com/watch?v=82pXYTvNmkU&t=3720s)]*
+Reading from Definition of avoidance coping (read on screen)  *[[1:02:20](https://www.youtube.com/watch?v=82pXYTvNmkU&t=3740s)]*
 
 
 
@@ -294,7 +294,7 @@ Reading from Definition of avoidance coping (read on screen)  *[[1:02:00](https:
 
 <div class="reading">
 
-Reading from Graphic on avoidance (read on screen)  *[[1:02:44](https://www.youtube.com/watch?v=82pXYTvNmkU&t=3764s)]*
+Reading from Graphic on avoidance (read on screen)  *[[1:02:57](https://www.youtube.com/watch?v=82pXYTvNmkU&t=3777s)]*
 
 > Avoidance doesn't heal, it delays.
 
@@ -307,7 +307,7 @@ Reading from Graphic on avoidance (read on screen)  *[[1:02:44](https://www.yout
 </div>
 
 
-**[2 Corinthians 2:11](/bible/2-corinthians/2#v11)**  *[[1:03:30](https://www.youtube.com/watch?v=82pXYTvNmkU&t=3810s)]*
+**[2 Corinthians 2:11](/bible/2-corinthians/2#v11)**  *[[1:03:57](https://www.youtube.com/watch?v=82pXYTvNmkU&t=3837s)]*
 
 > <sup>[11](/bible/2-corinthians/2#v11)</sup> Lest Satan should get an advantage of us: for we are not ignorant of his devices.
 
@@ -320,7 +320,7 @@ Reading from Graphic on avoidance (read on screen)  *[[1:02:44](https://www.yout
     If we're not speaking to the righteous like it talks about with Malachi 3:16.
 
 
-**[1 Peter 2:1](/bible/1-peter/2#v1)**  *[[1:04:19](https://www.youtube.com/watch?v=82pXYTvNmkU&t=3859s)]*
+**[1 Peter 2:1](/bible/1-peter/2#v1)**  *[[1:04:57](https://www.youtube.com/watch?v=82pXYTvNmkU&t=3897s)]*
 
 > <sup>[1](/bible/1-peter/2#v1)</sup> Wherefore laying aside all malice, and all guile, and hypocrisies, and envies, and all evil speakings,
 
@@ -331,7 +331,7 @@ Reading from Graphic on avoidance (read on screen)  *[[1:02:44](https://www.yout
 
 <div class="reading">
 
-Reading from Definition of malice (read on screen)  *[[1:05:12](https://www.youtube.com/watch?v=82pXYTvNmkU&t=3912s)]*
+Reading from Definition of malice (read on screen)  *[[1:05:14](https://www.youtube.com/watch?v=82pXYTvNmkU&t=3914s)]*
 
 > Malice. Desire to cause pain, injury, or distress to another. Intent to commit an unlawful act or cause harm without legal justification or excuse.
 
@@ -355,7 +355,7 @@ Reading from Definition of envy (read on screen)  *[[1:06:01](https://www.youtub
 
 <div class="reading">
 
-Reading from Graphic on avoidance, read again (on screen)  *[[1:06:01](https://www.youtube.com/watch?v=82pXYTvNmkU&t=3961s)]*
+Reading from Graphic on avoidance, read again (on screen)  *[[1:06:42](https://www.youtube.com/watch?v=82pXYTvNmkU&t=4002s)]*
 
 > Avoidance doesn't heal, it delays. The conversation you avoid becomes resentment.
 
@@ -382,7 +382,7 @@ Reading from Graphic on avoidance, read again (on screen)  *[[1:06:01](https://w
 </div>
 
 
-**[1 John 4:20](/bible/1-john/4#v20)**  *[[1:08:21](https://www.youtube.com/watch?v=82pXYTvNmkU&t=4101s)]*
+**[1 John 4:20](/bible/1-john/4#v20)**  *[[1:08:45](https://www.youtube.com/watch?v=82pXYTvNmkU&t=4125s)]*
 
 > <sup>[20](/bible/1-john/4#v20)</sup> If a man say, I love God, and hateth his brother, he is a liar: for he that loveth not his brother whom he hath seen, how can he love God whom he hath not seen?
 
@@ -414,7 +414,7 @@ Reading from Graphic on avoidance, continued (on screen)  *[[1:09:07](https://ww
 
 <div class="reading">
 
-Reading from Graphic on self-isolating (read on screen)  *[[1:10:46](https://www.youtube.com/watch?v=82pXYTvNmkU&t=4246s)]*
+Reading from Graphic on self-isolating (read on screen)  *[[1:11:29](https://www.youtube.com/watch?v=82pXYTvNmkU&t=4289s)]*
 
 
 
@@ -427,7 +427,7 @@ Reading from Graphic on self-isolating (read on screen)  *[[1:10:46](https://www
 </div>
 
 
-**[2 Corinthians 6:1-2](/bible/2-corinthians/6#v1)**  *[[1:12:30](https://www.youtube.com/watch?v=82pXYTvNmkU&t=4350s)]*
+**[2 Corinthians 6:1-2](/bible/2-corinthians/6#v1)**  *[[1:13:19](https://www.youtube.com/watch?v=82pXYTvNmkU&t=4399s)]*
 
 > <sup>[1](/bible/2-corinthians/6#v1)</sup> We then, as workers together with him, beseech you also that ye receive not the grace of God in vain.
 
@@ -444,7 +444,7 @@ Reading from Graphic on self-isolating (read on screen)  *[[1:10:46](https://www
 
 *[[1:15:45](https://www.youtube.com/watch?v=82pXYTvNmkU&t=4545s)]* **In The News: Video: "Conflict avoidance is killing your relationships," a former people pleaser on how avoiding conflict builds resentment and "a prototype of a monster" so you can justify walking away** — But you see that right there? See, you see what Satan do? You know what? They are the worst of the worst. That's why you're staying away. They're really not the worst of the worst. They're human just like you. You understand? That goes through trials just like you. They're not the worst of the worst. They just messed up, or y'all had a disagreement that you can work through. But Satan going to convince you that you can't fix it. That you can't work through it. Okay? They just got on to you because you didn't do something. Now saying like, "See, they hated you the whole time. See, I told, I've been telling you. I've been telling you. Look, look, look, look. Then why would he talk to you like that? Why would he talk to you like that?" You know what? You're right. THE HELL? NO. What about all the good times y'all had? What about all THE POSITIVE stuff that took place? Forgot all about it because that pressure got to you. You understand? You didn't like feeling like that. And Satan knew you didn't like feeling like that. He saw you what? As vulnerable. Now you're like, "All right, here's my opportunity. Now I can start working on them." Okay, this shot may not try. You be like, get out of here. But then it happens again. He's like, I told you. Ah, happens again. I told you. Yeah, you right.
 
-**[Sirach 11:25](/bible/sirach/11#v25)**  *[[1:17:44](https://www.youtube.com/watch?v=82pXYTvNmkU&t=4664s)]*
+**[Sirach 11:25](/bible/sirach/11#v25)**  *[[1:17:50](https://www.youtube.com/watch?v=82pXYTvNmkU&t=4670s)]*
 
 > <sup>[25](/bible/sirach/11#v25)</sup> In the day of prosperity there is a forgetfulness of affliction: and in the day of affliction there is no more remembrance of prosperity.
 
@@ -455,14 +455,14 @@ Reading from Graphic on self-isolating (read on screen)  *[[1:10:46](https://www
 - And in the day of affliction there is no more remembrance of prosperity: But in the day of affliction, when you go through your trial. And those who've been through it, y'all know what the scripture is talking about. Cuz that's all you think about right there in the moment. All you thinking about is what just happened? DAMN. Did that really just happen? But literally just a few minutes ago, everything was good. Everything was just good. Mess you up, right?
 
 
-**[Proverbs 24:10](/bible/proverbs/24#v10)**  *[[1:18:27](https://www.youtube.com/watch?v=82pXYTvNmkU&t=4707s)]*
+**[Proverbs 24:10](/bible/proverbs/24#v10)**  *[[1:18:46](https://www.youtube.com/watch?v=82pXYTvNmkU&t=4726s)]*
 
 > <sup>[10](/bible/proverbs/24#v10)</sup> If thou faint in the day of adversity, thy strength is small.
 
 - If thou faint in the day of adversity, thy strength is small: Right? So if you faint in a day of adversity, your strength is small.
 
 
-**[Proverbs 24:16](/bible/proverbs/24#v16)**  *[[1:18:27](https://www.youtube.com/watch?v=82pXYTvNmkU&t=4707s)]*
+**[Proverbs 24:16](/bible/proverbs/24#v16)**  *[[1:19:00](https://www.youtube.com/watch?v=82pXYTvNmkU&t=4740s)]*
 
 > <sup>[16](/bible/proverbs/24#v16)</sup> For a just man falleth seven times, and riseth up again: but the wicked shall fall into mischief.
 
@@ -492,11 +492,11 @@ Reading from Graphic on self-isolating (read on screen)  *[[1:10:46](https://www
 - And in thy book all my members were written: See that? In his book all your members were written. He know everything about you. Remember in Matthew talked about he know how many hairs you got.
 
 
-*[[1:24:52](https://www.youtube.com/watch?v=82pXYTvNmkU&t=5092s)]* **In The News: The conflict-avoidance video, rewound: "the monster isn't in them, it's in you," and "that's the kind of grace it's going to require"** — See, he's saying just be honest with yourself. So, for example, it's that toxic defense or coping mechanism, right? I don't want to be hurt, but like he just sprung out, in retrospect, you are hurt already. So why not just try to build or work through or battle through the situation instead of what? Fleeing and running. Right. That was good what he just said. ... Right. So those who be standoffish and want to do the videos about why I left IUIC, it was really you. It was really you at the end of the day.
+*[[1:25:17](https://www.youtube.com/watch?v=82pXYTvNmkU&t=5117s)]* **In The News: The conflict-avoidance video, rewound: "the monster isn't in them, it's in you," and "that's the kind of grace it's going to require"** — See, he's saying just be honest with yourself. So, for example, it's that toxic defense or coping mechanism, right? I don't want to be hurt, but like he just sprung out, in retrospect, you are hurt already. So why not just try to build or work through or battle through the situation instead of what? Fleeing and running. Right. That was good what he just said. ... Right. So those who be standoffish and want to do the videos about why I left IUIC, it was really you. It was really you at the end of the day.
 
 <div class="reading">
 
-Reading from Definition of learned helplessness (read on screen)  *[[1:27:02](https://www.youtube.com/watch?v=82pXYTvNmkU&t=5222s)]*
+Reading from Definition of learned helplessness (read on screen)  *[[1:27:27](https://www.youtube.com/watch?v=82pXYTvNmkU&t=5247s)]*
 
 
 
@@ -509,7 +509,7 @@ Reading from Definition of learned helplessness (read on screen)  *[[1:27:02](ht
 </div>
 
 
-**[2 Timothy 2:3-5](/bible/2-timothy/2#v3)**  *[[1:27:51](https://www.youtube.com/watch?v=82pXYTvNmkU&t=5271s)]*
+**[2 Timothy 2:3-5](/bible/2-timothy/2#v3)**  *[[1:28:33](https://www.youtube.com/watch?v=82pXYTvNmkU&t=5313s)]*
 
 > <sup>[3](/bible/2-timothy/2#v3)</sup> Thou therefore endure hardness, as a good soldier of Jesus Christ.
 
@@ -520,7 +520,7 @@ Reading from Definition of learned helplessness (read on screen)  *[[1:27:02](ht
 > <sup>[5](/bible/2-timothy/2#v5)</sup> And if a man also strive for masteries, yet is he not crowned, except he strive lawfully.
 
 
-**[1 Timothy 1:18-20](/bible/1-timothy/1#v18)**  *[[1:28:36](https://www.youtube.com/watch?v=82pXYTvNmkU&t=5316s)]*
+**[1 Timothy 1:18-20](/bible/1-timothy/1#v18)**  *[[1:29:09](https://www.youtube.com/watch?v=82pXYTvNmkU&t=5349s)]*
 
 > <sup>[18](/bible/1-timothy/1#v18)</sup> This charge I commit unto thee, son Timothy, according to the prophecies which went before on thee, that thou by them mightest war a good warfare;
 
@@ -553,7 +553,7 @@ Reading from Definition of learned helplessness (read on screen)  *[[1:27:02](ht
 > <sup>[20](/bible/1-timothy/1#v20)</sup> Of whom is Hymeneus and Alexander; whom I have delivered unto Satan, that they may learn not to blaspheme.
 
 
-**[2 Timothy 4:10](/bible/2-timothy/4#v10)**  *[[1:32:33](https://www.youtube.com/watch?v=82pXYTvNmkU&t=5553s)]*
+**[2 Timothy 4:10](/bible/2-timothy/4#v10)**  *[[1:33:19](https://www.youtube.com/watch?v=82pXYTvNmkU&t=5599s)]*
 
 > <sup>[10](/bible/2-timothy/4#v10)</sup> For Demas hath forsaken me, having loved this present world, and is departed unto Thessalonica; Crescens to Galatia, Titus unto Dalmatia.
 
@@ -562,7 +562,7 @@ Reading from Definition of learned helplessness (read on screen)  *[[1:27:02](ht
 - Having loved this present world: Having loved what? This present world. So he loved this present world more than what? The brotherhood. Remember how I said earlier, we was out there 8 days in the wilderness, scriptures flowing, unity, brotherhood, good food, good times, good vibes. But there was somebody who wanted to be somewhere else. See that right there? They could be with you. You don't really want to be there, cuz it's something, something else delights their spirit and IT'S NOT THE SCRIPTURES, and it ain't you.
 
 
-**[Matthew 15:10-13](/bible/matthew/15#v10)**  *[[1:34:15](https://www.youtube.com/watch?v=82pXYTvNmkU&t=5655s)]*
+**[Matthew 15:10-13](/bible/matthew/15#v10)**  *[[1:34:42](https://www.youtube.com/watch?v=82pXYTvNmkU&t=5682s)]*
 
 > <sup>[10](/bible/matthew/15#v10)</sup> And he called the multitude, and said unto them, Hear, and understand:
 >
@@ -577,7 +577,7 @@ Reading from Definition of learned helplessness (read on screen)  *[[1:27:02](ht
 - Every plant, which my heavenly Father hath not planted, shall be rooted up: Shall be rooted up. So brothers and sisters, we got to understand, we got to be rooted in this thing. If you're offended at Christ, if you're offended at the commandments or at the scriptures, that should be a problem within your spirit. If somebody's correcting you out of the Bible and now you feel some type of way, you should be like, you know what? I need to fast. I need to pray because something is wrong with me. Something is going on. Like this ain't right.
 
 
-**[Matthew 11:6](/bible/matthew/11#v6)**  *[[1:35:51](https://www.youtube.com/watch?v=82pXYTvNmkU&t=5751s)]*
+**[Matthew 11:6](/bible/matthew/11#v6)**  *[[1:36:06](https://www.youtube.com/watch?v=82pXYTvNmkU&t=5766s)]*
 
 > <sup>[6](/bible/matthew/11#v6)</sup> And blessed is he, whosoever shall not be offended in me.
 
@@ -613,7 +613,7 @@ Reading from Definition of learned helplessness (read on screen)  *[[1:27:02](ht
 
 <div class="reading">
 
-Reading from Graphic on learned helplessness (read on screen)  *[[1:37:59](https://www.youtube.com/watch?v=82pXYTvNmkU&t=5879s)]*
+Reading from Graphic on learned helplessness (read on screen)  *[[1:38:20](https://www.youtube.com/watch?v=82pXYTvNmkU&t=5900s)]*
 
 > Learned helplessness. A pattern in which repeated experiences of having little control leads someone to believe their efforts will not change the outcome.
 
@@ -637,7 +637,7 @@ Reading from Graphic on learned helplessness (read on screen)  *[[1:37:59](https
 
 <div class="reading">
 
-Reading from Graphic on learned helplessness, continued (on screen)  *[[1:40:07](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6007s)]*
+Reading from Graphic on learned helplessness, continued (on screen)  *[[1:40:19](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6019s)]*
 
 > No matter what I do, things never get better. It's too hard. I'll just give up. Why bother? Nothing I do ever makes a difference. I'm just not meant to be happy. Bad things always happen to me. I've tried everything and it's still not working. Learned helplessness is psychological response that occurs when you've experienced repeated stressful situations and you begin to believe you are powerless to change your circumstances.
 
@@ -646,14 +646,14 @@ Reading from Graphic on learned helplessness, continued (on screen)  *[[1:40:07]
 </div>
 
 
-**[1 Corinthians 1:24](/bible/1-corinthians/1#v24)**  *[[1:40:58](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6058s)]*
+**[1 Corinthians 1:24](/bible/1-corinthians/1#v24)**  *[[1:41:03](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6063s)]*
 
 > <sup>[24](/bible/1-corinthians/1#v24)</sup> But unto them which are called, both Jews and Greeks, Christ the power of God, and the wisdom of God.
 
 - Christ the power of God, and the wisdom of God: You see that? Christ is our power. We got to realize the power don't reside in us. We don't control it. The Lord controls that. And the quicker that we can accept that and humble down to it, the better off we'll be.
 
 
-**[Nehemiah 8:10](/bible/nehemiah/8#v10)**  *[[1:41:44](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6104s)]*
+**[Nehemiah 8:10](/bible/nehemiah/8#v10)**  *[[1:41:47](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6107s)]*
 
 > <sup>[10](/bible/nehemiah/8#v10)</sup> Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the Lord is your strength.
 
@@ -664,7 +664,7 @@ Reading from Graphic on learned helplessness, continued (on screen)  *[[1:40:07]
 
 <div class="reading">
 
-Reading from Graphic on learned helplessness, continued (on screen)  *[[1:43:11](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6191s)]*
+Reading from Graphic on learned helplessness, continued (on screen)  *[[1:43:27](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6207s)]*
 
 > Learned helplessness is psychological response that occurs when you've experienced repeated stressful situations and you begin to believe you are powerless to change your circumstances. It can feel like no matter what you do, you can't escape pain or negative outcomes. This happens because trauma convinces you that you have no control, no hope, no way forward.
 
@@ -673,7 +673,7 @@ Reading from Graphic on learned helplessness, continued (on screen)  *[[1:43:11]
 </div>
 
 
-**[Ephesians 2:11-12](/bible/ephesians/2#v11)**  *[[1:44:00](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6240s)]*
+**[Ephesians 2:11-12](/bible/ephesians/2#v11)**  *[[1:44:07](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6247s)]*
 
 > <sup>[11](/bible/ephesians/2#v11)</sup> Wherefore remember, that ye being in time past Gentiles in the flesh, who are called Uncircumcision by that which is called the Circumcision in the flesh made by hands;
 >
@@ -686,7 +686,7 @@ Reading from Graphic on learned helplessness, continued (on screen)  *[[1:43:11]
 
 <div class="reading">
 
-Reading from Graphic on learned helplessness, continued (on screen)  *[[1:44:44](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6284s)]*
+Reading from Graphic on learned helplessness, continued (on screen)  *[[1:45:12](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6312s)]*
 
 > But here's the truth. That feeling of powerlessness, it's not you. It's the trauma talking.
 
@@ -711,11 +711,11 @@ Reading from Graphic on learned helplessness, continued (on screen)  *[[1:44:44]
 </div>
 
 
-*[[1:46:23](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6383s)]* **In The News: Video: "Learned helplessness is the thing that spirals people out of control... Action cures all... The way to solve your problem is to attack your problem"** — So he say action cures all. So he say that's how you fix it. Meaning you could allow yourself to feel helpless or you can nip it in the bud and just deal with it right then and there. ... Hey, you know what's heavy about that as well in this generation? Texting, right? Texting is a big thing. But you do realize that that's actually a coping mechanism to still not deal with somebody. It is. It is. Cuz texting them, you, no, no, no. You need to talk to them. You understand? Talk to them in person or at least over the phone. Texting is still a disconnect. You're doing that because it's easier. It makes you FEEL COMFORTABLE. Y'ALL UNDERSTAND WHAT I'M TALKING ABOUT? SO, TEXTING. All right. No, no, no, no. If you really want to get through it, pick up that phone or go see that person in person to deal with those situations.
+*[[1:46:07](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6367s)]* **In The News: Video: "Learned helplessness is the thing that spirals people out of control... Action cures all... The way to solve your problem is to attack your problem"** — So he say action cures all. So he say that's how you fix it. Meaning you could allow yourself to feel helpless or you can nip it in the bud and just deal with it right then and there. ... Hey, you know what's heavy about that as well in this generation? Texting, right? Texting is a big thing. But you do realize that that's actually a coping mechanism to still not deal with somebody. It is. It is. Cuz texting them, you, no, no, no. You need to talk to them. You understand? Talk to them in person or at least over the phone. Texting is still a disconnect. You're doing that because it's easier. It makes you FEEL COMFORTABLE. Y'ALL UNDERSTAND WHAT I'M TALKING ABOUT? SO, TEXTING. All right. No, no, no, no. If you really want to get through it, pick up that phone or go see that person in person to deal with those situations.
 
-*[[1:47:57](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6477s)]* **In The News: Video: "Most people don't quit because they're weak. They quit because they've been trained to believe it doesn't matter," and the cycle of learned helplessness** — Yeah. So, check it. A lot of people, it's a coping mechanism. They say like, "I don't care. I'm at the point I don't care no more." You do care. You're just saying that, that's your out. Yeah. It's so bad now. I don't even care. Well, if you don't care, you would have left. You understand? You would have taken measures into your hands and just done that already. But in your mind, if you say you don't care, it makes you feel better about the situation, as if you control it. Anybody ever said this? Oh, I don't care. But you do care. You actually do care because if you didn't care, you would have done something already. No, you're doing that. It's a cry for help. It's actually a cry for help. ... All right. I HOPE OUR people getting something from this. You understand? All right. Cuz a lot of times, we'll say things like, "I don't care. It doesn't really matter." It does matter. God wouldn't have created you if it didn't matter. Your life matters. You understand? It's just that, okay, now we're going through adversity. Now we're going through a hard time. And now you're like, "Ah, I'm tired of fighting." That's really all it is, brothers and sisters.
+*[[1:48:10](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6490s)]* **In The News: Video: "Most people don't quit because they're weak. They quit because they've been trained to believe it doesn't matter," and the cycle of learned helplessness** — Yeah. So, check it. A lot of people, it's a coping mechanism. They say like, "I don't care. I'm at the point I don't care no more." You do care. You're just saying that, that's your out. Yeah. It's so bad now. I don't even care. Well, if you don't care, you would have left. You understand? You would have taken measures into your hands and just done that already. But in your mind, if you say you don't care, it makes you feel better about the situation, as if you control it. Anybody ever said this? Oh, I don't care. But you do care. You actually do care because if you didn't care, you would have done something already. No, you're doing that. It's a cry for help. It's actually a cry for help. ... All right. I HOPE OUR people getting something from this. You understand? All right. Cuz a lot of times, we'll say things like, "I don't care. It doesn't really matter." It does matter. God wouldn't have created you if it didn't matter. Your life matters. You understand? It's just that, okay, now we're going through adversity. Now we're going through a hard time. And now you're like, "Ah, I'm tired of fighting." That's really all it is, brothers and sisters.
 
-**[Galatians 6:9](/bible/galatians/6#v9)**  *[[1:50:31](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6631s)]*
+**[Galatians 6:9](/bible/galatians/6#v9)**  *[[1:51:03](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6663s)]*
 
 > <sup>[9](/bible/galatians/6#v9)</sup> And let us not be weary in well doing: for in due season we shall reap, if we faint not.
 
@@ -724,7 +724,7 @@ Reading from Graphic on learned helplessness, continued (on screen)  *[[1:44:44]
 - For in due season we shall reap, if we faint not: If we faint not. That's the key. Stop coping out. Stop self-isolating. Stop taking the easy way out. The easy way out is through Satan. Through Christ, we going to have to fight, right? You understand? We are going to have to fight.
 
 
-**[John 6:10-27](/bible/john/6#v10)**  *[[1:51:21](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6681s)]*
+**[John 6:10-27](/bible/john/6#v10)**  *[[1:52:01](https://www.youtube.com/watch?v=82pXYTvNmkU&t=6721s)]*
 
 > <sup>[10](/bible/john/6#v10)</sup> And Jesus said, Make the men sit down. Now there was much grass in the place. So the men sat down, in number about five thousand.
 >
@@ -813,7 +813,7 @@ Reading from Graphic on learned helplessness, continued (on screen)  *[[1:44:44]
 - But I said unto you, That ye also have seen me, and believe not: See that? You see that right there? He's telling them straight to their face. Many of you have seen me, but you don't believe. Remember how we read that in Hebrews 3? That evil spirit of unbelief. You see this truth taking off. You understand? You see all of these miracles. You see all of these great works being done. You see the brotherhood on an all-time high. But some of y'all, that's not good enough for you. You see it, but you still don't believe.
 
 
-**[John 12:37-39](/bible/john/12#v37)**  *[[2:01:03](https://www.youtube.com/watch?v=82pXYTvNmkU&t=7263s)]*
+**[John 12:37-39](/bible/john/12#v37)**  *[[2:01:16](https://www.youtube.com/watch?v=82pXYTvNmkU&t=7276s)]*
 
 > <sup>[37](/bible/john/12#v37)</sup> But though he had done so many miracles before them, yet they believed not on him:
 
@@ -832,7 +832,7 @@ Reading from Graphic on learned helplessness, continued (on screen)  *[[1:44:44]
     So today we got to look at it the same way. It has to be like this cuz it was prophesied, family. How else are we going to know who's who, right? You understand? We got to be tried. All right. This is how we prove ourselves to the Lord.
 
 
-**[John 13:10-11](/bible/john/13#v10)**  *[[2:02:32](https://www.youtube.com/watch?v=82pXYTvNmkU&t=7352s)]*
+**[John 13:10-11](/bible/john/13#v10)**  *[[2:03:01](https://www.youtube.com/watch?v=82pXYTvNmkU&t=7381s)]*
 
 > <sup>[10](/bible/john/13#v10)</sup> Jesus saith to him, He that is washed needeth not save to wash his feet, but is clean every whit: and ye are clean, but not all.
 
@@ -845,7 +845,7 @@ Reading from Graphic on learned helplessness, continued (on screen)  *[[1:44:44]
 - Therefore said he, Ye are not all clean: Ye are not all clean. Talking to the 12. All y'all ain't right. All of y'all ain't right.
 
 
-**[John 13:18](/bible/john/13#v18)**  *[[2:03:16](https://www.youtube.com/watch?v=82pXYTvNmkU&t=7396s)]*
+**[John 13:18](/bible/john/13#v18)**  *[[2:03:38](https://www.youtube.com/watch?v=82pXYTvNmkU&t=7418s)]*
 
 > <sup>[18](/bible/john/13#v18)</sup> I speak not of you all: I know whom I have chosen: but that the scripture may be fulfilled, He that eateth bread with me hath lifted up his heel against me.
 
@@ -872,7 +872,7 @@ Reading from Graphic on learned helplessness, continued (on screen)  *[[1:44:44]
     Right. There you go. Because of his covetousness, because of the idol or the sin that he didn't want to get over, caused him to do what? Betrayed his people. He might have been there. He might have broke with Christ, but he was never with him. You understand? He was never with him.
 
 
-**[Ezekiel 18:24](/bible/ezekiel/18#v24)**  *[[2:06:47](https://www.youtube.com/watch?v=82pXYTvNmkU&t=7607s)]*
+**[Ezekiel 18:24](/bible/ezekiel/18#v24)**  *[[2:07:06](https://www.youtube.com/watch?v=82pXYTvNmkU&t=7626s)]*
 
 > <sup>[24](/bible/ezekiel/18#v24)</sup> But when the righteous turneth away from his righteousness, and committeth iniquity, and doeth according to all the abominations that the wicked man doeth, shall he live? All his righteousness that he hath done shall not be mentioned: in his trespass that he hath trespassed, and in his sin that he hath sinned, in them shall he die.
 
@@ -893,7 +893,7 @@ Reading from Graphic on learned helplessness, continued (on screen)  *[[1:44:44]
     How often? Constantly. There it goes. If you believe in God, if you don't have an evil spirit of unbelief, you're going to be careful to maintain good works, because that is a sign of your belief.
 
 
-**[John 6:36-41](/bible/john/6#v36)**  *[[2:10:28](https://www.youtube.com/watch?v=82pXYTvNmkU&t=7828s)]*
+**[John 6:36-41](/bible/john/6#v36)**  *[[2:10:23](https://www.youtube.com/watch?v=82pXYTvNmkU&t=7823s)]*
 
 > <sup>[36](/bible/john/6#v36)</sup> But I said unto you, That ye also have seen me, and believe not.
 >
@@ -920,7 +920,7 @@ Reading from Graphic on learned helplessness, continued (on screen)  *[[1:44:44]
     Exactly. Same people back today. They wasn't with us back then. They wasn't with us during the time of Christ. And they not with us today. So there's no end of all the people. So knowing that, what? We just keep coming back, keep coming back. First, third, you understand? Second, fourth generation.
 
 
-**[John 6:41-71](/bible/john/6#v41)**  *[[2:13:34](https://www.youtube.com/watch?v=82pXYTvNmkU&t=8014s)]*
+**[John 6:41-71](/bible/john/6#v41)**  *[[2:13:41](https://www.youtube.com/watch?v=82pXYTvNmkU&t=8021s)]*
 
 > <sup>[41](/bible/john/6#v41)</sup> The Jews then murmured at him, because he said, I am the bread which came down from heaven.
 >
@@ -1047,7 +1047,7 @@ Reading from Graphic on learned helplessness, continued (on screen)  *[[1:44:44]
 - For he it was that should betray him, being one of the twelve: Being one of the 12. All right, we'll end it right here. So, I pray, I pray we got something from today's lesson, that we can really self-examine and look into ourselves and make sure when we see these traits, we correct it. You understand? As we see the day approaching.
 
 
-**[1 John 2:18-19](/bible/1-john/2#v18)**  *[[2:25:16](https://www.youtube.com/watch?v=82pXYTvNmkU&t=8716s)]*
+**[1 John 2:18-19](/bible/1-john/2#v18)**  *[[2:25:31](https://www.youtube.com/watch?v=82pXYTvNmkU&t=8731s)]*
 
 > <sup>[18](/bible/1-john/2#v18)</sup> Little children, it is the last time: and as ye have heard that antichrist shall come, even now are there many antichrists; whereby we know that it is the last time.
 
@@ -1066,7 +1066,7 @@ Reading from Graphic on learned helplessness, continued (on screen)  *[[1:44:44]
 
 ## In Closing
 
-*[[2:25:59](https://www.youtube.com/watch?v=82pXYTvNmkU&t=8759s)]* So all praise to the Most High, family. Happy Sabbath. With that we say shalom.
+*[[2:26:24](https://www.youtube.com/watch?v=82pXYTvNmkU&t=8784s)]* So all praise to the Most High, family. Happy Sabbath. With that we say shalom.
 
 ---
 

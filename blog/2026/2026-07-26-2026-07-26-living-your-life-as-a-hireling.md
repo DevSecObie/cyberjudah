@@ -76,7 +76,7 @@ Reading from posts on the police killing of a 17-year-old in Austin, Texas  *[[3
 
 ## Scriptures Opened
 
-**[Job 20:11-13](/bible/job/20#v11)**  *[[33:26](https://www.youtube.com/watch?v=AEtwteuLiy4&t=2006s)]*
+**[Job 20:11-13](/bible/job/20#v11)**  *[[35:01](https://www.youtube.com/watch?v=AEtwteuLiy4&t=2101s)]*
 
 > <sup>[11](/bible/job/20#v11)</sup> His bones are full of the sin of his youth, which shall lie down with him in the dust.
 >
@@ -302,7 +302,7 @@ Reading from a definition of hireling  *[[54:33](https://www.youtube.com/watch?v
 >
 > <sup>[4](/bible/jeremiah/23#v4)</sup> And I will set up shepherds over them which shall feed them: and they shall fear no more, nor be dismayed, neither shall they be lacking, saith the Lord.
 
-**[Jeremiah 23:5-8](/bible/jeremiah/23#v5)**  *[[59:02](https://www.youtube.com/watch?v=AEtwteuLiy4&t=3542s)]*
+**[Jeremiah 23:5-8](/bible/jeremiah/23#v5)**  *[[1:01:19](https://www.youtube.com/watch?v=AEtwteuLiy4&t=3679s)]*
 
 > <sup>[5](/bible/jeremiah/23#v5)</sup> Behold, the days come, saith the Lord, that I will raise unto David a righteous Branch, and a King shall reign and prosper, and shall execute judgment and justice in the earth.
 
@@ -326,7 +326,7 @@ Reading from a definition of hireling  *[[54:33](https://www.youtube.com/watch?v
 >
 > <sup>[8](/bible/jeremiah/23#v8)</sup> But, The Lord liveth, which brought up and which led the seed of the house of Israel out of the north country, and from all countries whither I had driven them; and they shall dwell in their own land.
 
-**[Jeremiah 23:9-15](/bible/jeremiah/23#v9)**  *[[1:03:14](https://www.youtube.com/watch?v=AEtwteuLiy4&t=3794s)]*
+**[Jeremiah 23:9-15](/bible/jeremiah/23#v9)**  *[[1:03:45](https://www.youtube.com/watch?v=AEtwteuLiy4&t=3825s)]*
 
 - The land is full of adulterers. For both prophet and priest are profane; yea, in my house have I found their wickedness, saith the Lord. In God's house he found out the prophets and priests were wicked.
 
@@ -354,7 +354,7 @@ Reading from a definition of hireling  *[[54:33](https://www.youtube.com/watch?v
 
 > <sup>[15](/bible/jeremiah/23#v15)</sup> Therefore thus saith the Lord of hosts concerning the prophets; Behold, I will feed them with wormwood, and make them drink the water of gall: for from the prophets of Jerusalem is profaneness gone forth into all the land.
 
-**[Matthew 19:16-17](/bible/matthew/19#v16)**  *[[1:07:35](https://www.youtube.com/watch?v=AEtwteuLiy4&t=4055s)]*
+**[Matthew 19:16-17](/bible/matthew/19#v16)**  *[[1:07:01](https://www.youtube.com/watch?v=AEtwteuLiy4&t=4021s)]*
 
 > <sup>[16](/bible/matthew/19#v16)</sup> And, behold, one came and said unto him, Good Master, what good thing shall I do, that I may have eternal life?
 >
@@ -379,7 +379,7 @@ Reading from a headline on a pastor  *[[1:09:13](https://www.youtube.com/watch?v
 - That none doth return from his wickedness. They are all of them unto me as Sodom, and the inhabitants thereof as Gomorrah. Videos played: a pastor saying, "I'm always inspired by my husband. We celebrated 20 years this year, and we got married at a time where we could not legally get married, and we stood on the shores of Hilton Head, South Carolina, and we tied the knot. Select you a good man and hang in there." And the Atlanta church clip: what is this filth? That was a … in a dress. These black churches got to go. Bishop: remember the white man said the black church need to be broken down.
 - Therefore thus saith the Lord of hosts concerning the prophets: behold, I will feed them with wormwood, destruction, death, and make them drink the water of gall: poison. For from the prophets of Jerusalem is profaneness gone forth into all the land. It's talking about our people.
 
-**[Jeremiah 23:16-20](/bible/jeremiah/23#v16)**  *[[1:16:26](https://www.youtube.com/watch?v=AEtwteuLiy4&t=4586s)]*
+**[Jeremiah 23:16-20](/bible/jeremiah/23#v16)**  *[[1:15:39](https://www.youtube.com/watch?v=AEtwteuLiy4&t=4539s)]*
 
 > <sup>[16](/bible/jeremiah/23#v16)</sup> Thus saith the Lord of hosts, Hearken not unto the words of the prophets that prophesy unto you: they make you vain: they speak a vision of their own heart, and not out of the mouth of the Lord.
 
@@ -443,7 +443,7 @@ Reading from a headline on a pastor  *[[1:09:13](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from an image on two found hanging  *[[1:26:24](https://www.youtube.com/watch?v=AEtwteuLiy4&t=5184s)]*
+Reading from an image on two found hanging  *[[1:26:26](https://www.youtube.com/watch?v=AEtwteuLiy4&t=5186s)]*
 
 > Tona Miller, 27. And Juliana Enza, 16. Both found hanging from a tree under mysterious circumstances. Both classified as suicides by investigators.
 
@@ -502,7 +502,7 @@ Reading from a post on Stanley Levison  *[[1:31:52](https://www.youtube.com/watc
 - Photos shown: you see these pictures, oh, white people are supporting you. Those were Zionist backers behind them manipulating everything. Even that dream, I have a dream: that was Amalek that helped write that speech. We shall overcome. Stop being fooled. They didn't love us; they were manipulating everything.
 - Deacon: Dr. King, in his heart he wanted to do right by his people, but that's the only information he had, because Dr. King is not on the level where we are in terms of this truth. Back in those times, you can go outside at any moment and get lynched, get beat on, spit on. The law was against you. So he had to dance with the devil, so to speak. All of the people around him was trying to set him up, and he had to somewhat play with them just to get a little bit of liberty. That's a tight rope that he had to walk. Bishop: no doubt, but the cracker still wrote I Have a Dream.
 
-**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[1:37:35](https://www.youtube.com/watch?v=AEtwteuLiy4&t=5855s)]*
+**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[1:37:48](https://www.youtube.com/watch?v=AEtwteuLiy4&t=5868s)]*
 
 > <sup>[17](/bible/2-corinthians/6#v17)</sup> Wherefore come out from among them, and be ye separate, saith the Lord, and touch not the unclean thing; and I will receive you,
 
@@ -538,7 +538,7 @@ Reading from a quote on integration, shown on screen  *[[1:39:36](https://www.yo
 
     If there be a prophet among you, I the Lord will make myself known unto him in a vision, and will speak unto him in a dream. My servant Moses is not so: with him will I speak mouth to mouth, even apparently, and not in dark speeches. The only one the Lord spoke with mouth to mouth was Moses. When you hear black women go, God told me: God tell you nothing. Stop lying. The Lord spoke to me this morning, his voice was so clear: that's a lie. But people be believing this crap. Miriam said God spoke to me too, and she was a prophet; wherefore then were ye not afraid to speak against my servant Moses?
 
-**[Ezekiel 34:1-6](/bible/ezekiel/34#v1)**  *[[1:41:36](https://www.youtube.com/watch?v=AEtwteuLiy4&t=6096s)]*
+**[Ezekiel 34:1-6](/bible/ezekiel/34#v1)**  *[[1:42:13](https://www.youtube.com/watch?v=AEtwteuLiy4&t=6133s)]*
 
 - What Jeremiah prophesied is very similar to what Ezekiel prophesied. Woe be to the shepherds of Israel that do feed themselves: should not the shepherds feed the flock? Ye eat the fat, and ye clothe you with the wool; they get the best clothes. Ye kill them that are fed, but ye feed not the flock: you ain't taking care of the flock, you feeding yourself.
 
@@ -560,7 +560,7 @@ Reading from a quote on integration, shown on screen  *[[1:39:36](https://www.yo
 
 > <sup>[6](/bible/ezekiel/34#v6)</sup> My sheep wandered through all the mountains, and upon every high hill: yea, my flock was scattered upon all the face of the earth, and none did search or seek after them.
 
-**[Ezekiel 34:11-16](/bible/ezekiel/34#v11)**  *[[1:45:47](https://www.youtube.com/watch?v=AEtwteuLiy4&t=6347s)]*
+**[Ezekiel 34:11-16](/bible/ezekiel/34#v11)**  *[[1:45:21](https://www.youtube.com/watch?v=AEtwteuLiy4&t=6321s)]*
 
 > <sup>[11](/bible/ezekiel/34#v11)</sup> For thus saith the Lord God; Behold, I, even I, will both search my sheep, and seek them out.
 
@@ -613,7 +613,7 @@ Reading from a quote on integration, shown on screen  *[[1:39:36](https://www.yo
 
     Let Israel rejoice in him that made him: cuz we have not been rejoicing in our creator, we've been rejoicing in the white man. Let the children of Zion be joyful in their King: for so long we've been joyful in the white man. For the Lord taketh pleasure in his people: he don't take pleasure in all races on the planet, only in his people. Let the saints be joyful in glory: let them sing aloud upon their beds. That's the rest right there.
 
-**[Lamentations 2:14](/bible/lamentations/2#v14)**  *[[1:50:01](https://www.youtube.com/watch?v=AEtwteuLiy4&t=6601s)]*
+**[Lamentations 2:14](/bible/lamentations/2#v14)**  *[[1:51:26](https://www.youtube.com/watch?v=AEtwteuLiy4&t=6686s)]*
 
 > <sup>[14](/bible/lamentations/2#v14)</sup> Thy prophets have seen vain and foolish things for thee: and they have not discovered thine iniquity, to turn away thy captivity; but have seen for thee false burdens and causes of banishment.
 
@@ -622,7 +622,7 @@ Reading from a quote on integration, shown on screen  *[[1:39:36](https://www.yo
 - To turn away thy captivity: Christ died on the cross to save us from our sins, cuz we went in captivity because of our sins. That's why Christ had to come.
 - But have seen for thee false burdens and causes of banishment. A false burden is something you don't have to carry, but you carry it anyway. Like Christmas: people spend all their money, all their check on Christmas gifts; it's a waste of time. Easter: you got to get a new suit every Easter, new shoes, new socks, new drawers too. New Year's Eve, wedding anniversaries, Valentine's Day, Thanksgiving: it's a false burden, cuz no way that God said, oh, today is my birthday, what are you going to buy me? So by us supporting those false burdens, it causes us to be banished from the coming kingdom. We're banished from New Jerusalem.
 
-**[1 Corinthians 9:16-17](/bible/1-corinthians/9#v16)**  *[[1:54:12](https://www.youtube.com/watch?v=AEtwteuLiy4&t=6852s)]*
+**[1 Corinthians 9:16-17](/bible/1-corinthians/9#v16)**  *[[1:54:28](https://www.youtube.com/watch?v=AEtwteuLiy4&t=6868s)]*
 
 > <sup>[16](/bible/1-corinthians/9#v16)</sup> For though I preach the gospel, I have nothing to glory of: for necessity is laid upon me; yea, woe is unto me, if I preach not the gospel!
 
@@ -634,7 +634,7 @@ Reading from a quote on integration, shown on screen  *[[1:39:36](https://www.yo
 
 - A dispensation of the gospel is committed unto me: you get a limited amount of time in this truth, and then God moves you out the way and brings somebody else. That's musical chairs. We've seen it over the years: it's like whole new congregations that come before us; same spirits, but it's a different people. On your phone it says memories on Facebook, it'll go back two years, and I'm like, who's these brothers I was standing with? And it's all new people, because them dudes fell out.
 
-**[1 Corinthians 6:1-5](/bible/1-corinthians/6#v1)**  *[[1:54:12](https://www.youtube.com/watch?v=AEtwteuLiy4&t=6852s)]*
+**[1 Corinthians 6:1-5](/bible/1-corinthians/6#v1)**  *[[1:56:19](https://www.youtube.com/watch?v=AEtwteuLiy4&t=6979s)]*
 
 - Dare any of you, having a matter against another, go to law before the unjust, and not before the saints? The law is referring to the Pharisees; it is not referring to Rome. Rome was not listening to every problem. The Pharisees was the unjust; the saints were the followers of Christ.
 
@@ -675,7 +675,7 @@ Reading from a quote on integration, shown on screen  *[[1:39:36](https://www.yo
 
 > <sup>[5](/bible/1-corinthians/6#v5)</sup> I speak to your shame. Is it so, that there is not a wise man among you? no, not one that shall be able to judge between his brethren?
 
-**[Luke 19:11-27](/bible/luke/19#v11)**  *[[2:02:35](https://www.youtube.com/watch?v=AEtwteuLiy4&t=7355s)]*
+**[Luke 19:11-27](/bible/luke/19#v11)**  *[[2:03:29](https://www.youtube.com/watch?v=AEtwteuLiy4&t=7409s)]*
 
 - They thought that the kingdom of God should immediately appear; a lot of people thought the kingdom was coming at that time. That's why Paul said, let no man deceive you, for that day shall not come except there come a falling away first, and that man of sin be revealed.
 
@@ -824,7 +824,7 @@ Reading from a quote on integration, shown on screen  *[[1:39:36](https://www.yo
 
 > <sup>[11](/bible/3-john/1#v11)</sup> Beloved, follow not that which is evil, but that which is good. He that doeth good is of God: but he that doeth evil hath not seen God.
 
-**[2 Esdras 8:28](/bible/2-esdras/8#v28)**  *[[2:24:08](https://www.youtube.com/watch?v=AEtwteuLiy4&t=8648s)]*
+**[2 Esdras 8:28](/bible/2-esdras/8#v28)**  *[[2:24:02](https://www.youtube.com/watch?v=AEtwteuLiy4&t=8642s)]*
 
 > <sup>[28](/bible/2-esdras/8#v28)</sup> Think not upon those that have walked feignedly before thee: but remember them, which according to thy will have known thy fear.
 

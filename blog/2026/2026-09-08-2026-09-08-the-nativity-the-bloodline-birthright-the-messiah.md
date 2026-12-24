@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 
 ## Scriptures Opened
 
-**[Sirach 17:11-12](/bible/sirach/17#v11)**  *[[17:21](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=1041s)]*
+**[Sirach 17:11-12](/bible/sirach/17#v11)**  *[[17:32](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=1052s)]*
 
 > <sup>[11](/bible/sirach/17#v11)</sup> Beside this he gave them knowledge, and the law of life for an heritage.
 >
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 
 *[[31:29](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=1889s)]* **In The News: A short film on the origins of Mardi Gras in New Orleans** — It began with French settlers in 1699 as the celebration before Lent; the masquerade balls and parades came straight from France, and the mask is where playing mas gets its name.
 
-**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[40:34](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=2434s)]*
+**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[41:05](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=2465s)]*
 
 > <sup>[37](/bible/deuteronomy/28#v37)</sup> And thou shalt become an astonishment, a proverb, and a byword, among all nations whither the Lord shall lead thee.
 
@@ -51,7 +51,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - Psalms 44 says the same: we are a reproach to our neighbors and a shaking of the head among the people, the white man in his window shaking his head at the parade; and Jeremiah 2:21 says God planted us a noble vine and we turned into the degenerate plant of a strange vine.
 
 
-**[Psalms 106:35-36](/bible/psalms/106#v35)**  *[[47:19](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=2839s)]*
+**[Psalms 106:35-36](/bible/psalms/106#v35)**  *[[47:36](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=2856s)]*
 
 > <sup>[35](/bible/psalms/106#v35)</sup> But were mingled among the heathen, and learned their works.
 >
@@ -68,7 +68,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 
 *[[55:52](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=3352s)]* **In The News: A history of Trinidad carnival: French settlers brought their masquerade balls in the late 1700s and the slaves made their own version** — The slaves envied what they were not allowed to join and copied it; steel pan and calypso were added to a European festival, they did not replace it.
 
-**[Proverbs 3:31](/bible/proverbs/3#v31)**  *[[57:32](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=3452s)]*
+**[Proverbs 3:31](/bible/proverbs/3#v31)**  *[[57:50](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=3470s)]*
 
 > <sup>[31](/bible/proverbs/3#v31)</sup> Envy thou not the oppressor, and choose none of his ways.
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - Carnival is not even an African culture; it is a European celebration of Bacchus folded into Lent by the Roman Catholic Church, and we learned it in slavery.
 
 
-**[Deuteronomy 31:27-29](/bible/deuteronomy/31#v27)**  *[[1:00:26](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=3626s)]*
+**[Deuteronomy 31:27-29](/bible/deuteronomy/31#v27)**  *[[1:01:15](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=3675s)]*
 
 > <sup>[27](/bible/deuteronomy/31#v27)</sup> For I know thy rebellion, and thy stiff neck: behold, while I am yet alive with you this day, ye have been rebellious against the Lord; and how much more after my death?
 >
@@ -96,7 +96,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 
 *[[1:14:04](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=4444s)]* **In The News: The etymology of carnival and of Lent** — Carnival is literally to raise the flesh, which the church later folk-etymologized into farewell to meat; Lent means springtime and runs forty days to Easter, so the days of indulgence run up to Ash Wednesday and the penance after.
 
-**[1 Corinthians 3:3](/bible/1-corinthians/3#v3)**  *[[1:23:05](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=4985s)]*
+**[1 Corinthians 3:3](/bible/1-corinthians/3#v3)**  *[[1:23:48](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=5028s)]*
 
 > <sup>[3](/bible/1-corinthians/3#v3)</sup> For ye are yet carnal: for whereas there is among you envying, and strife, and divisions, are ye not carnal, and walk as men?
 
@@ -107,7 +107,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - The church changed the meaning to removing meat, and a folk etymology is a fake change; the word means raising the flesh, not farewell to it.
 
 
-**[2 Maccabees 6:6-7](/bible/2-maccabees/6#v6)**  *[[1:34:58](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=5698s)]*
+**[2 Maccabees 6:6-7](/bible/2-maccabees/6#v6)**  *[[1:35:30](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=5730s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient fasts, or to profess himself at all to be a Jew.
 >
@@ -124,7 +124,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 
 *[[1:42:31](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=6151s)]* **In The News: Trinidad soca songs about bacchanal** — Our own songs say carnival is bacchanal, and bacchanal is the Roman Bacchanalia, the feast of Bacchus; the word was learned in slavery and kept in everyday Trinidadian speech.
 
-**[Genesis 38:6-10](/bible/genesis/38#v6)**  *[[1:56:49](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=7009s)]*
+**[Genesis 38:6-10](/bible/genesis/38#v6)**  *[[1:56:44](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=7004s)]*
 
 > <sup>[6](/bible/genesis/38#v6)</sup> And Judah took a wife for Er his firstborn, whose name was Tamar.
 >
@@ -145,7 +145,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - Tamar, widowed twice, was sent back to her father's house until Shelah was grown; there was no cougaring in the Bible, and when Judah did not keep his promise she sat veiled by the road to Timnath.
 
 
-**[Genesis 38:26-30](/bible/genesis/38#v26)**  *[[2:02:48](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=7368s)]*
+**[Genesis 38:26-30](/bible/genesis/38#v26)**  *[[2:03:45](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=7425s)]*
 
 > <sup>[26](/bible/genesis/38#v26)</sup> And Judah acknowledged them, and said, She hath been more righteous than I; because that I gave her not to Shelah my son. And he knew her again no more.
 >
@@ -172,7 +172,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
     To succeed in the name of the dead brother means the child inherits the dead man's possession and land so his name is not put out of Israel; a brother who refuses has his shoe loosed and his face spat in, and his house is named for it forever, because he would not love his neighbor as himself.
 
 
-**[1 Chronicles 2:9-12](/bible/1-chronicles/2#v9)**  *[[2:08:50](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=7730s)]*
+**[1 Chronicles 2:9-12](/bible/1-chronicles/2#v9)**  *[[2:09:31](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=7771s)]*
 
 > <sup>[9](/bible/1-chronicles/2#v9)</sup> The sons also of Hezron, that were born unto him; Jerahmeel, and Ram, and Chelubai.
 >
@@ -205,7 +205,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
     Aaron took Elisheba, Amminadab's daughter and Nahshon's sister, to wife; priests and kings intermarried, which is why John the Baptist and Christ are cousins, and why Eleazar the high priest had a mother of Judah.
 
 
-**[Ruth 1:1-5](/bible/ruth/1#v1)**  *[[2:19:22](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=8362s)]*
+**[Ruth 1:1-5](/bible/ruth/1#v1)**  *[[2:19:19](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=8359s)]*
 
 > <sup>[1](/bible/ruth/1#v1)</sup> Now it came to pass in the days when the judges ruled, that there was a famine in the land. And a certain man of Beth–lehem–judah went to sojourn in the country of Moab, he, and his wife, and his two sons.
 >
@@ -224,7 +224,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - Elimelech died, the sons took Moabite wives, Orpah and Ruth, and then the sons died too, leaving Naomi with no man in the house.
 
 
-**[Ruth 1:15-17](/bible/ruth/1#v15)**  *[[2:23:46](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=8626s)]*
+**[Ruth 1:15-17](/bible/ruth/1#v15)**  *[[2:24:15](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=8655s)]*
 
 > <sup>[15](/bible/ruth/1#v15)</sup> And she said, Behold, thy sister in law is gone back unto her people, and unto her gods: return thou after thy sister in law.
 >
@@ -294,7 +294,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
     Joseph's bones were buried in that parcel of ground at Shechem, and it became the inheritance of the children of Joseph; the parcel of ground is the land of inheritance.
 
 
-**[Ruth 4:13-17](/bible/ruth/4#v13)**  *[[2:41:49](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=9709s)]*
+**[Ruth 4:13-17](/bible/ruth/4#v13)**  *[[2:42:49](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=9769s)]*
 
 > <sup>[13](/bible/ruth/4#v13)</sup> So Boaz took Ruth, and she was his wife: and when he went in unto her, the Lord gave her conception, and she bare a son.
 >
@@ -315,7 +315,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - Land is not to be sold off lightly; Judah owned millions of acres in America and Esau took them by laws, eminent domain among them, and the beaches that were ours.
 
 
-**[Ruth 4:18-22](/bible/ruth/4#v18)**  *[[2:45:28](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=9928s)]*
+**[Ruth 4:18-22](/bible/ruth/4#v18)**  *[[2:45:24](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=9924s)]*
 
 > <sup>[18](/bible/ruth/4#v18)</sup> Now these are the generations of Pharez: Pharez begat Hezron,
 >
@@ -344,7 +344,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
     When Joshua let the people go, every man went unto his inheritance to possess the land; every family had land and an inheritance, and it belongs to the men, with the wives benefiting as Eve did from Adam.
 
 
-**[1 Chronicles 2:34-35](/bible/1-chronicles/2#v34)**  *[[3:05:10](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=11110s)]*
+**[1 Chronicles 2:34-35](/bible/1-chronicles/2#v34)**  *[[3:05:19](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=11119s)]*
 
 > <sup>[34](/bible/1-chronicles/2#v34)</sup> Now Sheshan had no sons, but daughters. And Sheshan had a servant, an Egyptian, whose name was Jarha.
 >
@@ -382,7 +382,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - This is the law Boaz fulfilled: if a man die and have no son, the inheritance passes to his daughter, then his brethren, then his father's brethren, then the kinsman next to him of his family; it stays in the paternal line.
 
 
-**[Numbers 36:6-9](/bible/numbers/36#v6)**  *[[3:13:06](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=11586s)]*
+**[Numbers 36:6-9](/bible/numbers/36#v6)**  *[[3:15:18](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=11718s)]*
 
 > <sup>[6](/bible/numbers/36#v6)</sup> This is the thing which the Lord doth command concerning the daughters of Zelophehad, saying, Let them marry to whom they think best; only to the family of the tribe of their father shall they marry.
 >
@@ -403,7 +403,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 
 *[[3:18:04](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=11884s)]* **In The News: A short on what it takes to keep a Y chromosome alive** — A man with only daughters ends his line on paper, yet the daughters are still on the tree; the class used it to show why the record follows the father, with the caveat that a brother's line can carry it on.
 
-**[Tobit 1:1-3](/bible/tobit/1#v1)**  *[[3:21:21](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=12081s)]*
+**[Tobit 1:1-3](/bible/tobit/1#v1)**  *[[3:20:57](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=12057s)]*
 
 > <sup>[1](/bible/tobit/1#v1)</sup> The book of the words of Tobit, son of Tobiel, the son of Ananiel, the son of Aduel, the son of Gabael, of the seed of Asael, of the tribe of Nephthali;
 >
@@ -416,7 +416,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - His whole tribe fell from the house of Jerusalem and sacrificed to the heifer Baal, and his father abandoned him to idolatry, but he alone went up to Jerusalem at the feasts with his firstfruits and tithes.
 
 
-**[Tobit 1:19-21](/bible/tobit/1#v19)**  *[[3:25:28](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=12328s)]*
+**[Tobit 1:19-21](/bible/tobit/1#v19)**  *[[3:26:40](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=12400s)]*
 
 > <sup>[19](/bible/tobit/1#v19)</sup> And when one of the Ninevites went and complained of me to the king, that I buried them, and hid myself; understanding that I was sought for to be put to death, I withdrew myself for fear.
 >
@@ -439,7 +439,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
     No man might buy or sell save he that had the mark; Tobit losing all his goods for burying his brethren is the picture of what the system does to those who will not go along with it.
 
 
-**[Tobit 2:7-10](/bible/tobit/2#v7)**  *[[4:17:13](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=15433s)]*
+**[Tobit 2:7-10](/bible/tobit/2#v7)**  *[[4:18:33](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=15513s)]*
 
 > <sup>[7](/bible/tobit/2#v7)</sup> Therefore I wept: and after the going down of the sun I went and made a grave, and buried him.
 >
@@ -458,7 +458,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - Anna took woman's work; when she brought home a kid he accused her of taking stolen goods, and she answered, where are thine alms and thy righteous deeds?
 
 
-**[Tobit 3:15-17](/bible/tobit/3#v15)**  *[[4:23:19](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=15799s)]*
+**[Tobit 3:15-17](/bible/tobit/3#v15)**  *[[4:23:39](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=15819s)]*
 
 > <sup>[15](/bible/tobit/3#v15)</sup> And that I never polluted my name, nor the name of my father, in the land of my captivity: I am the only daughter of my father, neither hath he any child to be his heir, neither any near kinsman, nor any son of his alive, to whom I may keep myself for a wife: my seven husbands are already dead; and why should I live? but if it please not thee that I should die, command some regard to be had of me, and pity taken of me, that I hear no more reproach.
 >
@@ -473,7 +473,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - The prayers of them both were heard, and Raphael was sent to heal Tobit's eyes and to give Sarah to Tobias, because she belonged to Tobias by right of inheritance.
 
 
-**[Tobit 4:12-13](/bible/tobit/4#v12)**  *[[4:24:50](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=15890s)]*
+**[Tobit 4:12-13](/bible/tobit/4#v12)**  *[[4:25:07](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=15907s)]*
 
 > <sup>[12](/bible/tobit/4#v12)</sup> Beware of all whoredom, my son, and chiefly take a wife of the seed of thy fathers, and take not a strange woman to wife, which is not of thy father’s tribe: for we are the children of the prophets, Noe, Abraham, Isaac, and Jacob: remember, my son, that our fathers from the beginning, even that they all married wives of their own kindred, and were blessed in their children, and their seed shall inherit the land.
 >
@@ -484,7 +484,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - Despise not thy brethren in not taking a wife of them; in pride is destruction and in lewdness is decay.
 
 
-**[Tobit 6:10-12](/bible/tobit/6#v10)**  *[[4:26:24](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=15984s)]*
+**[Tobit 6:10-12](/bible/tobit/6#v10)**  *[[4:26:19](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=15979s)]*
 
 > <sup>[10](/bible/tobit/6#v10)</sup> The angel said to the young man, Brother, to day we shall lodge with Raguel, who is thy cousin; he also hath one only daughter, named Sara; I will speak for her, that she may be given thee for a wife.
 >
@@ -499,7 +499,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - Tobias feared the seven dead in the marriage chamber, being the only son of his father; the angel reminded him of his father's precept to marry within his kindred, and told him she was appointed unto him from the beginning.
 
 
-**[Tobit 14:12-14](/bible/tobit/14#v12)**  *[[4:37:29](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=16649s)]*
+**[Tobit 14:12-14](/bible/tobit/14#v12)**  *[[4:37:34](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=16654s)]*
 
 > <sup>[12](/bible/tobit/14#v12)</sup> And when Anna his mother was dead, he buried her with his father. But Tobias departed with his wife and children to Ecbatane to Raguel his father in law,
 >
@@ -514,7 +514,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - Tobias held both lands, his father's and his father-in-law's; hold that, because it is exactly how Joseph comes to stand in two genealogies.
 
 
-**[Matthew 1:1-6](/bible/matthew/1#v1)**  *[[4:38:54](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=16734s)]*
+**[Matthew 1:1-6](/bible/matthew/1#v1)**  *[[4:39:15](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=16755s)]*
 
 > <sup>[1](/bible/matthew/1#v1)</sup> The book of the generation of Jesus Christ, the son of David, the son of Abraham.
 >
@@ -535,7 +535,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - Josias begat Jechonias and his brethren about the time they were carried away to Babylon; Jechonias is Josiah's grandson, not his son.
 
 
-**[2 Kings 24:15-17](/bible/2-kings/24#v15)**  *[[4:42:34](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=16954s)]*
+**[2 Kings 24:15-17](/bible/2-kings/24#v15)**  *[[4:44:09](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=17049s)]*
 
 > <sup>[15](/bible/2-kings/24#v15)</sup> And he carried away Jehoiachin to Babylon, and the king’s mother, and the king’s wives, and his officers, and the mighty of the land, those carried he into captivity from Jerusalem to Babylon.
 >
@@ -550,7 +550,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - Then he made Mattaniah, Jehoiachin's uncle, king in his stead and changed his name to Zedekiah; even a heathen king knew the throne had to stay in Solomon's line.
 
 
-**[2 Kings 25:6-7](/bible/2-kings/25#v6)**  *[[4:45:21](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=17121s)]*
+**[2 Kings 25:6-7](/bible/2-kings/25#v6)**  *[[4:46:15](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=17175s)]*
 
 > <sup>[6](/bible/2-kings/25#v6)</sup> So they took the king, and brought him up to the king of Babylon to Riblah; and they gave judgment upon him.
 >
@@ -569,7 +569,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
     Evil-merodach lifted up the head of Jehoiachin after thirty-seven years in prison, set his throne above the kings with him in Babylon and gave him a continual allowance all the days of his life; Jeconiah got mercy and status in captivity, but he was a captive.
 
 
-**[1 Chronicles 3:15-19](/bible/1-chronicles/3#v15)**  *[[4:48:52](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=17332s)]*
+**[1 Chronicles 3:15-19](/bible/1-chronicles/3#v15)**  *[[4:48:36](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=17316s)]*
 
 > <sup>[15](/bible/1-chronicles/3#v15)</sup> And the sons of Josiah were, the firstborn Johanan, the second Jehoiakim, the third Zedekiah, the fourth Shallum.
 >
@@ -588,7 +588,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - Pedaiah had a son named Zerubbabel; so Salathiel's nephew was also a Zerubbabel, and the name means born in Babylon, a common name for children born in that captivity.
 
 
-**[2 Samuel 7:12-14](/bible/2-samuel/7#v12)**  *[[4:55:33](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=17733s)]*
+**[2 Samuel 7:12-14](/bible/2-samuel/7#v12)**  *[[4:55:27](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=17727s)]*
 
 - I will set up thy seed after thee, which shall proceed out of thy bowels; seed proceeding out of the bowels is sperm.
 
@@ -603,7 +603,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 > <sup>[14](/bible/2-samuel/7#v14)</sup> I will be his father, and he shall be my son. If he commit iniquity, I will chasten him with the rod of men, and with the stripes of the children of men:
 
 
-**[1 Chronicles 28:4-5](/bible/1-chronicles/28#v4)**  *[[5:03:26](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=18206s)]*
+**[1 Chronicles 28:4-5](/bible/1-chronicles/28#v4)**  *[[5:03:45](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=18225s)]*
 
 > <sup>[4](/bible/1-chronicles/28#v4)</sup> Howbeit the Lord God of Israel chose me before all the house of my father to be king over Israel for ever: for he hath chosen Judah to be the ruler; and of the house of Judah, the house of my father; and among the sons of my father he liked me to make me king over all Israel:
 >
@@ -622,7 +622,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
     David gave Solomon the pattern of the porch, the houses, the treasuries, the mercy seat, the courses of the priests and the chariot of the cherubims, all of it by the spirit and in writing by the Lord's hand upon him; the temple's blueprint was David's, Solomon built his father's design.
 
 
-**[Jeremiah 22:28-30](/bible/jeremiah/22#v28)**  *[[5:10:33](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=18633s)]*
+**[Jeremiah 22:28-30](/bible/jeremiah/22#v28)**  *[[5:12:48](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=18768s)]*
 
 > <sup>[28](/bible/jeremiah/22#v28)</sup> Is this man Coniah a despised broken idol? is he a vessel wherein is no pleasure? wherefore are they cast out, he and his seed, and are cast into a land which they know not?
 >
@@ -639,7 +639,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - There is no curse on Coniah's line that bars kingship; that doctrine was made to justify a virgin birth, like Christmas, carnival, Lent and Easter, and by Christ's time Rome ruled and an Edomite sat on the throne.
 
 
-**[Zechariah 3:8-9](/bible/zechariah/3#v8)**  *[[5:17:16](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=19036s)]*
+**[Zechariah 3:8-9](/bible/zechariah/3#v8)**  *[[5:17:25](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=19045s)]*
 
 > <sup>[8](/bible/zechariah/3#v8)</sup> Hear now, O Joshua the high priest, thou, and thy fellows that sit before thee: for they are men wondered at: for, behold, I will bring forth my servant the BRANCH.
 >
@@ -662,7 +662,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
     Built upon the foundation of the apostles and prophets, Jesus Christ himself being the chief corner stone, in whom we grow into an holy temple; Zerubbabel laid the foundation of the second temple with a literal stone and brought forth through his loins the stone that builds the temple we are.
 
 
-**[Matthew 1:12-16](/bible/matthew/1#v12)**  *[[5:23:02](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=19382s)]*
+**[Matthew 1:12-16](/bible/matthew/1#v12)**  *[[5:23:06](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=19386s)]*
 
 > <sup>[12](/bible/matthew/1#v12)</sup> And after they were brought to Babylon, Jechonias begat Salathiel; and Salathiel begat Zorobabel;
 >
@@ -681,7 +681,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - Joseph was the heir to the throne, but under Rome, with Herod the Edomite placed on it, and it does not come back until Christ returns and conquers Edom.
 
 
-**[Luke 3:23-31](/bible/luke/3#v23)**  *[[5:25:24](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=19524s)]*
+**[Luke 3:23-31](/bible/luke/3#v23)**  *[[5:25:39](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=19539s)]*
 
 > <sup>[23](/bible/luke/3#v23)</sup> And Jesus himself began to be about thirty years of age, being (as was supposed) the son of Joseph, which was the son of Heli,
 >
@@ -714,7 +714,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - Christ called himself the son of man, as Ezekiel and Daniel are called son of man, and both had parents; Melchisedec without father and without mother is the heavens, and Christ had a mother, so that verse proves no fatherless birth either.
 
 
-**[John 19:25-27](/bible/john/19#v25)**  *[[5:33:51](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=20031s)]*
+**[John 19:25-27](/bible/john/19#v25)**  *[[5:34:24](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=20064s)]*
 
 > <sup>[25](/bible/john/19#v25)</sup> Now there stood by the cross of Jesus his mother, and his mother’s sister, Mary the wife of Cleophas, and Mary Magdalene.
 >
@@ -789,7 +789,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - She hid herself five months, because an old woman with a belly was a wonder; that was her reproach among men taken away, as Sarah bore Isaac at ninety.
 
 
-**[Luke 1:31-37](/bible/luke/1#v31)**  *[[5:55:17](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=21317s)]*
+**[Luke 1:31-37](/bible/luke/1#v31)**  *[[5:56:07](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=21367s)]*
 
 - In the sixth month of Elisabeth the same Gabriel came to Nazareth to a virgin espoused to Joseph of the house of David, Solomon's line; he came in and talked to her, nothing more.
 
@@ -846,7 +846,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 > <sup>[37](/bible/luke/1#v37)</sup> For with God nothing shall be impossible.
 
 
-**[Luke 1:41-45](/bible/luke/1#v41)**  *[[6:10:35](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=22235s)]*
+**[Luke 1:41-45](/bible/luke/1#v41)**  *[[6:11:04](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=22264s)]*
 
 > <sup>[41](/bible/luke/1#v41)</sup> And it came to pass, that, when Elisabeth heard the salutation of Mary, the babe leaped in her womb; and Elisabeth was filled with the Holy Ghost:
 >
@@ -865,7 +865,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - Mary abode with Elisabeth about three months, until the birth, and returned to her own house in Nazareth, where Joseph was; Zacharias, his mouth opened, called the child the prophet of the Highest as Christ is the son of the Highest, and both children grew and waxed strong in spirit: the two births are told in parallel.
 
 
-**[Luke 2:4-7](/bible/luke/2#v4)**  *[[6:18:15](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=22695s)]*
+**[Luke 2:4-7](/bible/luke/2#v4)**  *[[6:18:24](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=22704s)]*
 
 - Caesar's taxing sent everyone to his own city; Joseph went up from Nazareth, where Mary had returned and where they were together, to Bethlehem, because he was of the house and lineage of David.
 
@@ -886,7 +886,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 
 *[[6:19:43](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=22783s)]* **In The News: A search result on why Joseph travelled to Bethlehem for the census** — Roman censuses registered people where they lived or where they held taxable property, which is why Joseph had to go to Bethlehem: he had land there as well as in Nazareth.
 
-**[Luke 2:8-12](/bible/luke/2#v8)**  *[[6:27:14](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=23234s)]*
+**[Luke 2:8-12](/bible/luke/2#v8)**  *[[6:26:51](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=23211s)]*
 
 > <sup>[8](/bible/luke/2#v8)</sup> And there were in the same country shepherds abiding in the field, keeping watch over their flock by night.
 >
@@ -907,7 +907,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - Joseph and his mother marveled at the things spoken of him; a father whose son was born miraculously has nothing to marvel at, and Simeon too called the child the sign.
 
 
-**[Matthew 2:11-16](/bible/matthew/2#v11)**  *[[6:31:46](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=23506s)]*
+**[Matthew 2:11-16](/bible/matthew/2#v11)**  *[[6:33:59](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=23639s)]*
 
 > <sup>[11](/bible/matthew/2#v11)</sup> And when they were come into the house, they saw the young child with Mary his mother, and fell down, and worshipped him: and when they had opened their treasures, they presented unto him gifts; gold, and frankincense, and myrrh.
 >
@@ -930,7 +930,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 - Coming back, Joseph feared Archelaus in Judea and dwelt in Nazareth; he had a place to stay in Bethlehem and in Nazareth, which is why he had to go to Bethlehem to be taxed.
 
 
-**[Hebrews 2:14-17](/bible/hebrews/2#v14)**  *[[6:39:40](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=23980s)]*
+**[Hebrews 2:14-17](/bible/hebrews/2#v14)**  *[[6:39:25](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=23965s)]*
 
 > <sup>[14](/bible/hebrews/2#v14)</sup> Forasmuch then as the children are partakers of flesh and blood, he also himself likewise took part of the same; that through death he might destroy him that had the power of death, that is, the devil;
 >
@@ -953,7 +953,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
     It is evident that our Lord sprang out of Juda; his tribe is reckoned from his father, as every Israelite's is.
 
 
-**[Matthew 1:18-19](/bible/matthew/1#v18)**  *[[6:41:22](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=24082s)]*
+**[Matthew 1:18-19](/bible/matthew/1#v18)**  *[[6:40:56](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=24056s)]*
 
 > <sup>[18](/bible/matthew/1#v18)</sup> Now the birth of Jesus Christ was on this wise: When as his mother Mary was espoused to Joseph, before they came together, she was found with child of the Holy Ghost.
 >
@@ -976,7 +976,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
     Jacob said give me my wife that I may go in unto her, Laban made a feast and brought Leah to him, and he went in unto her; the feast is the coming together.
 
 
-**[Matthew 1:20-23](/bible/matthew/1#v20)**  *[[6:53:32](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=24812s)]*
+**[Matthew 1:20-23](/bible/matthew/1#v20)**  *[[6:53:26](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=24806s)]*
 
 > <sup>[20](/bible/matthew/1#v20)</sup> But while he thought on these things, behold, the angel of the Lord appeared unto him in a dream, saying, Joseph, thou son of David, fear not to take unto thee Mary thy wife: for that which is conceived in her is of the Holy Ghost.
 >
@@ -1011,7 +1011,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
     Jesus Christ our Lord was made of the seed of David according to the flesh; made flesh and blood like his brethren.
 
 
-**[Isaiah 8:1-4](/bible/isaiah/8#v1)**  *[[6:55:59](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=24959s)]*
+**[Isaiah 8:1-4](/bible/isaiah/8#v1)**  *[[6:56:21](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=24981s)]*
 
 > <sup>[1](/bible/isaiah/8#v1)</sup> Moreover the Lord said unto me, Take thee a great roll, and write in it with a man’s pen concerning Maher–shalal–hash–baz.
 >
@@ -1048,7 +1048,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
     No sign shall be given but the sign of Jonas the prophet; as Jonas was a sign to the Ninevites, so shall the son of man be to this generation; men were always the signs, and even Hosea's marriage was his sign, never the woman by herself.
 
 
-**[Wisdom of Solomon 7:1-6](/bible/wisdom-of-solomon/7#v1)**  *[[7:02:28](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=25348s)]*
+**[Wisdom of Solomon 7:1-6](/bible/wisdom-of-solomon/7#v1)**  *[[7:02:32](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=25352s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/7#v1)</sup> I myself also am a mortal man, like to all, and the offspring of him that was first made of the earth,
 >
@@ -1081,7 +1081,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "women"]
 
 ## In Closing
 
-*[[7:04:29](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=25469s)]* There is no king that had any other beginning of birth: all men have one entrance into life and the like going out, and Christ our king came into this world the one way all kings come and left it the one way all men leave. The land passes by the father, the throne belongs to Solomon's loins, Joseph stands in both records as Heli's heir and Jacob's son, and Mary conceived with her husband as Elisabeth conceived with hers.
+*[[7:03:44](https://www.youtube.com/watch?v=Q4vL3X9huPQ&t=25424s)]* There is no king that had any other beginning of birth: all men have one entrance into life and the like going out, and Christ our king came into this world the one way all kings come and left it the one way all men leave. The land passes by the father, the throne belongs to Solomon's loins, Joseph stands in both records as Heli's heir and Jacob's son, and Mary conceived with her husband as Elisabeth conceived with hers.
 
 ## Announcements & References
 

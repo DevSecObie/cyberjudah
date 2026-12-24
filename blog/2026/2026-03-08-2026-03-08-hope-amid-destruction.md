@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "justice", "prayer", "substanc
 
 *[[15:22](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=922s)]* **In The News: The Hope Amid Destruction thumbnail animation.** — Shout out to the art department. A thumbnail like that puts the spirit on you when you wake up with no motivation.
 
-**[2 Kings 19:14-37](/bible/2-kings/19#v14)**  *[[16:48](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=1008s)]*
+**[2 Kings 19:14-37](/bible/2-kings/19#v14)**  *[[18:29](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=1109s)]*
 
 > <sup>[14](/bible/2-kings/19#v14)</sup> And Hezekiah received the letter of the hand of the messengers, and read it: and Hezekiah went up into the house of the Lord, and spread it before the Lord.
 >
@@ -98,7 +98,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "justice", "prayer", "substanc
     The secrets of wisdom are double to that which is. Christian commentaries put Isaiah 33 entirely in Hezekiah's past so the apologists can say it already happened; the scripture has a double meaning.
 
 
-**[Isaiah 33:1](/bible/isaiah/33#v1)**  *[[32:35](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=1955s)]*
+**[Isaiah 33:1](/bible/isaiah/33#v1)**  *[[33:06](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=1986s)]*
 
 > <sup>[1](/bible/isaiah/33#v1)</sup> Woe to thee that spoilest, and thou wast not spoiled; and dealest treacherously, and they dealt not treacherously with thee! when thou shalt cease to spoil, thou shalt be spoiled; and when thou shalt make an end to deal treacherously, they shall deal treacherously with thee.
 
@@ -133,15 +133,15 @@ tags: ["IUIC in the ClassRoom", "false-religion", "justice", "prayer", "substanc
     In the fulness of his sufficiency he shall be in straits; every hand of the wicked shall come upon him, as Habakkuk 2 and Revelation 17 when NATO turns; when he is about to fill his belly God shall cast the fury of his wrath upon him and rain it upon him while he is eating. Same as Thessalonians. They try to make us the bad guys, but the real bad guys are written in the Bible, and their friends will turn on them.
 
 
-*[[41:19](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=2479s)]* **In The News: George Galloway: Israel is taking a hiding you do not see, because releasing footage of damage in Tel Aviv brings five years in prison and CNN, BBC, and Sky accept Israeli censorship; his friends on Sheinkin Street say Tel Aviv looks like Gaza with the air defences down, fifty ballistic missiles in one evening, and American dead approaching a thousand.** — Habakkuk 2:8 in real time: all the remnant of the people shall spoil thee.
+*[[41:40](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=2500s)]* **In The News: George Galloway: Israel is taking a hiding you do not see, because releasing footage of damage in Tel Aviv brings five years in prison and CNN, BBC, and Sky accept Israeli censorship; his friends on Sheinkin Street say Tel Aviv looks like Gaza with the air defences down, fifty ballistic missiles in one evening, and American dead approaching a thousand.** — Habakkuk 2:8 in real time: all the remnant of the people shall spoil thee.
 
-*[[43:21](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=2601s)]* **In The News: An Iranian official: we are not asking for a ceasefire and see no reason to negotiate, because twice they attacked us in the middle of negotiations; we are confident we can confront a ground invasion and it would be a disaster for them.** — Isaiah 33:1, dealing treacherously. They called the ambassador to Geneva to talk ceasefire and hit Iran with Midnight Hammer; they bombed again during the second talk, and they killed the negotiator in Qatar. Invading someone's home when he knows the layout makes you a sitting duck, and they will die for what they stand for while America hides its casualties.
+*[[43:37](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=2617s)]* **In The News: An Iranian official: we are not asking for a ceasefire and see no reason to negotiate, because twice they attacked us in the middle of negotiations; we are confident we can confront a ground invasion and it would be a disaster for them.** — Isaiah 33:1, dealing treacherously. They called the ambassador to Geneva to talk ceasefire and hit Iran with Midnight Hammer; they bombed again during the second talk, and they killed the negotiator in Qatar. Invading someone's home when he knows the layout makes you a sitting duck, and they will die for what they stand for while America hides its casualties.
 
 *[[46:34](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=2794s)]* **In The News: A former American military man: we have bombed two children's schools, 63 dead girls and a hundred more under the rubble, sent to school because diplomacy was under way; when I was involved in the Al-Amiriyah shelter bombing we did our damnedest to confirm a military target; you do not make those mistakes.** — The media that says Iran abuses women is bombing girls' schools. He also said, you invaded Syria, get off their land. Mind your beeswax, America.
 
 *[[48:40](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=2920s)]* **In The News: A Muslim commentator on the Texas shooter said to have a property of Allah sweater, an Iranian flag shirt, and a Quran in the car: Muslims never put Allah's name where it can be dirtied; this is optics.** — It is a CIA psyop, like Yahawashi is coming written in the street after the Jersey shooting. And you Hebrew Israelites who put the Most High's name on your clothes are doing what Christians do; the Muslims treat the name as more sacred than that.
 
-**[Isaiah 33:2-6](/bible/isaiah/33#v2)**  *[[54:17](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=3257s)]*
+**[Isaiah 33:2-6](/bible/isaiah/33#v2)**  *[[54:25](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=3265s)]*
 
 > <sup>[2](/bible/isaiah/33#v2)</sup> O Lord, be gracious unto us; we have waited for thee: be thou their arm every morning, our salvation also in the time of trouble.
 
@@ -226,7 +226,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "justice", "prayer", "substanc
 
 *[[1:01:26](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=3686s)]* **In The News: A picture of a heavy man praying at the dinner table to lose weight with a chicken leg in one hand and a steak in the other.** — God needs something to work with. Smaller portions, walk around the block, then let the Lord do the rest. Likewise you pray for wisdom with the Bible closed Sunday through Friday; give the Lord something to work with.
 
-**[Isaiah 33:7-12](/bible/isaiah/33#v7)**  *[[1:18:40](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=4720s)]*
+**[Isaiah 33:7-12](/bible/isaiah/33#v7)**  *[[1:19:07](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=4747s)]*
 
 > <sup>[7](/bible/isaiah/33#v7)</sup> Behold, their valiant ones shall cry without: the ambassadors of peace shall weep bitterly.
 >
@@ -275,7 +275,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "justice", "prayer", "substanc
 
 *[[1:25:24](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=5124s)]* **In The News: Footage of strikes on Tel Aviv that CNN, BBC, and MSNBC are not showing.** — Sharon is like a wilderness.
 
-**[Isaiah 33:13-14](/bible/isaiah/33#v13)**  *[[1:32:13](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=5533s)]*
+**[Isaiah 33:13-14](/bible/isaiah/33#v13)**  *[[1:32:46](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=5566s)]*
 
 > <sup>[13](/bible/isaiah/33#v13)</sup> Hear, ye that are far off, what I have done; and, ye that are near, acknowledge my might.
 >
@@ -330,7 +330,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "justice", "prayer", "substanc
 
 *[[1:50:45](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=6645s)]* **In The News: A man recounts a pastor who kept a check written to the church for a widow, exposed only when the treasurer thanked the donor, and who is now pushing the widow out; his friends told him to keep his peace.** — Matthew 23:14, ye devour widows' houses and for a pretence make long prayer. The modern Pharisees are our people in Christianity.
 
-**[Isaiah 33:15-17](/bible/isaiah/33#v15)**  *[[1:53:27](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=6807s)]*
+**[Isaiah 33:15-17](/bible/isaiah/33#v15)**  *[[1:54:02](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=6842s)]*
 
 > <sup>[15](/bible/isaiah/33#v15)</sup> He that walketh righteously, and speaketh uprightly; he that despiseth the gain of oppressions, that shaketh his hands from holding of bribes, that stoppeth his ears from hearing of blood, and shutteth his eyes from seeing evil;
 >
@@ -371,7 +371,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "justice", "prayer", "substanc
     Fear not, O my servant Jacob, and be not dismayed, O Israel, for I will save thee from afar off and thy seed from the land of their captivity, and Jacob shall return and be in rest and at ease, and none shall make him afraid.
 
 
-**[Isaiah 33:18-20](/bible/isaiah/33#v18)**  *[[2:01:31](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=7291s)]*
+**[Isaiah 33:18-20](/bible/isaiah/33#v18)**  *[[2:01:58](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=7318s)]*
 
 > <sup>[18](/bible/isaiah/33#v18)</sup> Thine heart shall meditate terror. Where is the scribe? where is the receiver? where is he that counted the towers?
 
@@ -516,7 +516,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "justice", "prayer", "substanc
 > <sup>[20](/bible/isaiah/33#v20)</sup> Look upon Zion, the city of our solemnities: thine eyes shall see Jerusalem a quiet habitation, a tabernacle that shall not be taken down; not one of the stakes thereof shall ever be removed, neither shall any of the cords thereof be broken.
 
 
-**[Isaiah 33:21-24](/bible/isaiah/33#v21)**  *[[2:23:35](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=8615s)]*
+**[Isaiah 33:21-24](/bible/isaiah/33#v21)**  *[[2:24:15](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=8655s)]*
 
 > <sup>[21](/bible/isaiah/33#v21)</sup> But there the glorious Lord will be unto us a place of broad rivers and streams; wherein shall go no galley with oars, neither shall gallant ship pass thereby.
 >
@@ -569,7 +569,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "justice", "prayer", "substanc
 
 *[[2:24:30](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=8670s)]* **In The News: Pictures of galleys with oars.** — Isaiah 33:21, no galley with oars nor gallant ship shall pass. Those were warships; the Lord will give us power to take down their navies and air forces.
 
-**[Isaiah 34:1-17](/bible/isaiah/34#v1)**  *[[2:30:48](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=9048s)]*
+**[Isaiah 34:1-17](/bible/isaiah/34#v1)**  *[[2:30:55](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=9055s)]*
 
 > <sup>[1](/bible/isaiah/34#v1)</sup> Come near, ye nations, to hear; and hearken, ye people: let the earth hear, and all that is therein; the world, and all things that come forth of it.
 
@@ -653,7 +653,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "justice", "prayer", "substanc
 
 ## In Closing
 
-*[[2:39:46](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=9586s)]* He hath cast the lot for them, and his hand hath divided it unto them by line; they shall possess it for ever, from generation to generation shall they dwell therein. Just as we possess the land, we will possess God's word for ever. We will dwell within the land for ever and ever, just as we will dwell in the book of the Lord for ever and ever. Twelve tribes.
+*[[2:39:18](https://www.youtube.com/watch?v=CHlrm-QsbBM&t=9558s)]* He hath cast the lot for them, and his hand hath divided it unto them by line; they shall possess it for ever, from generation to generation shall they dwell therein. Just as we possess the land, we will possess God's word for ever. We will dwell within the land for ever and ever, just as we will dwell in the book of the Lord for ever and ever. Twelve tribes.
 
 ## Announcements & References
 

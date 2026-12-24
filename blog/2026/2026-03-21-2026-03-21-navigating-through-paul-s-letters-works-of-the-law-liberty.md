@@ -17,20 +17,20 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "mercy", "purpose", "
 
 ## Introduction
 
-*[[6:54](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=414s)]* The next lesson in the series navigating through Paul's letters, on the works of the law and liberty. The last class was left open-ended on purpose so the Christian commenters would bring their verses, and this one dismantles them: the works of the law in Galatians is the law of sacrifice, the curse is the condemnation of Deuteronomy 27 that no animal could atone, Hebrews 9 and 10 show Christ offered once for all and a testament in force only after the testator dies, circumcision after the manner of Moses is circumcision with sacrifice, and the law of sin and death and the ministration of death are the same sacrifice Christ freed us from. Then Romans 2, James 1 and 2, Romans 13 and Mark 12: the doers of the law are justified, the royal law is love thy neighbour, obedience is better than sacrifice, and faith without works is dead.
+*[[0:00](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=0s)]* The next lesson in the series navigating through Paul's letters, on the works of the law and liberty. The last class was left open-ended on purpose so the Christian commenters would bring their verses, and this one dismantles them: the works of the law in Galatians is the law of sacrifice, the curse is the condemnation of Deuteronomy 27 that no animal could atone, Hebrews 9 and 10 show Christ offered once for all and a testament in force only after the testator dies, circumcision after the manner of Moses is circumcision with sacrifice, and the law of sin and death and the ministration of death are the same sacrifice Christ freed us from. Then Romans 2, James 1 and 2, Romans 13 and Mark 12: the doers of the law are justified, the royal law is love thy neighbour, obedience is better than sacrifice, and faith without works is dead.
 
 ## Scriptures Opened
 
 *[[2:30](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=150s)]* **In The News: The AI thumbnail animation: Paul against the men saying except ye be circumcised after the manner of Moses ye cannot be saved** — The argument of the whole class in a minute: a yoke we were not able to bear, and grace reigning through righteousness unto eternal life by Christ.
 
-**[Galatians 2:16](/bible/galatians/2#v16)**  *[[8:19](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=499s)]*
+**[Galatians 2:16](/bible/galatians/2#v16)**  *[[8:26](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=506s)]*
 
 > <sup>[16](/bible/galatians/2#v16)</sup> Knowing that a man is not justified by the works of the law, but by the faith of Jesus Christ, even we have believed in Jesus Christ, that we might be justified by the faith of Christ, and not by the works of the law: for by the works of the law shall no flesh be justified.
 
 - By the works of the law shall no flesh be justified: the verse the Christians run to, and the class will show which law Paul means.
 
 
-**[Galatians 3:1-13](/bible/galatians/3#v1)**  *[[8:50](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=530s)]*
+**[Galatians 3:1-13](/bible/galatians/3#v1)**  *[[9:03](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=543s)]*
 
 > <sup>[1](/bible/galatians/3#v1)</sup> O foolish Galatians, who hath bewitched you, that ye should not obey the truth, before whose eyes Jesus Christ hath been evidently set forth, crucified among you?
 
@@ -109,7 +109,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "mercy", "purpose", "
 > <sup>[13](/bible/galatians/3#v13)</sup> Christ hath redeemed us from the curse of the law, being made a curse for us: for it is written, Cursed is every one that hangeth on a tree:
 
 
-**[Hebrews 9:9-22](/bible/hebrews/9#v9)**  *[[17:29](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=1049s)]*
+**[Hebrews 9:9-22](/bible/hebrews/9#v9)**  *[[17:46](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=1066s)]*
 
 > <sup>[9](/bible/hebrews/9#v9)</sup> Which was a figure for the time then present, in which were offered both gifts and sacrifices, that could not make him that did the service perfect, as pertaining to the conscience;
 >
@@ -152,7 +152,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "mercy", "purpose", "
 - Moses sprinkled the book and all the people with blood and water, scarlet wool and hyssop, the purification with blood, and almost all things are purged with blood: almost, because no animal could be offered for idolatry, bestiality, murder, adultery or Sabbath breaking, and without shedding of blood is no remission. Remission is your sin put on pause, like cancer, because the scapegoat died in your stead.
 
 
-**[Hebrews 10:1-18](/bible/hebrews/10#v1)**  *[[34:19](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=2059s)]*
+**[Hebrews 10:1-18](/bible/hebrews/10#v1)**  *[[34:24](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=2064s)]*
 
 - The context has not changed from chapter 9: the law with a shadow of good things to come is the law of sacrifice, offered year by year, which can never make the comers thereunto perfect, or they would have ceased to be offered. The animal dying for you was meant to make you stop sinning, but we are sinful by nature.
 
@@ -199,7 +199,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "mercy", "purpose", "
 > <sup>[18](/bible/hebrews/10#v18)</sup> Now where remission of these is, there is no more offering for sin.
 
 
-**[Sirach 15:15](/bible/sirach/15#v15)**  *[[47:29](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=2849s)]*
+**[Sirach 15:15](/bible/sirach/15#v15)**  *[[47:58](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=2878s)]*
 
 > <sup>[15](/bible/sirach/15#v15)</sup> If thou wilt, to keep the commandments, and to perform acceptable faithfulness.
 
@@ -216,7 +216,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "mercy", "purpose", "
     Because Abraham obeyed my voice and kept my charge, my commandments, my statutes and my laws: past tense, what he was doing that proved his faith.
 
 
-**[Galatians 3:23-29](/bible/galatians/3#v23)**  *[[55:00](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=3300s)]*
+**[Galatians 3:23-29](/bible/galatians/3#v23)**  *[[55:05](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=3305s)]*
 
 > <sup>[23](/bible/galatians/3#v23)</sup> But before faith came, we were kept under the law, shut up unto the faith which should afterwards be revealed.
 >
@@ -249,7 +249,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "mercy", "purpose", "
     A disannulling of the commandment for the weakness and unprofitableness thereof, for the law made nothing perfect, but the bringing in of a better hope, Christ, did: the annulled commandment is sacrifice.
 
 
-**[Isaiah 19:25](/bible/isaiah/19#v25)**  *[[1:02:53](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=3773s)]*
+**[Isaiah 19:25](/bible/isaiah/19#v25)**  *[[1:02:51](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=3771s)]*
 
 > <sup>[25](/bible/isaiah/19#v25)</sup> Whom the Lord of hosts shall bless, saying, Blessed be Egypt my people, and Assyria the work of my hands, and Israel mine inheritance.
 
@@ -280,7 +280,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "mercy", "purpose", "
     I will save the house of Joseph and bring them again, and they shall be as though I had not cast them off; I will hiss for them and gather them, and bring them again out of the land of Egypt and out of Assyria.
 
 
-**[Galatians 5:1-4](/bible/galatians/5#v1)**  *[[1:08:27](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=4107s)]*
+**[Galatians 5:1-4](/bible/galatians/5#v1)**  *[[1:08:53](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=4133s)]*
 
 > <sup>[1](/bible/galatians/5#v1)</sup> Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage.
 >
@@ -295,7 +295,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "mercy", "purpose", "
 - If ye be circumcised, after the manner of Moses, Christ shall profit you nothing, and every man so circumcised is a debtor to do the whole law, including the sacrifices, with the temple about to be destroyed. Whosoever is justified by the law, sacrifice coupled with circumcision, is fallen from grace: relying on animals is rejecting Christ's sacrifice, bewitched by the Pharisees of Acts 15 or men like them. The Christian reads this as no commandments and no Sabbath.
 
 
-**[Acts 15:1-10](/bible/acts/15#v1)**  *[[1:10:08](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=4208s)]*
+**[Acts 15:1-10](/bible/acts/15#v1)**  *[[1:10:13](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=4213s)]*
 
 > <sup>[1](/bible/acts/15#v1)</sup> And certain men which came down from Judea taught the brethren, and said, Except ye be circumcised after the manner of Moses, ye cannot be saved.
 >
@@ -322,7 +322,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "mercy", "purpose", "
 - Peter: God put no difference between us and them, purifying their hearts by faith; why tempt ye God to put a yoke upon the neck of the disciples which neither our fathers nor we were able to bear. We could not bear sacrifice because we were imperfect, offering one-eyed and three-legged animals to be cheap or the best goat to cover a murder, and getting death and slavery regardless.
 
 
-**[Leviticus 12:1-8](/bible/leviticus/12#v1)**  *[[1:15:22](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=4522s)]*
+**[Leviticus 12:1-8](/bible/leviticus/12#v1)**  *[[1:15:33](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=4533s)]*
 
 > <sup>[1](/bible/leviticus/12#v1)</sup> And the Lord spake unto Moses, saying,
 >
@@ -379,7 +379,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "mercy", "purpose", "
     Abraham circumcised Isaac at eight days as God commanded, before Moses and with no sacrifice; the Pharisees wanted circumcision with sacrifice because that was their bread and butter, and the more people followed Christ the less they sacrificed.
 
 
-**[Romans 2:12-13](/bible/romans/2#v12)**  *[[1:28:10](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=5290s)]*
+**[Romans 2:12-13](/bible/romans/2#v12)**  *[[1:28:30](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=5310s)]*
 
 > <sup>[12](/bible/romans/2#v12)</sup> For as many as have sinned without law shall also perish without law: and as many as have sinned in the law shall be judged by the law;
 >
@@ -406,7 +406,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "mercy", "purpose", "
     To the law and to the testimony: that is the word, the engrafted word.
 
 
-**[Romans 8:1-3](/bible/romans/8#v1)**  *[[1:36:50](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=5810s)]*
+**[Romans 8:1-3](/bible/romans/8#v1)**  *[[1:37:04](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=5824s)]*
 
 > <sup>[1](/bible/romans/8#v1)</sup> There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.
 >
@@ -423,7 +423,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "mercy", "purpose", "
     He that despised Moses' law died without mercy: no grace under Moses, and you are not David, Moses or Esther, so do not try it.
 
 
-**[2 Corinthians 3:6-17](/bible/2-corinthians/3#v6)**  *[[1:41:35](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=6095s)]*
+**[2 Corinthians 3:6-17](/bible/2-corinthians/3#v6)**  *[[1:42:19](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=6139s)]*
 
 > <sup>[6](/bible/2-corinthians/3#v6)</sup> Who also hath made us able ministers of the new testament; not of the letter, but of the spirit: for the letter killeth, but the spirit giveth life.
 >
@@ -464,7 +464,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "mercy", "purpose", "
     Through this man is preached the forgiveness of sins, and by him all that believe are justified from all things from which ye could not be justified by the law of Moses: all things, not almost all.
 
 
-**[James 2:1-13](/bible/james/2#v1)**  *[[1:53:25](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=6805s)]*
+**[James 2:1-13](/bible/james/2#v1)**  *[[1:53:33](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=6813s)]*
 
 > <sup>[1](/bible/james/2#v1)</sup> My brethren, have not the faith of our Lord Jesus Christ, the Lord of glory, with respect of persons.
 >
@@ -569,7 +569,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "mercy", "purpose", "
     All sacrifice is too little for a sweet savour, but he that feareth the Lord is great at all times.
 
 
-**[James 2:14-26](/bible/james/2#v14)**  *[[2:13:53](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=8033s)]*
+**[James 2:14-26](/bible/james/2#v14)**  *[[2:13:48](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=8028s)]*
 
 > <sup>[14](/bible/james/2#v14)</sup> What doth it profit, my brethren, though a man say he hath faith, and have not works? can faith save him?
 >
@@ -635,7 +635,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "love", "mercy", "purpose", "
 
 ## In Closing
 
-*[[2:21:04](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=8464s)]* As the body without the spirit is dead, so faith without works is dead also. You have to keep the commandments and the faith of Christ; both go with the other. Have you established the law? Most High and Christ, blessings and honour.
+*[[2:21:10](https://www.youtube.com/watch?v=3xuIqTWwXmA&t=8470s)]* As the body without the spirit is dead, so faith without works is dead also. You have to keep the commandments and the faith of Christ; both go with the other. Have you established the law? Most High and Christ, blessings and honour.
 
 ---
 

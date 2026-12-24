@@ -39,7 +39,7 @@ Today's topic: From Brother To Betrayer. This is based on what Christ said in Ma
 
     Whatsoever things were written aforetime were written for our learning. After reading what Christ said, we are going back historically regarding brothers becoming betrayers.
 
-**[2 Maccabees 15:11-18](/bible/2-maccabees/15#v11)**  *[[12:52](https://www.youtube.com/watch?v=Qw2v07pohR4&t=772s)]*
+**[2 Maccabees 15:11-18](/bible/2-maccabees/15#v11)**  *[[13:05](https://www.youtube.com/watch?v=Qw2v07pohR4&t=785s)]*
 
 > <sup>[11](/bible/2-maccabees/15#v11)</sup> Thus he armed every one of them, not so much with defence of shields and spears, as with comfortable and good words: and beside that, he told them a dream worthy to be believed, as if it had been so indeed, which did not a little rejoice them.
 >
@@ -73,7 +73,7 @@ Reading from the cover of *Who's Who in the Bible*  *[[16:29](https://www.youtub
 
 </div>
 
-**[2 Maccabees 3:1-6](/bible/2-maccabees/3#v1)**  *[[18:32](https://www.youtube.com/watch?v=Qw2v07pohR4&t=1112s)]*
+**[2 Maccabees 3:1-6](/bible/2-maccabees/3#v1)**  *[[18:37](https://www.youtube.com/watch?v=Qw2v07pohR4&t=1117s)]*
 
 > <sup>[1](/bible/2-maccabees/3#v1)</sup> Now when the holy city was inhabited with all peace, and the laws were kept very well, because of the godliness of Onias the high priest, and his hatred of wickedness,
 >
@@ -117,7 +117,7 @@ Reading from the cover of *Who's Who in the Bible*  *[[16:29](https://www.youtub
 
 <div class="reading">
 
-Reading from an on-screen search on the role of the governor of the temple in Jerusalem · read by Captain Uri  *[[24:52](https://www.youtube.com/watch?v=Qw2v07pohR4&t=1492s)]*
+Reading from an on-screen search on the role of the governor of the temple in Jerusalem · read by Captain Uri  *[[24:56](https://www.youtube.com/watch?v=Qw2v07pohR4&t=1496s)]*
 
 > Number one, management of temple resources. The governor would oversee the financial resources of the temple, ensuring that offerings and donations were properly accounted for and used for their intended purposes.
 >
@@ -157,7 +157,7 @@ Reading from an on-screen note on what the temple collections were for · read b
 
 </div>
 
-**[Deuteronomy 14:28-29](/bible/deuteronomy/14#v28)**  *[[30:58](https://www.youtube.com/watch?v=Qw2v07pohR4&t=1858s)]*
+**[Deuteronomy 14:28-29](/bible/deuteronomy/14#v28)**  *[[31:08](https://www.youtube.com/watch?v=Qw2v07pohR4&t=1868s)]*
 
 > <sup>[28](/bible/deuteronomy/14#v28)</sup> At the end of three years thou shalt bring forth all the tithe of thine increase the same year, and shalt lay it up within thy gates:
 >
@@ -165,7 +165,7 @@ Reading from an on-screen note on what the temple collections were for · read b
 
 - At the end of three years thou shalt bring forth all the tithe of thine increase, and the Levite, the stranger, and the fatherless, and the widow within thy gates shall come, and shall eat and be satisfied. The scripture tells you the monies collected were for the Levites, the strangers, the fatherless, and the widows.
 
-**[Tobit 1:3-8](/bible/tobit/1#v3)**  *[[31:48](https://www.youtube.com/watch?v=Qw2v07pohR4&t=1908s)]*
+**[Tobit 1:3-8](/bible/tobit/1#v3)**  *[[32:02](https://www.youtube.com/watch?v=Qw2v07pohR4&t=1922s)]*
 
 > <sup>[3](/bible/tobit/1#v3)</sup> I Tobit have walked all the days of my life in the ways of truth and justice, and I did many almsdeeds to my brethren, and my nation, who came with me to Nineve, into the land of the Assyrians.
 >
@@ -182,14 +182,14 @@ Reading from an on-screen note on what the temple collections were for · read b
 - Tobit walked all the days of his life in the way of truth and justice and did many almsdeeds to his brethren. Remember he was of the northern kingdom, the tribe of Nephthali, in the Assyrian captivity. All the tribe of Nephthali fell from the house of Jerusalem and sacrificed unto the heifer Baal, but Tobit alone went often to Jerusalem at the feasts, having the firstfruits and tenths of increase.
 - The first tenth part of all increase he gave to the sons of Aaron; another part he sold and spent every year at Jerusalem; and the third he gave to them to whom it was meet, as Debora his father's mother had commanded him, because he was left an orphan by his father. That third part was for people like him: the orphans.
 
-**[Baruch 3:8](/bible/baruch/3#v8)**  *[[34:04](https://www.youtube.com/watch?v=Qw2v07pohR4&t=2044s)]*
+**[Baruch 3:8](/bible/baruch/3#v8)**  *[[34:12](https://www.youtube.com/watch?v=Qw2v07pohR4&t=2052s)]*
 
 > <sup>[8](/bible/baruch/3#v8)</sup> Behold, we are yet this day in our captivity, where thou hast scattered us, for a reproach and a curse, and to be subject to payments, according to all the iniquities of our fathers, which departed from the Lord our God.
 
 - Behold, we are yet this day in our captivity, where thou hast scattered us, for a reproach and a curse, and to be subject to payments, according to all the iniquities of our fathers. Brothers often get this wrong: we harp on subject to payments and give a general answer, sin. No, it tells you why. What were our fathers supposed to be paying for that we stopped paying for? The Levites, the widows, the strangers, the orphans.
 - You are mad about child support. Had we been taking care of the orphans, the widows, the fatherless, and the Levites, we would not be subject to payments. But because of this, every month we got a bunch of payments we got to pay.
 
-**[Ecclesiasticus 7:7-9](/bible/sirach/7#v7)**  *[[35:29](https://www.youtube.com/watch?v=Qw2v07pohR4&t=2129s)]*
+**[Ecclesiasticus 7:7-9](/bible/sirach/7#v7)**  *[[35:43](https://www.youtube.com/watch?v=Qw2v07pohR4&t=2143s)]*
 
 - Offend not against the multitude of a city. What Simon of the tribe of Benjamin did was an offense to the city: you run to the other nations and tell them there is money, money that was meant for the widows, the orphans, the strangers, and the Levites.
 
@@ -203,7 +203,7 @@ Reading from an on-screen note on what the temple collections were for · read b
 
 > <sup>[9](/bible/sirach/7#v9)</sup> Say not, God will look upon the multitude of my oblations, and when I offer to the most high God, he will accept it.
 
-**[2 Maccabees 3:7-40](/bible/2-maccabees/3#v7)**  *[[37:17](https://www.youtube.com/watch?v=Qw2v07pohR4&t=2237s)]*
+**[2 Maccabees 3:7-40](/bible/2-maccabees/3#v7)**  *[[37:25](https://www.youtube.com/watch?v=Qw2v07pohR4&t=2245s)]*
 
 > <sup>[7](/bible/2-maccabees/3#v7)</sup> Now when Apollonius came to the king, and had shewed him of the money whereof he was told, the king chose out Heliodorus his treasurer, and sent him with a commandment to bring him the foresaid money.
 >
@@ -294,7 +294,7 @@ Reading from an on-screen note on what the temple collections were for · read b
 - Before that, the priests prostrated themselves before the altar in their vestments and called unto heaven; the women girt with sackcloth abounded in the streets, the virgins ran to the gates and walls, and all held their hands toward heaven. Whoso had looked the high priest in the face, it would have wounded his heart; Onias was in agony because he knew that taking that money would affect the widows and orphans of Jerusalem.
 - Heliodorus's friends begged Onias to call upon the Most High to grant him his life. The high priest, suspecting lest the king should think some treachery had been done to Heliodorus by the Jews, offered a sacrifice for the health of the man. The same young men appeared and said, give Onias the high priest great thanks, insomuch as for his sake the Lord hath granted thee life; and seeing that thou hast been scourged from heaven, declare unto all men the mighty power of God.
 
-**[2 Maccabees 4:1-3](/bible/2-maccabees/4#v1)**  *[[58:23](https://www.youtube.com/watch?v=Qw2v07pohR4&t=3503s)]*
+**[2 Maccabees 4:1-3](/bible/2-maccabees/4#v1)**  *[[58:29](https://www.youtube.com/watch?v=Qw2v07pohR4&t=3509s)]*
 
 > <sup>[1](/bible/2-maccabees/4#v1)</sup> This Simon now, of whom we spake afore, having been a betrayer of the money, and of his country, slandered Onias, as if he had terrified Heliodorus, and been the worker of these evils.
 >
@@ -512,7 +512,7 @@ Reading from an on-screen saying  *[[1:07:55](https://www.youtube.com/watch?v=Qw
 
 > <sup>[17](/bible/2-maccabees/4#v17)</sup> For it is not a light thing to do wickedly against the laws of God: but the time following shall declare these things.
 
-**[2 Maccabees 4:23-38](/bible/2-maccabees/4#v23)**  *[[1:49:37](https://www.youtube.com/watch?v=Qw2v07pohR4&t=6577s)]*
+**[2 Maccabees 4:23-38](/bible/2-maccabees/4#v23)**  *[[1:49:43](https://www.youtube.com/watch?v=Qw2v07pohR4&t=6583s)]*
 
 > <sup>[23](/bible/2-maccabees/4#v23)</sup> Three years afterward Jason sent Menelaus, the aforesaid Simon’s brother, to bear the money unto the king, and to put him in mind of certain necessary matters.
 >
@@ -668,7 +668,7 @@ Reading from an on-screen definition of Lacedonia  *[[2:11:16](https://www.youtu
 
 </div>
 
-**[2 Maccabees 13:3-8](/bible/2-maccabees/13#v3)**  *[[2:18:38](https://www.youtube.com/watch?v=Qw2v07pohR4&t=8318s)]*
+**[2 Maccabees 13:3-8](/bible/2-maccabees/13#v3)**  *[[2:18:42](https://www.youtube.com/watch?v=Qw2v07pohR4&t=8322s)]*
 
 - You don't find out what happened to Menelaus until chapter 13. Menelaus joined himself with them, and with great dissimulation encouraged Antiochus, not for the safeguard of the country, but because he thought to have been made ruler. If I can't be high priest again, I'll be governor.
 
@@ -688,7 +688,7 @@ Reading from an on-screen definition of Lacedonia  *[[2:11:16](https://www.youtu
 
 > <sup>[8](/bible/2-maccabees/13#v8)</sup> For inasmuch as he had committed many sins about the altar, whose fire and ashes were holy, he received his death in ashes.
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[2:21:00](https://www.youtube.com/watch?v=Qw2v07pohR4&t=8460s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[2:21:09](https://www.youtube.com/watch?v=Qw2v07pohR4&t=8469s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
@@ -701,7 +701,7 @@ Reading from an on-screen definition of Lacedonia  *[[2:11:16](https://www.youtu
 
     Before judgment examine thyself, and in the day of visitation thou shalt find mercy.
 
-**[Matthew 22:34-40](/bible/matthew/22#v34)**  *[[2:22:19](https://www.youtube.com/watch?v=Qw2v07pohR4&t=8539s)]*
+**[Matthew 22:34-40](/bible/matthew/22#v34)**  *[[2:22:22](https://www.youtube.com/watch?v=Qw2v07pohR4&t=8542s)]*
 
 > <sup>[34](/bible/matthew/22#v34)</sup> But when the Pharisees had heard that he had put the Sadducees to silence, they were gathered together.
 >

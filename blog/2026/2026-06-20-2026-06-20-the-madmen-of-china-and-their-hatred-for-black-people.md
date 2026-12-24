@@ -34,7 +34,7 @@ Videos played in class around the boycott:
 
 <div class="reading">
 
-Reading from on-screen text on hair and beauty supply stores  *[[34:44](https://www.youtube.com/watch?v=6XyhSewrzz0&t=2084s)]*
+Reading from on-screen text on hair and beauty supply stores  *[[0:00](https://www.youtube.com/watch?v=6XyhSewrzz0&t=0s)]*
 
 > Hair and beauty supply stores. The most documented intersection of black spending at Asian-owned businesses is in the ethnic beauty supply sector.
 >
@@ -75,7 +75,7 @@ Reading from on-screen text on hair and beauty supply stores  *[[34:44](https://
 
 - Against Moab thus saith the Lord of hosts, the God of Israel. Unless you search the scriptures and pray to the Lord, you read that and say, I do not know who Moab is, and move on to the next chapter.
 
-**[Jeremiah 49:1](/bible/jeremiah/49#v1)**  *[[19:07](https://www.youtube.com/watch?v=6XyhSewrzz0&t=1147s)]*
+**[Jeremiah 49:1](/bible/jeremiah/49#v1)**  *[[19:09](https://www.youtube.com/watch?v=6XyhSewrzz0&t=1149s)]*
 
 > <sup>[1](/bible/jeremiah/49#v1)</sup> Concerning the Ammonites, thus saith the Lord; Hath Israel no sons? hath he no heir? why then doth their king inherit Gad, and his people dwell in his cities?
 
@@ -144,7 +144,7 @@ Reading from on-screen text on the primary countries and territories of East Asi
 
 <div class="reading">
 
-Reading from *The Japanese: Who Are They?* by Thomas W. Plant  *[[45:09](https://www.youtube.com/watch?v=6XyhSewrzz0&t=2709s)]*
+Reading from *The Japanese: Who Are They?* by Thomas W. Plant  *[[45:33](https://www.youtube.com/watch?v=6XyhSewrzz0&t=2733s)]*
 
 > The late Lancia McI was one of those friends, and after a careful study of the whole of the arguments contained in the pamphlet, he stated that he considered the author and had definitely established his case, namely that the Japanese are the children of Ammon.
 
@@ -156,7 +156,7 @@ Reading from *The Japanese: Who Are They?* by Thomas W. Plant  *[[45:09](https:/
 
 </div>
 
-**[Jeremiah 48:29](/bible/jeremiah/48#v29)**  *[[46:56](https://www.youtube.com/watch?v=6XyhSewrzz0&t=2816s)]*
+**[Jeremiah 48:29](/bible/jeremiah/48#v29)**  *[[47:07](https://www.youtube.com/watch?v=6XyhSewrzz0&t=2827s)]*
 
 > <sup>[29](/bible/jeremiah/48#v29)</sup> We have heard the pride of Moab, (he is exceeding proud) his loftiness, and his arrogancy, and his pride, and the haughtiness of his heart.
 
@@ -164,7 +164,7 @@ Reading from *The Japanese: Who Are They?* by Thomas W. Plant  *[[45:09](https:/
 
 <div class="reading">
 
-Reading from *The Dragon, Image, and Demon: The Three Religions of China, Confucianism, Buddhism, and Taoism*, page 363  *[[47:18](https://www.youtube.com/watch?v=6XyhSewrzz0&t=2838s)]*
+Reading from *The Dragon, Image, and Demon: The Three Religions of China, Confucianism, Buddhism, and Taoism*, page 363  *[[47:25](https://www.youtube.com/watch?v=6XyhSewrzz0&t=2845s)]*
 
 > As of Moab, it may be said, We have heard the pride of China. He is exceeding proud, his loftiness, and his arrogancy and his pride and the hardiness of his heart.
 
@@ -174,7 +174,7 @@ Reading from *The Dragon, Image, and Demon: The Three Religions of China, Confuc
 
 <div class="reading">
 
-Reading from on-screen text on the genetics of the peoples of East Asia  *[[47:48](https://www.youtube.com/watch?v=6XyhSewrzz0&t=2868s)]*
+Reading from on-screen text on the genetics of the peoples of East Asia  *[[47:50](https://www.youtube.com/watch?v=6XyhSewrzz0&t=2870s)]*
 
 > Genetically, Koreans are slightly closer to Japanese than to Chinese population.
 
@@ -190,7 +190,7 @@ Reading from on-screen text on the genetics of the peoples of East Asia  *[[47:4
 
 </div>
 
-**[Isaiah 15:1-2](/bible/isaiah/15#v1)**  *[[48:38](https://www.youtube.com/watch?v=6XyhSewrzz0&t=2918s)]*
+**[Isaiah 15:1-2](/bible/isaiah/15#v1)**  *[[48:43](https://www.youtube.com/watch?v=6XyhSewrzz0&t=2923s)]*
 
 > <sup>[1](/bible/isaiah/15#v1)</sup> The burden of Moab. Because in the night Ar of Moab is laid waste, and brought to silence; because in the night Kir of Moab is laid waste, and brought to silence;
 >
@@ -221,7 +221,7 @@ Reading from on-screen text on head shaving in Chinese religions  *[[51:44](http
 
     Babylon is fallen, is fallen, that great city, because she made all nations drink of the wine of the wrath of her fornication. This place, America, is a spiritual Babylon; God calls it Babylon the great. So when Babylon under Nebuchadnezzar smote Moab, know that there is dual significance behind it.
 
-**[Isaiah 16:1-5](/bible/isaiah/16#v1)**  *[[52:23](https://www.youtube.com/watch?v=6XyhSewrzz0&t=3143s)]*
+**[Isaiah 16:1-5](/bible/isaiah/16#v1)**  *[[52:25](https://www.youtube.com/watch?v=6XyhSewrzz0&t=3145s)]*
 
 > <sup>[1](/bible/isaiah/16#v1)</sup> Send ye the lamb to the ruler of the land from Sela to the wilderness, unto the mount of the daughter of Zion.
 
@@ -263,7 +263,7 @@ Reading from on-screen text on head shaving in Chinese religions  *[[51:44](http
 
 - We have heard of the pride of Moab; he is very proud: even of his haughtiness, and his pride, and his wrath: but his lies shall not be so. Whatever China boasts, God is going to shut it all down.
 
-**[Jeremiah 48:1-9](/bible/jeremiah/48#v1)**  *[[1:01:31](https://www.youtube.com/watch?v=6XyhSewrzz0&t=3691s)]*
+**[Jeremiah 48:1-9](/bible/jeremiah/48#v1)**  *[[1:01:36](https://www.youtube.com/watch?v=6XyhSewrzz0&t=3696s)]*
 
 - There shall be no more praise of Moab. You know how black people praise Moab: everybody was kung fu fighting; we love those Chinese movies. We will praise Moab quick, but Moab does not have that same love for us. Even today people say the next world superpower is going to be China; the prophecy says there shall be no more praise of Moab.
 
@@ -293,13 +293,13 @@ Reading from on-screen text on head shaving in Chinese religions  *[[51:44](http
 >
 > <sup>[9](/bible/jeremiah/48#v9)</sup> Give wings unto Moab, that it may flee and get away: for the cities thereof shall be desolate, without any to dwell therein.
 
-**[Daniel 11:41](/bible/daniel/11#v41)**  *[[1:07:48](https://www.youtube.com/watch?v=6XyhSewrzz0&t=4068s)]*
+**[Daniel 11:41](/bible/daniel/11#v41)**  *[[1:08:02](https://www.youtube.com/watch?v=6XyhSewrzz0&t=4082s)]*
 
 > <sup>[41](/bible/daniel/11#v41)</sup> He shall enter also into the glorious land, and many countries shall be overthrown: but these shall escape out of his hand, even Edom, and Moab, and the chief of the children of Ammon.
 
 - Speaking of the Greeks: he shall enter also into the glorious land, and many countries shall be overthrown: but these shall escape out of his hand, even Edom, and Moab, and the chief of the children of Ammon. So during the time of the Greeks there were still remnants of Moab and Ammon in those lands; everybody did not leave at once.
 
-**[2 Maccabees 5:6-9](/bible/2-maccabees/5#v6)**  *[[1:09:20](https://www.youtube.com/watch?v=6XyhSewrzz0&t=4160s)]*
+**[2 Maccabees 5:6-9](/bible/2-maccabees/5#v6)**  *[[1:09:24](https://www.youtube.com/watch?v=6XyhSewrzz0&t=4164s)]*
 
 > <sup>[6](/bible/2-maccabees/5#v6)</sup> But Jason slew his own citizens without mercy, not considering that to get the day of them of his own nation would be a most unhappy day for him; but thinking they had been his enemies, and not his countrymen, whom he conquered.
 >
@@ -323,7 +323,7 @@ Reading from *The Antiquities of the Jews* by Flavius Josephus, book 13, chapter
 
 <div class="reading">
 
-Reading from on-screen text on the context of the quote  *[[1:11:46](https://www.youtube.com/watch?v=6XyhSewrzz0&t=4306s)]*
+Reading from on-screen text on the context of the quote  *[[1:11:47](https://www.youtube.com/watch?v=6XyhSewrzz0&t=4307s)]*
 
 > The text refers to the reign of the Hasmonean king Alexander Jannaeus, 103 to 76 BCE. Jannaeus, an active and often brutal military ruler, had expanded his kingdom across the Jordan River into the territories of Moab and Gilead.
 >
@@ -339,7 +339,7 @@ Reading from on-screen text on the context of the quote  *[[1:11:46](https://www
 
 <div class="reading">
 
-Reading from on-screen text on the Moabites and Ammonites  *[[1:14:10](https://www.youtube.com/watch?v=6XyhSewrzz0&t=4450s)]*
+Reading from on-screen text on the Moabites and Ammonites  *[[1:14:12](https://www.youtube.com/watch?v=6XyhSewrzz0&t=4452s)]*
 
 > The Moabites and Ammonites did not leave their ancestral lands in a single voluntary exodus.
 
@@ -365,7 +365,7 @@ Reading from on-screen text on the Moabites and Ammonites  *[[1:14:10](https://w
 
 </div>
 
-**[Jeremiah 48:26-27](/bible/jeremiah/48#v26)**  *[[1:15:48](https://www.youtube.com/watch?v=6XyhSewrzz0&t=4548s)]*
+**[Jeremiah 48:26-27](/bible/jeremiah/48#v26)**  *[[1:15:56](https://www.youtube.com/watch?v=6XyhSewrzz0&t=4556s)]*
 
 > <sup>[26](/bible/jeremiah/48#v26)</sup> Make ye him drunken: for he magnified himself against the Lord: Moab also shall wallow in his vomit, and he also shall be in derision.
 >
@@ -374,7 +374,7 @@ Reading from on-screen text on the Moabites and Ammonites  *[[1:14:10](https://w
 - For was not Israel a derision unto thee? Since thou spakest of him, thou skippedst for joy. Why were they skipping for joy? Because Moab helped destroy us, and they were happy about it.
 - Video played in class: black images on the ancient cave walls and monasteries of China, including Africans diving for pearls. Your Chinese friends will not tell you about any of this. It is just like Rome: the catacombs and churches full of black images, and they cannot stand us. All nations stick together and keep it hidden.
 
-**[Ezekiel 25:1-11](/bible/ezekiel/25#v1)**  *[[1:19:31](https://www.youtube.com/watch?v=6XyhSewrzz0&t=4771s)]*
+**[Ezekiel 25:1-11](/bible/ezekiel/25#v1)**  *[[1:19:35](https://www.youtube.com/watch?v=6XyhSewrzz0&t=4775s)]*
 
 > <sup>[1](/bible/ezekiel/25#v1)</sup> The word of the Lord came again unto me, saying,
 >
@@ -397,7 +397,7 @@ Reading from on-screen text on the Moabites and Ammonites  *[[1:14:10](https://w
 - Behold, therefore I will deliver thee to the men of the east for a possession. That began with Nebuchadnezzar, followed by Persia and Media; but the party is not over.
 - Because that Moab and Seir do say, Behold, the house of Judah is like unto all the heathen: the Chinese and the white man say there is nothing special about Judah. Therefore I will open the side of Moab from the cities: God is going to have the side of their cities destroyed. I will execute judgments upon Moab; and they shall know that I am the Lord.
 
-**[Jeremiah 49:1-2](/bible/jeremiah/49#v1)**  *[[1:23:09](https://www.youtube.com/watch?v=6XyhSewrzz0&t=4989s)]*
+**[Jeremiah 49:1-2](/bible/jeremiah/49#v1)**  *[[1:23:12](https://www.youtube.com/watch?v=6XyhSewrzz0&t=4992s)]*
 
 > <sup>[1](/bible/jeremiah/49#v1)</sup> Concerning the Ammonites, thus saith the Lord; Hath Israel no sons? hath he no heir? why then doth their king inherit Gad, and his people dwell in his cities?
 >
@@ -440,7 +440,7 @@ Reading from on-screen text on the Moabites and Ammonites  *[[1:14:10](https://w
 
 <div class="reading">
 
-Reading from on-screen text, "Paintings of Kunlun …: African Slaves in Ancient China"  *[[1:35:36](https://www.youtube.com/watch?v=6XyhSewrzz0&t=5736s)]*
+Reading from on-screen text, "Paintings of Kunlun …: African Slaves in Ancient China"  *[[1:35:38](https://www.youtube.com/watch?v=6XyhSewrzz0&t=5738s)]*
 
 > Paintings of Kunlun …, African slaves in ancient China.
 
@@ -516,7 +516,7 @@ Reading from on-screen text on enslaved Africans brought to China by the Portugu
 
 <div class="reading">
 
-Reading from *Who's Who in Philadelphia* by Charles Fred White, 1912  *[[1:42:54](https://www.youtube.com/watch?v=6XyhSewrzz0&t=6174s)]*
+Reading from *Who's Who in Philadelphia* by Charles Fred White, 1912  *[[1:43:08](https://www.youtube.com/watch?v=6XyhSewrzz0&t=6188s)]*
 
 > The Negro learns from history that Hannibal, the world's greatest general and one of its greatest statesmen, was of Ethiopian blood;
 
@@ -544,7 +544,7 @@ Reading from *Who's Who in Philadelphia* by Charles Fred White, 1912  *[[1:42:54
 
 <div class="reading">
 
-Reading from a book on a Japanese sect  *[[1:45:25](https://www.youtube.com/watch?v=6XyhSewrzz0&t=6325s)]*
+Reading from a book on a Japanese sect  *[[1:45:28](https://www.youtube.com/watch?v=6XyhSewrzz0&t=6328s)]*
 
 > Japanese sect … that their ancestors came to Japan from Western Asia about 660 BCE.
 
@@ -605,7 +605,7 @@ Reading from the same Google search result  *[[1:52:13](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from *The Forgotten History of the African Slave Trade in China*, from Historium  *[[1:53:00](https://www.youtube.com/watch?v=6XyhSewrzz0&t=6780s)]*
+Reading from *The Forgotten History of the African Slave Trade in China*, from Historium  *[[1:53:13](https://www.youtube.com/watch?v=6XyhSewrzz0&t=6793s)]*
 
 > How common was African slavery in China? I've always known that Arab slave traders and Chinese merchant ships brought African slaves to China, but I wasn't sure to what extent, how many and how common, and why the African slave trade died out in China.
 >
@@ -627,7 +627,7 @@ Reading from *The Forgotten History of the African Slave Trade in China*, from H
 
 <div class="reading">
 
-Reading from *The Ancient Jewish Diaspora in Japan, the Tribe of Hada: Their Religious and Cultural Influence* by Ikuro Teshima, page 27  *[[1:55:59](https://www.youtube.com/watch?v=6XyhSewrzz0&t=6959s)]*
+Reading from *The Ancient Jewish Diaspora in Japan, the Tribe of Hada: Their Religious and Cultural Influence* by Ikuro Teshima, page 27  *[[1:56:04](https://www.youtube.com/watch?v=6XyhSewrzz0&t=6964s)]*
 
 > The Great Wall of China. Architectural masterpiece by the hands of Jewish diaspora.
 
@@ -659,7 +659,7 @@ Reading from *The Ancient Jewish Diaspora in Japan, the Tribe of Hada: Their Rel
 
 </div>
 
-**[2 Esdras 15:46-53](/bible/2-esdras/15#v46)**  *[[1:58:32](https://www.youtube.com/watch?v=6XyhSewrzz0&t=7112s)]*
+**[2 Esdras 15:46-53](/bible/2-esdras/15#v46)**  *[[1:58:58](https://www.youtube.com/watch?v=6XyhSewrzz0&t=7138s)]*
 
 > <sup>[46](/bible/2-esdras/15#v46)</sup> And thou, Asia, that art partaker of the hope of Babylon, and art the glory of her person:
 
@@ -685,7 +685,7 @@ Reading from *The Ancient Jewish Diaspora in Japan, the Tribe of Hada: Their Rel
 >
 > <sup>[53](/bible/2-esdras/15#v53)</sup> If thou hadst not always slain my chosen, exalting the stroke of thine hands, and saying over their dead, when thou wast drunken,
 
-**[Jeremiah 48:10-13](/bible/jeremiah/48#v10)**  *[[2:02:57](https://www.youtube.com/watch?v=6XyhSewrzz0&t=7377s)]*
+**[Jeremiah 48:10-13](/bible/jeremiah/48#v10)**  *[[2:03:08](https://www.youtube.com/watch?v=6XyhSewrzz0&t=7388s)]*
 
 > <sup>[10](/bible/jeremiah/48#v10)</sup> Cursed be he that doeth the work of the Lord deceitfully, and cursed be he that keepeth back his sword from blood.
 >
@@ -726,7 +726,7 @@ Reading from on-screen text on Baal  *[[2:07:03](https://www.youtube.com/watch?v
 
 </div>
 
-**[Jeremiah 48:14-20](/bible/jeremiah/48#v14)**  *[[2:07:19](https://www.youtube.com/watch?v=6XyhSewrzz0&t=7639s)]*
+**[Jeremiah 48:14-20](/bible/jeremiah/48#v14)**  *[[2:07:25](https://www.youtube.com/watch?v=6XyhSewrzz0&t=7645s)]*
 
 > <sup>[14](/bible/jeremiah/48#v14)</sup> How say ye, We are mighty and strong men for the war?
 >
@@ -760,7 +760,7 @@ Reading from an article from the Guardian  *[[2:08:22](https://www.youtube.com/w
 
 </div>
 
-**[Jeremiah 48:25-30](/bible/jeremiah/48#v25)**  *[[2:13:00](https://www.youtube.com/watch?v=6XyhSewrzz0&t=7980s)]*
+**[Jeremiah 48:25-30](/bible/jeremiah/48#v25)**  *[[2:11:37](https://www.youtube.com/watch?v=6XyhSewrzz0&t=7897s)]*
 
 > <sup>[25](/bible/jeremiah/48#v25)</sup> The horn of Moab is cut off, and his arm is broken, saith the Lord.
 >
@@ -782,7 +782,7 @@ Reading from an article from the Guardian  *[[2:08:22](https://www.youtube.com/w
 >
 > <sup>[30](/bible/jeremiah/48#v30)</sup> I know his wrath, saith the Lord; but it shall not be so; his lies shall not so effect it.
 
-**[Jeremiah 48:35-42](/bible/jeremiah/48#v35)**  *[[2:15:20](https://www.youtube.com/watch?v=6XyhSewrzz0&t=8120s)]*
+**[Jeremiah 48:35-42](/bible/jeremiah/48#v35)**  *[[2:16:45](https://www.youtube.com/watch?v=6XyhSewrzz0&t=8205s)]*
 
 - I will cause to cease in Moab, saith the Lord, him that offereth in the high places, and him that burneth incense to his gods. Video played in class: the incense counts of Chinese devotion, 108 sticks to the Buddhas, 32 to the devas of the four directions, 21 praying to one's father, sticks for every deity and ancestor. China is known for burning incense to its gods; more proof of who Moab is.
 
@@ -827,7 +827,7 @@ Reading from an article from the Guardian  *[[2:08:22](https://www.youtube.com/w
 >
 > <sup>[42](/bible/jeremiah/48#v42)</sup> And Moab shall be destroyed from being a people, because he hath magnified himself against the Lord.
 
-**[Jeremiah 48:43-47](/bible/jeremiah/48#v43)**  *[[2:25:17](https://www.youtube.com/watch?v=6XyhSewrzz0&t=8717s)]*
+**[Jeremiah 48:43-47](/bible/jeremiah/48#v43)**  *[[2:25:07](https://www.youtube.com/watch?v=6XyhSewrzz0&t=8707s)]*
 
 > <sup>[43](/bible/jeremiah/48#v43)</sup> Fear, and the pit, and the snare, shall be upon thee, O inhabitant of Moab, saith the Lord.
 >
@@ -878,7 +878,7 @@ Reading from on-screen text on the hidden metropolis beneath Beijing  *[[2:25:31
 >
 > <sup>[18](/bible/2-corinthians/6#v18)</sup> And will be a Father unto you, and ye shall be my sons and daughters, saith the Lord Almighty.
 
-**[Psalms 108:9](/bible/psalms/108#v9)**  *[[2:31:02](https://www.youtube.com/watch?v=6XyhSewrzz0&t=9062s)]*
+**[Psalms 108:9](/bible/psalms/108#v9)**  *[[2:32:09](https://www.youtube.com/watch?v=6XyhSewrzz0&t=9129s)]*
 
 > <sup>[9](/bible/psalms/108#v9)</sup> Moab is my washpot; over Edom will I cast out my shoe; over Philistia will I triumph.
 

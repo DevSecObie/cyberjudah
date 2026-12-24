@@ -25,7 +25,7 @@ Integrity is a decision that has to be made every time. If you are not reading y
 
 ## Scriptures Opened
 
-**[Wisdom of Solomon 1:3-8](/bible/wisdom-of-solomon/1#v3)**  *[[1:05](https://www.youtube.com/watch?v=G8e9rhvB-W0&t=65s)]*
+**[Wisdom of Solomon 1:3-8](/bible/wisdom-of-solomon/1#v3)**  *[[1:04](https://www.youtube.com/watch?v=G8e9rhvB-W0&t=64s)]*
 
 > <sup>[3](/bible/wisdom-of-solomon/1#v3)</sup> For froward thoughts separate from God: and his power, when it is tried, reproveth the unwise.
 >
@@ -44,7 +44,7 @@ Integrity is a decision that has to be made every time. If you are not reading y
 - When you have discipline, the Holy Spirit of discipline is going to flee deceit, and will not abide when unrighteousness cometh in.
 - He that speaketh unrighteous things cannot be hid. When you lack character, when you lack integrity, you do something that you know is wrong, eventually those things are going to come out; there is no getting around it. The Lord will reveal that stuff, and it comes out when it is supposed to come out.
 
-**[Joshua 1:16-17](/bible/joshua/1#v16)**  *[[12:21](https://www.youtube.com/watch?v=G8e9rhvB-W0&t=741s)]*
+**[Joshua 1:16-17](/bible/joshua/1#v16)**  *[[12:40](https://www.youtube.com/watch?v=G8e9rhvB-W0&t=760s)]*
 
 > <sup>[16](/bible/joshua/1#v16)</sup> And they answered Joshua, saying, All that thou commandest us we will do, and whithersoever thou sendest us, we will go.
 >
@@ -77,7 +77,7 @@ Integrity is a decision that has to be made every time. If you are not reading y
 
     Sit not at all with another man's wife; don't play with it. Don't be drinking around somebody else's wife, lest thine heart incline unto her, and through thy desire thou fall into destruction. Both of y'all are going to destroy everything.
 
-**[Job 2:3-13](/bible/job/2#v3)**  *[[22:40](https://www.youtube.com/watch?v=G8e9rhvB-W0&t=1360s)]*
+**[Job 2:3-13](/bible/job/2#v3)**  *[[24:08](https://www.youtube.com/watch?v=G8e9rhvB-W0&t=1448s)]*
 
 > <sup>[3](/bible/job/2#v3)</sup> And the Lord said unto Satan, Hast thou considered my servant Job, that there is none like him in the earth, a perfect and an upright man, one that feareth God, and escheweth evil? and still he holdeth fast his integrity, although thou movedst me against him, to destroy him without cause.
 >
@@ -115,13 +115,13 @@ Integrity is a decision that has to be made every time. If you are not reading y
 
     If a man be overtaken in a fault, ye which are spiritual restore such an one in the spirit of meekness. You got to build and restore this man back to life, speak life into that brother to get him back on track. Bear ye one another's burdens; if we was in that same situation, we would want our brothers to come and get us out of it.
 
-**[Daniel 6:4](/bible/daniel/6#v4)**  *[[33:00](https://www.youtube.com/watch?v=G8e9rhvB-W0&t=1980s)]*
+**[Daniel 6:4](/bible/daniel/6#v4)**  *[[32:33](https://www.youtube.com/watch?v=G8e9rhvB-W0&t=1953s)]*
 
 > <sup>[4](/bible/daniel/6#v4)</sup> Then the presidents and princes sought to find occasion against Daniel concerning the kingdom; but they could find none occasion nor fault; forasmuch as he was faithful, neither was there any error or fault found in him.
 
 - The presidents and princes sought to find occasion against Daniel, but there was no error or fault found in him. This man lived up to a name integrity, even when they tried to force them to worship other gods, and the Lord showed favor to Daniel.
 
-**[John 12:4-6](/bible/john/12#v4)**  *[[33:45](https://www.youtube.com/watch?v=G8e9rhvB-W0&t=2025s)]*
+**[John 12:4-6](/bible/john/12#v4)**  *[[34:05](https://www.youtube.com/watch?v=G8e9rhvB-W0&t=2045s)]*
 
 > <sup>[4](/bible/john/12#v4)</sup> Then saith one of his disciples, Judas Iscariot, Simon’s son, which should betray him,
 >
@@ -139,7 +139,7 @@ Integrity is a decision that has to be made every time. If you are not reading y
 
     When your coworkers wondering why this brother don't murmur with them and don't ever work the Sabbath: keep therefore and do them, for this is your wisdom and your understanding in the sight of the nations, which shall say, surely this great nation is a wise and understanding people. The other nations are expecting you to be that greedy individual that lacks integrity, but we give them this right here.
 
-**[1 Samuel 15:13-24](/bible/1-samuel/15#v24)**  *[[38:02](https://www.youtube.com/watch?v=G8e9rhvB-W0&t=2282s)]*
+**[1 Samuel 15:13-24](/bible/1-samuel/15#v24)**  *[[38:34](https://www.youtube.com/watch?v=G8e9rhvB-W0&t=2314s)]*
 
 > <sup>[24](/bible/1-samuel/15#v24)</sup> And Saul said unto Samuel, I have sinned: for I have transgressed the commandment of the Lord, and thy words: because I feared the people, and obeyed their voice.
 
@@ -161,13 +161,13 @@ Integrity is a decision that has to be made every time. If you are not reading y
 - Saul eyed David from that day and forward, and cast the javelin to smite David even to the wall. By not obtaining the integrity and not having good moral character, Saul continued to wax worse; his character begins to decline even more over time.
 - When you don't listen to the Lord, when you try to please other people and not the Lord, you're going to destroy yourself. It is only a matter of time, and it's going to be open to the public; everybody saw the decline of Saul.
 
-**[Philippians 2:12](/bible/philippians/2#v12)**  *[[44:30](https://www.youtube.com/watch?v=G8e9rhvB-W0&t=2670s)]*
+**[Philippians 2:12](/bible/philippians/2#v12)**  *[[44:57](https://www.youtube.com/watch?v=G8e9rhvB-W0&t=2697s)]*
 
 > <sup>[12](/bible/philippians/2#v12)</sup> Wherefore, my beloved, as ye have always obeyed, not as in my presence only, but now much more in my absence, work out your own salvation with fear and trembling.
 
 - As ye have always obeyed, not as in my presence only, but now much more in my absence. Some people just show themselves to be that guy in front of everybody; you need to be like that in the absence of everybody. This is the perfect biblical example of integrity.
 
-**[Psalms 7:8](/bible/psalms/7#v8)**  *[[46:20](https://www.youtube.com/watch?v=G8e9rhvB-W0&t=2780s)]*
+**[Psalms 7:8](/bible/psalms/7#v8)**  *[[46:22](https://www.youtube.com/watch?v=G8e9rhvB-W0&t=2782s)]*
 
 > <sup>[8](/bible/psalms/7#v8)</sup> The Lord shall judge the people: judge me, O Lord, according to my righteousness, and according to mine integrity that is in me.
 

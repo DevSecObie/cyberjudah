@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "bitterness", "discipline", "europe-dark-ages", 
 
 ## Introduction
 
-*[[5:46](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=346s)]* Captain Mattathias's 9 a.m. Sabbath class, The Beauty and the Beast, with Officer Hezekiah. The first half reads the beast of Revelation 13 and 17 against the week's news: Iran's new leader vowing revenge for the bombed school, the Strait of Hormuz closed, and Europe, Canada, Spain, and Germany pulling away from America's war, which is the ten horns beginning to hate the whore. The second half turns inward for Passover season: the beast is also the well-favoured harlot whose pleasures mesmerize us, so overcome her by purging the leaven, staying around the righteous, taking correction, learning discipline, seeking wisdom like Solomon, and fearing the Lord who comes as a lion to fight for mount Zion.
+*[[6:12](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=372s)]* Captain Mattathias's 9 a.m. Sabbath class, The Beauty and the Beast, with Officer Hezekiah. The first half reads the beast of Revelation 13 and 17 against the week's news: Iran's new leader vowing revenge for the bombed school, the Strait of Hormuz closed, and Europe, Canada, Spain, and Germany pulling away from America's war, which is the ten horns beginning to hate the whore. The second half turns inward for Passover season: the beast is also the well-favoured harlot whose pleasures mesmerize us, so overcome her by purging the leaven, staying around the righteous, taking correction, learning discipline, seeking wisdom like Solomon, and fearing the Lord who comes as a lion to fight for mount Zion.
 
 ## Scriptures Opened
 
-*[[6:45](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=405s)]* **In The News: The thumbnail animation: this is the vision, the beast with ten horns and seven heads; keep walking, redemption is nigh.** — Shout out to the thumbnail team.
+*[[6:43](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=403s)]* **In The News: The thumbnail animation: this is the vision, the beast with ten horns and seven heads; keep walking, redemption is nigh.** — Shout out to the thumbnail team.
 
 <div class="reading">
 
@@ -55,7 +55,7 @@ Reading from a news report on Iran's new supreme leader, on the screen  *[[8:21]
 
 </div>
 
-**[Revelation 13:1-6](/bible/revelation/13#v1)**  *[[15:46](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=946s)]*
+**[Revelation 13:1-6](/bible/revelation/13#v1)**  *[[16:06](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=966s)]*
 
 > <sup>[1](/bible/revelation/13#v1)</sup> And I stood upon the sand of the sea, and saw a beast rise up out of the sea, having seven heads and ten horns, and upon his horns ten crowns, and upon his heads the name of blasphemy.
 >
@@ -153,11 +153,11 @@ Reading from a news report on Iran's new supreme leader, on the screen  *[[8:21]
     The Lord is not slack concerning his promise but longsuffering, not willing that any should perish but that all come to repentance; still the day of the Lord will come as a thief, the heavens pass away with a great noise, and the elements melt with fervent heat, nuclear fire. Seeing all these things shall be dissolved, what manner of persons ought ye to be? Popcorn is not a sin, but if watching is all you do without applying, now is the time to work like never before.
 
 
-*[[25:42](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=1542s)]* **In The News: A short history of NATO and the Warsaw Pact: twelve nations signed the North Atlantic Treaty in Washington in 1949 with Article 5 making an attack on one an attack on all, Greece, Turkey, and West Germany joined, the Soviets answered with the Warsaw Pact in 1955, and the pact dissolved in 1991.** — Revelation 17:12-13: ten kings receiving power one hour with the beast, of one mind, giving their strength to it. The Bible is prophetic and comes to life over time.
+*[[25:36](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=1536s)]* **In The News: A short history of NATO and the Warsaw Pact: twelve nations signed the North Atlantic Treaty in Washington in 1949 with Article 5 making an attack on one an attack on all, Greece, Turkey, and West Germany joined, the Soviets answered with the Warsaw Pact in 1955, and the pact dissolved in 1991.** — Revelation 17:12-13: ten kings receiving power one hour with the beast, of one mind, giving their strength to it. The Bible is prophetic and comes to life over time.
 
 <div class="reading">
 
-Reading from a news video on Europe negotiating with Iran over the Strait of Hormuz, on the screen  *[[30:00](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=1800s)]*
+Reading from a news video on Europe negotiating with Iran over the Strait of Hormuz, on the screen  *[[30:07](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=1807s)]*
 
 > Europe negotiating with Iran for oil access through strait as US still block, report says.
 
@@ -227,9 +227,9 @@ Reading from a Reuters article on Spain and Israel, on the screen  *[[37:37](htt
 
 *[[46:24](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=2784s)]* **In The News: Netanyahu announcing the offensive on Iran two days before Purim, invoking Persia rising against the Jews 2,500 years ago, and the next day calling Tehran Amalek.** — Purim is Esther and Mordecai against Haman the Amalekite, Esau Edom, who wanted to eradicate all of us; Esther, married to the Persian king, moved his heart to kill Haman. Now the man pretending to be us calls the Persians Amalek. If the Persians are Amalek, who are the Persians? Netanyahu and his crew are the Amalekites.
 
-*[[49:11](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=2951s)]* **In The News: A European parliamentarian: Trump, Putin, Xi, and the tech autocrats all fear a united Europe and want twenty-seven weak nations; this is Europe's moment of independence; we need a United States of Europe now.** — The Lord is doing his job; it is time for us to do ours.
+*[[49:00](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=2940s)]* **In The News: A European parliamentarian: Trump, Putin, Xi, and the tech autocrats all fear a united Europe and want twenty-seven weak nations; this is Europe's moment of independence; we need a United States of Europe now.** — The Lord is doing his job; it is time for us to do ours.
 
-**[2 Corinthians 4:18](/bible/2-corinthians/4#v18)**  *[[50:47](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=3047s)]*
+**[2 Corinthians 4:18](/bible/2-corinthians/4#v18)**  *[[51:07](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=3067s)]*
 
 > <sup>[18](/bible/2-corinthians/4#v18)</sup> While we look not at the things which are seen, but at the things which are not seen: for the things which are seen are temporal; but the things which are not seen are eternal.
 
@@ -254,7 +254,7 @@ Reading from a Reuters article on Spain and Israel, on the screen  *[[37:37](htt
     They that use this world as not abusing it, for the fashion of this world passeth away. Use the things of the world without leaning on them over Christ; the fear should kick in on its own, so nobody has to keep checking you. Sirach 1:19, wisdom raineth down skill; walking with Christ should make you skilful in the word by default.
 
 
-**[Amos 9:9-10](/bible/amos/9#v9)**  *[[58:32](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=3512s)]*
+**[Amos 9:9-10](/bible/amos/9#v9)**  *[[58:48](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=3528s)]*
 
 > <sup>[9](/bible/amos/9#v9)</sup> For, lo, I will command, and I will sift the house of Israel among all nations, like as corn is sifted in a sieve, yet shall not the least grain fall upon the earth.
 >
@@ -271,7 +271,7 @@ Reading from a Reuters article on Spain and Israel, on the screen  *[[37:37](htt
     Flee out of the midst of Babylon and deliver every man his soul. Physically, the day may come to move to another land or city to keep the gospel moving; spiritually, flee the ways of the beast now. Deliver the real you under the sinful flesh, and do not be like Lot's wife.
 
 
-**[2 Esdras 15:1-7](/bible/2-esdras/15#v1)**  *[[1:02:06](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=3726s)]*
+**[2 Esdras 15:1-7](/bible/2-esdras/15#v1)**  *[[1:02:22](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=3742s)]*
 
 > <sup>[1](/bible/2-esdras/15#v1)</sup> Behold, speak thou in the ears of my people the words of prophecy, which I will put in thy mouth, saith the Lord:
 >
@@ -312,7 +312,7 @@ Reading from a Reuters article on Spain and Israel, on the screen  *[[37:37](htt
     She saith in her heart, I sit a queen and shall see no sorrow. If you think no harm will come to you in your sins, Amos 9:10, you have Edom's characteristic. You cannot get salvation unless she is destroyed, so remaining in your sins means you want America to continue. This is for the brothers and sisters who fade and always have something more important.
 
 
-**[Sirach 25:21](/bible/sirach/25#v21)**  *[[1:10:44](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=4244s)]*
+**[Sirach 25:21](/bible/sirach/25#v21)**  *[[1:11:01](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=4261s)]*
 
 > <sup>[21](/bible/sirach/25#v21)</sup> Stumble not at the beauty of a woman, and desire her not for pleasure.
 
@@ -353,7 +353,7 @@ Reading from a Reuters article on Spain and Israel, on the screen  *[[37:37](htt
     I will bring strangers upon thee, the terrible of the nations, terrorists, and they shall draw their swords against the beauty of thy wisdom and defile thy brightness. Wisdom is double, Job 11:6: contextually the king of Tyrus, prophetically America, which everyone thought untouchable. It decays from the inside out, then the finale with the ten horns, and its pretence of moral world police is defiled.
 
 
-**[Proverbs 16:6](/bible/proverbs/16#v6)**  *[[1:22:40](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=4960s)]*
+**[Proverbs 16:6](/bible/proverbs/16#v6)**  *[[1:22:52](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=4972s)]*
 
 > <sup>[6](/bible/proverbs/16#v6)</sup> By mercy and truth iniquity is purged: and by the fear of the Lord men depart from evil.
 
@@ -412,7 +412,7 @@ Reading from a definition of purge, on the screen  *[[1:25:02](https://www.youtu
 
 </div>
 
-**[Luke 13:20-21](/bible/luke/13#v20)**  *[[1:34:57](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=5697s)]*
+**[Luke 13:20-21](/bible/luke/13#v20)**  *[[1:35:30](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=5730s)]*
 
 > <sup>[20](/bible/luke/13#v20)</sup> And again he said, Whereunto shall I liken the kingdom of God?
 >
@@ -461,7 +461,7 @@ Reading from a definition of purge, on the screen  *[[1:25:02](https://www.youtu
     Exhort one another daily, while it is called today, lest any of you be hardened through the deceitfulness of sin. Exhortation cannot happen if you are around nobody. Sin feels good but deceives; pull away and you may never recover. 2 Thessalonians 2:9-11: America came after the working of Satan with lying wonders; those who received not the love of the truth get strong delusion to believe a lie, still alive with a dead soul.
 
 
-**[Proverbs 29:20](/bible/proverbs/29#v20)**  *[[1:46:35](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=6395s)]*
+**[Proverbs 29:20](/bible/proverbs/29#v20)**  *[[1:46:49](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=6409s)]*
 
 > <sup>[20](/bible/proverbs/29#v20)</sup> Seest thou a man that is hasty in his words? there is more hope of a fool than of him.
 
@@ -508,7 +508,7 @@ Reading from the Bishop's graphic, on the screen  *[[1:55:34](https://www.youtub
 
 *[[1:58:19](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=7099s)]* **In The News: A psychiatrist explains why a child with ADHD can play video games for hours but not do homework: the game gives continuous immediate consequences and the homework's consequences are delayed; put such a person where there are no consequences and failure is guaranteed because he cannot self-motivate.** — Keeping the commandments has delayed gratification, the kingdom, while sin gives instant dopamine, so a deceived man stops seeing any reason to keep the law. In this truth you must self-motivate; nobody is coming to give you a pep talk. Wisdom raineth down skill.
 
-**[2 Esdras 15:7-12](/bible/2-esdras/15#v7)**  *[[2:02:08](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=7328s)]*
+**[2 Esdras 15:7-12](/bible/2-esdras/15#v7)**  *[[2:02:30](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=7350s)]*
 
 > <sup>[7](/bible/2-esdras/15#v7)</sup> Therefore saith the Lord,
 >
@@ -553,7 +553,7 @@ Reading from the Bishop's graphic, on the screen  *[[1:55:34](https://www.youtub
     Thou lovest righteousness and hatest wickedness, therefore God hath anointed thee with the oil of gladness. Hearken, O daughter, forget thine own people and thy father's house; so shall the king greatly desire thy beauty, for he is thy Lord, and worship thou him. Like a marriage, the Lord will not share us; love righteousness, hate iniquity, and he desires our beauty as he created it.
 
 
-**[Sirach 4:11](/bible/sirach/4#v11)**  *[[2:08:01](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=7681s)]*
+**[Sirach 4:11](/bible/sirach/4#v11)**  *[[2:08:17](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=7697s)]*
 
 > <sup>[11](/bible/sirach/4#v11)</sup> Wisdom exalteth her children, and layeth hold of them that seek her.
 
@@ -630,7 +630,7 @@ Reading from the Bishop's graphic, on the screen  *[[1:55:34](https://www.youtub
     As a father pitieth his children, so the Lord pitieth them that fear him. Isaiah 49:25, I will contend with him that contendeth with thee, and I will save thy children. Zechariah 3:8-9, my servant the Branch, Christ, and I will remove the iniquity of that land in one day. Revelation 12:10-11, they overcame the accuser by the blood of the Lamb and the word of their testimony, and loved not their lives unto the death.
 
 
-**[Sirach 34:16](/bible/sirach/34#v16)**  *[[2:20:10](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=8410s)]*
+**[Sirach 34:16](/bible/sirach/34#v16)**  *[[2:20:21](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=8421s)]*
 
 > <sup>[16](/bible/sirach/34#v16)</sup> For the eyes of the Lord are upon them that love him, he is their mighty protection and strong stay, a defence from heat, and a cover from the sun at noon, a preservation from stumbling, and an help from falling.
 
@@ -704,7 +704,7 @@ Reading from the Bishop's graphic, on the screen  *[[1:55:34](https://www.youtub
 
 ## In Closing
 
-*[[2:25:41](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=8741s)]* Like as the lion and the young lion roaring on his prey, when a multitude of shepherds is called forth against him he will not be afraid of their voice, so shall the Lord of hosts come down to fight for mount Zion. As birds flying, Christ and the angels, so will the Lord of hosts defend Jerusalem; defending also he will deliver it, and passing over he will preserve it. Keep walking; redemption is nigh. Happy Sabbath, Israel.
+*[[2:25:38](https://www.youtube.com/watch?v=gTc6TQLSDrI&t=8738s)]* Like as the lion and the young lion roaring on his prey, when a multitude of shepherds is called forth against him he will not be afraid of their voice, so shall the Lord of hosts come down to fight for mount Zion. As birds flying, Christ and the angels, so will the Lord of hosts defend Jerusalem; defending also he will deliver it, and passing over he will preserve it. Keep walking; redemption is nigh. Happy Sabbath, Israel.
 
 ## Announcements & References
 

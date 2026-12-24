@@ -23,7 +23,7 @@ Class comes from IUIC Tallahassee, Florida, on the Sabbath day. When we read Pau
 
 ## Scriptures Opened
 
-**[Ephesians 2:12-14](/bible/ephesians/2#v12)**  *[[14:45](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=885s)]*
+**[Ephesians 2:12-14](/bible/ephesians/2#v12)**  *[[17:03](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=1023s)]*
 
 > <sup>[12](/bible/ephesians/2#v12)</sup> That at that time ye were without Christ, being aliens from the commonwealth of Israel, and strangers from the covenants of promise, having no hope, and without God in the world:
 >
@@ -37,7 +37,7 @@ Class comes from IUIC Tallahassee, Florida, on the Sabbath day. When we read Pau
 
 <div class="reading">
 
-Reading from a ChatGPT answer on God's covenants  *[[21:27](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=1287s)]*
+Reading from a ChatGPT answer on God's covenants  *[[21:30](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=1290s)]*
 
 > Did God ever enter into a covenant with all nations or only Israel? Answer with KJV Bible scriptures.
 
@@ -105,7 +105,7 @@ Reading from a ChatGPT answer on God's covenants  *[[21:27](https://www.youtube.
 
     I will take the children of Israel from among the heathen, and will make them one nation, and one king shall be king to them all. That is what Ephesians 2:14 means by made both one. It was never prophesied that Israel would be joined back together through animal sacrifice, but only through Christ. So you would have Israelites living in places like Galatia, Ephesus, and Colosse.
 
-**[Acts 2:5-9](/bible/acts/2#v5)**  *[[28:55](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=1735s)]*
+**[Acts 2:5-9](/bible/acts/2#v5)**  *[[28:57](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=1737s)]*
 
 > <sup>[5](/bible/acts/2#v5)</sup> And there were dwelling at Jerusalem Jews, devout men, out of every nation under heaven.
 >
@@ -123,7 +123,7 @@ Reading from a ChatGPT answer on God's covenants  *[[21:27](https://www.youtube.
 - Paul, having passed through the upper coasts, came to Ephesus. Look at the map and see how close Ephesus is to Colosse.
 - This continued by the space of two years, so that all they which dwelt in Asia heard the word of the Lord Jesus, both Jews and Greeks. That means Colosse heard the word Paul was preaching. You will not find a verse in Acts saying Paul went to Colosse, but we actually did just read it, because Colosse is in Asia next to Ephesus. If you always wondered why you cannot find the precept in Acts, that is your precept right there.
 
-**[Colossians 1:1-6](/bible/colossians/1#v1)**  *[[32:15](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=1935s)]*
+**[Colossians 1:1-6](/bible/colossians/1#v1)**  *[[32:17](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=1937s)]*
 
 > <sup>[1](/bible/colossians/1#v1)</sup> Paul, an apostle of Jesus Christ by the will of God, and Timotheus our brother,
 >
@@ -219,7 +219,7 @@ Reading from a ChatGPT answer on God's covenants  *[[21:27](https://www.youtube.
 
     At the end of Acts 15, Paul and Barnabas had a dispute, and that is who they had the dispute over: John Mark. Barnabas stuck up for him because it was his nephew. It shows you not just anybody can travel. Paul gave him a chance, and when it came to the work he was nowhere to be found. Paul said he is not coming with me any more; Barnabas said, that is my sister's son, I am taking him with me. And the contention was so sharp between them that they departed asunder one from the other.
 
-**[Colossians 1:26-27](/bible/colossians/1#v26)**  *[[48:38](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=2918s)]*
+**[Colossians 1:26-27](/bible/colossians/1#v26)**  *[[48:41](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=2921s)]*
 
 > <sup>[26](/bible/colossians/1#v26)</sup> Even the mystery which hath been hid from ages and from generations, but now is made manifest to his saints:
 >
@@ -230,7 +230,7 @@ Reading from a ChatGPT answer on God's covenants  *[[21:27](https://www.youtube.
 
 <div class="reading">
 
-Reading from a chart of Paul's epistles  *[[51:03](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=3063s)]*
+Reading from a chart of Paul's epistles  *[[51:07](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=3067s)]*
 
 > Ephesians, Colossians, Philemon, Philippians, First Timothy, Titus, and Second Timothy.
 
@@ -254,7 +254,7 @@ Reading from a chart of Paul's epistles  *[[51:03](https://www.youtube.com/watch
 
     By revelation he made known unto me the mystery: that the Gentiles should be fellowheirs, and of the same body, and partakers of his promise in Christ by the gospel. That is the mystery: the animal sacrifice is done away with, and the northern and southern kingdom now have a chance to come back into the fold with Christ. The promises were not made through animal sacrifice but through Christ.
 
-**[Colossians 3:1](/bible/colossians/3#v1)**  *[[52:55](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=3175s)]*
+**[Colossians 3:1](/bible/colossians/3#v1)**  *[[52:58](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=3178s)]*
 
 > <sup>[1](/bible/colossians/3#v1)</sup> If ye then be risen with Christ, seek those things which are above, where Christ sitteth on the right hand of God.
 
@@ -310,7 +310,7 @@ Reading from the *Encyclopedia of the Jewish Diaspora*  *[[58:13](https://www.yo
 
 <div class="reading">
 
-Reading from a definition of barbarian  *[[1:01:04](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=3664s)]*
+Reading from a definition of barbarian  *[[1:01:07](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=3667s)]*
 
 > Barbarian, also known as barbar.
 >
@@ -328,7 +328,7 @@ Reading from a definition of barbarian  *[[1:01:04](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from *Israel Redivivus, being a history of the tribes of Israel distinct from that of Judah, from the times when the biblical accounts of them came to an end* by Frederick Charles Danvers  *[[1:03:41](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=3821s)]*
+Reading from *Israel Redivivus, being a history of the tribes of Israel distinct from that of Judah, from the times when the biblical accounts of them came to an end* by Frederick Charles Danvers  *[[1:03:58](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=3838s)]*
 
 > With regard to the Israelites, however, it must be remembered that each tribe was divided into different families of subtribes, even as there were at a later date many tribes bearing different names who were collectively known to the Greeks as Scythians.
 
@@ -356,7 +356,7 @@ Reading from *Israel Redivivus, being a history of the tribes of Israel distinct
 
     Now they will say, see, Christ is all and in all, God is no respecter of persons. Read the whole thing: the word which God sent unto the children of Israel, preaching peace by Jesus Christ: he is Lord of all. Lord of all Israel.
 
-**[Colossians 3:12-13](/bible/colossians/3#v12)**  *[[1:05:55](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=3955s)]*
+**[Colossians 3:12-13](/bible/colossians/3#v12)**  *[[1:05:58](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=3958s)]*
 
 > <sup>[12](/bible/colossians/3#v12)</sup> Put on therefore, as the elect of God, holy and beloved, bowels of mercies, kindness, humbleness of mind, meekness, longsuffering;
 >
@@ -379,7 +379,7 @@ Reading from *Israel Redivivus, being a history of the tribes of Israel distinct
 
     He hath found out all the way of knowledge, and hath given it unto Jacob his servant, and to Israel his beloved. That is the holy and beloved.
 
-**[Colossians 3:22](/bible/colossians/3#v22)**  *[[1:09:48](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=4188s)]*
+**[Colossians 3:22](/bible/colossians/3#v22)**  *[[1:09:49](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=4189s)]*
 
 > <sup>[22](/bible/colossians/3#v22)</sup> Servants, obey in all things your masters according to the flesh; not with eyeservice, as menpleasers; but in singleness of heart, fearing God:
 
@@ -387,7 +387,7 @@ Reading from *Israel Redivivus, being a history of the tribes of Israel distinct
 
 <div class="reading">
 
-Reading from *The Religious Instruction of the Negroes in the United States*, p. 4  *[[1:10:45](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=4245s)]*
+Reading from *The Religious Instruction of the Negroes in the United States*, p. 4  *[[1:11:02](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=4262s)]*
 
 > Having brought distinctly to view this multitude of people introduced amongst us in the inscrutable providence of God, the original stock being in a state of absolute heathenism,
 
@@ -475,7 +475,7 @@ Reading from *The Religious Instruction of the Negroes in the United States*, re
 
 <div class="reading">
 
-Reading from *The Willie Lynch Letter and Making of a Slave*, p. 16  *[[1:28:58](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=5338s)]*
+Reading from *The Willie Lynch Letter and Making of a Slave*, p. 16  *[[1:29:09](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=5349s)]*
 
 > The black slave, after receiving this indoctrination, shall carry on and will become self-refueling
 
@@ -505,7 +505,7 @@ Reading from *The Willie Lynch Letter and Making of a Slave*, p. 16  *[[1:28:58]
 
 <div class="reading">
 
-Reading from *The Religious Instruction of the Negroes in the United States*, pp. 110 and 310  *[[1:32:06](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=5526s)]*
+Reading from *The Religious Instruction of the Negroes in the United States*, pp. 110 and 310  *[[1:32:10](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=5530s)]*
 
 > Nor have the Negroes any church organizations different from or independent of our own.
 
@@ -599,7 +599,7 @@ Reading from *The Religious Instruction of the Negroes in the United States*, pp
 
     The instruments also of the churl are evil: he deviseth wicked devices to destroy the poor with lying words, even when the needy speaketh right. Even when we speak straight out of the Bible, they call it hate speech. The needy in that book is us.
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:39:31](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=5971s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:39:34](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=5974s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -648,7 +648,7 @@ Reading from *The Religious Instruction of the Negroes in the United States*, pp
 
     The holy city had twelve gates, and names written thereon, which are the names of the twelve tribes of the children of Israel. The kingdom is for God's people.
 
-**[Colossians 4:1](/bible/colossians/4#v1)**  *[[1:58:17](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=7097s)]*
+**[Colossians 4:1](/bible/colossians/4#v1)**  *[[1:58:20](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=7100s)]*
 
 > <sup>[1](/bible/colossians/4#v1)</sup> Masters, give unto your servants that which is just and equal; knowing that ye also have a Master in heaven.
 
@@ -689,7 +689,7 @@ Reading from *The Religious Instruction of the Negroes in the United States*, pp
 
     Who art thou that judgest another man's servant? To his own master he standeth or falleth. Our real master is Christ.
 
-**[Leviticus 25:44-46](/bible/leviticus/25#v44)**  *[[2:03:42](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=7422s)]*
+**[Leviticus 25:44-46](/bible/leviticus/25#v44)**  *[[2:03:48](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=7428s)]*
 
 > <sup>[44](/bible/leviticus/25#v44)</sup> Both thy bondmen, and thy bondmaids, which thou shalt have, shall be of the heathen that are round about you; of them shall ye buy bondmen and bondmaids.
 >
@@ -714,7 +714,7 @@ Reading from *The Religious Instruction of the Negroes in the United States*, pp
 
     I know that, whatsoever God doeth, it shall be for ever: nothing can be put to it, nor any thing taken from it: and God doeth it, that men should fear before him. They think they can change their judgment. No. God said it; it is in writing; it is stamped.
 
-**[Isaiah 14:1-2](/bible/isaiah/14#v1)**  *[[2:07:12](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=7632s)]*
+**[Isaiah 14:1-2](/bible/isaiah/14#v1)**  *[[2:07:14](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=7634s)]*
 
 > <sup>[1](/bible/isaiah/14#v1)</sup> For the Lord will have mercy on Jacob, and will yet choose Israel, and set them in their own land: and the strangers shall be joined with them, and they shall cleave to the house of Jacob.
 
@@ -724,7 +724,7 @@ Reading from *The Religious Instruction of the Negroes in the United States*, pp
 
 > <sup>[2](/bible/isaiah/14#v2)</sup> And the people shall take them, and bring them to their place: and the house of Israel shall possess them in the land of the Lord for servants and handmaids: and they shall take them captives, whose captives they were; and they shall rule over their oppressors.
 
-**[Revelation 1:11](/bible/revelation/1#v11)**  *[[2:10:15](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=7815s)]*
+**[Revelation 1:11](/bible/revelation/1#v11)**  *[[2:10:19](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=7819s)]*
 
 > <sup>[11](/bible/revelation/1#v11)</sup> Saying, I am Alpha and Omega, the first and the last: and, What thou seest, write in a book, and send it unto the seven churches which are in Asia; unto Ephesus, and unto Smyrna, and unto Pergamos, and unto Thyatira, and unto Sardis, and unto Philadelphia, and unto Laodicea.
 
@@ -740,7 +740,7 @@ Reading from *The Religious Instruction of the Negroes in the United States*, pp
 
     When this epistle is read among you, cause that it be read also in the church of the Laodiceans; and that ye likewise read the epistle from Laodicea. Now it connects: Asia may not name Colosse in the book of Acts, but the churches of Asia are all right there together.
 
-**[Ecclesiastes 8:9](/bible/ecclesiastes/8#v9)**  *[[2:11:43](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=7903s)]*
+**[Ecclesiastes 8:9](/bible/ecclesiastes/8#v9)**  *[[2:11:47](https://www.youtube.com/watch?v=mbZ3tmc48C0&t=7907s)]*
 
 > <sup>[9](/bible/ecclesiastes/8#v9)</sup> All this have I seen, and applied my heart unto every work that is done under the sun: there is a time wherein one man ruleth over another to his own hurt.
 

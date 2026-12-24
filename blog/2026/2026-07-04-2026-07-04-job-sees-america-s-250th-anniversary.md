@@ -23,7 +23,7 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 
 ## Scriptures Opened
 
-**[Revelation 17:16-18](/bible/revelation/17#v16)**  *[[10:24](https://www.youtube.com/watch?v=oDJQWLjahKg&t=624s)]*
+**[Revelation 17:16-18](/bible/revelation/17#v16)**  *[[11:18](https://www.youtube.com/watch?v=oDJQWLjahKg&t=678s)]*
 
 - Revelation 18 continues from Revelation 17, so we start at 17:16. The ten horns are the EU, the European common market: Belgium, Luxembourg, Netherlands, Germany, the UK, Italy, Greece, France, Denmark, Ireland. The seven heads: Greece, Rome, Spain, France, Germany, Russia, Great Britain. The eighth head is America, the great whore that sitteth upon many waters.
 
@@ -55,7 +55,7 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 
 - Come out of her, my people: so where is God's people? In Babylon.
 
-**[Zechariah 2:6-9](/bible/zechariah/2#v6)**  *[[15:34](https://www.youtube.com/watch?v=oDJQWLjahKg&t=934s)]*
+**[Zechariah 2:6-9](/bible/zechariah/2#v6)**  *[[15:40](https://www.youtube.com/watch?v=oDJQWLjahKg&t=940s)]*
 
 > <sup>[6](/bible/zechariah/2#v6)</sup> Ho, ho, come forth, and flee from the land of the north, saith the Lord: for I have spread you abroad as the four winds of the heaven, saith the Lord.
 
@@ -93,7 +93,7 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 
 > <sup>[9](/bible/zechariah/2#v9)</sup> For, behold, I will shake mine hand upon them, and they shall be a spoil to their servants: and ye shall know that the Lord of hosts hath sent me.
 
-**[Obadiah 1:1-7](/bible/obadiah/1#v1)**  *[[20:54](https://www.youtube.com/watch?v=oDJQWLjahKg&t=1254s)]*
+**[Obadiah 1:1-7](/bible/obadiah/1#v1)**  *[[21:08](https://www.youtube.com/watch?v=oDJQWLjahKg&t=1268s)]*
 
 - The vision of Obadiah, concerning Edom. Remember what we just read in Psalms 137: the daughter of Babylon is the children of Edom. An ambassador is sent among the heathen: somebody rises up among the nations and says, arise ye, and let us rise up against her in battle. The nations go against America and her allies.
 
@@ -151,7 +151,7 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 - News read in class: the United States is celebrating its semiquincentennial, its 250th anniversary, with the official milestone of American independence taking place on July 4th, 2026, honoring the adoption of the Declaration of Independence in 1776. They said we hold these truths to be self-evident, that all men are created equal, and for some reason our people think that included them. It did not.
 - America held a national prayer vigil for the 250th, a ministry video calling the nation blessed and asking God's mercy to endure. They are praying, but not to the God of Israel. We started our own prayer vigil first: yesterday evening for judgment, this morning for mercy, and at 12 noon, increase our faith.
 
-**[Psalms 109:4-7](/bible/psalms/109#v4)**  *[[34:12](https://www.youtube.com/watch?v=oDJQWLjahKg&t=2052s)]*
+**[Psalms 109:4-7](/bible/psalms/109#v4)**  *[[34:14](https://www.youtube.com/watch?v=oDJQWLjahKg&t=2054s)]*
 
 > <sup>[4](/bible/psalms/109#v4)</sup> For my love they are my adversaries: but I give myself unto prayer.
 
@@ -169,7 +169,7 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 
 > <sup>[7](/bible/psalms/109#v7)</sup> When he shall be judged, let him be condemned: and let his prayer become sin.
 
-**[Daniel 11:39](/bible/daniel/11#v39)**  *[[38:47](https://www.youtube.com/watch?v=oDJQWLjahKg&t=2327s)]*
+**[Daniel 11:39](/bible/daniel/11#v39)**  *[[39:19](https://www.youtube.com/watch?v=oDJQWLjahKg&t=2359s)]*
 
 > <sup>[39](/bible/daniel/11#v39)</sup> Thus shall he do in the most strong holds with a strange god, whom he shall acknowledge and increase with glory: and he shall cause them to rule over many, and shall divide the land for gain.
 
@@ -177,7 +177,7 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 - And shall divide the land for gain: they divided Africa for financial gain. That is the Berlin Conference. It started with the four generals of Alexander, Ptolemy, Lysimachus, Cassander, and Seleucus, dividing up the lands; white folks continued the same thing.
 - News read in class: 140 million Americans under heat alerts on the 4th of July, feeling like at least 100 degrees from the Midwest to the East Coast, 110 in Washington DC, holiday events cancelled or delayed, storms knocking out power for about a million customers, and 1,600 Philadelphia utility workers on strike. France recorded about 2,025 excess deaths at the peak of the heat wave as Europe braces for more extreme weather. Who controls the sun? The Most High. Keep praying, keep fasting.
 
-**[Habakkuk 1:10-11](/bible/habakkuk/1#v10)**  *[[44:05](https://www.youtube.com/watch?v=oDJQWLjahKg&t=2645s)]*
+**[Habakkuk 1:10-11](/bible/habakkuk/1#v10)**  *[[44:18](https://www.youtube.com/watch?v=oDJQWLjahKg&t=2658s)]*
 
 > <sup>[10](/bible/habakkuk/1#v10)</sup> And they shall scoff at the kings, and the princes shall be a scorn unto them: they shall deride every strong hold; for they shall heap dust, and take it.
 
@@ -259,7 +259,7 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 >
 > <sup>[7](/bible/job/2#v7)</sup> So went Satan forth from the presence of the Lord, and smote Job with sore boils from the sole of his foot unto his crown.
 
-**[Isaiah 1:3-6](/bible/isaiah/1#v3)**  *[[55:51](https://www.youtube.com/watch?v=oDJQWLjahKg&t=3351s)]*
+**[Isaiah 1:3-6](/bible/isaiah/1#v3)**  *[[55:54](https://www.youtube.com/watch?v=oDJQWLjahKg&t=3354s)]*
 
 - Job's life represents the twelve tribes of Israel. The ox knoweth his owner, and the ass his master's crib: but Israel doth not know, my people doth not consider. We do not consider who our God is.
 
@@ -296,7 +296,7 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 
     There is one that is wise and teacheth many, and yet is unprofitable to himself. That is what Eliphaz was telling Job: you were the guy that comforted everybody, but now that your turn has come, you are fainting and want to give up. We should all be mindful of that.
 
-**[Job 29:1-25](/bible/job/29#v1)**  *[[59:02](https://www.youtube.com/watch?v=oDJQWLjahKg&t=3542s)]*
+**[Job 29:1-25](/bible/job/29#v1)**  *[[59:13](https://www.youtube.com/watch?v=oDJQWLjahKg&t=3553s)]*
 
 - Who exactly was Job? In this chapter Job is reflecting on his life. Oh that I were as in months past, as in the days when God preserved me: when my life was good, my kids were with me, my businesses were flourishing.
 
@@ -410,7 +410,7 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 
 > <sup>[25](/bible/job/29#v25)</sup> I chose out their way, and sat chief, and dwelt as a king in the army, as one that comforteth the mourners.
 
-**[Isaiah 1:25-31](/bible/isaiah/1#v25)**  *[[1:12:43](https://www.youtube.com/watch?v=oDJQWLjahKg&t=4363s)]*
+**[Isaiah 1:25-31](/bible/isaiah/1#v25)**  *[[1:12:50](https://www.youtube.com/watch?v=oDJQWLjahKg&t=4370s)]*
 
 - And I will turn my hand upon thee, and purely purge away thy dross, and take away all thy tin. Definition read in class: dross is a noun that refers to waste, refuse, or any worthless matter. God will turn his hand upon the Israelites and purge away everything within us that is wasteful and useless: the sins.
 
@@ -458,7 +458,7 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 >
 > <sup>[31](/bible/isaiah/1#v31)</sup> And the strong shall be as tow, and the maker of it as a spark, and they shall both burn together, and none shall quench them.
 
-**[Job 35:9](/bible/job/35#v9)**  *[[1:27:17](https://www.youtube.com/watch?v=oDJQWLjahKg&t=5237s)]*
+**[Job 35:9](/bible/job/35#v9)**  *[[1:27:21](https://www.youtube.com/watch?v=oDJQWLjahKg&t=5241s)]*
 
 > <sup>[9](/bible/job/35#v9)</sup> By reason of the multitude of oppressions they make the oppressed to cry: they cry out by reason of the arm of the mighty.
 
@@ -470,14 +470,14 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 
     And thou shalt be only oppressed and spoiled evermore. That is what Elihu was talking about.
 
-**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[1:28:49](https://www.youtube.com/watch?v=oDJQWLjahKg&t=5329s)]*
+**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[1:28:51](https://www.youtube.com/watch?v=oDJQWLjahKg&t=5331s)]*
 
 > <sup>[1](/bible/ecclesiastes/4#v1)</sup> So I returned, and considered all the oppressions that are done under the sun: and behold the tears of such as were oppressed, and they had no comforter; and on the side of their oppressors there was power; but they had no comforter.
 
 - So I returned, and considered all the oppressions that are done under the sun: this is King Solomon speaking prophetically. And behold the tears of such as were oppressed, and they had no comforter: looking for justice in all the wrong places.
 - And on the side of their oppressors there was power: they have the weapons, the court system, all of it. We have nothing. But they had no comforter.
 
-**[Psalms 102:19-20](/bible/psalms/102#v19)**  *[[1:29:38](https://www.youtube.com/watch?v=oDJQWLjahKg&t=5378s)]*
+**[Psalms 102:19-20](/bible/psalms/102#v19)**  *[[1:29:43](https://www.youtube.com/watch?v=oDJQWLjahKg&t=5383s)]*
 
 > <sup>[19](/bible/psalms/102#v19)</sup> For he hath looked down from the height of his sanctuary; from heaven did the Lord behold the earth;
 >
@@ -541,7 +541,7 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 
     And I am very sore displeased with the heathen that are at ease: for I was but a little displeased, and they helped forward the affliction. God was a little displeased with us, and they afflicted us more and more.
 
-**[Isaiah 51:20-23](/bible/isaiah/51#v20)**  *[[1:51:00](https://www.youtube.com/watch?v=oDJQWLjahKg&t=6660s)]*
+**[Isaiah 51:20-23](/bible/isaiah/51#v20)**  *[[1:53:14](https://www.youtube.com/watch?v=oDJQWLjahKg&t=6794s)]*
 
 > <sup>[20](/bible/isaiah/51#v20)</sup> Thy sons have fainted, they lie at the head of all the streets, as a wild bull in a net: they are full of the fury of the Lord, the rebuke of thy God.
 
@@ -573,7 +573,7 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 
     If a man walking in the spirit and falsehood do lie, saying, I will prophesy unto thee of wine and of strong drink; he shall even be the prophet of this people. Wine there symbolizes lies: that is what our people are drunk with.
 
-**[Psalms 44:11-22](/bible/psalms/44#v11)**  *[[2:04:14](https://www.youtube.com/watch?v=oDJQWLjahKg&t=7454s)]*
+**[Psalms 44:11-22](/bible/psalms/44#v11)**  *[[2:04:18](https://www.youtube.com/watch?v=oDJQWLjahKg&t=7458s)]*
 
 > <sup>[11](/bible/psalms/44#v11)</sup> Thou hast given us like sheep appointed for meat; and hast scattered us among the heathen.
 >
@@ -605,14 +605,14 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 
     Then shall they deliver you up to be afflicted, and shall kill you: and ye shall be hated of all nations for my name's sake. A speaker in a clip shown in class admitted plainly that the whole world is anti-black; Christ said the same thing here first.
 
-**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[2:10:40](https://www.youtube.com/watch?v=oDJQWLjahKg&t=7840s)]*
+**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[2:10:45](https://www.youtube.com/watch?v=oDJQWLjahKg&t=7845s)]*
 
 > <sup>[17](/bible/lamentations/4#v17)</sup> As for us, our eyes as yet failed for our vain help: in our watching we have watched for a nation that could not save us.
 
 - As for us, our eyes as yet failed for our vain help: the vain help is our enemy and avenger. In our watching we have watched for a nation that could not save us.
 - The courtroom scene was recalled where a convicted officer was consoled, her hair stroked by a court officer, and the judge came down to hug her and hand her a Bible, while the victim's brother offered forgiveness. Only with our people. That is watching for a nation that cannot save us.
 
-**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[2:14:16](https://www.youtube.com/watch?v=oDJQWLjahKg&t=8056s)]*
+**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[2:14:21](https://www.youtube.com/watch?v=oDJQWLjahKg&t=8061s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
@@ -620,7 +620,7 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 - But here is what is in the Bible: for thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth. That is not equality: God said, I chose you, I love you, I am setting you above everybody.
 - When the powerful talk about equality, they mean themselves at the top and you at the bottom. That is their form of equality.
 
-**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[2:17:50](https://www.youtube.com/watch?v=oDJQWLjahKg&t=8270s)]*
+**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[2:17:54](https://www.youtube.com/watch?v=oDJQWLjahKg&t=8274s)]*
 
 > <sup>[5](/bible/ezekiel/35#v5)</sup> Because thou hast had a perpetual hatred, and hast shed the blood of the children of Israel by the force of the sword in the time of their calamity, in the time that their iniquity had an end:
 
@@ -639,7 +639,7 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 
 - But I will send a fire upon Teman, which shall devour the palaces of Bozrah: when you read Isaiah 34, it goes into Christ's return destroying the capital cities of Edom.
 
-**[Isaiah 47:10-15](/bible/isaiah/47#v10)**  *[[2:23:33](https://www.youtube.com/watch?v=oDJQWLjahKg&t=8613s)]*
+**[Isaiah 47:10-15](/bible/isaiah/47#v10)**  *[[2:23:37](https://www.youtube.com/watch?v=oDJQWLjahKg&t=8617s)]*
 
 > <sup>[10](/bible/isaiah/47#v10)</sup> For thou hast trusted in thy wickedness: thou hast said, None seeth me. Thy wisdom and thy knowledge, it hath perverted thee; and thou hast said in thine heart, I am, and none else beside me.
 
@@ -681,7 +681,7 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 
     A mighty angel took up a stone like a great millstone, and cast it into the sea, saying, Thus with violence shall that great city Babylon be thrown down. Thy merchants were the great men of the earth: their corporations. For by thy sorceries were all nations deceived: the imagery, the television, the movies that manipulate the people, like the discussion earlier about images and enrollment. And do not think there are two different Babylons: this is the same Babylon the great.
 
-**[Job 19:23-28](/bible/job/19#v23)**  *[[2:36:40](https://www.youtube.com/watch?v=oDJQWLjahKg&t=9400s)]*
+**[Job 19:23-28](/bible/job/19#v23)**  *[[2:36:44](https://www.youtube.com/watch?v=oDJQWLjahKg&t=9404s)]*
 
 - Oh that my words were now written! oh that they were printed in a book! And they are now.
 
@@ -703,7 +703,7 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 >
 > <sup>[28](/bible/job/19#v28)</sup> But ye should say, Why persecute we him, seeing the root of the matter is found in me?
 
-**[Job 20:5-11](/bible/job/20#v5)**  *[[2:38:16](https://www.youtube.com/watch?v=oDJQWLjahKg&t=9496s)]*
+**[Job 20:5-11](/bible/job/20#v5)**  *[[2:38:18](https://www.youtube.com/watch?v=oDJQWLjahKg&t=9498s)]*
 
 > <sup>[5](/bible/job/20#v5)</sup> That the triumphing of the wicked is short, and the joy of the hypocrite but for a moment?
 
@@ -741,7 +741,7 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 
 > <sup>[11](/bible/job/20#v11)</sup> His bones are full of the sin of his youth, which shall lie down with him in the dust.
 
-**[Genesis 4:14](/bible/genesis/4#v14)**  *[[2:42:54](https://www.youtube.com/watch?v=oDJQWLjahKg&t=9774s)]*
+**[Genesis 4:14](/bible/genesis/4#v14)**  *[[2:42:58](https://www.youtube.com/watch?v=oDJQWLjahKg&t=9778s)]*
 
 > <sup>[14](/bible/genesis/4#v14)</sup> Behold, thou hast driven me out this day from the face of the earth; and from thy face shall I be hid; and I shall be a fugitive and a vagabond in the earth; and it shall come to pass, that every one that findeth me shall slay me.
 
@@ -754,7 +754,7 @@ Well, this is Babylon's 250th anniversary. Job sees America's 250th anniversary:
 
     But when the unrighteous went away from her in his anger, he perished also in the fury wherewith he murdered his brother. Cain murdered Abel, and Cain was killed the same way. The judgment catches up.
 
-**[Job 20:12-29](/bible/job/20#v12)**  *[[2:44:28](https://www.youtube.com/watch?v=oDJQWLjahKg&t=9868s)]*
+**[Job 20:12-29](/bible/job/20#v12)**  *[[2:44:34](https://www.youtube.com/watch?v=oDJQWLjahKg&t=9874s)]*
 
 - Though wickedness be sweet in his mouth, though he hide it under his tongue. Two explanations, both correct. When we got those little civil rights, there were certain things the white man could not say any more: he had to watch the name calling, he had to give us jobs. He hid the wickedness under his tongue. But now he is not hiding it any more: the immigrants are told to get out, the old words are coming back, the programs are ended.
 

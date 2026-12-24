@@ -25,7 +25,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "egypt", "islam-arabs", "mental-hea
 
 <div class="reading">
 
-Reading from *Lest We Forget*, page 14  *[[2:31](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=151s)]*
+Reading from *Lest We Forget*, page 14  *[[2:34](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=154s)]*
 
 > Sold for one cent.
 
@@ -39,7 +39,7 @@ Reading from *Lest We Forget*, page 14  *[[2:31](https://www.youtube.com/watch?v
 
 </div>
 
-**[Revelation 11:10](/bible/revelation/11#v10)**  *[[3:37](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=217s)]*
+**[Revelation 11:10](/bible/revelation/11#v10)**  *[[3:35](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=215s)]*
 
 > <sup>[10](/bible/revelation/11#v10)</sup> And they that dwell upon the earth shall rejoice over them, and make merry, and shall send gifts one to another; because these two prophets tormented them that dwelt on the earth.
 
@@ -54,7 +54,7 @@ Reading from *Lest We Forget*, page 14  *[[2:31](https://www.youtube.com/watch?v
 
 *[[4:26](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=266s)]* **In The News: A series of European and Asian paintings of aristocrats with Black servants holding umbrellas, jewels and music, including a Borgia daughter of Pope Alexander VI.** — Deuteronomy 28:32 was fulfilled: thy sons and daughters given unto another people.
 
-**[Deuteronomy 28:41](/bible/deuteronomy/28#v41)**  *[[15:08](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=908s)]*
+**[Deuteronomy 28:41](/bible/deuteronomy/28#v41)**  *[[15:38](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=938s)]*
 
 > <sup>[41](/bible/deuteronomy/28#v41)</sup> Thou shalt beget sons and daughters, but thou shalt not enjoy them; for they shall go into captivity.
 
@@ -63,7 +63,7 @@ Reading from *Lest We Forget*, page 14  *[[2:31](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from *New World Jewry* by Seymour B. Liebman, pages 75 and 76, then pages 131 and 132  *[[15:55](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=955s)]*
+Reading from *New World Jewry* by Seymour B. Liebman, pages 75 and 76, then pages 131 and 132  *[[16:25](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=985s)]*
 
 > In addition to those who owned ships and sailed them as captains or as members of crews, some Jews traveled widely for a variety of reasons. An example of such travelers is Thomas Mendes, who was born in Camino, Portugal, about 1604 and taken by his parents to Pernambuco, Brazil. His parents had been penanced in Lisbon. Subsequently he went to Luanda, Angola, a Portuguese colony in Africa.
 
@@ -149,7 +149,7 @@ Reading from *New World Jewry* by Seymour B. Liebman, pages 75 and 76, then page
 
 <div class="reading">
 
-Reading from *The Jews and Moors in Spain* by Rabbi Joseph Krauskopf, page 100  *[[23:27](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=1407s)]*
+Reading from *The Jews and Moors in Spain* by Rabbi Joseph Krauskopf, page 100  *[[23:48](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=1428s)]*
 
 > Nearly 150,000 souls made their way by land to Portugal, whose king, John II, dispensed with his scruples of conscience so far as to allow his greed to triumph over his creed. He granted them a passage through his dominion on their way to Africa
 
@@ -249,7 +249,7 @@ Reading from *The Jews and Moors in Spain* by Rabbi Joseph Krauskopf, page 100  
 
 <div class="reading">
 
-Reading from *The Critical Review, or Annals of Literature*, volume 57, page 140  *[[32:33](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=1953s)]*
+Reading from *The Critical Review, or Annals of Literature*, volume 57, page 140  *[[33:02](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=1982s)]*
 
 > The first rivals of the Arabs for the slaving trade
 
@@ -375,7 +375,7 @@ Reading from *The Critical Review, or Annals of Literature*, volume 57, page 140
 
 <div class="reading">
 
-Reading from *Before the Mayflower: A History of Black America* by Lerone Bennett Jr., page 36  *[[42:01](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=2521s)]*
+Reading from *Before the Mayflower: A History of Black America* by Lerone Bennett Jr., page 36  *[[42:32](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=2552s)]*
 
 > There were skilled farmers and artisans among the first group of African-Americans,
 
@@ -419,7 +419,7 @@ Reading from *Before the Mayflower: A History of Black America* by Lerone Bennet
 
 <div class="reading">
 
-Reading from *Nature Knows No Color-Line* by J. A. Rogers, pages 62 and 63, then page 65  *[[45:40](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=2740s)]*
+Reading from *Nature Knows No Color-Line* by J. A. Rogers, pages 62 and 63, then page 65  *[[46:23](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=2783s)]*
 
 > As for Portugal, where negro slavery on a large scale was introduced in 1440 or 1442, the negro element was greater. The Moors were finally thrust out of Spain in the 17th century,
 
@@ -499,7 +499,7 @@ Reading from *Nature Knows No Color-Line* by J. A. Rogers, pages 62 and 63, then
 
 <div class="reading">
 
-Reading from a treatise dated 1850, page 297  *[[52:20](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=3140s)]*
+Reading from a treatise dated 1850, page 297  *[[52:44](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=3164s)]*
 
 > Thus the Jews are a people who have ever, according to the prophecy, dwelt alone, without intermixing with the nations.
 
@@ -553,7 +553,7 @@ Reading from a treatise dated 1850, page 297  *[[52:20](https://www.youtube.com/
 
 </div>
 
-**[Genesis 42:6](/bible/genesis/42#v6)**  *[[56:28](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=3388s)]*
+**[Genesis 42:6](/bible/genesis/42#v6)**  *[[56:24](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=3384s)]*
 
 > <sup>[6](/bible/genesis/42#v6)</sup> And Joseph was the governor over the land, and he it was that sold to all the people of the land: and Joseph’s brethren came, and bowed down themselves before him with their faces to the earth.
 
@@ -570,7 +570,7 @@ Reading from a treatise dated 1850, page 297  *[[52:20](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from a picture book on Jewish civilization, from page 11  *[[1:01:02](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=3662s)]*
+Reading from a picture book on Jewish civilization, from page 11  *[[1:02:14](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=3734s)]*
 
 > Opposite page: model of granary. Taxes were paid in produce.
 
@@ -592,7 +592,7 @@ Reading from a picture book on Jewish civilization, from page 11  *[[1:01:02](ht
 
 <div class="reading">
 
-Reading from *Our Living Bible*, on the sons of Ham  *[[1:06:02](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=3962s)]*
+Reading from *Our Living Bible*, on the sons of Ham  *[[1:07:29](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=4049s)]*
 
 > Egypt became the father of …
 
@@ -645,7 +645,7 @@ Reading from *Our Living Bible*, on the sons of Ham  *[[1:06:02](https://www.you
     Moses married an Ethiopian woman.
 
 
-**[Lamentations 4:7](/bible/lamentations/4#v7)**  *[[1:21:59](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=4919s)]*
+**[Lamentations 4:7](/bible/lamentations/4#v7)**  *[[1:22:20](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=4940s)]*
 
 > <sup>[7](/bible/lamentations/4#v7)</sup> Her Nazarites were purer than snow, they were whiter than milk, they were more ruddy in body than rubies, their polishing was of sapphire:
 
@@ -662,7 +662,7 @@ Reading from *Our Living Bible*, on the sons of Ham  *[[1:06:02](https://www.you
 
 <div class="reading">
 
-Reading from an AI answer, on screen  *[[1:33:43](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=5623s)]*
+Reading from an AI answer, on screen  *[[1:33:53](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=5633s)]*
 
 > Yes. Severe malnutrition and starvation, like famine, can cause skin to darken and shrivel due to the body breaking down tissue, hormonal shifts, and glandular disturbances, leading to a gray or black appearance, hyperpigmentation or melasma-like conditions.
 
@@ -680,7 +680,7 @@ Reading from an AI answer, on screen  *[[1:33:43](https://www.youtube.com/watch?
 
 </div>
 
-**[Acts 21:37](/bible/acts/21#v37)**  *[[1:37:04](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=5824s)]*
+**[Acts 21:37](/bible/acts/21#v37)**  *[[1:37:12](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=5832s)]*
 
 > <sup>[37](/bible/acts/21#v37)</sup> And as Paul was to be led into the castle, he said unto the chief captain, May I speak unto thee? Who said, Canst thou speak Greek?
 
@@ -695,7 +695,7 @@ Reading from an AI answer, on screen  *[[1:33:43](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from *The Negroes and the Jews* by Lenora E. Berson, page 212  *[[1:39:24](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=5964s)]*
+Reading from *The Negroes and the Jews* by Lenora E. Berson, page 212  *[[1:39:49](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=5989s)]*
 
 > Negroes' claim to be Jewish is legitimate.
 
@@ -746,7 +746,7 @@ Reading from *The Negroes and the Jews* by Lenora E. Berson, page 212  *[[1:39:2
 
 <div class="reading">
 
-Reading from *Encyclopedia Americana*, page 215  *[[1:49:13](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=6553s)]*
+Reading from *Encyclopedia Americana*, page 215  *[[1:49:32](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=6572s)]*
 
 > Native population. The chief names used in describing the African population are Negroes, Bantu-speaking and Sudanic-speaking; Hamites, northern and eastern.
 
@@ -800,7 +800,7 @@ Reading from *Encyclopedia Americana*, page 215  *[[1:49:13](https://www.youtube
 
 <div class="reading">
 
-Reading from *The Critical Review, or Annals of Literature*, page 139  *[[2:00:17](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=7217s)]*
+Reading from *The Critical Review, or Annals of Literature*, page 139  *[[2:01:09](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=7269s)]*
 
 > The scene of the slave trade extends far beyond Guinea,
 
@@ -838,7 +838,7 @@ Reading from *The Critical Review, or Annals of Literature*, page 139  *[[2:00:1
 
 <div class="reading">
 
-Reading from *The Atlantic Slave Trade* by Don Nardo, pages 15 to 19  *[[2:04:10](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=7450s)]*
+Reading from *The Atlantic Slave Trade* by Don Nardo, pages 15 to 19  *[[2:04:28](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=7468s)]*
 
 > The exact size and scope of the slave trafficking that crisscrossed the Atlantic from the 1400s to the 1800s is unknown.
 
@@ -936,7 +936,7 @@ Reading from *The Atlantic Slave Trade* by Don Nardo, pages 15 to 19  *[[2:04:10
 
 <div class="reading">
 
-Reading from *An Account of Timbuktu and Housa Territories in the Interior of Africa*, pages 41 and 240  *[[2:14:05](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=8045s)]*
+Reading from *An Account of Timbuktu and Housa Territories in the Interior of Africa*, pages 41 and 240  *[[2:15:39](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=8139s)]*
 
 > Manners and customs. The nails and palms of the hands are stained red with henna, cultivated there. The Arabs tattoo their hands and arms, but not the people of Timbuktu. These people are real negroes.
 
@@ -984,7 +984,7 @@ Reading from *An Account of Timbuktu and Housa Territories in the Interior of Af
 
 </div>
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:21:24](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=8484s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:21:37](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=8497s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -999,7 +999,7 @@ Reading from *An Account of Timbuktu and Housa Territories in the Interior of Af
 
 <div class="reading">
 
-Reading from *Lest We Forget*, pages 6 and 7  *[[2:23:02](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=8582s)]*
+Reading from *Lest We Forget*, pages 6 and 7  *[[2:23:27](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=8607s)]*
 
 > Few can imagine the horrors that awaited my people aboard the slave vessels. The filth, the stench, the loss of life, the disease, the packing of men in spaces so tight that they could neither turn nor stand nor squat nor sit is beyond human comprehension. Yet such were the conditions that my people were forced to bear during the hellish journey from Africa to the New World, the journey known as the Middle Passage, or Maafa,
 
@@ -1055,7 +1055,7 @@ Reading from *Lest We Forget*, pages 6 and 7  *[[2:23:02](https://www.youtube.co
 
 <div class="reading">
 
-Reading from *Atlas of the Transatlantic Slave Trade*, page 1  *[[2:31:43](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=9103s)]*
+Reading from *Atlas of the Transatlantic Slave Trade*, page 1  *[[2:32:05](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=9125s)]*
 
 > Sugar plantations producing for export spread first to the islands of the eastern Atlantic, 1460s, then to the Gulf of Guinea, in particular São Tomé, 1490s,
 
@@ -1106,7 +1106,7 @@ Reading from *Atlas of the Transatlantic Slave Trade*, map 100  *[[2:36:34](http
 
 <div class="reading">
 
-Reading from a web page on the Loango Slavery Harbor  *[[2:47:18](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=10038s)]*
+Reading from a web page on the Loango Slavery Harbor  *[[2:47:26](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=10046s)]*
 
 > The Loango Slavery Harbor is a Republic of the Congo cultural site included in the World Heritage tentative list in 2008 and 2009. It is part of the Hinda district in Kouilou department.
 
@@ -1120,7 +1120,7 @@ Reading from a web page on the Loango Slavery Harbor  *[[2:47:18](https://www.yo
 
 <div class="reading">
 
-Reading from *The Voyages of Diogo Cão and Bartholomeu Dias* by E. G. Ravenstein, page 11  *[[2:49:15](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=10155s)]*
+Reading from *The Voyages of Diogo Cão and Bartholomeu Dias* by E. G. Ravenstein, page 11  *[[2:49:37](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=10177s)]*
 
 > It may be presumed that Cão, in the course of this second voyage, gained a fuller knowledge of the coast first discovered by him to the north of the Congo. He may thus have visited and named the bay called …, or the Jews' Bay,
 
@@ -1152,7 +1152,7 @@ Reading from *The Voyages of Diogo Cão and Bartholomeu Dias* by E. G. Ravenstei
 
 <div class="reading">
 
-Reading from *History of Africa*, page 1004  *[[2:52:10](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=10330s)]*
+Reading from *History of Africa*, page 1004  *[[2:52:39](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=10359s)]*
 
 > The Jews, who have been dispersed by God throughout the whole world, so that at this day also the Abyssinians
 
@@ -1220,7 +1220,7 @@ Reading from *History of Africa*, page 1004  *[[2:52:10](https://www.youtube.com
 
 </div>
 
-**[Luke 21:20](/bible/luke/21#v20)**  *[[2:56:56](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=10616s)]*
+**[Luke 21:20](/bible/luke/21#v20)**  *[[2:57:54](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=10674s)]*
 
 > <sup>[20](/bible/luke/21#v20)</sup> And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh.
 
@@ -1267,7 +1267,7 @@ Reading from a Google AI answer on Loango Bay  *[[2:59:56](https://www.youtube.c
 
 <div class="reading">
 
-Reading from *The Earth and Its Inhabitants*, printed in 1892  *[[4:16:05](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=15365s)]*
+Reading from *The Earth and Its Inhabitants*, printed in 1892  *[[4:17:04](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=15424s)]*
 
 > East of Great Popo begins the Dahomey territory, guarded by the important town of Glueway, known to Europeans by the various names of Fida, Hua, Whydah.
 
@@ -1281,7 +1281,7 @@ Reading from *The Earth and Its Inhabitants*, printed in 1892  *[[4:16:05](https
 
 <div class="reading">
 
-Reading from *The Nautical Magazine and Naval Chronicle*, 1870, page 139  *[[4:18:33](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=15513s)]*
+Reading from *The Nautical Magazine and Naval Chronicle*, 1870, page 139  *[[4:19:07](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=15547s)]*
 
 > A brief account of slavery as it is carried on in this part of the world may be acceptable before entering into the medical details of the subject. At present the principal actors in this traffic are Arabs from the Persian Gulf,
 
@@ -1433,7 +1433,7 @@ Reading from a book on the Loango family and the Jewish practices of Guinea  *[[
 
 <div class="reading">
 
-Reading from *New World Jewry*, pages 183 and 188 and the page after  *[[4:35:50](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=16550s)]*
+Reading from *New World Jewry*, pages 183 and 188 and the page after  *[[4:36:44](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=16604s)]*
 
 > Trading and serving as merchants included owning warehouses with inventories to outfit the largest selling vessels and to make ship repairs. The Jews were the largest ship chandlers in the entire Caribbean region,
 
@@ -1499,7 +1499,7 @@ Reading from *New World Jewry*, pages 183 and 188 and the page after  *[[4:35:50
 
 <div class="reading">
 
-Reading from Candace Owens's posts on Twitter, quoting the *Jewish Encyclopedia*  *[[4:42:58](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=16978s)]*
+Reading from Candace Owens's posts on Twitter, quoting the *Jewish Encyclopedia*  *[[4:44:12](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=17052s)]*
 
 > I prefer encyclopedias over Hollywood cinema in my old age.
 
@@ -1523,7 +1523,7 @@ Reading from Candace Owens's posts on Twitter, quoting the *Jewish Encyclopedia*
 
 </div>
 
-**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[4:48:27](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=17307s)]*
+**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[4:48:41](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=17321s)]*
 
 > <sup>[28](/bible/deuteronomy/28#v28)</sup> The Lord shall smite thee with madness, and blindness, and astonishment of heart:
 
@@ -1542,7 +1542,7 @@ Reading from Candace Owens's posts on Twitter, quoting the *Jewish Encyclopedia*
 
 *[[5:04:25](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=18265s)]* **In The News: A conservative filmmaker promotes a history that refuses to apologize for slavery, while states remove slavery from museums and ban critical race theory.** — They want to erase the history so Israel's children never feel the anger that comes from knowing it.
 
-**[Psalms 50:21](/bible/psalms/50#v21)**  *[[5:16:15](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=18975s)]*
+**[Psalms 50:21](/bible/psalms/50#v21)**  *[[5:16:24](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=18984s)]*
 
 > <sup>[21](/bible/psalms/50#v21)</sup> These things hast thou done, and I kept silence; thou thoughtest that I was altogether such an one as thyself: but I will reprove thee, and set them in order before thine eyes.
 
@@ -1551,7 +1551,7 @@ Reading from Candace Owens's posts on Twitter, quoting the *Jewish Encyclopedia*
 
 *[[5:20:24](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=19224s)]* **In The News: A scene from Roots in which an enslaved woman says she is not interested in the white man's God and asks why preachers never teach Exodus to the slaves.** — They cut the Exodus and Maccabees from the slaves' Bibles because those books are about freedom.
 
-**[Matthew 5:14](/bible/matthew/5#v14)**  *[[5:25:53](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=19553s)]*
+**[Matthew 5:14](/bible/matthew/5#v14)**  *[[5:26:27](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=19587s)]*
 
 > <sup>[14](/bible/matthew/5#v14)</sup> Ye are the light of the world. A city that is set on an hill cannot be hid.
 
@@ -1564,7 +1564,7 @@ Reading from Candace Owens's posts on Twitter, quoting the *Jewish Encyclopedia*
     Turn thee, O Jacob, and take hold of it: walk in the presence of the light thereof.
 
 
-**[Deuteronomy 28:66](/bible/deuteronomy/28#v66)**  *[[5:29:04](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=19744s)]*
+**[Deuteronomy 28:66](/bible/deuteronomy/28#v66)**  *[[5:29:48](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=19788s)]*
 
 > <sup>[66](/bible/deuteronomy/28#v66)</sup> And thy life shall hang in doubt before thee; and thou shalt fear day and night, and shalt have none assurance of thy life:
 
@@ -1587,7 +1587,7 @@ Reading from Candace Owens's posts on Twitter, quoting the *Jewish Encyclopedia*
 
 <div class="reading">
 
-Reading from an account of the lynching of Mary Turner, on screen  *[[5:38:14](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=20294s)]*
+Reading from an account of the lynching of Mary Turner, on screen  *[[5:38:27](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=20307s)]*
 
 > It was May 18th, 1918, and Mary Turner was grieving. Her husband, Hayes Turner, had been lynched without a trial, accused of being an accomplice in the murder of a white farmer. Her unborn baby would be raised without a father. Infuriated by the injustice, she threatened to ask the courts to punish his killers.
 
@@ -1616,7 +1616,7 @@ Reading from an account of the lynching of Mary Turner, on screen  *[[5:38:14](h
     He that is hanged is accursed of God.
 
 
-**[Exodus 5:7](/bible/exodus/5#v7)**  *[[5:52:37](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=21157s)]*
+**[Exodus 5:7](/bible/exodus/5#v7)**  *[[5:53:25](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=21205s)]*
 
 > <sup>[7](/bible/exodus/5#v7)</sup> Ye shall no more give the people straw to make brick, as heretofore: let them go and gather straw for themselves.
 
@@ -1655,7 +1655,7 @@ Reading from an article on the brick quotas of the stables of Ramses  *[[6:03:21
 
 <div class="reading">
 
-Reading from an article on Egypt's brick-making quota  *[[6:10:51](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=22251s)]*
+Reading from an article on Egypt's brick-making quota  *[[6:11:36](https://www.youtube.com/watch?v=UWI2pcKI1hA&t=22296s)]*
 
 > … is one of the brick makers who fails to deliver his quota of 2,000 bricks,
 

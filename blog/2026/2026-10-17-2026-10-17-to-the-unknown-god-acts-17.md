@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "greece", "salvation
 
 ## Introduction
 
-*[[3:37](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=217s)]* Acts chapter 17, because the enemy's new argument is that the other nations can be saved, built on 'there is no difference between the Jew and the Greek' and the gospel to the Gentiles. With Acts 17 and the history of the Greeks over the Israelites, this class arms you to deal with the discrepancies of Jew and Greek: the people Paul found in Thessalonica, Berea and Athens were Israelites, colonized and renamed by the Greeks.
+*[[6:04](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=364s)]* Acts chapter 17, because the enemy's new argument is that the other nations can be saved, built on 'there is no difference between the Jew and the Greek' and the gospel to the Gentiles. With Acts 17 and the history of the Greeks over the Israelites, this class arms you to deal with the discrepancies of Jew and Greek: the people Paul found in Thessalonica, Berea and Athens were Israelites, colonized and renamed by the Greeks.
 
 ## Scriptures Opened
 
-**[Acts 17:1-3](/bible/acts/17#v1)**  *[[6:23](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=383s)]*
+**[Acts 17:1-3](/bible/acts/17#v1)**  *[[7:10](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=430s)]*
 
 > <sup>[1](/bible/acts/17#v1)</sup> Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica, where was a synagogue of the Jews:
 >
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "greece", "salvation
 - He had to show them in the scriptures that the law of animal sacrifice was temporary; that is why Galatians says the law was our schoolmaster to bring us unto Christ.
 
 
-**[Acts 9:1-22](/bible/acts/9#v1)**  *[[8:33](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=513s)]*
+**[Acts 9:1-22](/bible/acts/9#v1)**  *[[9:25](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=565s)]*
 
 > <sup>[1](/bible/acts/9#v1)</sup> And Saul, yet breathing out threatenings and slaughter against the disciples of the Lord, went unto the high priest,
 >
@@ -103,7 +103,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "greece", "salvation
     Where the Old Testament shows Christ coming: the government on his shoulder, and his name the mighty God, the everlasting Father, the Prince of Peace. We will only get peace through Jesus Christ, not by aligning ourselves with the other nations.
 
 
-**[Acts 17:4-7](/bible/acts/17#v4)**  *[[20:49](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=1249s)]*
+**[Acts 17:4-7](/bible/acts/17#v4)**  *[[20:56](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=1256s)]*
 
 > <sup>[4](/bible/acts/17#v4)</sup> And some of them believed, and consorted with Paul and Silas; and of the devout Greeks a great multitude, and of the chief women not a few.
 >
@@ -144,7 +144,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "greece", "salvation
     Inquire who is worthy: we are not forcing anyone to believe; if a house is not worthy, they will assault you.
 
 
-**[Acts 17:8-15](/bible/acts/17#v8)**  *[[29:45](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=1785s)]*
+**[Acts 17:8-15](/bible/acts/17#v8)**  *[[30:14](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=1814s)]*
 
 > <sup>[8](/bible/acts/17#v8)</sup> And they troubled the people and the rulers of the city, when they heard these things.
 >
@@ -173,7 +173,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "greece", "salvation
 - The Jews of Thessalonica followed Paul to Berea to stir up the people, the same way people follow us around: they know if this doctrine spreads it is over for them.
 
 
-**[Acts 17:16-17](/bible/acts/17#v16)**  *[[36:52](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=2212s)]*
+**[Acts 17:16-17](/bible/acts/17#v16)**  *[[36:59](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=2219s)]*
 
 > <sup>[16](/bible/acts/17#v16)</sup> Now while Paul waited for them at Athens, his spirit was stirred in him, when he saw the city wholly given to idolatry.
 >
@@ -188,7 +188,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "greece", "salvation
 - He disputed in the market daily; that is why we set up in front of supermarkets, laundromats and barber shops, where the traffic is, to show there is no white Jesus.
 
 
-**[Acts 17:18-21](/bible/acts/17#v18)**  *[[38:28](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=2308s)]*
+**[Acts 17:18-21](/bible/acts/17#v18)**  *[[39:06](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=2346s)]*
 
 > <sup>[18](/bible/acts/17#v18)</sup> Then certain philosophers of the Epicureans, and of the Stoicks, encountered him. And some said, What will this babbler say? other some, He seemeth to be a setter forth of strange gods: because he preached unto them Jesus, and the resurrection.
 >
@@ -207,7 +207,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "greece", "salvation
 
 <div class="reading">
 
-Reading from the Zondervan Bible dictionary, on the Epicureans and the Stoics  *[[40:34](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=2434s)]*
+Reading from the Zondervan Bible dictionary, on the Epicureans and the Stoics  *[[40:35](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=2435s)]*
 
 > Epicurean has two main meanings: a modern sense related to fine food and drink, and a historical sense rooted in ancient Greek philosophy.
 
@@ -238,7 +238,7 @@ Reading from the Zondervan Bible dictionary, on the Epicureans and the Stoics  *
 </div>
 
 
-**[Acts 17:22-27](/bible/acts/17#v22)**  *[[48:29](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=2909s)]*
+**[Acts 17:22-27](/bible/acts/17#v22)**  *[[48:41](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=2921s)]*
 
 > <sup>[22](/bible/acts/17#v22)</sup> Then Paul stood in the midst of Mars’ hill, and said, Ye men of Athens, I perceive that in all things ye are too superstitious.
 >
@@ -323,7 +323,7 @@ Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clark
 </div>
 
 
-**[Isaiah 11:11](/bible/isaiah/11#v11)**  *[[59:40](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=3580s)]*
+**[Isaiah 11:11](/bible/isaiah/11#v11)**  *[[59:43](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=3583s)]*
 
 > <sup>[11](/bible/isaiah/11#v11)</sup> And it shall come to pass in that day, that the Lord shall set his hand again the second time to recover the remnant of his people, which shall be left, from Assyria, and from Egypt, and from Pathros, and from Cush, and from Elam, and from Shinar, and from Hamath, and from the islands of the sea.
 
@@ -463,7 +463,7 @@ Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clark
 </div>
 
 
-**[Acts 17:23-28](/bible/acts/17#v23)**  *[[1:11:16](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=4276s)]*
+**[Acts 17:23-28](/bible/acts/17#v23)**  *[[1:11:19](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=4279s)]*
 
 > <sup>[23](/bible/acts/17#v23)</sup> For as I passed by, and beheld your devotions, I found an altar with this inscription, TO THE UNKNOWN GOD. Whom therefore ye ignorantly worship, him declare I unto you.
 >
@@ -486,7 +486,7 @@ Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clark
 
 <div class="reading">
 
-Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clarke, Part III, Chapter III, "The State of the Jews under the Macedonians", p. 172  *[[1:13:50](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=4430s)]*
+Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clarke, Part III, Chapter III, "The State of the Jews under the Macedonians", p. 172  *[[1:14:11](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=4451s)]*
 
 > about two hundred and fifty years after the time of Antiochus the Great.
 
@@ -511,7 +511,7 @@ Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clark
 </div>
 
 
-**[Acts 6:1](/bible/acts/6#v1)**  *[[1:16:04](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=4564s)]*
+**[Acts 6:1](/bible/acts/6#v1)**  *[[1:17:05](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=4625s)]*
 
 > <sup>[1](/bible/acts/6#v1)</sup> And in those days, when the number of the disciples was multiplied, there arose a murmuring of the Grecians against the Hebrews, because their widows were neglected in the daily ministration.
 
@@ -524,7 +524,7 @@ Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clark
 
 <div class="reading">
 
-Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clarke, Part III, Chapter III, "The State of the Jews under the Macedonians", p. 172  *[[1:17:56](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=4676s)]*
+Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clarke, Part III, Chapter III, "The State of the Jews under the Macedonians", p. 172  *[[1:18:33](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=4713s)]*
 
 > whence it comes that in St. Paul's epistles Greek and Gentile signify the same thing.
 
@@ -560,7 +560,7 @@ Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clark
 
 <div class="reading">
 
-Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clarke, Part III, Chapter III, "The State of the Jews under the Macedonians", pp. 172-173  *[[1:22:36](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=4956s)]*
+Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clarke, Part III, Chapter III, "The State of the Jews under the Macedonians", pp. 172-173  *[[1:22:57](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=4977s)]*
 
 > But most of the Greeks at that time, I mean in the reign of the Macedonians, were not capable of relishing the customs and maxims of the Jews.
 
@@ -623,7 +623,7 @@ Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clark
 </div>
 
 
-**[Acts 17:26-27](/bible/acts/17#v26)**  *[[1:28:35](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=5315s)]*
+**[Acts 17:26-27](/bible/acts/17#v26)**  *[[1:29:14](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=5354s)]*
 
 > <sup>[26](/bible/acts/17#v26)</sup> And hath made of one blood all nations of men for to dwell on all the face of the earth, and hath determined the times before appointed, and the bounds of their habitation;
 >
@@ -656,7 +656,7 @@ Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clark
     He shall save his people from their sins: Paul did not go to the people who enslaved the Israelites and pulled them away from God.
 
 
-**[Acts 17:28](/bible/acts/17#v28)**  *[[1:32:45](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=5565s)]*
+**[Acts 17:28](/bible/acts/17#v28)**  *[[1:33:16](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=5596s)]*
 
 > <sup>[28](/bible/acts/17#v28)</sup> For in him we live, and move, and have our being; as certain also of your own poets have said, For we are also his offspring.
 
@@ -681,7 +681,7 @@ Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clark
     God formed Jacob from the womb and pours his spirit upon his seed and his blessing upon his offspring; we are the ones that are thirsty.
 
 
-**[Acts 17:29-31](/bible/acts/17#v29)**  *[[1:36:49](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=5809s)]*
+**[Acts 17:29-31](/bible/acts/17#v29)**  *[[1:37:14](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=5834s)]*
 
 - 'We are the offspring of God' is the Israelites, not any other nation; they were in idolatry of gold, silver and stone because the Greeks forced it on them.
 
@@ -710,7 +710,7 @@ Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clark
 > <sup>[31](/bible/acts/17#v31)</sup> Because he hath appointed a day, in the which he will judge the world in righteousness by that man whom he hath ordained; whereof he hath given assurance unto all men, in that he hath raised him from the dead.
 
 
-**[Revelation 18:1-5](/bible/revelation/18#v1)**  *[[1:42:07](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=6127s)]*
+**[Revelation 18:1-5](/bible/revelation/18#v1)**  *[[1:43:09](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=6189s)]*
 
 - Babylon is symbolic of the United States of America, which follows ancient Babylonian customs, like the Christmas tree warned against in Jeremiah 10.
 
@@ -978,7 +978,7 @@ Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clark
 </div>
 
 
-**[Acts 12:1-4](/bible/acts/12#v1)**  *[[2:16:43](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=8203s)]*
+**[Acts 12:1-4](/bible/acts/12#v1)**  *[[2:16:46](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=8206s)]*
 
 - Herod vexed certain of the church: they target the leaders and teachers who have an impact, because smite the shepherd and the flock will scatter.
 
@@ -997,7 +997,7 @@ Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clark
 
 <div class="reading">
 
-Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clarke, Part III, Chapter III, "The State of the Jews under the Macedonians", pp. 175-176  *[[2:20:06](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=8406s)]*
+Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clarke, Part III, Chapter III, "The State of the Jews under the Macedonians", pp. 175-176  *[[2:20:28](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=8428s)]*
 
 > Thus Ptolemy Philopater, after he had lost the battle of Raphia, discharged his wrath upon the Jews: and his son Epiphanes, being provoked at their not letting him go into the sanctuary, would have them exposed to elephants,
 
@@ -1024,7 +1024,7 @@ Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clark
 </div>
 
 
-**[Luke 18:1-7](/bible/luke/18#v1)**  *[[2:22:51](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=8571s)]*
+**[Luke 18:1-7](/bible/luke/18#v1)**  *[[2:22:54](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=8574s)]*
 
 > <sup>[1](/bible/luke/18#v1)</sup> And he spake a parable unto them to this end, that men ought always to pray, and not to faint;
 >
@@ -1053,7 +1053,7 @@ Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clark
     For Jacob my servant's sake, and Israel mine elect: the Bible tells you who God's elect is.
 
 
-**[Luke 1:68-72](/bible/luke/1#v68)**  *[[2:26:01](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=8761s)]*
+**[Luke 1:68-72](/bible/luke/1#v68)**  *[[2:26:19](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=8779s)]*
 
 > <sup>[68](/bible/luke/1#v68)</sup> Blessed be the Lord God of Israel; for he hath visited and redeemed his people,
 >
@@ -1084,7 +1084,7 @@ Reading from *Manners of the Ancient Israelites* by Claude Fleury and Adam Clark
 
 ## In Closing
 
-*[[2:29:18](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=8958s)]* What's wrong with praying to the Lord for vengeance to right the wrongs that were done to us? The prophecy is the children of Israel shall possess them in the land of the Lord for servants and handmaids, take them captives whose captives they were, and rule over their oppressors. That's all we want. That's what we read and that's what we need. I hope y'all arm yourself with that information, because they're not going to be able anymore. We now know who's the Gentiles.
+*[[2:29:14](https://www.youtube.com/watch?v=cyq9dzxYXaQ&t=8954s)]* What's wrong with praying to the Lord for vengeance to right the wrongs that were done to us? The prophecy is the children of Israel shall possess them in the land of the Lord for servants and handmaids, take them captives whose captives they were, and rule over their oppressors. That's all we want. That's what we read and that's what we need. I hope y'all arm yourself with that information, because they're not going to be able anymore. We now know who's the Gentiles.
 
 ## Announcements & References
 

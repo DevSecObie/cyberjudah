@@ -23,7 +23,7 @@ We are born in Babylon: that is today's lesson title. You know how this thing is
 
 ## Scriptures Opened
 
-**[Genesis 25:21-28](/bible/genesis/25#v21)**  *[[17:25](https://www.youtube.com/watch?v=FpEHxWGgai8&t=1045s)]*
+**[Genesis 25:21-28](/bible/genesis/25#v21)**  *[[17:30](https://www.youtube.com/watch?v=FpEHxWGgai8&t=1050s)]*
 
 - Isaac intreated the Lord for his wife, because she was barren, meaning she could not have babies; and the Lord was intreated of him, and Rebekah conceived. The children struggled together within her, and she said, if I be blessed by God, why am I having so much trouble in this childbirth? And she went to inquire of the Lord.
 
@@ -76,7 +76,7 @@ We are born in Babylon: that is today's lesson title. You know how this thing is
 
 - And Isaac loved Esau, because he did eat of his venison: he hunted the food and learned how to cook it from Rebekah. But Rebekah loved Jacob.
 
-**[Hebrews 12:16-17](/bible/hebrews/12#v16)**  *[[25:14](https://www.youtube.com/watch?v=FpEHxWGgai8&t=1514s)]*
+**[Hebrews 12:16-17](/bible/hebrews/12#v16)**  *[[25:25](https://www.youtube.com/watch?v=FpEHxWGgai8&t=1525s)]*
 
 > <sup>[16](/bible/hebrews/12#v16)</sup> Lest there be any fornicator, or profane person, as Esau, who for one morsel of meat sold his birthright.
 >
@@ -122,7 +122,7 @@ We are born in Babylon: that is today's lesson title. You know how this thing is
 >
 > <sup>[34](/bible/genesis/25#v34)</sup> Then Jacob gave Esau bread and pottage of lentiles; and he did eat and drink, and rose up, and went his way: thus Esau despised his birthright.
 
-**[Genesis 27:38-40](/bible/genesis/27#v38)**  *[[33:03](https://www.youtube.com/watch?v=FpEHxWGgai8&t=1983s)]*
+**[Genesis 27:38-40](/bible/genesis/27#v38)**  *[[33:14](https://www.youtube.com/watch?v=FpEHxWGgai8&t=1994s)]*
 
 > <sup>[38](/bible/genesis/27#v38)</sup> And Esau said unto his father, Hast thou but one blessing, my father? bless me, even me also, O my father. And Esau lifted up his voice, and wept.
 >
@@ -248,7 +248,7 @@ Reading from *Light and Truth, Collected from the Bible and Ancient and Modern H
 
 <div class="reading">
 
-Reading from *The Story of Civilization: Caesar and Christ* by Will Durant · read by Captain Uri  *[[48:20](https://www.youtube.com/watch?v=FpEHxWGgai8&t=2900s)]*
+Reading from *The Story of Civilization: Caesar and Christ* by Will Durant · read by Captain Uri  *[[48:35](https://www.youtube.com/watch?v=FpEHxWGgai8&t=2915s)]*
 
 > The Latins gave the name Africa to the region around Carthage and Utica.
 
@@ -258,7 +258,7 @@ Reading from *The Story of Civilization: Caesar and Christ* by Will Durant · re
 
 </div>
 
-**[Micah 1:1](/bible/micah/1#v1)**  *[[49:08](https://www.youtube.com/watch?v=FpEHxWGgai8&t=2948s)]*
+**[Micah 1:1](/bible/micah/1#v1)**  *[[49:05](https://www.youtube.com/watch?v=FpEHxWGgai8&t=2945s)]*
 
 > <sup>[1](/bible/micah/1#v1)</sup> The word of the Lord that came to Micah the Morasthite in the days of Jotham, Ahaz, and Hezekiah, kings of Judah, which he saw concerning Samaria and Jerusalem.
 
@@ -298,7 +298,7 @@ Reading from *Light and Truth* by R. B. Lewis · read by Captain Uri  *[[50:36](
 - You keep forgetting why they destroyed Black Wall Street: it was 35 blocks; we had our own houses, our own everything; our economy was better than theirs. They said if we let this go on, they are really going to take over everything, so they dropped dynamite on it and killed us. The same with Rosewood, the same with Lake Lanier, and Seneca Village in Central Park. We were doing better than them, and they took our lands and property. We were able to build things without white folks; today some of you think we cannot do it without them. That is what you hear Christians say: if the white man is not going to be in heaven, I do not want to be there. Clip discussed of the Harlem pastor preaching that our people cannot build anything and need the white man to guide us. No, we do not.
 - So the Moors were conquered and scattered: many were sent to Africa, and transported to Brazil and North America. We have read books on that.
 
-**[Psalms 137:7-9](/bible/psalms/137#v7)**  *[[55:23](https://www.youtube.com/watch?v=FpEHxWGgai8&t=3323s)]*
+**[Psalms 137:7-9](/bible/psalms/137#v7)**  *[[55:34](https://www.youtube.com/watch?v=FpEHxWGgai8&t=3334s)]*
 
 - Remember, O Lord, the children of Edom in the day of Jerusalem; who said, Rase it, rase it, even to the foundation thereof. Rase it means destroy it. Think about it: this is King David; when he ruled, Babylon was not in power, but he saw a vision of the destruction of the nation of Israel. That is what the … did when they burned down that temple.
 
@@ -312,7 +312,7 @@ Reading from *Light and Truth* by R. B. Lewis · read by Captain Uri  *[[50:36](
 
 - Happy shall he be, that taketh and dasheth thy little ones against the stones: that is what they did to our children.
 
-**[Zechariah 2:6-9](/bible/zechariah/2#v6)**  *[[57:06](https://www.youtube.com/watch?v=FpEHxWGgai8&t=3426s)]*
+**[Zechariah 2:6-9](/bible/zechariah/2#v6)**  *[[57:09](https://www.youtube.com/watch?v=FpEHxWGgai8&t=3429s)]*
 
 > <sup>[6](/bible/zechariah/2#v6)</sup> Ho, ho, come forth, and flee from the land of the north, saith the Lord: for I have spread you abroad as the four winds of the heaven, saith the Lord.
 
@@ -342,7 +342,7 @@ Reading from *Light and Truth* by R. B. Lewis · read by Captain Uri  *[[50:36](
 
 <div class="reading">
 
-Reading from *Hearings before the Subcommittee on Constitutional Rights of the Committee on the Judiciary, United States Senate*, 1959, "American Negro Problems" · read by Captain Uri  *[[1:00:16](https://www.youtube.com/watch?v=FpEHxWGgai8&t=3616s)]*
+Reading from *Hearings before the Subcommittee on Constitutional Rights of the Committee on the Judiciary, United States Senate*, 1959, "American Negro Problems" · read by Captain Uri  *[[1:00:53](https://www.youtube.com/watch?v=FpEHxWGgai8&t=3653s)]*
 
 > At the same time, the Negro question in the United States of America
 
@@ -366,7 +366,7 @@ Reading from *Hearings before the Subcommittee on Constitutional Rights of the C
 
 </div>
 
-**[Daniel 1:3-4](/bible/daniel/1#v3)**  *[[1:03:47](https://www.youtube.com/watch?v=FpEHxWGgai8&t=3827s)]*
+**[Daniel 1:3-4](/bible/daniel/1#v3)**  *[[1:03:56](https://www.youtube.com/watch?v=FpEHxWGgai8&t=3836s)]*
 
 > <sup>[3](/bible/daniel/1#v3)</sup> And the king spake unto Ashpenaz the master of his eunuchs, that he should bring certain of the children of Israel, and of the king’s seed, and of the princes;
 >
@@ -375,7 +375,7 @@ Reading from *Hearings before the Subcommittee on Constitutional Rights of the C
 - The king spake unto Ashpenaz, the master of his eunuchs, that he should bring certain of the children of Israel, and of the king's seed, and of the princes; children in whom was no blemish, but well favoured, and skilful in all wisdom, and cunning in knowledge, and understanding science. That is what Deacon was talking about: Babylon did not take any old body. Esau did the same thing; they said, no, we need the best ones, and they put them in North America.
 <div class="reading">
 
-Reading from *Hearings before the Subcommittee on Constitutional Rights of the Committee on the Judiciary, United States Senate*, 1959, "American Negro Problems" · read by Captain Uri  *[[1:04:38](https://www.youtube.com/watch?v=FpEHxWGgai8&t=3878s)]*
+Reading from *Hearings before the Subcommittee on Constitutional Rights of the Committee on the Judiciary, United States Senate*, 1959, "American Negro Problems" · read by Captain Uri  *[[1:04:42](https://www.youtube.com/watch?v=FpEHxWGgai8&t=3882s)]*
 
 > Within the Negro population of the United States, the Negro working class is destined to be the vanguard of all liberation movements and may become the vanguard of the liberation movement of the Negro peasant masses on an international scale.
 
@@ -434,7 +434,7 @@ Reading from the American Economic Association  *[[1:07:49](https://www.youtube.
 
 - Listen: do not hold your breath; Esau is not going to give you reparations. Esau is not stupid. Think about it: after slavery we had no reparations, and we were still so advanced; you actually think he is going to give you reparations now so you can take off? We had great societies without reparations, and the white man said, we have to drop dynamite on them, but we need a reason why. That is what they did to us.
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:12:37](https://www.youtube.com/watch?v=FpEHxWGgai8&t=4357s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:12:39](https://www.youtube.com/watch?v=FpEHxWGgai8&t=4359s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -458,7 +458,7 @@ Reading from the American Economic Association  *[[1:07:49](https://www.youtube.
 - And Egypt: this is not the real Egypt, but this is a spiritual Egypt. That is why on the back of your dollar bill the Egyptian pyramid is there, with the all seeing eye of Horus at the top, 1776 at the bottom, and novus ordo seclorum: new world order, new secular order; annuit coeptis: he favors our enterprise.
 - Where also our Lord was crucified: a spiritual Jerusalem, because our people hate the real biblical Christ, that black Christ; they hate his teachings of the law. They want a white Jesus who teaches love for everybody: if it feels good, just do it. Remember they said, we have no king but Caesar; that is Caesar Borgia's image.
 
-**[Revelation 17:4-5, 18](/bible/revelation/17#v4)**  *[[1:16:31](https://www.youtube.com/watch?v=FpEHxWGgai8&t=4591s)]*
+**[Revelation 17:4-5, 18](/bible/revelation/17#v4)**  *[[1:16:45](https://www.youtube.com/watch?v=FpEHxWGgai8&t=4605s)]*
 
 > <sup>[4](/bible/revelation/17#v4)</sup> And the woman was arrayed in purple and scarlet colour, and decked with gold and precious stones and pearls, having a golden cup in her hand full of abominations and filthiness of her fornication:
 >
@@ -472,7 +472,7 @@ Reading from the American Economic Association  *[[1:07:49](https://www.youtube.
 - And abominations of the earth: they push same sex everywhere; they send their operatives all over and say, accept it. When they talk about human rights, that is what they are talking about.
 - Some say this mother of harlots is the Vatican. Verse 18: and the woman which thou sawest is that great city, which reigneth over the kings of the earth. The nation that reigns over the kings of the earth is the United States of America, not the Vatican, with over 850 bases everywhere.
 
-**[Zechariah 4:6](/bible/zechariah/4#v6)**  *[[1:21:03](https://www.youtube.com/watch?v=FpEHxWGgai8&t=4863s)]*
+**[Zechariah 4:6](/bible/zechariah/4#v6)**  *[[1:20:56](https://www.youtube.com/watch?v=FpEHxWGgai8&t=4856s)]*
 
 > <sup>[6](/bible/zechariah/4#v6)</sup> Then he answered and spake unto me, saying, This is the word of the Lord unto Zerubbabel, saying, Not by might, nor by power, but by my spirit, saith the Lord of hosts.
 
@@ -490,7 +490,7 @@ Reading from a text on the meaning of the name Zerubbabel  *[[1:21:09](https://w
 
 - Not by might, nor by power, but by my spirit, saith the Lord of hosts. Now you have to ask: why did the Lord say that to Zerubbabel?
 
-**[1 Esdras 3:4, 10-12](/bible/1-esdras/3#v4)**  *[[1:22:29](https://www.youtube.com/watch?v=FpEHxWGgai8&t=4949s)]*
+**[1 Esdras 3:4, 10-12](/bible/1-esdras/3#v4)**  *[[1:22:26](https://www.youtube.com/watch?v=FpEHxWGgai8&t=4946s)]*
 
 > <sup>[4](/bible/1-esdras/3#v4)</sup> Then three young men, that were of the guard that kept the king’s body, spake one to another;
 >
@@ -641,7 +641,7 @@ Reading from a text on the Persian king's bodyguards  *[[1:25:06](https://www.yo
 
 <div class="reading">
 
-Reading from a text on the Persian king's bodyguards  *[[1:52:28](https://www.youtube.com/watch?v=FpEHxWGgai8&t=6748s)]*
+Reading from a text on the Persian king's bodyguards  *[[1:52:57](https://www.youtube.com/watch?v=FpEHxWGgai8&t=6777s)]*
 
 > Character and honor. Cultural emphasis on truth and moral discipline
 
@@ -671,7 +671,7 @@ Reading from a text on the Persian king's bodyguards  *[[1:52:28](https://www.yo
 
 </div>
 
-**[Zechariah 3:8-10](/bible/zechariah/3#v8)**  *[[1:55:54](https://www.youtube.com/watch?v=FpEHxWGgai8&t=6954s)]*
+**[Zechariah 3:8-10](/bible/zechariah/3#v8)**  *[[1:56:00](https://www.youtube.com/watch?v=FpEHxWGgai8&t=6960s)]*
 
 - During the Persian captivity you had Joshua the high priest, of the tribe of Levi, and Zerubbabel the governor, of the tribe of Judah.
 
@@ -705,7 +705,7 @@ Reading from a text on the Persian king's bodyguards  *[[1:52:28](https://www.yo
 
 > <sup>[10](/bible/zechariah/3#v10)</sup> In that day, saith the Lord of hosts, shall ye call every man his neighbour under the vine and under the fig tree.
 
-**[Matthew 1:12-16](/bible/matthew/1#v12)**  *[[1:59:54](https://www.youtube.com/watch?v=FpEHxWGgai8&t=7194s)]*
+**[Matthew 1:12-16](/bible/matthew/1#v12)**  *[[2:00:00](https://www.youtube.com/watch?v=FpEHxWGgai8&t=7200s)]*
 
 > <sup>[12](/bible/matthew/1#v12)</sup> And after they were brought to Babylon, Jechonias begat Salathiel; and Salathiel begat Zorobabel;
 >
@@ -750,7 +750,7 @@ Reading from a text on the Persian king's bodyguards  *[[1:52:28](https://www.yo
 >
 > <sup>[9](/bible/zechariah/4#v9)</sup> The hands of Zerubbabel have laid the foundation of this house; his hands shall also finish it; and thou shalt know that the Lord of hosts hath sent me unto you.
 
-**[Ezra 6:14-15](/bible/ezra/6#v14)**  *[[2:05:57](https://www.youtube.com/watch?v=FpEHxWGgai8&t=7557s)]*
+**[Ezra 6:14-15](/bible/ezra/6#v14)**  *[[2:05:48](https://www.youtube.com/watch?v=FpEHxWGgai8&t=7548s)]*
 
 > <sup>[14](/bible/ezra/6#v14)</sup> And the elders of the Jews builded, and they prospered through the prophesying of Haggai the prophet and Zechariah the son of Iddo. And they builded, and finished it, according to the commandment of the God of Israel, and according to the commandment of Cyrus, and Darius, and Artaxerxes king of Persia.
 >
@@ -813,7 +813,7 @@ Reading from a text on the Persian king's bodyguards  *[[1:52:28](https://www.yo
 
 > <sup>[11](/bible/haggai/1#v11)</sup> And I called for a drought upon the land, and upon the mountains, and upon the corn, and upon the new wine, and upon the oil, and upon that which the ground bringeth forth, and upon men, and upon cattle, and upon all the labour of the hands.
 
-**[Haggai 1:12-15](/bible/haggai/1#v12)**  *[[2:13:02](https://www.youtube.com/watch?v=FpEHxWGgai8&t=7982s)]*
+**[Haggai 1:12-15](/bible/haggai/1#v12)**  *[[2:13:05](https://www.youtube.com/watch?v=FpEHxWGgai8&t=7985s)]*
 
 > <sup>[12](/bible/haggai/1#v12)</sup> Then Zerubbabel the son of Shealtiel, and Joshua the son of Josedech, the high priest, with all the remnant of the people, obeyed the voice of the Lord their God, and the words of Haggai the prophet, as the Lord their God had sent him, and the people did fear before the Lord.
 >
@@ -828,7 +828,7 @@ Reading from a text on the Persian king's bodyguards  *[[1:52:28](https://www.yo
 - That is how we have to be. We will get on brothers and they take it personal, like we just stabbed his mama; we are just telling you to fix your life. That is love. You correct a brother's wife, and he says you are trying to destroy my marriage; no, we are trying to help your marriage.
 - Then spake Haggai the Lord's messenger in the Lord's message unto the people, saying, I am with you, saith the Lord. And the Lord stirred up the spirit of Zerubbabel, and the spirit of Joshua, and the spirit of all the remnant of the people; and they came and did work in the house of the Lord of hosts, their God.
 
-**[Haggai 2:1-3](/bible/haggai/2#v1)**  *[[2:14:48](https://www.youtube.com/watch?v=FpEHxWGgai8&t=8088s)]*
+**[Haggai 2:1-3](/bible/haggai/2#v1)**  *[[2:14:57](https://www.youtube.com/watch?v=FpEHxWGgai8&t=8097s)]*
 
 > <sup>[1](/bible/haggai/2#v1)</sup> In the seventh month, in the one and twentieth day of the month, came the word of the Lord by the prophet Haggai, saying,
 >
@@ -882,7 +882,7 @@ Reading from a text on Herod's renovation of the second temple · read by Captai
 
 <div class="reading">
 
-Reading from *Who Is Esau-Edom?* by Charles A. Weisman · read by Captain Uri  *[[2:20:40](https://www.youtube.com/watch?v=FpEHxWGgai8&t=8440s)]*
+Reading from *Who Is Esau-Edom?* by Charles A. Weisman · read by Captain Uri  *[[2:20:48](https://www.youtube.com/watch?v=FpEHxWGgai8&t=8448s)]*
 
 > Herod was a shrewd and unscrupulous tyrant and was despised by the Judites
 
@@ -980,7 +980,7 @@ Reading from *Who Is Esau-Edom?* by Charles A. Weisman · read by Captain Uri  *
 
 </div>
 
-**[Mark 13:1-4](/bible/mark/13#v1)**  *[[2:28:11](https://www.youtube.com/watch?v=FpEHxWGgai8&t=8891s)]*
+**[Mark 13:1-4](/bible/mark/13#v1)**  *[[2:28:04](https://www.youtube.com/watch?v=FpEHxWGgai8&t=8884s)]*
 
 > <sup>[1](/bible/mark/13#v1)</sup> And as he went out of the temple, one of his disciples saith unto him, Master, see what manner of stones and what buildings are here!
 
@@ -995,7 +995,7 @@ Reading from *Who Is Esau-Edom?* by Charles A. Weisman · read by Captain Uri  *
 > <sup>[4](/bible/mark/13#v4)</sup> Tell us, when shall these things be? and what shall be the sign when all these things shall be fulfilled?
 <div class="reading">
 
-Reading from *The Temples That Jerusalem Forgot* by Ernest L. Martin  *[[2:29:02](https://www.youtube.com/watch?v=FpEHxWGgai8&t=8942s)]*
+Reading from *The Temples That Jerusalem Forgot* by Ernest L. Martin  *[[2:29:07](https://www.youtube.com/watch?v=FpEHxWGgai8&t=8947s)]*
 
 > As a matter of fact, when Jesus said the temple and the city of Jerusalem would be obliterated, his prophecies were accurate to a T. The historical records show that when the Romans got through with their fury in dismantling Jerusalem and the temple, no stones were left in place that would make one believe there was once a city or a holy sanctuary in the area.
 
@@ -1013,7 +1013,7 @@ Reading from *The Temples That Jerusalem Forgot* by Ernest L. Martin  *[[2:29:02
 
 </div>
 
-**[Revelation 11:1-2](/bible/revelation/11#v1)**  *[[2:31:42](https://www.youtube.com/watch?v=FpEHxWGgai8&t=9102s)]*
+**[Revelation 11:1-2](/bible/revelation/11#v1)**  *[[2:31:59](https://www.youtube.com/watch?v=FpEHxWGgai8&t=9119s)]*
 
 > <sup>[1](/bible/revelation/11#v1)</sup> And there was given me a reed like unto a rod: and the angel stood, saying, Rise, and measure the temple of God, and the altar, and them that worship therein.
 
@@ -1025,7 +1025,7 @@ Reading from *The Temples That Jerusalem Forgot* by Ernest L. Martin  *[[2:29:02
 
 > <sup>[2](/bible/revelation/11#v2)</sup> But the court which is without the temple leave out, and measure it not; for it is given unto the Gentiles: and the holy city shall they tread under foot forty and two months.
 
-**[John 2:19-20](/bible/john/2#v19)**  *[[2:33:28](https://www.youtube.com/watch?v=FpEHxWGgai8&t=9208s)]*
+**[John 2:19-20](/bible/john/2#v19)**  *[[2:33:43](https://www.youtube.com/watch?v=FpEHxWGgai8&t=9223s)]*
 
 > <sup>[19](/bible/john/2#v19)</sup> Jesus answered and said unto them, Destroy this temple, and in three days I will raise it up.
 >
@@ -1102,7 +1102,7 @@ Reading from a quote of Frederick Douglass · read by Captain Uri  *[[2:41:31](h
 
     Know ye not that ye are the temple of God, and that the Spirit of God dwelleth in you? If any man defile the temple of God, him shall God destroy; for the temple of God is holy, which temple ye are. That is why we have to change the way we conduct ourselves; our communications must change.
 
-**[2 Timothy 2:19-21](/bible/2-timothy/2#v19)**  *[[2:46:35](https://www.youtube.com/watch?v=FpEHxWGgai8&t=9995s)]*
+**[2 Timothy 2:19-21](/bible/2-timothy/2#v19)**  *[[2:46:42](https://www.youtube.com/watch?v=FpEHxWGgai8&t=10002s)]*
 
 > <sup>[19](/bible/2-timothy/2#v19)</sup> Nevertheless the foundation of God standeth sure, having this seal, The Lord knoweth them that are his. And, Let every one that nameth the name of Christ depart from iniquity.
 >
@@ -1130,7 +1130,7 @@ Reading from a quote of Frederick Douglass · read by Captain Uri  *[[2:41:31](h
 
     This know also, that in the last days perilous times shall come. For men shall be lovers of their own selves, covetous, boasters, proud, blasphemers, disobedient to parents, unthankful, unholy, without natural affection, trucebreakers, false accusers, incontinent, fierce, despisers of those that are good, traitors, heady, highminded, lovers of pleasures more than lovers of God; having a form of godliness, but denying the power thereof. You know why it says a form of godliness? That is the fringes and the border of blue, walking around with your Bible saying all the greetings, but you are really not keeping the commandments in your heart. From such turn away: the same thing he said in the chapter before, purge yourself from these.
 
-**[Isaiah 30:12-13](/bible/isaiah/30#v12)**  *[[2:50:35](https://www.youtube.com/watch?v=FpEHxWGgai8&t=10235s)]*
+**[Isaiah 30:12-13](/bible/isaiah/30#v12)**  *[[2:50:47](https://www.youtube.com/watch?v=FpEHxWGgai8&t=10247s)]*
 
 > <sup>[12](/bible/isaiah/30#v12)</sup> Wherefore thus saith the Holy One of Israel, Because ye despise this word, and trust in oppression and perverseness, and stay thereon:
 >
@@ -1142,7 +1142,7 @@ Reading from a quote of Frederick Douglass · read by Captain Uri  *[[2:41:31](h
 - That is trusting in oppression: I am not oppressed, I make millions a year. That is comfortable oppression; that is all it is.
 - Documentary recommended: Exterminate All the Brutes, on HBO Max, loosely based on Sven Lindqvist's book: it explores colonialism, white supremacy, and the brutality carried across the world, with reenactments and commentary from historians. Very good documentary; watch it when you get a chance.
 
-**[Zechariah 4:6-7](/bible/zechariah/4#v6)**  *[[2:54:48](https://www.youtube.com/watch?v=FpEHxWGgai8&t=10488s)]*
+**[Zechariah 4:6-7](/bible/zechariah/4#v6)**  *[[2:54:38](https://www.youtube.com/watch?v=FpEHxWGgai8&t=10478s)]*
 
 > <sup>[6](/bible/zechariah/4#v6)</sup> Then he answered and spake unto me, saying, This is the word of the Lord unto Zerubbabel, saying, Not by might, nor by power, but by my spirit, saith the Lord of hosts.
 >
@@ -1173,7 +1173,7 @@ Reading from a quote of Frederick Douglass · read by Captain Uri  *[[2:41:31](h
 
 - Before Zerubbabel thou shalt become a plain: flattened, destroyed. And he shall bring forth the headstone thereof with shoutings, crying, Grace, grace unto it. Why is he crying grace, grace? It said in Isaiah: because of the oppressors. This is showing you Zerubbabel is in these last days as well.
 
-**[Haggai 2:4-9](/bible/haggai/2#v4)**  *[[2:59:23](https://www.youtube.com/watch?v=FpEHxWGgai8&t=10763s)]*
+**[Haggai 2:4-9](/bible/haggai/2#v4)**  *[[2:59:20](https://www.youtube.com/watch?v=FpEHxWGgai8&t=10760s)]*
 
 > <sup>[4](/bible/haggai/2#v4)</sup> Yet now be strong, O Zerubbabel, saith the Lord; and be strong, O Joshua, son of Josedech, the high priest; and be strong, all ye people of the land, saith the Lord, and work: for I am with you, saith the Lord of hosts:
 
@@ -1195,7 +1195,7 @@ Reading from a quote of Frederick Douglass · read by Captain Uri  *[[2:41:31](h
 
 - The glory of this latter house shall be greater than of the former: the house that Christ builds is going to be greater than the former house that Solomon built.
 
-**[Malachi 3:1-4](/bible/malachi/3#v1)**  *[[3:00:47](https://www.youtube.com/watch?v=FpEHxWGgai8&t=10847s)]*
+**[Malachi 3:1-4](/bible/malachi/3#v1)**  *[[3:00:55](https://www.youtube.com/watch?v=FpEHxWGgai8&t=10855s)]*
 
 > <sup>[1](/bible/malachi/3#v1)</sup> Behold, I will send my messenger, and he shall prepare the way before me: and the Lord, whom ye seek, shall suddenly come to his temple, even the messenger of the covenant, whom ye delight in: behold, he shall come, saith the Lord of hosts.
 
@@ -1236,7 +1236,7 @@ Reading from a quote of Frederick Douglass · read by Captain Uri  *[[2:41:31](h
 
 > <sup>[4](/bible/malachi/3#v4)</sup> Then shall the offering of Judah and Jerusalem be pleasant unto the Lord, as in the days of old, and as in former years.
 
-**[Malachi 3:5-6](/bible/malachi/3#v5)**  *[[3:04:22](https://www.youtube.com/watch?v=FpEHxWGgai8&t=11062s)]*
+**[Malachi 3:5-6](/bible/malachi/3#v5)**  *[[3:04:30](https://www.youtube.com/watch?v=FpEHxWGgai8&t=11070s)]*
 
 > <sup>[5](/bible/malachi/3#v5)</sup> And I will come near to you to judgment; and I will be a swift witness against the sorcerers, and against the adulterers, and against false swearers, and against those that oppress the hireling in his wages, the widow, and the fatherless, and that turn aside the stranger from his right, and fear not me, saith the Lord of hosts.
 >
@@ -1262,7 +1262,7 @@ Reading from a quote of Frederick Douglass · read by Captain Uri  *[[2:41:31](h
 
 <div class="reading">
 
-Reading from an article, "Connecting with Swingers of Color" · read by Captain Uri  *[[3:10:13](https://www.youtube.com/watch?v=FpEHxWGgai8&t=11413s)]*
+Reading from an article, "Connecting with Swingers of Color" · read by Captain Uri  *[[3:10:19](https://www.youtube.com/watch?v=FpEHxWGgai8&t=11419s)]*
 
 > Connecting with swingers of color. More than a few black swingers have told us that they sometimes feel alone in a crowd of people
 

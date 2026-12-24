@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "salvation", "women"]
 
 ## Scriptures Opened
 
-**[1 Timothy 3:4](/bible/1-timothy/3#v4)**  *[[13:27](https://www.youtube.com/watch?v=QxWHRujbdpg&t=807s)]*
+**[1 Timothy 3:4](/bible/1-timothy/3#v4)**  *[[14:44](https://www.youtube.com/watch?v=QxWHRujbdpg&t=884s)]*
 
 > <sup>[4](/bible/1-timothy/3#v4)</sup> One that ruleth well his own house, having his children in subjection with all gravity;
 
@@ -30,21 +30,21 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "salvation", "women"]
 - The rebellion in a household mirrors Israel's rebellion against Christ.
 
 
-**[Jeremiah 30:11](/bible/jeremiah/30#v11)**  *[[23:01](https://www.youtube.com/watch?v=QxWHRujbdpg&t=1381s)]*
+**[Jeremiah 30:11](/bible/jeremiah/30#v11)**  *[[24:16](https://www.youtube.com/watch?v=QxWHRujbdpg&t=1456s)]*
 
 > <sup>[11](/bible/jeremiah/30#v11)</sup> For I am with thee, saith the Lord, to save thee: though I make a full end of all nations whither I have scattered thee, yet will I not make a full end of thee: but I will correct thee in measure, and will not leave thee altogether unpunished.
 
 - Though I make a full end of all nations whither I have scattered thee, yet will I not make a full end of thee, but I will correct thee in measure. Israel is in that correction now, and only Israel will remain.
 
 
-**[Hosea 4:1](/bible/hosea/4#v1)**  *[[31:15](https://www.youtube.com/watch?v=QxWHRujbdpg&t=1875s)]*
+**[Hosea 4:1](/bible/hosea/4#v1)**  *[[31:37](https://www.youtube.com/watch?v=QxWHRujbdpg&t=1897s)]*
 
 > <sup>[1](/bible/hosea/4#v1)</sup> Hear the word of the Lord, ye children of Israel: for the Lord hath a controversy with the inhabitants of the land, because there is no truth, nor mercy, nor knowledge of God in the land.
 
 - There is no truth, nor mercy, nor knowledge of God in the land: swearing, lying, killing, stealing and adultery. All of it followed when the first order of marriage was broken.
 
 
-**[Psalms 127:1](/bible/psalms/127#v1)**  *[[41:54](https://www.youtube.com/watch?v=QxWHRujbdpg&t=2514s)]*
+**[Psalms 127:1](/bible/psalms/127#v1)**  *[[43:38](https://www.youtube.com/watch?v=QxWHRujbdpg&t=2618s)]*
 
 > <sup>[1](/bible/psalms/127#v1)</sup> Except the Lord build the house, they labour in vain that build it: except the Lord keep the city, the watchman waketh but in vain.
 
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "salvation", "women"]
 - Children are a heritage of the Lord when they come from a lawful union, and they shall speak with the enemies in the gate.
 
 
-**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[47:15](https://www.youtube.com/watch?v=QxWHRujbdpg&t=2835s)]*
+**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[47:33](https://www.youtube.com/watch?v=QxWHRujbdpg&t=2853s)]*
 
 > <sup>[17](/bible/2-corinthians/6#v17)</sup> Wherefore come out from among them, and be ye separate, saith the Lord, and touch not the unclean thing; and I will receive you,
 
@@ -79,14 +79,14 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "salvation", "women"]
 - Courtship is for making sure your minds agree before the marriage, not only for intimacy. A child of a lawful union is born into a celebration, not chaos.
 
 
-**[Wisdom of Solomon 4:6](/bible/wisdom-of-solomon/4#v6)**  *[[1:09:20](https://www.youtube.com/watch?v=QxWHRujbdpg&t=4160s)]*
+**[Wisdom of Solomon 4:6](/bible/wisdom-of-solomon/4#v6)**  *[[1:10:30](https://www.youtube.com/watch?v=QxWHRujbdpg&t=4230s)]*
 
 > <sup>[6](/bible/wisdom-of-solomon/4#v6)</sup> For children begotten of unlawful beds are witnesses of wickedness against their parents in their trial.
 
 - Children begotten of unlawful beds are witnesses of wickedness against their parents in their trial.
 
 
-**[John 9:1](/bible/john/9#v1)**  *[[1:16:42](https://www.youtube.com/watch?v=QxWHRujbdpg&t=4602s)]*
+**[John 9:1](/bible/john/9#v1)**  *[[1:16:58](https://www.youtube.com/watch?v=QxWHRujbdpg&t=4618s)]*
 
 > <sup>[1](/bible/john/9#v1)</sup> And as Jesus passed by, he saw a man which was blind from his birth.
 
@@ -103,7 +103,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "salvation", "women"]
     Visiting the iniquity of the fathers upon the children unto the third and to the fourth generation.
 
 
-**[Acts 1:6](/bible/acts/1#v6)**  *[[1:28:18](https://www.youtube.com/watch?v=QxWHRujbdpg&t=5298s)]*
+**[Acts 1:6](/bible/acts/1#v6)**  *[[1:28:16](https://www.youtube.com/watch?v=QxWHRujbdpg&t=5296s)]*
 
 > <sup>[6](/bible/acts/1#v6)</sup> When they therefore were come together, they asked of him, saying, Lord, wilt thou at this time restore again the kingdom to Israel?
 
@@ -118,7 +118,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "salvation", "women"]
     The husband is the head of the wife, even as Christ is the head of the church.
 
 
-**[Luke 17:20](/bible/luke/17#v20)**  *[[1:35:20](https://www.youtube.com/watch?v=QxWHRujbdpg&t=5720s)]*
+**[Luke 17:20](/bible/luke/17#v20)**  *[[1:35:54](https://www.youtube.com/watch?v=QxWHRujbdpg&t=5754s)]*
 
 > <sup>[20](/bible/luke/17#v20)</sup> And when he was demanded of the Pharisees, when the kingdom of God should come, he answered them and said, The kingdom of God cometh not with observation:
 
@@ -142,9 +142,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "salvation", "women"]
 - They took it by breaking the family: separating the woman from her husband and removing his comfort, strength and reverence.
 
 
-*[[1:45:18](https://www.youtube.com/watch?v=QxWHRujbdpg&t=6318s)]* **In The News: Readings from the Willie Lynch letter on breaking the slave and separating the woman from her husband.** — The kingdom of heaven suffered violence, and the violent took it by force: by breaking the Israelite family.
+*[[1:45:30](https://www.youtube.com/watch?v=QxWHRujbdpg&t=6330s)]* **In The News: Readings from the Willie Lynch letter on breaking the slave and separating the woman from her husband.** — The kingdom of heaven suffered violence, and the violent took it by force: by breaking the Israelite family.
 
-**[1 Timothy 2:12](/bible/1-timothy/2#v12)**  *[[1:48:24](https://www.youtube.com/watch?v=QxWHRujbdpg&t=6504s)]*
+**[1 Timothy 2:12](/bible/1-timothy/2#v12)**  *[[1:49:07](https://www.youtube.com/watch?v=QxWHRujbdpg&t=6547s)]*
 
 > <sup>[12](/bible/1-timothy/2#v12)</sup> But I suffer not a woman to teach, nor to usurp authority over the man, but to be in silence.
 
@@ -153,7 +153,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "salvation", "women"]
 - She shall be saved in childbearing if she continue in faith, charity and holiness with sobriety.
 
 
-**[Sirach 26:26](/bible/sirach/26#v26)**  *[[1:54:50](https://www.youtube.com/watch?v=QxWHRujbdpg&t=6890s)]*
+**[Sirach 26:26](/bible/sirach/26#v26)**  *[[1:54:35](https://www.youtube.com/watch?v=QxWHRujbdpg&t=6875s)]*
 
 > <sup>[26](/bible/sirach/26#v26)</sup> A woman that honoureth her husband shall be judged wise of all; but she that dishonoureth him in her pride shall be counted ungodly of all.
 
@@ -172,7 +172,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "salvation", "women"]
 
 *[[2:25:56](https://www.youtube.com/watch?v=QxWHRujbdpg&t=8756s)]* **In The News: A commentator reacts to a social media trend of women saying they hate their husbands, wishing they would cheat so they could leave, and withholding intimacy to push them to fall.** — This is contempt, the opposite of reverence, and some brothers live with it. Satan has taught Israel's women to follow Edom's women.
 
-**[Wisdom of Solomon 3:10](/bible/wisdom-of-solomon/3#v10)**  *[[2:38:25](https://www.youtube.com/watch?v=QxWHRujbdpg&t=9505s)]*
+**[Wisdom of Solomon 3:10](/bible/wisdom-of-solomon/3#v10)**  *[[2:39:37](https://www.youtube.com/watch?v=QxWHRujbdpg&t=9577s)]*
 
 > <sup>[10](/bible/wisdom-of-solomon/3#v10)</sup> But the ungodly shall be punished according to their own imaginations, which have neglected the righteous, and forsaken the Lord.
 
@@ -181,7 +181,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "salvation", "women"]
 
 *[[2:42:26](https://www.youtube.com/watch?v=QxWHRujbdpg&t=9746s)]* **In The News: Bishop Kani says that if a husband walks in and his wife is not glad to see him, there are real problems.** — Reverence is the comfort a man needs to fight. When it is gone, the house is lost.
 
-**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[2:46:11](https://www.youtube.com/watch?v=QxWHRujbdpg&t=9971s)]*
+**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[2:46:47](https://www.youtube.com/watch?v=QxWHRujbdpg&t=10007s)]*
 
 > <sup>[7](/bible/1-peter/3#v7)</sup> Likewise, ye husbands, dwell with them according to knowledge, giving honour unto the wife, as unto the weaker vessel, and as being heirs together of the grace of life; that your prayers be not hindered.
 

@@ -90,7 +90,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 ## Scriptures Opened
 
-**[Psalms 19:7](/bible/psalms/19#v7)**  *[[25:52](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=1552s)]*
+**[Psalms 19:7](/bible/psalms/19#v7)**  *[[26:38](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=1598s)]*
 
 > <sup>[7](/bible/psalms/19#v7)</sup> The law of the Lord is perfect, converting the soul: the testimony of the Lord is sure, making wise the simple.
 
@@ -98,7 +98,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - The testimony of the Lord is sure, making wise the simple. The simple is stupid people. So God's law changes stupid people. If you want to change, apply God's laws to your life. You want to stop being stupid, apply God's laws to your life. So if any one of you falls into those categories, just fix it.
 
-**[Proverbs 12:15](/bible/proverbs/12#v15)**  *[[26:52](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=1612s)]*
+**[Proverbs 12:15](/bible/proverbs/12#v15)**  *[[27:34](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=1654s)]*
 
 > <sup>[15](/bible/proverbs/12#v15)</sup> The way of a fool is right in his own eyes: but he that hearkeneth unto counsel is wise.
 
@@ -106,13 +106,13 @@ And the petrodollar, which is the deal underneath all of it:
 
 - But he that hearkeneth unto counsel is wise. If you can take advice, if you can take correction, you are wise. That is what makes you wise. You see how God's law converts you. If you can take criticism even from your spouse — sisters, your husband is going to criticise you, he is going to tell you things you are doing that are not right. All you have got to do is listen. Do not fight against it.
 
-**[Proverbs 12:23](/bible/proverbs/12#v23)**  *[[28:00](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=1680s)]*
+**[Proverbs 12:23](/bible/proverbs/12#v23)**  *[[28:53](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=1733s)]*
 
 > <sup>[23](/bible/proverbs/12#v23)</sup> A prudent man concealeth knowledge: but the heart of fools proclaimeth foolishness.
 
 - A prudent man concealeth knowledge: but the heart of fools proclaimeth foolishness. If you are a fool, you are just going to talk foolishness, and your heart bears foolishness. What is that foolishness? Some of those seven things we just showed you. You do not want to take correction. You do not want to listen to anyone. You are arrogant.
 
-**[Proverbs 12:1](/bible/proverbs/12#v1)**  *[[28:57](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=1737s)]*
+**[Proverbs 12:1](/bible/proverbs/12#v1)**  *[[29:36](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=1776s)]*
 
 > <sup>[1](/bible/proverbs/12#v1)</sup> Whoso loveth instruction loveth knowledge: but he that hateth reproof is brutish.
 
@@ -120,7 +120,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - But he that hateth reproof is brutish. If you do not like to be corrected, if you do not like it when somebody tells you that was wrong what you did — the scripture says you are brutish. Brutish is stupid. Here is somebody trying to help you. You know you are doing something wrong, they say, that is wrong, stop doing that, and you hate that. You are a stupid person.
 
-**[Sirach 22:15](/bible/sirach/22#v15)**  *[[29:45](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=1785s)]*
+**[Sirach 22:15](/bible/sirach/22#v15)**  *[[30:41](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=1841s)]*
 
 > <sup>[15](/bible/sirach/22#v15)</sup> Sand, and salt, and a mass of iron, is easier to bear, than a man without understanding.
 
@@ -128,7 +128,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - So it is easier to bear these heavy things than to be around somebody that is just stupid. Why? Because they will argue with you all the time. They will never want to take the blame for what they did, and they will always cause confusion. It is easier to carry those heavy burdens than to deal with somebody that is a fool.
 
-**[Isaiah 46:9-10](/bible/isaiah/46#v9)**  *[[32:44](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=1964s)]*
+**[Isaiah 46:9-10](/bible/isaiah/46#v9)**  *[[33:01](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=1981s)]*
 
 > <sup>[9](/bible/isaiah/46#v9)</sup> Remember the former things of old: for I am God, and there is none else; I am God, and there is none like me,
 
@@ -146,7 +146,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 > <sup>[10](/bible/isaiah/46#v10)</sup> Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure:
 
-**[Isaiah 13:1](/bible/isaiah/13#v1)**  *[[54:15](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=3255s)]*
+**[Isaiah 13:1](/bible/isaiah/13#v1)**  *[[55:04](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=3304s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 
@@ -154,7 +154,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - And this Babylon is not talking just about ancient Babylon. This is about the Babylon today, mystery Babylon, America. That is the Babylon that is being talked about here, and I am going to prove that to you.
 
-**[Isaiah 13:17-19](/bible/isaiah/13#v17)**  *[[55:18](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=3318s)]*
+**[Isaiah 13:17-19](/bible/isaiah/13#v17)**  *[[55:55](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=3355s)]*
 
 > <sup>[17](/bible/isaiah/13#v17)</sup> Behold, I will stir up the Medes against them, which shall not regard silver; and as for gold, they shall not delight in it.
 >
@@ -178,7 +178,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - And that is the same way the ancient Medes destroyed ancient Babylon. Cyrus the Great conquered ancient Babylon in 539 BC using a mix of military strategy, engineering and political diplomacy, rather than a costly frontal assault. Ancient Babylon was overthrown from within. That is asymmetric warfare. That is exactly what Iran is doing today: weakening America's economy, causing division among the politicians.
 
-**[Isaiah 14:1-4](/bible/isaiah/14#v1)**  *[[1:08:41](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=4121s)]*
+**[Isaiah 14:1-4](/bible/isaiah/14#v1)**  *[[1:09:34](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=4174s)]*
 
 - When Isaiah wrote this, did he write it and put chapter 13, chapter 14? It was a continual vision. So chapter 14 is a continuation of chapter 13, the same vision concerning Babylon.
 
@@ -204,7 +204,7 @@ And the petrodollar, which is the deal underneath all of it:
 >
 > <sup>[4](/bible/isaiah/14#v4)</sup> That thou shalt take up this proverb against the king of Babylon, and say, How hath the oppressor ceased! the golden city ceased!
 
-**[Isaiah 14:5-8](/bible/isaiah/14#v5)**  *[[1:15:02](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=4502s)]*
+**[Isaiah 14:5-8](/bible/isaiah/14#v5)**  *[[1:15:14](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=4514s)]*
 
 - The Lord hath broken the staff of the wicked, and the sceptre of the rulers. Who is saying this? We are saying it. God has broken the staff of the wicked and the sceptre of the rulers.
 
@@ -224,7 +224,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 > <sup>[8](/bible/isaiah/14#v8)</sup> Yea, the fir trees rejoice at thee, and the cedars of Lebanon, saying, Since thou art laid down, no feller is come up against us.
 
-**[Isaiah 14:9-11](/bible/isaiah/14#v9)**  *[[1:15:51](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=4551s)]*
+**[Isaiah 14:9-11](/bible/isaiah/14#v9)**  *[[1:16:25](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=4585s)]*
 
 > <sup>[9](/bible/isaiah/14#v9)</sup> Hell from beneath is moved for thee to meet thee at thy coming: it stirreth up the dead for thee, even all the chief ones of the earth; it hath raised up from their thrones all the kings of the nations.
 
@@ -244,7 +244,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - Art thou become like unto us? Thy pomp is brought down to the grave, and the noise of thy viols: the worm is spread under thee, and the worms cover thee. So before America is destroyed, America will become weak. And this is the beginning stages of America's decline.
 
-**[Isaiah 14:17-19](/bible/isaiah/14#v17)**  *[[1:21:01](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=4861s)]*
+**[Isaiah 14:17-19](/bible/isaiah/14#v17)**  *[[1:21:39](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=4899s)]*
 
 > <sup>[17](/bible/isaiah/14#v17)</sup> That made the world as a wilderness, and destroyed the cities thereof; that opened not the house of his prisoners?
 >
@@ -260,7 +260,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - When you keep reading the rest of Isaiah, it talks about Palestina and so forth, letting you know what caused America to be destroyed. He says, Rejoice not thou, whole Palestina, because the rod of him that smote thee is broken. It is letting you know why America was destroyed — because of what you see America and Israel doing over there in Palestine, in Lebanon, in Yemen, in Saudi Arabia.
 
-**[Matthew 18:1-4](/bible/matthew/18#v1)**  *[[1:30:32](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=5432s)]*
+**[Matthew 18:1-4](/bible/matthew/18#v1)**  *[[1:30:55](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=5455s)]*
 
 > <sup>[1](/bible/matthew/18#v1)</sup> At the same time came the disciples unto Jesus, saying, Who is the greatest in the kingdom of heaven?
 >
@@ -282,7 +282,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - What are some characteristics of a little child? A little child has got to be guided. A little child does not have ego and pride. Because believe it or not, what the apostles were dealing with there, that is ego and pride. Who is going to be greatest — that is ego and pride, and they did not know it. That is why Christ had to correct them.
 
-**[Matthew 20:20-23](/bible/matthew/20#v20)**  *[[1:33:03](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=5583s)]*
+**[Matthew 20:20-23](/bible/matthew/20#v20)**  *[[1:33:14](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=5594s)]*
 
 > <sup>[20](/bible/matthew/20#v20)</sup> Then came to him the mother of Zebedee’s children with her sons, worshipping him, and desiring a certain thing of him.
 >
@@ -314,7 +314,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - So real leaders understand that they will suffer. That is why Malcolm X said, I am dead already. Leaders understand that when a man is a revolutionary, that is how we think. Because a leader understands, if I keep teaching and waking my people up and changing my people, eventually the devil, the white man, he is coming for me. What do you think, they are going to leave me to be talking all this all the time? Right now they are watching. Eventually they are going to come for us. Every one of us is going to have to drink of that cup and go through that fire. We just have to pray that we can endure.
 
-**[Luke 12:48](/bible/luke/12#v48)**  *[[1:47:32](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=6452s)]*
+**[Luke 12:48](/bible/luke/12#v48)**  *[[1:48:17](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=6497s)]*
 
 > <sup>[48](/bible/luke/12#v48)</sup> But he that knew not, and did commit things worthy of stripes, shall be beaten with few stripes. For unto whomsoever much is given, of him shall be much required: and to whom men have committed much, of him they will ask the more.
 
@@ -324,7 +324,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - And to whom men have committed much, of him they will ask the more. So Christ is going to ask much more from the leaders, from the leaders the Lord is going to set up. And that much more is not just putting in a lot more work in the truth.
 
-**[Mark 7:21-22](/bible/mark/7#v21)**  *[[1:50:03](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=6603s)]*
+**[Mark 7:21-22](/bible/mark/7#v21)**  *[[1:50:47](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=6647s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 >
@@ -368,7 +368,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - And I hear some sisters saying, oh, I am an officer so-and-so, so that means I am over sisters. We never made you over anyone. We have a system set up for the senior sisters, but your job is to set an example and help these sisters, and when they come to you for advice you give them scriptural advice. And the sisters we set up over these things are not necessarily an officer's wife — it is the sisters that are equipped, that are sincere, that we know can handle it. Some of you brothers think because you are an officer of fifty your wife is over all the sisters. She is not, unless she has got those gifts and skills.
 
-**[Mark 9:35](/bible/mark/9#v35)**  *[[2:00:31](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=7231s)]*
+**[Mark 9:35](/bible/mark/9#v35)**  *[[2:00:53](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=7253s)]*
 
 > <sup>[35](/bible/mark/9#v35)</sup> And he sat down, and called the twelve, and saith unto them, If any man desire to be first, the same shall be last of all, and servant of all.
 
@@ -376,7 +376,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - So if you want to be great, if you want to be first, you have got to be a servant of all. You have got to be last. And to be last, you have got to become a servant. Christ is not looking for brothers to come up in here puffing up their chest and walking around like they are something. You have got to be a servant. You have got to serve. If you want to be first, you have got to help the people. That is what real leaders do. The job is to help the people, not to put yourself up.
 
-**[Philippians 2:2-5](/bible/philippians/2#v2)**  *[[2:01:28](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=7288s)]*
+**[Philippians 2:2-5](/bible/philippians/2#v2)**  *[[2:02:04](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=7324s)]*
 
 > <sup>[2](/bible/philippians/2#v2)</sup> Fulfil ye my joy, that ye be likeminded, having the same love, being of one accord, of one mind.
 >
@@ -404,7 +404,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - Always give the Lord glory. Anything you do in this truth, always give the Lord honour and glory, because he is the one behind everything we do.
 
-**[James 5:16](/bible/james/5#v16)**  *[[2:07:18](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=7638s)]*
+**[James 5:16](/bible/james/5#v16)**  *[[2:07:58](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=7678s)]*
 
 > <sup>[16](/bible/james/5#v16)</sup> Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.
 
@@ -422,7 +422,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 > <sup>[10](/bible/3-john/1#v10)</sup> Wherefore, if I come, I will remember his deeds which he doeth, prating against us with malicious words: and not content therewith, neither doth he himself receive the brethren, and forbiddeth them that would, and casteth them out of the church.
 
-**[Galatians 5:26](/bible/galatians/5#v26)**  *[[2:10:34](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=7834s)]*
+**[Galatians 5:26](/bible/galatians/5#v26)**  *[[2:11:10](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=7870s)]*
 
 > <sup>[26](/bible/galatians/5#v26)</sup> Let us not be desirous of vain glory, provoking one another, envying one another.
 
@@ -430,13 +430,13 @@ And the petrodollar, which is the deal underneath all of it:
 
 - Provoking one another, envying one another. Because guess what you do — you provoke one another. I am better than you, I am a better teacher than you. When you roll in that spirit you are provoking one another. And envy rises up because of it. Brothers start envying each other. The vainglory spirit is that brother that wants to be better than everyone.
 
-**[Romans 12:3](/bible/romans/12#v3)**  *[[2:12:16](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=7936s)]*
+**[Romans 12:3](/bible/romans/12#v3)**  *[[2:12:24](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=7944s)]*
 
 > <sup>[3](/bible/romans/12#v3)</sup> For I say, through the grace given unto me, to every man that is among you, not to think of himself more highly than he ought to think; but to think soberly, according as God hath dealt to every man the measure of faith.
 
 - For I say, through the grace given unto me, to every man that is among you, not to think of himself more highly than he ought to think; but to think soberly. You must think soberly. All of these scriptures go into not having an ego and not having pride.
 
-**[Acts 12:21-23](/bible/acts/12#v21)**  *[[2:13:23](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=8003s)]*
+**[Acts 12:21-23](/bible/acts/12#v21)**  *[[2:13:24](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=8004s)]*
 
 > <sup>[21](/bible/acts/12#v21)</sup> And upon a set day Herod, arrayed in royal apparel, sat upon his throne, and made an oration unto them.
 >
@@ -452,7 +452,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - So God killed him for that. That is showing that we should not desire vainglory and should not think of ourselves more highly than we ought to. What happened to Herod there? That was his ego. That was pride.
 
-**[Daniel 5:22-23](/bible/daniel/5#v22)**  *[[2:15:13](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=8113s)]*
+**[Daniel 5:22-23](/bible/daniel/5#v22)**  *[[2:15:24](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=8124s)]*
 
 > <sup>[22](/bible/daniel/5#v22)</sup> And thou his son, O Belshazzar, hast not humbled thine heart, though thou knewest all this;
 >
@@ -464,7 +464,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - Nebuchadnezzar, when Daniel gave him the dream about him being the head of gold, got lifted up in his mind and set himself up as a god, and the Lord jacked him up. He was cast down, running around crazy in the woods. The Lord was saying, do not exalt yourself, I am the one that lifts people up and takes them down. So his son knew that, and yet his son still tested the Lord.
 
-**[1 Timothy 3:6](/bible/1-timothy/3#v6)**  *[[2:16:47](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=8207s)]*
+**[1 Timothy 3:6](/bible/1-timothy/3#v6)**  *[[2:17:09](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=8229s)]*
 
 > <sup>[6](/bible/1-timothy/3#v6)</sup> Not a novice, lest being lifted up with pride he fall into the condemnation of the devil.
 
@@ -474,7 +474,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - In this truth you just have to grow, and growth takes years. Years of going through trials, going through different things and coming out of it. Then you know how to deal with certain spirits. You are able to see Satan better when he comes. Everybody says, yo man, I love this deacon, you are my best deacon. And I say, you had better go from here with that, you Satan, you are not going to get me like that. With experience you know. But another brother is going to be like, oh yeah, for real.
 
-**[2 Chronicles 26:1-8](/bible/2-chronicles/26#v1)**  *[[2:21:24](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=8484s)]*
+**[2 Chronicles 26:1-8](/bible/2-chronicles/26#v1)**  *[[2:21:31](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=8491s)]*
 
 - Then all the people of Judah took Uzziah, who was sixteen years old, and made him king in the room of his father Amaziah. So he was sixteen years old. He was a novice.
 
@@ -528,7 +528,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - So what I am showing you is how God lifted up this brother, and when the Lord lifted him up he did so much great things in Israel — until he was lifted up unto his own destruction, meaning pride and arrogance started getting to him. He started thinking of himself more than he ought to.
 
-**[2 Chronicles 17:6](/bible/2-chronicles/17#v6)**  *[[2:28:46](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=8926s)]*
+**[2 Chronicles 17:6](/bible/2-chronicles/17#v6)**  *[[2:28:52](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=8932s)]*
 
 > <sup>[6](/bible/2-chronicles/17#v6)</sup> And his heart was lifted up in the ways of the Lord: moreover he took away the high places and groves out of Judah.
 
@@ -536,7 +536,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - Moreover he took away the high places and groves out of Judah.
 
-**[1 Corinthians 14:20](/bible/1-corinthians/14#v20)**  *[[2:30:32](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=9032s)]*
+**[1 Corinthians 14:20](/bible/1-corinthians/14#v20)**  *[[2:30:45](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=9045s)]*
 
 > <sup>[20](/bible/1-corinthians/14#v20)</sup> Brethren, be not children in understanding: howbeit in malice be ye children, but in understanding be men.
 
@@ -544,7 +544,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - Howbeit in malice be ye children, but in understanding be men. In malice be ye children. Why? Because children are quick to forgive and forget. When it comes to malice, we have got to be like children. Children do not hold on to grudges. Children have not got ego and pride and arrogance. That is something we learn as we get older.
 
-**[Matthew 18:35](/bible/matthew/18#v35)**  *[[2:31:23](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=9083s)]*
+**[Matthew 18:35](/bible/matthew/18#v35)**  *[[2:31:49](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=9109s)]*
 
 > <sup>[35](/bible/matthew/18#v35)</sup> So likewise shall my heavenly Father do also unto you, if ye from your hearts forgive not every one his brother their trespasses.
 
@@ -552,7 +552,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - But some brothers and sisters do not let things go. They say, all right, I forgive you, but in their mind they are holding it. And guess who sees that? Christ sees it. You have got to be able to forget and let it go. A lot of people cannot do that. You have got to forgive from the heart.
 
-**[Acts 15:36-39](/bible/acts/15#v36)**  *[[2:32:13](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=9133s)]*
+**[Acts 15:36-39](/bible/acts/15#v36)**  *[[2:33:03](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=9183s)]*
 
 > <sup>[36](/bible/acts/15#v36)</sup> And some days after Paul said unto Barnabas, Let us go again and visit our brethren in every city where we have preached the word of the Lord, and see how they do.
 >
@@ -572,7 +572,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - There was pride and ego there.
 
-**[Proverbs 13:10](/bible/proverbs/13#v10)**  *[[2:33:59](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=9239s)]*
+**[Proverbs 13:10](/bible/proverbs/13#v10)**  *[[2:34:44](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=9284s)]*
 
 > <sup>[10](/bible/proverbs/13#v10)</sup> Only by pride cometh contention: but with the well advised is wisdom.
 
@@ -580,7 +580,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - But with the well advised is wisdom.
 
-**[2 Timothy 4:10-11](/bible/2-timothy/4#v10)**  *[[2:34:49](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=9289s)]*
+**[2 Timothy 4:10-11](/bible/2-timothy/4#v10)**  *[[2:35:32](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=9332s)]*
 
 > <sup>[10](/bible/2-timothy/4#v10)</sup> For Demas hath forsaken me, having loved this present world, and is departed unto Thessalonica; Crescens to Galatia, Titus unto Dalmatia.
 >
@@ -594,7 +594,7 @@ And the petrodollar, which is the deal underneath all of it:
 
 - And when you read Corinthians, Paul said the Lord gave him a thorn in the flesh, lest he should be exalted above measure — to buffet him. So if the Lord did that to Paul, that means Paul also had that spirit, he was also fighting pride. Remember Paul grew up a Pharisee. Paul was very arrogant sometimes. The Lord had to humble him. So the Lord put that thorn on him to humble him, and all of these things Paul had to learn. That is why he said, I have learned to be abased and I have learned to abound.
 
-**[Proverbs 8:13](/bible/proverbs/8#v13)**  *[[2:37:43](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=9463s)]*
+**[Proverbs 8:13](/bible/proverbs/8#v13)**  *[[2:37:48](https://www.youtube.com/watch?v=ZdJmxp6V1Ds&t=9468s)]*
 
 > <sup>[13](/bible/proverbs/8#v13)</sup> The fear of the Lord is to hate evil: pride, and arrogancy, and the evil way, and the froward mouth, do I hate.
 

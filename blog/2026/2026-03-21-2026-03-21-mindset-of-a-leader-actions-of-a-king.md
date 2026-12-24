@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
 
 *[[10:23](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=623s)]* **In The News: Trump says America is the strongest nation with the strongest military and does not need the allies, but is testing who will show up.** — By thy sword shalt thou live, Genesis 27:40. America is showcasing exactly the military the Bible said Esau would live by. Eight countries bombed in a few months, and social media now lets you see what was hidden when Obama dropped a bomb every day of his term.
 
-**[1 Corinthians 14:1](/bible/1-corinthians/14#v1)**  *[[16:41](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=1001s)]*
+**[1 Corinthians 14:1](/bible/1-corinthians/14#v1)**  *[[17:29](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=1049s)]*
 
 > <sup>[1](/bible/1-corinthians/14#v1)</sup> Follow after charity, and desire spiritual gifts, but rather that ye may prophesy.
 
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
 
 *[[39:34](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=2374s)]* **In The News: Trump says Iran's navy, air force, radar, and leaders are all gone, and the next set of leaders too, so there is nobody left to talk to.** — This is how the white man wages war: cut the head and the body falls. It is a message to us. Any 10 or 50 could be over the whole congregation tomorrow, so every city must operate as its own headquarters. Iran kept firing after its leaders were killed because it planned independently after watching Iraq.
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[41:52](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=2512s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[42:22](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=2542s)]*
 
 > <sup>[17](/bible/revelation/12#v17)</sup> And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
 
@@ -73,14 +73,14 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
 - Every leader who stood up for our people, even not knowing they were Israelites, was murdered: King, Malcolm, Hampton, Evers, Garvey. We already know the tactic; the last week showed it again.
 
 
-**[Psalms 94:16](/bible/psalms/94#v16)**  *[[44:53](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=2693s)]*
+**[Psalms 94:16](/bible/psalms/94#v16)**  *[[45:41](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=2741s)]*
 
 > <sup>[16](/bible/psalms/94#v16)</sup> Who will rise up for me against the evildoers? or who will stand up for me against the workers of iniquity?
 
 - Who will rise up for me against the evildoers? The Most High is looking for those who will stand up. You are not a leader when everything is good; a leader is needed when the president is dead and the country is being bombed. That is where we are spiritually as a nation.
 
 
-**[Matthew 2:1-16](/bible/matthew/2#v1)**  *[[46:30](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=2790s)]*
+**[Matthew 2:1-16](/bible/matthew/2#v1)**  *[[46:56](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=2816s)]*
 
 > <sup>[1](/bible/matthew/2#v1)</sup> Now when Jesus was born in Bethlehem of Judea in the days of Herod the king, behold, there came wise men from the east to Jerusalem,
 >
@@ -121,7 +121,7 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
 - Everyone in this room or watching has the spirit of a leader in him. You could be at the soccer game or the door buster, but God called you here to get yourself together, and that alone sets you up to lead in the coming kingdom and now. Leadership is taught; you must apply yourself.
 
 
-**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[49:40](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=2980s)]*
+**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[50:05](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=3005s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
@@ -130,14 +130,14 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
 - In sports the special one usually leads because of a talent. Your talent is keeping God's commandments, wisdom and understanding nobody else has. Above all people does not sound like followers. We follow Christ and the leaders, not the nations.
 
 
-**[2 Samuel 7:23](/bible/2-samuel/7#v23)**  *[[52:11](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=3131s)]*
+**[2 Samuel 7:23](/bible/2-samuel/7#v23)**  *[[52:31](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=3151s)]*
 
 > <sup>[23](/bible/2-samuel/7#v23)</sup> And what one nation in the earth is like thy people, even like Israel, whom God went to redeem for a people to himself, and to make him a name, and to do for you great things and terrible, for thy land, before thy people, which thou redeemedst to thee from Egypt, from the nations and their gods?
 
 - What one nation in the earth is like thy people, even like Israel? We were brought here chained, unable to read or write, and still figured it out and rebelled again and again. The white man has every advantage and still ends up a vagabond.
 
 
-**[Deuteronomy 4:5-8](/bible/deuteronomy/4#v5)**  *[[54:35](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=3275s)]*
+**[Deuteronomy 4:5-8](/bible/deuteronomy/4#v5)**  *[[54:56](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=3296s)]*
 
 > <sup>[5](/bible/deuteronomy/4#v5)</sup> Behold, I have taught you statutes and judgments, even as the Lord my God commanded me, that ye should do so in the land whither ye go to possess it.
 >
@@ -156,7 +156,7 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
 - Every leadership book is based on the Bible. They get the watered-down version; we get the pure concentrate. And yet they run the leadership conferences and make billions while we are at the bottom.
 
 
-**[1 Peter 2:9](/bible/1-peter/2#v9)**  *[[59:22](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=3562s)]*
+**[1 Peter 2:9](/bible/1-peter/2#v9)**  *[[59:37](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=3577s)]*
 
 > <sup>[9](/bible/1-peter/2#v9)</sup> But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light:
 
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
     The whole creature was fashioned again anew, serving the peculiar commandments that were given unto them. The fringes, the beard, and the Sabbath are what separate you, and they were given only to us.
 
 
-**[Isaiah 42:21](/bible/isaiah/42#v21)**  *[[1:02:32](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=3752s)]*
+**[Isaiah 42:21](/bible/isaiah/42#v21)**  *[[1:03:20](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=3800s)]*
 
 > <sup>[21](/bible/isaiah/42#v21)</sup> The Lord is well pleased for his righteousness’ sake; he will magnify the law, and make it honourable.
 
@@ -182,7 +182,7 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
 - Houston had to impose a regional dress code because the women could not dress themselves, while our sisters dress modestly. On the cruise, fifty men reading the Bible were the disturbance among men trying to get drunk; they make a man an offender for the word, but if something happened on that ship they would come to the Bible-loving men for help.
 
 
-**[Sirach 44:1-8](/bible/sirach/44#v1)**  *[[1:05:17](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=3917s)]*
+**[Sirach 44:1-8](/bible/sirach/44#v1)**  *[[1:05:38](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=3938s)]*
 
 > <sup>[1](/bible/sirach/44#v1)</sup> Let us now praise famous men, and our fathers that begat us.
 
@@ -254,7 +254,7 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
 
 *[[1:22:30](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=4950s)]* **In The News: The Django scene where Stephen says he is that one in ten thousand.** — Job 33:23, one among a thousand. That is you. When you show up on the job or anywhere else, your mindset is not to fit in but to make it better, like Joseph in Egypt.
 
-**[1 Maccabees 2:19-27](/bible/1-maccabees/2#v19)**  *[[1:25:31](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=5131s)]*
+**[1 Maccabees 2:19-27](/bible/1-maccabees/2#v19)**  *[[1:26:42](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=5202s)]*
 
 > <sup>[19](/bible/1-maccabees/2#v19)</sup> Then Mattathias answered and spake with a loud voice, Though all the nations that are under the king’s dominion obey him, and fall away every one from the religion of their fathers, and give consent to his commandments:
 >
@@ -295,7 +295,7 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
     Assembled with one accord, they sent chosen men, Barnabas and Paul, men that have hazarded their lives for the name of our Lord Jesus Christ. Bishops, deacons, and captains on one accord send chosen men who risk their lives in the hoods of Haiti, Africa, and Puerto Rico. Michael Jordan is not risking anything. And leaders build leaders: a father wants his son to be better than him, and a leader whose mindset is job security in the high seat will be removed.
 
 
-**[Matthew 4:13-20](/bible/matthew/4#v13)**  *[[1:37:12](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=5832s)]*
+**[Matthew 4:13-20](/bible/matthew/4#v13)**  *[[1:38:04](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=5884s)]*
 
 > <sup>[13](/bible/matthew/4#v13)</sup> And leaving Nazareth, he came and dwelt in Capernaum, which is upon the sea coast, in the borders of Zabulon and Nephthalim:
 >
@@ -336,7 +336,7 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
     Formed from the womb to be his servant, to bring Jacob again to him. You were not born to be a ballplayer or a rapper. It is a light thing to raise up the tribes of Jacob and restore the preserved of Israel, the least you can do after the Lord sacrificed himself for you, and a light to the Gentiles as in Matthew 4.
 
 
-**[Ezra 1:1-5](/bible/ezra/1#v1)**  *[[1:44:43](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=6283s)]*
+**[Ezra 1:1-5](/bible/ezra/1#v1)**  *[[1:45:36](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=6336s)]*
 
 > <sup>[1](/bible/ezra/1#v1)</sup> Now in the first year of Cyrus king of Persia, that the word of the Lord by the mouth of Jeremiah might be fulfilled, the Lord stirred up the spirit of Cyrus king of Persia, that he made a proclamation throughout all his kingdom, and put it also in writing, saying,
 >
@@ -355,14 +355,14 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
 - With all them whose spirit God had raised, to go up to build. You did not join this fight of your own doing; God raised that spirit in you. And you were called to build, not to sit. Building takes permits, electric, foundation, roof, drywall, and paint; four hundred permits were pulled in different offices, so you cannot say there is nothing for you to do.
 
 
-**[Philemon 1:14](/bible/philemon/1#v14)**  *[[1:48:31](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=6511s)]*
+**[Philemon 1:14](/bible/philemon/1#v14)**  *[[1:49:17](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=6557s)]*
 
 > <sup>[14](/bible/philemon/1#v14)</sup> But without thy mind would I do nothing; that thy benefit should not be as it were of necessity, but willingly.
 
 - But without thy mind would I do nothing. You must mentally see it before it happens. That thy benefit be not of necessity but willingly.
 
 
-**[Nehemiah 4:6](/bible/nehemiah/4#v6)**  *[[1:50:16](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=6616s)]*
+**[Nehemiah 4:6](/bible/nehemiah/4#v6)**  *[[1:50:23](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=6623s)]*
 
 > <sup>[6](/bible/nehemiah/4#v6)</sup> So built we the wall; and all the wall was joined together unto the half thereof: for the people had a mind to work.
 
@@ -387,9 +387,9 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
     A wise judge will instruct his people; as the judge of the people is himself, so are his officers. Disorganized camps that talk about rape and build nothing reflect their leaders. When we go to Chicago we are on O'Block teaching, not filmed eating chicken and pizza in the hood at midnight.
 
 
-*[[1:54:52](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=6892s)]* **In The News: A business owner says everything rises and falls on leadership, period, and the best leaders build the best franchises.** — Sirach 10:2. As the judge of the people is, so are his officers. Change the leader in a city and the camp takes off. That is why everyone interviews the Bishop for the secret sauce, but Christ is at the head and the Most High is building 144,000 leaders.
+*[[1:54:46](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=6886s)]* **In The News: A business owner says everything rises and falls on leadership, period, and the best leaders build the best franchises.** — Sirach 10:2. As the judge of the people is, so are his officers. Change the leader in a city and the camp takes off. That is why everyone interviews the Bishop for the secret sauce, but Christ is at the head and the Most High is building 144,000 leaders.
 
-**[Proverbs 23:7](/bible/proverbs/23#v7)**  *[[1:56:25](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=6985s)]*
+**[Proverbs 23:7](/bible/proverbs/23#v7)**  *[[1:57:15](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=7035s)]*
 
 > <sup>[7](/bible/proverbs/23#v7)</sup> For as he thinketh in his heart, so is he: Eat and drink, saith he to thee; but his heart is not with thee.
 
@@ -421,7 +421,7 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
     I know not to give flattering titles; in so doing my Maker would soon take me away. Ask for the title, get the test, fail the test. When the student is ready the teacher appears; promotion comes from the Lord once you fulfil the office you are in.
 
 
-**[1 Kings 3:8-12](/bible/1-kings/3#v8)**  *[[2:07:06](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=7626s)]*
+**[1 Kings 3:8-12](/bible/1-kings/3#v8)**  *[[2:07:18](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=7638s)]*
 
 > <sup>[8](/bible/1-kings/3#v8)</sup> And thy servant is in the midst of thy people which thou hast chosen, a great people, that cannot be numbered nor counted for multitude.
 >
@@ -444,7 +444,7 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
     Consider that I labor not for myself only, but for all them that seek learning. Captains left at 4 a.m. to teach and check the congregation; bishops and deacons travel the world. Be nation-minded, not me, me, me.
 
 
-**[John 10:10-15](/bible/john/10#v10)**  *[[2:10:21](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=7821s)]*
+**[John 10:10-15](/bible/john/10#v10)**  *[[2:11:05](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=7865s)]*
 
 > <sup>[10](/bible/john/10#v10)</sup> The thief cometh not, but for to steal, and to kill, and to destroy: I am come that they might have life, and that they might have it more abundantly.
 >
@@ -465,7 +465,7 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
 - I lay down my life for the sheep. The brothers in the forefront understand the target on their backs. Nobody knew the Ayatollah's name until last week, but the men leading marches worldwide, with 300 boots on the ground in Madagascar and 2,000 men on the streets of a capital, are known. Know what you are part of so your hands do not shake when it is your time.
 
 
-**[Nehemiah 4:15-17](/bible/nehemiah/4#v15)**  *[[2:14:29](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=8069s)]*
+**[Nehemiah 4:15-17](/bible/nehemiah/4#v15)**  *[[2:15:00](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=8100s)]*
 
 > <sup>[15](/bible/nehemiah/4#v15)</sup> And it came to pass, when our enemies heard that it was known unto us, and God had brought their counsel to nought, that we returned all of us to the wall, every one unto his work.
 >
@@ -478,7 +478,7 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
 - Everyone with one hand wrought in the work and with the other held a weapon. That is us: nine hours at the job, then the camp or the flyer mission, part-time prophets fighting two battles, and some a third at home.
 
 
-**[Hebrews 13:7](/bible/hebrews/13#v7)**  *[[2:17:37](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=8257s)]*
+**[Hebrews 13:7](/bible/hebrews/13#v7)**  *[[2:18:22](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=8302s)]*
 
 > <sup>[7](/bible/hebrews/13#v7)</sup> Remember them which have the rule over you, who have spoken unto you the word of God: whose faith follow, considering the end of their conversation.
 
@@ -527,11 +527,11 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
     Uzziel and Hananiah repaired their sections, and next to them Rephaiah, ruler of the half part of Jerusalem, a supervisor over an area. Offices have leads entrusted with more. If you are overwhelmed for the Lord, that is a beautiful stress; ask for more laborers and pray and fast for them rather than complain, because the Lord put you in that office.
 
 
-*[[2:19:27](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=8367s)]* **In The News: Good leaders make you believe in them; great leaders make you believe in you.** — Hebrews 13:7, whose faith follow. That is how the Bishop raises up bishops, deacons, captains, and soldiers by the thousands.
+*[[2:19:57](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=8397s)]* **In The News: Good leaders make you believe in them; great leaders make you believe in you.** — Hebrews 13:7, whose faith follow. That is how the Bishop raises up bishops, deacons, captains, and soldiers by the thousands.
 
 *[[2:25:13](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=8713s)]* **In The News: A speaker on leadership: when you are junior you only have to be good at your job, then you are promoted to be responsible for the people who do the job you used to do, and nobody shows you how. You are not in charge; you are responsible for those in your charge.** — In the truth you start editing the video or working the kitchen, then you are over the brothers who do it. Everybody is not built for that level, but there are things you can learn.
 
-**[James 2:17-18](/bible/james/2#v17)**  *[[2:29:43](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=8983s)]*
+**[James 2:17-18](/bible/james/2#v17)**  *[[2:29:52](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=8992s)]*
 
 > <sup>[17](/bible/james/2#v17)</sup> Even so faith, if it hath not works, is dead, being alone.
 >
@@ -542,7 +542,7 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
 - The Bishop said years ago that if your Israelite leader is not building institutions all over the world, you are following the wrong person. If your leader is not about prepping for what is coming, prophecy, marriage, order, and discipline, you are in the wrong place.
 
 
-**[Luke 22:26-27](/bible/luke/22#v26)**  *[[2:30:34](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=9034s)]*
+**[Luke 22:26-27](/bible/luke/22#v26)**  *[[2:31:13](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=9073s)]*
 
 > <sup>[26](/bible/luke/22#v26)</sup> But ye shall not be so: but he that is greatest among you, let him be as the younger; and he that is chief, as he that doth serve.
 >
@@ -585,7 +585,7 @@ tags: ["IUIC in the ClassRoom", "faith", "leadership", "the-law", "war"]
 
 ## In Closing
 
-*[[2:34:14](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=9254s)]* Each and every one of us is a leader of today. They that shall be of thee shall build the old waste places and raise up the foundations of many generations, and thou shalt be called the repairer of the breach, the restorer of paths to dwell in. Twelve tribes, worldwide.
+*[[2:34:22](https://www.youtube.com/watch?v=U7sjvP8Tio4&t=9262s)]* Each and every one of us is a leader of today. They that shall be of thee shall build the old waste places and raise up the foundations of many generations, and thou shalt be called the repairer of the breach, the restorer of paths to dwell in. Twelve tribes, worldwide.
 
 ## Announcements & References
 

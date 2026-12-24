@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "egypt", "mental-health", "so-called-jews", "spa
 
 ## Scriptures Opened
 
-**[Exodus 1:7-22](/bible/exodus/1#v7)**  *[[6:32](https://www.youtube.com/watch?v=PkFnZPllE5w&t=392s)]*
+**[Exodus 1:7-22](/bible/exodus/1#v7)**  *[[6:49](https://www.youtube.com/watch?v=PkFnZPllE5w&t=409s)]*
 
 > <sup>[7](/bible/exodus/1#v7)</sup> And the children of Israel were fruitful, and increased abundantly, and multiplied, and waxed exceeding mighty; and the land was filled with them.
 >
@@ -113,7 +113,7 @@ Reading from a definition of being born in the field  *[[13:58](https://www.yout
 - Ye shall serve God upon this mountain. You are going to come right back to this same mountain, and there he received God's laws.
 
 
-**[Exodus 14:30-31](/bible/exodus/14#v30)**  *[[19:44](https://www.youtube.com/watch?v=PkFnZPllE5w&t=1184s)]*
+**[Exodus 14:30-31](/bible/exodus/14#v30)**  *[[19:52](https://www.youtube.com/watch?v=PkFnZPllE5w&t=1192s)]*
 
 > <sup>[30](/bible/exodus/14#v30)</sup> Thus the Lord saved Israel that day out of the hand of the Egyptians; and Israel saw the Egyptians dead upon the sea shore.
 >
@@ -126,7 +126,7 @@ Reading from a definition of being born in the field  *[[13:58](https://www.yout
 - They got their deliverance through Moses, and at that moment they were happy and rejoicing.
 
 
-**[Exodus 15:1-4](/bible/exodus/15#v1)**  *[[20:21](https://www.youtube.com/watch?v=PkFnZPllE5w&t=1221s)]*
+**[Exodus 15:1-4](/bible/exodus/15#v1)**  *[[20:14](https://www.youtube.com/watch?v=PkFnZPllE5w&t=1214s)]*
 
 > <sup>[1](/bible/exodus/15#v1)</sup> Then sang Moses and the children of Israel this song unto the Lord, and spake, saying, I will sing unto the Lord, for he hath triumphed gloriously: the horse and his rider hath he thrown into the sea.
 >
@@ -143,7 +143,7 @@ Reading from a definition of being born in the field  *[[13:58](https://www.yout
 - Pharaoh's chariots and his chosen captains are drowned in the Red Sea. Their oppressors were killed in front of them.
 
 
-**[Exodus 16:1-3](/bible/exodus/16#v1)**  *[[21:08](https://www.youtube.com/watch?v=PkFnZPllE5w&t=1268s)]*
+**[Exodus 16:1-3](/bible/exodus/16#v1)**  *[[21:11](https://www.youtube.com/watch?v=PkFnZPllE5w&t=1271s)]*
 
 > <sup>[1](/bible/exodus/16#v1)</sup> And they took their journey from Elim, and all the congregation of the children of Israel came unto the wilderness of Sin, which is between Elim and Sinai, on the fifteenth day of the second month after their departing out of the land of Egypt.
 >
@@ -162,7 +162,7 @@ Reading from a definition of being born in the field  *[[13:58](https://www.yout
 - Harriet Tubman said she would have saved thousands more slaves had they known they were slaves. It is the same mentality here. These are broken men and women.
 
 
-**[Numbers 11:1-5](/bible/numbers/11#v1)**  *[[23:29](https://www.youtube.com/watch?v=PkFnZPllE5w&t=1409s)]*
+**[Numbers 11:1-5](/bible/numbers/11#v1)**  *[[23:36](https://www.youtube.com/watch?v=PkFnZPllE5w&t=1416s)]*
 
 > <sup>[1](/bible/numbers/11#v1)</sup> And when the people complained, it displeased the Lord: and the Lord heard it; and his anger was kindled; and the fire of the Lord burnt among them, and consumed them that were in the uttermost parts of the camp.
 >
@@ -185,7 +185,7 @@ Reading from a definition of being born in the field  *[[13:58](https://www.yout
 - They were free, but their minds were not. Likewise black people and Hispanics today: we have freedoms but we are not free. We have privileges, not freedoms.
 
 
-**[Numbers 14:1-4](/bible/numbers/14#v1)**  *[[28:41](https://www.youtube.com/watch?v=PkFnZPllE5w&t=1721s)]*
+**[Numbers 14:1-4](/bible/numbers/14#v1)**  *[[28:47](https://www.youtube.com/watch?v=PkFnZPllE5w&t=1727s)]*
 
 > <sup>[1](/bible/numbers/14#v1)</sup> And all the congregation lifted up their voice, and cried; and the people wept that night.
 >
@@ -221,7 +221,7 @@ Reading from a definition of being born in the field  *[[13:58](https://www.yout
 - Without the revolutionary mind you hate your own people, and you would die with Esau.
 
 
-**[Deuteronomy 28:1](/bible/deuteronomy/28#v1)**  *[[57:52](https://www.youtube.com/watch?v=PkFnZPllE5w&t=3472s)]*
+**[Deuteronomy 28:1](/bible/deuteronomy/28#v1)**  *[[57:54](https://www.youtube.com/watch?v=PkFnZPllE5w&t=3474s)]*
 
 > <sup>[1](/bible/deuteronomy/28#v1)</sup> And it shall come to pass, if thou shalt hearken diligently unto the voice of the Lord thy God, to observe and to do all his commandments which I command thee this day, that the Lord thy God will set thee on high above all nations of the earth:
 
@@ -232,7 +232,7 @@ Reading from a definition of being born in the field  *[[13:58](https://www.yout
 - That is if we kept God's laws. We did the opposite.
 
 
-**[Deuteronomy 28:15-16](/bible/deuteronomy/28#v15)**  *[[58:30](https://www.youtube.com/watch?v=PkFnZPllE5w&t=3510s)]*
+**[Deuteronomy 28:15-16](/bible/deuteronomy/28#v15)**  *[[58:31](https://www.youtube.com/watch?v=PkFnZPllE5w&t=3511s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 >
@@ -331,7 +331,7 @@ Reading from *The Fate of the Jews* by Roberta Strauss Feuerlicht, from p. 3  *[
 
 <div class="reading">
 
-Reading from *The Fate of the Jews* by Roberta Strauss Feuerlicht, the following pages  *[[1:07:47](https://www.youtube.com/watch?v=PkFnZPllE5w&t=4067s)]*
+Reading from *The Fate of the Jews* by Roberta Strauss Feuerlicht, the following pages  *[[1:07:49](https://www.youtube.com/watch?v=PkFnZPllE5w&t=4069s)]*
 
 > Comparisons between Jews who were slaves in Egypt and blacks who were slaves in America outrage Jews who identify with the slave owners, not the slaves.
 
@@ -397,7 +397,7 @@ Reading from *A Treatise on Physical Geography*, 1850, p. 297  *[[1:12:03](https
 
 <div class="reading">
 
-Reading from *Ancient Times* by James Henry Breasted, p. 198, figure 121  *[[1:16:19](https://www.youtube.com/watch?v=PkFnZPllE5w&t=4579s)]*
+Reading from *Ancient Times* by James Henry Breasted, p. 198, figure 121  *[[1:16:21](https://www.youtube.com/watch?v=PkFnZPllE5w&t=4581s)]*
 
 > Figure 121. Ancient Egyptian painting of a brickyard with Asiatic captives engaged in brickmaking.
 
@@ -419,7 +419,7 @@ Reading from *Ancient Times* by James Henry Breasted, p. 198, figure 121  *[[1:1
 
 </div>
 
-**[Deuteronomy 28:16](/bible/deuteronomy/28#v16)**  *[[1:19:06](https://www.youtube.com/watch?v=PkFnZPllE5w&t=4746s)]*
+**[Deuteronomy 28:16](/bible/deuteronomy/28#v16)**  *[[1:19:28](https://www.youtube.com/watch?v=PkFnZPllE5w&t=4768s)]*
 
 > <sup>[16](/bible/deuteronomy/28#v16)</sup> Cursed shalt thou be in the city, and cursed shalt thou be in the field.
 
@@ -534,7 +534,7 @@ Reading from the AI notes, on whether Israelites were ever in ghettos outside of
 
 <div class="reading">
 
-Reading from the AI notes, on the Holocaust and the traditional interpretation of Deuteronomy 28:16  *[[1:29:58](https://www.youtube.com/watch?v=PkFnZPllE5w&t=5398s)]*
+Reading from the AI notes, on the Holocaust and the traditional interpretation of Deuteronomy 28:16  *[[1:29:56](https://www.youtube.com/watch?v=PkFnZPllE5w&t=5396s)]*
 
 > The Nazi Holocaust, 1939 to 1945: the most horrific manifestation occurred when Nazi Germany revived and weaponized the medieval concept. They forced millions of European Jews into over 1,300 crowded, disease-ridden, and starvation-plagued ghettos, such as the Warsaw ghetto and the … ghetto, as a means of confinement before deporting them to death camps.
 
@@ -596,7 +596,7 @@ Reading from the Google definition of ghetto  *[[1:34:20](https://www.youtube.co
 
 <div class="reading">
 
-Reading from Merriam-Webster, on ghetto  *[[1:35:59](https://www.youtube.com/watch?v=PkFnZPllE5w&t=5759s)]*
+Reading from Merriam-Webster, on ghetto  *[[1:35:57](https://www.youtube.com/watch?v=PkFnZPllE5w&t=5757s)]*
 
 > Ghetto. History: a quarter of a city, especially in Europe, in which Jews were formerly required to live.
 >
@@ -632,7 +632,7 @@ Reading from the etymology of diaspora  *[[1:38:23](https://www.youtube.com/watc
 
 </div>
 
-**[Deuteronomy 28:25](/bible/deuteronomy/28#v25)**  *[[1:39:07](https://www.youtube.com/watch?v=PkFnZPllE5w&t=5947s)]*
+**[Deuteronomy 28:25](/bible/deuteronomy/28#v25)**  *[[1:39:27](https://www.youtube.com/watch?v=PkFnZPllE5w&t=5967s)]*
 
 > <sup>[25](/bible/deuteronomy/28#v25)</sup> The Lord shall cause thee to be smitten before thine enemies: thou shalt go out one way against them, and flee seven ways before them: and shalt be removed into all the kingdoms of the earth.
 
@@ -643,7 +643,7 @@ Reading from the etymology of diaspora  *[[1:38:23](https://www.youtube.com/watc
 - So the word diaspora has no meaning without Israelites. It applies to Israelites. Ghetto was formed because of Israelites. Every part of this Bible belongs to us.
 
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[1:40:29](https://www.youtube.com/watch?v=PkFnZPllE5w&t=6029s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[1:40:37](https://www.youtube.com/watch?v=PkFnZPllE5w&t=6037s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -718,7 +718,7 @@ Reading from the AI notes on the Sephardim in the Italian ghettos  *[[1:44:50](h
 
 <div class="reading">
 
-Reading from the AI notes on Romans converting to Judaism  *[[1:51:42](https://www.youtube.com/watch?v=PkFnZPllE5w&t=6702s)]*
+Reading from the AI notes on Romans converting to Judaism  *[[1:52:03](https://www.youtube.com/watch?v=PkFnZPllE5w&t=6723s)]*
 
 > Yes. The Talmud does contain traditions about Romans converting to Judaism,
 
@@ -756,7 +756,7 @@ Reading from the AI notes on Romans converting to Judaism  *[[1:51:42](https://w
 
 </div>
 
-**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[1:56:13](https://www.youtube.com/watch?v=PkFnZPllE5w&t=6973s)]*
+**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[1:56:19](https://www.youtube.com/watch?v=PkFnZPllE5w&t=6979s)]*
 
 > <sup>[28](/bible/deuteronomy/28#v28)</sup> The Lord shall smite thee with madness, and blindness, and astonishment of heart:
 
@@ -893,7 +893,7 @@ Reading from *The Mis-Education of the Negro*, Chapter 10, p. 96  *[[2:06:16](ht
 
 </div>
 
-**[Jeremiah 2:14](/bible/jeremiah/2#v14)**  *[[2:10:48](https://www.youtube.com/watch?v=PkFnZPllE5w&t=7848s)]*
+**[Jeremiah 2:14](/bible/jeremiah/2#v14)**  *[[2:10:50](https://www.youtube.com/watch?v=PkFnZPllE5w&t=7850s)]*
 
 > <sup>[14](/bible/jeremiah/2#v14)</sup> Is Israel a servant? is he a homeborn slave? why is he spoiled?
 
@@ -902,7 +902,7 @@ Reading from *The Mis-Education of the Negro*, Chapter 10, p. 96  *[[2:06:16](ht
 - Why is he spoiled, why is he destroyed? He asks it here and the verses that follow answer it.
 
 
-**[Jeremiah 2:21-22](/bible/jeremiah/2#v21)**  *[[2:11:17](https://www.youtube.com/watch?v=PkFnZPllE5w&t=7877s)]*
+**[Jeremiah 2:21-22](/bible/jeremiah/2#v21)**  *[[2:11:20](https://www.youtube.com/watch?v=PkFnZPllE5w&t=7880s)]*
 
 > <sup>[21](/bible/jeremiah/2#v21)</sup> Yet I had planted thee a noble vine, wholly a right seed: how then art thou turned into the degenerate plant of a strange vine unto me?
 >
@@ -915,7 +915,7 @@ Reading from *The Mis-Education of the Negro*, Chapter 10, p. 96  *[[2:06:16](ht
 - Wearing a white woman's hair, a white man's hair, an East Indian woman's hair. Bleaching your skin, walking around in the heat in the Caribbean with hoodies on so the sun will not touch you. Degeneracy.
 
 
-**[Jeremiah 2:25](/bible/jeremiah/2#v25)**  *[[2:12:48](https://www.youtube.com/watch?v=PkFnZPllE5w&t=7968s)]*
+**[Jeremiah 2:25](/bible/jeremiah/2#v25)**  *[[2:12:53](https://www.youtube.com/watch?v=PkFnZPllE5w&t=7973s)]*
 
 > <sup>[25](/bible/jeremiah/2#v25)</sup> Withhold thy foot from being unshod, and thy throat from thirst: but thou saidst, There is no hope: no; for I have loved strangers, and after them will I go.
 
@@ -937,7 +937,7 @@ Reading from *The Mis-Education of the Negro*, Chapter 10, p. 96  *[[2:06:16](ht
 - Christianity makes that normal. It solidifies the ignorance of the ox not knowing his owner or his own crib: as long as you are in Christ it does not matter.
 
 
-**[Hosea 4:6](/bible/hosea/4#v6)**  *[[2:13:54](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8034s)]*
+**[Hosea 4:6](/bible/hosea/4#v6)**  *[[2:14:10](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8050s)]*
 
 > <sup>[6](/bible/hosea/4#v6)</sup> My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children.
 
@@ -948,7 +948,7 @@ Reading from *The Mis-Education of the Negro*, Chapter 10, p. 96  *[[2:06:16](ht
 - Seeing thou hast forgotten the law of thy God. We forgot the laws of God and became degenerate plants, and unto strangers we went.
 
 
-**[Proverbs 13:12](/bible/proverbs/13#v12)**  *[[2:14:37](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8077s)]*
+**[Proverbs 13:12](/bible/proverbs/13#v12)**  *[[2:15:05](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8105s)]*
 
 > <sup>[12](/bible/proverbs/13#v12)</sup> Hope deferred maketh the heart sick: but when the desire cometh, it is a tree of life.
 
@@ -959,7 +959,7 @@ Reading from *The Mis-Education of the Negro*, Chapter 10, p. 96  *[[2:06:16](ht
 - But when the desire cometh it is a tree of life, when the desire to keep God's commandments comes.
 
 
-**[Esther (Greek) 14:19](/bible/esther-greek/14#v19)**  *[[2:15:41](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8141s)]*
+**[Esther (Greek) 14:19](/bible/esther-greek/14#v19)**  *[[2:15:51](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8151s)]*
 
 > <sup>[19](/bible/esther-greek/14#v19)</sup> O thou mighty God above all, hear the voice of the forlorn and deliver us out of the hands of the mischievous, and deliver me out of my fear.
 
@@ -1000,7 +1000,7 @@ Reading from a definition of forlorn  *[[2:16:15](https://www.youtube.com/watch?
 
 </div>
 
-**[Judith 9:11](/bible/judith/9#v11)**  *[[2:17:46](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8266s)]*
+**[Judith 9:11](/bible/judith/9#v11)**  *[[2:17:54](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8274s)]*
 
 > <sup>[11](/bible/judith/9#v11)</sup> For thy power standeth not in multitude nor thy might in strong men: for thou art a God of the afflicted, an helper of the oppressed, an upholder of the weak, a protector of the forlorn, a saviour of them that are without hope.
 
@@ -1011,7 +1011,7 @@ Reading from a definition of forlorn  *[[2:16:15](https://www.youtube.com/watch?
 - A protector of the forlorn and a saviour of them that are without hope. He is the protector of the lost, the hopeless, the abandoned, the outcast. That is us.
 
 
-**[Isaiah 2:6](/bible/isaiah/2#v6)**  *[[2:18:58](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8338s)]*
+**[Isaiah 2:6](/bible/isaiah/2#v6)**  *[[2:19:05](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8345s)]*
 
 > <sup>[6](/bible/isaiah/2#v6)</sup> Therefore thou hast forsaken thy people the house of Jacob, because they be replenished from the east, and are soothsayers like the Philistines, and they please themselves in the children of strangers.
 
@@ -1022,7 +1022,7 @@ Reading from a definition of forlorn  *[[2:16:15](https://www.youtube.com/watch?
 - You will argue that Christ is three persons in one, but you will not argue against the origins of Halloween or Christmas or New Year's. That is out for discussion. I will be in idolatry, but while I am in idolatry I know Christ is three in one. We are completely lost and destroyed.
 
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[2:20:12](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8412s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[2:20:20](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8420s)]*
 
 > <sup>[4](/bible/jeremiah/17#v4)</sup> And thou, even thyself, shalt discontinue from thine heritage that I gave thee; and I will cause thee to serve thine enemies in the land which thou knowest not: for ye have kindled a fire in mine anger, which shall burn for ever.
 
@@ -1051,7 +1051,7 @@ Reading from a definition of heritage  *[[2:20:36](https://www.youtube.com/watch
 
 </div>
 
-**[Sirach 17:11](/bible/sirach/17#v11)**  *[[2:21:33](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8493s)]*
+**[Sirach 17:11](/bible/sirach/17#v11)**  *[[2:21:42](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8502s)]*
 
 > <sup>[11](/bible/sirach/17#v11)</sup> Beside this he gave them knowledge, and the law of life for an heritage.
 
@@ -1062,7 +1062,7 @@ Reading from a definition of heritage  *[[2:20:36](https://www.youtube.com/watch
 - Our laws are part of our race. Our oral stories go back to the law, our customs go back to the law, our monuments go back to the law. No law means no identity, no culture, no heritage.
 
 
-**[Psalms 119:111](/bible/psalms/119#v111)**  *[[2:22:28](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8548s)]*
+**[Psalms 119:111](/bible/psalms/119#v111)**  *[[2:22:38](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8558s)]*
 
 > <sup>[111](/bible/psalms/119#v111)</sup> Thy testimonies have I taken as an heritage for ever: for they are the rejoicing of my heart.
 
@@ -1073,7 +1073,7 @@ Reading from a definition of heritage  *[[2:20:36](https://www.youtube.com/watch
 - Without our laws we are not the people. What makes us a peculiar people is the peculiar laws he gave us in the first place, and they go hand in hand with our race.
 
 
-**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[2:23:29](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8609s)]*
+**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[2:23:38](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8618s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient fasts, or to profess himself at all to be a Jew.
 
@@ -1104,7 +1104,7 @@ Reading from the AI notes on Assyria  *[[2:24:36](https://www.youtube.com/watch?
 
 </div>
 
-**[Hosea 1:8-9](/bible/hosea/1#v8)**  *[[2:26:04](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8764s)]*
+**[Hosea 1:8-9](/bible/hosea/1#v8)**  *[[2:26:22](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8782s)]*
 
 > <sup>[8](/bible/hosea/1#v8)</sup> Now when she had weaned Lo–ruhamah, she conceived, and bare a son.
 >
@@ -1115,7 +1115,7 @@ Reading from the AI notes on Assyria  *[[2:24:36](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from the AI notes on Lo-ammi  *[[2:26:45](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8805s)]*
+Reading from the AI notes on Lo-ammi  *[[2:26:43](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8803s)]*
 
 > In the Bible, not a people, Lo-ammi, describes a state of spiritual alienation, broken covenant and separation from God, where an individual or group does not belong to God's chosen community or share in his protective mercy.
 
@@ -1125,7 +1125,7 @@ Reading from the AI notes on Lo-ammi  *[[2:26:45](https://www.youtube.com/watch?
 
 </div>
 
-**[Deuteronomy 32:21](/bible/deuteronomy/32#v21)**  *[[2:27:48](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8868s)]*
+**[Deuteronomy 32:21](/bible/deuteronomy/32#v21)**  *[[2:27:45](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8865s)]*
 
 > <sup>[21](/bible/deuteronomy/32#v21)</sup> They have moved me to jealousy with that which is not God; they have provoked me to anger with their vanities: and I will move them to jealousy with those which are not a people; I will provoke them to anger with a foolish nation.
 
@@ -1134,7 +1134,7 @@ Reading from the AI notes on Lo-ammi  *[[2:26:45](https://www.youtube.com/watch?
 - And I will move them to jealousy with those which are not a people. That is the northern kingdom.
 
 
-**[1 Peter 1:1](/bible/1-peter/1#v1)**  *[[2:27:57](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8877s)]*
+**[1 Peter 1:1](/bible/1-peter/1#v1)**  *[[2:28:08](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8888s)]*
 
 > <sup>[1](/bible/1-peter/1#v1)</sup> Peter, an apostle of Jesus Christ, to the strangers scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia,
 
@@ -1143,7 +1143,7 @@ Reading from the AI notes on Lo-ammi  *[[2:26:45](https://www.youtube.com/watch?
 - Scattered. Another word for scattered is diaspora, so stop playing with us.
 
 
-**[1 Peter 2:9-10](/bible/1-peter/2#v9)**  *[[2:28:34](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8914s)]*
+**[1 Peter 2:9-10](/bible/1-peter/2#v9)**  *[[2:28:39](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8919s)]*
 
 > <sup>[9](/bible/1-peter/2#v9)</sup> But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light:
 >
@@ -1166,7 +1166,7 @@ Reading from the AI notes on Lo-ammi  *[[2:26:45](https://www.youtube.com/watch?
 
 ## In Closing
 
-*[[2:29:17](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8957s)]* Which in time past were not a people. That is the lost identity. He called you out of darkness into his marvellous light, so you are not lost any more. And with that we say shalom. Happy Sabbath.
+*[[2:29:11](https://www.youtube.com/watch?v=PkFnZPllE5w&t=8951s)]* Which in time past were not a people. That is the lost identity. He called you out of darkness into his marvellous light, so you are not lost any more. And with that we say shalom. Happy Sabbath.
 
 ## Announcements & References
 

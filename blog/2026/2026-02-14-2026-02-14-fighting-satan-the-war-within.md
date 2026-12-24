@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
 
 *[[14:36](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=876s)]* **In The News: Two social media shorts: a man in a lake of fire demonstrating how to get rid of the devil, and a Christian creeping on the ground to fight Satan.** — This is how the churches and many of our own people picture fighting Satan: throwing water and shouting 'I rebuke you.' None of that is how the war is actually fought.
 
-**[1 John 2:15-17](/bible/1-john/2#v15)**  *[[16:14](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=974s)]*
+**[1 John 2:15-17](/bible/1-john/2#v15)**  *[[17:24](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=1044s)]*
 
 > <sup>[15](/bible/1-john/2#v15)</sup> Love not the world, neither the things that are in the world. If any man love the world, the love of the Father is not in him.
 >
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
 
 *[[19:52](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=1192s)]* **In The News: A viral dance challenge set to a song titled 'Feeling On My Body,' in which the dancers mime eating.** — Young brothers and sisters, including some in the camp, copy this dance without knowing the song is about sex. That is the lust of the eyes at work through social media.
 
-**[2 Timothy 2:2-5](/bible/2-timothy/2#v2)**  *[[23:22](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=1402s)]*
+**[2 Timothy 2:2-5](/bible/2-timothy/2#v2)**  *[[24:09](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=1449s)]*
 
 > <sup>[2](/bible/2-timothy/2#v2)</sup> And the things that thou hast heard of me among many witnesses, the same commit thou to faithful men, who shall be able to teach others also.
 >
@@ -63,7 +63,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
 - Christ chose us to be soldiers. Many come to the truth thinking it is a Bible study group and get taken out by snipers. Some are wounded and crawling right now, and will not tell the brothers that Satan is winning the fight.
 
 
-**[Wisdom of Solomon 2:23-24](/bible/wisdom-of-solomon/2#v23)**  *[[27:49](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=1669s)]*
+**[Wisdom of Solomon 2:23-24](/bible/wisdom-of-solomon/2#v23)**  *[[27:38](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=1658s)]*
 
 > <sup>[23](/bible/wisdom-of-solomon/2#v23)</sup> For God created man to be immortal, and made him to be an image of his own eternity.
 >
@@ -74,7 +74,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
 - This is when the war began: in Genesis, the beginning. Satan attacked Adam through his wife, and when Adam fell, all his sons in paradise fell with him.
 
 
-**[2 Esdras 7:10-14](/bible/2-esdras/7#v10)**  *[[29:51](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=1791s)]*
+**[2 Esdras 7:10-14](/bible/2-esdras/7#v10)**  *[[29:44](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=1784s)]*
 
 > <sup>[10](/bible/2-esdras/7#v10)</sup> And I said, It is so, Lord. Then said he unto me, Even so also is Israel’s portion.
 >
@@ -93,7 +93,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
 - Those that live must labor to enter these strait things or they can never receive what is laid up for them. Our labor is keeping the commandments and enduring trials on this earth.
 
 
-**[Genesis 3:1](/bible/genesis/3#v1)**  *[[33:23](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=2003s)]*
+**[Genesis 3:1](/bible/genesis/3#v1)**  *[[33:10](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=1990s)]*
 
 > <sup>[1](/bible/genesis/3#v1)</sup> Now the serpent was more subtil than any beast of the field which the Lord God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of every tree of the garden?
 
@@ -106,7 +106,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
     His hand hath formed the crooked serpent. God formed Satan.
 
 
-**[Genesis 3:14-15](/bible/genesis/3#v14)**  *[[34:13](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=2053s)]*
+**[Genesis 3:14-15](/bible/genesis/3#v14)**  *[[34:11](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=2051s)]*
 
 > <sup>[14](/bible/genesis/3#v14)</sup> And the Lord God said unto the serpent, Because thou hast done this, thou art cursed above all cattle, and above every beast of the field; upon thy belly shalt thou go, and dust shalt thou eat all the days of thy life:
 >
@@ -137,7 +137,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
     Satan comes before the Lord with the sons of God and reports he has been going to and fro in the earth. Satan does not run wild on his own; he answers to God, and walking the earth as the tempter is his judgment.
 
 
-**[Genesis 4:1-8](/bible/genesis/4#v1)**  *[[44:07](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=2647s)]*
+**[Genesis 4:1-8](/bible/genesis/4#v1)**  *[[44:31](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=2671s)]*
 
 > <sup>[1](/bible/genesis/4#v1)</sup> And Adam knew Eve his wife; and she conceived, and bare Cain, and said, I have gotten a man from the Lord.
 >
@@ -166,7 +166,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
     Not as Cain, who was of that wicked one, and slew his brother, because his own works were evil and his brother's righteous. Cain was the seed of the devil.
 
 
-**[Genesis 25:21-26](/bible/genesis/25#v21)**  *[[48:30](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=2910s)]*
+**[Genesis 25:21-26](/bible/genesis/25#v21)**  *[[48:38](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=2918s)]*
 
 > <sup>[21](/bible/genesis/25#v21)</sup> And Isaac intreated the Lord for his wife, because she was barren: and the Lord was intreated of him, and Rebekah his wife conceived.
 >
@@ -189,7 +189,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
 - Many of our people followed Cain back then, which Jude speaks about, and many follow Esau today and become children of the devil themselves.
 
 
-**[Genesis 27:39-40](/bible/genesis/27#v39)**  *[[53:16](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=3196s)]*
+**[Genesis 27:39-40](/bible/genesis/27#v39)**  *[[53:14](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=3194s)]*
 
 > <sup>[39](/bible/genesis/27#v39)</sup> And Isaac his father answered and said unto him, Behold, thy dwelling shall be the fatness of the earth, and of the dew of heaven from above;
 >
@@ -200,7 +200,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
 - Cain came back as Esau; the seed of the devil and the sons of God both returned. That is the enmity in the earth today.
 
 
-**[Revelation 2:10](/bible/revelation/2#v10)**  *[[55:02](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=3302s)]*
+**[Revelation 2:10](/bible/revelation/2#v10)**  *[[55:08](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=3308s)]*
 
 > <sup>[10](/bible/revelation/2#v10)</sup> Fear none of those things which thou shalt suffer: behold, the devil shall cast some of you into prison, that ye may be tried; and ye shall have tribulation ten days: be thou faithful unto death, and I will give thee a crown of life.
 
@@ -221,7 +221,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
 
 *[[56:52](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=3412s)]* **In The News: Dictionary definitions of 'Satan' and 'devil' put on screen.** — Satan comes from a Hebrew term meaning adversary, accuser, or opponent. Devil goes to deceiver. Both names apply to the spirit and to his children, who deceive and oppose us on the earth.
 
-**[Job 1:1-22](/bible/job/1#v1)**  *[[59:24](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=3564s)]*
+**[Job 1:1-22](/bible/job/1#v1)**  *[[59:54](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=3594s)]*
 
 > <sup>[1](/bible/job/1#v1)</sup> There was a man in the land of Uz, whose name was Job; and that man was perfect and upright, and one that feared God, and eschewed evil.
 >
@@ -284,7 +284,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
 - Job lost all ten children in one wind and still fell down and worshipped: the Lord gave, and the Lord hath taken away. Would you still bless the Lord knowing he allowed Satan to do it?
 
 
-**[Job 2:1-9](/bible/job/2#v1)**  *[[1:13:33](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=4413s)]*
+**[Job 2:1-9](/bible/job/2#v1)**  *[[1:14:18](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=4458s)]*
 
 - Job still held fast his integrity, and Satan is called the one who moved the Lord against him without cause. That is the accuser at work, as Revelation 12 names him.
 
@@ -315,7 +315,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
 > <sup>[9](/bible/job/2#v9)</sup> Then said his wife unto him, Dost thou still retain thine integrity? curse God, and die.
 
 
-**[Job 32:1-2](/bible/job/32#v1)**  *[[1:20:22](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=4822s)]*
+**[Job 32:1-2](/bible/job/32#v1)**  *[[1:20:28](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=4828s)]*
 
 > <sup>[1](/bible/job/32#v1)</sup> So these three men ceased to answer Job, because he was righteous in his own eyes.
 >
@@ -334,7 +334,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
     Now mine eye seeth thee, wherefore I abhor myself and repent in dust and ashes. Job repented for justifying himself instead of the Lord.
 
 
-**[Ecclesiastes 7:14-16](/bible/ecclesiastes/7#v14)**  *[[1:23:34](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=5014s)]*
+**[Ecclesiastes 7:14-16](/bible/ecclesiastes/7#v14)**  *[[1:25:53](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=5153s)]*
 
 - Be not righteous over much, neither make thyself over wise, why shouldest thou destroy thyself? The over-righteous person ends up looking fake, and the one who thinks nobody can tell him anything destroys himself. Nobody is perfect, and everyone has something they need help with.
 
@@ -349,7 +349,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
 > <sup>[16](/bible/ecclesiastes/7#v16)</sup> Be not righteous over much; neither make thyself over wise: why shouldest thou destroy thyself?
 
 
-**[1 Corinthians 10:12-13](/bible/1-corinthians/10#v12)**  *[[1:27:11](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=5231s)]*
+**[1 Corinthians 10:12-13](/bible/1-corinthians/10#v12)**  *[[1:27:55](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=5275s)]*
 
 > <sup>[12](/bible/1-corinthians/10#v12)</sup> Wherefore let him that thinketh he standeth take heed lest he fall.
 >
@@ -362,7 +362,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
 - With the temptation God makes a way to escape so you can bear it. That way of escape is to trust in him and his word.
 
 
-**[James 1:2-4](/bible/james/1#v2)**  *[[1:31:10](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=5470s)]*
+**[James 1:2-4](/bible/james/1#v2)**  *[[1:32:08](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=5528s)]*
 
 > <sup>[2](/bible/james/1#v2)</sup> My brethren, count it all joy when ye fall into divers temptations;
 >
@@ -375,7 +375,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
 - Let patience have her perfect work, that ye may be perfect and entire, wanting nothing. Without Satan and without temptation the saints cannot become perfect. A soldier who keeps fighting his adversary becomes experienced in war.
 
 
-**[1 Peter 5:8-10](/bible/1-peter/5#v8)**  *[[1:34:54](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=5694s)]*
+**[1 Peter 5:8-10](/bible/1-peter/5#v8)**  *[[1:35:06](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=5706s)]*
 
 > <sup>[8](/bible/1-peter/5#v8)</sup> Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:
 >
@@ -404,7 +404,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
     Gold is tried in the fire, and acceptable men in the furnace of adversity. The same fire that destroys some men purifies the acceptable ones. When the ADL and government organizations attack, some will leave and some will come out pure gold.
 
 
-**[Ephesians 6:10-17](/bible/ephesians/6#v10)**  *[[1:46:59](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=6419s)]*
+**[Ephesians 6:10-17](/bible/ephesians/6#v10)**  *[[1:47:40](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=6460s)]*
 
 > <sup>[10](/bible/ephesians/6#v10)</sup> Finally, my brethren, be strong in the Lord, and in the power of his might.
 >
@@ -433,7 +433,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
 - Loins girt with truth, the breastplate of righteousness, feet shod with the gospel, the shield of faith to quench the fiery darts of the wicked, the helmet of salvation, and the sword of the Spirit, which is the word of God. The word is the weapon you fight with.
 
 
-**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:54:18](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=6858s)]*
+**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:56:09](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=6969s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 >
@@ -482,7 +482,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "media", "prayer", "satan", "war"]
 
 ## In Closing
 
-*[[2:09:22](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=7762s)]* The war is always in your mind. Offense held on to turns into grudges, and Satan's job is to defile your mind, so guard it and shake the thoughts off. He does not only come through people like the Chaldeans or a woman on your job; the demon himself literally whispers in your ears. The deacon promises at least five or six more lessons on fighting Satan within.
+*[[2:10:04](https://www.youtube.com/watch?v=edLGM5R-Ct0&t=7804s)]* The war is always in your mind. Offense held on to turns into grudges, and Satan's job is to defile your mind, so guard it and shake the thoughts off. He does not only come through people like the Chaldeans or a woman on your job; the demon himself literally whispers in your ears. The deacon promises at least five or six more lessons on fighting Satan within.
 
 ## Announcements & References
 

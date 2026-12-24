@@ -21,11 +21,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "deceit", "media
 
 ## Scriptures Opened
 
-*[[15:18](https://www.youtube.com/watch?v=lTBgozGnw30&t=918s)]* **In The News: A former Illinois sheriff's deputy sentenced to twenty years, the maximum, for fatally shooting Sonya Massey after she called 911 about a possible prowler.** — He will be out at fifty-one, but when Christ returns he will still be judged for what he did to our sister. And that is the one caught on camera; imagine how many killings had no camera.
+*[[15:45](https://www.youtube.com/watch?v=lTBgozGnw30&t=945s)]* **In The News: A former Illinois sheriff's deputy sentenced to twenty years, the maximum, for fatally shooting Sonya Massey after she called 911 about a possible prowler.** — He will be out at fifty-one, but when Christ returns he will still be judged for what he did to our sister. And that is the one caught on camera; imagine how many killings had no camera.
 
 *[[17:56](https://www.youtube.com/watch?v=lTBgozGnw30&t=1076s)]* **In The News: Trump says that if Iran is rebuilding 'we'll knock the hell out of them,' backs an Israeli strike if Iran continues its missiles and nuclear program, and warns the consequences will be more powerful than last time, as US naval forces move toward Iran.** — America is about to bomb Iran again. Everything Trump does, the sanctions, the killing of their leaders, is fulfilling prophecy by stirring up the Medes against Babylon.
 
-**[Isaiah 13:17-19](/bible/isaiah/13#v17)**  *[[21:46](https://www.youtube.com/watch?v=lTBgozGnw30&t=1306s)]*
+**[Isaiah 13:17-19](/bible/isaiah/13#v17)**  *[[22:40](https://www.youtube.com/watch?v=lTBgozGnw30&t=1360s)]*
 
 > <sup>[17](/bible/isaiah/13#v17)</sup> Behold, I will stir up the Medes against them, which shall not regard silver; and as for gold, they shall not delight in it.
 >
@@ -48,9 +48,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "deceit", "media
     The nations of the dragons of Arabia shall come out with many chariots, and the Carmanians raging in wrath shall go forth as the wild boars of the wood. The Arabs set it off; Iran comes raging after years of sanctions and bombing. God is using America, the hammer, to judge the Arabs and Persians who enslaved us, and then the same cup comes to America.
 
 
-*[[28:17](https://www.youtube.com/watch?v=lTBgozGnw30&t=1697s)]* **In The News: Trump declares a national emergency over Cuba with tariffs on any country selling it oil, weeks after the US seized Maduro, while telling Venezuela to stop supplying Cuba.** — They did not oust Maduro; they kidnapped him, and took his wife as a bargaining chip against him, the way Rome took Peter's wife. Every man has a weakness and often it is his wife and children. Things are speeding up; this is not the time to be in la-la land.
+*[[28:29](https://www.youtube.com/watch?v=lTBgozGnw30&t=1709s)]* **In The News: Trump declares a national emergency over Cuba with tariffs on any country selling it oil, weeks after the US seized Maduro, while telling Venezuela to stop supplying Cuba.** — They did not oust Maduro; they kidnapped him, and took his wife as a bargaining chip against him, the way Rome took Peter's wife. Every man has a weakness and often it is his wife and children. Things are speeding up; this is not the time to be in la-la land.
 
-**[Acts 14:22](/bible/acts/14#v22)**  *[[33:12](https://www.youtube.com/watch?v=lTBgozGnw30&t=1992s)]*
+**[Acts 14:22](/bible/acts/14#v22)**  *[[33:52](https://www.youtube.com/watch?v=lTBgozGnw30&t=2032s)]*
 
 > <sup>[22](/bible/acts/14#v22)</sup> Confirming the souls of the disciples, and exhorting them to continue in the faith, and that we must through much tribulation enter into the kingdom of God.
 
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "deceit", "media
     The dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God and have the testimony of Jesus Christ. They make war with us because the testimony says they are the synagogue of Satan and judgment is coming on them.
 
 
-**[Daniel 7:7-8](/bible/daniel/7#v7)**  *[[45:35](https://www.youtube.com/watch?v=lTBgozGnw30&t=2735s)]*
+**[Daniel 7:7-8](/bible/daniel/7#v7)**  *[[46:27](https://www.youtube.com/watch?v=lTBgozGnw30&t=2787s)]*
 
 > <sup>[7](/bible/daniel/7#v7)</sup> After this I saw in the night visions, and behold a fourth beast, dreadful and terrible, and strong exceedingly; and it had great iron teeth: it devoured and brake in pieces, and stamped the residue with the feet of it: and it was diverse from all the beasts that were before it; and it had ten horns.
 >
@@ -92,7 +92,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "deceit", "media
     The horn that had eyes, and a mouth that spake very great things, whose look was more stout than his fellows: America stronger than all Europe through its technology and military.
 
 
-**[Ezekiel 28:2-8](/bible/ezekiel/28#v2)**  *[[54:11](https://www.youtube.com/watch?v=lTBgozGnw30&t=3251s)]*
+**[Ezekiel 28:2-8](/bible/ezekiel/28#v2)**  *[[54:55](https://www.youtube.com/watch?v=lTBgozGnw30&t=3295s)]*
 
 > <sup>[2](/bible/ezekiel/28#v2)</sup> Son of man, say unto the prince of Tyrus, Thus saith the Lord God; Because thine heart is lifted up, and thou hast said, I am a God, I sit in the seat of God, in the midst of the seas; yet thou art a man, and not God, though thou set thine heart as the heart of God:
 >
@@ -117,14 +117,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "deceit", "media
 
 *[[1:03:08](https://www.youtube.com/watch?v=lTBgozGnw30&t=3788s)]* **In The News: Census history of Philo Farnsworth inventing television in 1928; the internet's origin as a US military defence network in the Cold War; and Nikola Tesla, credited with the radio.** — Television, the airplane, the moon landing and the nuclear bomb all came from this American white man. His great mouth is his ability to communicate from one side of the world to the other, and it grew from telegraph to telephone, to 5G, social media and AI.
 
-**[Ephesians 2:2](/bible/ephesians/2#v2)**  *[[1:11:57](https://www.youtube.com/watch?v=lTBgozGnw30&t=4317s)]*
+**[Ephesians 2:2](/bible/ephesians/2#v2)**  *[[1:12:00](https://www.youtube.com/watch?v=lTBgozGnw30&t=4320s)]*
 
 > <sup>[2](/bible/ephesians/2#v2)</sup> Wherein in time past ye walked according to the course of this world, according to the prince of the power of the air, the spirit that now worketh in the children of disobedience:
 
 - The prince of the power of the air, the spirit that now worketh in the children of disobedience. Satan works in his children, and the one with power over the radio waves and signals carried through the air is Esau. When scripture says Satan or the devil, never forget his physical counterpart.
 
 
-**[Revelation 13:11-15](/bible/revelation/13#v11)**  *[[1:12:49](https://www.youtube.com/watch?v=lTBgozGnw30&t=4369s)]*
+**[Revelation 13:11-15](/bible/revelation/13#v11)**  *[[1:13:33](https://www.youtube.com/watch?v=lTBgozGnw30&t=4413s)]*
 
 > <sup>[11](/bible/revelation/13#v11)</sup> And I beheld another beast coming up out of the earth; and he had two horns like a lamb, and he spake as a dragon.
 >
@@ -145,7 +145,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "deceit", "media
 - And cause that as many as would not worship the image should be killed. John saw the prophets killed in America for refusing to worship the white man as Christ.
 
 
-*[[1:21:31](https://www.youtube.com/watch?v=lTBgozGnw30&t=4891s)]* **In The News: Obama boasting that the United States is the most powerful nation on earth, spending more on its military than the next eight nations combined, the nation the world calls when it needs leading.** — That is the look more stout than his fellows, and the pride Ezekiel 28 describes in their own words.
+*[[1:22:06](https://www.youtube.com/watch?v=lTBgozGnw30&t=4926s)]* **In The News: Obama boasting that the United States is the most powerful nation on earth, spending more on its military than the next eight nations combined, the nation the world calls when it needs leading.** — That is the look more stout than his fellows, and the pride Ezekiel 28 describes in their own words.
 
 *[[1:29:07](https://www.youtube.com/watch?v=lTBgozGnw30&t=5347s)]* **In The News: An Israeli judge reportedly tied to Netanyahu's corruption case killed when a vehicle crossed a highway into his motorcycle.** — Pay attention to what is happening in the world.
 
@@ -173,7 +173,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "deceit", "media
 
 *[[2:14:10](https://www.youtube.com/watch?v=lTBgozGnw30&t=8050s)]* **In The News: Kanye West apologizing, blaming his statements on bipolar disorder.** — They broke him. That is why they came down so hard on Kyrie Irving and took Ye's billions: one influencer posting the truth can undo what they have hidden for centuries.
 
-**[Psalms 10:6-10](/bible/psalms/10#v6)**  *[[2:16:57](https://www.youtube.com/watch?v=lTBgozGnw30&t=8217s)]*
+**[Psalms 10:6-10](/bible/psalms/10#v6)**  *[[2:17:26](https://www.youtube.com/watch?v=lTBgozGnw30&t=8246s)]*
 
 - He hath said in his heart, I shall not be moved, I shall never be in adversity. His mouth is full of cursing, deceit and fraud. He sitteth in the lurking places, in the secret places doth he murder the innocent: the black sites.
 
@@ -202,7 +202,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "deceit", "media
 > <sup>[10](/bible/psalms/10#v10)</sup> He croucheth, and humbleth himself, that the poor may fall by his strong ones.
 
 
-**[Luke 20:20](/bible/luke/20#v20)**  *[[2:23:20](https://www.youtube.com/watch?v=lTBgozGnw30&t=8600s)]*
+**[Luke 20:20](/bible/luke/20#v20)**  *[[2:23:53](https://www.youtube.com/watch?v=lTBgozGnw30&t=8633s)]*
 
 > <sup>[20](/bible/luke/20#v20)</sup> And they watched him, and sent forth spies, which should feign themselves just men, that they might take hold of his words, that so they might deliver him unto the power and authority of the governor.
 
@@ -211,7 +211,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "deceit", "media
 - In France, private conversations among the brothers came out in the court case that expelled a brother, because men came in acting righteous who were sent to set them up. Whatever you say must be scriptural. And those who take that work for a house and a little money condemn their souls for ever.
 
 
-**[2 Corinthians 4:3-4](/bible/2-corinthians/4#v3)**  *[[2:27:19](https://www.youtube.com/watch?v=lTBgozGnw30&t=8839s)]*
+**[2 Corinthians 4:3-4](/bible/2-corinthians/4#v3)**  *[[2:27:56](https://www.youtube.com/watch?v=lTBgozGnw30&t=8876s)]*
 
 > <sup>[3](/bible/2-corinthians/4#v3)</sup> But if our gospel be hid, it is hid to them that are lost:
 >
@@ -236,7 +236,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "deceit", "media
     False Christs and false prophets shall shew great signs and wonders, insomuch that if it were possible they shall deceive the very elect. Captain America, the Avengers and GI Joe trained our minds, but it is not possible to deceive the elect.
 
 
-**[Job 5:12-16](/bible/job/5#v12)**  *[[2:38:58](https://www.youtube.com/watch?v=lTBgozGnw30&t=9538s)]*
+**[Job 5:12-16](/bible/job/5#v12)**  *[[2:39:40](https://www.youtube.com/watch?v=lTBgozGnw30&t=9580s)]*
 
 > <sup>[12](/bible/job/5#v12)</sup> He disappointeth the devices of the crafty, so that their hands cannot perform their enterprise.
 >
@@ -253,7 +253,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "deceit", "media
 - But he disappointeth the devices of the crafty, so that their hands cannot perform their enterprise; he taketh the wise in their own craftiness. He saveth the poor from the sword, from their mouth, the lies their media tell about us, and from the hand of the mighty. So the poor hath hope, and iniquity stoppeth her mouth.
 
 
-**[Psalms 64:2-8](/bible/psalms/64#v2)**  *[[2:41:12](https://www.youtube.com/watch?v=lTBgozGnw30&t=9672s)]*
+**[Psalms 64:2-8](/bible/psalms/64#v2)**  *[[2:41:24](https://www.youtube.com/watch?v=lTBgozGnw30&t=9684s)]*
 
 > <sup>[2](/bible/psalms/64#v2)</sup> Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity:
 >
@@ -282,7 +282,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "america-babylon", "deceit", "media
     The ten horns shall hate the whore and make her desolate and naked: Europe exposing America's evil, as with the warrant over Gaza.
 
 
-**[Job 20:24-27](/bible/job/20#v24)**  *[[2:48:07](https://www.youtube.com/watch?v=lTBgozGnw30&t=10087s)]*
+**[Job 20:24-27](/bible/job/20#v24)**  *[[2:48:17](https://www.youtube.com/watch?v=lTBgozGnw30&t=10097s)]*
 
 > <sup>[24](/bible/job/20#v24)</sup> He shall flee from the iron weapon, and the bow of steel shall strike him through.
 >

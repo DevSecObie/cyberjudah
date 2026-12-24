@@ -25,7 +25,7 @@ Tonight's topic is the end of PAX Americana. Some of you all might be hearing th
 
 ## Scriptures Opened
 
-**[2 Chronicles 2:4](/bible/2-chronicles/2#v4)**  *[[11:23](https://www.youtube.com/watch?v=stGojnrSmJA&t=683s)]*
+**[2 Chronicles 2:4](/bible/2-chronicles/2#v4)**  *[[11:42](https://www.youtube.com/watch?v=stGojnrSmJA&t=702s)]*
 
 > <sup>[4](/bible/2-chronicles/2#v4)</sup> Behold, I build an house to the name of the Lord my God, to dedicate it to him, and to burn before him sweet incense, and for the continual shewbread, and for the burnt offerings morning and evening, on the sabbaths, and on the new moons, and on the solemn feasts of the Lord our God. This is an ordinance for ever to Israel.
 
@@ -33,7 +33,7 @@ Tonight's topic is the end of PAX Americana. Some of you all might be hearing th
 - On the sabbaths, and on the new moons: so there is a difference between the Sabbath day, the seventh day Sabbath, and the new moon, which is also a Sabbath, which is the beginning of the month.
 - And on the solemn feasts of the Lord our God: the solemn feasts are Passover, Tabernacles, the Memorial of Blowing of Trumpets, all these feasts.
 
-**[Ecclesiasticus 43:6-8](/bible/sirach/43#v6)**  *[[13:29](https://www.youtube.com/watch?v=stGojnrSmJA&t=809s)]*
+**[Ecclesiasticus 43:6-8](/bible/sirach/43#v6)**  *[[13:45](https://www.youtube.com/watch?v=stGojnrSmJA&t=825s)]*
 
 > <sup>[6](/bible/sirach/43#v6)</sup> He made the moon also to serve in her season for a declaration of times, and a sign of the world.
 
@@ -51,7 +51,7 @@ Tonight's topic is the end of PAX Americana. Some of you all might be hearing th
 
 - The month is called after her name: the word month derives from the word moon. Increasing wonderfully in her changing: after it decreases, it increases. Being an instrument of the armies above, shining in the firmament of heaven.
 
-**[Isaiah 29:11](/bible/isaiah/29#v11)**  *[[21:29](https://www.youtube.com/watch?v=stGojnrSmJA&t=1289s)]*
+**[Isaiah 29:11](/bible/isaiah/29#v11)**  *[[21:44](https://www.youtube.com/watch?v=stGojnrSmJA&t=1304s)]*
 
 > <sup>[11](/bible/isaiah/29#v11)</sup> And the vision of all is become unto you as the words of a book that is sealed, which men deliver to one that is learned, saying, Read this, I pray thee: and he saith, I cannot; for it is sealed:
 
@@ -59,7 +59,7 @@ Tonight's topic is the end of PAX Americana. Some of you all might be hearing th
 - The vision of all is become unto you as the words of a book: the Lord gave the prophets visions, and all the visions God gave the prophets are written in a book. The book that is sealed is the Bible.
 - Which men deliver to one that is learned, saying, Read this, I pray thee: and he saith, I cannot; for it is sealed. This Bible is sealed, and everyone cannot understand it: the visions of Daniel, the visions of John the Revelator, the visions of Jeremiah. Nobody on earth could understand this book, because it is sealed.
 
-**[Amos 3:6-7](/bible/amos/3#v6)**  *[[23:05](https://www.youtube.com/watch?v=stGojnrSmJA&t=1385s)]*
+**[Amos 3:6-7](/bible/amos/3#v6)**  *[[23:18](https://www.youtube.com/watch?v=stGojnrSmJA&t=1398s)]*
 
 > <sup>[6](/bible/amos/3#v6)</sup> Shall a trumpet be blown in the city, and the people not be afraid? shall there be evil in a city, and the Lord hath not done it?
 >
@@ -69,7 +69,7 @@ Tonight's topic is the end of PAX Americana. Some of you all might be hearing th
 - Shall there be evil in a city, and the Lord hath not done it? The evil happening in a city is God's judgment: plagues, destruction. When these things happen, it is the Lord that does it.
 - Surely the Lord God will do nothing, but he revealeth his secret unto his servants the prophets. So the book that is sealed, who does God reveal it to? The prophets. If you can understand the Bible and understand these visions, you are a prophet.
 
-**[1 Corinthians 2:9-11](/bible/1-corinthians/2#v9)**  *[[24:33](https://www.youtube.com/watch?v=stGojnrSmJA&t=1473s)]*
+**[1 Corinthians 2:9-11](/bible/1-corinthians/2#v9)**  *[[24:54](https://www.youtube.com/watch?v=stGojnrSmJA&t=1494s)]*
 
 - Once you can understand this Bible, that makes you a prophet. But how are you able to understand it?
 
@@ -87,7 +87,7 @@ Tonight's topic is the end of PAX Americana. Some of you all might be hearing th
 
 <div class="reading">
 
-Reading from a definition of Pax Americana  *[[27:43](https://www.youtube.com/watch?v=stGojnrSmJA&t=1663s)]*
+Reading from a definition of Pax Americana  *[[27:46](https://www.youtube.com/watch?v=stGojnrSmJA&t=1666s)]*
 
 > The origin of the term: the noun phrase Pax Americana was first coined in the 1890s, … earliest recorded evidence in a 1894 issue of for magazine to originally describe pan-American peace and the Monroe Doctrine.
 
@@ -107,7 +107,7 @@ Reading from the article *The End of Pax Americana Under Trump 2.0*  *[[28:32](h
 
 <div class="reading">
 
-Reading from a definition of Pax Americana  *[[29:20](https://www.youtube.com/watch?v=stGojnrSmJA&t=1760s)]*
+Reading from a definition of Pax Americana  *[[29:24](https://www.youtube.com/watch?v=stGojnrSmJA&t=1764s)]*
 
 > Pax Americana, Latin for American peace,
 
@@ -185,7 +185,7 @@ Videos played in class:
 - For decades Pax Americana meant US led global alliances ensured security and promoted democracy worldwide. Under Trump's grand strategy every alliance is now transactional; the US is refocusing on its own hemisphere, reviving a modern Monroe Doctrine; troop cuts across Europe and the Middle East; aggressive tariffs; foreign aid slashed; global institutions like the WTO sidelined. The old consensus that maintained global peace is crumbling.
 - A commentator: future historians will look back on 2026 as the beginning of the end of Pax Americana, not because China is doing something, but because the current administration is doing things which will accelerate it, adopting a very aggressive posture against many countries, starting the reciprocal tariff war. That American peace set up all over the world, you see it coming to an end. You see Russia and Ukraine at war, nations warring with each other; America cannot control the world anymore.
 
-**[Revelation 17:1-7](/bible/revelation/17#v1)**  *[[45:51](https://www.youtube.com/watch?v=stGojnrSmJA&t=2751s)]*
+**[Revelation 17:1-7](/bible/revelation/17#v1)**  *[[46:17](https://www.youtube.com/watch?v=stGojnrSmJA&t=2777s)]*
 
 - Now I am going to show you all American peace, Pax Americana, in the scripture. The judgment of the great whore: that great … is America.
 
@@ -217,7 +217,7 @@ Videos played in class:
 >
 > <sup>[7](/bible/revelation/17#v7)</sup> And the angel said unto me, Wherefore didst thou marvel? I will tell thee the mystery of the woman, and of the beast that carrieth her, which hath the seven heads and ten horns.
 
-**[Revelation 17:11-17](/bible/revelation/17#v11)**  *[[50:12](https://www.youtube.com/watch?v=stGojnrSmJA&t=3012s)]*
+**[Revelation 17:11-17](/bible/revelation/17#v11)**  *[[50:13](https://www.youtube.com/watch?v=stGojnrSmJA&t=3013s)]*
 
 > <sup>[11](/bible/revelation/17#v11)</sup> And the beast that was, and is not, even he is the eighth, and is of the seven, and goeth into perdition.
 
@@ -253,7 +253,7 @@ Videos played in class:
 
 - For God hath put in their hearts to fulfil his will: God put it in the Europeans' heart. What Europe and America are doing, they are fulfilling God's will. When they formed the NATO alliance and the European Union, they were fulfilling prophecy. For 70 years they agreed and gave their kingdom unto the beast, until the words of God shall be fulfilled. That is what you see right now: that separation, that division taking place. The word of God that has to be fulfilled is that they are going to hate the whore and burn her with fire.
 
-**[Leviticus 21:9](/bible/leviticus/21#v9)**  *[[1:00:48](https://www.youtube.com/watch?v=stGojnrSmJA&t=3648s)]*
+**[Leviticus 21:9](/bible/leviticus/21#v9)**  *[[1:00:54](https://www.youtube.com/watch?v=stGojnrSmJA&t=3654s)]*
 
 > <sup>[9](/bible/leviticus/21#v9)</sup> And the daughter of any priest, if she profane herself by playing the whore, she profaneth her father: she shall be burnt with fire.
 
@@ -268,7 +268,7 @@ Video played in class, on Sir John Glubb's study of empires:
 - A couple weeks ago America met its 250th year anniversary, and every major kingdom fell within 250 years. And when you look at God's will: everything started going bad ever since 2019, and from 1619 to 2019 you get 400 years. After 400 years, American society started declining. The Lord is making preparation to deliver us up out of here.
 - Video: there is now a concern in Europe that they cannot rely on America, and even that America may be hostile to Europe; Europe recognizes it needs to build up its own military defense industry. Couple that with the tariff debate and you have an anger at the United States amongst its allies that is damaging; a transactional, bullying foreign policy means your allies will behave accordingly. America is bullying Europe and all the nations. Remember: thou art greatly despised.
 
-**[Obadiah 1:1-4, 7](/bible/obadiah/1#v1)**  *[[1:06:16](https://www.youtube.com/watch?v=stGojnrSmJA&t=3976s)]*
+**[Obadiah 1:1-4, 7](/bible/obadiah/1#v1)**  *[[1:06:39](https://www.youtube.com/watch?v=stGojnrSmJA&t=3999s)]*
 
 > <sup>[1](/bible/obadiah/1#v1)</sup> The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.
 >
@@ -291,7 +291,7 @@ Video played in class, on Sir John Glubb's study of empires:
 - Though thou exalt thyself as the eagle: this is letting you know it is talking about America; the symbol of America is the eagle. And though thou set thy nest among the stars: who did space traveling first? America, 1969. Thence will I bring thee down, saith the Lord: from 1945 to the 70s America was at its peak, and in 1969, guess what happened? The Israelites started waking up. From 1969 the teachings of God started going out. That is where we all came from, that is inside here right now.
 - All the men of thy confederacy have brought thee even to the border: everybody America made that confederacy with, the European Union, the NATO alliance. The men that were at peace with thee have deceived thee: that is NATO; they will deceive America and prevail against her, and they will burn her with fire. They that eat thy bread have laid a wound under thee: there is none understanding in him. They will destroy this place. That is Bible prophecy.
 
-**[Daniel 8:23-25](/bible/daniel/8#v23)**  *[[1:12:49](https://www.youtube.com/watch?v=stGojnrSmJA&t=4369s)]*
+**[Daniel 8:23-25](/bible/daniel/8#v23)**  *[[1:13:08](https://www.youtube.com/watch?v=stGojnrSmJA&t=4388s)]*
 
 > <sup>[23](/bible/daniel/8#v23)</sup> And in the latter time of their kingdom, when the transgressors are come to the full, a king of fierce countenance, and understanding dark sentences, shall stand up.
 
@@ -315,7 +315,7 @@ Video played in class, on Sir John Glubb's study of empires:
 
 - But he shall be broken without hands: that goes back into Daniel, where he saw the statue and the feet broken by a stone cut without hands.
 
-**[Acts 5:30-31](/bible/acts/5#v30)**  *[[1:16:12](https://www.youtube.com/watch?v=stGojnrSmJA&t=4572s)]*
+**[Acts 5:30-31](/bible/acts/5#v30)**  *[[1:16:39](https://www.youtube.com/watch?v=stGojnrSmJA&t=4599s)]*
 
 > <sup>[30](/bible/acts/5#v30)</sup> The God of our fathers raised up Jesus, whom ye slew and hanged on a tree.
 
@@ -325,7 +325,7 @@ Video played in class, on Sir John Glubb's study of empires:
 
 > <sup>[31](/bible/acts/5#v31)</sup> Him hath God exalted with his right hand to be a Prince and a Saviour, for to give repentance to Israel, and forgiveness of sins.
 
-**[Revelation 13:1-4](/bible/revelation/13#v1)**  *[[1:18:22](https://www.youtube.com/watch?v=stGojnrSmJA&t=4702s)]*
+**[Revelation 13:1-4](/bible/revelation/13#v1)**  *[[1:18:34](https://www.youtube.com/watch?v=stGojnrSmJA&t=4714s)]*
 
 > <sup>[1](/bible/revelation/13#v1)</sup> And I stood upon the sand of the sea, and saw a beast rise up out of the sea, having seven heads and ten horns, and upon his horns ten crowns, and upon his heads the name of blasphemy.
 
@@ -343,28 +343,28 @@ Video played in class, on Sir John Glubb's study of empires:
 
 - And they worshipped the dragon which gave power unto the beast: who is the dragon that gave power unto the beast? Satan. So when you worship the beast's god, who are you worshiping? Do not think he just has all this power because he is so smart. He was able to come up with all these technologies and advances because Satan gave him that power. That is Daniel 8: his power shall be mighty, but not by his own power.
 
-**[Daniel 7:25](/bible/daniel/7#v25)**  *[[1:21:20](https://www.youtube.com/watch?v=stGojnrSmJA&t=4880s)]*
+**[Daniel 7:25](/bible/daniel/7#v25)**  *[[1:21:27](https://www.youtube.com/watch?v=stGojnrSmJA&t=4887s)]*
 
 > <sup>[25](/bible/daniel/7#v25)</sup> And he shall speak great words against the most High, and shall wear out the saints of the most High, and think to change times and laws: and they shall be given into his hand until a time and times and the dividing of time.
 
 - And he shall speak great words against the Most High, and shall wear out the saints of the Most High, and think to change times and laws.
 - It says he will wear out the saints of the Most High: that is saying the same thing it says in Daniel 8, destroy the mighty and the holy people. The same way Antiochus destroyed us is the same way America wore us out.
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[1:22:50](https://www.youtube.com/watch?v=stGojnrSmJA&t=4970s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[1:22:57](https://www.youtube.com/watch?v=stGojnrSmJA&t=4977s)]*
 
 > <sup>[17](/bible/revelation/12#v17)</sup> And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
 
 - And the dragon was wroth with the woman: the woman is Israel.
 - And went to make war with the remnant of her seed, which keep the commandments of God: they are going to make war with us. Understand that this right here is physical. As we keep teaching this word and Israel keeps waking up all over the world, America, Israel, and Europe will make war with us.
 
-**[Revelation 17:6](/bible/revelation/17#v6)**  *[[1:23:51](https://www.youtube.com/watch?v=stGojnrSmJA&t=5031s)]*
+**[Revelation 17:6](/bible/revelation/17#v6)**  *[[1:23:54](https://www.youtube.com/watch?v=stGojnrSmJA&t=5034s)]*
 
 > <sup>[6](/bible/revelation/17#v6)</sup> And I saw the woman drunken with the blood of the saints, and with the blood of the martyrs of Jesus: and when I saw her, I wondered with great admiration.
 
 - And when they make war with us, what is going to happen? The same thing Antiochus did to us is the same thing America is going to do.
 - The woman drunken with the blood of the saints, and with the blood of the martyrs of Jesus: why would America be drunken with the blood of the saints and the martyrs? That is that war, for teaching the word of God. A lot of us are going to be killed here in America.
 
-**[Revelation 18:19-20](/bible/revelation/18#v19)**  *[[1:24:38](https://www.youtube.com/watch?v=stGojnrSmJA&t=5078s)]*
+**[Revelation 18:19-20](/bible/revelation/18#v19)**  *[[1:24:46](https://www.youtube.com/watch?v=stGojnrSmJA&t=5086s)]*
 
 > <sup>[19](/bible/revelation/18#v19)</sup> And they cast dust on their heads, and cried, weeping and wailing, saying, Alas, alas, that great city, wherein were made rich all that had ships in the sea by reason of her costliness! for in one hour is she made desolate.
 >
@@ -392,7 +392,7 @@ Reading from a screenshot of the word craft, on Daniel 8:25  *[[1:27:55](https:/
 
 </div>
 
-**[1 Maccabees 1:41-47, 50-51](/bible/1-maccabees/1#v41)**  *[[1:31:17](https://www.youtube.com/watch?v=stGojnrSmJA&t=5477s)]*
+**[1 Maccabees 1:41-47, 50-51](/bible/1-maccabees/1#v41)**  *[[1:31:43](https://www.youtube.com/watch?v=stGojnrSmJA&t=5503s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 >
@@ -421,7 +421,7 @@ Reading from a screenshot of the word craft, on Daniel 8:25  *[[1:27:55](https:/
 - America pushed the same thing, strength through peace. Ever since 1945, millions of people were killed and assassinated to maintain the hegemony, Pax Americana, over the world. In order for them to set up that democracy, they did a lot of killing.
 - In the selfsame manner wrote he to his whole kingdom, and appointed overseers.
 
-**[Revelation 13:11](/bible/revelation/13#v11)**  *[[1:38:58](https://www.youtube.com/watch?v=stGojnrSmJA&t=5938s)]*
+**[Revelation 13:11](/bible/revelation/13#v11)**  *[[1:39:05](https://www.youtube.com/watch?v=stGojnrSmJA&t=5945s)]*
 
 > <sup>[11](/bible/revelation/13#v11)</sup> And I beheld another beast coming up out of the earth; and he had two horns like a lamb, and he spake as a dragon.
 
@@ -439,7 +439,7 @@ Videos played in class, on how the peace was enforced:
 - Patrice Lumumba did the same thing in Africa, and they assassinated him. Also Thomas Sankara, and hundreds more leaders that did not follow the democracy that America was pushing after 1945. Thousands of leaders were killed, anybody that rose up against the status quo. That is what it means: by peace he shall destroy many.
 - Che Guevara: a trained physician from Argentina who rode his motorcycle through Latin America, witnessed crushing poverty and workers exploited by American corporations, and decided the world did not need another doctor but a revolutionary. He joined Fidel Castro; they overthrew Cuba's dictatorship in 1959. After winning in Cuba he gave up his government position and went into the jungles of Africa and South America to spread more revolutions; in 1967 they caught him in Bolivia and executed him. He was teaching against the system, so they said we have to take him out.
 
-**[Daniel 8:23-25](/bible/daniel/8#v23)**  *[[2:03:16](https://www.youtube.com/watch?v=stGojnrSmJA&t=7396s)]*  (closing reading)
+**[Daniel 8:23-25](/bible/daniel/8#v23)**  *[[2:03:27](https://www.youtube.com/watch?v=stGojnrSmJA&t=7407s)]*  (closing reading)
 
 - A king of fierce countenance shall stand up: that is Antiochus, and it is America. It is twofold.
 

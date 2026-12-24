@@ -21,9 +21,9 @@ tags: ["IUIC in the ClassRoom", "anger", "discipline", "marriage-family", "menta
 
 ## Scriptures Opened
 
-*[[6:44](https://www.youtube.com/watch?v=eNMvid6j-qk&t=404s)]* **In The News: The thumbnail film on The Art of War** — Every war is fought twice, once in the mind before the battle; know the enemy, sin, and know yourself, where you are weak and what opens the gate.
+*[[6:36](https://www.youtube.com/watch?v=eNMvid6j-qk&t=396s)]* **In The News: The thumbnail film on The Art of War** — Every war is fought twice, once in the mind before the battle; know the enemy, sin, and know yourself, where you are weak and what opens the gate.
 
-**[Proverbs 25:25](/bible/proverbs/25#v25)**  *[[9:57](https://www.youtube.com/watch?v=eNMvid6j-qk&t=597s)]*
+**[Proverbs 25:25](/bible/proverbs/25#v25)**  *[[9:54](https://www.youtube.com/watch?v=eNMvid6j-qk&t=594s)]*
 
 > <sup>[25](/bible/proverbs/25#v25)</sup> As cold waters to a thirsty soul, so is good news from a far country.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "anger", "discipline", "marriage-family", "menta
 - People think the trips are vacations; they are constant work in a short time, and the boost club is what pays for them.
 
 
-**[Deuteronomy 30:11-13](/bible/deuteronomy/30#v11)**  *[[10:37](https://www.youtube.com/watch?v=eNMvid6j-qk&t=637s)]*
+**[Deuteronomy 30:11-13](/bible/deuteronomy/30#v11)**  *[[10:51](https://www.youtube.com/watch?v=eNMvid6j-qk&t=651s)]*
 
 > <sup>[11](/bible/deuteronomy/30#v11)</sup> For this commandment which I command thee this day, it is not hidden from thee, neither is it far off.
 >
@@ -49,7 +49,7 @@ tags: ["IUIC in the ClassRoom", "anger", "discipline", "marriage-family", "menta
 
 *[[12:15](https://www.youtube.com/watch?v=eNMvid6j-qk&t=735s)]* **In The News: Pictures from the trip to Papua New Guinea with Deacon Isaac, Captain Uri, Officer Ibuka and Officer Luke** — The people there are the most receptive and studious he has met; the NBC radio host took the truth on air knowing the cost; being shut out of the stage sent the brothers to the university, where the Lord had one sheep waiting who had been studying IUIC for years.
 
-**[Isaiah 11:10-12](/bible/isaiah/11#v10)**  *[[24:08](https://www.youtube.com/watch?v=eNMvid6j-qk&t=1448s)]*
+**[Isaiah 11:10-12](/bible/isaiah/11#v10)**  *[[24:26](https://www.youtube.com/watch?v=eNMvid6j-qk&t=1466s)]*
 
 > <sup>[10](/bible/isaiah/11#v10)</sup> And in that day there shall be a root of Jesse, which shall stand for an ensign of the people; to it shall the Gentiles seek: and his rest shall be glorious.
 >
@@ -66,7 +66,7 @@ tags: ["IUIC in the ClassRoom", "anger", "discipline", "marriage-family", "menta
 - The outcasts of Israel and the dispersed of Judah are gathered from the four corners of the earth; that is why the trips go where they go.
 
 
-**[Genesis 49:9](/bible/genesis/49#v9)**  *[[28:26](https://www.youtube.com/watch?v=eNMvid6j-qk&t=1706s)]*
+**[Genesis 49:9](/bible/genesis/49#v9)**  *[[28:53](https://www.youtube.com/watch?v=eNMvid6j-qk&t=1733s)]*
 
 > <sup>[9](/bible/genesis/49#v9)</sup> Judah is a lion’s whelp: from the prey, my son, thou art gone up: he stooped down, he couched as a lion, and as an old lion; who shall rouse him up?
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "anger", "discipline", "marriage-family", "menta
 - It reached the whole earth at once: a Black Panther party in Papua New Guinea, the Dalit Panthers in India, the Maori panthers in New Zealand; Judah's spirit activated the planet.
 
 
-**[Genesis 49:21](/bible/genesis/49#v21)**  *[[32:15](https://www.youtube.com/watch?v=eNMvid6j-qk&t=1935s)]*
+**[Genesis 49:21](/bible/genesis/49#v21)**  *[[32:45](https://www.youtube.com/watch?v=eNMvid6j-qk&t=1965s)]*
 
 > <sup>[21](/bible/genesis/49#v21)</sup> Naphtali is a hind let loose: he giveth goodly words.
 
@@ -88,7 +88,7 @@ tags: ["IUIC in the ClassRoom", "anger", "discipline", "marriage-family", "menta
 - The Maori stand out among every people around them, shutting down the parade in their community and fighting the system, the mark of the tribe.
 
 
-**[2 Esdras 13:40-41](/bible/2-esdras/13#v40)**  *[[36:22](https://www.youtube.com/watch?v=eNMvid6j-qk&t=2182s)]*
+**[2 Esdras 13:40-41](/bible/2-esdras/13#v40)**  *[[36:25](https://www.youtube.com/watch?v=eNMvid6j-qk&t=2185s)]*
 
 > <sup>[40](/bible/2-esdras/13#v40)</sup> Those are the ten tribes, which were carried away prisoners out of their own land in the time of Osea the king, whom Salmanasar the king of Assyria led away captive, and he carried them over the waters, and so came they into another land.
 >
@@ -326,7 +326,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 </div>
 
 
-**[2 Timothy 2:3-4](/bible/2-timothy/2#v3)**  *[[59:30](https://www.youtube.com/watch?v=eNMvid6j-qk&t=3570s)]*
+**[2 Timothy 2:3-4](/bible/2-timothy/2#v3)**  *[[59:26](https://www.youtube.com/watch?v=eNMvid6j-qk&t=3566s)]*
 
 > <sup>[3](/bible/2-timothy/2#v3)</sup> Thou therefore endure hardness, as a good soldier of Jesus Christ.
 >
@@ -339,7 +339,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 - This is not a church for a feel-good sermon; everyone who walks in the door enlists in God's army and is deployed for a spiritual war.
 
 
-**[Proverbs 24:6](/bible/proverbs/24#v6)**  *[[1:01:42](https://www.youtube.com/watch?v=eNMvid6j-qk&t=3702s)]*
+**[Proverbs 24:6](/bible/proverbs/24#v6)**  *[[1:02:27](https://www.youtube.com/watch?v=eNMvid6j-qk&t=3747s)]*
 
 > <sup>[6](/bible/proverbs/24#v6)</sup> For by wise counsel thou shalt make thy war: and in multitude of counsellors there is safety.
 
@@ -350,7 +350,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 - The small voices, the seeds dropped in you, the speeches around you are all at war with you; open your eyes to the nuances.
 
 
-**[Galatians 5:16-17](/bible/galatians/5#v16)**  *[[1:04:08](https://www.youtube.com/watch?v=eNMvid6j-qk&t=3848s)]*
+**[Galatians 5:16-17](/bible/galatians/5#v16)**  *[[1:04:33](https://www.youtube.com/watch?v=eNMvid6j-qk&t=3873s)]*
 
 > <sup>[16](/bible/galatians/5#v16)</sup> This I say then, Walk in the Spirit, and ye shall not fulfil the lust of the flesh.
 >
@@ -363,7 +363,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 - When a brother says his week was good and he went through nothing, he is not being honest; if you are not fighting, you are claiming to be better than David, Solomon and Christ.
 
 
-**[Ephesians 6:10-11,16](/bible/ephesians/6#v10)**  *[[1:07:06](https://www.youtube.com/watch?v=eNMvid6j-qk&t=4026s)]*
+**[Ephesians 6:10-11,16](/bible/ephesians/6#v10)**  *[[1:07:30](https://www.youtube.com/watch?v=eNMvid6j-qk&t=4050s)]*
 
 > <sup>[10](/bible/ephesians/6#v10)</sup> Finally, my brethren, be strong in the Lord, and in the power of his might.
 >
@@ -378,7 +378,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 - The shield of faith quenches the fiery darts shot at you from every angle, all day; that is what these rules of engagement are for.
 
 
-**[Romans 5:3-5](/bible/romans/5#v3)**  *[[1:10:50](https://www.youtube.com/watch?v=eNMvid6j-qk&t=4250s)]*
+**[Romans 5:3-5](/bible/romans/5#v3)**  *[[1:11:37](https://www.youtube.com/watch?v=eNMvid6j-qk&t=4297s)]*
 
 > <sup>[3](/bible/romans/5#v3)</sup> And not only so, but we glory in tribulations also: knowing that tribulation worketh patience;
 
@@ -397,7 +397,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 > <sup>[5](/bible/romans/5#v5)</sup> And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.
 
 
-**[Hebrews 4:15](/bible/hebrews/4#v15)**  *[[1:15:37](https://www.youtube.com/watch?v=eNMvid6j-qk&t=4537s)]*
+**[Hebrews 4:15](/bible/hebrews/4#v15)**  *[[1:15:58](https://www.youtube.com/watch?v=eNMvid6j-qk&t=4558s)]*
 
 > <sup>[15](/bible/hebrews/4#v15)</sup> For we have not an high priest which cannot be touched with the feeling of our infirmities; but was in all points tempted like as we are, yet without sin.
 
@@ -406,7 +406,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 - Your trial may be worse than another man's because the Lord is bringing you through the thought process of that sin so you can reach people outside who battle it on a higher level.
 
 
-**[Hebrews 5:14](/bible/hebrews/5#v14)**  *[[1:17:05](https://www.youtube.com/watch?v=eNMvid6j-qk&t=4625s)]*
+**[Hebrews 5:14](/bible/hebrews/5#v14)**  *[[1:17:32](https://www.youtube.com/watch?v=eNMvid6j-qk&t=4652s)]*
 
 > <sup>[14](/bible/hebrews/5#v14)</sup> But strong meat belongeth to them that are of full age, even those who by reason of use have their senses exercised to discern both good and evil.
 
@@ -415,7 +415,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 - At that level of experience you can see the battle, the punches and the knockout coming, and see Satan for what he is.
 
 
-**[1 Peter 5:8-9](/bible/1-peter/5#v8)**  *[[1:17:51](https://www.youtube.com/watch?v=eNMvid6j-qk&t=4671s)]*
+**[1 Peter 5:8-9](/bible/1-peter/5#v8)**  *[[1:18:34](https://www.youtube.com/watch?v=eNMvid6j-qk&t=4714s)]*
 
 > <sup>[8](/bible/1-peter/5#v8)</sup> Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:
 >
@@ -428,7 +428,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 - The commandments are the rules of engagement, but modern society has augmented sin, so they have to be broken down to the nuances of technology and the way sin evolves.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:19:30](https://www.youtube.com/watch?v=eNMvid6j-qk&t=4770s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:20:20](https://www.youtube.com/watch?v=eNMvid6j-qk&t=4820s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
@@ -439,7 +439,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 - The brother who says he is good every week and is the same man he was when he came in never engaged the problem.
 
 
-**[Psalms 139:23-24](/bible/psalms/139#v23)**  *[[1:21:45](https://www.youtube.com/watch?v=eNMvid6j-qk&t=4905s)]*
+**[Psalms 139:23-24](/bible/psalms/139#v23)**  *[[1:22:07](https://www.youtube.com/watch?v=eNMvid6j-qk&t=4927s)]*
 
 > <sup>[23](/bible/psalms/139#v23)</sup> Search me, O God, and know my heart: try me, and know my thoughts:
 >
@@ -452,7 +452,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 - Thoughts are not random. A thought planted today may be the setup for a sin two or five years from now; that is tactical warfare you cannot see unless you watch for it.
 
 
-**[Job 7:17-20](/bible/job/7#v17)**  *[[1:25:28](https://www.youtube.com/watch?v=eNMvid6j-qk&t=5128s)]*
+**[Job 7:17-20](/bible/job/7#v17)**  *[[1:25:56](https://www.youtube.com/watch?v=eNMvid6j-qk&t=5156s)]*
 
 > <sup>[17](/bible/job/7#v17)</sup> What is man, that thou shouldest magnify him? and that thou shouldest set thine heart upon him?
 >
@@ -469,7 +469,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 - Job could not even swallow his spit before the next trial, and Satan tests you in your sleep too; you are a mark against him and a burden to yourself, and some fall away under that burden.
 
 
-**[Proverbs 23:17](/bible/proverbs/23#v17)**  *[[1:29:24](https://www.youtube.com/watch?v=eNMvid6j-qk&t=5364s)]*
+**[Proverbs 23:17](/bible/proverbs/23#v17)**  *[[1:29:47](https://www.youtube.com/watch?v=eNMvid6j-qk&t=5387s)]*
 
 > <sup>[17](/bible/proverbs/23#v17)</sup> Let not thine heart envy sinners: but be thou in the fear of the Lord all the day long.
 
@@ -478,7 +478,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 - Write your own personal rules of engagement, the rules not to break concerning yourself: your lust, how you respond to people, your anger triggers, your marriage; write them every day and program them into your vessel.
 
 
-**[Proverbs 7:2-3](/bible/proverbs/7#v2)**  *[[1:30:23](https://www.youtube.com/watch?v=eNMvid6j-qk&t=5423s)]*
+**[Proverbs 7:2-3](/bible/proverbs/7#v2)**  *[[1:31:02](https://www.youtube.com/watch?v=eNMvid6j-qk&t=5462s)]*
 
 > <sup>[2](/bible/proverbs/7#v2)</sup> Keep my commandments, and live; and my law as the apple of thine eye.
 >
@@ -489,7 +489,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 - A journal programs the outcome you want to see, the character you want to develop; write the commandments, write your outcome, write your progress.
 
 
-**[James 1:23-24](/bible/james/1#v23)**  *[[1:33:27](https://www.youtube.com/watch?v=eNMvid6j-qk&t=5607s)]*
+**[James 1:23-24](/bible/james/1#v23)**  *[[1:33:44](https://www.youtube.com/watch?v=eNMvid6j-qk&t=5624s)]*
 
 > <sup>[23](/bible/james/1#v23)</sup> For if any be a hearer of the word, and not a doer, he is like unto a man beholding his natural face in a glass:
 >
@@ -504,7 +504,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 - He beholds himself, goes his way and straightway forgets what manner of man he was: you hear yourself in the class and forget the correction on the way home.
 
 
-**[Sirach 42:7](/bible/sirach/42#v7)**  *[[1:37:28](https://www.youtube.com/watch?v=eNMvid6j-qk&t=5848s)]*
+**[Sirach 42:7](/bible/sirach/42#v7)**  *[[1:37:57](https://www.youtube.com/watch?v=eNMvid6j-qk&t=5877s)]*
 
 > <sup>[7](/bible/sirach/42#v7)</sup> Deliver all things in number and weight; and put all in writing that thou givest out, or receivest in.
 
@@ -513,7 +513,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 - Write down every flaw, every problem, every correction, so you know what rule to put in place and can gauge it when it approaches.
 
 
-**[Proverbs 14:8](/bible/proverbs/14#v8)**  *[[1:40:21](https://www.youtube.com/watch?v=eNMvid6j-qk&t=6021s)]*
+**[Proverbs 14:8](/bible/proverbs/14#v8)**  *[[1:40:51](https://www.youtube.com/watch?v=eNMvid6j-qk&t=6051s)]*
 
 > <sup>[8](/bible/proverbs/14#v8)</sup> The wisdom of the prudent is to understand his way: but the folly of fools is deceit.
 
@@ -522,7 +522,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 - A boxer studies his own film to see where he drops his hands; study how you got knocked out, the steps, the time and the day, until you can see the punch before it comes.
 
 
-**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[1:42:45](https://www.youtube.com/watch?v=eNMvid6j-qk&t=6165s)]*
+**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[1:43:08](https://www.youtube.com/watch?v=eNMvid6j-qk&t=6188s)]*
 
 > <sup>[11](/bible/1-peter/2#v11)</sup> Dearly beloved, I beseech you as strangers and pilgrims, abstain from fleshly lusts, which war against the soul;
 
@@ -531,7 +531,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 - Fleshly lusts are more than one: pornography, prostitution, alcohol, cigarettes; they war against the soul and alter your thinking, which makes it a spiritual war.
 
 
-**[Matthew 5:28-29](/bible/matthew/5#v28)**  *[[1:43:34](https://www.youtube.com/watch?v=eNMvid6j-qk&t=6214s)]*
+**[Matthew 5:28-29](/bible/matthew/5#v28)**  *[[1:44:20](https://www.youtube.com/watch?v=eNMvid6j-qk&t=6260s)]*
 
 > <sup>[28](/bible/matthew/5#v28)</sup> But I say unto you, That whosoever looketh on a woman to lust after her hath committed adultery with her already in his heart.
 >
@@ -552,7 +552,7 @@ Reading from an on-screen search result on the key territories of the southwest 
 
 <div class="reading">
 
-Reading from an article on phones as extensions of the mind  *[[1:51:03](https://www.youtube.com/watch?v=eNMvid6j-qk&t=6663s)]*
+Reading from an article on phones as extensions of the mind  *[[1:51:06](https://www.youtube.com/watch?v=eNMvid6j-qk&t=6666s)]*
 
 > I have many fond memories of many things, but when I want to really remember things, I whip up my phone or computer. This probably isn't an accident, but maybe it's not the disaster we think it is either. I've been thinking about this differently lately. What if our phones aren't just devices we use, but actual extensions of our cognitive systems?
 
@@ -591,7 +591,7 @@ Reading from an article on phones as extensions of the mind  *[[1:51:03](https:/
 </div>
 
 
-**[1 Corinthians 15:33](/bible/1-corinthians/15#v33)**  *[[1:57:29](https://www.youtube.com/watch?v=eNMvid6j-qk&t=7049s)]*
+**[1 Corinthians 15:33](/bible/1-corinthians/15#v33)**  *[[1:57:39](https://www.youtube.com/watch?v=eNMvid6j-qk&t=7059s)]*
 
 > <sup>[33](/bible/1-corinthians/15#v33)</sup> Be not deceived: evil communications corrupt good manners.
 
@@ -602,7 +602,7 @@ Reading from an article on phones as extensions of the mind  *[[1:51:03](https:/
 - Scroll only with intention, a topic, a class to teach, a subject to study, within a time limit, or the feed will steer you where you did not want to go.
 
 
-**[Psalms 4:4](/bible/psalms/4#v4)**  *[[2:00:50](https://www.youtube.com/watch?v=eNMvid6j-qk&t=7250s)]*
+**[Psalms 4:4](/bible/psalms/4#v4)**  *[[2:01:33](https://www.youtube.com/watch?v=eNMvid6j-qk&t=7293s)]*
 
 > <sup>[4](/bible/psalms/4#v4)</sup> Stand in awe, and sin not: commune with your own heart upon your bed, and be still. Selah.
 
@@ -613,7 +613,7 @@ Reading from an article on phones as extensions of the mind  *[[1:51:03](https:/
 - Fall asleep scrolling and whatever spirit was in the phone enters your dreams; fall asleep with the scriptures or a class playing and the teaching is in your dreams instead.
 
 
-**[James 4:1](/bible/james/4#v1)**  *[[2:04:45](https://www.youtube.com/watch?v=eNMvid6j-qk&t=7485s)]*
+**[James 4:1](/bible/james/4#v1)**  *[[2:05:23](https://www.youtube.com/watch?v=eNMvid6j-qk&t=7523s)]*
 
 > <sup>[1](/bible/james/4#v1)</sup> From whence come wars and fightings among you? come they not hence, even of your lusts that war in your members?
 
@@ -624,7 +624,7 @@ Reading from an article on phones as extensions of the mind  *[[1:51:03](https:/
 - Know your own triggers and document them: the day, the hour and the angle a fight always comes from, so a plan is in place when it comes.
 
 
-**[Colossians 3:5](/bible/colossians/3#v5)**  *[[2:06:11](https://www.youtube.com/watch?v=eNMvid6j-qk&t=7571s)]*
+**[Colossians 3:5](/bible/colossians/3#v5)**  *[[2:06:33](https://www.youtube.com/watch?v=eNMvid6j-qk&t=7593s)]*
 
 > <sup>[5](/bible/colossians/3#v5)</sup> Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry:
 
@@ -633,7 +633,7 @@ Reading from an article on phones as extensions of the mind  *[[1:51:03](https:/
 - Whatever member is in you, sexual or anger, is the cause of the contention in the marriage; identify what in you keeps the marriage stagnant.
 
 
-**[Ephesians 4:3](/bible/ephesians/4#v3)**  *[[2:07:39](https://www.youtube.com/watch?v=eNMvid6j-qk&t=7659s)]*
+**[Ephesians 4:3](/bible/ephesians/4#v3)**  *[[2:08:22](https://www.youtube.com/watch?v=eNMvid6j-qk&t=7702s)]*
 
 > <sup>[3](/bible/ephesians/4#v3)</sup> Endeavouring to keep the unity of the Spirit in the bond of peace.
 
@@ -642,7 +642,7 @@ Reading from an article on phones as extensions of the mind  *[[1:51:03](https:/
 - Endeavour means fight, to keep the unity of the spirit in the bond of peace; know what was whispered into your thoughts that you agreed to bring to your spouse.
 
 
-**[Ephesians 5:23](/bible/ephesians/5#v23)**  *[[2:10:40](https://www.youtube.com/watch?v=eNMvid6j-qk&t=7840s)]*
+**[Ephesians 5:23](/bible/ephesians/5#v23)**  *[[2:11:06](https://www.youtube.com/watch?v=eNMvid6j-qk&t=7866s)]*
 
 > <sup>[23](/bible/ephesians/5#v23)</sup> For the husband is the head of the wife, even as Christ is the head of the church: and he is the saviour of the body.
 
@@ -736,7 +736,7 @@ Reading from an on-screen list of what can go wrong when a wife approaches her h
 </div>
 
 
-**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[2:16:20](https://www.youtube.com/watch?v=eNMvid6j-qk&t=8180s)]*
+**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[2:17:21](https://www.youtube.com/watch?v=eNMvid6j-qk&t=8241s)]*
 
 > <sup>[7](/bible/1-peter/3#v7)</sup> Likewise, ye husbands, dwell with them according to knowledge, giving honour unto the wife, as unto the weaker vessel, and as being heirs together of the grace of life; that your prayers be not hindered.
 
@@ -808,7 +808,7 @@ Reading from an on-screen list of what to expect from the weaker vessel in a con
 </div>
 
 
-**[Proverbs 13:10](/bible/proverbs/13#v10)**  *[[2:21:46](https://www.youtube.com/watch?v=eNMvid6j-qk&t=8506s)]*
+**[Proverbs 13:10](/bible/proverbs/13#v10)**  *[[2:21:58](https://www.youtube.com/watch?v=eNMvid6j-qk&t=8518s)]*
 
 > <sup>[10](/bible/proverbs/13#v10)</sup> Only by pride cometh contention: but with the well advised is wisdom.
 
@@ -817,7 +817,7 @@ Reading from an on-screen list of what to expect from the weaker vessel in a con
 - The well-advised has wisdom: I may be right, but to keep the peace I will suffer wrongfully and let the Lord intervene, as he did for Sarah with Abraham.
 
 
-**[Ephesians 5:33](/bible/ephesians/5#v33)**  *[[2:23:10](https://www.youtube.com/watch?v=eNMvid6j-qk&t=8590s)]*
+**[Ephesians 5:33](/bible/ephesians/5#v33)**  *[[2:24:32](https://www.youtube.com/watch?v=eNMvid6j-qk&t=8672s)]*
 
 > <sup>[33](/bible/ephesians/5#v33)</sup> Nevertheless let every one of you in particular so love his wife even as himself; and the wife see that she reverence her husband.
 
@@ -828,7 +828,7 @@ Reading from an on-screen list of what to expect from the weaker vessel in a con
 - Brothers show appreciation with affection, a kiss, a word that she looks nice; a woman was made to please her husband, and being told she does gives her purpose and joy.
 
 
-**[James 1:19-20](/bible/james/1#v19)**  *[[2:26:07](https://www.youtube.com/watch?v=eNMvid6j-qk&t=8767s)]*
+**[James 1:19-20](/bible/james/1#v19)**  *[[2:26:26](https://www.youtube.com/watch?v=eNMvid6j-qk&t=8786s)]*
 
 > <sup>[19](/bible/james/1#v19)</sup> Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath:
 >
@@ -839,7 +839,7 @@ Reading from an on-screen list of what to expect from the weaker vessel in a con
 - Meditate on the response: is it profitable, is it beneficial; the wrath of man works not the righteousness of God.
 
 
-**[Proverbs 21:5](/bible/proverbs/21#v5)**  *[[2:27:52](https://www.youtube.com/watch?v=eNMvid6j-qk&t=8872s)]*
+**[Proverbs 21:5](/bible/proverbs/21#v5)**  *[[2:28:32](https://www.youtube.com/watch?v=eNMvid6j-qk&t=8912s)]*
 
 > <sup>[5](/bible/proverbs/21#v5)</sup> The thoughts of the diligent tend only to plenteousness; but of every one that is hasty only to want.
 
@@ -848,7 +848,7 @@ Reading from an on-screen list of what to expect from the weaker vessel in a con
 - Husband and wife think about money differently, so it has to be communicated: saving on one side, her needs on the other; one brother's long trouble ended when he gave his wife money to get her nails done.
 
 
-**[Proverbs 25:28](/bible/proverbs/25#v28)**  *[[2:30:06](https://www.youtube.com/watch?v=eNMvid6j-qk&t=9006s)]*
+**[Proverbs 25:28](/bible/proverbs/25#v28)**  *[[2:30:34](https://www.youtube.com/watch?v=eNMvid6j-qk&t=9034s)]*
 
 > <sup>[28](/bible/proverbs/25#v28)</sup> He that hath no rule over his own spirit is like a city that is broken down, and without walls.
 
@@ -857,7 +857,7 @@ Reading from an on-screen list of what to expect from the weaker vessel in a con
 - Both know exactly what to say to break the other; rule your mouth.
 
 
-**[Ephesians 4:31-32](/bible/ephesians/4#v31)**  *[[2:30:54](https://www.youtube.com/watch?v=eNMvid6j-qk&t=9054s)]*
+**[Ephesians 4:31-32](/bible/ephesians/4#v31)**  *[[2:31:45](https://www.youtube.com/watch?v=eNMvid6j-qk&t=9105s)]*
 
 > <sup>[31](/bible/ephesians/4#v31)</sup> Let all bitterness, and wrath, and anger, and clamour, and evil speaking, be put away from you, with all malice:
 >
@@ -868,7 +868,7 @@ Reading from an on-screen list of what to expect from the weaker vessel in a con
 - Bringing up a past situation in an argument shows you never grew from it and were waiting to use it; that is why the love and affection never came; be kind one to another.
 
 
-**[Philippians 2:4](/bible/philippians/2#v4)**  *[[2:32:35](https://www.youtube.com/watch?v=eNMvid6j-qk&t=9155s)]*
+**[Philippians 2:4](/bible/philippians/2#v4)**  *[[2:33:01](https://www.youtube.com/watch?v=eNMvid6j-qk&t=9181s)]*
 
 > <sup>[4](/bible/philippians/2#v4)</sup> Look not every man on his own things, but every man also on the things of others.
 
@@ -877,7 +877,7 @@ Reading from an on-screen list of what to expect from the weaker vessel in a con
 - Give her the space and rest to stabilise her mind and be her best for you; and sisters, think on the husband's burdens too, the work and the bills men do not talk about.
 
 
-**[1 Corinthians 7:3](/bible/1-corinthians/7#v3)**  *[[2:35:00](https://www.youtube.com/watch?v=eNMvid6j-qk&t=9300s)]*
+**[1 Corinthians 7:3](/bible/1-corinthians/7#v3)**  *[[2:35:38](https://www.youtube.com/watch?v=eNMvid6j-qk&t=9338s)]*
 
 > <sup>[3](/bible/1-corinthians/7#v3)</sup> Let the husband render unto the wife due benevolence: and likewise also the wife unto the husband.
 
@@ -888,7 +888,7 @@ Reading from an on-screen list of what to expect from the weaker vessel in a con
 
 ## In Closing
 
-*[[2:36:40](https://www.youtube.com/watch?v=eNMvid6j-qk&t=9400s)]* There are rules of engagement in every aspect of life, every direction, every thought that filters through your mind: what somebody said, why they said it, what response it was trying to get from me, how Satan is moving and what he is planning for the future. Write it down, study it, acknowledge it, and fight.
+*[[2:36:49](https://www.youtube.com/watch?v=eNMvid6j-qk&t=9409s)]* There are rules of engagement in every aspect of life, every direction, every thought that filters through your mind: what somebody said, why they said it, what response it was trying to get from me, how Satan is moving and what he is planning for the future. Write it down, study it, acknowledge it, and fight.
 
 ## Announcements & References
 

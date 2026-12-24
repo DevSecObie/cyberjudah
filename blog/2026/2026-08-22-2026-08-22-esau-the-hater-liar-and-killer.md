@@ -73,7 +73,7 @@ The liars.
 
 <div class="reading">
 
-Reading from an image on the Black Panthers and the KKK  *[[11:25](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=685s)]*
+Reading from an image on the Black Panthers and the KKK  *[[11:27](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=687s)]*
 
 > Never forget that the Black Panthers, a group formed to protect black people from the KKK, were dismantled by the US government while the KKK still exists today.
 
@@ -87,7 +87,7 @@ Reading from an image on the Black Panthers and the KKK  *[[11:25](https://www.y
 
 <div class="reading">
 
-Reading from an image of America's largest hate groups  *[[13:01](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=781s)]*
+Reading from an image of America's largest hate groups  *[[13:00](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=780s)]*
 
 > America's largest hate groups. Number one, Proud Boys, Nation of Islam.
 >
@@ -133,7 +133,7 @@ Reading from an article on Heidi Beirich and the SPLC  *[[17:29](https://www.you
 
 </div>
 
-**[2 Corinthians 13:8](/bible/2-corinthians/13#v8)**  *[[21:43](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=1303s)]*
+**[2 Corinthians 13:8](/bible/2-corinthians/13#v8)**  *[[21:48](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=1308s)]*
 
 > <sup>[8](/bible/2-corinthians/13#v8)</sup> For we can do nothing against the truth, but for the truth.
 
@@ -145,7 +145,7 @@ Reading from an article on Heidi Beirich and the SPLC  *[[17:29](https://www.you
 
 <div class="reading">
 
-Reading from the article from the New York Post  *[[22:36](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=1356s)]*
+Reading from the article from the New York Post  *[[22:45](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=1365s)]*
 
 > Hooded one-legged imperial wizard, true believer, and cleaning lady who show no signs of reform.
 
@@ -165,7 +165,7 @@ Reading from the article from the New York Post  *[[22:36](https://www.youtube.c
 
 <div class="reading">
 
-Reading from the Birmingham Post-Herald  *[[25:27](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=1527s)]*
+Reading from the Birmingham Post-Herald  *[[25:36](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=1536s)]*
 
 > Bomb blast kills four children, injures 17 at church here.
 
@@ -189,7 +189,7 @@ Reading from an image of massacres of black populations  *[[26:30](https://www.y
 
 </div>
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[28:11](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=1691s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[28:23](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=1703s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -215,7 +215,7 @@ Reading from an article on the Head of Christ  *[[33:11](https://www.youtube.com
 
 <div class="reading">
 
-Reading from a search on how many black people the Ku Klux Klan has killed since 1900  *[[34:31](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=2071s)]*
+Reading from a search on how many black people the Ku Klux Klan has killed since 1900  *[[34:30](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=2070s)]*
 
 > How many black people has the Ku Klux Klan killed since 1900?
 >
@@ -229,7 +229,7 @@ Reading from a search on how many black people the Ku Klux Klan has killed since
 
 </div>
 
-**[Psalms 58:3](/bible/psalms/58#v3)**  *[[45:26](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=2726s)]*
+**[Psalms 58:3](/bible/psalms/58#v3)**  *[[46:37](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=2797s)]*
 
 > <sup>[3](/bible/psalms/58#v3)</sup> The wicked are estranged from the womb: they go astray as soon as they be born, speaking lies.
 
@@ -251,7 +251,7 @@ Reading from image number 17  *[[1:00:19](https://www.youtube.com/watch?v=0yyd-1
 
 </div>
 
-**[Habakkuk 2:4](/bible/habakkuk/2#v4)**  *[[1:00:52](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=3652s)]*
+**[Habakkuk 2:4](/bible/habakkuk/2#v4)**  *[[1:01:28](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=3688s)]*
 
 > <sup>[4](/bible/habakkuk/2#v4)</sup> Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.
 
@@ -263,7 +263,7 @@ Reading from image number 17  *[[1:00:19](https://www.youtube.com/watch?v=0yyd-1
 
 <div class="reading">
 
-Reading from image number 18, the Nolan Wells audio with the time stamps and the wording  *[[1:03:15](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=3795s)]*
+Reading from image number 18, the Nolan Wells audio with the time stamps and the wording  *[[1:03:26](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=3806s)]*
 
 > Oh, you killed him. He's already dead. Is he dead? Yeah. Yells Nolan. Oh my god. Nolan, wake up. Inaudible but clear. Wyatt, get up. Well, get wake up. Get the f up. Damn it, Bart. No. No. Really dead now.
 
@@ -275,7 +275,7 @@ Reading from image number 18, the Nolan Wells audio with the time stamps and the
 
 </div>
 
-**[Romans 10:17](/bible/romans/10#v17)**  *[[1:07:43](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=4063s)]*
+**[Romans 10:17](/bible/romans/10#v17)**  *[[1:08:23](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=4103s)]*
 
 > <sup>[17](/bible/romans/10#v17)</sup> So then faith cometh by hearing, and hearing by the word of God.
 
@@ -285,7 +285,7 @@ Reading from image number 18, the Nolan Wells audio with the time stamps and the
 
 - You want to increase your faith, stop being full of yourself. Things you do not understand, write them down. You should have a page you just call questions. Every time you notice something you do not understand, write it down. That way when the time comes, you are in a position where you can ask questions. We are not going to answer all the questions in one day, but at least you always have something. That is how you grow.
 
-**[Ephesians 6:16](/bible/ephesians/6#v16)**  *[[1:10:07](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=4207s)]*
+**[Ephesians 6:16](/bible/ephesians/6#v16)**  *[[1:10:52](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=4252s)]*
 
 > <sup>[16](/bible/ephesians/6#v16)</sup> Above all, taking the shield of faith, wherewith ye shall be able to quench all the fiery darts of the wicked.
 
@@ -297,7 +297,7 @@ Reading from image number 18, the Nolan Wells audio with the time stamps and the
 
 - And is there an s at the end of darts? Yes. So that means there are going to be many trials, not one. And each one of them is aiming not only to kill you but to make it seem as though you never existed. So right now, while the pressure is not on the level where it is going to be, study hard, build up your faith, prepare yourself for your trials, because there are going to be many.
 
-**[Zechariah 5:1-3](/bible/zechariah/5#v1)**  *[[1:14:18](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=4458s)]*
+**[Zechariah 5:1-3](/bible/zechariah/5#v1)**  *[[1:15:03](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=4503s)]*
 
 > <sup>[1](/bible/zechariah/5#v1)</sup> Then I turned, and lifted up mine eyes, and looked, and behold a flying roll.
 >
@@ -335,7 +335,7 @@ Reading from an image on Venezuela's oil  *[[1:20:55](https://www.youtube.com/wa
 
 </div>
 
-**[Jeremiah 22:13](/bible/jeremiah/22#v13)**  *[[1:25:09](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=5109s)]*
+**[Jeremiah 22:13](/bible/jeremiah/22#v13)**  *[[1:25:42](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=5142s)]*
 
 > <sup>[13](/bible/jeremiah/22#v13)</sup> Woe unto him that buildeth his house by unrighteousness, and his chambers by wrong; that useth his neighbour’s service without wages, and giveth him not for his work;
 
@@ -393,7 +393,7 @@ Reading from the definition pulled up on the screen  *[[1:32:25](https://www.you
 
 </div>
 
-**[Psalms 137:7](/bible/psalms/137#v7)**  *[[1:33:47](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=5627s)]*
+**[Psalms 137:7](/bible/psalms/137#v7)**  *[[1:34:29](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=5669s)]*
 
 > <sup>[7](/bible/psalms/137#v7)</sup> Remember, O Lord, the children of Edom in the day of Jerusalem; who said, Rase it, rase it, even to the foundation thereof.
 
@@ -405,7 +405,7 @@ Reading from the definition pulled up on the screen  *[[1:32:25](https://www.you
 
 <div class="reading">
 
-Reading from *Christianity's death toll*, continued  *[[1:36:04](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=5764s)]*
+Reading from *Christianity's death toll*, continued  *[[1:36:32](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=5792s)]*
 
 > These actions have resulted in untold sufferings and loss of life. This post seeks to critically examine the death tolls associated with Christianity's direct and indirect actions, placing them with their historical context and exploring the moral and ethical implications of such a legacy.
 
@@ -415,7 +415,7 @@ Reading from *Christianity's death toll*, continued  *[[1:36:04](https://www.you
 
 </div>
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:40:37](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=6037s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:40:48](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=6048s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -451,7 +451,7 @@ Reading from article number 27, on how Jewish people got the land of Israel from
 
 </div>
 
-**[Psalms 50:16-20](/bible/psalms/50#v16)**  *[[1:46:17](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=6377s)]*
+**[Psalms 50:16-20](/bible/psalms/50#v16)**  *[[1:47:09](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=6429s)]*
 
 > <sup>[16](/bible/psalms/50#v16)</sup> But unto the wicked God saith, What hast thou to do to declare my statutes, or that thou shouldest take my covenant in thy mouth?
 >
@@ -481,7 +481,7 @@ Reading from article number 27, on how Jewish people got the land of Israel from
 
     The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he? Who is running the earth? Who has military bases all over the world? Whose money is the money you must do business with? The so-called white man, Esau. Who has power to go to another country, take out their leader and bring him to their own country, and nothing happens to them? They did that in Libya. They did that recently in Haiti, they killed the president. He did not want the COVID vaccine, and he had just come from a meeting in Turkey with Russian officials and struck a deal with Russia to make Haiti what it is supposed to be. Two months after that: no, you have to go. And he covereth the faces of the judges thereof: who are the judges? We are. And our faces are covered because we are not known. You can see it on the walls of those churches in Russia, in Romania: you still have the black images that we left behind. But when they paint a new picture they paint it white. That is how they covered the face of the judges. All their movies, everything is always white. But in the Bible the judges are black.
 
-**[Malachi 1:1-4](/bible/malachi/1#v1)**  *[[1:50:14](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=6614s)]*
+**[Malachi 1:1-4](/bible/malachi/1#v1)**  *[[1:50:27](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=6627s)]*
 
 - The burden of the word of the Lord to Israel by Malachi.
 
@@ -499,7 +499,7 @@ Reading from article number 27, on how Jewish people got the land of Israel from
 >
 > <sup>[4](/bible/malachi/1#v4)</sup> Whereas Edom saith, We are impoverished, but we will return and build the desolate places; thus saith the Lord of hosts, They shall build, but I will throw down; and they shall call them, The border of wickedness, and, The people against whom the Lord hath indignation for ever.
 
-**[Luke 4:5-6](/bible/luke/4#v5)**  *[[1:52:03](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=6723s)]*
+**[Luke 4:5-6](/bible/luke/4#v5)**  *[[1:53:04](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=6784s)]*
 
 > <sup>[5](/bible/luke/4#v5)</sup> And the devil, taking him up into an high mountain, shewed unto him all the kingdoms of the world in a moment of time.
 >
@@ -509,7 +509,7 @@ Reading from article number 27, on how Jewish people got the land of Israel from
 
 - And the devil said unto him, All this power will I give thee, and the glory of them: for that is delivered unto me; and to whomsoever I will I give it. So the devil has power on this earth, because the Lord delivered this power to him, and on this earth he gives it to whoever he wants. And guess who said, I will take it? Who took the knee? Those cavemen. They were sitting in a cave. We are just their dogs, that is why they love dogs so much, that was the only friend they had. And they looked at us, nice castles, living the life, and said, we want that too. And the devil said, you do? I can give it to you. All you have to do is take a knee. And they said, what do we have to lose?
 
-**[Revelation 13:2](/bible/revelation/13#v2)**  *[[1:54:38](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=6878s)]*
+**[Revelation 13:2](/bible/revelation/13#v2)**  *[[1:54:49](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=6889s)]*
 
 > <sup>[2](/bible/revelation/13#v2)</sup> And the beast which I saw was like unto a leopard, and his feet were as the feet of a bear, and his mouth as the mouth of a lion: and the dragon gave him his power, and his seat, and great authority.
 
@@ -517,7 +517,7 @@ Reading from article number 27, on how Jewish people got the land of Israel from
 
 - However, at face value, remember the scripture says he speaks as a lamb but was really the dragon. So he has to put on that mask. No, we are God's people, we have churches we go to. No. Your churches do not represent God at all, because your churches are oppressing God's people. Until today you are doing the same thing.
 
-**[Genesis 4:3-8](/bible/genesis/4#v3)**  *[[1:58:32](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=7112s)]*
+**[Genesis 4:3-8](/bible/genesis/4#v3)**  *[[1:58:44](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=7124s)]*
 
 > <sup>[3](/bible/genesis/4#v3)</sup> And in process of time it came to pass, that Cain brought of the fruit of the ground an offering unto the Lord.
 >
@@ -543,7 +543,7 @@ Reading from article number 27, on how Jewish people got the land of Israel from
 
 - And Cain talked with Abel his brother: and it came to pass, when they were in the field, that Cain rose up against Abel his brother, and slew him. So Cain killed his brother instead of following God's instruction. It is the same thing today. They hate us because they are not us and they can never be us. No matter how much they try to replace us, they can create a thousand churches, create a thousand doctrines, they can never replace us, because the word is sealed, signed, delivered. We are the chosen people. We are the Israelites the Bible speaks of, and the world belongs to us, and we are going to own this land.
 
-**[Obadiah 1:9-14](/bible/obadiah/1#v9)**  *[[2:03:26](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=7406s)]*
+**[Obadiah 1:9-14](/bible/obadiah/1#v9)**  *[[2:03:48](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=7428s)]*
 
 > <sup>[9](/bible/obadiah/1#v9)</sup> And thy mighty men, O Teman, shall be dismayed, to the end that every one of the mount of Esau may be cut off by slaughter.
 >
@@ -569,13 +569,13 @@ Reading from article number 27, on how Jewish people got the land of Israel from
 
 - Neither shouldest thou have stood in the crossway, to cut off those of his that did escape; neither shouldest thou have delivered up those of his that did remain in the day of distress. They would not even allow some of us to escape. The Babylonians did not see us, we are trying to escape, and they are saying, no, no, they are right here. They cut us off. They are partakers with thieves and killers. So when another nation came against us they were right there with them. The enemy of my enemy is my friend. That is what they did. And that goes right back to the definition of pogrom.
 
-**[Jeremiah 49:7](/bible/jeremiah/49#v7)**  *[[2:06:43](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=7603s)]*
+**[Jeremiah 49:7](/bible/jeremiah/49#v7)**  *[[2:06:50](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=7610s)]*
 
 > <sup>[7](/bible/jeremiah/49#v7)</sup> Concerning Edom, thus saith the Lord of hosts; Is wisdom no more in Teman? is counsel perished from the prudent? is their wisdom vanished?
 
 - Concerning Edom, thus saith the Lord of hosts; Is wisdom no more in Teman? is counsel perished from the prudent? is their wisdom vanished? So this is concerning Edom.
 
-**[Jeremiah 49:9-10](/bible/jeremiah/49#v9)**  *[[2:07:27](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=7647s)]*
+**[Jeremiah 49:9-10](/bible/jeremiah/49#v9)**  *[[2:07:04](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=7624s)]*
 
 > <sup>[9](/bible/jeremiah/49#v9)</sup> If grapegatherers come to thee, would they not leave some gleaning grapes? if thieves by night, they will destroy till they have enough.
 >
@@ -599,7 +599,7 @@ Reading from the Talmud, on the screen  *[[2:16:40](https://www.youtube.com/watc
 
 </div>
 
-**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[2:17:34](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=8254s)]*
+**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[2:18:03](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=8283s)]*
 
 > <sup>[4](/bible/2-corinthians/11#v4)</sup> For if he that cometh preacheth another Jesus, whom we have not preached, or if ye receive another spirit, which ye have not received, or another gospel, which ye have not accepted, ye might well bear with him.
 
@@ -609,13 +609,13 @@ Reading from the Talmud, on the screen  *[[2:16:40](https://www.youtube.com/watc
 
 - Or another gospel. Because the moment you accept white Jesus, guess what, you get another gospel. Refuse that doctrine if you want to save your soul, because you cannot enter the kingdom of God as a member of any of the Christian sects or cults. Those are cults, because you are following a doctrine that you cannot biblically prove. But they want to say we are in a cult.
 
-**[Zechariah 5:4](/bible/zechariah/5#v4)**  *[[2:19:10](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=8350s)]*
+**[Zechariah 5:4](/bible/zechariah/5#v4)**  *[[2:19:50](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=8390s)]*
 
 > <sup>[4](/bible/zechariah/5#v4)</sup> I will bring it forth, saith the Lord of hosts, and it shall enter into the house of the thief, and into the house of him that sweareth falsely by my name: and it shall remain in the midst of his house, and shall consume it with the timber thereof and the stones thereof.
 
 - I will bring it forth, saith the Lord of hosts, and it shall enter into the house of the thief, and into the house of him that sweareth falsely by my name: and it shall remain in the midst of his house, and shall consume it with the timber thereof and the stones thereof. So the chariots are going to enter into the house of the thief. And into the house of him that sweareth falsely by my name. Are they not swearing falsely by the Lord's name? We saw that already. They stole the land and they claim they are Jews. They claim they are Christians.
 
-**[Ezekiel 36:5](/bible/ezekiel/36#v5)**  *[[2:20:03](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=8403s)]*
+**[Ezekiel 36:5](/bible/ezekiel/36#v5)**  *[[2:20:34](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=8434s)]*
 
 > <sup>[5](/bible/ezekiel/36#v5)</sup> Therefore thus saith the Lord God; Surely in the fire of my jealousy have I spoken against the residue of the heathen, and against all Idumea, which have appointed my land into their possession with the joy of all their heart, with despiteful minds, to cast it out for a prey.
 
@@ -625,7 +625,7 @@ Reading from the Talmud, on the screen  *[[2:16:40](https://www.youtube.com/watc
 
 - And until you do, like the scripture says, if I forget thee, O Jerusalem, let my right hand forget her cunning, if I do not remember thee, let my tongue cleave to the roof of my mouth. This is why we cannot speak truth. This is why we cannot do the work of the Lord, because there is no way you can do the work of the Lord as a Catholic. You cannot do the work of the Lord as a Baptist, as a Presbyterian, as an Episcopalian. You must know that you are an Israelite, and you must return to the laws, statutes and commandments, and rebuke those who have taken your place. You should be angry that somebody is walking on this earth pretending to be you, benefiting from your name, while you are being called out of your name.
 
-**[Amos 1:11](/bible/amos/1#v11)**  *[[2:21:52](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=8512s)]*
+**[Amos 1:11](/bible/amos/1#v11)**  *[[2:22:25](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=8545s)]*
 
 > <sup>[11](/bible/amos/1#v11)</sup> Thus saith the Lord; For three transgressions of Edom, and for four, I will not turn away the punishment thereof; because he did pursue his brother with the sword, and did cast off all pity, and his anger did tear perpetually, and he kept his wrath for ever:
 
@@ -635,7 +635,7 @@ Reading from the Talmud, on the screen  *[[2:16:40](https://www.youtube.com/watc
 
 - And his anger did tear perpetually. How long? Perpetually.
 
-**[Habakkuk 1:4](/bible/habakkuk/1#v4)**  *[[2:27:02](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=8822s)]*
+**[Habakkuk 1:4](/bible/habakkuk/1#v4)**  *[[2:27:31](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=8851s)]*
 
 > <sup>[4](/bible/habakkuk/1#v4)</sup> Therefore the law is slacked, and judgment doth never go forth: for the wicked doth compass about the righteous; therefore wrong judgment proceedeth.
 
@@ -643,7 +643,7 @@ Reading from the Talmud, on the screen  *[[2:16:40](https://www.youtube.com/watc
 
 - For the wicked doth compass about the righteous; therefore wrong judgment proceedeth. So when you look at the justice system you can understand who is controlling it. The wicked. Like the Bible said, the earth is given into the hand of the wicked. Therefore we can never have righteous judgment.
 
-**[Wisdom of Solomon 12:10-11](/bible/wisdom-of-solomon/12#v10)**  *[[2:30:54](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=9054s)]*
+**[Wisdom of Solomon 12:10-11](/bible/wisdom-of-solomon/12#v10)**  *[[2:31:16](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=9076s)]*
 
 > <sup>[10](/bible/wisdom-of-solomon/12#v10)</sup> But executing thy judgments upon them by little and little, thou gavest them place of repentance, not being ignorant that they were a naughty generation, and that their malice was bred in them, and that their cogitation would never be changed.
 >
@@ -655,7 +655,7 @@ Reading from the Talmud, on the screen  *[[2:16:40](https://www.youtube.com/watc
 
 - For it was a cursed seed from the beginning; neither didst thou for fear of any man give them pardon for those things wherein they sinned. It was a cursed seed from when? From the beginning. God knows who he made. And there is no forgiveness for Esau. He cannot change. There is no forgiveness for him. So stop trying to save him.
 
-**[Genesis 27:41](/bible/genesis/27#v41)**  *[[2:32:39](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=9159s)]*
+**[Genesis 27:41](/bible/genesis/27#v41)**  *[[2:33:27](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=9207s)]*
 
 > <sup>[41](/bible/genesis/27#v41)</sup> And Esau hated Jacob because of the blessing wherewith his father blessed him: and Esau said in his heart, The days of mourning for my father are at hand; then will I slay my brother Jacob.
 
@@ -677,7 +677,7 @@ Reading from a search on the cop in Florida who said he did not know why he shot
 
 </div>
 
-**[Ezekiel 35:1-6](/bible/ezekiel/35#v1)**  *[[2:35:50](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=9350s)]*
+**[Ezekiel 35:1-6](/bible/ezekiel/35#v1)**  *[[2:36:07](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=9367s)]*
 
 > <sup>[1](/bible/ezekiel/35#v1)</sup> Moreover the word of the Lord came unto me, saying,
 >
@@ -701,7 +701,7 @@ Reading from a search on the cop in Florida who said he did not know why he shot
 
 - Therefore, as I live, saith the Lord God, I will prepare thee unto blood, and blood shall pursue thee: sith thou hast not hated blood, even blood shall pursue thee. So since Esau does not hate blood, he is going to bathe in blood. That is why his blood is going to be from the horse's hoof to the bridle. It is going to flow like a river. You think you are going to kill God's people and nothing is going to happen to you?
 
-**[2 Thessalonians 2:3-4](/bible/2-thessalonians/2#v3)**  *[[2:38:02](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=9482s)]*
+**[2 Thessalonians 2:3-4](/bible/2-thessalonians/2#v3)**  *[[2:38:48](https://www.youtube.com/watch?v=0yyd-1tBSXU&t=9528s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 

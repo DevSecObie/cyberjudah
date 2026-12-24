@@ -24,7 +24,7 @@ The class covers the rise of Haiti after ruin, exploring the history and biblica
 
 ## Scriptures Opened
 
-**[Psalms 19:1-14](/bible/psalms/19#v1)**  *[[6:40](https://www.youtube.com/watch?v=pZs5reAzxi4&t=400s)]*
+**[Psalms 19:1-14](/bible/psalms/19#v1)**  *[[6:43](https://www.youtube.com/watch?v=pZs5reAzxi4&t=403s)]*
 
 > <sup>[1](/bible/psalms/19#v1)</sup> The heavens declare the glory of God; and the firmament sheweth his handywork.
 >
@@ -52,7 +52,7 @@ The class covers the rise of Haiti after ruin, exploring the history and biblica
 
 - The heavens declare the glory of God and the firmament shows His handiwork.
 
-**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[17:00](https://www.youtube.com/watch?v=pZs5reAzxi4&t=1020s)]*
+**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[17:44](https://www.youtube.com/watch?v=pZs5reAzxi4&t=1064s)]*
 
 > <sup>[29](/bible/deuteronomy/33#v29)</sup> Happy art thou, O Israel: who is like unto thee, O people saved by the Lord, the shield of thy help, and who is the sword of thy excellency! and thine enemies shall be found liars unto thee; and thou shalt tread upon their high places.
 
@@ -82,7 +82,7 @@ Reading from *Bulgarian Monasteries*  *[[18:39](https://www.youtube.com/watch?v=
 
 <div class="reading">
 
-Reading from *The Lost Tribes, a Myth: Suggestions Towards Rewriting Hebrew History* by Allan H. Godbey, PhD (Duke University Press, 1930)  *[[22:31](https://www.youtube.com/watch?v=pZs5reAzxi4&t=1351s)]*
+Reading from *The Lost Tribes, a Myth: Suggestions Towards Rewriting Hebrew History* by Allan H. Godbey, PhD (Duke University Press, 1930)  *[[23:04](https://www.youtube.com/watch?v=pZs5reAzxi4&t=1384s)]*
 
 > Yemen Jews and Falashas, Berber, Moorish, and Negro Jews.
 
@@ -110,25 +110,25 @@ Reading from *The Lost Tribes, a Myth: Suggestions Towards Rewriting Hebrew Hist
 
 </div>
 
-**[Job 11:6](/bible/job/11#v6)**  *[[26:30](https://www.youtube.com/watch?v=pZs5reAzxi4&t=1590s)]*
+**[Job 11:6](/bible/job/11#v6)**  *[[26:48](https://www.youtube.com/watch?v=pZs5reAzxi4&t=1608s)]*
 
 > <sup>[6](/bible/job/11#v6)</sup> And that he would shew thee the secrets of wisdom, that they are double to that which is! Know therefore that God exacteth of thee less than thine iniquity deserveth.
 
 - The secrets of wisdom are double to that which is, and God exacts less punishment than Israel's iniquity deserves.
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[29:17](https://www.youtube.com/watch?v=pZs5reAzxi4&t=1757s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[29:25](https://www.youtube.com/watch?v=pZs5reAzxi4&t=1765s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
 - Israel will serve their enemies if they do not obey God's commandments.
 
-**[Deuteronomy 28:23](/bible/deuteronomy/28#v23)**  *[[30:17](https://www.youtube.com/watch?v=pZs5reAzxi4&t=1817s)]*
+**[Deuteronomy 28:23](/bible/deuteronomy/28#v23)**  *[[30:22](https://www.youtube.com/watch?v=pZs5reAzxi4&t=1822s)]*
 
 > <sup>[23](/bible/deuteronomy/28#v23)</sup> And thy heaven that is over thy head shall be brass, and the earth that is under thee shall be iron.
 
 - The sky would hold back its rain and they had brass bells over their heads.
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[30:54](https://www.youtube.com/watch?v=pZs5reAzxi4&t=1854s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[30:56](https://www.youtube.com/watch?v=pZs5reAzxi4&t=1856s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -140,7 +140,7 @@ Reading from *The Lost Tribes, a Myth: Suggestions Towards Rewriting Hebrew Hist
 
 - If any man be ignorant, let him be ignorant, which means being stupid or lacking knowledge.
 
-**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[34:40](https://www.youtube.com/watch?v=pZs5reAzxi4&t=2080s)]*
+**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[34:43](https://www.youtube.com/watch?v=pZs5reAzxi4&t=2083s)]*
 
 > <sup>[7](/bible/1-peter/3#v7)</sup> Likewise, ye husbands, dwell with them according to knowledge, giving honour unto the wife, as unto the weaker vessel, and as being heirs together of the grace of life; that your prayers be not hindered.
 
@@ -148,7 +148,7 @@ Reading from *The Lost Tribes, a Myth: Suggestions Towards Rewriting Hebrew Hist
 
 <div class="reading">
 
-Reading from an excerpt sent by Bishop Yosep, on the free negro and the Constitution  *[[36:37](https://www.youtube.com/watch?v=pZs5reAzxi4&t=2197s)]*
+Reading from an excerpt sent by Bishop Yosep, on the free negro and the Constitution  *[[36:42](https://www.youtube.com/watch?v=pZs5reAzxi4&t=2202s)]*
 
 > A free negro of the African race whose ancestors were brought to this country and sold as slaves is not a citizen within the meaning of the Constitution of the United States.
 
@@ -164,13 +164,13 @@ Reading from an excerpt sent by Bishop Yosep, on the free negro and the Constitu
 
 </div>
 
-**[Genesis 49:1](/bible/genesis/49#v1)**  *[[42:45](https://www.youtube.com/watch?v=pZs5reAzxi4&t=2565s)]*
+**[Genesis 49:1](/bible/genesis/49#v1)**  *[[43:02](https://www.youtube.com/watch?v=pZs5reAzxi4&t=2582s)]*
 
 > <sup>[1](/bible/genesis/49#v1)</sup> And Jacob called unto his sons, and said, Gather yourselves together, that I may tell you that which shall befall you in the last days.
 
 - Jacob called his sons to tell them what would befall them in the last days, which refers to the time after Christ.
 
-**[Hebrews 1:2](/bible/hebrews/1#v2)**  *[[43:52](https://www.youtube.com/watch?v=pZs5reAzxi4&t=2632s)]*
+**[Hebrews 1:2](/bible/hebrews/1#v2)**  *[[44:08](https://www.youtube.com/watch?v=pZs5reAzxi4&t=2648s)]*
 
 > <sup>[2](/bible/hebrews/1#v2)</sup> Hath in these last days spoken unto us by his Son, whom he hath appointed heir of all things, by whom also he made the worlds;
 
@@ -182,25 +182,25 @@ Reading from an excerpt sent by Bishop Yosep, on the free negro and the Constitu
 
 - Gather yourselves together, which is a call to unity among the 12 tribes.
 
-**[Genesis 49:5](/bible/genesis/49#v5)**  *[[45:49](https://www.youtube.com/watch?v=pZs5reAzxi4&t=2749s)]*
+**[Genesis 49:5](/bible/genesis/49#v5)**  *[[45:53](https://www.youtube.com/watch?v=pZs5reAzxi4&t=2753s)]*
 
 > <sup>[5](/bible/genesis/49#v5)</sup> Simeon and Levi are brethren; instruments of cruelty are in their habitations.
 
 - Simeon and Levi are brethren and their children would be together in the last days, which is seen in Haiti and the Dominican Republic.
 
-**[Genesis 49:6](/bible/genesis/49#v6)**  *[[47:01](https://www.youtube.com/watch?v=pZs5reAzxi4&t=2821s)]*
+**[Genesis 49:6](/bible/genesis/49#v6)**  *[[47:17](https://www.youtube.com/watch?v=pZs5reAzxi4&t=2837s)]*
 
 > <sup>[6](/bible/genesis/49#v6)</sup> O my soul, come not thou into their secret; unto their assembly, mine honour, be not thou united: for in their anger they slew a man, and in their selfwill they digged down a wall.
 
 - Instruments of cruelty, such as witchcraft and voodoo, are in the habitations of Simeon and Levi.
 
-**[Genesis 49:6](/bible/genesis/49#v6)**  *[[54:36](https://www.youtube.com/watch?v=pZs5reAzxi4&t=3276s)]*
+**[Genesis 49:6](/bible/genesis/49#v6)**  *[[54:40](https://www.youtube.com/watch?v=pZs5reAzxi4&t=3280s)]*
 
 > <sup>[6](/bible/genesis/49#v6)</sup> O my soul, come not thou into their secret; unto their assembly, mine honour, be not thou united: for in their anger they slew a man, and in their selfwill they digged down a wall.
 
 - God warns against learning the secret arts of witchcraft and not being united with those who practice them.
 
-**[Isaiah 2:6-9](/bible/isaiah/2#v6)**  *[[55:35](https://www.youtube.com/watch?v=pZs5reAzxi4&t=3335s)]*
+**[Isaiah 2:6-9](/bible/isaiah/2#v6)**  *[[55:48](https://www.youtube.com/watch?v=pZs5reAzxi4&t=3348s)]*
 
 > <sup>[6](/bible/isaiah/2#v6)</sup> Therefore thou hast forsaken thy people the house of Jacob, because they be replenished from the east, and are soothsayers like the Philistines, and they please themselves in the children of strangers.
 >
@@ -214,7 +214,7 @@ Reading from an excerpt sent by Bishop Yosep, on the free negro and the Constitu
 
 <div class="reading">
 
-Reading from a comparison of Haiti and the Dominican Republic  *[[58:35](https://www.youtube.com/watch?v=pZs5reAzxi4&t=3515s)]*
+Reading from a comparison of Haiti and the Dominican Republic  *[[58:36](https://www.youtube.com/watch?v=pZs5reAzxi4&t=3516s)]*
 
 > Haiti and the Dominican Republic share the Caribbean island of Hispaniola. But they have stark differences in their history, economy, environment, and culture.
 
@@ -250,7 +250,7 @@ Reading from a comparison of Haiti and the Dominican Republic  *[[58:35](https:/
 
 </div>
 
-**[Deuteronomy 18:9-12](/bible/deuteronomy/18#v9)**  *[[1:03:10](https://www.youtube.com/watch?v=pZs5reAzxi4&t=3790s)]*
+**[Deuteronomy 18:9-12](/bible/deuteronomy/18#v9)**  *[[1:03:24](https://www.youtube.com/watch?v=pZs5reAzxi4&t=3804s)]*
 
 > <sup>[9](/bible/deuteronomy/18#v9)</sup> When thou art come into the land which the Lord thy God giveth thee, thou shalt not learn to do after the abominations of those nations.
 >
@@ -262,19 +262,19 @@ Reading from a comparison of Haiti and the Dominican Republic  *[[58:35](https:/
 
 - God warns against practicing abominations such as sacrificing children, divination, and witchcraft.
 
-**[Acts 7:43](/bible/acts/7#v43)**  *[[1:09:47](https://www.youtube.com/watch?v=pZs5reAzxi4&t=4187s)]*
+**[Acts 7:43](/bible/acts/7#v43)**  *[[1:09:52](https://www.youtube.com/watch?v=pZs5reAzxi4&t=4192s)]*
 
 > <sup>[43](/bible/acts/7#v43)</sup> Yea, ye took up the tabernacle of Moloch, and the star of your god Remphan, figures which ye made to worship them: and I will carry you away beyond Babylon.
 
 - The Israelites took up the tabernacle of Molech and the star of their god, which is associated with witchcraft.
 
-**[Amos 5:26](/bible/amos/5#v26)**  *[[1:10:21](https://www.youtube.com/watch?v=pZs5reAzxi4&t=4221s)]*
+**[Amos 5:26](/bible/amos/5#v26)**  *[[1:10:43](https://www.youtube.com/watch?v=pZs5reAzxi4&t=4243s)]*
 
 > <sup>[26](/bible/amos/5#v26)</sup> But ye have borne the tabernacle of your Moloch and Chiun your images, the star of your god, which ye made to yourselves.
 
 - The Israelites bore the tabernacle of Molech and the star of their god, which they made for themselves.
 
-**[Deuteronomy 33:1-8](/bible/deuteronomy/33#v1)**  *[[1:13:27](https://www.youtube.com/watch?v=pZs5reAzxi4&t=4407s)]*
+**[Deuteronomy 33:1-8](/bible/deuteronomy/33#v1)**  *[[1:13:30](https://www.youtube.com/watch?v=pZs5reAzxi4&t=4410s)]*
 
 > <sup>[1](/bible/deuteronomy/33#v1)</sup> And this is the blessing, wherewith Moses the man of God blessed the children of Israel before his death.
 >
@@ -306,7 +306,7 @@ Reading from a comparison of Haiti and the Dominican Republic  *[[58:35](https:/
 
 - Moses spoke about the tribe of Levi and how they would be devoted to God and strict in their judgment.
 
-**[Deuteronomy 33:11](/bible/deuteronomy/33#v11)**  *[[1:17:22](https://www.youtube.com/watch?v=pZs5reAzxi4&t=4642s)]*
+**[Deuteronomy 33:11](/bible/deuteronomy/33#v11)**  *[[1:17:34](https://www.youtube.com/watch?v=pZs5reAzxi4&t=4654s)]*
 
 > <sup>[11](/bible/deuteronomy/33#v11)</sup> Bless, Lord, his substance, and accept the work of his hands: smite through the loins of them that rise against him, and of them that hate him, that they rise not again.
 
@@ -314,7 +314,7 @@ Reading from a comparison of Haiti and the Dominican Republic  *[[58:35](https:/
 
 <div class="reading">
 
-Reading from an image on Napoleon and Toussaint Louverture  *[[1:18:52](https://www.youtube.com/watch?v=pZs5reAzxi4&t=4732s)]*
+Reading from an image on Napoleon and Toussaint Louverture  *[[1:18:55](https://www.youtube.com/watch?v=pZs5reAzxi4&t=4735s)]*
 
 > Napoleon was one of the greatest generals who ever lived. But at the end of the 18th century, a self-educated captive with no military training drove Napoleon out of Haiti and led his country to independence. His name was Toussaint Louverture.
 
@@ -326,7 +326,7 @@ Reading from an image on Napoleon and Toussaint Louverture  *[[1:18:52](https://
 
 <div class="reading">
 
-Reading from an article on Haiti's war for independence  *[[1:21:25](https://www.youtube.com/watch?v=pZs5reAzxi4&t=4885s)]*
+Reading from an article on Haiti's war for independence  *[[1:21:32](https://www.youtube.com/watch?v=pZs5reAzxi4&t=4892s)]*
 
 > Haiti's war for independence, known as the Haitian Revolution, lasted for 13 years,
 
@@ -352,7 +352,7 @@ Reading from a quotation of Jean-Jacques Dessalines  *[[1:23:15](https://www.you
 
 <div class="reading">
 
-Reading from an image of Henri Christophe  *[[1:24:13](https://www.youtube.com/watch?v=pZs5reAzxi4&t=5053s)]*
+Reading from an image of Henri Christophe  *[[1:24:16](https://www.youtube.com/watch?v=pZs5reAzxi4&t=5056s)]*
 
 > Born a slave, crowned a king, Henri Christophe shot himself with a silver bullet in 1820 rather than face a coup. His forced labor system built legendary fortresses, but sparked a rebellion that ended his reign.
 
@@ -390,7 +390,7 @@ Reading from a text sent by Deacon Isaac, on Haiti and the Dominican rebels  *[[
 
 </div>
 
-**[Psalms 124:1-8](/bible/psalms/124#v1)**  *[[1:32:04](https://www.youtube.com/watch?v=pZs5reAzxi4&t=5524s)]*
+**[Psalms 124:1-8](/bible/psalms/124#v1)**  *[[1:32:08](https://www.youtube.com/watch?v=pZs5reAzxi4&t=5528s)]*
 
 > <sup>[1](/bible/psalms/124#v1)</sup> If it had not been the Lord who was on our side, now may Israel say;
 >
@@ -412,7 +412,7 @@ Reading from a text sent by Deacon Isaac, on Haiti and the Dominican rebels  *[[
 
 <div class="reading">
 
-Reading from Wikipedia, on the Haitian Revolution  *[[1:35:10](https://www.youtube.com/watch?v=pZs5reAzxi4&t=5710s)]*
+Reading from Wikipedia, on the Haitian Revolution  *[[1:35:13](https://www.youtube.com/watch?v=pZs5reAzxi4&t=5713s)]*
 
 > The Haitian Revolution, also known as the Haitian War of Independence, was a successful insurrection by enslaved Africans against French colonial rule in Saint-Domingue, now the sovereign state of Haiti. The revolution was one of the only known slave rebellions in human history that led to the founding of a state which was both free from slavery, though not from forced labor, and ruled by former captives.
 
@@ -422,7 +422,7 @@ Reading from Wikipedia, on the Haitian Revolution  *[[1:35:10](https://www.youtu
 
 </div>
 
-**[Malachi 2:1-3](/bible/malachi/2#v1)**  *[[1:37:42](https://www.youtube.com/watch?v=pZs5reAzxi4&t=5862s)]*
+**[Malachi 2:1-3](/bible/malachi/2#v1)**  *[[1:37:56](https://www.youtube.com/watch?v=pZs5reAzxi4&t=5876s)]*
 
 > <sup>[1](/bible/malachi/2#v1)</sup> And now, O ye priests, this commandment is for you.
 >
@@ -506,13 +506,13 @@ Reading from a text on traditional Haitian voodoo  *[[1:40:18](https://www.youtu
 
 </div>
 
-**[Numbers 23:23](/bible/numbers/23#v23)**  *[[1:46:20](https://www.youtube.com/watch?v=pZs5reAzxi4&t=6380s)]*
+**[Numbers 23:23](/bible/numbers/23#v23)**  *[[1:47:24](https://www.youtube.com/watch?v=pZs5reAzxi4&t=6444s)]*
 
 > <sup>[23](/bible/numbers/23#v23)</sup> Surely there is no enchantment against Jacob, neither is there any divination against Israel: according to this time it shall be said of Jacob and of Israel, What hath God wrought!
 
 - There is no enchantment against Jacob, meaning witchcraft does not work against those in the truth.
 
-**[Malachi 2:3](/bible/malachi/2#v3)**  *[[1:48:11](https://www.youtube.com/watch?v=pZs5reAzxi4&t=6491s)]*
+**[Malachi 2:3](/bible/malachi/2#v3)**  *[[1:48:16](https://www.youtube.com/watch?v=pZs5reAzxi4&t=6496s)]*
 
 > <sup>[3](/bible/malachi/2#v3)</sup> Behold, I will corrupt your seed, and spread dung upon your faces, even the dung of your solemn feasts; and one shall take you away with it.
 
@@ -520,7 +520,7 @@ Reading from a text on traditional Haitian voodoo  *[[1:40:18](https://www.youtu
 
 <div class="reading">
 
-Reading from an article, *Haiti: The Puppet Master's Coronation*, by Wired JA staff, February 10th, 2026  *[[2:00:55](https://www.youtube.com/watch?v=pZs5reAzxi4&t=7255s)]*
+Reading from an article, *Haiti: The Puppet Master's Coronation*, by Wired JA staff, February 10th, 2026  *[[2:00:57](https://www.youtube.com/watch?v=pZs5reAzxi4&t=7257s)]*
 
 > Haiti: the puppet master's coronation. How Haiti's oligarchs finally claimed the throne they've always controlled.
 
@@ -546,7 +546,7 @@ Reading from a definition of oligarch  *[[2:01:17](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from an article, *Haiti: The Puppet Master's Coronation*, by Wired JA staff, February 10th, 2026, continued  *[[2:02:13](https://www.youtube.com/watch?v=pZs5reAzxi4&t=7333s)]*
+Reading from an article, *Haiti: The Puppet Master's Coronation*, by Wired JA staff, February 10th, 2026, continued  *[[2:02:14](https://www.youtube.com/watch?v=pZs5reAzxi4&t=7334s)]*
 
 > As American warships enforce stability, a businessman assumes sole power in a nation run for centuries by six families who profit from chaos.
 
@@ -616,7 +616,7 @@ Reading from an article, *Haiti: The Puppet Master's Coronation*, by Wired JA st
 
 <div class="reading">
 
-Reading from a summary on Haiti's BAM families  *[[2:10:19](https://www.youtube.com/watch?v=pZs5reAzxi4&t=7819s)]*
+Reading from a summary on Haiti's BAM families  *[[2:10:21](https://www.youtube.com/watch?v=pZs5reAzxi4&t=7821s)]*
 
 > Haiti BAM. BAM is an acronym used to describe six powerful, wealthy elite families who control a major share of the nation's economy: private ports, banking, and import-export businesses. The acronym stands for: Brandt, import-export and retail;
 
@@ -630,7 +630,7 @@ Reading from a summary on Haiti's BAM families  *[[2:10:19](https://www.youtube.
 
 <div class="reading">
 
-Reading from a news report on the meeting with the police commissioner  *[[2:11:18](https://www.youtube.com/watch?v=pZs5reAzxi4&t=7878s)]*
+Reading from a news report on the meeting with the police commissioner  *[[2:11:20](https://www.youtube.com/watch?v=pZs5reAzxi4&t=7880s)]*
 
 > Black American religious group visits Haiti, meets with Jean Ernest Muscadin, seeks land to build church and invest.
 
@@ -652,7 +652,7 @@ Reading from a summary on Haiti's food imports  *[[2:14:14](https://www.youtube.
 
 </div>
 
-**[Acts 12:20](/bible/acts/12#v20)**  *[[2:14:48](https://www.youtube.com/watch?v=pZs5reAzxi4&t=8088s)]*
+**[Acts 12:20](/bible/acts/12#v20)**  *[[2:15:09](https://www.youtube.com/watch?v=pZs5reAzxi4&t=8109s)]*
 
 > <sup>[20](/bible/acts/12#v20)</sup> And Herod was highly displeased with them of Tyre and Sidon: but they came with one accord to him, and, having made Blastus the king’s chamberlain their friend, desired peace; because their country was nourished by the king’s country.
 
@@ -660,7 +660,7 @@ Reading from a summary on Haiti's food imports  *[[2:14:14](https://www.youtube.
 
 <div class="reading">
 
-Reading from a summary on Haiti's food imports, continued  *[[2:17:29](https://www.youtube.com/watch?v=pZs5reAzxi4&t=8249s)]*
+Reading from a summary on Haiti's food imports, continued  *[[2:17:34](https://www.youtube.com/watch?v=pZs5reAzxi4&t=8254s)]*
 
 > depending on the specific crop, season, and economic conditions.
 
@@ -686,7 +686,7 @@ Reading from a summary on Haiti's food imports, continued  *[[2:17:29](https://w
 
 <div class="reading">
 
-Reading from an article from the *New York Times*  *[[2:19:34](https://www.youtube.com/watch?v=pZs5reAzxi4&t=8374s)]*
+Reading from an article from the *New York Times*  *[[2:19:36](https://www.youtube.com/watch?v=pZs5reAzxi4&t=8376s)]*
 
 > Ransom. Demanding reparations, and ending up in exile.
 
@@ -732,13 +732,13 @@ Reading from the *LA Times*  *[[2:25:20](https://www.youtube.com/watch?v=pZs5reA
 
 </div>
 
-**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[2:26:23](https://www.youtube.com/watch?v=pZs5reAzxi4&t=8783s)]*
+**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[2:26:25](https://www.youtube.com/watch?v=pZs5reAzxi4&t=8785s)]*
 
 > <sup>[1](/bible/ecclesiastes/4#v1)</sup> So I returned, and considered all the oppressions that are done under the sun: and behold the tears of such as were oppressed, and they had no comforter; and on the side of their oppressors there was power; but they had no comforter.
 
 - The Bible shows that the oppressed have no comforter, but the oppressors have power.
 
-**[Deuteronomy 28:33](/bible/deuteronomy/28#v33)**  *[[2:27:00](https://www.youtube.com/watch?v=pZs5reAzxi4&t=8820s)]*
+**[Deuteronomy 28:33](/bible/deuteronomy/28#v33)**  *[[2:27:28](https://www.youtube.com/watch?v=pZs5reAzxi4&t=8848s)]*
 
 > <sup>[33](/bible/deuteronomy/28#v33)</sup> The fruit of thy land, and all thy labours, shall a nation which thou knowest not eat up; and thou shalt be only oppressed and crushed alway:
 
@@ -746,7 +746,7 @@ Reading from the *LA Times*  *[[2:25:20](https://www.youtube.com/watch?v=pZs5reA
 
 <div class="reading">
 
-Reading from a summary on Haiti's mineral resources  *[[2:28:07](https://www.youtube.com/watch?v=pZs5reAzxi4&t=8887s)]*
+Reading from a summary on Haiti's mineral resources  *[[2:28:10](https://www.youtube.com/watch?v=pZs5reAzxi4&t=8890s)]*
 
 > The primary extracting elements and mineral resources found in Haiti include gold, copper, bauxite, iridium, alongside industrial minerals like limestone and marble. While the country is rich in untapped geological wealth, with precious metal reserves estimated at nearly $20 billion, large-scale mining operations have been heavily restricted due to historical exploitation, environmental concerns, and a political moratorium on metal extraction.
 
@@ -756,7 +756,7 @@ Reading from a summary on Haiti's mineral resources  *[[2:28:07](https://www.you
 
 <div class="reading">
 
-Reading from *The Lost Tribes, a Myth: Suggestions Towards Rewriting Hebrew History* by Allan H. Godbey, PhD (Duke University Press, 1930), from page 251  *[[2:28:47](https://www.youtube.com/watch?v=pZs5reAzxi4&t=8927s)]*
+Reading from *The Lost Tribes, a Myth: Suggestions Towards Rewriting Hebrew History* by Allan H. Godbey, PhD (Duke University Press, 1930), from page 251  *[[2:28:50](https://www.youtube.com/watch?v=pZs5reAzxi4&t=8930s)]*
 
 > The Lost Tribes, a Myth, by Allan H. Godbey, PhD, in 1930.
 
@@ -836,13 +836,13 @@ Reading from a text on Jean Baptiste Point du Sable  *[[2:42:12](https://www.you
 
 </div>
 
-**[Jeremiah 50:33](/bible/jeremiah/50#v33)**  *[[2:43:04](https://www.youtube.com/watch?v=pZs5reAzxi4&t=9784s)]*
+**[Jeremiah 50:33](/bible/jeremiah/50#v33)**  *[[2:43:12](https://www.youtube.com/watch?v=pZs5reAzxi4&t=9792s)]*
 
 > <sup>[33](/bible/jeremiah/50#v33)</sup> Thus saith the Lord of hosts; The children of Israel and the children of Judah were oppressed together: and all that took them captives held them fast; they refused to let them go.
 
 - The children of Israel and the children of Judah were oppressed together.
 
-**[Psalms 44:23-26](/bible/psalms/44#v23)**  *[[2:43:29](https://www.youtube.com/watch?v=pZs5reAzxi4&t=9809s)]*
+**[Psalms 44:23-26](/bible/psalms/44#v23)**  *[[2:43:37](https://www.youtube.com/watch?v=pZs5reAzxi4&t=9817s)]*
 
 > <sup>[23](/bible/psalms/44#v23)</sup> Awake, why sleepest thou, O Lord? arise, cast us not off for ever.
 >
@@ -854,13 +854,13 @@ Reading from a text on Jean Baptiste Point du Sable  *[[2:42:12](https://www.you
 
 - The psalmist asks God to awaken and not cast them off forever, and to arise and help them.
 
-**[Psalms 55:1](/bible/psalms/55#v1)**  *[[2:44:10](https://www.youtube.com/watch?v=pZs5reAzxi4&t=9850s)]*
+**[Psalms 55:1](/bible/psalms/55#v1)**  *[[2:44:16](https://www.youtube.com/watch?v=pZs5reAzxi4&t=9856s)]*
 
 > <sup>[1](/bible/psalms/55#v1)</sup> Give ear to my prayer, O God; and hide not thyself from my supplication.
 
 - The psalmist asks God to give ear to their prayer and not hide himself from their supplication.
 
-**[Psalms 119:134](/bible/psalms/119#v134)**  *[[2:45:14](https://www.youtube.com/watch?v=pZs5reAzxi4&t=9914s)]*
+**[Psalms 119:134](/bible/psalms/119#v134)**  *[[2:45:19](https://www.youtube.com/watch?v=pZs5reAzxi4&t=9919s)]*
 
 > <sup>[134](/bible/psalms/119#v134)</sup> Deliver me from the oppression of man: so will I keep thy precepts.
 
@@ -882,7 +882,7 @@ Reading from *Before the Mayflower: A History of Black America* by Lerone Bennet
 
 </div>
 
-**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[2:50:05](https://www.youtube.com/watch?v=pZs5reAzxi4&t=10205s)]*
+**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[2:50:28](https://www.youtube.com/watch?v=pZs5reAzxi4&t=10228s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
@@ -902,7 +902,7 @@ Reading from an article on TPS  *[[2:51:45](https://www.youtube.com/watch?v=pZs5
 
 <div class="reading">
 
-Reading from an article on a Haitian student's suicide  *[[2:58:28](https://www.youtube.com/watch?v=pZs5reAzxi4&t=10708s)]*
+Reading from an article on a Haitian student's suicide  *[[2:58:30](https://www.youtube.com/watch?v=pZs5reAzxi4&t=10710s)]*
 
 > Haitian student dies by suicide after ICE issued him an ankle monitor.
 
@@ -922,7 +922,7 @@ Reading from an article on a Haitian student's suicide  *[[2:58:28](https://www.
 
 <div class="reading">
 
-Reading from a headline on white South African refugees  *[[2:59:28](https://www.youtube.com/watch?v=pZs5reAzxi4&t=10768s)]*
+Reading from a headline on white South African refugees  *[[2:59:30](https://www.youtube.com/watch?v=pZs5reAzxi4&t=10770s)]*
 
 > Trump administration to welcome up to 17,500 more white South Africans as refugees. September 22nd, 2026.
 
@@ -932,25 +932,25 @@ Reading from a headline on white South African refugees  *[[2:59:28](https://www
 
 </div>
 
-**[Ephesians 4:3](/bible/ephesians/4#v3)**  *[[3:00:09](https://www.youtube.com/watch?v=pZs5reAzxi4&t=10809s)]*
+**[Ephesians 4:3](/bible/ephesians/4#v3)**  *[[3:00:12](https://www.youtube.com/watch?v=pZs5reAzxi4&t=10812s)]*
 
 > <sup>[3](/bible/ephesians/4#v3)</sup> Endeavouring to keep the unity of the Spirit in the bond of peace.
 
 - The apostle Paul exhorts the believers to endeavor to keep the unity of the Spirit in the bond of peace.
 
-**[Romans 11:1](/bible/romans/11#v1)**  *[[3:02:20](https://www.youtube.com/watch?v=pZs5reAzxi4&t=10940s)]*
+**[Romans 11:1](/bible/romans/11#v1)**  *[[3:02:26](https://www.youtube.com/watch?v=pZs5reAzxi4&t=10946s)]*
 
 > <sup>[1](/bible/romans/11#v1)</sup> I say then, Hath God cast away his people? God forbid. For I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin.
 
 - God has not cast away His people.
 
-**[Revelation 7:4](/bible/revelation/7#v4)**  *[[3:02:55](https://www.youtube.com/watch?v=pZs5reAzxi4&t=10975s)]*
+**[Revelation 7:4](/bible/revelation/7#v4)**  *[[3:02:58](https://www.youtube.com/watch?v=pZs5reAzxi4&t=10978s)]*
 
 > <sup>[4](/bible/revelation/7#v4)</sup> And I heard the number of them which were sealed: and there were sealed an hundred and forty and four thousand of all the tribes of the children of Israel.
 
 - There were sealed 144,000 of all the tribes of the children of Israel.
 
-**[Isaiah 8:16](/bible/isaiah/8#v16)**  *[[3:03:14](https://www.youtube.com/watch?v=pZs5reAzxi4&t=10994s)]*
+**[Isaiah 8:16](/bible/isaiah/8#v16)**  *[[3:03:20](https://www.youtube.com/watch?v=pZs5reAzxi4&t=11000s)]*
 
 > <sup>[16](/bible/isaiah/8#v16)</sup> Bind up the testimony, seal the law among my disciples.
 
@@ -962,7 +962,7 @@ Reading from a headline on white South African refugees  *[[2:59:28](https://www
 
 - 12,000 from the tribe of Judah were sealed.
 
-**[Genesis 35:10-11](/bible/genesis/35#v10)**  *[[3:05:05](https://www.youtube.com/watch?v=pZs5reAzxi4&t=11105s)]*
+**[Genesis 35:10-11](/bible/genesis/35#v10)**  *[[3:05:12](https://www.youtube.com/watch?v=pZs5reAzxi4&t=11112s)]*
 
 > <sup>[10](/bible/genesis/35#v10)</sup> And God said unto him, Thy name is Jacob: thy name shall not be called any more Jacob, but Israel shall be thy name: and he called his name Israel.
 >
@@ -970,19 +970,19 @@ Reading from a headline on white South African refugees  *[[2:59:28](https://www
 
 - God changed Jacob's name to Israel and promised to make him a nation and a company of nations.
 
-**[Malachi 3:3](/bible/malachi/3#v3)**  *[[3:05:56](https://www.youtube.com/watch?v=pZs5reAzxi4&t=11156s)]*
+**[Malachi 3:3](/bible/malachi/3#v3)**  *[[3:06:05](https://www.youtube.com/watch?v=pZs5reAzxi4&t=11165s)]*
 
 > <sup>[3](/bible/malachi/3#v3)</sup> And he shall sit as a refiner and purifier of silver: and he shall purify the sons of Levi, and purge them as gold and silver, that they may offer unto the Lord an offering in righteousness.
 
 - God will purify the sons of Levi and they will offer unto the Lord an offering in righteousness.
 
-**[Micah 5:3](/bible/micah/5#v3)**  *[[3:06:30](https://www.youtube.com/watch?v=pZs5reAzxi4&t=11190s)]*
+**[Micah 5:3](/bible/micah/5#v3)**  *[[3:06:40](https://www.youtube.com/watch?v=pZs5reAzxi4&t=11200s)]*
 
 > <sup>[3](/bible/micah/5#v3)</sup> Therefore will he give them up, until the time that she which travaileth hath brought forth: then the remnant of his brethren shall return unto the children of Israel.
 
 - God will give up His people until the time that she which travails has brought forth, then the remnant of His brethren shall return unto the children of Israel.
 
-**[2 Esdras 1:38-40](/bible/2-esdras/1#v38)**  *[[3:08:11](https://www.youtube.com/watch?v=pZs5reAzxi4&t=11291s)]*
+**[2 Esdras 1:38-40](/bible/2-esdras/1#v38)**  *[[3:08:38](https://www.youtube.com/watch?v=pZs5reAzxi4&t=11318s)]*
 
 > <sup>[38](/bible/2-esdras/1#v38)</sup> And now, brother, behold what glory; and see the people that come from the east:
 >
@@ -992,7 +992,7 @@ Reading from a headline on white South African refugees  *[[2:59:28](https://www
 
 - The seven shepherds and eight principal men are listed.
 
-**[Micah 5:5](/bible/micah/5#v5)**  *[[3:09:38](https://www.youtube.com/watch?v=pZs5reAzxi4&t=11378s)]*
+**[Micah 5:5](/bible/micah/5#v5)**  *[[3:09:43](https://www.youtube.com/watch?v=pZs5reAzxi4&t=11383s)]*
 
 > <sup>[5](/bible/micah/5#v5)</sup> And this man shall be the peace, when the Assyrian shall come into our land: and when he shall tread in our palaces, then shall we raise against him seven shepherds, and eight principal men.
 
@@ -1004,7 +1004,7 @@ Reading from a headline on white South African refugees  *[[2:59:28](https://www
 
 - Marriage is honorable
 
-**[1 Corinthians 11:23](/bible/1-corinthians/11#v23)**  *[[3:48:09](https://www.youtube.com/watch?v=pZs5reAzxi4&t=13689s)]*
+**[1 Corinthians 11:23](/bible/1-corinthians/11#v23)**  *[[3:48:14](https://www.youtube.com/watch?v=pZs5reAzxi4&t=13694s)]*
 
 > <sup>[23](/bible/1-corinthians/11#v23)</sup> For I have received of the Lord that which also I delivered unto you, That the Lord Jesus the same night in which he was betrayed took bread:
 

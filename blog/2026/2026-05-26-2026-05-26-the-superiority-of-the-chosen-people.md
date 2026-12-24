@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "egypt", "wisdom"]
 
 ## Introduction
 
-*[[21:44](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=1304s)]* A marathon class in Philadelphia on the superiority of the chosen people, with Deacon Malachi at the side. Our low self-esteem is by design, because our history is hidden; the class reads it back: Abraham teaching Egypt arithmetic and astronomy and arming three hundred and eighteen trained servants, Jacob wrestling the angel to daybreak, Israel mightier than Egypt and dealt with wisely through taskmasters, midwives and the river; the same dealing today in vaccines, C-sections, hysterectomies and the 1969 plan to change the Bible; then the gods among us, Daniel ten times better, Bezaleel, Solomon, the Moors' almanac and algebra, Benjamin Banneker, Thomas Fuller, Toussaint, Henrietta Lacks, the Tuskegee airmen; and why the nations conspire to keep us from reproducing.
+*[[21:42](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=1302s)]* A marathon class in Philadelphia on the superiority of the chosen people, with Deacon Malachi at the side. Our low self-esteem is by design, because our history is hidden; the class reads it back: Abraham teaching Egypt arithmetic and astronomy and arming three hundred and eighteen trained servants, Jacob wrestling the angel to daybreak, Israel mightier than Egypt and dealt with wisely through taskmasters, midwives and the river; the same dealing today in vaccines, C-sections, hysterectomies and the 1969 plan to change the Bible; then the gods among us, Daniel ten times better, Bezaleel, Solomon, the Moors' almanac and algebra, Benjamin Banneker, Thomas Fuller, Toussaint, Henrietta Lacks, the Tuskegee airmen; and why the nations conspire to keep us from reproducing.
 
 ## Scriptures Opened
 
-**[Genesis 12:9-20](/bible/genesis/12#v9)**  *[[26:47](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=1607s)]*
+**[Genesis 12:9-20](/bible/genesis/12#v9)**  *[[26:44](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=1604s)]*
 
 > <sup>[9](/bible/genesis/12#v9)</sup> And Abram journeyed, going on still toward the south.
 >
@@ -54,7 +54,7 @@ tags: ["IUIC in the ClassRoom", "egypt", "wisdom"]
 
 <div class="reading">
 
-Reading from Josephus, on Abraham in Egypt  *[[31:11](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=1871s)]*
+Reading from Josephus, on Abraham in Egypt  *[[31:24](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=1884s)]*
 
 > … from which conversation his virtue and reputation became more conspicuous than they had been before. For whereas the Egyptians were formerly addicted to different customs, and despised each other's sacred and accustomed rights, and were angry one with another on that account,
 
@@ -94,7 +94,7 @@ Reading from Josephus, on Abraham in Egypt  *[[31:11](https://www.youtube.com/wa
 
 </div>
 
-**[Genesis 13:1-2](/bible/genesis/13#v1)**  *[[33:13](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=1993s)]*
+**[Genesis 13:1-2](/bible/genesis/13#v1)**  *[[33:39](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=2019s)]*
 
 > <sup>[1](/bible/genesis/13#v1)</sup> And Abram went up out of Egypt, he, and his wife, and all that he had, and Lot with him, into the south.
 >
@@ -103,7 +103,7 @@ Reading from Josephus, on Abraham in Egypt  *[[31:11](https://www.youtube.com/wa
 - Abram was very rich in cattle, silver and gold; rich in the Bible with those things means wealthy.
 
 
-**[Genesis 14:13-24](/bible/genesis/14#v13)**  *[[36:54](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=2214s)]*
+**[Genesis 14:13-24](/bible/genesis/14#v13)**  *[[36:59](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=2219s)]*
 
 > <sup>[13](/bible/genesis/14#v13)</sup> And there came one that had escaped, and told Abram the Hebrew; for he dwelt in the plain of Mamre the Amorite, brother of Eshcol, and brother of Aner: and these were confederate with Abram.
 >
@@ -136,7 +136,7 @@ Reading from Josephus, on Abraham in Egypt  *[[31:11](https://www.youtube.com/wa
 - Melchizedek, priest of the most high God, blessed him, and Abram refused a thread or a shoelatchet from the king of Sodom lest he say I have made Abram rich; he was well off enough.
 
 
-**[Genesis 25:21-26](/bible/genesis/25#v21)**  *[[40:22](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=2422s)]*
+**[Genesis 25:21-26](/bible/genesis/25#v21)**  *[[40:50](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=2450s)]*
 
 > <sup>[21](/bible/genesis/25#v21)</sup> And Isaac intreated the Lord for his wife, because she was barren: and the Lord was intreated of him, and Rebekah his wife conceived.
 >
@@ -159,7 +159,7 @@ Reading from Josephus, on Abraham in Egypt  *[[31:11](https://www.youtube.com/wa
 
 *[[46:53](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=2813s)]* **In The News: Photographs and engravings of the wild man of the caves and of a captive wild man in Switzerland** — Hair over the face like a garment, on all fours, naked, some of them cannibals: the wolf man of the stories is the Caucasian man in his natural habitat before the razor.
 
-**[Genesis 32:24-30](/bible/genesis/32#v24)**  *[[50:16](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=3016s)]*
+**[Genesis 32:24-30](/bible/genesis/32#v24)**  *[[50:34](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=3034s)]*
 
 > <sup>[24](/bible/genesis/32#v24)</sup> And Jacob was left alone; and there wrestled a man with him until the breaking of the day.
 >
@@ -192,7 +192,7 @@ Reading from Josephus, on Abraham in Egypt  *[[31:11](https://www.youtube.com/wa
 
 *[[59:37](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=3577s)]* **In The News: The scene from Malcolm X where the teacher tells the class president a lawyer is no realistic goal for a nigger** — Malcolm had the best grades in the class; he was told to be a carpenter because Jesus was a carpenter, and that is how the inferiority is ingrained, more openly then than now.
 
-**[Exodus 1:8-14](/bible/exodus/1#v8)**  *[[1:01:52](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=3712s)]*
+**[Exodus 1:8-14](/bible/exodus/1#v8)**  *[[1:02:02](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=3722s)]*
 
 - A new king said the children of Israel are more and mightier than we; the Egyptians were tall and strong, so something had happened for them to say these Hebrews are mightier, and they could not destroy us head on.
 
@@ -233,7 +233,7 @@ Reading from Josephus, on Abraham in Egypt  *[[31:11](https://www.youtube.com/wa
 
 *[[1:18:27](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=4707s)]* **In The News: A black man on video saying black people are godless, hopeless, broke, build nothing and own nothing** — That is the Oreo mind, white on the inside, that spiritual Egypt programs; and a lot of us think the same of ourselves.
 
-**[Exodus 1:15-22](/bible/exodus/1#v15)**  *[[1:20:53](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=4853s)]*
+**[Exodus 1:15-22](/bible/exodus/1#v15)**  *[[1:21:00](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=4860s)]*
 
 > <sup>[15](/bible/exodus/1#v15)</sup> And the king of Egypt spake to the Hebrew midwives, of which the name of the one was Shiphrah, and the name of the other Puah:
 >
@@ -264,7 +264,7 @@ Reading from Josephus, on Abraham in Egypt  *[[31:11](https://www.youtube.com/wa
 
 <div class="reading">
 
-Reading from an article on time.com  *[[1:32:02](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=5522s)]*
+Reading from an article on time.com  *[[1:32:04](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=5524s)]*
 
 > Whistleblower claims CDC covered up data showing vaccine autism link.
 
@@ -284,7 +284,7 @@ Reading from an article on time.com  *[[1:32:02](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from the article on time.com, continued  *[[1:40:59](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=6059s)]*
+Reading from the article on time.com, continued  *[[1:41:12](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=6072s)]*
 
 > Skepticism is healthy in the sign of curious minds, but not when it flies in the face of evidence, especially gold standard rigorous scientific evidence that has been accumulated for decades and shows that vaccines are not linked with an increased risk of the developmental disorder.
 
@@ -368,7 +368,7 @@ Reading from the New International Version and other Bible versions, on screen  
 
 <div class="reading">
 
-Reading from *Memoirs of the Secret Services of John Macky*  *[[1:55:59](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=6959s)]*
+Reading from *Memoirs of the Secret Services of John Macky*  *[[1:56:02](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=6962s)]*
 
 > Memoirs of the Secret Services of John Macky, during the reigns of King William, Queen Anne and King George the 1st.
 
@@ -412,7 +412,7 @@ Reading from *Memoirs of the Secret Services of John Macky*  *[[1:55:59](https:/
 
 <div class="reading">
 
-Reading from the article on a New World Order insider, continued  *[[2:01:46](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=7306s)]*
+Reading from the article on a New World Order insider, continued  *[[2:01:59](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=7319s)]*
 
 > Then the meaning attached to the new word can be close to the old word. And as time goes on, other shades of meaning of that word can be emphasized, and then gradually that word replaced with another word.
 
@@ -462,7 +462,7 @@ Reading from *The New Order of Barbarians*  *[[2:06:01](https://www.youtube.com/
 
 </div>
 
-**[Daniel 7:25](/bible/daniel/7#v25)**  *[[2:07:15](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=7635s)]*
+**[Daniel 7:25](/bible/daniel/7#v25)**  *[[2:07:49](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=7669s)]*
 
 > <sup>[25](/bible/daniel/7#v25)</sup> And he shall speak great words against the most High, and shall wear out the saints of the most High, and think to change times and laws: and they shall be given into his hand until a time and times and the dividing of time.
 
@@ -485,7 +485,7 @@ Reading from *The New Order of Barbarians*  *[[2:06:01](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from *The New Order of Barbarians*, continued  *[[2:09:48](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=7788s)]*
+Reading from *The New Order of Barbarians*, continued  *[[2:09:59](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=7799s)]*
 
 > … and specific changes. He said, everything has two purposes.
 
@@ -629,7 +629,7 @@ Reading from Wikipedia, on Caesarean section  *[[2:31:04](https://www.youtube.co
 
 <div class="reading">
 
-Reading from the AI chat on C-sections, continued  *[[2:32:10](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=9130s)]*
+Reading from the AI chat on C-sections, continued  *[[2:32:40](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=9160s)]*
 
 > … compared to vaginal births. However, the pay disparity and the reasons behind it are more complex than just a simple financial bonus. Here's a quick breakdown of how payment, scheduling, and risk influence the process.
 
@@ -703,7 +703,7 @@ Reading from a write-up on uterine fibroids  *[[2:44:42](https://www.youtube.com
 
 <div class="reading">
 
-Reading from the AI chat on C-sections, continued  *[[2:56:08](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=10568s)]*
+Reading from the AI chat on C-sections, continued  *[[2:56:11](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=10571s)]*
 
 > Uterine … In many women, the indentation or gap left at the inner healing site forms a tiny pouch or …
 
@@ -739,7 +739,7 @@ Reading from *The Guardian*  *[[3:00:41](https://www.youtube.com/watch?v=xHfm0T2
 
 </div>
 
-**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[3:01:42](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=10902s)]*
+**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[3:02:13](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=10933s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
@@ -756,7 +756,7 @@ Reading from *The Guardian*  *[[3:00:41](https://www.youtube.com/watch?v=xHfm0T2
     Ye are forgers of lies, ye are all physicians of no value: seek counsel from the Lord and from the licensed midwives and doulas the school has before you take a doctor's word; it is advice, not law.
 
 
-**[Psalms 82:1-8](/bible/psalms/82#v1)**  *[[4:00:23](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=14423s)]*
+**[Psalms 82:1-8](/bible/psalms/82#v1)**  *[[4:00:53](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=14453s)]*
 
 > <sup>[1](/bible/psalms/82#v1)</sup> God standeth in the congregation of the mighty; he judgeth among the gods.
 >
@@ -787,7 +787,7 @@ Reading from *The Guardian*  *[[3:00:41](https://www.youtube.com/watch?v=xHfm0T2
     Thou shalt not revile the gods nor curse the ruler of thy people; the gods and the rulers are the same men.
 
 
-**[Ezra 9:8-9](/bible/ezra/9#v8)**  *[[4:03:30](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=14610s)]*
+**[Ezra 9:8-9](/bible/ezra/9#v8)**  *[[4:03:35](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=14615s)]*
 
 > <sup>[8](/bible/ezra/9#v8)</sup> And now for a little space grace hath been shewed from the Lord our God, to leave us a remnant to escape, and to give us a nail in his holy place, that our God may lighten our eyes, and give us a little reviving in our bondage.
 >
@@ -796,7 +796,7 @@ Reading from *The Guardian*  *[[3:00:41](https://www.youtube.com/watch?v=xHfm0T2
 - A little reviving in our bondage under the kings of Persia to set up the house of our God: we were bondmen even when allowed to rebuild Jerusalem.
 
 
-**[Nehemiah 9:36-37](/bible/nehemiah/9#v36)**  *[[4:04:21](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=14661s)]*
+**[Nehemiah 9:36-37](/bible/nehemiah/9#v36)**  *[[4:04:40](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=14680s)]*
 
 > <sup>[36](/bible/nehemiah/9#v36)</sup> Behold, we are servants this day, and for the land that thou gavest unto our fathers to eat the fruit thereof and the good thereof, behold, we are servants in it:
 >
@@ -805,7 +805,7 @@ Reading from *The Guardian*  *[[3:00:41](https://www.youtube.com/watch?v=xHfm0T2
 - We are servants this day in the land thou gavest our fathers; colonized, our land yielding its increase to the kings set over us, and they have dominion over our bodies, to work our own crops for a foreign nation, as in Africa, South America, Australia and the Pacific today.
 
 
-**[Joel 3:1-6](/bible/joel/3#v1)**  *[[4:06:45](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=14805s)]*
+**[Joel 3:1-6](/bible/joel/3#v1)**  *[[4:06:27](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=14787s)]*
 
 > <sup>[1](/bible/joel/3#v1)</sup> For, behold, in those days, and in that time, when I shall bring again the captivity of Judah and Jerusalem,
 >
@@ -828,13 +828,13 @@ Reading from *The Guardian*  *[[3:00:41](https://www.youtube.com/watch?v=xHfm0T2
 - In Zanzibar this Passover our brothers and sisters, heavily Islamic, did not know the Arabs had depopulated their island through its slave market; Zanj means black people.
 
 
-*[[4:09:29](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=14969s)]* **In The News: Africans diving for pearls in the Persian Gulf: Zanzibar under the Sultan of Oman, thirty to fifty thousand a year through its market, the dhow, the diver with a stone on his ankle, forty to fifty dives a day** — Dominion over our bodies on the east side of Africa, and the Zanj rebellion of 869 was one of the largest slave revolts in history; the Arab trade never stopped.
+*[[4:09:58](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=14998s)]* **In The News: Africans diving for pearls in the Persian Gulf: Zanzibar under the Sultan of Oman, thirty to fifty thousand a year through its market, the dhow, the diver with a stone on his ankle, forty to fifty dives a day** — Dominion over our bodies on the east side of Africa, and the Zanj rebellion of 869 was one of the largest slave revolts in history; the Arab trade never stopped.
 
 *[[4:18:29](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=15509s)]* **In The News: African slaves pearl diving off Venezuela and Colombia for the Spanish from the 1500s** — The white man did on the west side what the Arab did on the east.
 
 <div class="reading">
 
-Reading from *Antiquities of the Southern Indians*, on the Georgia tribes, 1873  *[[4:23:28](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=15808s)]*
+Reading from *Antiquities of the Southern Indians*, on the Georgia tribes, 1873  *[[4:23:39](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=15819s)]*
 
 > Observing the value which the Spaniards set upon these pearls, the cacique sent a number of his men to fish for them. Certain of the Indians were trained from their youth to this purpose,
 
@@ -1059,7 +1059,7 @@ Reading from a definition of algebra, on screen  *[[4:48:49](https://www.youtube
 
 </div>
 
-**[Wisdom of Solomon 7:17-21](/bible/wisdom-of-solomon/7#v17)**  *[[4:49:44](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=17384s)]*
+**[Wisdom of Solomon 7:17-21](/bible/wisdom-of-solomon/7#v17)**  *[[4:49:46](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=17386s)]*
 
 > <sup>[17](/bible/wisdom-of-solomon/7#v17)</sup> For he hath given me certain knowledge of the things that are, namely, to know how the world was made, and the operation of the elements:
 >
@@ -1078,7 +1078,7 @@ Reading from a definition of algebra, on screen  *[[4:48:49](https://www.youtube
 
 <div class="reading">
 
-Reading from *New Travels in the United States of America, Performed in 1788* by J. P. Brissot de Warville  *[[4:51:38](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=17498s)]*
+Reading from *New Travels in the United States of America, Performed in 1788* by J. P. Brissot de Warville  *[[4:51:59](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=17519s)]*
 
 > He is modest and has engaging manners. He speaks French with facility and has some knowledge of Spanish.
 
@@ -1108,7 +1108,7 @@ Reading from *New Travels in the United States of America, Performed in 1788* by
 
 <div class="reading">
 
-Reading from Wikipedia, on Thomas Fuller  *[[4:53:43](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=17623s)]*
+Reading from Wikipedia, on Thomas Fuller  *[[4:53:47](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=17627s)]*
 
 > Rush retold how Hartshorne and Coates tested Fuller's mathematical abilities as follows.
 
@@ -1168,7 +1168,7 @@ Reading from Wikipedia, on Thomas Fuller  *[[4:53:43](https://www.youtube.com/wa
 
 </div>
 
-**[1 Samuel 4:6-8](/bible/1-samuel/4#v6)**  *[[5:00:55](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=18055s)]*
+**[1 Samuel 4:6-8](/bible/1-samuel/4#v6)**  *[[5:00:46](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=18046s)]*
 
 > <sup>[6](/bible/1-samuel/4#v6)</sup> And when the Philistines heard the noise of the shout, they said, What meaneth the noise of this great shout in the camp of the Hebrews? And they understood that the ark of the Lord was come into the camp.
 >
@@ -1189,7 +1189,7 @@ Reading from Wikipedia, on Thomas Fuller  *[[4:53:43](https://www.youtube.com/wa
     When the noblest offspring of the Egyptians was destroyed in one moment, they who would believe nothing by reason of the enchantments acknowledged this people to be the sons of God.
 
 
-**[1 Kings 4:29-30](/bible/1-kings/4#v29)**  *[[5:04:42](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=18282s)]*
+**[1 Kings 4:29-30](/bible/1-kings/4#v29)**  *[[5:04:59](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=18299s)]*
 
 > <sup>[29](/bible/1-kings/4#v29)</sup> And God gave Solomon wisdom and understanding exceeding much, and largeness of heart, even as the sand that is on the sea shore.
 >
@@ -1200,7 +1200,7 @@ Reading from Wikipedia, on Thomas Fuller  *[[4:53:43](https://www.youtube.com/wa
 - The temple he built was on another level than the pyramids, its stones carved to fit without a hammer heard; the Lord had it destroyed because the world would have marveled at it forever, and the second was nowhere near the first.
 
 
-**[Exodus 31:1-11](/bible/exodus/31#v1)**  *[[5:06:55](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=18415s)]*
+**[Exodus 31:1-11](/bible/exodus/31#v1)**  *[[5:07:06](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=18426s)]*
 
 > <sup>[1](/bible/exodus/31#v1)</sup> And the Lord spake unto Moses, saying,
 >
@@ -1286,7 +1286,7 @@ Reading from the 1969 hearings of the Subcommittee on Constitutional Rights, on 
 
 <div class="reading">
 
-Reading from a sister's message to one of our WhatsApp groups · read by Cap  *[[5:16:55](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=19015s)]*
+Reading from a sister's message to one of our WhatsApp groups · read by Cap  *[[5:17:00](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=19020s)]*
 
 > Papua New Guineans, we may have thought we have been reformed from colonization after gaining independence in 1975, or moved away from colonization. No, the fact here is that we have not. Religions still hold us colonized religiously, and etc., and therefore we still feel enslaved, trapped, living in poverty, and the list goes on. Let's make a shift back to the origins of the Holy Bible and obediently follow and live through and see what the Lord can do for us in our country. Genesis 49:8-12. Let's all listen to the tribe of Judah, for he holds a scepter and a ruler's staff between his feet. All tribes shall praise him and bow before him. Most High Christ bless you all.
 
@@ -1539,7 +1539,7 @@ Reading from *The Southern Literary Messenger*, 1860  *[[5:29:18](https://www.yo
 
 </div>
 
-**[Jeremiah 2:14](/bible/jeremiah/2#v14)**  *[[5:36:24](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=20184s)]*
+**[Jeremiah 2:14](/bible/jeremiah/2#v14)**  *[[5:37:01](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=20221s)]*
 
 > <sup>[14](/bible/jeremiah/2#v14)</sup> Is Israel a servant? is he a homeborn slave? why is he spoiled?
 
@@ -1556,7 +1556,7 @@ Reading from *The Southern Literary Messenger*, 1860  *[[5:29:18](https://www.yo
     Thou saidst, there is no hope: no, for I have loved strangers, and after them will I go; we followed the Persians, Babylonians, Greeks, Romans and Canaanites into slavery every time, despite being superior to them.
 
 
-**[Psalms 83:2-7](/bible/psalms/83#v2)**  *[[5:38:36](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=20316s)]*
+**[Psalms 83:2-7](/bible/psalms/83#v2)**  *[[5:38:49](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=20329s)]*
 
 > <sup>[2](/bible/psalms/83#v2)</sup> For, lo, thine enemies make a tumult: and they that hate thee have lifted up the head.
 >
@@ -1579,7 +1579,7 @@ Reading from *The Southern Literary Messenger*, 1860  *[[5:29:18](https://www.yo
 
 <div class="reading">
 
-Reading from Wikipedia, on Henrietta Lacks  *[[5:40:28](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=20428s)]*
+Reading from Wikipedia, on Henrietta Lacks  *[[5:40:26](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=20426s)]*
 
 > Henrietta Lacks, born Loretta Pleasant, August 1920 to October 4th, 1951, was an African-American woman
 
@@ -1609,7 +1609,7 @@ Reading from Wikipedia, on Henrietta Lacks  *[[5:40:28](https://www.youtube.com/
 
 </div>
 
-**[Psalms 64:2-8](/bible/psalms/64#v2)**  *[[5:43:51](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=20631s)]*
+**[Psalms 64:2-8](/bible/psalms/64#v2)**  *[[5:44:02](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=20642s)]*
 
 > <sup>[2](/bible/psalms/64#v2)</sup> Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity:
 
@@ -1636,7 +1636,7 @@ Reading from Wikipedia, on Henrietta Lacks  *[[5:40:28](https://www.youtube.com/
 
 *[[5:46:15](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=20775s)]* **In The News: Peter Nygard at dinner with black women, describing the stem cell technology he invests in** — Take the egg of a young perfect woman specimen, remove the nucleus and put our DNA in it; black women from Africa have a monopoly on this genetic perfection and we want some of that, for a hundred dollars, then sixty thousand for eggs, placenta, umbilical cord and period blood; that is why they push interracial marriage and target sisters alone.
 
-**[Malachi 2:14-15](/bible/malachi/2#v14)**  *[[5:56:09](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=21369s)]*
+**[Malachi 2:14-15](/bible/malachi/2#v14)**  *[[5:56:19](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=21379s)]*
 
 > <sup>[14](/bible/malachi/2#v14)</sup> Yet ye say, Wherefore? Because the Lord hath been witness between thee and the wife of thy youth, against whom thou hast dealt treacherously: yet is she thy companion, and the wife of thy covenant.
 >
@@ -1661,7 +1661,7 @@ Reading from Wikipedia, on Henrietta Lacks  *[[5:40:28](https://www.youtube.com/
 
 *[[6:00:04](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=21604s)]* **In The News: Two biracial daughters on video: stop reproducing with white people; a white mother calling her biracial son a stupid nigger** — When you mix your seed with the nations the children grow up confused and hated by one side; all that girl can do is marry her own and weed it out.
 
-**[Genesis 2:7](/bible/genesis/2#v7)**  *[[6:04:15](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=21855s)]*
+**[Genesis 2:7](/bible/genesis/2#v7)**  *[[6:04:25](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=21865s)]*
 
 > <sup>[7](/bible/genesis/2#v7)</sup> And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 
@@ -1670,7 +1670,7 @@ Reading from Wikipedia, on Henrietta Lacks  *[[5:40:28](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from an AI answer on melanin and space travel  *[[6:05:03](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=21903s)]*
+Reading from an AI answer on melanin and space travel  *[[6:05:38](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=21938s)]*
 
 > Melanin is highly profitable for space travel
 
@@ -1698,7 +1698,7 @@ Reading from an AI answer on melanin and space travel  *[[6:05:03](https://www.y
 
 <div class="reading">
 
-Reading from an AI answer on the price of melanin  *[[6:07:21](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=22041s)]*
+Reading from an AI answer on the price of melanin  *[[6:07:27](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=22047s)]*
 
 > Pure chemical melanin used for scientific research is highly expensive, typically costing between $200 and $2,000 per gram,
 
@@ -1744,7 +1744,7 @@ Reading from an AI answer on the price of melanin  *[[6:07:21](https://www.youtu
 
 <div class="reading">
 
-Reading from an article, *Melanin: a promising biomaterial for space exploration and protection*  *[[6:09:44](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=22184s)]*
+Reading from an article, *Melanin: a promising biomaterial for space exploration and protection*  *[[6:09:46](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=22186s)]*
 
 > Melanin: a promising biomaterial for space exploration and protection.
 
@@ -1760,7 +1760,7 @@ Reading from an article, *Melanin: a promising biomaterial for space exploration
 
 </div>
 
-**[Lamentations 4:8](/bible/lamentations/4#v8)**  *[[6:11:35](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=22295s)]*
+**[Lamentations 4:8](/bible/lamentations/4#v8)**  *[[6:11:38](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=22298s)]*
 
 > <sup>[8](/bible/lamentations/4#v8)</sup> Their visage is blacker than a coal; they are not known in the streets: their skin cleaveth to their bones; it is withered, it is become like a stick.
 
@@ -1775,7 +1775,7 @@ Reading from an article, *Melanin: a promising biomaterial for space exploration
 
 <div class="reading">
 
-Reading from *The Negro in Africa and America* by Joseph Alexander Tillinghast, May 1902  *[[6:13:13](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=22393s)]*
+Reading from *The Negro in Africa and America* by Joseph Alexander Tillinghast, May 1902  *[[6:13:22](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=22402s)]*
 
 > After the thorough sifting before embarkation came the middle passage, a test of such severity that a cargo rarely reached America without losing a heavy percentage.
 
@@ -1887,7 +1887,7 @@ Reading from a list of black inventions  *[[6:21:48](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from a write-up on drugs in black communities  *[[6:26:16](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=23176s)]*
+Reading from a write-up on drugs in black communities  *[[6:26:19](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=23179s)]*
 
 > Historically and systemically, black communities have been disproportionately targeted by and subjected to severe impacts of illegal drug influxes, most notably during the crack cocaine epidemic of the 1980s.
 
@@ -1913,7 +1913,7 @@ Reading from a write-up on drugs in black communities  *[[6:26:16](https://www.y
 
 </div>
 
-*[[6:28:59](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=23339s)]* **In The News: The scene from Glass: there just can't be gods amongst us, it's not fair** — The secret order keeps the order by convincing the gods they are ordinary; that is the whole purpose of the council.
+*[[6:29:10](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=23350s)]* **In The News: The scene from Glass: there just can't be gods amongst us, it's not fair** — The secret order keeps the order by convincing the gods they are ordinary; that is the whole purpose of the council.
 
 **[Isaiah 29:14-16](/bible/isaiah/29#v14)**  *[[6:31:21](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=23481s)]*
 
@@ -1954,7 +1954,7 @@ Reading from a write-up on drugs in black communities  *[[6:26:16](https://www.y
 
 ## In Closing
 
-*[[6:32:09](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=23529s)]* The terrible one is brought to nought and the scorner is consumed; Jacob shall not now be ashamed, neither shall his face wax pale. When he sees his children in the midst of him they shall sanctify the Holy One of Jacob, those that erred in spirit shall come to understanding, and those that murmured shall learn doctrine. Repent, turn to the Lord, and acknowledge how superior we are according to him.
+*[[6:32:18](https://www.youtube.com/watch?v=xHfm0T2bm8w&t=23538s)]* The terrible one is brought to nought and the scorner is consumed; Jacob shall not now be ashamed, neither shall his face wax pale. When he sees his children in the midst of him they shall sanctify the Holy One of Jacob, those that erred in spirit shall come to understanding, and those that murmured shall learn doctrine. Repent, turn to the Lord, and acknowledge how superior we are according to him.
 
 ## Announcements & References
 

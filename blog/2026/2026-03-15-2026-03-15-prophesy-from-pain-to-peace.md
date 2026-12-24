@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
 
 ## Introduction
 
-*[[18:31](https://www.youtube.com/watch?v=EUL_omVPaWc&t=1111s)]* A Sabbath prophecy class, Prophesy From Pain To Peace, taught as the war with Iran unfolds. It opens with the record that Philip of Macedon and Alexander descended from Esau, then follows Daniel 8 to the king of fierce countenance who destroys the holy people and by peace destroys many, set against a president who campaigned as the candidate of peace and has bombed seven countries. From there the class reads the media as the mouth of the beast, the counterfeits who say they are Jews and are not, the 70 weeks of Daniel 9 already fulfilled, the true third temple of Isaiah 60, the black pastors who made a covenant with death, and the coming of Christ in Habakkuk 3 that ends Babylon in one hour.
+*[[19:09](https://www.youtube.com/watch?v=EUL_omVPaWc&t=1149s)]* A Sabbath prophecy class, Prophesy From Pain To Peace, taught as the war with Iran unfolds. It opens with the record that Philip of Macedon and Alexander descended from Esau, then follows Daniel 8 to the king of fierce countenance who destroys the holy people and by peace destroys many, set against a president who campaigned as the candidate of peace and has bombed seven countries. From there the class reads the media as the mouth of the beast, the counterfeits who say they are Jews and are not, the 70 weeks of Daniel 9 already fulfilled, the true third temple of Isaiah 60, the black pastors who made a covenant with death, and the coming of Christ in Habakkuk 3 that ends Babylon in one hour.
 
 ## Scriptures Opened
 
 *[[19:38](https://www.youtube.com/watch?v=EUL_omVPaWc&t=1178s)]* **In The News: The art department's opening video: the dragon opens his mouth and the earth is filled with deception; as they try to establish peace, war will increase; peace comes only when the 144,000 are sealed.** — Prophesy is the action; prophecy is the words written. The class is about acting on what is written.
 
-*[[21:15](https://www.youtube.com/watch?v=EUL_omVPaWc&t=1275s)]* **In The News: Two books on screen: The Chronology of Ancient Nations (1879) lists Philip of Macedon's pedigree back through Hermes, Japheth, Rome, Eliphaz, Esau, Isaac, Abraham; The Rise of Christendom (1890) says King Philip was a descendant of Esau, son of Isaac.** — The scholars know. The original Greeks were of Japheth, but Esau overthrew them and took their place. These books were written when few of us could read, on the assumption we would never read and reason.
+*[[21:41](https://www.youtube.com/watch?v=EUL_omVPaWc&t=1301s)]* **In The News: Two books on screen: The Chronology of Ancient Nations (1879) lists Philip of Macedon's pedigree back through Hermes, Japheth, Rome, Eliphaz, Esau, Isaac, Abraham; The Rise of Christendom (1890) says King Philip was a descendant of Esau, son of Isaac.** — The scholars know. The original Greeks were of Japheth, but Esau overthrew them and took their place. These books were written when few of us could read, on the assumption we would never read and reason.
 
-**[1 Maccabees 1:1-9](/bible/1-maccabees/1#v1)**  *[[23:47](https://www.youtube.com/watch?v=EUL_omVPaWc&t=1427s)]*
+**[1 Maccabees 1:1-9](/bible/1-maccabees/1#v1)**  *[[24:03](https://www.youtube.com/watch?v=EUL_omVPaWc&t=1443s)]*
 
 > <sup>[1](/bible/1-maccabees/1#v1)</sup> And it happened, after that Alexander son of Philip, the Macedonian, who came out of the land of Chettiim, had smitten Darius king of the Persians and Medes, that he reigned in his stead, the first over Greece,
 >
@@ -113,9 +113,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
 
 *[[41:06](https://www.youtube.com/watch?v=EUL_omVPaWc&t=2466s)]* **In The News: Trump's Board of Peace, which costs a billion dollars to join and whose power supersedes the United Nations and the international court.** — Daniel 8:25, by peace shall destroy many. We are living in that time.
 
-*[[42:07](https://www.youtube.com/watch?v=EUL_omVPaWc&t=2527s)]* **In The News: A montage of Trump: I am the candidate of peace, I am the only president in 84 years who did not start a war, my proudest legacy will be that of a peacemaker; then the clip of him being accused of planning to attack Iran, which he did.** — His words are smoother than butter but war is in his heart, Psalms 55:21. Millions are dying while the president of peace speaks.
+*[[41:51](https://www.youtube.com/watch?v=EUL_omVPaWc&t=2511s)]* **In The News: A montage of Trump: I am the candidate of peace, I am the only president in 84 years who did not start a war, my proudest legacy will be that of a peacemaker; then the clip of him being accused of planning to attack Iran, which he did.** — His words are smoother than butter but war is in his heart, Psalms 55:21. Millions are dying while the president of peace speaks.
 
-**[Habakkuk 2:7-8](/bible/habakkuk/2#v7)**  *[[44:19](https://www.youtube.com/watch?v=EUL_omVPaWc&t=2659s)]*
+**[Habakkuk 2:7-8](/bible/habakkuk/2#v7)**  *[[45:23](https://www.youtube.com/watch?v=EUL_omVPaWc&t=2723s)]*
 
 > <sup>[7](/bible/habakkuk/2#v7)</sup> Shall they not rise up suddenly that shall bite thee, and awake that shall vex thee, and thou shalt be for booties unto them?
 >
@@ -128,7 +128,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
 
 *[[46:46](https://www.youtube.com/watch?v=EUL_omVPaWc&t=2806s)]* **In The News: A post reading: they killed his father, mother, wife, son, sister, brother-in-law, niece, nephew, and now they want peace? In Independence Day the alien is asked what we can do to establish peace and answers, die.** — Habakkuk 2:7-8. The nations America has spoiled will rise up suddenly and bite, because their remnants live here. You cannot wipe out a man's whole line and have peace with him. Only black people are foolish enough to offer that.
 
-**[1 Thessalonians 5:1-3](/bible/1-thessalonians/5#v1)**  *[[47:44](https://www.youtube.com/watch?v=EUL_omVPaWc&t=2864s)]*
+**[1 Thessalonians 5:1-3](/bible/1-thessalonians/5#v1)**  *[[48:07](https://www.youtube.com/watch?v=EUL_omVPaWc&t=2887s)]*
 
 > <sup>[1](/bible/1-thessalonians/5#v1)</sup> But of the times and the seasons, brethren, ye have no need that I write unto you.
 >
@@ -153,9 +153,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
 
 *[[51:52](https://www.youtube.com/watch?v=EUL_omVPaWc&t=3112s)]* **In The News: A list of the countries Trump has bombed in his second term: Yemen, Somalia, Iraq, Iran, Syria, Nigeria, Venezuela.** — Seven countries a short way into a term, from the president of peace some of you believe in.
 
-*[[52:52](https://www.youtube.com/watch?v=EUL_omVPaWc&t=3172s)]* **In The News: Reports that a private school for the daughters of Revolutionary Guard officers was hit in the first hour of the war, killing around 170 girls under twelve; Trump says Iran may have bombed its own school while a New York Times reporter presses him for evidence; George Galloway notes only the United States and three Five Eyes countries own Tomahawk missiles and that the Pentagon report calls it an American targeting error.** — It was not an error. The girls were targeted to torment their fathers, Gaza-style barbarity at the direction of the Israelis, and nobody will bring them to international law. There will be no peace with those fathers.
+*[[52:15](https://www.youtube.com/watch?v=EUL_omVPaWc&t=3135s)]* **In The News: Reports that a private school for the daughters of Revolutionary Guard officers was hit in the first hour of the war, killing around 170 girls under twelve; Trump says Iran may have bombed its own school while a New York Times reporter presses him for evidence; George Galloway notes only the United States and three Five Eyes countries own Tomahawk missiles and that the Pentagon report calls it an American targeting error.** — It was not an error. The girls were targeted to torment their fathers, Gaza-style barbarity at the direction of the Israelis, and nobody will bring them to international law. There will be no peace with those fathers.
 
-**[Matthew 24:29-31](/bible/matthew/24#v29)**  *[[57:38](https://www.youtube.com/watch?v=EUL_omVPaWc&t=3458s)]*
+**[Matthew 24:29-31](/bible/matthew/24#v29)**  *[[58:18](https://www.youtube.com/watch?v=EUL_omVPaWc&t=3498s)]*
 
 > <sup>[29](/bible/matthew/24#v29)</sup> Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light, and the stars shall fall from heaven, and the powers of the heavens shall be shaken:
 >
@@ -184,11 +184,11 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
 
 *[[1:02:23](https://www.youtube.com/watch?v=EUL_omVPaWc&t=3743s)]* **In The News: Footage of missiles over Tel Aviv, then a report that a $111 billion deal puts CNN, HBO, CBS, and Warner Brothers under the Ellison family, a top Trump donor, after CBS killed a vetted 60 Minutes investigation and eleven of forty news staffers walked out.** — They claim six died in Tel Aviv after all that; the devil is lying. One family will run the media, and that is why they would not let Bill Cosby or Byron Allen buy a network. They do not want an alternative view.
 
-*[[1:04:25](https://www.youtube.com/watch?v=EUL_omVPaWc&t=3865s)]* **In The News: George Galloway: Israel is taking a hiding you do not see, because releasing footage of damage in Tel Aviv carries five years in prison and CNN, BBC, and Sky accept Israeli censorship; his friends on Sheinkin Street say Tel Aviv looks like Gaza, fifty ballistic missiles hit in one evening, and American casualties are approaching a thousand.** — If you are sending your family into the military while you watch Bible prophecy unfold, you do not believe. Blacks and Hispanics go to the front line first in Esau's military.
+*[[1:04:34](https://www.youtube.com/watch?v=EUL_omVPaWc&t=3874s)]* **In The News: George Galloway: Israel is taking a hiding you do not see, because releasing footage of damage in Tel Aviv carries five years in prison and CNN, BBC, and Sky accept Israeli censorship; his friends on Sheinkin Street say Tel Aviv looks like Gaza, fifty ballistic missiles hit in one evening, and American casualties are approaching a thousand.** — If you are sending your family into the military while you watch Bible prophecy unfold, you do not believe. Blacks and Hispanics go to the front line first in Esau's military.
 
-*[[1:07:04](https://www.youtube.com/watch?v=EUL_omVPaWc&t=4024s)]* **In The News: Iranian missiles striking Tel Aviv's diamond exchange, Soroka Hospital in Beersheba, Haifa, and a whole block, with no sirens because the radars were destroyed; Iran hacked the Israeli network to warn in Hebrew, your government lied to you, leave now, timed to the strikes; grieving parents of a fallen soldier.** — Kingdom against kingdom, the beginning of sorrows. Nobody feels sorry for them. These people trusted their technology, and so does America; the film A House of Dynamite shows a missile reaching American airspace because shooting one down is a bullet hitting a bullet.
+*[[1:08:28](https://www.youtube.com/watch?v=EUL_omVPaWc&t=4108s)]* **In The News: Iranian missiles striking Tel Aviv's diamond exchange, Soroka Hospital in Beersheba, Haifa, and a whole block, with no sirens because the radars were destroyed; Iran hacked the Israeli network to warn in Hebrew, your government lied to you, leave now, timed to the strikes; grieving parents of a fallen soldier.** — Kingdom against kingdom, the beginning of sorrows. Nobody feels sorry for them. These people trusted their technology, and so does America; the film A House of Dynamite shows a missile reaching American airspace because shooting one down is a bullet hitting a bullet.
 
-**[Revelation 12:15](/bible/revelation/12#v15)**  *[[1:13:17](https://www.youtube.com/watch?v=EUL_omVPaWc&t=4397s)]*
+**[Revelation 12:15](/bible/revelation/12#v15)**  *[[1:13:23](https://www.youtube.com/watch?v=EUL_omVPaWc&t=4403s)]*
 
 > <sup>[15](/bible/revelation/12#v15)</sup> And the serpent cast out of his mouth water as a flood after the woman, that he might cause her to be carried away of the flood.
 
@@ -231,7 +231,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
 
 *[[1:23:36](https://www.youtube.com/watch?v=EUL_omVPaWc&t=5016s)]* **In The News: An Israeli speaker suggests maybe a missile will hit the Al-Aqsa Mosque and clear the place for the third temple, and that he would pretend a missile came from Iran and shoot it down so the Arabs fight Iran.** — That is the plan: fake an Iranian missile on the mosque, then build. Edom, which is Amalek over there, set themselves up as the Jews.
 
-**[Daniel 11:14](/bible/daniel/11#v14)**  *[[1:24:30](https://www.youtube.com/watch?v=EUL_omVPaWc&t=5070s)]*
+**[Daniel 11:14](/bible/daniel/11#v14)**  *[[1:24:36](https://www.youtube.com/watch?v=EUL_omVPaWc&t=5076s)]*
 
 > <sup>[14](/bible/daniel/11#v14)</sup> And in those times there shall many stand up against the king of the south: also the robbers of thy people shall exalt themselves to establish the vision; but they shall fall.
 
@@ -268,7 +268,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
     In the fire of my jealousy have I spoken against the residue of the heathen and against all Idumea, which have appointed my land into their possession with the joy of all their heart, with despiteful minds, to cast it out for a prey. No text says Japheth lives in the land; Idumea does. They took it knowing it was not theirs and called their fellow Idumeans from Poland, Russia, Germany, and Ukraine to take a part, which is why they speak with those accents.
 
 
-**[Revelation 2:9-10](/bible/revelation/2#v9)**  *[[1:31:58](https://www.youtube.com/watch?v=EUL_omVPaWc&t=5518s)]*
+**[Revelation 2:9-10](/bible/revelation/2#v9)**  *[[1:32:29](https://www.youtube.com/watch?v=EUL_omVPaWc&t=5549s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 >
@@ -321,7 +321,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
     The ungodly, Esau, reason that life is short and no man returns from the grave. The righteous man was made to reprove their thoughts; he is grievous unto them even to behold, because we are a constant reminder that we are the sons of God and they are not. His life is not like other men's, his ways are of another fashion, and we are esteemed of him as counterfeits. God's own word calls them counterfeits, frauds, not the real Jews.
 
 
-**[Daniel 9:24-27](/bible/daniel/9#v24)**  *[[1:39:03](https://www.youtube.com/watch?v=EUL_omVPaWc&t=5943s)]*
+**[Daniel 9:24-27](/bible/daniel/9#v24)**  *[[1:41:27](https://www.youtube.com/watch?v=EUL_omVPaWc&t=6087s)]*
 
 > <sup>[24](/bible/daniel/9#v24)</sup> Seventy weeks are determined upon thy people and upon thy holy city, to finish the transgression, and to make an end of sins, and to make reconciliation for iniquity, and to bring in everlasting righteousness, and to seal up the vision and prophecy, and to anoint the most Holy.
 >
@@ -356,7 +356,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
     How God anointed Jesus of Nazareth with the Holy Ghost and with power. Christ is the most Holy anointed at the end of Daniel 9:24.
 
 
-**[Isaiah 60:9-14](/bible/isaiah/60#v9)**  *[[1:46:50](https://www.youtube.com/watch?v=EUL_omVPaWc&t=6410s)]*
+**[Isaiah 60:9-14](/bible/isaiah/60#v9)**  *[[1:47:03](https://www.youtube.com/watch?v=EUL_omVPaWc&t=6423s)]*
 
 > <sup>[9](/bible/isaiah/60#v9)</sup> Surely the isles shall wait for me, and the ships of Tarshish first, to bring thy sons from far, their silver and their gold with them, unto the name of the Lord thy God, and to the Holy One of Israel, because he hath glorified thee.
 >
@@ -421,9 +421,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
 
 *[[2:01:26](https://www.youtube.com/watch?v=EUL_omVPaWc&t=7286s)]* **In The News: An encyclopedia entry on Aelia Capitolina: founded in 135 AD by the Romans on the ruins of Jerusalem after the second Jewish revolt, named for Hadrian and the Capitoline Triad, with a temple of Jupiter built on the Temple Mount and Jews forbidden entrance.** — That is Daniel 9. Rome sat in the temple, the Arabs later built the mosque on the same spot, and the trinity of Jupiter, Juno, and Minerva is where the Christian trinity came from. The present walls follow the Roman layout.
 
-*[[2:03:25](https://www.youtube.com/watch?v=EUL_omVPaWc&t=7405s)]* **In The News: An article: Israel regularly hosts delegations of black pastors from the US and Africa, organized by the Institute for Black Solidarity with Israel and the Friends of Zion Museum, as part of a broader strategy to counter anti-Semitism and rising anti-Israel sentiment.** — When they say anti-Semitism they mean the Israelites. In France they called a black Jesus and the twelve tribes anti-Semitism, shut our school, and deported the main brother. A captain recalls famous people calling us in 2016 and 2017 to say Israel was telling them to stop supporting the Israelite movement or lose their contracts.
+*[[2:03:37](https://www.youtube.com/watch?v=EUL_omVPaWc&t=7417s)]* **In The News: An article: Israel regularly hosts delegations of black pastors from the US and Africa, organized by the Institute for Black Solidarity with Israel and the Friends of Zion Museum, as part of a broader strategy to counter anti-Semitism and rising anti-Israel sentiment.** — When they say anti-Semitism they mean the Israelites. In France they called a black Jesus and the twelve tribes anti-Semitism, shut our school, and deported the main brother. A captain recalls famous people calling us in 2016 and 2017 to say Israel was telling them to stop supporting the Israelite movement or lose their contracts.
 
-**[Isaiah 59:15](/bible/isaiah/59#v15)**  *[[2:08:17](https://www.youtube.com/watch?v=EUL_omVPaWc&t=7697s)]*
+**[Isaiah 59:15](/bible/isaiah/59#v15)**  *[[2:08:55](https://www.youtube.com/watch?v=EUL_omVPaWc&t=7735s)]*
 
 > <sup>[15](/bible/isaiah/59#v15)</sup> Yea, truth faileth; and he that departeth from evil maketh himself a prey: and the Lord saw it, and it displeased him that there was no judgment.
 
@@ -442,7 +442,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
 
 *[[2:11:20](https://www.youtube.com/watch?v=EUL_omVPaWc&t=7880s)]* **In The News: Pastor Philip Anthony Mitchell recounts hearing God in the Garden Tomb on a 2018 trip to Israel, then preaches that Jesus was not a black man but an ethnic Jew, and that a preacher who said otherwise was a false prophet; a brother recounts the same pastor seeing the Israelites in a Cuban restaurant and leaving.** — That was Amalek talking to him, not God. He calls a black Jesus race idolatry while wearing a perm, and he would not come outside when the brothers went out after 28:19. All that talk, and he saw their faces and left.
 
-**[Proverbs 11:21](/bible/proverbs/11#v21)**  *[[2:18:06](https://www.youtube.com/watch?v=EUL_omVPaWc&t=8286s)]*
+**[Proverbs 11:21](/bible/proverbs/11#v21)**  *[[2:18:51](https://www.youtube.com/watch?v=EUL_omVPaWc&t=8331s)]*
 
 > <sup>[21](/bible/proverbs/11#v21)</sup> Though hand join in hand, the wicked shall not be unpunished: but the seed of the righteous shall be delivered.
 
@@ -479,13 +479,13 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
     Whose possessors slay them and hold themselves not guilty, and they that sell them say blessed be the Lord for I am rich, and their own shepherds pity them not. The white man possesses us and slays us, we were hunted on Epstein's island, the majority of America's wealth came from 400 years of chattel slavery, and our pastors and congressmen pity us not.
 
 
-*[[2:19:51](https://www.youtube.com/watch?v=EUL_omVPaWc&t=8391s)]* **In The News: A Christian Post article, Black pastors encourage African-American churches to defend Israel, not side with the devil, with a paragraph noting that Black Hebrew Israelites impact black pastors in a way they do not impact white pastors.** — An article about black pastors and out of the blue a paragraph on the Israelites. Black pastors are not a threat because they do not know the Bible; the racist preacher who told them their churches should close was right about that.
+*[[2:19:39](https://www.youtube.com/watch?v=EUL_omVPaWc&t=8379s)]* **In The News: A Christian Post article, Black pastors encourage African-American churches to defend Israel, not side with the devil, with a paragraph noting that Black Hebrew Israelites impact black pastors in a way they do not impact white pastors.** — An article about black pastors and out of the blue a paragraph on the Israelites. Black pastors are not a threat because they do not know the Bible; the racist preacher who told them their churches should close was right about that.
 
 *[[2:27:16](https://www.youtube.com/watch?v=EUL_omVPaWc&t=8836s)]* **In The News: Photographs of black and Latino pastors praying over Trump at the White House, including the pastor who said thank God almighty we are free.** — Trump has already hit Venezuela and says Cuba, Colombia, Brazil, and Mexico are next, and the Latino pastors voted for him. Rightfully he will put a foot in their behinds. Zechariah 11:5, our own shepherds pity us not.
 
 *[[2:28:54](https://www.youtube.com/watch?v=EUL_omVPaWc&t=8934s)]* **In The News: Images of Rasheem Carter, Kendrick Johnson, Breonna Taylor, Philando Castile, Sandra Bland, and George Floyd.** — Whose possessors slay them and hold themselves not guilty. Kendrick Johnson's organs were removed, the school footage disappeared, and the judge who found it suspicious still dismissed the case. Our pastors and congressmen do not care because they get a piece of the pie.
 
-**[Revelation 17:15-18](/bible/revelation/17#v15)**  *[[2:31:11](https://www.youtube.com/watch?v=EUL_omVPaWc&t=9071s)]*
+**[Revelation 17:15-18](/bible/revelation/17#v15)**  *[[2:31:38](https://www.youtube.com/watch?v=EUL_omVPaWc&t=9098s)]*
 
 > <sup>[15](/bible/revelation/17#v15)</sup> And he saith unto me, The waters which thou sawest, where the whore sitteth, are peoples, and multitudes, and nations, and tongues.
 >
@@ -520,7 +520,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
 
 *[[2:37:27](https://www.youtube.com/watch?v=EUL_omVPaWc&t=9447s)]* **In The News: The Jerusalem Post: a delegation of thirty senior Christian leaders from ten African countries arrives in Israel for a four-day visit initiated by the deputy foreign minister, all expenses paid.** — A gift destroys the heart. This is how the covenant is bought.
 
-**[Romans 11:26-29](/bible/romans/11#v26)**  *[[2:38:12](https://www.youtube.com/watch?v=EUL_omVPaWc&t=9492s)]*
+**[Romans 11:26-29](/bible/romans/11#v26)**  *[[2:38:40](https://www.youtube.com/watch?v=EUL_omVPaWc&t=9520s)]*
 
 - All Israel shall be saved, southern and northern kingdom. There shall come out of Zion the Deliverer, Christ, and shall turn away ungodliness from Jacob; this is my covenant when I take away their sins. Start at verse 26 on the street, because it explains the whole chapter.
 
@@ -535,7 +535,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
 > <sup>[29](/bible/romans/11#v29)</sup> For the gifts and calling of God are without repentance.
 
 
-**[Jeremiah 30:1-7](/bible/jeremiah/30#v1)**  *[[2:39:42](https://www.youtube.com/watch?v=EUL_omVPaWc&t=9582s)]*
+**[Jeremiah 30:1-7](/bible/jeremiah/30#v1)**  *[[2:40:23](https://www.youtube.com/watch?v=EUL_omVPaWc&t=9623s)]*
 
 > <sup>[1](/bible/jeremiah/30#v1)</sup> The word that came to Jeremiah from the Lord, saying,
 >
@@ -578,7 +578,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
     I will send those that escape of them, the 144,000, unto the nations, to Tarshish, Pul, Lud, Tubal, Javan, and the isles afar off that have not heard my fame, and they shall bring all your brethren for an offering out of all nations upon horses, chariots, litters, and mules to my holy mountain Jerusalem, and I will take of them for priests and Levites. The kingdom is already set up when this happens; Papua New Guinea alone has thousands of islands.
 
 
-**[Matthew 24:9-15](/bible/matthew/24#v9)**  *[[2:46:52](https://www.youtube.com/watch?v=EUL_omVPaWc&t=10012s)]*
+**[Matthew 24:9-15](/bible/matthew/24#v9)**  *[[2:46:58](https://www.youtube.com/watch?v=EUL_omVPaWc&t=10018s)]*
 
 > <sup>[9](/bible/matthew/24#v9)</sup> Then shall they deliver you up to be afflicted, and shall kill you: and ye shall be hated of all nations for my name’s sake.
 >
@@ -623,7 +623,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
     Bind up the testimony, seal the law among my disciples. That is the seal of the living God the angel is looking for.
 
 
-**[2 Esdras 16:68-73](/bible/2-esdras/16#v68)**  *[[2:53:05](https://www.youtube.com/watch?v=EUL_omVPaWc&t=10385s)]*
+**[2 Esdras 16:68-73](/bible/2-esdras/16#v68)**  *[[2:53:35](https://www.youtube.com/watch?v=EUL_omVPaWc&t=10415s)]*
 
 > <sup>[68](/bible/2-esdras/16#v68)</sup> For, behold, the burning wrath of a great multitude is kindled over you, and they shall take away certain of you, and feed you, being idle, with things offered unto idols.
 
@@ -658,7 +658,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
 > <sup>[73](/bible/2-esdras/16#v73)</sup> Then shall they be known, who are my chosen; and they shall be tried as the gold in the fire.
 
 
-**[Deuteronomy 4:27-31](/bible/deuteronomy/4#v27)**  *[[2:58:53](https://www.youtube.com/watch?v=EUL_omVPaWc&t=10733s)]*
+**[Deuteronomy 4:27-31](/bible/deuteronomy/4#v27)**  *[[2:58:50](https://www.youtube.com/watch?v=EUL_omVPaWc&t=10730s)]*
 
 > <sup>[27](/bible/deuteronomy/4#v27)</sup> And the Lord shall scatter you among the nations, and ye shall be left few in number among the heathen, whither the Lord shall lead you.
 >
@@ -697,7 +697,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
     James, to the twelve tribes which are scattered abroad. If Revelation 7:9 confounds you on the street, shame on you.
 
 
-**[Daniel 12:1](/bible/daniel/12#v1)**  *[[3:03:27](https://www.youtube.com/watch?v=EUL_omVPaWc&t=11007s)]*
+**[Daniel 12:1](/bible/daniel/12#v1)**  *[[3:04:13](https://www.youtube.com/watch?v=EUL_omVPaWc&t=11053s)]*
 
 > <sup>[1](/bible/daniel/12#v1)</sup> And at that time shall Michael stand up, the great prince which standeth for the children of thy people: and there shall be a time of trouble, such as never was since there was a nation even to that same time: and at that time thy people shall be delivered, every one that shall be found written in the book.
 
@@ -706,7 +706,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
 - The difference between this tribulation and the ones we have been through is Matthew 24:29: in this one there is war with all the nations, pestilence, and plague, and in the midst of it Christ comes. That is Armageddon.
 
 
-**[Habakkuk 3:1-16](/bible/habakkuk/3#v1)**  *[[3:05:56](https://www.youtube.com/watch?v=EUL_omVPaWc&t=11156s)]*
+**[Habakkuk 3:1-16](/bible/habakkuk/3#v1)**  *[[3:06:26](https://www.youtube.com/watch?v=EUL_omVPaWc&t=11186s)]*
 
 > <sup>[1](/bible/habakkuk/3#v1)</sup> A prayer of Habakkuk the prophet upon Shigionoth.
 >
@@ -763,7 +763,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
 
 *[[3:14:49](https://www.youtube.com/watch?v=EUL_omVPaWc&t=11689s)]* **In The News: The James Bond film Spectre, where a weapon kills only specific people by DNA.** — They engineer food to spike insulin and target DNA; when American fast food reached Jamaica, Africa, China, and India, diabetes and fibroids skyrocketed. Hollywood is in the know and dresses it as science fiction. Do not take DNA tests; Israel banned them because they can identify who is who.
 
-**[Revelation 18:8-19](/bible/revelation/18#v8)**  *[[3:18:52](https://www.youtube.com/watch?v=EUL_omVPaWc&t=11932s)]*
+**[Revelation 18:8-19](/bible/revelation/18#v8)**  *[[3:18:50](https://www.youtube.com/watch?v=EUL_omVPaWc&t=11930s)]*
 
 > <sup>[8](/bible/revelation/18#v8)</sup> Therefore shall her plagues come in one day, death, and mourning, and famine; and she shall be utterly burned with fire: for strong is the Lord God who judgeth her.
 >
@@ -798,7 +798,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "war"]
 - In one hour so great riches is come to nought, and every shipmaster cries, what city is like unto this great city? For in one hour is she made desolate. One hour is all it takes.
 
 
-*[[3:22:33](https://www.youtube.com/watch?v=EUL_omVPaWc&t=12153s)]* **In The News: The closing video, One Hour, by an Israelite rapper: that is all it is going to take; judgment day is on the way.** — Revelation 18:10 and 19. In one hour is thy judgment come, and in one hour so great riches come to nought. That is why the war in the Middle East and the effort to keep Iran from nuclear weapons and the Arabs from uniting.
+*[[3:18:50](https://www.youtube.com/watch?v=EUL_omVPaWc&t=11930s)]* **In The News: The closing video, One Hour, by an Israelite rapper: that is all it is going to take; judgment day is on the way.** — Revelation 18:10 and 19. In one hour is thy judgment come, and in one hour so great riches come to nought. That is why the war in the Middle East and the effort to keep Iran from nuclear weapons and the Arabs from uniting.
 
 ## Class Questions
 

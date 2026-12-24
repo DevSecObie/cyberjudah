@@ -36,19 +36,19 @@ Sabbath class from the New York school, taught by Deacon. Happy new moon: the ne
 
 ## Scriptures Opened
 
-**[1 Peter 5:7](/bible/1-peter/5#v7)**  *[[6:14](https://www.youtube.com/watch?v=Qd8NC9s9670&t=374s)]*
+**[1 Peter 5:7](/bible/1-peter/5#v7)**  *[[6:35](https://www.youtube.com/watch?v=Qd8NC9s9670&t=395s)]*
 
 > <sup>[7](/bible/1-peter/5#v7)</sup> Casting all your care upon him; for he careth for you.
 
 - For the brothers and sisters that are worried, that are in the hospital, that the doctor told, you might not have long to live: this is the state of mind to have. Casting all your care upon him, for he careth for you. When things get bad and you are hurting inside, we have to learn to cast all our cares upon the Lord, because the Lord cares for us, no matter what we are going through, even in sickness and death. Do not think death is the end of it.
 
-**[Psalms 94:19](/bible/psalms/94#v19)**  *[[8:11](https://www.youtube.com/watch?v=Qd8NC9s9670&t=491s)]*
+**[Psalms 94:19](/bible/psalms/94#v19)**  *[[8:30](https://www.youtube.com/watch?v=Qd8NC9s9670&t=510s)]*
 
 > <sup>[19](/bible/psalms/94#v19)</sup> In the multitude of my thoughts within me thy comforts delight my soul.
 
 - In the multitude of my thoughts within me thy comforts delight my soul. That is where your comfort comes from: your thoughts. You will be home by yourself while you are being afflicted, going through your trials. Whether you are in prison or sick at home alone, all you have is your thoughts, so you have to comfort yourself in your thoughts. How? You have to know the scriptures and trust in the Lord.
 
-**[1 Thessalonians 4:13-14](/bible/1-thessalonians/4#v13)**  *[[11:13](https://www.youtube.com/watch?v=Qd8NC9s9670&t=673s)]*
+**[1 Thessalonians 4:13-14](/bible/1-thessalonians/4#v13)**  *[[11:16](https://www.youtube.com/watch?v=Qd8NC9s9670&t=676s)]*
 
 > <sup>[13](/bible/1-thessalonians/4#v13)</sup> But I would not have you to be ignorant, brethren, concerning them which are asleep, that ye sorrow not, even as others which have no hope.
 >
@@ -57,25 +57,25 @@ Sabbath class from the New York school, taught by Deacon. Happy new moon: the ne
 - Concerning them which are asleep, sorrow not, even as others which have no hope. If you die in Christ, you are not like those with no hope. For if we believe that Jesus died and rose again, even so them also which sleep in Jesus will God bring with him. If you die right now and you are doing what is right, you are not really dead; the Lord is going to bring you back.
 - That is how you comfort yourself in your thoughts: the doctor tells me I do not have long to live, but I have been serving God and doing what is right, so this is not the end for me. Eventually every one of us has to leave this flesh; death comes to all men. But death for us is you leaving this wicked world and going back to the Lord.
 
-**[1 Thessalonians 4:18](/bible/1-thessalonians/4#v18)**  *[[15:03](https://www.youtube.com/watch?v=Qd8NC9s9670&t=903s)]*
+**[1 Thessalonians 4:18](/bible/1-thessalonians/4#v18)**  *[[14:55](https://www.youtube.com/watch?v=Qd8NC9s9670&t=895s)]*
 
 > <sup>[18](/bible/1-thessalonians/4#v18)</sup> Wherefore comfort one another with these words.
 
 - Wherefore comfort one another with these words. These words, the word of God, is what you need in your thoughts. We are not going to be around you all the time; sometimes you might get depressed, might feel like giving up, and Satan will be whispering in your ear, God does not care about you, why is God allowing you to die. You have to learn to comfort yourself with these words.
 
-**[Matthew 22:32](/bible/matthew/22#v32)**  *[[16:25](https://www.youtube.com/watch?v=Qd8NC9s9670&t=985s)]*
+**[Matthew 22:32](/bible/matthew/22#v32)**  *[[16:28](https://www.youtube.com/watch?v=Qd8NC9s9670&t=988s)]*
 
 > <sup>[32](/bible/matthew/22#v32)</sup> I am the God of Abraham, and the God of Isaac, and the God of Jacob? God is not the God of the dead, but of the living.
 
 - I am the God of Abraham, and the God of Isaac, and the God of Jacob: God is not the God of the dead, but of the living. What is that saying about Abraham, Isaac, and Jacob? They are living; they are not dead.
 
-**[Genesis 49:33](/bible/genesis/49#v33)**  *[[17:18](https://www.youtube.com/watch?v=Qd8NC9s9670&t=1038s)]*
+**[Genesis 49:33](/bible/genesis/49#v33)**  *[[17:21](https://www.youtube.com/watch?v=Qd8NC9s9670&t=1041s)]*
 
 > <sup>[33](/bible/genesis/49#v33)</sup> And when Jacob had made an end of commanding his sons, he gathered up his feet into the bed, and yielded up the ghost, and was gathered unto his people.
 
 - After Jacob blessed his twelve sons and told them what would happen in the last days, he gathered up his feet into the bed, yielded up the ghost, and was gathered unto his people. When Jacob died he was gathered unto his people. That is what Christ was saying: he is not the God of the dead but of the living.
 
-**[Ephesians 3:14-15](/bible/ephesians/3#v14)**  *[[19:01](https://www.youtube.com/watch?v=Qd8NC9s9670&t=1141s)]*
+**[Ephesians 3:14-15](/bible/ephesians/3#v14)**  *[[19:03](https://www.youtube.com/watch?v=Qd8NC9s9670&t=1143s)]*
 
 > <sup>[14](/bible/ephesians/3#v14)</sup> For this cause I bow my knees unto the Father of our Lord Jesus Christ,
 >
@@ -83,7 +83,7 @@ Sabbath class from the New York school, taught by Deacon. Happy new moon: the ne
 
 - Of whom the whole family in heaven and earth is named: that family is Israel, princes that have power with God. So when it says Jacob was gathered unto his people, it means he went to paradise. That is the hope and the comfort you have to have: when Jacob died he was not really dead, he went back to paradise.
 
-**[Job 14:5-7](/bible/job/14#v5)**  *[[20:50](https://www.youtube.com/watch?v=Qd8NC9s9670&t=1250s)]*
+**[Job 14:5-7](/bible/job/14#v5)**  *[[20:53](https://www.youtube.com/watch?v=Qd8NC9s9670&t=1253s)]*
 
 - Seeing his days are determined, the number of his months are with thee, thou hast appointed his bounds that he cannot pass. Our days on this earth are determined; there is a day and an hour that every one of us has to die, already ordained by God, and we cannot pass that bound. Though the scriptures show that if you fast and pray and really go in, the Lord can add years.
 
@@ -97,13 +97,13 @@ Sabbath class from the New York school, taught by Deacon. Happy new moon: the ne
 
 > <sup>[7](/bible/job/14#v7)</sup> For there is hope of a tree, if it be cut down, that it will sprout again, and that the tender branch thereof will not cease.
 
-**[Romans 14:8](/bible/romans/14#v8)**  *[[26:29](https://www.youtube.com/watch?v=Qd8NC9s9670&t=1589s)]*
+**[Romans 14:8](/bible/romans/14#v8)**  *[[26:32](https://www.youtube.com/watch?v=Qd8NC9s9670&t=1592s)]*
 
 > <sup>[8](/bible/romans/14#v8)</sup> For whether we live, we live unto the Lord; and whether we die, we die unto the Lord: whether we live therefore, or die, we are the Lord’s.
 
 - Whether we live, we live unto the Lord; and whether we die, we die unto the Lord: whether we live therefore, or die, we are the Lord's. This is the mindset we have to have. Do not let fear of things mess with your spirit. We have to build ourselves up to where we are not afraid of being with the Lord.
 
-**[2 Corinthians 5:8-9](/bible/2-corinthians/5#v8)**  *[[29:02](https://www.youtube.com/watch?v=Qd8NC9s9670&t=1742s)]*
+**[2 Corinthians 5:8-9](/bible/2-corinthians/5#v8)**  *[[29:13](https://www.youtube.com/watch?v=Qd8NC9s9670&t=1753s)]*
 
 > <sup>[8](/bible/2-corinthians/5#v8)</sup> We are confident, I say, and willing rather to be absent from the body, and to be present with the Lord.
 >
@@ -195,7 +195,7 @@ Reading from a write-up sent in for class on what Jim Crow is  *[[33:26](https:/
 
 </div>
 
-**[Habakkuk 1:9-11](/bible/habakkuk/1#v9)**  *[[42:31](https://www.youtube.com/watch?v=Qd8NC9s9670&t=2551s)]*
+**[Habakkuk 1:9-11](/bible/habakkuk/1#v9)**  *[[42:34](https://www.youtube.com/watch?v=Qd8NC9s9670&t=2554s)]*
 
 > <sup>[9](/bible/habakkuk/1#v9)</sup> They shall come all for violence: their faces shall sup up as the east wind, and they shall gather the captivity as the sand.
 
@@ -211,7 +211,7 @@ Reading from a write-up sent in for class on what Jim Crow is  *[[33:26](https:/
 >
 > <sup>[11](/bible/habakkuk/1#v11)</sup> Then shall his mind change, and he shall pass over, and offend, imputing this his power unto his god.
 
-**[Isaiah 28:15](/bible/isaiah/28#v15)**  *[[53:01](https://www.youtube.com/watch?v=Qd8NC9s9670&t=3181s)]*
+**[Isaiah 28:15](/bible/isaiah/28#v15)**  *[[53:05](https://www.youtube.com/watch?v=Qd8NC9s9670&t=3185s)]*
 
 > <sup>[15](/bible/isaiah/28#v15)</sup> Because ye have said, We have made a covenant with death, and with hell are we at agreement; when the overflowing scourge shall pass through, it shall not come unto us: for we have made lies our refuge, and under falsehood have we hid ourselves:
 
@@ -246,14 +246,14 @@ Reading from a write-up sent in for class on what Jim Crow is  *[[33:26](https:/
 >
 > <sup>[18](/bible/isaiah/28#v18)</sup> And your covenant with death shall be disannulled, and your agreement with hell shall not stand; when the overflowing scourge shall pass through, then ye shall be trodden down by it.
 
-**[Micah 2:10](/bible/micah/2#v10)**  *[[1:02:53](https://www.youtube.com/watch?v=Qd8NC9s9670&t=3773s)]*
+**[Micah 2:10](/bible/micah/2#v10)**  *[[1:02:56](https://www.youtube.com/watch?v=Qd8NC9s9670&t=3776s)]*
 
 > <sup>[10](/bible/micah/2#v10)</sup> Arise ye, and depart; for this is not your rest: because it is polluted, it shall destroy you, even with a sore destruction.
 
 - Arise ye, and depart; for this is not your rest. Because of the covenant our people made with America, our people have been at rest; you think this place is your rest. You have been rocked to sleep, fed the democracy and the American dream. But God says arise and depart, because it is polluted, it shall destroy you.
 - Video played in class: Jesse Jackson, who passed a few months ago, one of the architects of civil rights, saying America will get better and better, keep hope alive. That is one of the leaders that made the covenant with hell and death. That is where the phrase keep hope alive came from. But is it getting better? No; it is going backwards.
 
-**[Zechariah 9:12](/bible/zechariah/9#v12)**  *[[1:05:35](https://www.youtube.com/watch?v=Qd8NC9s9670&t=3935s)]*
+**[Zechariah 9:12](/bible/zechariah/9#v12)**  *[[1:05:38](https://www.youtube.com/watch?v=Qd8NC9s9670&t=3938s)]*
 
 > <sup>[12](/bible/zechariah/9#v12)</sup> Turn you to the strong hold, ye prisoners of hope: even to day do I declare that I will render double unto thee;
 
@@ -282,19 +282,19 @@ Reading from an article on the rescheduling of marijuana  *[[1:45:45](https://ww
 
 </div>
 
-**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[1:55:02](https://www.youtube.com/watch?v=Qd8NC9s9670&t=6902s)]*
+**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[1:55:10](https://www.youtube.com/watch?v=Qd8NC9s9670&t=6910s)]*
 
 > <sup>[17](/bible/lamentations/4#v17)</sup> As for us, our eyes as yet failed for our vain help: in our watching we have watched for a nation that could not save us.
 
 - As for us, our eyes as yet failed for our vain help: in our watching we have watched for a nation that could not save us. We came here as slaves, and we look to the people that oppressed and destroyed us to save us: give us rights, treat us as human beings, let us vote for a president or a senator that could better our community. We watch for a nation that cannot save us. The scripture tells you who saves: your savior is your King, and that is Christ, the black Messiah.
 
-**[Psalms 94:20](/bible/psalms/94#v20)**  *[[1:56:42](https://www.youtube.com/watch?v=Qd8NC9s9670&t=7002s)]*
+**[Psalms 94:20](/bible/psalms/94#v20)**  *[[1:56:45](https://www.youtube.com/watch?v=Qd8NC9s9670&t=7005s)]*
 
 > <sup>[20](/bible/psalms/94#v20)</sup> Shall the throne of iniquity have fellowship with thee, which frameth mischief by a law?
 
 - Shall the throne of iniquity have fellowship with thee, which frameth mischief by a law? They frame mischief by law: all these laws they are setting up are to destroy our people, to take away your rights, to stop you from voting, to lock you up. The Jim Crow laws were the same; if you went against them you were locked up and put in prison. The throne of iniquity will have no fellowship with the Lord.
 
-**[Isaiah 32:5-10](/bible/isaiah/32#v5)**  *[[1:58:43](https://www.youtube.com/watch?v=Qd8NC9s9670&t=7123s)]*
+**[Isaiah 32:5-10](/bible/isaiah/32#v5)**  *[[1:58:46](https://www.youtube.com/watch?v=Qd8NC9s9670&t=7126s)]*
 
 - The vile person shall be no more called liberal. In 1965 we made the covenant with the vile person that calls himself a liberal. For the vile person will speak villany, and his heart will work iniquity, to practise hypocrisy: they say we love black people, then sign laws and set things up to destroy our people. The Democrats are not your defense from the Republicans; the Democrats are villains too.
 
@@ -320,7 +320,7 @@ Reading from an article on the rescheduling of marijuana  *[[1:45:45](https://ww
 
 - Many days and years shall ye be troubled: affliction is coming here in Babylon, and everything the white man gave is going to be taken. God says rise up and hear my voice: it is the word of God you are hearing, and the time is now.
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[2:08:31](https://www.youtube.com/watch?v=Qd8NC9s9670&t=7711s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[2:08:33](https://www.youtube.com/watch?v=Qd8NC9s9670&t=7713s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 

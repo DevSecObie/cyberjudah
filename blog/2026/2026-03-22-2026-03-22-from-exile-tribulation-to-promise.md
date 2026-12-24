@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "captivity", "false-relig
 
 ## Introduction
 
-*[[12:10](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=730s)]* From exile and tribulation to promise: Bishop Nathanyel walks Jeremiah 30 from the voice of trembling to the whirlwind of the Lord. Old books put the Negro in slavery for three and a half thousand years and the Hebrews on the Niger and in the Cape, and the class reads why: Israel is a servant because he keeps breaking God's law. Then Jacob's trouble as Christ laid it out in Matthew 10 and 24, the hatred, the betrayal by family, the compelling to blaspheme as Paul did it, the 144,000 sealed before the end, the great multitude that came out of great tribulation, the horrible star that goes steadfastly unto Babylon, idleness and the doors of pornography, the chosen tried as gold in the fire, and the promise: the yoke broken, David their king, Jacob's tents restored, judges as at the first, and their governor from the midst of them.
+*[[14:37](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=877s)]* From exile and tribulation to promise: Bishop Nathanyel walks Jeremiah 30 from the voice of trembling to the whirlwind of the Lord. Old books put the Negro in slavery for three and a half thousand years and the Hebrews on the Niger and in the Cape, and the class reads why: Israel is a servant because he keeps breaking God's law. Then Jacob's trouble as Christ laid it out in Matthew 10 and 24, the hatred, the betrayal by family, the compelling to blaspheme as Paul did it, the 144,000 sealed before the end, the great multitude that came out of great tribulation, the horrible star that goes steadfastly unto Babylon, idleness and the doors of pornography, the chosen tried as gold in the fire, and the promise: the yoke broken, David their king, Jacob's tents restored, judges as at the first, and their governor from the midst of them.
 
 ## Scriptures Opened
 
@@ -49,7 +49,7 @@ Reading from *The Southern Literary Messenger*, published 1860  *[[17:02](https:
 
 <div class="reading">
 
-Reading from *The Cambridge History of Judaism*, The Early Modern World, 1500–1815  *[[19:59](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=1199s)]*
+Reading from *The Cambridge History of Judaism*, The Early Modern World, 1500–1815  *[[20:09](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=1209s)]*
 
 > In Renaissance Europe, new information about Jewish communities are imagining Jewish communities in sub-Saharan Africa came chiefly from Arab historians and geographers.
 >
@@ -99,14 +99,14 @@ Reading from *The Cambridge History of Judaism*, The Early Modern World, 1500–
 
 </div>
 
-**[Jeremiah 2:14](/bible/jeremiah/2#v14)**  *[[25:28](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=1528s)]*
+**[Jeremiah 2:14](/bible/jeremiah/2#v14)**  *[[26:03](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=1563s)]*
 
 > <sup>[14](/bible/jeremiah/2#v14)</sup> Is Israel a servant? is he a homeborn slave? why is he spoiled?
 
 - Is Israel a servant, a homeborn slave, why is he spoiled: because we keep breaking God's commandments and never learn the lesson, which is why the 1860 book could say slavery was our doom.
 
 
-**[Jeremiah 30:1-7](/bible/jeremiah/30#v1)**  *[[26:14](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=1574s)]*
+**[Jeremiah 30:1-7](/bible/jeremiah/30#v1)**  *[[26:31](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=1591s)]*
 
 - Write the words in a book: that is the Bible. I will bring again the captivity of my people Israel and Judah means bringing us back from captivity, not into it, because he says they shall return to the land and possess it; that clears up Joel 3:1.
 
@@ -143,11 +143,11 @@ Reading from *The Cambridge History of Judaism*, The Early Modern World, 1500–
 
 *[[29:22](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=1762s)]* **In The News: The I Am a Man signs of the civil rights era** — Sixty years of a liberty we did not have before, and we have used it to shoot and hate each other; two boys were shot in the face by our own brother in the Georgia camp's neighbourhood today.
 
-*[[31:15](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=1875s)]* **In The News: An Edomite on Instagram: you sided with the resistance in The Hunger Games, Star Wars and The Matrix, but when it is happening to you in real life you are afraid to resist** — Our people cheer Malcolm and Martin in the theatre and would never have joined them, and many fear joining us.
+*[[31:31](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=1891s)]* **In The News: An Edomite on Instagram: you sided with the resistance in The Hunger Games, Star Wars and The Matrix, but when it is happening to you in real life you are afraid to resist** — Our people cheer Malcolm and Martin in the theatre and would never have joined them, and many fear joining us.
 
 *[[32:47](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=1967s)]* **In The News: Two self-styled black revolutionaries calling us a cult, separatists and black American nationalists, and Captain Gedaliah's answer** — Deuteronomy 7:6 says Israel is a holy people above all people; we teach every congregation to come out of her, not to come to America; those men uplift transgenderism and the woman over the man and have never left the couch.
 
-**[Matthew 10:21-33](/bible/matthew/10#v21)**  *[[39:37](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=2377s)]*
+**[Matthew 10:21-33](/bible/matthew/10#v21)**  *[[40:06](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=2406s)]*
 
 > <sup>[21](/bible/matthew/10#v21)</sup> And the brother shall deliver up the brother to death, and the father the child: and the children shall rise up against their parents, and cause them to be put to death.
 >
@@ -202,7 +202,7 @@ Reading from *The Cambridge History of Judaism*, The Early Modern World, 1500–
 > <sup>[33](/bible/matthew/10#v33)</sup> But whosoever shall deny me before men, him will I also deny before my Father which is in heaven.
 
 
-**[Matthew 24:9-14](/bible/matthew/24#v9)**  *[[57:02](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=3422s)]*
+**[Matthew 24:9-14](/bible/matthew/24#v9)**  *[[57:27](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=3447s)]*
 
 > <sup>[9](/bible/matthew/24#v9)</sup> Then shall they deliver you up to be afflicted, and shall kill you: and ye shall be hated of all nations for my name’s sake.
 >
@@ -253,7 +253,7 @@ Reading from *The Cambridge History of Judaism*, The Early Modern World, 1500–
     I will send those that escape of them, the 144,000, to Tarshish, Pul, Lud, Tubal, Javan and the isles afar off that have not heard my fame, and they bring all your brethren out of all nations to the holy mountain Jerusalem, already established, and some are taken for priests and Levites: that is the gospel preached in all the world.
 
 
-**[Matthew 24:29-31](/bible/matthew/24#v29)**  *[[1:06:40](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=4000s)]*
+**[Matthew 24:29-31](/bible/matthew/24#v29)**  *[[1:06:49](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=4009s)]*
 
 > <sup>[29](/bible/matthew/24#v29)</sup> Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light, and the stars shall fall from heaven, and the powers of the heavens shall be shaken:
 
@@ -311,7 +311,7 @@ Reading from *The Times of Israel*  *[[1:14:16](https://www.youtube.com/watch?v=
 
 *[[1:15:23](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=4523s)]* **In The News: The missile strike on Dimona** — When we visited in 2018 they said Ben Ammi, not Christ, was their saviour, so all we can do is pray for them.
 
-**[Galatians 1:6-7](/bible/galatians/1#v6)**  *[[1:16:44](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=4604s)]*
+**[Galatians 1:6-7](/bible/galatians/1#v6)**  *[[1:16:36](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=4596s)]*
 
 > <sup>[6](/bible/galatians/1#v6)</sup> I marvel that ye are so soon removed from him that called you into the grace of Christ unto another gospel:
 >
@@ -322,7 +322,7 @@ Reading from *The Times of Israel*  *[[1:14:16](https://www.youtube.com/watch?v=
 
 *[[1:18:11](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=4691s)]* **In The News: A Christian on Revelation 7:9: heaven is beautifully diverse, so let us celebrate our differences** — Where was that in 1964 and on the slave ships? Now that we are bringing this out it is all come together, and you fall for it.
 
-**[Revelation 7:9-17](/bible/revelation/7#v9)**  *[[1:19:46](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=4786s)]*
+**[Revelation 7:9-17](/bible/revelation/7#v9)**  *[[1:19:53](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=4793s)]*
 
 > <sup>[9](/bible/revelation/7#v9)</sup> After this I beheld, and, lo, a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb, clothed with white robes, and palms in their hands;
 
@@ -379,7 +379,7 @@ Reading from *The Times of Israel*  *[[1:14:16](https://www.youtube.com/watch?v=
 > <sup>[17](/bible/revelation/7#v17)</sup> For the Lamb which is in the midst of the throne shall feed them, and shall lead them unto living fountains of waters: and God shall wipe away all tears from their eyes.
 
 
-**[Deuteronomy 4:27-30](/bible/deuteronomy/4#v27)**  *[[1:27:38](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=5258s)]*
+**[Deuteronomy 4:27-30](/bible/deuteronomy/4#v27)**  *[[1:27:43](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=5263s)]*
 
 > <sup>[27](/bible/deuteronomy/4#v27)</sup> And the Lord shall scatter you among the nations, and ye shall be left few in number among the heathen, whither the Lord shall lead you.
 >
@@ -392,7 +392,7 @@ Reading from *The Times of Israel*  *[[1:14:16](https://www.youtube.com/watch?v=
 - The Lord shall scatter you among the nations and ye shall be left few in number, and there serve gods of wood and stone, Christianity and Islam; but if from thence thou seek the Lord with all thy heart thou shalt find him, when thou art in tribulation, even in the latter days. Moses saw us go through tribulation, and it is not you losing your car or your wife leaving; the churches contradict the Bible, not Moses and Christ.
 
 
-**[Daniel 12:1-4](/bible/daniel/12#v1)**  *[[1:44:10](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=6250s)]*
+**[Daniel 12:1-4](/bible/daniel/12#v1)**  *[[1:44:14](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=6254s)]*
 
 > <sup>[1](/bible/daniel/12#v1)</sup> And at that time shall Michael stand up, the great prince which standeth for the children of thy people: and there shall be a time of trouble, such as never was since there was a nation even to that same time: and at that time thy people shall be delivered, every one that shall be found written in the book.
 >
@@ -473,7 +473,7 @@ Reading from *The Times of Israel*  *[[1:14:16](https://www.youtube.com/watch?v=
     After three days and a half the spirit of life entered them and they stood on their feet, which is now, and great fear fell on them which saw them; then come up hither. Between standing up and deliverance John left out tribulation, World War III and Armageddon, which the precepts supply; the Israelites who want to invest in airplanes and boats do not believe the angels are coming.
 
 
-**[2 Esdras 16:68-70](/bible/2-esdras/16#v68)**  *[[1:46:22](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=6382s)]*
+**[2 Esdras 16:68-70](/bible/2-esdras/16#v68)**  *[[1:46:58](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=6418s)]*
 
 > <sup>[68](/bible/2-esdras/16#v68)</sup> For, behold, the burning wrath of a great multitude is kindled over you, and they shall take away certain of you, and feed you, being idle, with things offered unto idols.
 >
@@ -527,7 +527,7 @@ Reading from an on-screen tree of the Roman Catholic church  *[[1:53:34](https:/
 
 <div class="reading">
 
-Reading from *The Pillory: The Tale of the Borgia Pope in Nine Crowded Chapters* by John Bond, published in 1920  *[[1:58:29](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=7109s)]*
+Reading from *The Pillory: The Tale of the Borgia Pope in Nine Crowded Chapters* by John Bond, published in 1920  *[[1:58:51](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=7131s)]*
 
 > It is an open secret that Caesar Borgia, the son of Pope Alexander, had posed for it.
 
@@ -588,7 +588,7 @@ Reading from an on-screen note on Pastor William Wolfe  *[[1:59:47](https://www.
     The dragon was wroth with the woman and went to make war, physical war, with the remnant of her seed which keep the commandments and have the testimony of Jesus: France already says shut down IUIC for teaching a black Jesus.
 
 
-**[2 Esdras 16:71-78](/bible/2-esdras/16#v71)**  *[[2:07:47](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=7667s)]*
+**[2 Esdras 16:71-78](/bible/2-esdras/16#v71)**  *[[2:07:59](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=7679s)]*
 
 - They shall be like madmen, sparing none, spoiling and destroying those that fear the Lord: Paul was exceedingly mad against them, Antiochus made all one people and many Israelites consented to his religion, profaned the Sabbath and sacrificed swine, and whoever would not do the king's commandment died. It happened under Rome and Spain and it will happen again; a Sunday law is nothing new.
 
@@ -733,11 +733,11 @@ Reading from an on-screen note on Pastor William Wolfe  *[[1:59:47](https://www.
 > <sup>[78](/bible/2-esdras/16#v78)</sup> It is left undressed, and is cast into the fire to be consumed therewith.
 
 
-*[[2:13:34](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=8014s)]* **In The News: A prepper: if the government tells you to get on a bus or truck for your safety, do not get on** — We have told brothers and sisters for years to prepare; now the white man said it, they will listen.
+*[[2:13:32](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=8012s)]* **In The News: A prepper: if the government tells you to get on a bus or truck for your safety, do not get on** — We have told brothers and sisters for years to prepare; now the white man said it, they will listen.
 
-*[[2:29:32](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=8972s)]* **In The News: The hallway of doors: straight porn, threesomes, then every perversion down to bestiality and pedophilia** — Nobody stays at the first door; two brothers in the body ended arrested, one at a nursing home and one for child pornography, and the brother holding his computer nearly went with him.
+*[[2:29:46](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=8986s)]* **In The News: The hallway of doors: straight porn, threesomes, then every perversion down to bestiality and pedophilia** — Nobody stays at the first door; two brothers in the body ended arrested, one at a nursing home and one for child pornography, and the brother holding his computer nearly went with him.
 
-**[2 Esdras 7:13-18](/bible/2-esdras/7#v13)**  *[[2:44:11](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=9851s)]*
+**[2 Esdras 7:13-18](/bible/2-esdras/7#v13)**  *[[2:44:29](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=9869s)]*
 
 > <sup>[13](/bible/2-esdras/7#v13)</sup> For the entrances of the elder world were wide and sure, and brought immortal fruit.
 >
@@ -768,7 +768,7 @@ Reading from an on-screen note on Pastor William Wolfe  *[[1:59:47](https://www.
     Three shepherds cut off in one month, the scribes, Pharisees and Sadducees, and the rest eat the flesh of one another in 70 AD; the staff Beauty broken, and the poor of the flock that waited upon me knew it was the word of the Lord.
 
 
-**[Revelation 3:7-10](/bible/revelation/3#v7)**  *[[2:48:23](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=10103s)]*
+**[Revelation 3:7-10](/bible/revelation/3#v7)**  *[[2:49:05](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=10145s)]*
 
 > <sup>[7](/bible/revelation/3#v7)</sup> And to the angel of the church in Philadelphia write; These things saith he that is holy, he that is true, he that hath the key of David, he that openeth, and no man shutteth; and shutteth, and no man openeth;
 >
@@ -797,7 +797,7 @@ Reading from an on-screen note on Pastor William Wolfe  *[[1:59:47](https://www.
     Many that sleep in the dust of the earth shall awake, some to everlasting life and some to shame and everlasting contempt.
 
 
-**[Isaiah 19:18-20](/bible/isaiah/19#v18)**  *[[2:53:11](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=10391s)]*
+**[Isaiah 19:18-20](/bible/isaiah/19#v18)**  *[[2:53:46](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=10426s)]*
 
 > <sup>[18](/bible/isaiah/19#v18)</sup> In that day shall five cities in the land of Egypt speak the language of Canaan, and swear to the Lord of hosts; one shall be called, The city of destruction.
 >
@@ -834,7 +834,7 @@ Reading from an on-screen note on Pastor William Wolfe  *[[1:59:47](https://www.
     The counsel against Edom and Teman: the least of the flock, the fake Israelis, draws them out into that land, the earth is moved at the noise of their fall, heard in the Red Sea, and he comes up and flies as the eagle over Bozrah, Jordan, America to Israel's rescue, and the hearts of the mighty men of Edom are as a woman in her pangs, because it is a trap and NATO turns against them.
 
 
-**[Jeremiah 30:8-11](/bible/jeremiah/30#v8)**  *[[3:02:51](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=10971s)]*
+**[Jeremiah 30:8-11](/bible/jeremiah/30#v8)**  *[[3:02:46](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=10966s)]*
 
 - In that day I will break his yoke from off thy neck and burst thy bonds, and strangers shall no more serve themselves of him: Christ's return. They shall serve the Lord their God and David their king whom I will raise up: David is alive in the last days, and Israel returns after many days without a king to seek the Lord and David their king, and the Lord sets up one shepherd, my servant David.
 
@@ -871,7 +871,7 @@ Reading from an on-screen note on Pastor William Wolfe  *[[1:59:47](https://www.
 > <sup>[11](/bible/jeremiah/30#v11)</sup> For I am with thee, saith the Lord, to save thee: though I make a full end of all nations whither I have scattered thee, yet will I not make a full end of thee: but I will correct thee in measure, and will not leave thee altogether unpunished.
 
 
-**[Jeremiah 30:12-17](/bible/jeremiah/30#v12)**  *[[3:07:27](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=11247s)]*
+**[Jeremiah 30:12-17](/bible/jeremiah/30#v12)**  *[[3:07:37](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=11257s)]*
 
 - Thy bruise is incurable and there is none to plead thy cause, thou hast no healing medicines: every Negro out of his mama has a new idea to save black people, economics or voting, and those medicines do not work, because the wound is our sins. Ah sinful nation, laden with iniquity, the whole head sick, wounds and putrefying sores not mollified with ointment: the only healer is the Saviour, our rabbi and master.
 
@@ -948,7 +948,7 @@ Reading from an on-screen headline  *[[3:13:24](https://www.youtube.com/watch?v=
 
 *[[3:17:32](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=11852s)]* **In The News: A young black man mocking a God who almost annihilated his own people for a piece of gold** — That is what Christianity has done to our people; Oprah said the same.
 
-**[Jeremiah 30:18-24](/bible/jeremiah/30#v18)**  *[[3:24:13](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=12253s)]*
+**[Jeremiah 30:18-24](/bible/jeremiah/30#v18)**  *[[3:24:36](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=12276s)]*
 
 > <sup>[18](/bible/jeremiah/30#v18)</sup> Thus saith the Lord; Behold, I will bring again the captivity of Jacob’s tents, and have mercy on his dwellingplaces; and the city shall be builded upon her own heap, and the palace shall remain after the manner thereof.
 
@@ -1034,7 +1034,7 @@ Reading from an on-screen headline  *[[3:13:24](https://www.youtube.com/watch?v=
 
 ## In Closing
 
-*[[3:38:15](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=13095s)]* Behold, the whirlwind of the Lord goeth forth with fury, a continuing whirlwind; it shall fall with pain upon the head of the wicked. The fierce anger of the Lord shall not return until he have performed the intents of his heart; in the latter days ye shall consider it. Twelve tribes, and with that we say shalom.
+*[[3:38:25](https://www.youtube.com/watch?v=1jXnB9u2FpU&t=13105s)]* Behold, the whirlwind of the Lord goeth forth with fury, a continuing whirlwind; it shall fall with pain upon the head of the wicked. The fierce anger of the Lord shall not return until he have performed the intents of his heart; in the latter days ye shall consider it. Twelve tribes, and with that we say shalom.
 
 ## Announcements & References
 

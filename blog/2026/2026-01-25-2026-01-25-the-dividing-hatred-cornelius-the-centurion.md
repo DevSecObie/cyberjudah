@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts"]
 
 *[[7:38](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=458s)]* **In The News: A short on Richard Aoki, the Japanese American field marshal of the Black Panthers, who was found after his death to have informed for the FBI for fifteen years.** — Letting other nations into Israel's ranks out of emotion invites infiltration. The same danger stands behind the claim that Cornelius was a heathen.
 
-**[1 Kings 11:1](/bible/1-kings/11#v1)**  *[[11:21](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=681s)]*
+**[1 Kings 11:1](/bible/1-kings/11#v1)**  *[[12:07](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=727s)]*
 
 > <sup>[1](/bible/1-kings/11#v1)</sup> But king Solomon loved many strange women, together with the daughter of Pharaoh, women of the Moabites, Ammonites, Edomites, Zidonians, and Hittites;
 
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts"]
     Rehoboam was the foolishness of the people, and Jeroboam showed Ephraim the way of sin.
 
 
-**[Genesis 12:1](/bible/genesis/12#v1)**  *[[17:33](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=1053s)]*
+**[Genesis 12:1](/bible/genesis/12#v1)**  *[[18:13](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=1093s)]*
 
 > <sup>[1](/bible/genesis/12#v1)</sup> Now the Lord had said unto Abram, Get thee out of thy country, and from thy kindred, and from thy father’s house, unto a land that I will shew thee:
 
@@ -65,7 +65,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts"]
     The tabernacle was set up at Shiloh, in Ephraim.
 
 
-**[1 Kings 12:16](/bible/1-kings/12#v16)**  *[[35:47](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=2147s)]*
+**[1 Kings 12:16](/bible/1-kings/12#v16)**  *[[35:55](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=2155s)]*
 
 > <sup>[16](/bible/1-kings/12#v16)</sup> So when all Israel saw that the king hearkened not unto them, the people answered the king, saying, What portion have we in David? neither have we inheritance in the son of Jesse: to your tents, O Israel: now see to thine own house, David. So Israel departed unto their tents.
 
@@ -76,7 +76,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts"]
 - Jeroboam feared the people would return to Rehoboam if they worshipped at Jerusalem. He set golden calves in Bethel and Dan, made priests of the lowest people instead of Levites, and invented his own feast in the eighth month.
 
 
-**[2 Samuel 5:1](/bible/2-samuel/5#v1)**  *[[50:29](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=3029s)]*
+**[2 Samuel 5:1](/bible/2-samuel/5#v1)**  *[[51:09](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=3069s)]*
 
 > <sup>[1](/bible/2-samuel/5#v1)</sup> Then came all the tribes of Israel to David unto Hebron, and spake, saying, Behold, we are thy bone and thy flesh.
 
@@ -91,7 +91,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts"]
     Samuel anointed David in the midst of his brethren.
 
 
-**[Psalms 78:55](/bible/psalms/78#v55)**  *[[54:34](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=3274s)]*
+**[Psalms 78:55](/bible/psalms/78#v55)**  *[[55:34](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=3334s)]*
 
 > <sup>[55](/bible/psalms/78#v55)</sup> He cast out the heathen also before them, and divided them an inheritance by line, and made the tribes of Israel to dwell in their tents.
 
@@ -100,7 +100,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts"]
 - He refused the tabernacle of Joseph and chose not the tribe of Ephraim, but chose the tribe of Judah and Mount Zion, which he loved.
 
 
-**[Amos 5:5](/bible/amos/5#v5)**  *[[58:09](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=3489s)]*
+**[Amos 5:5](/bible/amos/5#v5)**  *[[58:32](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=3512s)]*
 
 > <sup>[5](/bible/amos/5#v5)</sup> But seek not Beth–el, nor enter into Gilgal, and pass not to Beer–sheba: for Gilgal shall surely go into captivity, and Beth–el shall come to nought.
 
@@ -115,7 +115,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "passover-feasts"]
     Go to Shiloh and see what I did to it; I will cast out Judah as I cast out the whole seed of Ephraim.
 
 
-**[1 Chronicles 5:26](/bible/1-chronicles/5#v26)**  *[[1:06:18](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=3978s)]*
+**[1 Chronicles 5:26](/bible/1-chronicles/5#v26)**  *[[1:06:45](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=4005s)]*
 
 > <sup>[26](/bible/1-chronicles/5#v26)</sup> And the God of Israel stirred up the spirit of Pul king of Assyria, and the spirit of Tilgath–pilneser king of Assyria, and he carried them away, even the Reubenites, and the Gadites, and the half tribe of Manasseh, and brought them unto Halah, and Habor, and Hara, and to the river Gozan, unto this day.
 
@@ -143,7 +143,7 @@ Reading from a Bible atlas, p. 200  *[[1:14:32](https://www.youtube.com/watch?v=
 </div>
 
 
-**[Isaiah 7:1](/bible/isaiah/7#v1)**  *[[1:16:59](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=4619s)]*
+**[Isaiah 7:1](/bible/isaiah/7#v1)**  *[[1:16:54](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=4614s)]*
 
 > <sup>[1](/bible/isaiah/7#v1)</sup> And it came to pass in the days of Ahaz the son of Jotham, the son of Uzziah, king of Judah, that Rezin the king of Syria, and Pekah the son of Remaliah, king of Israel, went up toward Jerusalem to war against it, but could not prevail against it.
 
@@ -158,7 +158,7 @@ Reading from a Bible atlas, p. 200  *[[1:14:32](https://www.youtube.com/watch?v=
     The Lord would be a stone of stumbling and a rock of offence to both the houses of Israel.
 
 
-**[Hosea 1:6](/bible/hosea/1#v6)**  *[[1:25:31](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=5131s)]*
+**[Hosea 1:6](/bible/hosea/1#v6)**  *[[1:25:43](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=5143s)]*
 
 > <sup>[6](/bible/hosea/1#v6)</sup> And she conceived again, and bare a daughter. And God said unto him, Call her name Lo–ruhamah: for I will no more have mercy upon the house of Israel; but I will utterly take them away.
 
@@ -194,7 +194,7 @@ Reading from a Bible atlas, pp. 203-204  *[[1:31:09](https://www.youtube.com/wat
 </div>
 
 
-**[Genesis 28:13](/bible/genesis/28#v13)**  *[[1:34:05](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=5645s)]*
+**[Genesis 28:13](/bible/genesis/28#v13)**  *[[1:34:14](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=5654s)]*
 
 > <sup>[13](/bible/genesis/28#v13)</sup> And, behold, the Lord stood above it, and said, I am the Lord God of Abraham thy father, and the God of Isaac: the land whereon thou liest, to thee will I give it, and to thy seed;
 
@@ -203,7 +203,7 @@ Reading from a Bible atlas, pp. 203-204  *[[1:31:09](https://www.youtube.com/wat
 - God later told Jacob he would be a nation and a company of nations. The one nation became two houses.
 
 
-**[Deuteronomy 32:4](/bible/deuteronomy/32#v4)**  *[[1:37:11](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=5831s)]*
+**[Deuteronomy 32:4](/bible/deuteronomy/32#v4)**  *[[1:37:47](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=5867s)]*
 
 > <sup>[4](/bible/deuteronomy/32#v4)</sup> He is the Rock, his work is perfect: for all his ways are judgment: a God of truth and without iniquity, just and right is he.
 
@@ -212,7 +212,7 @@ Reading from a Bible atlas, pp. 203-204  *[[1:31:09](https://www.youtube.com/wat
 - Jeshurun waxed fat and kicked and lightly esteemed the Rock. God said he would move them to jealousy with those which are not a people, the split foretold before it happened.
 
 
-**[2 Chronicles 15:3](/bible/2-chronicles/15#v3)**  *[[1:44:23](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=6263s)]*
+**[2 Chronicles 15:3](/bible/2-chronicles/15#v3)**  *[[1:44:38](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=6278s)]*
 
 > <sup>[3](/bible/2-chronicles/15#v3)</sup> Now for a long season Israel hath been without the true God, and without a teaching priest, and without law.
 
@@ -236,7 +236,7 @@ Reading from a Bible atlas, pp. 203-204  *[[1:31:09](https://www.youtube.com/wat
 - In Judah the hand of God gave them one heart to do the commandment. The sceptre and the lawgiver belong to Judah until Shiloh comes.
 
 
-**[2 Chronicles 30:18](/bible/2-chronicles/30#v18)**  *[[2:04:13](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=7453s)]*
+**[2 Chronicles 30:18](/bible/2-chronicles/30#v18)**  *[[2:04:20](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=7460s)]*
 
 > <sup>[18](/bible/2-chronicles/30#v18)</sup> For a multitude of the people, even many of Ephraim, and Manasseh, Issachar, and Zebulun, had not cleansed themselves, yet did they eat the passover otherwise than it was written. But Hezekiah prayed for them, saying, The good Lord pardon every one
 
@@ -245,7 +245,7 @@ Reading from a Bible atlas, pp. 203-204  *[[1:31:09](https://www.youtube.com/wat
 - Hezekiah prayed, the good Lord pardon every one that prepareth his heart to seek God, though he be not cleansed. The Lord hearkened and healed the people, and this is the pattern behind Acts 10.
 
 
-**[Isaiah 37:37](/bible/isaiah/37#v37)**  *[[2:10:02](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=7802s)]*
+**[Isaiah 37:37](/bible/isaiah/37#v37)**  *[[2:10:16](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=7816s)]*
 
 > <sup>[37](/bible/isaiah/37#v37)</sup> So Sennacherib king of Assyria departed, and went and returned, and dwelt at Nineveh.
 
@@ -260,7 +260,7 @@ Reading from a Bible atlas, pp. 203-204  *[[1:31:09](https://www.youtube.com/wat
     Tobit walked in truth and justice and did many alms deeds to his brethren in captivity.
 
 
-**[Isaiah 9:1](/bible/isaiah/9#v1)**  *[[2:16:19](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=8179s)]*
+**[Isaiah 9:1](/bible/isaiah/9#v1)**  *[[2:16:43](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=8203s)]*
 
 > <sup>[1](/bible/isaiah/9#v1)</sup> Nevertheless the dimness shall not be such as was in her vexation, when at the first he lightly afflicted the land of Zebulun and the land of Naphtali, and afterward did more grievously afflict her by the way of the sea, beyond Jordan, in Galilee of the nations.
 
@@ -275,7 +275,7 @@ Reading from a Bible atlas, pp. 203-204  *[[1:31:09](https://www.youtube.com/wat
     Under Josiah, money for the temple came from Manasseh, Ephraim and all the remnant of Israel.
 
 
-**[Ezra 4:1](/bible/ezra/4#v1)**  *[[2:21:46](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=8506s)]*
+**[Ezra 4:1](/bible/ezra/4#v1)**  *[[2:22:33](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=8553s)]*
 
 > <sup>[1](/bible/ezra/4#v1)</sup> Now when the adversaries of Judah and Benjamin heard that the children of the captivity builded the temple unto the Lord God of Israel;
 
@@ -284,14 +284,14 @@ Reading from a Bible atlas, pp. 203-204  *[[1:31:09](https://www.youtube.com/wat
 - Such offers are infiltration, like the informant in the Black Panthers. Borrowing Esau's Greek terms and hermeneutics to open salvation to the nations is the same fearful spirit.
 
 
-**[1 Maccabees 11:34](/bible/1-maccabees/11#v34)**  *[[2:35:01](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=9301s)]*
+**[1 Maccabees 11:34](/bible/1-maccabees/11#v34)**  *[[2:35:14](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=9314s)]*
 
 > <sup>[34](/bible/1-maccabees/11#v34)</sup> Wherefore we have ratified unto them the borders of Judea, with the three governments of Apherema and Lydda and Ramathem, that are added unto Judea from the country of Samaria, and all things appertaining unto them, for all such as do sacrifice in Jerusalem, instead of the payments which the king received of them yearly aforetime out of the fruits of the earth and of trees.
 
 - The Greeks added three governments of Samaria to Judea and made Jonathan ruler over them. Northern remnants could return to their lands, and Judah lived there too.
 
 
-**[John 4:1](/bible/john/4#v1)**  *[[2:37:15](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=9435s)]*
+**[John 4:1](/bible/john/4#v1)**  *[[2:37:43](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=9463s)]*
 
 > <sup>[1](/bible/john/4#v1)</sup> When therefore the Lord knew how the Pharisees had heard that Jesus made and baptized more disciples than John,
 
@@ -308,10 +308,10 @@ Reading from a Bible atlas, pp. 203-204  *[[1:31:09](https://www.youtube.com/wat
     Ephraim is joined to idols: let him alone.
 
 
-- *[[2:39:23](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=9563s)]* On the atlas map: "Jesus addresses a Samaritan woman at Jacob's well because Jacob bought that well there."
+- *[[2:39:21](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=9561s)]* On the atlas map: "Jesus addresses a Samaritan woman at Jacob's well because Jacob bought that well there."
 
 
-**[John 4:25](/bible/john/4#v25)**  *[[2:46:57](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=10017s)]*
+**[John 4:25](/bible/john/4#v25)**  *[[2:46:59](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=10019s)]*
 
 > <sup>[25](/bible/john/4#v25)</sup> The woman saith unto him, I know that Messias cometh, which is called Christ: when he is come, he will tell us all things.
 
@@ -320,7 +320,7 @@ Reading from a Bible atlas, pp. 203-204  *[[1:31:09](https://www.youtube.com/wat
 - The disciples marvelled that he talked with her. Many Samaritans believed and knew he was the Saviour of the world, meaning Israel.
 
 
-**[Acts 10:1](/bible/acts/10#v1)**  *[[2:49:30](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=10170s)]*
+**[Acts 10:1](/bible/acts/10#v1)**  *[[2:50:24](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=10224s)]*
 
 > <sup>[1](/bible/acts/10#v1)</sup> There was a certain man in Cesarea called Cornelius, a centurion of the band called the Italian band,
 
@@ -354,7 +354,7 @@ Reading from a Bible atlas, pp. 276-277  *[[2:51:40](https://www.youtube.com/wat
 </div>
 
 
-**[Acts 10:15](/bible/acts/10#v15)**  *[[3:01:33](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=10893s)]*
+**[Acts 10:15](/bible/acts/10#v15)**  *[[3:02:11](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=10931s)]*
 
 > <sup>[15](/bible/acts/10#v15)</sup> And the voice spake unto him again the second time, What God hath cleansed, that call not thou common.
 
@@ -373,7 +373,7 @@ Reading from a Bible atlas, pp. 276-277  *[[2:51:40](https://www.youtube.com/wat
     He shall assemble the outcasts of Israel and the dispersed of Judah from the four corners of the earth.
 
 
-**[Acts 10:28](/bible/acts/10#v28)**  *[[3:06:25](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=11185s)]*
+**[Acts 10:28](/bible/acts/10#v28)**  *[[3:06:53](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=11213s)]*
 
 > <sup>[28](/bible/acts/10#v28)</sup> And he said unto them, Ye know how that it is an unlawful thing for a man that is a Jew to keep company, or come unto one of another nation; but God hath shewed me that I should not call any man common or unclean.
 
@@ -388,7 +388,7 @@ Reading from a Bible atlas, pp. 276-277  *[[2:51:40](https://www.youtube.com/wat
     They shall be no more two nations, neither divided into two kingdoms any more.
 
 
-**[Acts 10:35](/bible/acts/10#v35)**  *[[3:10:52](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=11452s)]*
+**[Acts 10:35](/bible/acts/10#v35)**  *[[3:10:57](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=11457s)]*
 
 > <sup>[35](/bible/acts/10#v35)</sup> But in every nation he that feareth him, and worketh righteousness, is accepted with him.
 
@@ -411,7 +411,7 @@ Reading from a Bible atlas, pp. 276-277  *[[2:51:40](https://www.youtube.com/wat
     He hath visited and redeemed his people, to give knowledge of salvation unto his people.
 
 
-**[Amos 9:11](/bible/amos/9#v11)**  *[[3:19:33](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=11973s)]*
+**[Amos 9:11](/bible/amos/9#v11)**  *[[3:19:49](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=11989s)]*
 
 > <sup>[11](/bible/amos/9#v11)</sup> In that day will I raise up the tabernacle of David that is fallen, and close up the breaches thereof; and I will raise up his ruins, and I will build it as in the days of old:
 
@@ -420,7 +420,7 @@ Reading from a Bible atlas, pp. 276-277  *[[2:51:40](https://www.youtube.com/wat
 - The raising of the fallen tabernacle continues today, and the nations will seek the Lord only after Christ returns and rebuilds Israel.
 
 
-**[Acts 11:1](/bible/acts/11#v1)**  *[[3:22:08](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=12128s)]*
+**[Acts 11:1](/bible/acts/11#v1)**  *[[3:22:26](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=12146s)]*
 
 > <sup>[1](/bible/acts/11#v1)</sup> And the apostles and brethren that were in Judea heard that the Gentiles had also received the word of God.
 
@@ -465,7 +465,7 @@ Reading from a Bible atlas, pp. 276-277  *[[2:51:40](https://www.youtube.com/wat
 
 ## In Closing
 
-*[[3:29:38](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=12578s)]* The strangers Peter wrote to are the elect, a chosen generation and a holy nation, which in time past were not a people but are now the people of God, which had not obtained mercy but now have obtained mercy.
+*[[3:41:22](https://www.youtube.com/watch?v=zdkkMC_4xfg&t=13282s)]* The strangers Peter wrote to are the elect, a chosen generation and a holy nation, which in time past were not a people but are now the people of God, which had not obtained mercy but now have obtained mercy.
 
 ## Announcements & References
 

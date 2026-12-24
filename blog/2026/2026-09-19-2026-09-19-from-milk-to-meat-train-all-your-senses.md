@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 
 ## Introduction
 
-*[[10:23](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=623s)]* **Bishop:** Did y'all see Deacon Malachi's class? That is for the women. And what I'm about to say, y'all have to implement this. Brothers is going to be in the last days about it with the women, really. Deacon Malachi was going over postpartum depression. A lot of times sisters have babies, children, and they're by themselves. You know, when they push out the baby, comes the, what's that? I don't know the name. The placenta, and that has all the nutrients and all that in there. And God gives them, if they have a male child, forty days to replenish themselves, eighty days if it's a girl to replenish themselves. So you say, well, what do they do? They need help. We're going to read verse 56 to 59 to show you what women must do for themselves.
+*[[11:16](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=676s)]* **Bishop:** Did y'all see Deacon Malachi's class? That is for the women. And what I'm about to say, y'all have to implement this. Brothers is going to be in the last days about it with the women, really. Deacon Malachi was going over postpartum depression. A lot of times sisters have babies, children, and they're by themselves. You know, when they push out the baby, comes the, what's that? I don't know the name. The placenta, and that has all the nutrients and all that in there. And God gives them, if they have a male child, forty days to replenish themselves, eighty days if it's a girl to replenish themselves. So you say, well, what do they do? They need help. We're going to read verse 56 to 59 to show you what women must do for themselves.
 
 ## Scriptures Opened
 
-**[Luke 1:56-59](/bible/luke/1#v56)**  *[[12:19](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=739s)]*
+**[Luke 1:56-59](/bible/luke/1#v56)**  *[[12:43](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=763s)]*
 
 > <sup>[56](/bible/luke/1#v56)</sup> And Mary abode with her about three months, and returned to her own house.
 
@@ -36,11 +36,11 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 > <sup>[59](/bible/luke/1#v59)</sup> And it came to pass, that on the eighth day they came to circumcise the child; and they called him Zacharias, after the name of his father.
 
 
-*[[13:50](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=830s)]* Bishop is allowing me today to hold down the class. I got a lot of things going through my mind right now about different things I would like to talk about, but the class today is entitled From Milk to Meat. Come on. **So the title of the class is From Milk to Meat: Train All Your Senses.** Big part of it is what I want to explain to you. Sometimes people have asked me, well, how do you know what you know, or how do you know you can foresee certain things happening? And it comes with doing this for so many years. A lot of things are patterns that you see. It's just different spirits jump on different people. I know brothers sometimes are amazed, like, you can foresee that? We just dealt with that the other night. We were talking and Bishop said, no, no, no, there was something else there. And it came out that it was something else, and I'm like, man, I missed that. We have to train our senses, especially you men as leaders, and this for you ladies too, but I'm talking about primarily the men, because you men are going to be judging matters. And the first thing you have to do is exercise those senses. You have to learn, apply, and then you'll see how the Holy Spirit will take over you. There's things that you'll see that people will miss, but you'll catch it.
+*[[14:26](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=866s)]* Bishop is allowing me today to hold down the class. I got a lot of things going through my mind right now about different things I would like to talk about, but the class today is entitled From Milk to Meat. Come on. **So the title of the class is From Milk to Meat: Train All Your Senses.** Big part of it is what I want to explain to you. Sometimes people have asked me, well, how do you know what you know, or how do you know you can foresee certain things happening? And it comes with doing this for so many years. A lot of things are patterns that you see. It's just different spirits jump on different people. I know brothers sometimes are amazed, like, you can foresee that? We just dealt with that the other night. We were talking and Bishop said, no, no, no, there was something else there. And it came out that it was something else, and I'm like, man, I missed that. We have to train our senses, especially you men as leaders, and this for you ladies too, but I'm talking about primarily the men, because you men are going to be judging matters. And the first thing you have to do is exercise those senses. You have to learn, apply, and then you'll see how the Holy Spirit will take over you. There's things that you'll see that people will miss, but you'll catch it.
 
-*[[16:11](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=971s)]* **In The News: The class video: "When we begin, the truth feels simple. We drink the milk of the word."** — So I kind of started off, the first thought was, again, I'm going to be a little redundant. Brothers ask, how did you foresee that? How did you know?
+*[[16:02](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=962s)]* **In The News: The class video: "When we begin, the truth feels simple. We drink the milk of the word."** — So I kind of started off, the first thought was, again, I'm going to be a little redundant. Brothers ask, how did you foresee that? How did you know?
 
-**[Isaiah 28:9-12](/bible/isaiah/28#v9)**  *[[18:42](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=1122s)]*
+**[Isaiah 28:9-12](/bible/isaiah/28#v9)**  *[[19:11](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=1151s)]*
 
 > <sup>[9](/bible/isaiah/28#v9)</sup> Whom shall he teach knowledge? and whom shall he make to understand doctrine? them that are weaned from the milk, and drawn from the breasts.
 >
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - yet they would not hear: Some people refuse to hear the word of God. This is the rest where the Lord will cause us to rest in. But how do we know? How do we discern? How do we get understanding? The scripture says, whom shall he teach knowledge? And whom shall he make to understand doctrine?
 
 
-**[Malachi 2:7](/bible/malachi/2#v7)**  *[[20:29](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=1229s)]*
+**[Malachi 2:7](/bible/malachi/2#v7)**  *[[20:24](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=1224s)]*
 
 > <sup>[7](/bible/malachi/2#v7)</sup> For the priest’s lips should keep knowledge, and they should seek the law at his mouth: for he is the messenger of the Lord of hosts.
 
@@ -62,21 +62,21 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - he is the messenger of the Lord of hosts: And that priest is the messenger of the Lord. So what he's teaching, or he's explaining, or expounding on, is sent from the Most High God and our Lord and Saviour Jesus Christ. What is the doctrine?
 
 
-**[Proverbs 4:2](/bible/proverbs/4#v2)**  *[[21:22](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=1282s)]*
+**[Proverbs 4:2](/bible/proverbs/4#v2)**  *[[21:32](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=1292s)]*
 
 > <sup>[2](/bible/proverbs/4#v2)</sup> For I give you good doctrine, forsake ye not my law.
 
 - For I give you good doctrine: The Lord said he gives us good doctrine. Do not forsake the law of the Most High.
 
 
-**[Sirach 19:19](/bible/sirach/19#v19)**  *[[21:22](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=1282s)]*
+**[Sirach 19:19](/bible/sirach/19#v19)**  *[[21:49](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=1309s)]*
 
 > <sup>[19](/bible/sirach/19#v19)</sup> The knowledge of the commandments of the Lord is the doctrine of life: and they that do things that please him shall receive the fruit of the tree of immortality.
 
 - shall receive the fruit of the tree of immortality: And those that do the things that please the Most High, which is the keeper of the commandments, will what? Receive the fruit of the tree of immortality. That's what we're all doing it for. We're all doing it because we want eternal life.
 
 
-**[Isaiah 28:9-10](/bible/isaiah/28#v9)**  *[[22:11](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=1331s)]*
+**[Isaiah 28:9-10](/bible/isaiah/28#v9)**  *[[22:30](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=1350s)]*
 
 > <sup>[9](/bible/isaiah/28#v9)</sup> Whom shall he teach knowledge? and whom shall he make to understand doctrine? them that are weaned from the milk, and drawn from the breasts.
 >
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - I was talking to my son today. We have a brother that did not know who was the tribe in the valley. And I'm like, what do you mean you don't know this? He said he was out in the street teaching and he just got stuck. He stopped, and he was like, teach. He's like, I don't have no, like he had nothing else. I said, oh no, no, no, no, no. Something in him ain't right. The people out there don't know the scriptures. So how do you stop in the middle of teaching? The spirit of God is not with you. Something is wrong.
 
 
-**[1 Peter 2:1-3](/bible/1-peter/2#v1)**  *[[24:17](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=1457s)]*
+**[1 Peter 2:1-3](/bible/1-peter/2#v1)**  *[[24:43](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=1483s)]*
 
 > <sup>[1](/bible/1-peter/2#v1)</sup> Wherefore laying aside all malice, and all guile, and hypocrisies, and envies, and all evil speakings,
 
@@ -110,7 +110,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - That's the Lord being gracious towards us, to impart upon us mercy, to give us a chance to get right.
 
 
-**[2 Maccabees 1:1-5](/bible/2-maccabees/1#v1)**  *[[27:35](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=1655s)]*
+**[2 Maccabees 1:1-5](/bible/2-maccabees/1#v1)**  *[[27:51](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=1671s)]*
 
 > <sup>[1](/bible/2-maccabees/1#v1)</sup> The brethren, the Jews that be at Jerusalem and in the land of Judea, wish unto the brethren, the Jews that are throughout Egypt, health and peace:
 >
@@ -135,7 +135,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - never forsake you in time of trouble: So you want God to hear your prayers and be at one with you. And that's when the Lord will never forsake you in the time of trouble.
 
 
-**[Wisdom of Solomon 7:6-10](/bible/wisdom-of-solomon/7#v6)**  *[[32:33](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=1953s)]*
+**[Wisdom of Solomon 7:6-10](/bible/wisdom-of-solomon/7#v6)**  *[[33:11](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=1991s)]*
 
 > <sup>[6](/bible/wisdom-of-solomon/7#v6)</sup> For all men have one entrance into life, and the like going out.
 >
@@ -168,7 +168,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - What do people do with gold? You can steal it or destroy it. And what else do they do with gold? They sell it. Don't they sell gold and silver? They sell it, it runs out quick. If you had gold right now, you could sell some and make some money. But in time, it will run out. Wisdom will never run out, because with wisdom you get the understanding: I can make more. I can do this and do that. You understand that?
 
 
-**[Wisdom of Solomon 7:13-15](/bible/wisdom-of-solomon/7#v13)**  *[[37:08](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=2228s)]*
+**[Wisdom of Solomon 7:13-15](/bible/wisdom-of-solomon/7#v13)**  *[[37:18](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=2238s)]*
 
 > <sup>[13](/bible/wisdom-of-solomon/7#v13)</sup> I learned diligently, and do communicate her liberally: I do not hide her riches.
 >
@@ -183,7 +183,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - it is he that leadeth unto wisdom, and directeth the wise: It's he that leadeth unto wisdom, and he that directeth the wise.
 
 
-**[Wisdom of Solomon 7:25](/bible/wisdom-of-solomon/7#v25)**  *[[39:36](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=2376s)]*
+**[Wisdom of Solomon 7:25](/bible/wisdom-of-solomon/7#v25)**  *[[40:04](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=2404s)]*
 
 > <sup>[25](/bible/wisdom-of-solomon/7#v25)</sup> For she is the breath of the power of God, and a pure influence flowing from the glory of the Almighty: therefore can no defiled thing fall into her.
 
@@ -194,7 +194,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - So now, to wrap that thought up in one thing: we pray for understanding. It's given to us. God granted it to us if we love him. Now, in all those things that you have, it leadeth and direct your ways.
 
 
-**[Wisdom of Solomon 7:16-21](/bible/wisdom-of-solomon/7#v16)**  *[[41:23](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=2483s)]*
+**[Wisdom of Solomon 7:16-21](/bible/wisdom-of-solomon/7#v16)**  *[[41:49](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=2509s)]*
 
 > <sup>[16](/bible/wisdom-of-solomon/7#v16)</sup> For in his hand are both we and our words; all wisdom also, and knowledge of workmanship.
 >
@@ -215,7 +215,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - such things as are either secret or manifest: He said things that God has shown, and things that are secret, that's not visible, that can't be seen. He said the influence of God, I know them. He's influenced me to understand things that is secret, that people may not see. But he says, I will show it to you and make it plain. And that's what we're going through now. So when we out there, they say, okay, how do you do that? How did you get that? Where did you get that from? How did you understand that? We are called of God. It's his influence upon us. He's going to direct our paths, but we must choose him. This is the exercising of your senses.
 
 
-**[Ephesians 1:17-19](/bible/ephesians/1#v17)**  *[[45:04](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=2704s)]*
+**[Ephesians 1:17-19](/bible/ephesians/1#v17)**  *[[46:03](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=2763s)]*
 
 > <sup>[17](/bible/ephesians/1#v17)</sup> That the God of our Lord Jesus Christ, the Father of glory, may give unto you the spirit of wisdom and revelation in the knowledge of him:
 
@@ -232,12 +232,12 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - We're raising men from grassroots. Remember that. Young men are coming in, children are coming and learning. Some of these other groups I'm talking about, churches and the Nation of Islam, the people that's coming for those churches are grandfathered in, the children of the people that's there. We're getting young kids off the street. We're affecting the people on so many different levels, and we have not fully seen the power of God exposed. We only get a glimpse of the effect that we're having on this world. The Lord is going to manifest it soon enough.
 
 
-**[Sirach 38:24](/bible/sirach/38#v24)**  *[[49:23](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=2963s)]*
+**[Sirach 38:24](/bible/sirach/38#v24)**  *[[50:20](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=3020s)]*
 
 > <sup>[24](/bible/sirach/38#v24)</sup> The wisdom of a learned man cometh by opportunity of leisure: and he that hath little business shall become wise.
 
 
-**[Sirach 39:1](/bible/sirach/39#v1)**  *[[50:25](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=3025s)]*
+**[Sirach 39:1](/bible/sirach/39#v1)**  *[[51:09](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=3069s)]*
 
 > <sup>[1](/bible/sirach/39#v1)</sup> But he that giveth his mind to the law of the most High, and is occupied in the meditation thereof, will seek out the wisdom of all the ancient, and be occupied in prophecies.
 
@@ -248,7 +248,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 
 *[[51:58](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=3118s)]* **In The News: A young boy met in the field, Seven Clark, who listens to Original Royalty and has the image of Christ as his wallpaper** — That young man be in my prayers, man. Because he could be a little Yin in a couple years. When I saw that, I was like, okay, man. Thank you, Lord, for just giving us a glimpse of the work we doing, that we're affecting the young ones. Those are the next generation. And that's because of the work that we're doing. The spirit of God inspiring you and directing your paths. You understand? The spirit of God directed those men to stand out there that day right there, to run into him. So we can witness and see that now.
 
-**[Sirach 39:1-4](/bible/sirach/39#v1)**  *[[53:36](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=3216s)]*
+**[Sirach 39:1-4](/bible/sirach/39#v1)**  *[[54:12](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=3252s)]*
 
 > <sup>[1](/bible/sirach/39#v1)</sup> But he that giveth his mind to the law of the most High, and is occupied in the meditation thereof, will seek out the wisdom of all the ancient, and be occupied in prophecies.
 >
@@ -263,7 +263,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - he hath tried the good and the evil among men: How are you able to try the good and evil? What scripture says something very similar in the New Testament?
 
 
-**[Hebrews 5:14](/bible/hebrews/5#v14)**  *[[55:39](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=3339s)]*
+**[Hebrews 5:14](/bible/hebrews/5#v14)**  *[[56:33](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=3393s)]*
 
 > <sup>[14](/bible/hebrews/5#v14)</sup> But strong meat belongeth to them that are of full age, even those who by reason of use have their senses exercised to discern both good and evil.
 
@@ -274,7 +274,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - We have a brother recently in a bad place financially in his life. The Lord show him a little favour, a little blessing with a job and a car. And what do he do? He don't have a pot to piss in nor a window to throw it out. Literally, his spiritual discernment is so far gone. He's moving with no fear. But put on a shirt and play the game.
 
 
-**[Sirach 39:4-9,11-13](/bible/sirach/39#v4)**  *[[58:26](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=3506s)]*
+**[Sirach 39:4-9,11-13](/bible/sirach/39#v4)**  *[[59:06](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=3546s)]*
 
 > <sup>[4](/bible/sirach/39#v4)</sup> He shall serve among great men, and appear before princes: he will travel through strange countries; for he hath tried the good and the evil among men.
 
@@ -321,7 +321,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - Hearken unto me, ye holy children: Hearken unto me and learn.
 
 
-**[Sirach 50:27-29](/bible/sirach/50#v27)**  *[[1:05:32](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=3932s)]*
+**[Sirach 50:27-29](/bible/sirach/50#v27)**  *[[1:06:25](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=3985s)]*
 
 > <sup>[27](/bible/sirach/50#v27)</sup> Jesus the son of Sirach of Jerusalem hath written in this book the instruction of understanding and knowledge, who out of his heart poured forth wisdom.
 >
@@ -336,7 +336,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - You'll be able to confound. People come to you, not getting fooled with the nonsense. I listen to some people sometime, and I'm like, oh my goodness, these guys don't know the Bible, man. I mean, simple stuff. I watch a brother get almost convinced that Christ wasn't black. I'm like, how? What book are you reading?
 
 
-**[Sirach 17:1-3](/bible/sirach/17#v1)**  *[[1:07:06](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=4026s)]*
+**[Sirach 17:1-3](/bible/sirach/17#v1)**  *[[1:07:55](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=4075s)]*
 
 > <sup>[1](/bible/sirach/17#v1)</sup> The Lord created man of the earth, and turned him into it again.
 >
@@ -349,7 +349,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - I'm just gonna say: the nations fear. They fear. They fear us right now. Why? Because God's wisdom is on us. They fear us. We don't have military power. The power we have is this, which is the only power we need, is this. This is what have the nations trembling. This is the reason why they do not want to talk to us, because we could use this book and confound the world. This is what they're worried about. So that fear, when the scripture just said he endued them with strength by themselves.
 
 
-**[Deuteronomy 11:25](/bible/deuteronomy/11#v25)**  *[[1:09:44](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=4184s)]*
+**[Deuteronomy 11:25](/bible/deuteronomy/11#v25)**  *[[1:10:21](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=4221s)]*
 
 > <sup>[25](/bible/deuteronomy/11#v25)</sup> There shall no man be able to stand before you: for the Lord your God shall lay the fear of you and the dread of you upon all the land that ye shall tread upon, as he hath said unto you.
 
@@ -358,7 +358,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - They're not fearing you if you out there arguing about who's better, LeBron or Michael Jordan. Drake or, what's the other guy he battled? Kendrick Lamar. They're not worried about that. Beyoncé or the other one, whoever that one is. They're not worried about that. So again, our strength is the word of God.
 
 
-**[Hebrews 5:11-14](/bible/hebrews/5#v11)**  *[[1:12:22](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=4342s)]*
+**[Hebrews 5:11-14](/bible/hebrews/5#v11)**  *[[1:13:28](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=4408s)]*
 
 > <sup>[11](/bible/hebrews/5#v11)</sup> Of whom we have many things to say, and hard to be uttered, seeing ye are dull of hearing.
 
@@ -379,7 +379,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - We have a brother today in Austin. I just put out the body, and I hope he's listening. Disloyal, disobedient child. He's a grown man. We are trying to expand into another city. He lives in a city. We have a twenty-four to thirty-six month plan to open a school there, Lord spare life. We put a captain and some officers over that area, and we have him fourth in line there. He's in camp. I get a call. I heard he said, Cap, tell the cap I don't agree. Say, I don't agree that they should be over me. I said, you got to be joking. You don't believe the simple things, like obey them that have rule over you. That's like 101. How do we move and grow a body if you mad? You answer to the white man at the job. Why are you mad? Men like that, we would never grow if we can't follow structure. There's structure, order, and you do what you told. You can't discern that your actions, the ramifications, how it's going to affect your wife and your children, how it affects the greater body of Israel that we're trying to grow. David said, I'll be a doorman in the kingdom, and you jockeying for position. You mad.
 
 
-**[Sirach 34:8-9](/bible/sirach/34#v8)**  *[[1:17:30](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=4650s)]*
+**[Sirach 34:8-9](/bible/sirach/34#v8)**  *[[1:18:45](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=4725s)]*
 
 > <sup>[8](/bible/sirach/34#v8)</sup> The law shall be found perfect without lies: and wisdom is perfection to a faithful mouth.
 >
@@ -408,7 +408,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
     That's why Paul told Timothy, let no man despise your youth.
 
 
-**[Sirach 34:10-11](/bible/sirach/34#v10)**  *[[1:20:09](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=4809s)]*
+**[Sirach 34:10-11](/bible/sirach/34#v10)**  *[[1:20:40](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=4840s)]*
 
 > <sup>[10](/bible/sirach/34#v10)</sup> He that hath no experience knoweth little: but he that hath travelled is full of prudence.
 >
@@ -423,7 +423,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - **Officer Pel:** For all those that seek learning.
 
 
-**[Sirach 33:17](/bible/sirach/33#v17)**  *[[1:21:46](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=4906s)]*
+**[Sirach 33:17](/bible/sirach/33#v17)**  *[[1:22:25](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=4945s)]*
 
 > <sup>[17](/bible/sirach/33#v17)</sup> Consider that I laboured not for myself only, but for all them that seek learning.
 
@@ -434,7 +434,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - But in that is where you gain the experience. It's part of how you go from milk to meat, because now you can share your experience.
 
 
-**[Judith 8:24](/bible/judith/8#v24)**  *[[1:23:11](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=4991s)]*
+**[Judith 8:24](/bible/judith/8#v24)**  *[[1:23:45](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=5025s)]*
 
 > <sup>[24](/bible/judith/8#v24)</sup> Now therefore, O brethren, let us shew an example to our brethren, because their hearts depend upon us, and the sanctuary, and the house, and the altar, rest upon us.
 
@@ -445,7 +445,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 - But again, because we've experienced that, we understand there's a different way that we need to approach. Not that we're not going to teach there, but we have to find a different approach. But that's why it's good to get around learned men. Men that have done this, that have travelled. That's why it says there's more things that we can express. In one conversation, we can't even begin to express everything. But if you stay around and you come around and you learn, we'll be able to tell you, listen, we'll be able to discern, say, no, this ain't going to work right here. This is how you approach it.
 
 
-**[Sirach 34:11-14](/bible/sirach/34#v11)**  *[[1:26:07](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=5167s)]*
+**[Sirach 34:11-14](/bible/sirach/34#v11)**  *[[1:26:16](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=5176s)]*
 
 > <sup>[11](/bible/sirach/34#v11)</sup> When I travelled, I saw many things; and I understand more than I can express.
 >
@@ -458,7 +458,7 @@ tags: ["IUIC in the ClassRoom", "the-word", "wisdom"]
 > <sup>[14](/bible/sirach/34#v14)</sup> Whoso feareth the Lord shall not fear nor be afraid; for he is his hope.
 
 
-**[Sirach 17:1-7](/bible/sirach/17#v1)**  *[[1:27:29](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=5249s)]*
+**[Sirach 17:1-7](/bible/sirach/17#v1)**  *[[1:27:44](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=5264s)]*
 
 > <sup>[1](/bible/sirach/17#v1)</sup> The Lord created man of the earth, and turned him into it again.
 >
@@ -501,7 +501,7 @@ Reading from Cogitation, defined  *[[1:31:18](https://www.youtube.com/watch?v=kw
 </div>
 
 
-**[Sirach 37:13](/bible/sirach/37#v13)**  *[[1:31:24](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=5484s)]*
+**[Sirach 37:13](/bible/sirach/37#v13)**  *[[1:32:23](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=5543s)]*
 
 > <sup>[13](/bible/sirach/37#v13)</sup> And let the counsel of thine own heart stand: for there is no man more faithful unto thee than it.
 
@@ -520,7 +520,7 @@ Reading from Cogitation, defined  *[[1:31:18](https://www.youtube.com/watch?v=kw
 - **A brother:** So the counsel of your own heart, as you mentioned before, if it's funnelled through the laws of God, it's funnelled through the scriptures, that would allow you to make your decisions and stand on your decisions, because it's based off the laws of God.
 
 
-**[Sirach 37:12-16](/bible/sirach/37#v12)**  *[[1:33:14](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=5594s)]*
+**[Sirach 37:12-16](/bible/sirach/37#v12)**  *[[1:33:48](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=5628s)]*
 
 > <sup>[12](/bible/sirach/37#v12)</sup> But be continually with a godly man, whom thou knowest to keep the commandments of the Lord, whose mind is according to thy mind, and will sorrow with thee, if thou shalt miscarry.
 
@@ -555,9 +555,9 @@ Reading from Cogitation, defined  *[[1:31:18](https://www.youtube.com/watch?v=kw
 - Let reason go before every enterprize: So is it telling you not to get counsel from brothers? No, it's telling you to get counsel. Then you balance it out with what you think might be right, but your mind got to be godly. And then you go to God and you ask God to direct your path. Everybody understand that?
 
 
-*[[1:37:14](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=5834s)]* **The seven senses** — So let me read them off to you real quick. The seven are counsel. Counsel, tongue, eyes, ears, heart, understanding and speech. Counsel is when a man weighs options and determines what should be done. But he must be a godly man, and surround himself with godly people. The tongue is the instrument, or body, that we use to form our words. We use our tongue to speak. The eye that we have is for observation, to examine what is happening with your eye. Now, how many of you have experienced sitting down and just looking, and knowing this situation ain't right? You can see with your eye, just by seeing. Just yesterday, two brothers were together working. One of the brothers stepped to the back to drop something off, and the other brother stayed in the front, and there was a girl in the front. As he walked back, he saw the brother. All he saw was him taking his phone, and he walked from the girl. He walked up and he said, just by seeing, not hearing anything, what was that? Why did she have your phone? What business do you have with her? He just saw. He said, now, something ain't right. I already know, just by that. I can look. As soon as he saw him with the phone, he already knew something was wrong. This is your senses being exercised. That's why I said before, when we speak, I like to look at people. I like to look at your face, because your face going to tell me what's really going on, not what you say. So eyes was the other one. Ears. A man's ears hear words, instruction, warning and counsel. Your ears have to be tuned to subtleties in speech, when people speak.
+*[[1:37:19](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=5839s)]* **The seven senses** — So let me read them off to you real quick. The seven are counsel. Counsel, tongue, eyes, ears, heart, understanding and speech. Counsel is when a man weighs options and determines what should be done. But he must be a godly man, and surround himself with godly people. The tongue is the instrument, or body, that we use to form our words. We use our tongue to speak. The eye that we have is for observation, to examine what is happening with your eye. Now, how many of you have experienced sitting down and just looking, and knowing this situation ain't right? You can see with your eye, just by seeing. Just yesterday, two brothers were together working. One of the brothers stepped to the back to drop something off, and the other brother stayed in the front, and there was a girl in the front. As he walked back, he saw the brother. All he saw was him taking his phone, and he walked from the girl. He walked up and he said, just by seeing, not hearing anything, what was that? Why did she have your phone? What business do you have with her? He just saw. He said, now, something ain't right. I already know, just by that. I can look. As soon as he saw him with the phone, he already knew something was wrong. This is your senses being exercised. That's why I said before, when we speak, I like to look at people. I like to look at your face, because your face going to tell me what's really going on, not what you say. So eyes was the other one. Ears. A man's ears hear words, instruction, warning and counsel. Your ears have to be tuned to subtleties in speech, when people speak.
 
-**[Proverbs 10:19](/bible/proverbs/10#v19)**  *[[1:40:15](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6015s)]*
+**[Proverbs 10:19](/bible/proverbs/10#v19)**  *[[1:40:21](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6021s)]*
 
 > <sup>[19](/bible/proverbs/10#v19)</sup> In the multitude of words there wanteth not sin: but he that refraineth his lips is wise.
 
@@ -572,14 +572,14 @@ Reading from Cogitation, defined  *[[1:31:18](https://www.youtube.com/watch?v=kw
 - Here's the other one. The heart takes upon the process of what it's seen or heard, and then it comes to a conclusion. That's your mind, is that you hear, you see, and you process. But to discern between good and evil, again, you have to be spiritual. Understanding: a man comprehends the meaning of a matter and distinguishes between right and wrong. And speech reveals the thoughts that were formed from the heart. Everybody got that?
 
 
-**[Matthew 6:22](/bible/matthew/6#v22)**  *[[1:41:02](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6062s)]*
+**[Matthew 6:22](/bible/matthew/6#v22)**  *[[1:42:09](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6129s)]*
 
 > <sup>[22](/bible/matthew/6#v22)</sup> The light of the body is the eye: if therefore thine eye be single, thy whole body shall be full of light.
 
 - The light of the body is the eye: When it says the light of the body is the eye, what is the eye talking about? Just to say, your mind. We just read that earlier in Ephesians. The eyes of your understanding enlightened.
 
 
-**[Ephesians 1:18](/bible/ephesians/1#v18)**  *[[1:42:13](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6133s)]*
+**[Ephesians 1:18](/bible/ephesians/1#v18)**  *[[1:42:29](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6149s)]*
 
 > <sup>[18](/bible/ephesians/1#v18)</sup> The eyes of your understanding being enlightened; that ye may know what is the hope of his calling, and what the riches of the glory of his inheritance in the saints,
 
@@ -590,7 +590,7 @@ Reading from Cogitation, defined  *[[1:31:18](https://www.youtube.com/watch?v=kw
 - Not double-minded, not serving two masters.
 
 
-**[James 4:5-7](/bible/james/4#v5)**  *[[1:43:20](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6200s)]*
+**[James 4:5-7](/bible/james/4#v5)**  *[[1:44:33](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6273s)]*
 
 > <sup>[5](/bible/james/4#v5)</sup> Do ye think that the scripture saith in vain, The spirit that dwelleth in us lusteth to envy?
 >
@@ -603,7 +603,7 @@ Reading from Cogitation, defined  *[[1:31:18](https://www.youtube.com/watch?v=kw
 - **Officer Desire:** You're resisting all your appetites and all the lust that you have.
 
 
-**[Sirach 19:5](/bible/sirach/19#v5)**  *[[1:44:40](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6280s)]*
+**[Sirach 19:5](/bible/sirach/19#v5)**  *[[1:45:17](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6317s)]*
 
 > <sup>[5](/bible/sirach/19#v5)</sup> Whoso taketh pleasure in wickedness shall be condemned: but he that resisteth pleasures crowneth his life.
 
@@ -616,33 +616,33 @@ Reading from Cogitation, defined  *[[1:31:18](https://www.youtube.com/watch?v=kw
     That's also in Hebrews. You're resisting sin.
 
 
-**[James 1:8](/bible/james/1#v8)**  *[[1:45:34](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6334s)]*
+**[James 1:8](/bible/james/1#v8)**  *[[1:45:50](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6350s)]*
 
 > <sup>[8](/bible/james/1#v8)</sup> A double minded man is unstable in all his ways.
 
 
-**[Matthew 6:22-23](/bible/matthew/6#v22)**  *[[1:45:34](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6334s)]*
+**[Matthew 6:22-23](/bible/matthew/6#v22)**  *[[1:46:12](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6372s)]*
 
 > <sup>[22](/bible/matthew/6#v22)</sup> The light of the body is the eye: if therefore thine eye be single, thy whole body shall be full of light.
 >
 > <sup>[23](/bible/matthew/6#v23)</sup> But if thine eye be evil, thy whole body shall be full of darkness. If therefore the light that is in thee be darkness, how great is that darkness!
 
 
-**[Job 31:1](/bible/job/31#v1)**  *[[1:46:26](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6386s)]*
+**[Job 31:1](/bible/job/31#v1)**  *[[1:46:39](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6399s)]*
 
 > <sup>[1](/bible/job/31#v1)</sup> I made a covenant with mine eyes; why then should I think upon a maid?
 
 - I made a covenant with mine eyes: So he wasn't lusting.
 
 
-**[1 John 2:16](/bible/1-john/2#v16)**  *[[1:46:26](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6386s)]*
+**[1 John 2:16](/bible/1-john/2#v16)**  *[[1:46:57](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6417s)]*
 
 > <sup>[16](/bible/1-john/2#v16)</sup> For all that is in the world, the lust of the flesh, and the lust of the eyes, and the pride of life, is not of the Father, but is of the world.
 
 - the lust of the eyes: Because you covet what you see. You lust after what you see.
 
 
-**[Matthew 6:23-24](/bible/matthew/6#v23)**  *[[1:47:11](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6431s)]*
+**[Matthew 6:23-24](/bible/matthew/6#v23)**  *[[1:47:27](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6447s)]*
 
 > <sup>[23](/bible/matthew/6#v23)</sup> But if thine eye be evil, thy whole body shall be full of darkness. If therefore the light that is in thee be darkness, how great is that darkness!
 >
@@ -653,7 +653,7 @@ Reading from Cogitation, defined  *[[1:31:18](https://www.youtube.com/watch?v=kw
 - The things you look at with your eyes. Like there's a worldly expression, the eyes are the windows to the soul. That's a worldly expression. However, there's some validity behind it, because what you look at draws into your mind, into your spirit, into your soul. So when you're watching porn, this is why brothers that watch porn, the majority of you are socially awkward. You're on your fifth proving stage, because the sisters that you're talking to is not like the Pornhub girl. And you're looking at her, and she don't talk like that, because you know in Pornhub they disrespect the woman. There's no conversation. There's no talking. Malcolm X said women get mad at the husband because the wife can't communicate, because he want to talk about the sun, moon and the stars, and she want to talk about the babies. So he said, why don't you pick up a book and read, so you can hold a conversation with your husband? That's one type of woman. You put that sister's head on that body, and it gets messed up, because now you don't know how to talk to her no more. Everything just messed up. You're in a spiritual battle and don't understand what you're fighting.
 
 
-**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[1:51:45](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6705s)]*
+**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[1:51:51](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6711s)]*
 
 > <sup>[11](/bible/1-peter/2#v11)</sup> Dearly beloved, I beseech you as strangers and pilgrims, abstain from fleshly lusts, which war against the soul;
 
@@ -662,14 +662,14 @@ Reading from Cogitation, defined  *[[1:31:18](https://www.youtube.com/watch?v=kw
 - So when they want to get married, y'all men and women better get blood tests. You better know what that sister, or sister, you better know what that brother got, if he got anything, because they out there got chlamydia, gonorrhoea, herpes, simplex 25, all kind of stuff out there. We telling you, get blood tests before you get married. Actually, six months before you get married, and before that, because you know some things hide. When you're proving, take your time, and let me put you up on game. As you're proving somebody, in time, whenever they get sick, like they got a cold or sniffle, make them go take that test then, because immune system is weak then. And whatever is there, it'll show up then.
 
 
-**[Romans 10:17](/bible/romans/10#v17)**  *[[1:53:56](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6836s)]*
+**[Romans 10:17](/bible/romans/10#v17)**  *[[1:54:11](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6851s)]*
 
 > <sup>[17](/bible/romans/10#v17)</sup> So then faith cometh by hearing, and hearing by the word of God.
 
 - faith cometh by hearing: And hearing, we're able to process what we heard, learn from it, and apply it to our life. So faith can increase by you hearing the word of God.
 
 
-**[Deuteronomy 31:11-13](/bible/deuteronomy/31#v11)**  *[[1:54:52](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6892s)]*
+**[Deuteronomy 31:11-13](/bible/deuteronomy/31#v11)**  *[[1:54:42](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6882s)]*
 
 > <sup>[11](/bible/deuteronomy/31#v11)</sup> When all Israel is come to appear before the Lord thy God in the place which he shall choose, thou shalt read this law before all Israel in their hearing.
 >
@@ -686,7 +686,7 @@ Reading from Cogitation, defined  *[[1:31:18](https://www.youtube.com/watch?v=kw
     Evil communication will corrupt good manners. What you digest in your vision and your hearing will change the way you think.
 
 
-**[Job 33:1-6](/bible/job/33#v1)**  *[[1:55:43](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6943s)]*
+**[Job 33:1-6](/bible/job/33#v1)**  *[[1:56:21](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=6981s)]*
 
 > <sup>[1](/bible/job/33#v1)</sup> Wherefore, Job, I pray thee, hear my speeches, and hearken to all my words.
 >
@@ -703,7 +703,7 @@ Reading from Cogitation, defined  *[[1:31:18](https://www.youtube.com/watch?v=kw
 > <sup>[6](/bible/job/33#v6)</sup> Behold, I am according to thy wish in God’s stead: I also am formed out of the clay.
 
 
-**[Isaiah 50:4-5](/bible/isaiah/50#v4)**  *[[1:57:24](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=7044s)]*
+**[Isaiah 50:4-5](/bible/isaiah/50#v4)**  *[[1:57:34](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=7054s)]*
 
 > <sup>[4](/bible/isaiah/50#v4)</sup> The Lord God hath given me the tongue of the learned, that I should know how to speak a word in season to him that is weary: he wakeneth morning by morning, he wakeneth mine ear to hear as the learned.
 >
@@ -712,7 +712,7 @@ Reading from Cogitation, defined  *[[1:31:18](https://www.youtube.com/watch?v=kw
 - The Lord God hath opened mine ear, and I was not rebellious: When the Lord opened your ear to understand this, we were not to be rebellious and turn away. God, for whatever reason, decided to say, I'm going to show you something and give you an ear to understand what I mean. At that point, when you rebel to hear that and turn away, you lose that sense of understanding. That's why it says men are dull of hearing. There's Isaiah 1 where it says, or Isaiah 6, where it says that they see and see not, and hear and hear not.
 
 
-**[Isaiah 6:9-10](/bible/isaiah/6#v9)**  *[[1:58:13](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=7093s)]*
+**[Isaiah 6:9-10](/bible/isaiah/6#v9)**  *[[1:58:42](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=7122s)]*
 
 > <sup>[9](/bible/isaiah/6#v9)</sup> And he said, Go, and tell this people, Hear ye indeed, but understand not; and see ye indeed, but perceive not.
 
@@ -723,7 +723,7 @@ Reading from Cogitation, defined  *[[1:31:18](https://www.youtube.com/watch?v=kw
 - Make the heart of this people fat: The Lord is saying, I opened your understanding to see and hear, but you rebelled against me. Now I want you to go tell the people and speak, but I don't want them to understand. I want them to see, but I don't want them to perceive, because I want to punish them. I don't want you to repent. You got a bunch of people in prison that want to say, I want to get right. Yeah. Okay. Yeah, but you still got to do this twenty years, guys. I don't want you to get right now. I want to punish you. You could be sorry after this ass whooping, but right now you going to get this ass whooping. That's what you're going to get. That's what the Lord say.
 
 
-**[Isaiah 50:4-5](/bible/isaiah/50#v4)**  *[[1:59:46](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=7186s)]*
+**[Isaiah 50:4-5](/bible/isaiah/50#v4)**  *[[2:00:05](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=7205s)]*
 
 > <sup>[4](/bible/isaiah/50#v4)</sup> The Lord God hath given me the tongue of the learned, that I should know how to speak a word in season to him that is weary: he wakeneth morning by morning, he wakeneth mine ear to hear as the learned.
 
@@ -732,7 +732,7 @@ Reading from Cogitation, defined  *[[1:31:18](https://www.youtube.com/watch?v=kw
 > <sup>[5](/bible/isaiah/50#v5)</sup> The Lord God hath opened mine ear, and I was not rebellious, neither turned away back.
 
 
-**[Colossians 4:3,5-6](/bible/colossians/4#v3)**  *[[2:00:30](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=7230s)]*
+**[Colossians 4:3,5-6](/bible/colossians/4#v3)**  *[[2:01:21](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=7281s)]*
 
 > <sup>[5](/bible/colossians/4#v5)</sup> Walk in wisdom toward them that are without, redeeming the time.
 >
@@ -741,14 +741,14 @@ Reading from Cogitation, defined  *[[1:31:18](https://www.youtube.com/watch?v=kw
 - Let your speech be alway with grace, seasoned with salt: Let your tongue and your speech be seasoned with grace. How do you get that? Get around men of understanding. Learn, repent, and exercise those senses. And when you do that, you'll discern what to say.
 
 
-**[Sirach 1:19](/bible/sirach/1#v19)**  *[[2:01:27](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=7287s)]*
+**[Sirach 1:19](/bible/sirach/1#v19)**  *[[2:02:14](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=7334s)]*
 
 > <sup>[19](/bible/sirach/1#v19)</sup> Wisdom raineth down skill and knowledge of understanding, and exalteth them to honour that hold her fast.
 
 - Wisdom raineth down skill and knowledge of understanding: Having that skill, that voice, that tongue seasoned to know how to speak. How do you engage? I tell brothers a lot of time when I see them teaching. You have people right in front of you listening, that's paying attention, and you're edifying, and you stop speaking to them to go deal with a heckler. You got somebody listening. Fish. Learn how to fish the people in. How to keep them engaged. How to show them, bring them to Christ. A lot of times brothers will talk, and you talk at the people, but you're not talking to them. Say the things that's going to trigger them. You're tired of working. You got a job, right? Yeah, man. You tired of going to work? Yeah, man. Little bit of money, right? Poco, right? Yeah, man. I know life is hard, man. So would you like to be in a situation where you never have to work again, and people work for you? Yeah, of course I would. That you never get sick? Sure I would. That you have a family, everybody? Yeah, sure I would. Well, then, if you want all those things, this is what you have to do to get that. Lead them in. Learn how to fish. You learn that by getting around seasoned men, exercising those skills.
 
 
-**[James 3:5-6](/bible/james/3#v5)**  *[[2:03:10](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=7390s)]*
+**[James 3:5-6](/bible/james/3#v5)**  *[[2:03:49](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=7429s)]*
 
 > <sup>[5](/bible/james/3#v5)</sup> Even so the tongue is a little member, and boasteth great things. Behold, how great a matter a little fire kindleth!
 
@@ -757,7 +757,7 @@ Reading from Cogitation, defined  *[[1:31:18](https://www.youtube.com/watch?v=kw
 > <sup>[6](/bible/james/3#v6)</sup> And the tongue is a fire, a world of iniquity: so is the tongue among our members, that it defileth the whole body, and setteth on fire the course of nature; and it is set on fire of hell.
 
 
-**[2 Esdras 14:39-40](/bible/2-esdras/14#v39)**  *[[2:04:33](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=7473s)]*
+**[2 Esdras 14:39-40](/bible/2-esdras/14#v39)**  *[[2:05:02](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=7502s)]*
 
 > <sup>[39](/bible/2-esdras/14#v39)</sup> Then opened I my mouth, and, behold, he reached me a full cup, which was full as it were with water, but the colour of it was like fire.
 >
@@ -768,14 +768,14 @@ Reading from Cogitation, defined  *[[1:31:18](https://www.youtube.com/watch?v=kw
 - And then once you have that, guess what? You're exercising that sense of understanding, that when people do speak, you're like, man, that doesn't mean that. Because you remember the scriptures. No, that's not where that's at. No. Yes, that's correct.
 
 
-**[Sirach 45:17,26](/bible/sirach/45#v17)**  *[[2:06:15](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=7575s)]*
+**[Sirach 45:17,26](/bible/sirach/45#v17)**  *[[2:07:07](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=7627s)]*
 
 > <sup>[26](/bible/sirach/45#v26)</sup> God give you wisdom in your heart to judge his people in righteousness, that their good things be not abolished, and that their glory may endure for ever.
 
 - God give you wisdom in your heart to judge his people in righteousness: So you strengthen your memory so you can go teach the people, to judge his people in righteousness. Rightly dividing the word of truth, discerning between right and wrong. So your heart is supposed to take in, learn, memorise, strengthen your memory, so you can judge his people in righteousness. Our job is to lead people to God. And the good things that you learn, that it's not abolished. You remind them, listen, brother, stay faithful. If you're going through something here, this what the scripture says. Come around. A lot of times, men and women, we have a way out of those situations, but we don't take it. And then when it blows up in your face, you wonder why. Because one, your recall of scriptures ain't there. Because you ain't open the book. You don't know where to go. You don't know how to fight. You don't know what scripture is to deal. What scripture do you go to to deal with lust? What scripture do you go to to deal with depression? You have to drink the word, and it strengthens your memory to give you recall.
 
 
-**[Sirach 22:16](/bible/sirach/22#v16)**  *[[2:08:02](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=7682s)]*
+**[Sirach 22:16](/bible/sirach/22#v16)**  *[[2:09:09](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=7749s)]*
 
 - Now remember, counsel is when a man weighs options, determines what should be done.
 
@@ -812,7 +812,7 @@ Reading from Clairvoyance, defined  *[[2:15:12](https://www.youtube.com/watch?v=
 </div>
 
 
-**[Numbers 12:6](/bible/numbers/12#v6)**  *[[2:15:53](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=8153s)]*
+**[Numbers 12:6](/bible/numbers/12#v6)**  *[[2:16:06](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=8166s)]*
 
 > <sup>[6](/bible/numbers/12#v6)</sup> And he said, Hear now my words: If there be a prophet among you, I the Lord will make myself known unto him in a vision, and will speak unto him in a dream.
 
@@ -821,7 +821,7 @@ Reading from Clairvoyance, defined  *[[2:15:12](https://www.youtube.com/watch?v=
 - The Lord has used Bishop to understand: put on purple. Back then, when everybody's wearing hodgepodge, look like Babylon. We all had different colours on. He said, no, no, no, no. Put on this colour. It's to uniform us. We back then got pushback from a lot of the sisters. Didn't want to do it. Argued. Then y'all need to keep quiet or get out. But look at today. It's meant to distinguish us away from all the other groups, because a lot of them are lunatics. We look different, and it is deliberate. It is a conscious decision to separate us. For whatever reason, the Lord showed Bishop, do this. That was something that was put upon him, that he could see in the future on what we should do. Other camps tried to clown us for wearing it, not understanding that it's biblical, that our Lord and Saviour was dressed like that. It set us apart from everybody else. And it's important today, in this day and this time, to make sure we do not look like anybody else, no other group, because what we teaching is drastically different. Now, we all teach that we're Israel, but our message is drastically different in what our objectives are. So when you see the purple, you know. And now you see them other groups, someone trying to wear purple now. But anyway, point behind it is that it was a prophetic vision of a future event that was going to happen. And what it was, was to distinguish us from everybody else.
 
 
-**[2 Kings 6:17](/bible/2-kings/6#v17)**  *[[2:18:33](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=8313s)]*
+**[2 Kings 6:17](/bible/2-kings/6#v17)**  *[[2:19:26](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=8366s)]*
 
 > <sup>[17](/bible/2-kings/6#v17)</sup> And Elisha prayed, and said, Lord, I pray thee, open his eyes, that he may see. And the Lord opened the eyes of the young man; and he saw: and, behold, the mountain was full of horses and chariots of fire round about Elisha.
 
@@ -836,7 +836,7 @@ Reading from Clairvoyance, defined  *[[2:15:12](https://www.youtube.com/watch?v=
 - Clairaudience. I said before, earlier, haven't all of you experienced at some level where there's something you hear in your spirit that's telling you and guiding you? Don't go down that street. Don't do that. You're gonna get locked up. Leave that woman alone. She's going to be the death of you.
 
 
-**[1 Samuel 3:4-12](/bible/1-samuel/3#v4)**  *[[2:22:22](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=8542s)]*
+**[1 Samuel 3:4-12](/bible/1-samuel/3#v4)**  *[[2:22:49](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=8569s)]*
 
 > <sup>[4](/bible/1-samuel/3#v4)</sup> That the Lord called Samuel: and he answered, Here am I.
 >
@@ -863,7 +863,7 @@ Reading from Clairvoyance, defined  *[[2:15:12](https://www.youtube.com/watch?v=
 > <sup>[12](/bible/1-samuel/3#v12)</sup> In that day I will perform against Eli all things which I have spoken concerning his house: when I begin, I will also make an end.
 
 
-**[1 Kings 19:10-14](/bible/1-kings/19#v10)**  *[[2:24:06](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=8646s)]*
+**[1 Kings 19:10-14](/bible/1-kings/19#v10)**  *[[2:23:00](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=8580s)]*
 
 > <sup>[10](/bible/1-kings/19#v10)</sup> And he said, I have been very jealous for the Lord God of hosts: for the children of Israel have forsaken thy covenant, thrown down thine altars, and slain thy prophets with the sword; and I, even I only, am left; and they seek my life, to take it away.
 >
@@ -880,7 +880,7 @@ Reading from Clairvoyance, defined  *[[2:15:12](https://www.youtube.com/watch?v=
 > <sup>[14](/bible/1-kings/19#v14)</sup> And he said, I have been very jealous for the Lord God of hosts: because the children of Israel have forsaken thy covenant, thrown down thine altars, and slain thy prophets with the sword; and I, even I only, am left; and they seek my life, to take it away.
 
 
-**[Job 4:13-17](/bible/job/4#v13)**  *[[2:26:24](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=8784s)]*
+**[Job 4:13-17](/bible/job/4#v13)**  *[[2:26:44](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=8804s)]*
 
 > <sup>[13](/bible/job/4#v13)</sup> In thoughts from the visions of the night, when deep sleep falleth on men,
 >
@@ -901,7 +901,7 @@ Reading from Clairvoyance, defined  *[[2:15:12](https://www.youtube.com/watch?v=
 > <sup>[17](/bible/job/4#v17)</sup> Shall mortal man be more just than God? shall a man be more pure than his maker?
 
 
-**[1 Corinthians 12:9-10](/bible/1-corinthians/12#v9)**  *[[2:29:05](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=8945s)]*
+**[1 Corinthians 12:9-10](/bible/1-corinthians/12#v9)**  *[[2:29:26](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=8966s)]*
 
 > <sup>[9](/bible/1-corinthians/12#v9)</sup> To another faith by the same Spirit; to another the gifts of healing by the same Spirit;
 >
@@ -910,21 +910,21 @@ Reading from Clairvoyance, defined  *[[2:15:12](https://www.youtube.com/watch?v=
 - to another discerning of spirits: These are gifts that God gives you, that you have a discernment of spirits. You read people. You can read people's spirit. These are gifts that's given to men.
 
 
-**[Isaiah 8:20](/bible/isaiah/8#v20)**  *[[2:29:57](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=8997s)]*
+**[Isaiah 8:20](/bible/isaiah/8#v20)**  *[[2:30:10](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9010s)]*
 
 > <sup>[20](/bible/isaiah/8#v20)</sup> To the law and to the testimony: if they speak not according to this word, it is because there is no light in them.
 
 - if they speak not according to this word: You can discern that, if they speaking and they're not speaking to the law and to the testimony of the scriptures, you know God ain't dealing with that. That's discerning between good and evil. So it behooves you to study, that when people speak, you know what they saying is either right or wrong. That's the discerning of spirits.
 
 
-**[Matthew 7:15](/bible/matthew/7#v15)**  *[[2:30:49](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9049s)]*
+**[Matthew 7:15](/bible/matthew/7#v15)**  *[[2:31:03](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9063s)]*
 
 > <sup>[15](/bible/matthew/7#v15)</sup> Beware of false prophets, which come to you in sheep’s clothing, but inwardly they are ravening wolves.
 
 - Beware of false prophets: He's saying, beware of false prophets, which come unto you in sheep's clothing. They might appear and look like they right, but beware of it. They will speak. They might sound good, but because you're studied, you could rightly divide what they say and say, no. Somebody could be the devil, and they can speak softly. They can cry and tug on your heartstrings. But if you spiritual, like, nah, I don't care. He ain't right. Why? Because you know the word of God. You could discern he's coming with all manner of guile and deceit.
 
 
-**[2 Corinthians 11:13-16](/bible/2-corinthians/11#v13)**  *[[2:31:50](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9110s)]*
+**[2 Corinthians 11:13-16](/bible/2-corinthians/11#v13)**  *[[2:32:03](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9123s)]*
 
 > <sup>[13](/bible/2-corinthians/11#v13)</sup> For such are false apostles, deceitful workers, transforming themselves into the apostles of Christ.
 
@@ -939,7 +939,7 @@ Reading from Clairvoyance, defined  *[[2:15:12](https://www.youtube.com/watch?v=
 - Let no man think me a fool: So again, I say, let no man think me a fool. I'm telling you, you have to discern between these men. These are false apostles. They're teaching lies. I've seen, again, other groups who teach that we're the Israelites, that show us who we are, and they saying they the home of the truth, but they having a barbecue on the Sabbath day. You look the part, but you got to discern these men are not of that sort. They're not of our sort.
 
 
-**[1 John 4:1](/bible/1-john/4#v1)**  *[[2:32:44](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9164s)]*
+**[1 John 4:1](/bible/1-john/4#v1)**  *[[2:33:40](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9220s)]*
 
 > <sup>[1](/bible/1-john/4#v1)</sup> Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
 
@@ -948,7 +948,7 @@ Reading from Clairvoyance, defined  *[[2:15:12](https://www.youtube.com/watch?v=
 - Claircognizance. Claircognizance is clear knowing. There's certain things that you know clearly, that you don't need nobody to explain to you. You have sudden knowledge of understanding something, if you're spiritual.
 
 
-**[Acts 5:1-3](/bible/acts/5#v1)**  *[[2:35:33](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9333s)]*
+**[Acts 5:1-3](/bible/acts/5#v1)**  *[[2:35:43](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9343s)]*
 
 > <sup>[1](/bible/acts/5#v1)</sup> But a certain man named Ananias, with Sapphira his wife, sold a possession,
 >
@@ -974,7 +974,7 @@ Reading from Clairvoyance, defined  *[[2:15:12](https://www.youtube.com/watch?v=
 - so doth an heart of understanding false speeches: When you eat, you don't have to see. You could tell the difference between chicken and beef, chicken and fish, beef and fish, without seeing it. It's telling you, when a person have false speech, you can discern. Here's one way: by a multitude of words they wanteth not sin. You talking too much. You don't have to convince the truth. The truth is, let your yeas be yea and your nays be nay.
 
 
-**[Acts 5:3-5](/bible/acts/5#v3)**  *[[2:38:06](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9486s)]*
+**[Acts 5:3-5](/bible/acts/5#v3)**  *[[2:38:25](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9505s)]*
 
 > <sup>[3](/bible/acts/5#v3)</sup> But Peter said, Ananias, why hath Satan filled thine heart to lie to the Holy Ghost, and to keep back part of the price of the land?
 >
@@ -985,7 +985,7 @@ Reading from Clairvoyance, defined  *[[2:15:12](https://www.youtube.com/watch?v=
 - great fear came on all them that heard these things: What do you think is the great fear that fell on men, that Peter was able to discern lies and truth? How many of you have been in a situation where you ain't moving right at a moment, and you see Bishop, you say, you in the spirit? How he know? Like, oh, Lord, he knew. So, you know, we laugh because we know it's true. This is sudden knowledge, knowing something.
 
 
-**[Daniel 2:16-23](/bible/daniel/2#v16)**  *[[2:40:02](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9602s)]*
+**[Daniel 2:16-23](/bible/daniel/2#v16)**  *[[2:40:54](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9654s)]*
 
 > <sup>[16](/bible/daniel/2#v16)</sup> Then Daniel went in, and desired of the king that he would give him time, and that he would shew the king the interpretation.
 
@@ -1012,14 +1012,14 @@ Reading from Clairvoyance, defined  *[[2:15:12](https://www.youtube.com/watch?v=
 - hast now made known unto us the king: The king's matter was something the king himself didn't remember. But that claircognizance, God made clear to him suddenly what it was about. Again, this is that level I was saying before, of activating those spiritual senses, and it begins with the application. And we all have it on some level, when we move right with God.
 
 
-**[2 Corinthians 4:18](/bible/2-corinthians/4#v18)**  *[[2:43:17](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9797s)]*
+**[2 Corinthians 4:18](/bible/2-corinthians/4#v18)**  *[[2:44:29](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9869s)]*
 
 > <sup>[18](/bible/2-corinthians/4#v18)</sup> While we look not at the things which are seen, but at the things which are not seen: for the things which are seen are temporal; but the things which are not seen are eternal.
 
 - the things which are not seen are eternal: The things that are seen are temporal. But the things that we cannot see are eternal. We have to have foresight, and understand the things that we don't see in front of us are the prophecies, or that's going to come to pass. The understanding of things that's going to happen at the end, understanding the Lord is revealing to us.
 
 
-**[Hebrews 11:1](/bible/hebrews/11#v1)**  *[[2:44:33](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9873s)]*
+**[Hebrews 11:1](/bible/hebrews/11#v1)**  *[[2:45:11](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9911s)]*
 
 > <sup>[1](/bible/hebrews/11#v1)</sup> Now faith is the substance of things hoped for, the evidence of things not seen.
 
@@ -1028,7 +1028,7 @@ Reading from Clairvoyance, defined  *[[2:15:12](https://www.youtube.com/watch?v=
 
 ## In Closing
 
-*[[2:45:37](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9937s)]* But first, you have to move from milk to meat.
+*[[2:45:34](https://www.youtube.com/watch?v=kw1RCi6Wuzk&t=9934s)]* But first, you have to move from milk to meat.
 
 ---
 

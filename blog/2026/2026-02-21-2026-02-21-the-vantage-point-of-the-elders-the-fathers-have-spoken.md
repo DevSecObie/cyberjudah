@@ -21,9 +21,9 @@ tags: ["IUIC in the ClassRoom", "angels", "leadership", "sexual-purity", "the-bo
 
 ## Scriptures Opened
 
-*[[12:09](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=729s)]* **In The News: The class thumbnail: The Vantage Point of the Elders, The Fathers Have Spoken.** — The fathers are biological fathers, elders, and leaders entrusted with your souls. Their directives, policies, and the commandments are for your protection, and no spirit should try to circumvent them.
+*[[12:40](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=760s)]* **In The News: The class thumbnail: The Vantage Point of the Elders, The Fathers Have Spoken.** — The fathers are biological fathers, elders, and leaders entrusted with your souls. Their directives, policies, and the commandments are for your protection, and no spirit should try to circumvent them.
 
-**[Judith 5:17-21](/bible/judith/5#v17)**  *[[14:30](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=870s)]*
+**[Judith 5:17-21](/bible/judith/5#v17)**  *[[15:48](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=948s)]*
 
 > <sup>[17](/bible/judith/5#v17)</sup> And whilst they sinned not before their God, they prospered, because the God that hateth iniquity was with them.
 >
@@ -44,7 +44,7 @@ tags: ["IUIC in the ClassRoom", "angels", "leadership", "sexual-purity", "the-bo
 - Now therefore, my lord and governor, if there be any error in this people, and they sin against their God, let us consider that this shall be their ruin, and let us go up, and we shall overcome them. That is what the nations say. Any iota of sin, your job is to expose it. Let them say IUIC is too strict; that is a compliment. If you are not willing to be fixed and you want to leave an egg of deception to hatch in the congregation, you need to go. This is grown folks' business.
 
 
-**[Revelation 7:1-4](/bible/revelation/7#v1)**  *[[28:00](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=1680s)]*
+**[Revelation 7:1-4](/bible/revelation/7#v1)**  *[[28:36](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=1716s)]*
 
 > <sup>[1](/bible/revelation/7#v1)</sup> And after these things I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, nor on the sea, nor on any tree.
 >
@@ -85,7 +85,7 @@ tags: ["IUIC in the ClassRoom", "angels", "leadership", "sexual-purity", "the-bo
     A wind arose from the sea, that man waxed strong with the thousands of heaven, all things trembled at his look, and whensoever the voice went out of his mouth all they burned that heard it, as the earth faileth when it feeleth the fire. If Christ is coming back with that power he sees your hidden thoughts and actions. Then a multitude out of number from the four winds gathered to subdue him, the armies set to fight our deliverer.
 
 
-**[Isaiah 47:11](/bible/isaiah/47#v11)**  *[[42:18](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=2538s)]*
+**[Isaiah 47:11](/bible/isaiah/47#v11)**  *[[43:17](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=2597s)]*
 
 > <sup>[11](/bible/isaiah/47#v11)</sup> Therefore shall evil come upon thee; thou shalt not know from whence it riseth: and mischief shall fall upon thee; thou shalt not be able to put it off: and desolation shall come upon thee suddenly, which thou shalt not know.
 
@@ -122,7 +122,7 @@ tags: ["IUIC in the ClassRoom", "angels", "leadership", "sexual-purity", "the-bo
     Who hath directed the Spirit of the Lord, or being his counsellor hath taught him? With whom took he counsel, and who instructed him in the path of judgment? Nobody; God is the knowledge. Having cleared the deck with questions you cannot answer, he proclaims: the nations are as a drop of a bucket, a drop you never notice fall from the pail, and counted as the small dust of the balance; he taketh up the isles as a very little thing; Lebanon is not sufficient to burn, nor its beasts sufficient for a burnt offering for him to accept Ishmael as his people. All nations before him are as nothing, and are counted to him less than nothing, spit, and vanity, while the first verse says comfort ye my people. 2 Esdras 6:55-56 parallels it with spittle.
 
 
-**[Malachi 4:1-6](/bible/malachi/4#v1)**  *[[53:15](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=3195s)]*
+**[Malachi 4:1-6](/bible/malachi/4#v1)**  *[[53:11](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=3191s)]*
 
 > <sup>[1](/bible/malachi/4#v1)</sup> For, behold, the day cometh, that shall burn as an oven; and all the proud, yea, and all that do wickedly, shall be stubble: and the day that cometh shall burn them up, saith the Lord of hosts, that it shall leave them neither root nor branch.
 >
@@ -173,7 +173,7 @@ tags: ["IUIC in the ClassRoom", "angels", "leadership", "sexual-purity", "the-bo
 
 *[[1:15:14](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=4514s)]* **In The News: Pictures of Charles Manson beside the painted Jesus.** — He deceiveth the whole world: the man they let out on furlough to grace us with his face is who the planet thinks Jesus looks like. The Bible describes Christ as a black man with woolly hair and skin like burned brass.
 
-**[Habakkuk 2:1-4](/bible/habakkuk/2#v1)**  *[[1:20:48](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=4848s)]*
+**[Habakkuk 2:1-4](/bible/habakkuk/2#v1)**  *[[1:21:28](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=4888s)]*
 
 > <sup>[1](/bible/habakkuk/2#v1)</sup> I will stand upon my watch, and set me upon the tower, and will watch to see what he will say unto me, and what I shall answer when I am reproved.
 >
@@ -216,7 +216,7 @@ tags: ["IUIC in the ClassRoom", "angels", "leadership", "sexual-purity", "the-bo
     Feed the flock of God which is among you, taking the oversight thereof, not by constraint, but willingly; not for filthy lucre, but of a ready mind. Nobody is paid for this. If Christ is the brain of this operation, trust the men he set up who see from a level you cannot. Brothers and sisters get horny and antsy, ignore the counsel, and then ask the same leadership to counsel them after the fact, which is backwards, and nobody does that but us.
 
 
-**[Matthew 24:22-24](/bible/matthew/24#v22)**  *[[1:37:51](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=5871s)]*
+**[Matthew 24:22-24](/bible/matthew/24#v22)**  *[[1:38:07](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=5887s)]*
 
 > <sup>[22](/bible/matthew/24#v22)</sup> And except those days should be shortened, there should no flesh be saved: but for the elect’s sake those days shall be shortened.
 >
@@ -247,7 +247,7 @@ tags: ["IUIC in the ClassRoom", "angels", "leadership", "sexual-purity", "the-bo
 
 *[[1:57:39](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=7059s)]* **In The News: A man explaining his plan: hit her at her house the first time on a night before she works, dog it down, fall asleep, be there when she gets home with dishes washed, dilly burgers, and a blunt rolled, and never leave.** — The plan was never about her; it was to live in her house. He defiles her in her own safe space so she has nowhere untouched by him. This is not funny: men are doing this to daughters, and fathers are responsible for every woman on the planet.
 
-**[Exodus 20:17](/bible/exodus/20#v17)**  *[[2:03:26](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=7406s)]*
+**[Exodus 20:17](/bible/exodus/20#v17)**  *[[2:04:28](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=7468s)]*
 
 > <sup>[17](/bible/exodus/20#v17)</sup> Thou shalt not covet thy neighbour’s house, thou shalt not covet thy neighbour’s wife, nor his manservant, nor his maidservant, nor his ox, nor his ass, nor any thing that is thy neighbour’s.
 
@@ -264,13 +264,13 @@ tags: ["IUIC in the ClassRoom", "angels", "leadership", "sexual-purity", "the-bo
     Whereby are given unto us exceeding great and precious promises, that by these ye might be partakers of the divine nature, having escaped the corruption that is in the world through lust; and beside this, giving all diligence. You are supposed to be escaping the worldly elements, looking across the aisle for righteousness, not her behind. When we announce marriages we say this is the day the Lord has made between you two, with the angels in agreement and a whole community behind you.
 
 
-*[[2:04:36](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=7476s)]* **In The News: The definition of covet: to desire what belongs to another inordinately or culpably.** — Inordinate means against God's laws. You want something and violate the law to get it.
+*[[2:05:17](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=7517s)]* **In The News: The definition of covet: to desire what belongs to another inordinately or culpably.** — Inordinate means against God's laws. You want something and violate the law to get it.
 
-*[[2:06:31](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=7591s)]* **In The News: The definition of entice: to incite or instigate, to draw on by exciting hope or desire, to allure, to attract as bait, often in a bad sense, to lead astray, to induce to evil, to tempt; my son, if sinners entice thee.** — A man talking to you under cover, without your fathers or the leadership, has intentions that are not good, however hot you are. Enticing is trickery and deception, and a woman who brings forth children is not a toy.
+*[[2:06:57](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=7617s)]* **In The News: The definition of entice: to incite or instigate, to draw on by exciting hope or desire, to allure, to attract as bait, often in a bad sense, to lead astray, to induce to evil, to tempt; my son, if sinners entice thee.** — A man talking to you under cover, without your fathers or the leadership, has intentions that are not good, however hot you are. Enticing is trickery and deception, and a woman who brings forth children is not a toy.
 
 *[[2:11:11](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=7871s)]* **In The News: The definition of vantage point: a position that provides an advantageous, unobstructed, or strategic view of a situation.** — That is the leadership over the houses, sons, and daughters. We know the games negroes run and the games sisters run, and we tell you to work on yourself before you marry.
 
-**[Exodus 22:1,16-17](/bible/exodus/22#v1)**  *[[2:17:56](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=8276s)]*
+**[Exodus 22:1,16-17](/bible/exodus/22#v1)**  *[[2:18:25](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=8305s)]*
 
 > <sup>[1](/bible/exodus/22#v1)</sup> If a man shall steal an ox, or a sheep, and kill it, or sell it; he shall restore five oxen for an ox, and four sheep for a sheep.
 >
@@ -311,7 +311,7 @@ tags: ["IUIC in the ClassRoom", "angels", "leadership", "sexual-purity", "the-bo
 
 *[[2:25:23](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=8723s)]* **In The News: An Instagram post quoting Exodus 22:16 to say a man who lies with a woman must marry her.** — In the world that is fitting: the girl in the street has no father to go to, so the least a man can do is make her his wife. In here the sisters have fathers and leadership, and verse 17 comes into play.
 
-**[Malachi 2:16-17](/bible/malachi/2#v16)**  *[[2:38:03](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=9483s)]*
+**[Malachi 2:16-17](/bible/malachi/2#v16)**  *[[2:38:43](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=9523s)]*
 
 > <sup>[16](/bible/malachi/2#v16)</sup> For the Lord, the God of Israel, saith that he hateth putting away: for one covereth violence with his garment, saith the Lord of hosts: therefore take heed to your spirit, that ye deal not treacherously.
 
@@ -346,7 +346,7 @@ tags: ["IUIC in the ClassRoom", "angels", "leadership", "sexual-purity", "the-bo
 
 ## In Closing
 
-*[[2:50:45](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=10245s)]* Where do you find enticement in the front porch? You do not. The fathers knew it was done in front of everybody, and the whole community knew what you were dealing with. That standard is going up on all the groups across IUIC, already approved with the leadership: we are not dealing with backdoor marriages anymore. Bring the questions; it is battle tested, proven, and the right way to go. We cannot let people think they can do the backdoor and sit up in here giving the impression that everyone else can too. Covering the violence of violating the fathers, enticing the daughter away from her protection to lay with her, with a so-called garment of long Pharisee fringes, is wicked as hell, and it goes both ways, men and women. Part two next week, Lord willing.
+*[[2:51:01](https://www.youtube.com/watch?v=tjzg3IL4JAA&t=10261s)]* Where do you find enticement in the front porch? You do not. The fathers knew it was done in front of everybody, and the whole community knew what you were dealing with. That standard is going up on all the groups across IUIC, already approved with the leadership: we are not dealing with backdoor marriages anymore. Bring the questions; it is battle tested, proven, and the right way to go. We cannot let people think they can do the backdoor and sit up in here giving the impression that everyone else can too. Covering the violence of violating the fathers, enticing the daughter away from her protection to lay with her, with a so-called garment of long Pharisee fringes, is wicked as hell, and it goes both ways, men and women. Part two next week, Lord willing.
 
 ## Announcements & References
 

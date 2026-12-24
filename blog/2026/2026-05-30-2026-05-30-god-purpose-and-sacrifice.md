@@ -50,7 +50,7 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 
 - Every hand of the wicked shall come upon him: that is what is going to happen to America. Saudi Arabia, Russia, Persia which is Iran, China.
 
-**[Haggai 2:5-9](/bible/haggai/2#v5)**  *[[41:10](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=2470s)]*
+**[Haggai 2:5-9](/bible/haggai/2#v5)**  *[[41:36](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=2496s)]*
 
 - Yet once, it is a little while, and I will shake the heavens, and the earth, and the sea, and the dry land; and I will shake all nations. This is talking about the third woe: the Lord is going to destroy all nations.
 
@@ -70,7 +70,7 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 
 - The glory of this latter house shall be greater than of the former: greater than the temple Solomon built, because the nations are going to bring their wealth. When it says restitution, it means gold and silver and precious things, real wealth, not the US paper dollar.
 
-**[Isaiah 61:6](/bible/isaiah/61#v6)**  *[[43:54](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=2634s)]*
+**[Isaiah 61:6](/bible/isaiah/61#v6)**  *[[44:05](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=2645s)]*
 
 > <sup>[6](/bible/isaiah/61#v6)</sup> But ye shall be named the Priests of the Lord: men shall call you the Ministers of our God: ye shall eat the riches of the Gentiles, and in their glory shall ye boast yourselves.
 
@@ -86,7 +86,7 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 - All that found them have devoured them: and their adversaries said, We offend not. All the nations that found us devoured us, and then they turn around and say, we did nothing wrong, because they have sinned against the Lord: you Israelites keep breaking God's laws, so God made this happen to you.
 - Let me tell you straight: I do not want anything from white people. But I will let them know about all the evil they have done, and that judgment is coming to them from the God of the twelve tribes of Israel for what they have done.
 
-**[Zechariah 11:4-5](/bible/zechariah/11#v4)**  *[[51:03](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=3063s)]*
+**[Zechariah 11:4-5](/bible/zechariah/11#v4)**  *[[51:15](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=3075s)]*
 
 > <sup>[4](/bible/zechariah/11#v4)</sup> Thus saith the Lord my God; Feed the flock of the slaughter;
 
@@ -118,7 +118,7 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 
 - He that leadeth into captivity shall go into captivity: he that killeth with the sword must be killed with the sword. That is the judgment for the verse above. Here is the patience and the faith of the saints: this is what the saints are patiently waiting for. If you are a saint, you want justice for what was done to your forefathers.
 
-**[Isaiah 1:2-3](/bible/isaiah/1#v2)**  *[[1:27:52](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=5272s)]*
+**[Isaiah 1:2-3](/bible/isaiah/1#v2)**  *[[1:27:54](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=5274s)]*
 
 > <sup>[2](/bible/isaiah/1#v2)</sup> Hear, O heavens, and give ear, O earth: for the Lord hath spoken, I have nourished and brought up children, and they have rebelled against me.
 >
@@ -136,7 +136,7 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 - But my people have changed their glory for that which doth not profit. What does not profit us? Christianity and Islam. Christianity as the colonizer set it up was built on white supremacy; it is the colonizer religion. We are the children of Israel, the people Christ came and died for. Christ was a black man, and the apostles were black men.
 - The reason we are in this condition today is because we forgot our God. Right through the Bible he says, I am the God of Abraham, Isaac, and Jacob; the God of Israel. Understanding who Israel is and where Israel's land is, you must understand who your God is.
 
-**[Psalms 137:3-8](/bible/psalms/137#v3)**  *[[1:35:36](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=5736s)]*
+**[Psalms 137:3-8](/bible/psalms/137#v3)**  *[[1:35:48](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=5748s)]*
 
 - They that carried us away captive required of us a song; and they that wasted us required of us mirth. How shall we sing the Lord's song in a strange land?
 
@@ -162,7 +162,7 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 
 - O daughter of Babylon, who art to be destroyed: Edom did the same thing ancient Babylon did, so that is their judgment.
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[1:41:58](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=6118s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[1:42:00](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=6120s)]*
 
 > <sup>[4](/bible/jeremiah/17#v4)</sup> And thou, even thyself, shalt discontinue from thine heritage that I gave thee; and I will cause thee to serve thine enemies in the land which thou knowest not: for ye have kindled a fire in mine anger, which shall burn for ever.
 
@@ -177,7 +177,7 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 - Without a sacrifice: no religious establishment teaching us true religion or teaching us about our God. In slavery the white man taught us his lies and his god.
 - And without an image: image goes into nationality, and into what your God looks like, because your God was created in your image. For many years we were without an image, without a sacrifice, without a culture. With culture you have your God and your nation, your feast days, how you worship: that is your heritage, and for many years we were without it.
 
-**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[1:48:34](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=6514s)]*
+**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[1:49:57](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=6597s)]*
 
 > <sup>[29](/bible/deuteronomy/33#v29)</sup> Happy art thou, O Israel: who is like unto thee, O people saved by the Lord, the shield of thy help, and who is the sword of thy excellency! and thine enemies shall be found liars unto thee; and thou shalt tread upon their high places.
 
@@ -193,7 +193,7 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 - The land of Israel was called the land of Canaan, and Canaan is the son of Ham: Hamitic tribes, black people, lived there. The Canaanites and the Philistines we fought were black people. So do not fall for the line that Christ was some beige Middle Easterner; everybody in that region was black.
 - Or another spirit, which ye have not received, or another gospel: the gospel our people follow today is another gospel. Revelation calls it the image of the beast and the false prophet. With the other Jesus comes the other gospel, and that other gospel is white supremacy: worship the white man.
 
-**[Matthew 24:3-6](/bible/matthew/24#v3)**  *[[1:54:43](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=6883s)]*
+**[Matthew 24:3-6](/bible/matthew/24#v3)**  *[[1:54:45](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=6885s)]*
 
 > <sup>[3](/bible/matthew/24#v3)</sup> And as he sat upon the mount of Olives, the disciples came unto him privately, saying, Tell us, when shall these things be? and what shall be the sign of thy coming, and of the end of the world?
 >
@@ -205,7 +205,7 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 - For many shall come in my name, saying, I am Christ. Christ means anointed. Who came saying they are the anointed ones? It began in the 1400s during the Renaissance. And shall deceive many: billions of people on the earth today have been deceived, worshiping a white man as Christ.
 - And ye shall hear of wars and rumours of wars: see that ye be not troubled.
 
-**[1 Kings 8:46-48](/bible/1-kings/8#v46)**  *[[1:56:11](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=6971s)]*
+**[1 Kings 8:46-48](/bible/1-kings/8#v46)**  *[[1:56:41](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=7001s)]*
 
 > <sup>[46](/bible/1-kings/8#v46)</sup> If they sin against thee, (for there is no man that sinneth not,) and thou be angry with them, and deliver them to the enemy, so that they carry them away captives unto the land of the enemy, far or near;
 >
@@ -219,7 +219,7 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 - And so return unto thee with all their heart, and with all their soul, and pray unto thee toward their land. Where is your land? It is not Africa, and it is not Jamaica or Trinidad or Nigeria or the lands where we were scattered, and it is not the land of your captivity. Once you know who your God is, you are going to know where your land is, because your nation and your God go hand in hand.
 - The state of mind we all must have is a nationalist. Do not let anybody tell you being a nationalist is wrong: you must love your nation. A nationalist wants his nation, his land.
 
-**[Zechariah 1:3-4](/bible/zechariah/1#v3)**  *[[2:03:15](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=7395s)]*
+**[Zechariah 1:3-4](/bible/zechariah/1#v3)**  *[[2:03:18](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=7398s)]*
 
 > <sup>[3](/bible/zechariah/1#v3)</sup> Therefore say thou unto them, Thus saith the Lord of hosts; Turn ye unto me, saith the Lord of hosts, and I will turn unto you, saith the Lord of hosts.
 
@@ -229,7 +229,7 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 
 > <sup>[4](/bible/zechariah/1#v4)</sup> Be ye not as your fathers, unto whom the former prophets have cried, saying, Thus saith the Lord of hosts; Turn ye now from your evil ways, and from your evil doings: but they did not hear, nor hearken unto me, saith the Lord.
 
-**[Deuteronomy 10:12-13](/bible/deuteronomy/10#v12)**  *[[2:04:32](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=7472s)]*
+**[Deuteronomy 10:12-13](/bible/deuteronomy/10#v12)**  *[[2:04:36](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=7476s)]*
 
 > <sup>[12](/bible/deuteronomy/10#v12)</sup> And now, Israel, what doth the Lord thy God require of thee, but to fear the Lord thy God, to walk in all his ways, and to love him, and to serve the Lord thy God with all thy heart and with all thy soul,
 >
@@ -238,7 +238,7 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 - And now, Israel, what doth the Lord thy God require of thee? To fear him, to walk in all his ways, to love him, and to serve him with all thy heart and with all thy soul.
 - To keep the commandments of the Lord, and his statutes, which I command thee this day for thy good. We serve God and show him we love him by keeping the commandments. Do not listen to these Christians saying the law is done away with, that you can eat pork and shrimp and live however you want.
 
-**[Matthew 22:36-38](/bible/matthew/22#v36)**  *[[2:06:29](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=7589s)]*
+**[Matthew 22:36-38](/bible/matthew/22#v36)**  *[[2:06:31](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=7591s)]*
 
 > <sup>[36](/bible/matthew/22#v36)</sup> Master, which is the great commandment in the law?
 >
@@ -255,14 +255,14 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 
 - If ye love me, keep my commandments. Everybody on this planet says they love God. Christ says, if you love me, keep my commandments. That is how you show God you love him.
 
-**[1 John 5:3](/bible/1-john/5#v3)**  *[[2:09:05](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=7745s)]*
+**[1 John 5:3](/bible/1-john/5#v3)**  *[[2:09:11](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=7751s)]*
 
 > <sup>[3](/bible/1-john/5#v3)</sup> For this is the love of God, that we keep his commandments: and his commandments are not grievous.
 
 - For this is the love of God, that we keep his commandments. We have to keep them with all our heart, willingly, loving doing it, training ourselves to hate evil and love good. You follow the dietary laws, you keep the feast days, you deal right with your brothers and sisters.
 - And dealing right starts in your house. You married couples: if you hate each other, you hate God. Brothers, deal right with your wife; she is the weaker vessel; do not be abusive. Sisters, one point in time you loved him, and all of a sudden the love turned into hate and you want a divorce. When the Bible says love thy neighbour as thyself, that starts at home first. God wants us to love each other and deal right with each other; that divorce stuff has to stop.
 
-**[1 John 2:4-6](/bible/1-john/2#v4)**  *[[2:11:54](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=7914s)]*
+**[1 John 2:4-6](/bible/1-john/2#v4)**  *[[2:11:59](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=7919s)]*
 
 > <sup>[4](/bible/1-john/2#v4)</sup> He that saith, I know him, and keepeth not his commandments, is a liar, and the truth is not in him.
 >
@@ -274,7 +274,7 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 - But whoso keepeth his word, in him verily is the love of God perfected.
 - He that saith he abideth in him ought himself also so to walk, even as he walked. Did Christ keep the Sabbath? Did Christ wear fringes? Did Christ keep the Passover? If you say you love the Lord, you are going to do the same things he did when he walked on this earth.
 
-**[Deuteronomy 30:1-3](/bible/deuteronomy/30#v1)**  *[[2:13:47](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=8027s)]*
+**[Deuteronomy 30:1-3](/bible/deuteronomy/30#v1)**  *[[2:13:52](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=8032s)]*
 
 > <sup>[1](/bible/deuteronomy/30#v1)</sup> And it shall come to pass, when all these things are come upon thee, the blessing and the curse, which I have set before thee, and thou shalt call them to mind among all the nations, whither the Lord thy God hath driven thee,
 >
@@ -287,7 +287,7 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 - And shalt return unto the Lord thy God, and shalt obey his voice, thou and thy children, with all thine heart, and with all thy soul. God did not say you alone repent: you and your children have to turn to him. A nation starts with family. That is why we always tell you brothers we want to see your family.
 - Then the Lord thy God will turn thy captivity, and have compassion upon thee, and will return and gather thee from all the nations. You cannot read that as a Christian and understand it. You must read it as an Israelite, understanding you were scattered through the four corners of the earth in slavery, and God is going to gather you if you turn back to him with all your heart, soul, and mind.
 
-**[Matthew 20:1-4](/bible/matthew/20#v1)**  *[[2:18:16](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=8296s)]*
+**[Matthew 20:1-4](/bible/matthew/20#v1)**  *[[2:18:20](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=8300s)]*
 
 - After you know your God and you know what nation you come from, God will give you purpose. The kingdom of heaven is like a householder who went out early in the morning to hire labourers into his vineyard: the vineyard is the nation of Israel, and he went looking for workers.
 
@@ -303,13 +303,13 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 
 > <sup>[4](/bible/matthew/20#v4)</sup> And said unto them; Go ye also into the vineyard, and whatsoever is right I will give you. And they went their way.
 
-**[John 6:44](/bible/john/6#v44)**  *[[2:20:02](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=8402s)]*
+**[John 6:44](/bible/john/6#v44)**  *[[2:20:05](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=8405s)]*
 
 > <sup>[44](/bible/john/6#v44)</sup> No man can come to me, except the Father which hath sent me draw him: and I will raise him up at the last day.
 
 - No man can come to me, except the Father which hath sent me draw him. If you are in these doors, in any IUIC school, or online right now and you can understand what we are teaching, the only way is because the Father is drawing you to Christ. Even if you were skipping through videos or somebody on your job said something to you, that is the Father lining you up to draw you in.
 
-**[1 Corinthians 1:26-29](/bible/1-corinthians/1#v26)**  *[[2:21:22](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=8482s)]*
+**[1 Corinthians 1:26-29](/bible/1-corinthians/1#v26)**  *[[2:21:28](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=8488s)]*
 
 > <sup>[26](/bible/1-corinthians/1#v26)</sup> For ye see your calling, brethren, how that not many wise men after the flesh, not many mighty, not many noble, are called:
 >
@@ -335,7 +335,7 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 - Unto every one of us is given grace according to the measure of the gift of Christ. Every last one of us, Christ gave gifts, and your gift goes hand in hand with your calling, with your purpose. What gifts God gave you is according to what he wants you to do on this earth.
 - When he ascended up on high, he led captivity captive, and gave gifts unto men. My wife never learned to sew; I asked her to make me a garment when I was in my twenties, just coming into this truth, and she started sewing and making garments self-taught. That was a gift from God. Captain Zev was never into IT, and all of a sudden he started dealing with all the IT work. God gives us gifts to build his nation. Some of you went to school to be a doctor: you thought that was for you to become rich in this world. No, it is for you to help your people. Even you sisters cooking and serving, that is a gift of hospitality; and some who help financially, that is a gift.
 
-**[Romans 12:3-10](/bible/romans/12#v3)**  *[[2:31:32](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=9092s)]*
+**[Romans 12:3-10](/bible/romans/12#v3)**  *[[2:31:27](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=9087s)]*
 
 - Not to think of himself more highly than he ought to think. As you grow in this truth and God gives you gifts, stay humble, because those gifts can puff you up. The Lord deals with the base things so no man can glory in his presence.
 
@@ -385,7 +385,7 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 - And we know that all things work together for good to them that love God, to them who are the called according to his purpose. God has a purpose for every last one of us. Whether you are brothers on the IT, on the audio, editing videos, making the thumbnail, on security: everyone has a purpose.
 - You do not have to have rank to have a purpose. You do not have to be a soldier to do the work of God. We have programs set up: the medical team, the stewardship program. Rank is for order and structure; it is not for you to be lord over anybody. But you still have to do the work.
 
-**[Matthew 22:14](/bible/matthew/22#v14)**  *[[2:45:12](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=9912s)]*
+**[Matthew 22:14](/bible/matthew/22#v14)**  *[[2:45:14](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=9914s)]*
 
 > <sup>[14](/bible/matthew/22#v14)</sup> For many are called, but few are chosen.
 
@@ -405,7 +405,7 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 
 - Say to Archippus, Take heed to the ministry which thou hast received in the Lord, that thou fulfil it. Take heed to your ministry: your ministry is your calling, your purpose. We all have one, and we all have to make sure we fulfil it. Eventually every last one of us is going to see our calling and see why God called us.
 
-**[2 Peter 1:10](/bible/2-peter/1#v10)**  *[[2:48:24](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=10104s)]*
+**[2 Peter 1:10](/bible/2-peter/1#v10)**  *[[2:48:27](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=10107s)]*
 
 > <sup>[10](/bible/2-peter/1#v10)</sup> Wherefore the rather, brethren, give diligence to make your calling and election sure: for if ye do these things, ye shall never fall:
 
@@ -419,7 +419,7 @@ The 12:00 pm Sabbath class. Today's topic is God, purpose, and sacrifice. We all
 - As you find your purpose, Satan is going to come after you, and a lot of us will have to make sacrifices. You are not going to serve God without making sacrifices.
 - Then answered Peter and said unto him, Behold, we have forsaken all, and followed thee. Peter forsook everything to follow Christ. My question to you: do you have that state of mind, that you are willing to forsake everything to follow after Christ? Kanye was not willing to do that. Nick Cannon was not willing to do that; they would lose billions of dollars. Are you willing to lose everything to follow after Christ? That is what this truth is about.
 
-**[Luke 14:26-33](/bible/luke/14#v26)**  *[[2:51:40](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=10300s)]*
+**[Luke 14:26-33](/bible/luke/14#v26)**  *[[2:51:47](https://www.youtube.com/watch?v=7vmCIf3gj2I&t=10307s)]*
 
 > <sup>[26](/bible/luke/14#v26)</sup> If any man come to me, and hate not his father, and mother, and wife, and children, and brethren, and sisters, yea, and his own life also, he cannot be my disciple.
 >

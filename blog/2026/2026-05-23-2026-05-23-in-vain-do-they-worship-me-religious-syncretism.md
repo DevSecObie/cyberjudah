@@ -27,13 +27,13 @@ The early morning captain's class, taught from Phoenix, Arizona. Happy Sabbath: 
 
 - Seek ye out of the book of the Lord, and read: no one of these shall fail. This goes into the prophecies: whatever the Lord spake, it shall come to pass. Many of them have come to pass, but there are many more yet to come.
 
-**[Deuteronomy 16:16](/bible/deuteronomy/16#v16)**  *[[16:43](https://www.youtube.com/watch?v=ZztygjY4U2w&t=1003s)]*
+**[Deuteronomy 16:16](/bible/deuteronomy/16#v16)**  *[[16:47](https://www.youtube.com/watch?v=ZztygjY4U2w&t=1007s)]*
 
 > <sup>[16](/bible/deuteronomy/16#v16)</sup> Three times in a year shall all thy males appear before the Lord thy God in the place which he shall choose; in the feast of unleavened bread, and in the feast of weeks, and in the feast of tabernacles: and they shall not appear before the Lord empty:
 
 - A few Pentecost scriptures for those that may be new, because this word is going out and daily new people are tuning in and finding out who they are. Three times in a year shall all thy males appear before the Lord thy God: in the feast of unleavened bread, and in the feast of weeks, and in the feast of tabernacles. This coming feast is the feast of weeks.
 
-**[2 Chronicles 8:13](/bible/2-chronicles/8#v13)**  *[[17:27](https://www.youtube.com/watch?v=ZztygjY4U2w&t=1047s)]*
+**[2 Chronicles 8:13](/bible/2-chronicles/8#v13)**  *[[17:31](https://www.youtube.com/watch?v=ZztygjY4U2w&t=1051s)]*
 
 > <sup>[13](/bible/2-chronicles/8#v13)</sup> Even after a certain rate every day, offering according to the commandment of Moses, on the sabbaths, and on the new moons, and on the solemn feasts, three times in the year, even in the feast of unleavened bread, and in the feast of weeks, and in the feast of tabernacles.
 
@@ -46,13 +46,13 @@ The early morning captain's class, taught from Phoenix, Arizona. Happy Sabbath: 
 
     He that keepeth the law bringeth offerings enough: he that taketh heed to the commandment offereth a peace offering.
 
-**[Tobit 2:1](/bible/tobit/2#v1)**  *[[18:54](https://www.youtube.com/watch?v=ZztygjY4U2w&t=1134s)]*
+**[Tobit 2:1](/bible/tobit/2#v1)**  *[[18:56](https://www.youtube.com/watch?v=ZztygjY4U2w&t=1136s)]*
 
 > <sup>[1](/bible/tobit/2#v1)</sup> Now when I was come home again, and my wife Anna was restored unto me, with my son Tobias, in the feast of Pentecost, which is the holy feast of the seven weeks, there was a good dinner prepared me, in the which I sat down to eat.
 
 - This scripture explains what Pentecost is: the feast of Pentecost, which is the holy feast of the seven weeks.
 
-**[Acts 2:1](/bible/acts/2#v1)**  *[[19:53](https://www.youtube.com/watch?v=ZztygjY4U2w&t=1193s)]*
+**[Acts 2:1](/bible/acts/2#v1)**  *[[19:56](https://www.youtube.com/watch?v=ZztygjY4U2w&t=1196s)]*
 
 > <sup>[1](/bible/acts/2#v1)</sup> And when the day of Pentecost was fully come, they were all with one accord in one place.
 
@@ -104,7 +104,7 @@ Reading from the linked entry on anthropology  *[[24:35](https://www.youtube.com
 
 </div>
 
-**[Psalms 64:4-6](/bible/psalms/64#v4)**  *[[25:20](https://www.youtube.com/watch?v=ZztygjY4U2w&t=1520s)]*
+**[Psalms 64:4-6](/bible/psalms/64#v4)**  *[[25:23](https://www.youtube.com/watch?v=ZztygjY4U2w&t=1523s)]*
 
 > <sup>[4](/bible/psalms/64#v4)</sup> That they may shoot in secret at the perfect: suddenly do they shoot at him, and fear not.
 
@@ -128,7 +128,7 @@ Reading from the entry on inclusivism, continued  *[[27:10](https://www.youtube.
 
 </div>
 
-**[Deuteronomy 32:8-9](/bible/deuteronomy/32#v8)**  *[[28:32](https://www.youtube.com/watch?v=ZztygjY4U2w&t=1712s)]*
+**[Deuteronomy 32:8-9](/bible/deuteronomy/32#v8)**  *[[28:34](https://www.youtube.com/watch?v=ZztygjY4U2w&t=1714s)]*
 
 > <sup>[8](/bible/deuteronomy/32#v8)</sup> When the most High divided to the nations their inheritance, when he separated the sons of Adam, he set the bounds of the people according to the number of the children of Israel.
 >
@@ -137,7 +137,7 @@ Reading from the entry on inclusivism, continued  *[[27:10](https://www.youtube.
 - Let us see what exclusivism is. When the Most High divided to the nations their inheritance, he set the bounds of the people according to the number of the children of Israel.
 - For the Lord's portion is his people; Jacob is the lot of his inheritance. And no one else. Everyone else is excluded.
 
-**[Matthew 15:24](/bible/matthew/15#v24)**  *[[29:32](https://www.youtube.com/watch?v=ZztygjY4U2w&t=1772s)]*
+**[Matthew 15:24](/bible/matthew/15#v24)**  *[[29:35](https://www.youtube.com/watch?v=ZztygjY4U2w&t=1775s)]*
 
 > <sup>[24](/bible/matthew/15#v24)</sup> But he answered and said, I am not sent but unto the lost sheep of the house of Israel.
 
@@ -153,7 +153,7 @@ Reading from a page on the coexist image  *[[30:36](https://www.youtube.com/watc
 
 </div>
 
-**[Acts 7:43](/bible/acts/7#v43)**  *[[31:53](https://www.youtube.com/watch?v=ZztygjY4U2w&t=1913s)]*
+**[Acts 7:43](/bible/acts/7#v43)**  *[[31:57](https://www.youtube.com/watch?v=ZztygjY4U2w&t=1917s)]*
 
 > <sup>[43](/bible/acts/7#v43)</sup> Yea, ye took up the tabernacle of Moloch, and the star of your god Remphan, figures which ye made to worship them: and I will carry you away beyond Babylon.
 
@@ -162,7 +162,7 @@ Reading from a page on the coexist image  *[[30:36](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from the Wikipedia entry on syncretism, continued  *[[33:17](https://www.youtube.com/watch?v=ZztygjY4U2w&t=1997s)]*
+Reading from the Wikipedia entry on syncretism, continued  *[[33:30](https://www.youtube.com/watch?v=ZztygjY4U2w&t=2010s)]*
 
 > While syncretism in art and culture is sometimes likened to eclectism, in the realm of religion it specifically denotes a more integrated merging of beliefs into a unified system, distinct from eclectism, which implies a selective adoption of elements from different traditions without necessarily blending them into a new cohesive belief system.
 
@@ -192,7 +192,7 @@ Reading from the Wikipedia entry on syncretism, continued  *[[33:17](https://www
 
 </div>
 
-**[Matthew 15:1-9](/bible/matthew/15#v1)**  *[[41:24](https://www.youtube.com/watch?v=ZztygjY4U2w&t=2484s)]*
+**[Matthew 15:1-9](/bible/matthew/15#v1)**  *[[41:27](https://www.youtube.com/watch?v=ZztygjY4U2w&t=2487s)]*
 
 > <sup>[1](/bible/matthew/15#v1)</sup> Then came to Jesus scribes and Pharisees, which were of Jerusalem, saying,
 >
@@ -218,7 +218,7 @@ Reading from the Wikipedia entry on syncretism, continued  *[[33:17](https://www
 - This people draweth nigh unto me with their mouth, and honoureth me with their lips; but their heart is far from me. They are very good at quoting scriptures and talking about the love of Jesus, but their minds are far from the Lord.
 - But in vain they do worship me, teaching for doctrines the commandments of men. That is where the class title comes from.
 
-**[Proverbs 4:2](/bible/proverbs/4#v2)**  *[[44:56](https://www.youtube.com/watch?v=ZztygjY4U2w&t=2696s)]*
+**[Proverbs 4:2](/bible/proverbs/4#v2)**  *[[44:59](https://www.youtube.com/watch?v=ZztygjY4U2w&t=2699s)]*
 
 > <sup>[2](/bible/proverbs/4#v2)</sup> For I give you good doctrine, forsake ye not my law.
 
@@ -236,7 +236,7 @@ Reading from the chart of man-made religions, on the screen  *[[45:23](https://w
 
 <div class="reading">
 
-Reading from screenshots of the Wikipedia entry on syncretism, on Christianity  *[[46:20](https://www.youtube.com/watch?v=ZztygjY4U2w&t=2780s)]*
+Reading from screenshots of the Wikipedia entry on syncretism, on Christianity  *[[46:21](https://www.youtube.com/watch?v=ZztygjY4U2w&t=2781s)]*
 
 > Christianity. One can contrast Christian syncretism with contextualization, or enculturation, the practice of making Christianity relevant to a culture.
 
@@ -278,7 +278,7 @@ Reading from screenshots of the Wikipedia entry on syncretism, on the Protestant
 
 </div>
 
-**[1 Maccabees 2:19-22](/bible/1-maccabees/2#v19)**  *[[50:38](https://www.youtube.com/watch?v=ZztygjY4U2w&t=3038s)]*
+**[1 Maccabees 2:19-22](/bible/1-maccabees/2#v19)**  *[[50:43](https://www.youtube.com/watch?v=ZztygjY4U2w&t=3043s)]*
 
 > <sup>[19](/bible/1-maccabees/2#v19)</sup> Then Mattathias answered and spake with a loud voice, Though all the nations that are under the king’s dominion obey him, and fall away every one from the religion of their fathers, and give consent to his commandments:
 >
@@ -291,7 +291,7 @@ Reading from screenshots of the Wikipedia entry on syncretism, on the Protestant
 - Mattathias answered with a loud voice: though all the nations under the king's dominion obey him, and fall away every one from the religion of their fathers, yet will I and my sons and my brethren walk in the covenant of our fathers.
 - God forbid that we should forsake the law and the ordinances. We will not hearken to the king's words, to go from our religion, either on the right hand or the left. Our religion is keeping the commandments.
 
-**[2 Maccabees 6:23-24](/bible/2-maccabees/6#v23)**  *[[51:30](https://www.youtube.com/watch?v=ZztygjY4U2w&t=3090s)]*
+**[2 Maccabees 6:23-24](/bible/2-maccabees/6#v23)**  *[[51:33](https://www.youtube.com/watch?v=ZztygjY4U2w&t=3093s)]*
 
 > <sup>[23](/bible/2-maccabees/6#v23)</sup> But he began to consider discreetly, and as became his age, and the excellency of his ancient years, and the honour of his gray head, whereon was come, and his most honest education from a child, or rather the holy law made and given by God: therefore he answered accordingly, and willed them straightways to send him to the grave.
 >
@@ -300,7 +300,7 @@ Reading from screenshots of the Wikipedia entry on syncretism, on the Protestant
 - Eleazar considered his age, the honor of his gray head, and his honest education from a child in the holy law made and given by God, and willed them straightway to send him to the grave.
 - For it becometh not our age, said he, in any wise to dissemble, whereby many young persons might think that Eleazar, being fourscore years old and ten, were now gone to a strange religion. Ninety years old, and he would not pretend, because we have to be examples to the younger generation.
 
-**[2 Esdras 2:42-47](/bible/2-esdras/2#v42)**  *[[52:43](https://www.youtube.com/watch?v=ZztygjY4U2w&t=3163s)]*
+**[2 Esdras 2:42-47](/bible/2-esdras/2#v42)**  *[[52:46](https://www.youtube.com/watch?v=ZztygjY4U2w&t=3166s)]*
 
 > <sup>[42](/bible/2-esdras/2#v42)</sup> I Esdras saw upon the mount Sion a great people, whom I could not number, and they all praised the Lord with songs.
 >
@@ -317,7 +317,7 @@ Reading from screenshots of the Wikipedia entry on syncretism, on the Protestant
 - Esdras saw upon mount Sion a great multitude that praised the Lord with songs, and in the midst of them a young man of high stature, taller than all the rest, setting crowns upon their heads: it is the Son of God, whom they have confessed in the world.
 - These be they that have put off the mortal clothing and put on the immortal. Then began I greatly to commend them that stood so stiffly for the name of the Lord. That is what Eleazar was doing: he was not going to go against the commandments of God, which is our religion.
 
-**[2 Maccabees 8:1-2](/bible/2-maccabees/8#v1)**  *[[54:08](https://www.youtube.com/watch?v=ZztygjY4U2w&t=3248s)]*
+**[2 Maccabees 8:1-2](/bible/2-maccabees/8#v1)**  *[[54:11](https://www.youtube.com/watch?v=ZztygjY4U2w&t=3251s)]*
 
 > <sup>[1](/bible/2-maccabees/8#v1)</sup> Then Judas Maccabeus, and they that were with him, went privily into the towns, and called their kinsfolks together, and took unto them all such as continued in the Jews’ religion, and assembled about six thousand men.
 >
@@ -326,7 +326,7 @@ Reading from screenshots of the Wikipedia entry on syncretism, on the Protestant
 - Judas Maccabeus and they that were with him went privily into the towns, called their kinsfolk together, and took unto them all such as continued in the Jews' religion. There it is again: the Jews' religion.
 - They called upon the Lord to look upon the people that was trodden down of all, and to pity the temple profaned of ungodly men. Those other nations are ungodly men.
 
-**[2 Maccabees 7:1-23](/bible/2-maccabees/7#v1)**  *[[55:26](https://www.youtube.com/watch?v=ZztygjY4U2w&t=3326s)]*
+**[2 Maccabees 7:1-23](/bible/2-maccabees/7#v1)**  *[[55:32](https://www.youtube.com/watch?v=ZztygjY4U2w&t=3332s)]*
 
 - The record read: seven brethren with their mother were taken and compelled by the king, against the law, to taste swine's flesh, and each brother chose a martyr's death rather than transgress the laws of the fathers. Why is it that swine's flesh is all throughout the black church today? These are those that stand stiffly.
 
@@ -396,7 +396,7 @@ Reading from screenshots of the Wikipedia entry on syncretism, on the Protestant
 >
 > <sup>[23](/bible/2-maccabees/7#v23)</sup> But doubtless the Creator of the world, who formed the generation of man, and found out the beginning of all things, will also of his own mercy give you breath and life again, as ye now regard not your own selves for his laws’ sake.
 
-**[2 Maccabees 14:37-38](/bible/2-maccabees/14#v37)**  *[[1:05:30](https://www.youtube.com/watch?v=ZztygjY4U2w&t=3930s)]*
+**[2 Maccabees 14:37-38](/bible/2-maccabees/14#v37)**  *[[1:05:38](https://www.youtube.com/watch?v=ZztygjY4U2w&t=3938s)]*
 
 > <sup>[37](/bible/2-maccabees/14#v37)</sup> Now was there accused unto Nicanor one Razis, one of the elders of Jerusalem, a lover of his countrymen, and a man of very good report, who for his kindness was called a father of the Jews.
 
@@ -406,7 +406,7 @@ Reading from screenshots of the Wikipedia entry on syncretism, on the Protestant
 
 > <sup>[38](/bible/2-maccabees/14#v38)</sup> For in the former times, when they mingled not themselves with the Gentiles, he had been accused of Judaism, and did boldly jeopard his body and life with all vehemency for the religion of the Jews.
 
-**[Galatians 1:13-14](/bible/galatians/1#v13)**  *[[1:07:07](https://www.youtube.com/watch?v=ZztygjY4U2w&t=4027s)]*
+**[Galatians 1:13-14](/bible/galatians/1#v13)**  *[[1:07:12](https://www.youtube.com/watch?v=ZztygjY4U2w&t=4032s)]*
 
 > <sup>[13](/bible/galatians/1#v13)</sup> For ye have heard of my conversation in time past in the Jews’ religion, how that beyond measure I persecuted the church of God, and wasted it:
 >
@@ -415,7 +415,7 @@ Reading from screenshots of the Wikipedia entry on syncretism, on the Protestant
 - You may think that changed in the New Testament with Jesus. They love Galatians. Ye have heard of my conversation in time past in the Jews' religion. So we are reading about the Jews' religion in the New Testament: nothing changed.
 - And profited in the Jews' religion above many my equals in mine own nation, being more exceedingly zealous of the traditions of my fathers.
 
-**[Acts 26:5-7](/bible/acts/26#v5)**  *[[1:08:21](https://www.youtube.com/watch?v=ZztygjY4U2w&t=4101s)]*
+**[Acts 26:5-7](/bible/acts/26#v5)**  *[[1:08:24](https://www.youtube.com/watch?v=ZztygjY4U2w&t=4104s)]*
 
 > <sup>[5](/bible/acts/26#v5)</sup> Which knew me from the beginning, if they would testify, that after the most straitest sect of our religion I lived a Pharisee.
 >
@@ -427,7 +427,7 @@ Reading from screenshots of the Wikipedia entry on syncretism, on the Protestant
 
 > <sup>[7](/bible/acts/26#v7)</sup> Unto which promise our twelve tribes, instantly serving God day and night, hope to come. For which hope’s sake, king Agrippa, I am accused of the Jews.
 
-**[James 1:1-8](/bible/james/1#v1)**  *[[1:10:19](https://www.youtube.com/watch?v=ZztygjY4U2w&t=4219s)]*
+**[James 1:1-8](/bible/james/1#v1)**  *[[1:10:21](https://www.youtube.com/watch?v=ZztygjY4U2w&t=4221s)]*
 
 > <sup>[1](/bible/james/1#v1)</sup> James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting.
 >
@@ -473,7 +473,7 @@ Reading from the Wikipedia entry on syncretism, on the New World  *[[1:12:50](ht
 
 A prayer video to Our Lady of Guadalupe was played: they open in the name of the Father, the Son, and the Holy Spirit, so they believe in the Trinity, and they pray to Our Lady of Guadalupe to make intercession for the holy church, calling her the ever virgin. This is what happened to our brothers of the northern kingdom: they got conquered, and this is the modern form of Christianity they are under.
 
-**[Hebrews 7:24-25](/bible/hebrews/7#v24)**  *[[1:17:20](https://www.youtube.com/watch?v=ZztygjY4U2w&t=4640s)]*
+**[Hebrews 7:24-25](/bible/hebrews/7#v24)**  *[[1:17:23](https://www.youtube.com/watch?v=ZztygjY4U2w&t=4643s)]*
 
 > <sup>[24](/bible/hebrews/7#v24)</sup> But this man, because he continueth ever, hath an unchangeable priesthood.
 >
@@ -481,7 +481,7 @@ A prayer video to Our Lady of Guadalupe was played: they open in the name of the
 
 - If she makes intercession, that would make her the mediator. But this man, because he continueth ever, hath an unchangeable priesthood. Wherefore he is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them. Christ is the intercessor, not Mary.
 
-**[Matthew 13:55-56](/bible/matthew/13#v55)**  *[[1:18:39](https://www.youtube.com/watch?v=ZztygjY4U2w&t=4719s)]*
+**[Matthew 13:55-56](/bible/matthew/13#v55)**  *[[1:18:44](https://www.youtube.com/watch?v=ZztygjY4U2w&t=4724s)]*
 
 > <sup>[55](/bible/matthew/13#v55)</sup> Is not this the carpenter’s son? is not his mother called Mary? and his brethren, James, and Joses, and Simon, and Judas?
 >
@@ -557,25 +557,25 @@ Reading from the Wikipedia entry on syncretism, on the LDS church, continued  *[
 
 That personal revelation is what you get in a Christian church: the Lord told me, only me; twenty people are going to give two thousand dollars in the next twenty minutes.
 
-**[Psalms 119:142](/bible/psalms/119#v142)**  *[[1:30:31](https://www.youtube.com/watch?v=ZztygjY4U2w&t=5431s)]*
+**[Psalms 119:142](/bible/psalms/119#v142)**  *[[1:30:35](https://www.youtube.com/watch?v=ZztygjY4U2w&t=5435s)]*
 
 > <sup>[142](/bible/psalms/119#v142)</sup> Thy righteousness is an everlasting righteousness, and thy law is the truth.
 
 - Thy righteousness is an everlasting righteousness, and thy law is the truth. There is no private truth; the law is the truth.
 
-**[John 17:17](/bible/john/17#v17)**  *[[1:30:50](https://www.youtube.com/watch?v=ZztygjY4U2w&t=5450s)]*
+**[John 17:17](/bible/john/17#v17)**  *[[1:30:53](https://www.youtube.com/watch?v=ZztygjY4U2w&t=5453s)]*
 
 > <sup>[17](/bible/john/17#v17)</sup> Sanctify them through thy truth: thy word is truth.
 
 - Sanctify them through thy truth: thy word is truth.
 
-**[Isaiah 8:20](/bible/isaiah/8#v20)**  *[[1:31:14](https://www.youtube.com/watch?v=ZztygjY4U2w&t=5474s)]*
+**[Isaiah 8:20](/bible/isaiah/8#v20)**  *[[1:31:18](https://www.youtube.com/watch?v=ZztygjY4U2w&t=5478s)]*
 
 > <sup>[20](/bible/isaiah/8#v20)</sup> To the law and to the testimony: if they speak not according to this word, it is because there is no light in them.
 
 - To the law and to the testimony: if they speak not according to this word, it is because there is no light in them. That is what the word of God is.
 
-**[2 Peter 1:20-21](/bible/2-peter/1#v20)**  *[[1:32:25](https://www.youtube.com/watch?v=ZztygjY4U2w&t=5545s)]*
+**[2 Peter 1:20-21](/bible/2-peter/1#v20)**  *[[1:32:27](https://www.youtube.com/watch?v=ZztygjY4U2w&t=5547s)]*
 
 > <sup>[20](/bible/2-peter/1#v20)</sup> Knowing this first, that no prophecy of the scripture is of any private interpretation.
 >
@@ -583,7 +583,7 @@ That personal revelation is what you get in a Christian church: the Lord told me
 
 - No prophecy of the scripture is of any private interpretation. The prophecy came not in old time by the will of man: but holy men of God spake as they were moved by the Holy Ghost. So much for personal revelation.
 
-**[1 Peter 1:10-11](/bible/1-peter/1#v10)**  *[[1:33:09](https://www.youtube.com/watch?v=ZztygjY4U2w&t=5589s)]*
+**[1 Peter 1:10-11](/bible/1-peter/1#v10)**  *[[1:33:16](https://www.youtube.com/watch?v=ZztygjY4U2w&t=5596s)]*
 
 > <sup>[10](/bible/1-peter/1#v10)</sup> Of which salvation the prophets have enquired and searched diligently, who prophesied of the grace that should come unto you:
 >
@@ -591,13 +591,13 @@ That personal revelation is what you get in a Christian church: the Lord told me
 
 - The prophets inquired and searched diligently, searching what, or what manner of time the Spirit of Christ which was in them did signify, when it testified beforehand the sufferings of Christ, and the glory that should follow. What was in the prophets? The Spirit of Christ.
 
-**[Luke 24:44](/bible/luke/24#v44)**  *[[1:34:19](https://www.youtube.com/watch?v=ZztygjY4U2w&t=5659s)]*
+**[Luke 24:44](/bible/luke/24#v44)**  *[[1:34:22](https://www.youtube.com/watch?v=ZztygjY4U2w&t=5662s)]*
 
 > <sup>[44](/bible/luke/24#v44)</sup> And he said unto them, These are the words which I spake unto you, while I was yet with you, that all things must be fulfilled, which were written in the law of Moses, and in the prophets, and in the psalms, concerning me.
 
 - All things must be fulfilled, which were written in the law of Moses, and in the prophets, and in the psalms, concerning me. All those things were written by men who had the Spirit of Christ on them. So why do they ask, why are you reading out of the Old Testament? Because that is the effect of Christianity and that blending of religions. You are practicing a modern form of Christianity that is going to lead you straight to damnation.
 
-**[Exodus 20:1-11](/bible/exodus/20#v1)**  *[[1:35:51](https://www.youtube.com/watch?v=ZztygjY4U2w&t=5751s)]*
+**[Exodus 20:1-11](/bible/exodus/20#v1)**  *[[1:35:55](https://www.youtube.com/watch?v=ZztygjY4U2w&t=5755s)]*
 
 > <sup>[1](/bible/exodus/20#v1)</sup> And God spake all these words, saying,
 >
@@ -635,7 +635,7 @@ That personal revelation is what you get in a Christian church: the Lord told me
 
     Give me neither poverty nor riches; lest I be full, and deny thee, and say, Who is the Lord? or lest I be poor, and steal, and take the name of my God in vain. He put his spirit in us; we are a holy people. When they say you cannot keep the commandments, that is because they want to remain in their sins. That does not mean we have never sinned; if anybody says they have not sinned, they lie.
 
-**[Matthew 22:37-40](/bible/matthew/22#v37)**  *[[1:41:23](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6083s)]*
+**[Matthew 22:37-40](/bible/matthew/22#v37)**  *[[1:41:27](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6087s)]*
 
 > <sup>[37](/bible/matthew/22#v37)</sup> Jesus said unto him, Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind.
 >
@@ -647,7 +647,7 @@ That personal revelation is what you get in a Christian church: the Lord told me
 
 > <sup>[40](/bible/matthew/22#v40)</sup> On these two commandments hang all the law and the prophets.
 
-**[Deuteronomy 6:4-6](/bible/deuteronomy/6#v4)**  *[[1:42:21](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6141s)]*
+**[Deuteronomy 6:4-6](/bible/deuteronomy/6#v4)**  *[[1:42:25](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6145s)]*
 
 > <sup>[4](/bible/deuteronomy/6#v4)</sup> Hear, O Israel: The Lord our God is one Lord:
 
@@ -657,7 +657,7 @@ That personal revelation is what you get in a Christian church: the Lord told me
 >
 > <sup>[6](/bible/deuteronomy/6#v6)</sup> And these words, which I command thee this day, shall be in thine heart:
 
-**[Numbers 25:1-3](/bible/numbers/25#v1)**  *[[1:43:38](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6218s)]*
+**[Numbers 25:1-3](/bible/numbers/25#v1)**  *[[1:43:41](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6221s)]*
 
 > <sup>[1](/bible/numbers/25#v1)</sup> And Israel abode in Shittim, and the people began to commit whoredom with the daughters of Moab.
 >
@@ -667,7 +667,7 @@ That personal revelation is what you get in a Christian church: the Lord told me
 
 - Now some biblical examples of syncretism. Israel abode in Shittim, and the people began to commit whoredom with the daughters of Moab, and they called the people unto the sacrifices of their gods: and the people did eat, and bowed down to their gods. And Israel joined himself unto Baalpeor: another god. That was willingly; we read it can be willing or it can be forced. And the anger of the Lord was kindled against Israel.
 
-**[Judges 2:11-13](/bible/judges/2#v11)**  *[[1:44:34](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6274s)]*
+**[Judges 2:11-13](/bible/judges/2#v11)**  *[[1:44:36](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6276s)]*
 
 > <sup>[11](/bible/judges/2#v11)</sup> And the children of Israel did evil in the sight of the Lord, and served Baalim:
 >
@@ -678,7 +678,7 @@ That personal revelation is what you get in a Christian church: the Lord told me
 - The children of Israel did evil in the sight of the Lord, and served Baalim, and forsook the Lord God of their fathers, and followed other gods, of the gods of the people that were round about them. You see the theme: followed other gods. That proximity to those nations, and we started to follow their gods.
 - With that, you are going to break the other commandments. If you do not keep love the Lord thy God with all thy heart, you are not going to love your neighbor as yourself either. This is the first step: you are purposely aligning yourself against the Lord.
 
-**[Deuteronomy 12:29-31](/bible/deuteronomy/12#v29)**  *[[1:46:09](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6369s)]*
+**[Deuteronomy 12:29-31](/bible/deuteronomy/12#v29)**  *[[1:46:12](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6372s)]*
 
 > <sup>[29](/bible/deuteronomy/12#v29)</sup> When the Lord thy God shall cut off the nations from before thee, whither thou goest to possess them, and thou succeedest them, and dwellest in their land;
 >
@@ -689,7 +689,7 @@ That personal revelation is what you get in a Christian church: the Lord told me
 - Take heed to thyself that thou be not snared by following them, and that thou enquire not after their gods, saying, How did these nations serve their gods? even so will I do likewise. Is that not what our people do here in America, and wherever we are scattered?
 - For every abomination to the Lord, which he hateth, have they done unto their gods; for even their sons and their daughters they have burnt in the fire to their gods. If you go after them, you are going to be just like them: abortions.
 
-**[1 Kings 11:1-8](/bible/1-kings/11#v1)**  *[[1:47:49](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6469s)]*
+**[1 Kings 11:1-8](/bible/1-kings/11#v1)**  *[[1:47:52](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6472s)]*
 
 - King Solomon loved many strange women, of the nations concerning which the Lord said, ye shall not go in to them, neither shall they come in unto you: for surely they will turn away your heart after their gods. When you turn against the Lord in this, you turn against your neighbor too, because he is taking foreign women.
 
@@ -719,7 +719,7 @@ That personal revelation is what you get in a Christian church: the Lord told me
 >
 > <sup>[8](/bible/1-kings/11#v8)</sup> And likewise did he for all his strange wives, which burnt incense and sacrificed unto their gods.
 
-**[1 Kings 12:26-30](/bible/1-kings/12#v26)**  *[[1:51:53](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6713s)]*
+**[1 Kings 12:26-30](/bible/1-kings/12#v26)**  *[[1:51:56](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6716s)]*
 
 > <sup>[26](/bible/1-kings/12#v26)</sup> And Jeroboam said in his heart, Now shall the kingdom return to the house of David:
 >
@@ -734,7 +734,7 @@ That personal revelation is what you get in a Christian church: the Lord told me
 - Jeroboam said in his heart, if this people go up to do sacrifice in the house of the Lord at Jerusalem, then shall the heart of this people turn again unto their lord, and they shall kill me. So the king took counsel, and made two calves of gold, and said, behold thy gods, O Israel, which brought thee up out of the land of Egypt. He set the one in Bethel, and the other put he in Dan.
 - And this thing became a sin unto the northern kingdom, because all the kings after that who did the same were compared back to Jeroboam.
 
-**[Hosea 8:4-5](/bible/hosea/8#v4)**  *[[1:53:08](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6788s)]*
+**[Hosea 8:4-5](/bible/hosea/8#v4)**  *[[1:53:11](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6791s)]*
 
 > <sup>[4](/bible/hosea/8#v4)</sup> They have set up kings, but not by me: they have made princes, and I knew it not: of their silver and their gold have they made them idols, that they may be cut off.
 
@@ -744,7 +744,7 @@ That personal revelation is what you get in a Christian church: the Lord told me
 
 > <sup>[5](/bible/hosea/8#v5)</sup> Thy calf, O Samaria, hath cast thee off; mine anger is kindled against them: how long will it be ere they attain to innocency?
 
-**[2 Kings 21:1-9](/bible/2-kings/21#v1)**  *[[1:54:09](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6849s)]*
+**[2 Kings 21:1-9](/bible/2-kings/21#v1)**  *[[1:54:11](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6851s)]*
 
 > <sup>[1](/bible/2-kings/21#v1)</sup> Manasseh was twelve years old when he began to reign, and reigned fifty and five years in Jerusalem. And his mother’s name was Hephzi–bah.
 >
@@ -767,7 +767,7 @@ That personal revelation is what you get in a Christian church: the Lord told me
 - Manasseh did that which was evil in the sight of the Lord, after the abominations of the heathen. He built up again the high places which Hezekiah his father had destroyed, reared up altars for Baal, worshiped all the host of heaven, built altars in the house of the Lord, made his son pass through the fire, observed times, used enchantments, and dealt with familiar spirits and wizards. He went back and served the same gods and altars his father destroyed.
 - The Lord said Israel would not be moved out of the land, only if they would observe to do according to all that Moses commanded. But they hearkened not: and Manasseh seduced them to do more evil than did the nations whom the Lord destroyed before the children of Israel. We went crazier than the heathen.
 
-**[Ezekiel 8:1-12](/bible/ezekiel/8#v1)**  *[[1:56:33](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6993s)]*
+**[Ezekiel 8:1-12](/bible/ezekiel/8#v1)**  *[[1:56:36](https://www.youtube.com/watch?v=ZztygjY4U2w&t=6996s)]*
 
 > <sup>[1](/bible/ezekiel/8#v1)</sup> And it came to pass in the sixth year, in the sixth month, in the fifth day of the month, as I sat in mine house, and the elders of Judah sat before me, that the hand of the Lord God fell there upon me.
 >
@@ -873,7 +873,7 @@ Reading from *From Assyria to America*, the Bishop's book, page 60  *[[2:06:25](
 
 </div>
 
-**[1 Maccabees 1:1-6](/bible/1-maccabees/1#v1)**  *[[2:11:08](https://www.youtube.com/watch?v=ZztygjY4U2w&t=7868s)]*
+**[1 Maccabees 1:1-6](/bible/1-maccabees/1#v1)**  *[[2:11:10](https://www.youtube.com/watch?v=ZztygjY4U2w&t=7870s)]*
 
 > <sup>[1](/bible/1-maccabees/1#v1)</sup> And it happened, after that Alexander son of Philip, the Macedonian, who came out of the land of Chettiim, had smitten Darius king of the Persians and Medes, that he reigned in his stead, the first over Greece,
 >
@@ -890,7 +890,7 @@ Reading from *From Assyria to America*, the Bishop's book, page 60  *[[2:06:25](
 - Alexander son of Philip the Macedonian smote Darius king of the Persians and Medes, reigned over Greece, made many wars, and took spoils of many nations; then he fell sick, perceived that he should die, and parted his kingdom among his servants.
 - Map shown in class of the four divisions under his generals: the Seleucid territory, the largest; Ptolemy in Egypt; Lysimachus in Thrace and Asia; and Cassander in Macedonia and southern Greece. When Paul was going to these places, there were Israelites there that had been conquered from the time of the Greeks. That is who he was going to see.
 
-**[1 Maccabees 1:41-50](/bible/1-maccabees/1#v41)**  *[[2:13:37](https://www.youtube.com/watch?v=ZztygjY4U2w&t=8017s)]*
+**[1 Maccabees 1:41-50](/bible/1-maccabees/1#v41)**  *[[2:13:43](https://www.youtube.com/watch?v=ZztygjY4U2w&t=8023s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 >
@@ -916,7 +916,7 @@ Reading from *From Assyria to America*, the Bishop's book, page 60  *[[2:06:25](
 - The decree: follow the strange laws of the land, profane the sabbaths and festival days, pollute the sanctuary and holy people, set up altars and groves and chapels of idols, sacrifice swine's flesh and unclean beasts, leave their children uncircumcised. The same thing that is going on today.
 - To the end they might forget the law, and change all the ordinances. And the law is our religion. Whosoever would not do according to the commandment of the king, he said, he should die.
 
-**[2 Maccabees 6:6-8](/bible/2-maccabees/6#v6)**  *[[2:15:31](https://www.youtube.com/watch?v=ZztygjY4U2w&t=8131s)]*
+**[2 Maccabees 6:6-8](/bible/2-maccabees/6#v6)**  *[[2:15:34](https://www.youtube.com/watch?v=ZztygjY4U2w&t=8134s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient fasts, or to profess himself at all to be a Jew.
 >
@@ -928,7 +928,7 @@ Reading from *From Assyria to America*, the Bishop's book, page 60  *[[2:06:25](
 - In the day of the king's birth every month they were brought by bitter constraint to eat of the sacrifices; and when the feast of Bacchus was kept, the Jews were compelled to go in procession to Bacchus, carrying ivy. Compelled means forced. Now we do it willingly.
 - Video played of an African speaker: Christianity and Islam by nature are bullies of African culture; their intolerance is expressed toward people who believe differently. If a Muslim walks into a village, the first objective is to build a mosque and make everyone a Muslim; it changes your timetable, your fashion, how you bury your loved ones. Christianity does the same: apparently you must become European first before you can become Christian. You hear what he said? You must become a European first before you can be accepted as a Christian.
 
-**[Isaiah 14:12-16](/bible/isaiah/14#v12)**  *[[2:19:38](https://www.youtube.com/watch?v=ZztygjY4U2w&t=8378s)]*
+**[Isaiah 14:12-16](/bible/isaiah/14#v12)**  *[[2:19:45](https://www.youtube.com/watch?v=ZztygjY4U2w&t=8385s)]*
 
 > <sup>[12](/bible/isaiah/14#v12)</sup> How art thou fallen from heaven, O Lucifer, son of the morning! how art thou cut down to the ground, which didst weaken the nations!
 >
@@ -944,7 +944,7 @@ Reading from *From Assyria to America*, the Bishop's book, page 60  *[[2:06:25](
 - How art thou fallen from heaven, O Lucifer, son of the morning! how art thou cut down to the ground, which didst weaken the nations! For thou hast said in thine heart, I will ascend into heaven, I will exalt my throne above the stars of God; I will be like the most High.
 - They that see thee shall narrowly look upon thee, and consider thee, saying, Is this the man that made the earth to tremble, that did shake kingdoms? Lucifer is a man. He is not an angel that got kicked out of heaven and all of that crazy stuff.
 
-**[Psalms 50:16-21](/bible/psalms/50#v16)**  *[[2:23:42](https://www.youtube.com/watch?v=ZztygjY4U2w&t=8622s)]*
+**[Psalms 50:16-21](/bible/psalms/50#v16)**  *[[2:24:00](https://www.youtube.com/watch?v=ZztygjY4U2w&t=8640s)]*
 
 > <sup>[16](/bible/psalms/50#v16)</sup> But unto the wicked God saith, What hast thou to do to declare my statutes, or that thou shouldest take my covenant in thy mouth?
 >
@@ -982,14 +982,14 @@ Reading from the caption under an image on the screen  *[[2:30:38](https://www.y
 
 </div>
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:32:19](https://www.youtube.com/watch?v=ZztygjY4U2w&t=9139s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:32:22](https://www.youtube.com/watch?v=ZztygjY4U2w&t=9142s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
 - Video played of a preacher teaching "everything that's truth is true, but everything that's true is not truth," that truth is dynamic and can change. That is modern day churchianity: preachers who preach like Christ but do not preach the Bible. That is what religious syncretism does to us, in a nutshell.
 - Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
-**[Isaiah 29:9-13](/bible/isaiah/29#v9)**  *[[2:32:59](https://www.youtube.com/watch?v=ZztygjY4U2w&t=9179s)]*
+**[Isaiah 29:9-13](/bible/isaiah/29#v9)**  *[[2:33:03](https://www.youtube.com/watch?v=ZztygjY4U2w&t=9183s)]*
 
 > <sup>[9](/bible/isaiah/29#v9)</sup> Stay yourselves, and wonder; cry ye out, and cry: they are drunken, but not with wine; they stagger, but not with strong drink.
 >
@@ -1004,13 +1004,13 @@ Reading from the caption under an image on the screen  *[[2:30:38](https://www.y
 - This is what Christ quoted. The Lord hath poured out upon you the spirit of deep sleep, and hath closed your eyes; and the vision of all is become unto you as the words of a book that is sealed.
 - Forasmuch as this people draw near me with their mouth, and with their lips do honour me, but have removed their heart far from me, and their fear toward me is taught by the precept of men. All of these wicked men with these different religions. Christianity has done a number on our people; it has destroyed many of our people. That is why we are going to continue to hit these streets, continue to travel, continue to study, continue to bring out these classes, and continue to do the work until Christ returns.
 
-**[Matthew 24:24](/bible/matthew/24#v24)**  *[[2:34:53](https://www.youtube.com/watch?v=ZztygjY4U2w&t=9293s)]*
+**[Matthew 24:24](/bible/matthew/24#v24)**  *[[2:34:58](https://www.youtube.com/watch?v=ZztygjY4U2w&t=9298s)]*
 
 > <sup>[24](/bible/matthew/24#v24)</sup> For there shall arise false Christs, and false prophets, and shall shew great signs and wonders; insomuch that, if it were possible, they shall deceive the very elect.
 
 - For there shall arise false Christs, and false prophets, and shall shew great signs and wonders; insomuch that, if it were possible, they shall deceive the very elect. If it were possible.
 
-**[Acts 15:15-18](/bible/acts/15#v15)**  *[[2:35:30](https://www.youtube.com/watch?v=ZztygjY4U2w&t=9330s)]*
+**[Acts 15:15-18](/bible/acts/15#v15)**  *[[2:35:39](https://www.youtube.com/watch?v=ZztygjY4U2w&t=9339s)]*
 
 > <sup>[15](/bible/acts/15#v15)</sup> And to this agree the words of the prophets; as it is written,
 
@@ -1024,7 +1024,7 @@ Reading from the caption under an image on the screen  *[[2:30:38](https://www.y
 >
 > <sup>[18](/bible/acts/15#v18)</sup> Known unto God are all his works from the beginning of the world.
 
-**[Amos 3:7](/bible/amos/3#v7)**  *[[2:36:34](https://www.youtube.com/watch?v=ZztygjY4U2w&t=9394s)]*
+**[Amos 3:7](/bible/amos/3#v7)**  *[[2:36:39](https://www.youtube.com/watch?v=ZztygjY4U2w&t=9399s)]*
 
 > <sup>[7](/bible/amos/3#v7)</sup> Surely the Lord God will do nothing, but he revealeth his secret unto his servants the prophets.
 

@@ -28,7 +28,7 @@ Seeing what was going on this week, the teacher put this lesson together. Our pe
 
 ## Scriptures Opened
 
-**[Deuteronomy 28:15, 46, 68](/bible/deuteronomy/28#v15)**  *[[20:08](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=1208s)]*
+**[Deuteronomy 28:15, 46, 68](/bible/deuteronomy/28#v15)**  *[[20:12](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=1212s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 >
@@ -42,7 +42,7 @@ Seeing what was going on this week, the teacher put this lesson together. Our pe
 - By the way whereof I spake unto thee, Thou shalt see it no more again: Moses is making it plain that he is not talking about ancient Egypt.
 - There ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you. Buy means redeem: no man shall redeem us. The only one that came that could redeem us is Christ.
 
-**[Deuteronomy 28:29](/bible/deuteronomy/28#v29)**  *[[24:26](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=1466s)]*
+**[Deuteronomy 28:29](/bible/deuteronomy/28#v29)**  *[[24:35](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=1475s)]*
 
 > <sup>[29](/bible/deuteronomy/28#v29)</sup> And thou shalt grope at noonday, as the blind gropeth in darkness, and thou shalt not prosper in thy ways: and thou shalt be only oppressed and spoiled evermore, and no man shall save thee.
 
@@ -50,14 +50,14 @@ Seeing what was going on this week, the teacher put this lesson together. Our pe
 - And thou shalt not prosper in thy ways. This does not mean we cannot prosper because of anything lacking in us. It means when we try and we do prosper, our enemies come and destroy it. Tulsa, Black Wall Street: we were prospering, and they came and bombed us and destroyed it. We had our own banks and they took that. The same system keeps our people impoverished in Africa: the IMF, destabilization, terrorists suddenly appearing all over the continent. Our enemies create conditions to keep us beneath them.
 - And thou shalt be only oppressed and spoiled evermore. There will always be injustice against us; we will never get justice until our King returns. For decades our people kept marching, "I am a man," "no justice, no peace," and the oppression never stopped. They use one thing to replace the next: after slavery came Jim Crow and the black codes; during civil rights came redlining and dividing the houses, getting the father out of the home; then crack was brought into the community; then the war on drugs. The oppression is always there. That rap music they push is oppression too: celebrities are paid to keep us in the midst of sin to keep their prisons full.
 
-**[Jeremiah 2:14](/bible/jeremiah/2#v14)**  *[[31:20](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=1880s)]*
+**[Jeremiah 2:14](/bible/jeremiah/2#v14)**  *[[31:25](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=1885s)]*
 
 > <sup>[14](/bible/jeremiah/2#v14)</sup> Is Israel a servant? is he a homeborn slave? why is he spoiled?
 
 - Is Israel a servant? is he a homeborn slave? why is he spoiled? A homeborn slave is born in captivity; his mind is the mind of servitude and does not think about freedom.
 - Through history we have been in captivity after captivity: out of the Assyrian captivity, then the Babylonians had us in slavery, then the Persians and the Medes, then the Greeks enslaved us, then the Romans subjugated us, destroyed Jerusalem, and exiled us from the land, and we fled into Africa and other parts of the world. Then in the 1400s Britain, Spain, and Portugal came and enslaved us again. Every nation that rises up to rule this earth puts the children of Israel under subjugation. The difference with this last slavery: they destroyed who we are. Other nations enslaved us but never took our nationality; the white man took our nationality.
 
-**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[34:23](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=2063s)]*
+**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[34:26](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=2066s)]*
 
 > <sup>[17](/bible/leviticus/26#v17)</sup> And I will set my face against you, and ye shall be slain before your enemies: they that hate you shall reign over you; and ye shall flee when none pursueth you.
 
@@ -68,14 +68,14 @@ Seeing what was going on this week, the teacher put this lesson together. Our pe
 - They are trying to erase black history from the schools now, because they do not want white guilt. They do not want to hear about slavery or oppression anymore, because history shows what they did. Some of you say that was the past and it will not happen again. Let me tell you: the things I just showed you are going to happen again, and the fire has already been stoked. Remember what the scripture says: in her was found the blood of the saints.
 - Wilmington held a lesson: black people prospering, in government and voting, became a competition and a threat, so a white militia rose up and took the town. The same thing happens today: black politicians attain power, so they redraw the districts. Remember the verse: thou shalt not prosper in thy ways.
 
-**[Isaiah 30:12](/bible/isaiah/30#v12)**  *[[1:09:22](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=4162s)]*
+**[Isaiah 30:12](/bible/isaiah/30#v12)**  *[[1:10:50](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=4250s)]*
 
 > <sup>[12](/bible/isaiah/30#v12)</sup> Wherefore thus saith the Holy One of Israel, Because ye despise this word, and trust in oppression and perverseness, and stay thereon:
 
 - Because ye despise this word, and trust in oppression and perverseness, and stay thereon. Everything shown above is oppression, and yet our people still trust in that judicial system, still trust in the religions and systems that were set up in slavery. We trust in oppression. We think we are going to get justice from an unjust system. We have been marching for years, even last Monday, and nothing changed. All that changed is they made some of you millionaires and let some of you live in their neighborhoods.
 - A recent video was shown of a former North Carolina officer repeatedly punching a woman during an arrest. Why do they treat our people like that? Remember the scripture: they that hate you shall reign over you. Our life is worthless in their sight; that is why a child can be put to death or locked away for life.
 
-**[Deuteronomy 19:4-5](/bible/deuteronomy/19#v4)**  *[[1:19:17](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=4757s)]*
+**[Deuteronomy 19:4-5](/bible/deuteronomy/19#v4)**  *[[1:19:19](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=4759s)]*
 
 > <sup>[4](/bible/deuteronomy/19#v4)</sup> And this is the case of the slayer, which shall flee thither, that he may live: Whoso killeth his neighbour ignorantly, whom he hated not in time past;
 
@@ -87,7 +87,7 @@ Seeing what was going on this week, the teacher put this lesson together. Our pe
 
 > <sup>[5](/bible/deuteronomy/19#v5)</sup> As when a man goeth into the wood with his neighbour to hew wood, and his hand fetcheth a stroke with the axe to cut down the tree, and the head slippeth from the helve, and lighteth upon his neighbour, that he die; he shall flee unto one of those cities, and live:
 
-**[Leviticus 19:15](/bible/leviticus/19#v15)**  *[[1:24:00](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=5040s)]*
+**[Leviticus 19:15](/bible/leviticus/19#v15)**  *[[1:24:03](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=5043s)]*
 
 > <sup>[15](/bible/leviticus/19#v15)</sup> Ye shall do no unrighteousness in judgment: thou shalt not respect the person of the poor, nor honour the person of the mighty: but in righteousness shalt thou judge thy neighbour.
 
@@ -96,7 +96,7 @@ Seeing what was going on this week, the teacher put this lesson together. Our pe
 - A similar case from July 2025 in Midlothian, Texas was shown: a young black man attacked, outnumbered, spit on, called slurs and told a gun was present; in defending himself he injured the son of a sheriff's deputy, and he was the one charged with assault with a deadly weapon, his family harassed with death threats.
 - A pardoned January 6 rioter appeared outside the Carmelo Anthony trial calling for the young man to be lynched in front of the courthouse, and was arrested for terroristic threats. That is how a lot of Americans feel today, and the system is always for them. The father of Austin Metcalf was shown mocking the case with a racist nickname; from the heart of men proceed evil thoughts, and you can see why the son behaved as he did. There are reported threats against Carmelo Anthony in prison; if anything happens there will be riots, and that is exactly what the elites want, order out of chaos, so they can change the laws and bring you into subjection.
 
-**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[1:44:47](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=6287s)]*
+**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[1:44:51](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=6291s)]*
 
 > <sup>[7](/bible/ecclesiastes/7#v7)</sup> Surely oppression maketh a wise man mad; and a gift destroyeth the heart.
 
@@ -142,14 +142,14 @@ Seeing what was going on this week, the teacher put this lesson together. Our pe
 - I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early. God wants us to acknowledge our offense and come back to him. We are the children of Israel, the real children of Israel.
 - Things are about to get very bad all over this earth because our people do not want to turn to God; they are still worshiping a white Jesus, still in fake religions, still partying. So God is afflicting us, and how he is afflicting us is by turning the white man back into who he was in the 1800s and the 1940s and 50s. He is changing back into his real nature.
 
-**[2 Esdras 7:18](/bible/2-esdras/7#v18)**  *[[2:04:38](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=7478s)]*
+**[2 Esdras 7:18](/bible/2-esdras/7#v18)**  *[[2:04:41](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=7481s)]*
 
 > <sup>[18](/bible/2-esdras/7#v18)</sup> Nevertheless the righteous shall suffer strait things, and hope for wide: for they that have done wickedly have suffered the strait things, and yet shall not see the wide.
 
 - Nevertheless the righteous shall suffer strait things, and hope for wide. Strait things are hard things: the righteous of our people are going to suffer too. Some of us will be killed here in America for teaching the word of God, and we hope for the kingdom.
 - They that have done wickedly have suffered the strait things, and yet shall not see the wide: the unrighteous of our people will suffer the same affliction and still not get the kingdom. The affliction is going to be risen on Israel as a whole, all over the world, in Europe, in South America, on the northern kingdom too, because they hate all black people.
 
-**[Revelation 18:4, 13](/bible/revelation/18#v4)**  *[[2:06:48](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=7608s)]*
+**[Revelation 18:4, 13](/bible/revelation/18#v4)**  *[[2:06:51](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=7611s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 >
@@ -158,7 +158,7 @@ Seeing what was going on this week, the teacher put this lesson together. Our pe
 - Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues. The her is mystery Babylon the great. Her sins we should not partake in are her religion, her politics, her policies, her whole unjust system.
 - Who are God's people? The merchandise list ends with slaves, and souls of men. God's people are the slaves that were brought here, traded by the merchants of the earth. And souls of men: souls are sold here too; they sell you the American dream.
 
-**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[2:08:47](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=7727s)]*
+**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[2:08:48](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=7728s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 >
@@ -169,7 +169,7 @@ Seeing what was going on this week, the teacher put this lesson together. Our pe
 - As leaders, what we put together is mainly for the elderly, the young, the widows, and the fatherless. You young brothers and sisters that are working with money right now: you are supposed to be coming together and setting things up now, not waiting until the last minute, because in the end we will not be able to help millions of people.
 - A nation not desired means a hated people. You twelve tribes of Israel that are hated, gather together before the decree bring forth, before the Lord brings judgment on this earth.
 
-**[2 Esdras 9:1-4](/bible/2-esdras/9#v1)**  *[[2:27:31](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=8851s)]*
+**[2 Esdras 9:1-4](/bible/2-esdras/9#v1)**  *[[2:27:33](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=8853s)]*
 
 > <sup>[1](/bible/2-esdras/9#v1)</sup> He answered me then, and said, Measure thou the time diligently in itself: and when thou seest part of the signs past, which I have told thee before,
 
@@ -251,7 +251,7 @@ Seeing what was going on this week, the teacher put this lesson together. Our pe
 
 - Who can declare the works of his justice? or who can endure them? A lot of you say you want justice, but you do not understand what God's justice is. You think because the murderers of the past died, that was it for them? God is bringing them back from the dead to judge them; that is Daniel 12. The covenant is afar off, and the trial of all things is in the end. In the end God is judging everybody for what they have done on this earth.
 
-**[Ecclesiasticus 40:12](/bible/sirach/40#v12)**  *[[2:51:05](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=10265s)]*
+**[Ecclesiasticus 40:12](/bible/sirach/40#v12)**  *[[2:51:06](https://www.youtube.com/watch?v=qPKSyeIvjDI&t=10266s)]*
 
 > <sup>[12](/bible/sirach/40#v12)</sup> All bribery and injustice shall be blotted out: but true dealing shall endure for ever.
 
