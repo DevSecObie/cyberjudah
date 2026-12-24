@@ -4,6 +4,7 @@
 // class / study / history / encyclopedia notes, the law handbook, precepts, cases and topics.
 import { marked } from "./vendor/marked.esm.js";
 import { readingAids } from "./reading.js";
+import { addExport } from "./export.js";
 
 const DATA = "https://data.cyberjudah.io";
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -658,6 +659,7 @@ async function bookChapter(el, path, params, [slug, k], hash = "") {
     <div class="bkr-body"><nav class="bkr-rail" aria-label="Pages in this chapter">${pages.map((pg, n) => `<button type="button" data-n="${n}" aria-label="Page ${esc(pg.page)}"><img src="${esc(small(scanOf(b, c, pg)))}" alt="" loading="lazy" decoding="async"><span>${esc(pg.page)}</span></button>`).join("")}</nav>
     <div class="bkr-strip" tabindex="0" aria-label="${esc(title)}, pages">${pages.map((pg, n) => `<figure class="bkr-pg" id="p${esc(pg.page)}" data-page="${esc(pg.page)}"><img src="${esc(scanOf(b, c, pg))}" alt="Page ${esc(pg.page)} of ${esc(b.title)}"${n < 2 ? "" : ' loading="lazy"'} decoding="async"></figure>`).join("")}</div></div>${chapNav}</article>`;
   wire();
+  el.querySelector(".bkr").exportMd = () => `# ${title}\n\n${b.title}\n\n${pages.map((pg) => `**Page ${pg.page}**\n\n${String(pg.text || "").trim()}`).join("\n\n")}`;
   const art = el.querySelector(".bkr"), strip = art.querySelector(".bkr-strip"), rail = art.querySelector(".bkr-rail"), input = art.querySelector(".bkr-at input"), zl = art.querySelector(".bkr-z"), figs = [...strip.children];
   const key = `cj-book-pg:${slug}:${k}`, ZOOMS = [0, 75, 100, 125, 150, 200];
   let z = 0;
@@ -810,6 +812,7 @@ export async function drawPage(el, url = location) {
       el.innerHTML = `<article class="pg">${head("", "This page isn't here")}<p class="pg-none">It may have moved. Search for it instead.</p></article>`;
       document.title = "Not found · CyberJudah";
     }
+    addExport(el);
     if (!url.hash) scrollTo(0, 0);
     return;
   }
