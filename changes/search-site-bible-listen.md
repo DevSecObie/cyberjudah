@@ -1,0 +1,1 @@
+- Search site: Listen in the Bible reader plays the human King James recording, with the verse being read marked, on chapters that have one; other chapters still use the device's voice.
