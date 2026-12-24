@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "the-law", "wisdom"]
 
 ## Scriptures Opened
 
-**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[10:38](https://www.youtube.com/watch?v=VewU_qivhdc&t=638s)]*
+**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[11:31](https://www.youtube.com/watch?v=VewU_qivhdc&t=691s)]*
 
 > <sup>[13](/bible/isaiah/29#v13)</sup> Wherefore the Lord said, Forasmuch as this people draw near me with their mouth, and with their lips do honour me, but have removed their heart far from me, and their fear toward me is taught by the precept of men:
 
@@ -40,14 +40,14 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "the-law", "wisdom"]
     Christ says the same thing: in vain they worship me, teaching for doctrines the commandments of men.
 
 
-**[Psalms 111:10](/bible/psalms/111#v10)**  *[[13:10](https://www.youtube.com/watch?v=VewU_qivhdc&t=790s)]*
+**[Psalms 111:10](/bible/psalms/111#v10)**  *[[13:14](https://www.youtube.com/watch?v=VewU_qivhdc&t=794s)]*
 
 > <sup>[10](/bible/psalms/111#v10)</sup> The fear of the Lord is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever.
 
 - A good understanding have all they that do his commandments: understanding comes from doing, it is an action, and that is the foundation of understanding.
 
 
-**[Proverbs 8:8-9](/bible/proverbs/8#v8)**  *[[13:47](https://www.youtube.com/watch?v=VewU_qivhdc&t=827s)]*
+**[Proverbs 8:8-9](/bible/proverbs/8#v8)**  *[[14:00](https://www.youtube.com/watch?v=VewU_qivhdc&t=840s)]*
 
 > <sup>[8](/bible/proverbs/8#v8)</sup> All the words of my mouth are in righteousness; there is nothing froward or perverse in them.
 >
@@ -60,7 +60,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "the-law", "wisdom"]
 - It is right to them that find knowledge, and right knowledge is what is found in the Bible; step outside the Bible and it is not right.
 
 
-**[Proverbs 14:6](/bible/proverbs/14#v6)**  *[[14:49](https://www.youtube.com/watch?v=VewU_qivhdc&t=889s)]*
+**[Proverbs 14:6](/bible/proverbs/14#v6)**  *[[15:05](https://www.youtube.com/watch?v=VewU_qivhdc&t=905s)]*
 
 > <sup>[6](/bible/proverbs/14#v6)</sup> A scorner seeketh wisdom, and findeth it not: but knowledge is easy unto him that understandeth.
 
@@ -69,7 +69,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "the-law", "wisdom"]
 - Knowledge is easy to him that understands, that keeps the commandments.
 
 
-**[Sirach 39:24](/bible/sirach/39#v24)**  *[[15:34](https://www.youtube.com/watch?v=VewU_qivhdc&t=934s)]*
+**[Sirach 39:24](/bible/sirach/39#v24)**  *[[15:56](https://www.youtube.com/watch?v=VewU_qivhdc&t=956s)]*
 
 > <sup>[24](/bible/sirach/39#v24)</sup> As his ways are plain unto the holy; so are they stumblingblocks unto the wicked.
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "the-law", "wisdom"]
 - The debates are a contest over who is smarter, with money at the end of it, and Esau is the main culprit behind trinitarian and unitarian alike, because the so-called white man took over the Catholic Church and spread the ideology.
 
 
-**[Wisdom of Solomon 7:22-23](/bible/wisdom-of-solomon/7#v22)**  *[[19:15](https://www.youtube.com/watch?v=VewU_qivhdc&t=1155s)]*
+**[Wisdom of Solomon 7:22-23](/bible/wisdom-of-solomon/7#v22)**  *[[19:42](https://www.youtube.com/watch?v=VewU_qivhdc&t=1182s)]*
 
 > <sup>[22](/bible/wisdom-of-solomon/7#v22)</sup> For wisdom, which is the worker of all things, taught me: for in her is an understanding spirit holy, one only, manifold, subtil, lively, clear, undefiled, plain, not subject to hurt, loving the thing that is good quick, which cannot be letted, ready to do good,
 >
@@ -93,7 +93,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "the-law", "wisdom"]
 - It goes through all understanding and there are spirits behind it; that is what you are watching in these debates.
 
 
-**[James 3:15-16](/bible/james/3#v15)**  *[[22:41](https://www.youtube.com/watch?v=VewU_qivhdc&t=1361s)]*
+**[James 3:15-16](/bible/james/3#v15)**  *[[22:37](https://www.youtube.com/watch?v=VewU_qivhdc&t=1357s)]*
 
 > <sup>[15](/bible/james/3#v15)</sup> This wisdom descendeth not from above, but is earthly, sensual, devilish.
 >
@@ -108,7 +108,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "the-law", "wisdom"]
 - Where envying and strife is, there is confusion and every evil work: the same argument over and over, monetised by views, super chats and Patreon; it has become a grift.
 
 
-**[Sirach 27:2](/bible/sirach/27#v2)**  *[[28:36](https://www.youtube.com/watch?v=VewU_qivhdc&t=1716s)]*
+**[Sirach 27:2](/bible/sirach/27#v2)**  *[[28:34](https://www.youtube.com/watch?v=VewU_qivhdc&t=1714s)]*
 
 > <sup>[2](/bible/sirach/27#v2)</sup> As a nail sticketh fast between the joinings of the stones; so doth sin stick close between buying and selling.
 
@@ -117,7 +117,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "the-law", "wisdom"]
 - Watch a three-hour debate and you will hear four or five scriptures at most; the rest is scholars, because the book does not belong to them and the spirit in them hates it.
 
 
-**[Proverbs 28:4](/bible/proverbs/28#v4)**  *[[30:42](https://www.youtube.com/watch?v=VewU_qivhdc&t=1842s)]*
+**[Proverbs 28:4](/bible/proverbs/28#v4)**  *[[30:51](https://www.youtube.com/watch?v=VewU_qivhdc&t=1851s)]*
 
 > <sup>[4](/bible/proverbs/28#v4)</sup> They that forsake the law praise the wicked: but such as keep the law contend with them.
 
@@ -128,14 +128,14 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "the-law", "wisdom"]
 - Who the Israelites are, the laws, the birth of Christ: that is Bible and can be debated; essence and substance turn Christ into a drink, and this class exists to mock it.
 
 
-**[2 Corinthians 3:12](/bible/2-corinthians/3#v12)**  *[[33:15](https://www.youtube.com/watch?v=VewU_qivhdc&t=1995s)]*
+**[2 Corinthians 3:12](/bible/2-corinthians/3#v12)**  *[[33:06](https://www.youtube.com/watch?v=VewU_qivhdc&t=1986s)]*
 
 > <sup>[12](/bible/2-corinthians/3#v12)</sup> Seeing then that we have such hope, we use great plainness of speech:
 
 - Seeing we have such hope in Christ, we use great plainness of speech: faith in Christ produces plain speech, because wisdom is plain and clear.
 
 
-**[2 Corinthians 2:17](/bible/2-corinthians/2#v17)**  *[[34:09](https://www.youtube.com/watch?v=VewU_qivhdc&t=2049s)]*
+**[2 Corinthians 2:17](/bible/2-corinthians/2#v17)**  *[[34:25](https://www.youtube.com/watch?v=VewU_qivhdc&t=2065s)]*
 
 > <sup>[17](/bible/2-corinthians/2#v17)</sup> For we are not as many, which corrupt the word of God: but as of sincerity, but as of God, in the sight of God speak we in Christ.
 
@@ -144,7 +144,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "the-law", "wisdom"]
 - We will never sit down with the apologist who mocks us while reading a book that does not belong in his hand, at the expense of getting paid.
 
 
-**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[35:02](https://www.youtube.com/watch?v=VewU_qivhdc&t=2102s)]*
+**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[35:14](https://www.youtube.com/watch?v=VewU_qivhdc&t=2114s)]*
 
 > <sup>[3](/bible/2-corinthians/11#v3)</sup> But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.
 
@@ -155,7 +155,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "the-law", "wisdom"]
 - Grandpa is dad, dad and grandpa are one essence and the spirit from grandpa is the same as dad: that is the doctrine, and it is stupid.
 
 
-**[1 Corinthians 14:33](/bible/1-corinthians/14#v33)**  *[[38:33](https://www.youtube.com/watch?v=VewU_qivhdc&t=2313s)]*
+**[1 Corinthians 14:33](/bible/1-corinthians/14#v33)**  *[[38:23](https://www.youtube.com/watch?v=VewU_qivhdc&t=2303s)]*
 
 > <sup>[33](/bible/1-corinthians/14#v33)</sup> For God is not the author of confusion, but of peace, as in all churches of the saints.
 
@@ -164,14 +164,14 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "the-law", "wisdom"]
 - Catholic and Christian alike are antinomian, against the law, and that is what we contend with them about.
 
 
-**[Psalms 109:29](/bible/psalms/109#v29)**  *[[39:22](https://www.youtube.com/watch?v=VewU_qivhdc&t=2362s)]*
+**[Psalms 109:29](/bible/psalms/109#v29)**  *[[39:20](https://www.youtube.com/watch?v=VewU_qivhdc&t=2360s)]*
 
 > <sup>[29](/bible/psalms/109#v29)</sup> Let mine adversaries be clothed with shame, and let them cover themselves with their own confusion, as with a mantle.
 
 - Let the adversaries of God and his people be clothed with shame and cover themselves with their own confusion as with a mantle: they wear it.
 
 
-**[2 Esdras 7:28-31](/bible/2-esdras/7#v28)**  *[[40:09](https://www.youtube.com/watch?v=VewU_qivhdc&t=2409s)]*
+**[2 Esdras 7:28-31](/bible/2-esdras/7#v28)**  *[[39:53](https://www.youtube.com/watch?v=VewU_qivhdc&t=2393s)]*
 
 > <sup>[28](/bible/2-esdras/7#v28)</sup> For my son Jesus shall be revealed with those that be with him, and they that remain shall rejoice within four hundred years.
 >
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "the-law", "wisdom"]
 
 *[[44:00](https://www.youtube.com/watch?v=VewU_qivhdc&t=2640s)]* **In The News: The picture of the Council of Nicaea, 325 AD, with Constantine and his mother Helena** — The council was black rulers of the Roman Empire arguing white ideology with black faces, called to counter Arius, who said Christ is subject to his Father; when we fell, the white man took the mantle and whitewashed it.
 
-**[Revelation 2:8](/bible/revelation/2#v8)**  *[[47:35](https://www.youtube.com/watch?v=VewU_qivhdc&t=2855s)]*
+**[Revelation 2:8](/bible/revelation/2#v8)**  *[[47:27](https://www.youtube.com/watch?v=VewU_qivhdc&t=2847s)]*
 
 > <sup>[8](/bible/revelation/2#v8)</sup> And unto the angel of the church in Smyrna write; These things saith the first and the last, which was dead, and is alive;
 
@@ -201,7 +201,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "the-law", "wisdom"]
 
 <div class="reading">
 
-Reading from on-screen text on Polycarp and the angel of the church in Smyrna  *[[48:08](https://www.youtube.com/watch?v=VewU_qivhdc&t=2888s)]*
+Reading from on-screen text on Polycarp and the angel of the church in Smyrna  *[[48:10](https://www.youtube.com/watch?v=VewU_qivhdc&t=2890s)]*
 
 > It is believed Polycarp was the one over Smyrna when John wrote them.
 
@@ -278,7 +278,7 @@ Reading from on-screen text on Polycarp and the angel of the church in Smyrna  *
 
 <div class="reading">
 
-Reading from Watson's *Biblical and Theological Dictionary*, an 1849 copy, on the apostles and the fathers  *[[52:24](https://www.youtube.com/watch?v=VewU_qivhdc&t=3144s)]*
+Reading from Watson's *Biblical and Theological Dictionary*, an 1849 copy, on the apostles and the fathers  *[[52:26](https://www.youtube.com/watch?v=VewU_qivhdc&t=3146s)]*
 
 > The apostles copied the divine Master. They formed multitudes of religious societies and schools, and were abundantly successful in their labors. They confined their attention to religion, and left the schools to dispute and politicians to intrigue. The doctrines they preached they supported entirely by evidence
 
@@ -341,7 +341,7 @@ Reading from Watson's *Biblical and Theological Dictionary*, an 1849 copy, on th
 </div>
 
 
-**[Acts 7:37-39](/bible/acts/7#v37)**  *[[55:57](https://www.youtube.com/watch?v=VewU_qivhdc&t=3357s)]*
+**[Acts 7:37-39](/bible/acts/7#v37)**  *[[55:33](https://www.youtube.com/watch?v=VewU_qivhdc&t=3333s)]*
 
 > <sup>[37](/bible/acts/7#v37)</sup> This is that Moses, which said unto the children of Israel, A prophet shall the Lord your God raise up unto you of your brethren, like unto me; him shall ye hear.
 >
@@ -462,7 +462,7 @@ Reading from *Lesson: Greek Philosophical Categories and the Development of Trin
 
 <div class="reading">
 
-Reading from *Lesson: Greek Philosophical Categories and the Development of Trinitarian Theology*, continued  *[[1:11:18](https://www.youtube.com/watch?v=VewU_qivhdc&t=4278s)]*
+Reading from *Lesson: Greek Philosophical Categories and the Development of Trinitarian Theology*, continued  *[[1:11:20](https://www.youtube.com/watch?v=VewU_qivhdc&t=4280s)]*
 
 > After rejecting other teachers, he became particularly enthusiastic about his instruction in Platonism.
 
@@ -665,9 +665,9 @@ Reading from *Lesson: Greek Philosophical Categories and the Development of Trin
 </div>
 
 
-*[[1:25:15](https://www.youtube.com/watch?v=VewU_qivhdc&t=5115s)]* **In The News: A Catholic priest explaining the sign of the cross as the trinity** — He quotes no scripture but John 10:30, and John 17 shows what one means: one as the disciples are one, not one entity.
+*[[1:26:21](https://www.youtube.com/watch?v=VewU_qivhdc&t=5181s)]* **In The News: A Catholic priest explaining the sign of the cross as the trinity** — He quotes no scripture but John 10:30, and John 17 shows what one means: one as the disciples are one, not one entity.
 
-**[John 10:30](/bible/john/10#v30)**  *[[1:27:00](https://www.youtube.com/watch?v=VewU_qivhdc&t=5220s)]*
+**[John 10:30](/bible/john/10#v30)**  *[[1:27:30](https://www.youtube.com/watch?v=VewU_qivhdc&t=5250s)]*
 
 > <sup>[30](/bible/john/10#v30)</sup> I and my Father are one.
 
@@ -686,7 +686,7 @@ Reading from *Lesson: Greek Philosophical Categories and the Development of Trin
     Christ prays that the disciples may be one as we are one: one in spirit and speech, not one entity, or the disciples are one being too.
 
 
-**[Isaiah 44:24-25](/bible/isaiah/44#v24)**  *[[1:31:24](https://www.youtube.com/watch?v=VewU_qivhdc&t=5484s)]*
+**[Isaiah 44:24-25](/bible/isaiah/44#v24)**  *[[1:31:28](https://www.youtube.com/watch?v=VewU_qivhdc&t=5488s)]*
 
 > <sup>[24](/bible/isaiah/44#v24)</sup> Thus saith the Lord, thy redeemer, and he that formed thee from the womb, I am the Lord that maketh all things; that stretcheth forth the heavens alone; that spreadeth abroad the earth by myself;
 >
@@ -841,14 +841,14 @@ Reading from *Lesson: Greek Philosophical Categories and the Development of Trin
 
 *[[1:40:29](https://www.youtube.com/watch?v=VewU_qivhdc&t=6029s)]* **In The News: A Unitarian's video on how Christ can be God's son and not a trinity** — He uses more Bible than the trinitarians do: there is one God, the Father, from whom are all things, and one Lord, through whom are all things; everything beyond that is later theology imposed through a Greek lens.
 
-**[1 Corinthians 8:6](/bible/1-corinthians/8#v6)**  *[[1:43:25](https://www.youtube.com/watch?v=VewU_qivhdc&t=6205s)]*
+**[1 Corinthians 8:6](/bible/1-corinthians/8#v6)**  *[[1:43:46](https://www.youtube.com/watch?v=VewU_qivhdc&t=6226s)]*
 
 > <sup>[6](/bible/1-corinthians/8#v6)</sup> But to us there is but one God, the Father, of whom are all things, and we in him; and one Lord Jesus Christ, by whom are all things, and we by him.
 
 - To us there is but one God, the Father, of whom are all things, and one Lord Jesus Christ, by whom are all things: the grandfather and the father, clear and concise.
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[1:44:23](https://www.youtube.com/watch?v=VewU_qivhdc&t=6263s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[1:44:21](https://www.youtube.com/watch?v=VewU_qivhdc&t=6261s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
@@ -857,7 +857,7 @@ Reading from *Lesson: Greek Philosophical Categories and the Development of Trin
 - Black folks tried to figure it out and failed for centuries, until white folks conquered them, took over where they left off, enslaved us with it and whitewashed it.
 
 
-**[Ephesians 4:14](/bible/ephesians/4#v14)**  *[[1:45:12](https://www.youtube.com/watch?v=VewU_qivhdc&t=6312s)]*
+**[Ephesians 4:14](/bible/ephesians/4#v14)**  *[[1:45:31](https://www.youtube.com/watch?v=VewU_qivhdc&t=6331s)]*
 
 > <sup>[14](/bible/ephesians/4#v14)</sup> That we henceforth be no more children, tossed to and fro, and carried about with every wind of doctrine, by the sleight of men, and cunning craftiness, whereby they lie in wait to deceive;
 
@@ -866,7 +866,7 @@ Reading from *Lesson: Greek Philosophical Categories and the Development of Trin
 - Cunning craftiness is the big words used to confuse you, whereby they lie in wait to deceive.
 
 
-**[Romans 16:17-18](/bible/romans/16#v17)**  *[[1:46:39](https://www.youtube.com/watch?v=VewU_qivhdc&t=6399s)]*
+**[Romans 16:17-18](/bible/romans/16#v17)**  *[[1:46:26](https://www.youtube.com/watch?v=VewU_qivhdc&t=6386s)]*
 
 > <sup>[17](/bible/romans/16#v17)</sup> Now I beseech you, brethren, mark them which cause divisions and offences contrary to the doctrine which ye have learned; and avoid them.
 >
@@ -877,7 +877,7 @@ Reading from *Lesson: Greek Philosophical Categories and the Development of Trin
 - They serve not our Lord Jesus Christ but their own belly, money, and by good words and fair speeches, rhetoric and semantics, deceive the hearts of the simple.
 
 
-**[2 Peter 2:18](/bible/2-peter/2#v18)**  *[[1:47:26](https://www.youtube.com/watch?v=VewU_qivhdc&t=6446s)]*
+**[2 Peter 2:18](/bible/2-peter/2#v18)**  *[[1:47:36](https://www.youtube.com/watch?v=VewU_qivhdc&t=6456s)]*
 
 > <sup>[18](/bible/2-peter/2#v18)</sup> For when they speak great swelling words of vanity, they allure through the lusts of the flesh, through much wantonness, those that were clean escaped from them who live in error.
 
@@ -892,7 +892,7 @@ Reading from *Lesson: Greek Philosophical Categories and the Development of Trin
 
 <div class="reading">
 
-Reading from the commentary on 2 Peter 2:18 at Bible Hub  *[[1:48:14](https://www.youtube.com/watch?v=VewU_qivhdc&t=6494s)]*
+Reading from the commentary on 2 Peter 2:18 at Bible Hub  *[[1:48:17](https://www.youtube.com/watch?v=VewU_qivhdc&t=6497s)]*
 
 > With lofty but empty words.
 
@@ -957,7 +957,7 @@ Reading from the commentary on 2 Peter 2:18 at Bible Hub  *[[1:48:14](https://ww
 
 <div class="reading">
 
-Reading from on-screen text on hermeneutics and its father, Friedrich Schleiermacher  *[[1:50:54](https://www.youtube.com/watch?v=VewU_qivhdc&t=6654s)]*
+Reading from on-screen text on hermeneutics and its father, Friedrich Schleiermacher  *[[1:50:56](https://www.youtube.com/watch?v=VewU_qivhdc&t=6656s)]*
 
 > Hermeneutics is a theory, art and method of interpretation focused on understanding the meaning of text, human behavior and communication.
 
@@ -974,7 +974,7 @@ Reading from on-screen text on hermeneutics and its father, Friedrich Schleierma
 </div>
 
 
-**[Isaiah 32:5-7](/bible/isaiah/32#v5)**  *[[1:52:52](https://www.youtube.com/watch?v=VewU_qivhdc&t=6772s)]*
+**[Isaiah 32:5-7](/bible/isaiah/32#v5)**  *[[1:53:07](https://www.youtube.com/watch?v=VewU_qivhdc&t=6787s)]*
 
 > <sup>[5](/bible/isaiah/32#v5)</sup> The vile person shall be no more called liberal, nor the churl said to be bountiful.
 >
@@ -991,7 +991,7 @@ Reading from on-screen text on hermeneutics and its father, Friedrich Schleierma
 
 <div class="reading">
 
-Reading from on-screen text on hermeneutics, continued  *[[1:54:20](https://www.youtube.com/watch?v=VewU_qivhdc&t=6860s)]*
+Reading from on-screen text on hermeneutics, continued  *[[1:54:30](https://www.youtube.com/watch?v=VewU_qivhdc&t=6870s)]*
 
 > As detailed by the Stanford Encyclopedia of Philosophy,
 
@@ -1008,7 +1008,7 @@ Reading from on-screen text on hermeneutics, continued  *[[1:54:20](https://www.
 
 <div class="reading">
 
-Reading from on-screen text on the word Jesuit  *[[1:56:51](https://www.youtube.com/watch?v=VewU_qivhdc&t=7011s)]*
+Reading from on-screen text on the word Jesuit  *[[1:56:54](https://www.youtube.com/watch?v=VewU_qivhdc&t=7014s)]*
 
 > Jesuit. In historical and secondary sense, the lowercase word jesuit came to mean a crafty, deceitful or intriguing person.
 
@@ -1029,7 +1029,7 @@ Reading from on-screen text on the word Jesuit  *[[1:56:51](https://www.youtube.
 
 *[[1:58:08](https://www.youtube.com/watch?v=VewU_qivhdc&t=7088s)]* **In The News: Wes Huff on why there is no such thing as a non-trinitarian Christian** — His own opponent says it for us: the trinity is not a proof-texting thing, it is a hermeneutic, a post-biblical way of reading the Bible through a Greek lens rather than a Hebrew one.
 
-**[Sirach 27:13](/bible/sirach/27#v13)**  *[[2:03:28](https://www.youtube.com/watch?v=VewU_qivhdc&t=7408s)]*
+**[Sirach 27:13](/bible/sirach/27#v13)**  *[[2:03:43](https://www.youtube.com/watch?v=VewU_qivhdc&t=7423s)]*
 
 > <sup>[13](/bible/sirach/27#v13)</sup> The discourse of fools is irksome, and their sport is the wantonness of sin.
 
@@ -1038,7 +1038,7 @@ Reading from on-screen text on the word Jesuit  *[[1:56:51](https://www.youtube.
 - Their sport is in the wantonness of sin: the premise of the whole doctrine is that only a being with two essences, fully God and fully man, can keep the commandments, so a man does not have to; that is what all the big words boil down to.
 
 
-**[Matthew 5:48](/bible/matthew/5#v48)**  *[[2:05:14](https://www.youtube.com/watch?v=VewU_qivhdc&t=7514s)]*
+**[Matthew 5:48](/bible/matthew/5#v48)**  *[[2:05:19](https://www.youtube.com/watch?v=VewU_qivhdc&t=7519s)]*
 
 > <sup>[48](/bible/matthew/5#v48)</sup> Be ye therefore perfect, even as your Father which is in heaven is perfect.
 
@@ -1053,7 +1053,7 @@ Reading from on-screen text on the word Jesuit  *[[1:56:51](https://www.youtube.
     Zacharias and Elisabeth walked in all the commandments and ordinances of the Lord blameless: human beings can keep God's laws.
 
 
-**[Proverbs 26:4](/bible/proverbs/26#v4)**  *[[2:07:49](https://www.youtube.com/watch?v=VewU_qivhdc&t=7669s)]*
+**[Proverbs 26:4](/bible/proverbs/26#v4)**  *[[2:07:50](https://www.youtube.com/watch?v=VewU_qivhdc&t=7670s)]*
 
 > <sup>[4](/bible/proverbs/26#v4)</sup> Answer not a fool according to his folly, lest thou also be like unto him.
 
@@ -1062,7 +1062,7 @@ Reading from on-screen text on the word Jesuit  *[[1:56:51](https://www.youtube.
 - Keep talking to a fool over and over and you become just like him.
 
 
-**[2 Thessalonians 3:2](/bible/2-thessalonians/3#v2)**  *[[2:08:30](https://www.youtube.com/watch?v=VewU_qivhdc&t=7710s)]*
+**[2 Thessalonians 3:2](/bible/2-thessalonians/3#v2)**  *[[2:08:42](https://www.youtube.com/watch?v=VewU_qivhdc&t=7722s)]*
 
 > <sup>[2](/bible/2-thessalonians/3#v2)</sup> And that we may be delivered from unreasonable and wicked men: for all men have not faith.
 
@@ -1073,7 +1073,7 @@ Reading from on-screen text on the word Jesuit  *[[1:56:51](https://www.youtube.
 - Ask them how many thrones there are if the Son sits at his Father's right hand and they say one: then Christ is sitting on his father's lap and the Holy Spirit has no chair.
 
 
-**[Psalms 110:1](/bible/psalms/110#v1)**  *[[2:11:33](https://www.youtube.com/watch?v=VewU_qivhdc&t=7893s)]*
+**[Psalms 110:1](/bible/psalms/110#v1)**  *[[2:11:54](https://www.youtube.com/watch?v=VewU_qivhdc&t=7914s)]*
 
 > <sup>[1](/bible/psalms/110#v1)</sup> The Lord said unto my Lord, Sit thou at my right hand, until I make thine enemies thy footstool.
 
@@ -1082,7 +1082,7 @@ Reading from on-screen text on the word Jesuit  *[[1:56:51](https://www.youtube.
 - Until I make thine enemies thy footstool: his enemies are not his footstool yet, so he is sitting down until then, on his own throne.
 
 
-**[Matthew 7:6](/bible/matthew/7#v6)**  *[[2:13:24](https://www.youtube.com/watch?v=VewU_qivhdc&t=8004s)]*
+**[Matthew 7:6](/bible/matthew/7#v6)**  *[[2:13:29](https://www.youtube.com/watch?v=VewU_qivhdc&t=8009s)]*
 
 > <sup>[6](/bible/matthew/7#v6)</sup> Give not that which is holy unto the dogs, neither cast ye your pearls before swine, lest they trample them under their feet, and turn again and rend you.
 
@@ -1095,7 +1095,7 @@ Reading from on-screen text on the word Jesuit  *[[1:56:51](https://www.youtube.
     Whoever will not receive you, shake off the very dust from your feet and wash your hands of them.
 
 
-**[Proverbs 29:9](/bible/proverbs/29#v9)**  *[[2:15:20](https://www.youtube.com/watch?v=VewU_qivhdc&t=8120s)]*
+**[Proverbs 29:9](/bible/proverbs/29#v9)**  *[[2:15:06](https://www.youtube.com/watch?v=VewU_qivhdc&t=8106s)]*
 
 > <sup>[9](/bible/proverbs/29#v9)</sup> If a wise man contendeth with a foolish man, whether he rage or laugh, there is no rest.
 
@@ -1110,7 +1110,7 @@ Reading from on-screen text on the word Jesuit  *[[1:56:51](https://www.youtube.
 
 <div class="reading">
 
-Reading from an on-screen saying on insanity  *[[2:16:38](https://www.youtube.com/watch?v=VewU_qivhdc&t=8198s)]*
+Reading from an on-screen saying on insanity  *[[2:16:40](https://www.youtube.com/watch?v=VewU_qivhdc&t=8200s)]*
 
 > Insanity: doing the same thing over and over again and expecting different results.
 
@@ -1136,21 +1136,21 @@ Reading from an on-screen saying on insanity  *[[2:16:38](https://www.youtube.co
 
 *[[2:18:37](https://www.youtube.com/watch?v=VewU_qivhdc&t=8317s)]* **In The News: A debate between Israelites and trinitarians at the 32 and 40 minute marks** — Asked what a person is, the trinitarian admits there is an element of philosophy in it; asked who is God over Christ's flesh, he answers that Christ is his own God, and his own side laughs.
 
-**[Revelation 3:12](/bible/revelation/3#v12)**  *[[2:23:40](https://www.youtube.com/watch?v=VewU_qivhdc&t=8620s)]*
+**[Revelation 3:12](/bible/revelation/3#v12)**  *[[2:23:34](https://www.youtube.com/watch?v=VewU_qivhdc&t=8614s)]*
 
 > <sup>[12](/bible/revelation/3#v12)</sup> Him that overcometh will I make a pillar in the temple of my God, and he shall go no more out: and I will write upon him the name of my God, and the name of the city of my God, which is new Jerusalem, which cometh down out of heaven from my God: and I will write upon him my new name.
 
 - After his resurrection Christ says my God four times in one verse: the temple of my God, the name of my God, the city of my God, down out of heaven from my God. Clear and concise.
 
 
-**[John 20:17](/bible/john/20#v17)**  *[[2:24:36](https://www.youtube.com/watch?v=VewU_qivhdc&t=8676s)]*
+**[John 20:17](/bible/john/20#v17)**  *[[2:24:22](https://www.youtube.com/watch?v=VewU_qivhdc&t=8662s)]*
 
 > <sup>[17](/bible/john/20#v17)</sup> Jesus saith unto her, Touch me not; for I am not yet ascended to my Father: but go to my brethren, and say unto them, I ascend unto my Father, and your Father; and to my God, and your God.
 
 - I ascend unto my Father and your Father, and to my God and your God: he is the grandfather of us all.
 
 
-**[Philippians 2:5-11](/bible/philippians/2#v5)**  *[[2:27:27](https://www.youtube.com/watch?v=VewU_qivhdc&t=8847s)]*
+**[Philippians 2:5-11](/bible/philippians/2#v5)**  *[[2:27:15](https://www.youtube.com/watch?v=VewU_qivhdc&t=8835s)]*
 
 > <sup>[5](/bible/philippians/2#v5)</sup> Let this mind be in you, which was also in Christ Jesus:
 >
@@ -1175,7 +1175,7 @@ Reading from an on-screen saying on insanity  *[[2:16:38](https://www.youtube.co
 - God highly exalted him and gave him a name above every name: what name could be higher if they are the same? Every tongue confesses Jesus Christ is Lord to the glory of God the Father, a distinction.
 
 
-**[2 Maccabees 4:15-16](/bible/2-maccabees/4#v15)**  *[[2:31:05](https://www.youtube.com/watch?v=VewU_qivhdc&t=9065s)]*
+**[2 Maccabees 4:15-16](/bible/2-maccabees/4#v15)**  *[[2:31:12](https://www.youtube.com/watch?v=VewU_qivhdc&t=9072s)]*
 
 > <sup>[15](/bible/2-maccabees/4#v15)</sup> Not setting by the honours of their fathers, but liking the glory of the Grecians best of all.
 
@@ -1188,7 +1188,7 @@ Reading from an on-screen saying on insanity  *[[2:16:38](https://www.youtube.co
 
 ## In Closing
 
-*[[2:31:49](https://www.youtube.com/watch?v=VewU_qivhdc&t=9109s)]* We follow the customs of the Greeks earnestly, and that is why in these debates they sit among us: we desire to be like them in all things. Not setting by the honours of our fathers, the Bible. Shalom, all praise to the Most High.
+*[[2:32:03](https://www.youtube.com/watch?v=VewU_qivhdc&t=9123s)]* We follow the customs of the Greeks earnestly, and that is why in these debates they sit among us: we desire to be like them in all things. Not setting by the honours of our fathers, the Bible. Shalom, all praise to the Most High.
 
 ## Announcements & References
 

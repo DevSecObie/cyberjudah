@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "the-law", "women"]
 
 ## Introduction
 
-*[[9:14](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=554s)]* Captain Shem teaches that the highway of the upright is the strait path of keeping the commandments. It is difficult by design and full of obstacles, and at its centre is the family God ordered: Christ the head of the man, the man the head of the woman. He shows how Black and Latino marriage held strong through slavery and Jim Crow, then collapsed after 1965. Welfare rules favoured single mothers, and the result is fatherless children, weak men, obesity and poor finances. The class calls Israel to restore the father as the law of the house, gather together, and build group economics, trades, credit and health, until the ransomed return to Zion.
+*[[11:44](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=704s)]* Captain Shem teaches that the highway of the upright is the strait path of keeping the commandments. It is difficult by design and full of obstacles, and at its centre is the family God ordered: Christ the head of the man, the man the head of the woman. He shows how Black and Latino marriage held strong through slavery and Jim Crow, then collapsed after 1965. Welfare rules favoured single mothers, and the result is fatherless children, weak men, obesity and poor finances. The class calls Israel to restore the father as the law of the house, gather together, and build group economics, trades, credit and health, until the ransomed return to Zion.
 
 ## Scriptures Opened
 
-**[Proverbs 16:17](/bible/proverbs/16#v17)**  *[[13:11](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=791s)]*
+**[Proverbs 16:17](/bible/proverbs/16#v17)**  *[[13:02](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=782s)]*
 
 > <sup>[17](/bible/proverbs/16#v17)</sup> The highway of the upright is to depart from evil: he that keepeth his way preserveth his soul.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "the-law", "women"]
 
 *[[14:56](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=896s)]* **In The News: A video contrasting Black family life and health before and after 1970, with statistics that Black men and women now have the highest first-divorce rates.** — When the husband is uncoupled from the house, the whole nation comes off the track like a derailed train.
 
-**[Matthew 7:13](/bible/matthew/7#v13)**  *[[19:32](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=1172s)]*
+**[Matthew 7:13](/bible/matthew/7#v13)**  *[[19:10](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=1150s)]*
 
 > <sup>[13](/bible/matthew/7#v13)</sup> Enter ye in at the strait gate: for wide is the gate, and broad is the way, that leadeth to destruction, and many there be which go in thereat:
 
@@ -41,7 +41,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "the-law", "women"]
 - Strait is the gate and narrow the way which leadeth unto life, and few there be that find it. God's promises have always been conditional.
 
 
-**[Proverbs 3:1](/bible/proverbs/3#v1)**  *[[21:16](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=1276s)]*
+**[Proverbs 3:1](/bible/proverbs/3#v1)**  *[[21:59](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=1319s)]*
 
 > <sup>[1](/bible/proverbs/3#v1)</sup> My son, forget not my law; but let thine heart keep my commandments:
 
@@ -54,7 +54,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "the-law", "women"]
 
 *[[34:29](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=2069s)]* **In The News: A mother admits that women cannot raise men, because they shield sons instead of teaching them to protect themselves.** — A mother can teach compassion and empathy, but a man teaches a young man to face the world.
 
-**[Deuteronomy 10:12](/bible/deuteronomy/10#v12)**  *[[37:42](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=2262s)]*
+**[Deuteronomy 10:12](/bible/deuteronomy/10#v12)**  *[[38:29](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=2309s)]*
 
 > <sup>[12](/bible/deuteronomy/10#v12)</sup> And now, Israel, what doth the Lord thy God require of thee, but to fear the Lord thy God, to walk in all his ways, and to love him, and to serve the Lord thy God with all thy heart and with all thy soul,
 
@@ -67,7 +67,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "the-law", "women"]
 
 *[[45:36](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=2736s)]* **In The News: A scene from the Jackson family film where Joe Jackson makes his sons haul bricks to keep them out of trouble and make them tough.** — Israelite men must be strong in body and spirit. There is no room for weak, unhealthy men in the camp.
 
-**[1 Peter 4:12](/bible/1-peter/4#v12)**  *[[54:12](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=3252s)]*
+**[1 Peter 4:12](/bible/1-peter/4#v12)**  *[[54:13](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=3253s)]*
 
 > <sup>[12](/bible/1-peter/4#v12)</sup> Beloved, think it not strange concerning the fiery trial which is to try you, as though some strange thing happened unto you:
 
@@ -78,7 +78,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "the-law", "women"]
 
 *[[56:35](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=3395s)]* **In The News: A speaker says the Black marriage rate is 23 percent, 71 percent of women are unmarried, and about 80 percent of children are raised in single-parent homes.** — In Israel it should be the reverse. Marriages should be worked through, not ended.
 
-**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[1:01:26](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=3686s)]*
+**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[1:02:23](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=3743s)]*
 
 > <sup>[3](/bible/1-corinthians/11#v3)</sup> But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God.
 
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "the-law", "women"]
 
 *[[1:17:43](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=4663s)]* **In The News: Footage of Watts before and after the 1965 riot, and a historian explaining that officials blamed the Black family and designed anti-poverty programs around single mothers.** — Programs that paid for fatherless homes made the father unnecessary, and now 60 years later the damage is visible everywhere.
 
-**[Exodus 18:20](/bible/exodus/18#v20)**  *[[1:32:23](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=5543s)]*
+**[Exodus 18:20](/bible/exodus/18#v20)**  *[[1:32:52](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=5572s)]*
 
 > <sup>[20](/bible/exodus/18#v20)</sup> And thou shalt teach them ordinances and laws, and shalt shew them the way wherein they must walk, and the work that they must do.
 
@@ -107,7 +107,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "the-law", "women"]
 - Gather yourselves together, yea, gather together. Gathering is building: land, trades and group economics.
 
 
-**[Philippians 2:3](/bible/philippians/2#v3)**  *[[1:41:03](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=6063s)]*
+**[Philippians 2:3](/bible/philippians/2#v3)**  *[[1:41:48](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=6108s)]*
 
 > <sup>[3](/bible/philippians/2#v3)</sup> Let nothing be done through strife or vainglory; but in lowliness of mind let each esteem other better than themselves.
 
@@ -139,14 +139,14 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "the-law", "women"]
     If thou shalt hearken diligently, the Lord will set thee on high above all nations of the earth.
 
 
-**[2 Esdras 7:6](/bible/2-esdras/7#v6)**  *[[2:09:47](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=7787s)]*
+**[2 Esdras 7:6](/bible/2-esdras/7#v6)**  *[[2:09:57](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=7797s)]*
 
 > <sup>[6](/bible/2-esdras/7#v6)</sup> There is also another thing; A city is builded, and set upon a broad field, and is full of all good things:
 
 - A city is builded on a broad field, full of all good things, but the entrance is narrow, with fire on the right hand and deep water on the left. That is Israel's strait journey.
 
 
-**[Isaiah 35:10](/bible/isaiah/35#v10)**  *[[2:11:18](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=7878s)]*
+**[Isaiah 35:10](/bible/isaiah/35#v10)**  *[[2:12:10](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=7930s)]*
 
 > <sup>[10](/bible/isaiah/35#v10)</sup> And the ransomed of the Lord shall return, and come to Zion with songs and everlasting joy upon their heads: they shall obtain joy and gladness, and sorrow and sighing shall flee away.
 
@@ -165,7 +165,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "the-law", "women"]
 
 ## In Closing
 
-*[[2:15:44](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=8144s)]* On the highway of the upright there will be many obstacles, but the ransomed of the Lord shall return to Zion. Restore the family, gather together, and keep walking.
+*[[2:15:54](https://www.youtube.com/watch?v=vV5sPkqhVi4&t=8154s)]* On the highway of the upright there will be many obstacles, but the ransomed of the Lord shall return to Zion. Restore the family, gather together, and keep walking.
 
 ---
 

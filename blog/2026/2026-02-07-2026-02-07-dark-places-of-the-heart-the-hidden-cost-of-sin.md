@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "prayer", "s
 
 *[[7:52](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=472s)]* **In The News: A commentator says our whole lives have been lived in a bubble, that this is the end, the disintegration of NATO and the post-World War II order, with people who cannot maintain the systems their great-grandparents engineered; the British Empire's end has come for the US, and the Persians came back after the strike on Iran's nuclear sites.** — America is not coming back and will never be great again; that slogan is propaganda. Great kingdoms last about two hundred fifty years, and this July is America's two hundred fiftieth. Since you will not believe the Bible, let Esau say it. All we have to do is endure to the end.
 
-**[2 Esdras 15:29-30](/bible/2-esdras/15#v29)**  *[[12:14](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=734s)]*
+**[2 Esdras 15:29-30](/bible/2-esdras/15#v29)**  *[[12:23](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=743s)]*
 
 > <sup>[29](/bible/2-esdras/15#v29)</sup> Where the nations of the dragons of Arabia shall come out with many chariots, and the multitude of them shall be carried as the wind upon earth, that all they which hear them may fear and tremble.
 >
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "prayer", "s
 - The Carmanians are Iran, old Persia, once a superpower. Do not be fooled by the media saying Iran has no weapons; God says they come with great power as wild boars of the wood, quiet until you keep poking, and then unstoppable. America will not win that war easily; Iran will give her a bloody nose and waste a portion of the land of the Assyrians.
 
 
-**[1 Peter 4:7-8](/bible/1-peter/4#v7)**  *[[21:25](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=1285s)]*
+**[1 Peter 4:7-8](/bible/1-peter/4#v7)**  *[[21:59](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=1319s)]*
 
 > <sup>[7](/bible/1-peter/4#v7)</sup> But the end of all things is at hand: be ye therefore sober, and watch unto prayer.
 >
@@ -64,7 +64,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "prayer", "s
 - The biggest war is within yourself. Only you can keep yourself from the kingdom; not the leaders, not even the white man. Nobody can take your crown unless you allow it.
 
 
-**[Jeremiah 17:9-10](/bible/jeremiah/17#v9)**  *[[32:45](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=1965s)]*
+**[Jeremiah 17:9-10](/bible/jeremiah/17#v9)**  *[[33:09](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=1989s)]*
 
 > <sup>[9](/bible/jeremiah/17#v9)</sup> The heart is deceitful above all things, and desperately wicked: who can know it?
 
@@ -87,7 +87,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "prayer", "s
 > <sup>[10](/bible/jeremiah/17#v10)</sup> I the Lord search the heart, I try the reins, even to give every man according to his ways, and according to the fruit of his doings.
 
 
-**[Mark 7:21-23](/bible/mark/7#v21)**  *[[36:43](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=2203s)]*
+**[Mark 7:21-23](/bible/mark/7#v21)**  *[[36:52](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=2212s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 
@@ -110,7 +110,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "prayer", "s
 > <sup>[23](/bible/mark/7#v23)</sup> All these evil things come from within, and defile the man.
 
 
-**[Proverbs 6:23-26](/bible/proverbs/6#v23)**  *[[50:03](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=3003s)]*
+**[Proverbs 6:23-26](/bible/proverbs/6#v23)**  *[[50:40](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=3040s)]*
 
 > <sup>[23](/bible/proverbs/6#v23)</sup> For the commandment is a lamp; and the law is light; and reproofs of instruction are the way of life:
 >
@@ -133,14 +133,14 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "prayer", "s
 - Over seven hundred sisters graduated the readiness program. If a sister drops out to avoid losing the weight and you marry her anyway, you cannot control your lust. Get yourself ready and require the same of her; do not marry her until she goes back.
 
 
-**[Ecclesiastes 12:14](/bible/ecclesiastes/12#v14)**  *[[1:06:56](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=4016s)]*
+**[Ecclesiastes 12:14](/bible/ecclesiastes/12#v14)**  *[[1:07:52](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=4072s)]*
 
 > <sup>[14](/bible/ecclesiastes/12#v14)</sup> For God shall bring every work into judgment, with every secret thing, whether it be good, or whether it be evil.
 
 - God shall bring every work into judgment, with every secret thing, whether it be good or whether it be evil.
 
 
-**[Hebrews 4:13-15](/bible/hebrews/4#v13)**  *[[1:08:06](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=4086s)]*
+**[Hebrews 4:13-15](/bible/hebrews/4#v13)**  *[[1:08:46](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=4126s)]*
 
 > <sup>[13](/bible/hebrews/4#v13)</sup> Neither is there any creature that is not manifest in his sight: but all things are naked and opened unto the eyes of him with whom we have to do.
 >
@@ -163,7 +163,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "prayer", "s
     Fight the good fight of faith, lay hold on eternal life. You cannot fight that fight without holding to your profession.
 
 
-**[Luke 12:2-3](/bible/luke/12#v2)**  *[[1:21:52](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=4912s)]*
+**[Luke 12:2-3](/bible/luke/12#v2)**  *[[1:22:15](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=4935s)]*
 
 > <sup>[2](/bible/luke/12#v2)</sup> For there is nothing covered, that shall not be revealed; neither hid, that shall not be known.
 >
@@ -245,7 +245,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "prayer", "s
 > <sup>[26](/bible/joshua/7#v26)</sup> And they raised over him a great heap of stones unto this day. So the Lord turned from the fierceness of his anger. Wherefore the name of that place was called, The valley of Achor, unto this day.
 
 
-**[Acts 5:1-11](/bible/acts/5#v1)**  *[[1:52:46](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=6766s)]*
+**[Acts 5:1-11](/bible/acts/5#v1)**  *[[1:52:41](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=6761s)]*
 
 - Ananias sold a possession and kept back part of the price, his wife being privy to it. It is impossible for a husband to do something illegal without the wife knowing; every woman knows what her husband makes and what the house costs. She knew and did not stop it because she was living good, and when Esau shows up everybody goes.
 
@@ -278,7 +278,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "prayer", "s
 > <sup>[11](/bible/acts/5#v11)</sup> And great fear came upon all the church, and upon as many as heard these things.
 
 
-**[2 Corinthians 5:7-9](/bible/2-corinthians/5#v7)**  *[[2:02:04](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=7324s)]*
+**[2 Corinthians 5:7-9](/bible/2-corinthians/5#v7)**  *[[2:04:30](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=7470s)]*
 
 > <sup>[7](/bible/2-corinthians/5#v7)</sup> (For we walk by faith, not by sight:)
 >
@@ -291,7 +291,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "prayer", "s
 - Paul was willing to be absent from the body and present with the Lord; he understood death. Wherefore we labour, that whether present or absent we may be accepted of him. The work is not only Saturday: soldiers make every Camp 101, Tuesday MOV class and Thursday class while some leaders barely show. Examine whether you really believe there is a kingdom, or whether you love it here because the white man has spoiled you with light, food and internet twenty-four hours a day.
 
 
-**[1 John 5:4-5](/bible/1-john/5#v4)**  *[[2:07:35](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=7655s)]*
+**[1 John 5:4-5](/bible/1-john/5#v4)**  *[[2:07:49](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=7669s)]*
 
 > <sup>[4](/bible/1-john/5#v4)</sup> For whatsoever is born of God overcometh the world: and this is the victory that overcometh the world, even our faith.
 >
@@ -302,7 +302,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "prayer", "s
 - Who is he that overcometh the world but he that believeth that Jesus is the Son of God? Some do not believe, so they have no faith and will never overcome. Bishop said prepare for years and you said it could never happen here; now a president is doing what you never believed one would, food is sky high, and there is not a thing you can do about it.
 
 
-**[Matthew 24:12-13](/bible/matthew/24#v12)**  *[[2:11:03](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=7863s)]*
+**[Matthew 24:12-13](/bible/matthew/24#v12)**  *[[2:11:26](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=7886s)]*
 
 > <sup>[12](/bible/matthew/24#v12)</sup> And because iniquity shall abound, the love of many shall wax cold.
 
@@ -311,7 +311,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "prayer", "s
 > <sup>[13](/bible/matthew/24#v13)</sup> But he that shall endure unto the end, the same shall be saved.
 
 
-**[Matthew 10:21-22](/bible/matthew/10#v21)**  *[[2:13:06](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=7986s)]*
+**[Matthew 10:21-22](/bible/matthew/10#v21)**  *[[2:13:16](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=7996s)]*
 
 > <sup>[21](/bible/matthew/10#v21)</sup> And the brother shall deliver up the brother to death, and the father the child: and the children shall rise up against their parents, and cause them to be put to death.
 >
@@ -324,21 +324,21 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "prayer", "s
 - Ye shall be hated of all men for my name's sake, but he that endureth to the end shall be saved. The scripture repeats itself because every one of us will be tried; it is not if but when. When your time comes, do not run from the brotherhood. Do not break the circle, or you give the enemy a place to come in.
 
 
-**[James 1:12](/bible/james/1#v12)**  *[[2:19:47](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=8387s)]*
+**[James 1:12](/bible/james/1#v12)**  *[[2:20:24](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=8424s)]*
 
 > <sup>[12](/bible/james/1#v12)</sup> Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.
 
 - Blessed is the man that endureth temptation, for when he is tried he shall receive the crown of life, which the Lord hath promised to them that love him. God does not hand the kingdom to those who hate him or hate the brother or sister beside them. Whatever it is, fix it now; tomorrow is promised to none of us.
 
 
-**[Philippians 3:13](/bible/philippians/3#v13)**  *[[2:21:37](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=8497s)]*
+**[Philippians 3:13](/bible/philippians/3#v13)**  *[[2:21:43](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=8503s)]*
 
 > <sup>[13](/bible/philippians/3#v13)</sup> Brethren, I count not myself to have apprehended: but this one thing I do, forgetting those things which are behind, and reaching forth unto those things which are before,
 
 - Forgetting those things which are behind, and reaching forth unto those things which are before. The past will destroy some of you because you refuse to let it go. Twenty years, five years, two years of Atonements have passed, and you cried to Messiah for your own forgiveness while still holding a grudge against a brother. Those sins stay until you forgive.
 
 
-**[Revelation 3:11](/bible/revelation/3#v11)**  *[[2:23:10](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=8590s)]*
+**[Revelation 3:11](/bible/revelation/3#v11)**  *[[2:23:25](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=8605s)]*
 
 > <sup>[11](/bible/revelation/3#v11)</sup> Behold, I come quickly: hold that fast which thou hast, that no man take thy crown.
 
@@ -354,7 +354,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "prayer", "s
 
 ## In Closing
 
-*[[2:23:10](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=8590s)]* Behold, I come quickly; hold that fast which thou hast. Tomorrow is promised to no one, so whatever secret sin you carry, fix it now, forgive the brother you have held a grudge against for years, and do not break the circle of the brotherhood. The scripture you have is enough for the kingdom, so hold on to it and go teach it.
+*[[2:23:25](https://www.youtube.com/watch?v=jW1q4_5PWP0&t=8605s)]* Behold, I come quickly; hold that fast which thou hast. Tomorrow is promised to no one, so whatever secret sin you carry, fix it now, forgive the brother you have held a grudge against for years, and do not break the circle of the brotherhood. The scripture you have is enough for the kingdom, so hold on to it and go teach it.
 
 ## Announcements & References
 

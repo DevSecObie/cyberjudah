@@ -23,7 +23,7 @@ Today's lesson is Shapen In Iniquity: Resetting The Nervous System. For the last
 
 ## Scriptures Opened
 
-**[Genesis 2:7](/bible/genesis/2#v7)**  *[[8:36](https://www.youtube.com/watch?v=sswMP7Skv-4&t=516s)]*
+**[Genesis 2:7](/bible/genesis/2#v7)**  *[[8:38](https://www.youtube.com/watch?v=sswMP7Skv-4&t=518s)]*
 
 > <sup>[7](/bible/genesis/2#v7)</sup> And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 
@@ -82,7 +82,7 @@ Reading from an on-screen chart, *From Dust to Dust: The Elements That Connect U
 
 </div>
 
-**[1 Corinthians 15:47-49](/bible/1-corinthians/15#v47)**  *[[15:48](https://www.youtube.com/watch?v=sswMP7Skv-4&t=948s)]*
+**[1 Corinthians 15:47-49](/bible/1-corinthians/15#v47)**  *[[15:51](https://www.youtube.com/watch?v=sswMP7Skv-4&t=951s)]*
 
 > <sup>[47](/bible/1-corinthians/15#v47)</sup> The first man is of the earth, earthy: the second man is the Lord from heaven.
 
@@ -94,7 +94,7 @@ Reading from an on-screen chart, *From Dust to Dust: The Elements That Connect U
 
 - As we have borne the image of the earthy: we are mortal; Adam lost his immortality. We shall also bear the image of the heavenly: that is a promise from God. He is going to change our cellular structure and give us a new body, no longer this weak, frail body that has to die.
 
-**[Wisdom of Solomon 2:23-24](/bible/wisdom-of-solomon/2#v23)**  *[[17:12](https://www.youtube.com/watch?v=sswMP7Skv-4&t=1032s)]*
+**[Wisdom of Solomon 2:23-24](/bible/wisdom-of-solomon/2#v23)**  *[[17:17](https://www.youtube.com/watch?v=sswMP7Skv-4&t=1037s)]*
 
 > <sup>[23](/bible/wisdom-of-solomon/2#v23)</sup> For God created man to be immortal, and made him to be an image of his own eternity.
 
@@ -104,7 +104,7 @@ Reading from an on-screen chart, *From Dust to Dust: The Elements That Connect U
 
 - Nevertheless through envy of the devil came death into the world: and they that do hold of his side, that follow Satan's doctrine and his idolatry, are going to die with him. The only way back to immortality is to come back to the Lord. No idol can give you eternal life; not Buddha, Krishna, Vishnu, or the gods of the Egyptologists. Eternal life comes through one source: the Most High.
 
-**[John 5:21-24](/bible/john/5#v21)**  *[[18:56](https://www.youtube.com/watch?v=sswMP7Skv-4&t=1136s)]*
+**[John 5:21-24](/bible/john/5#v21)**  *[[19:00](https://www.youtube.com/watch?v=sswMP7Skv-4&t=1140s)]*
 
 > <sup>[21](/bible/john/5#v21)</sup> For as the Father raiseth up the dead, and quickeneth them; even so the Son quickeneth whom he will.
 
@@ -120,7 +120,7 @@ Reading from an on-screen chart, *From Dust to Dust: The Elements That Connect U
 
 - He that heareth my word, and believeth on him that sent me, hath everlasting life: the only way to get life is to believe on Christ and keep the commandments. That is the immortality Adam had at the beginning and lost through sin.
 
-**[2 Esdras 3:21-26](/bible/2-esdras/3#v21)**  *[[21:29](https://www.youtube.com/watch?v=sswMP7Skv-4&t=1289s)]*
+**[2 Esdras 3:21-26](/bible/2-esdras/3#v21)**  *[[21:31](https://www.youtube.com/watch?v=sswMP7Skv-4&t=1291s)]*
 
 > <sup>[21](/bible/2-esdras/3#v21)</sup> For the first Adam bearing a wicked heart transgressed, and was overcome; and so be all they that are born of him.
 >
@@ -155,13 +155,13 @@ Reading from a definition of infirmity  *[[22:15](https://www.youtube.com/watch?
 - The grain of evil seed hath been sown in the heart of Adam from the beginning, and how much ungodliness hath it brought up unto this time, and how much shall it yet bring forth until the time of threshing come. The time of threshing is when Christ returns; until then we are going to be surrounded by evil.
 - That is why you hear Bishop Yawasap and the elders say we are not trying to build a metropolis, but we are building a nation within a nation. Christ is the one who is going to correct all the wickedness and give us immortality; but while we are here, we have a job to do. It is our job to heal ourselves so that we can heal our people.
 
-**[2 Esdras 7:48](/bible/2-esdras/7#v48)**  *[[27:05](https://www.youtube.com/watch?v=sswMP7Skv-4&t=1625s)]*
+**[2 Esdras 7:48](/bible/2-esdras/7#v48)**  *[[27:10](https://www.youtube.com/watch?v=sswMP7Skv-4&t=1630s)]*
 
 > <sup>[48](/bible/2-esdras/7#v48)</sup> O thou Adam, what hast thou done? for though it was thou that sinned, thou art not fallen alone, but we all that come of thee.
 
 - O thou Adam, what hast thou done? For though it was thou that sinned, thou art not fallen alone, but we all that come of thee. Our forefathers had understanding of why we are in the condition we are in; and we furthered our own affliction by sinning against the Most High God ourselves. We made it worse, and we are continuing to make it worse as a nation of people.
 
-**[Psalms 51:5](/bible/psalms/51#v5)**  *[[27:53](https://www.youtube.com/watch?v=sswMP7Skv-4&t=1673s)]*
+**[Psalms 51:5](/bible/psalms/51#v5)**  *[[27:56](https://www.youtube.com/watch?v=sswMP7Skv-4&t=1676s)]*
 
 > <sup>[5](/bible/psalms/51#v5)</sup> Behold, I was shapen in iniquity; and in sin did my mother conceive me.
 
@@ -169,13 +169,13 @@ Reading from a definition of infirmity  *[[22:15](https://www.youtube.com/watch?
 - Shapen in iniquity is talking about the sinful nature of this flesh, which you do not have to give in to. We can overcome the things in our mind; we can overcome what we have been through; we can overcome our trauma. But it is up to us to have our mind right with the Lord in order to do so.
 - When people are convinced to go back into their old environment, that is trauma they are going back to. They feel comfortable in that traumatic state, in who they used to be; it is more comfortable to sit in your mess than to stand up and change your mind. That is why some people stay overweight: they have not conditioned their mind that I am a man of God and I am going to do something about it.
 
-**[Matthew 26:41](/bible/matthew/26#v41)**  *[[31:13](https://www.youtube.com/watch?v=sswMP7Skv-4&t=1873s)]*
+**[Matthew 26:41](/bible/matthew/26#v41)**  *[[31:17](https://www.youtube.com/watch?v=sswMP7Skv-4&t=1877s)]*
 
 > <sup>[41](/bible/matthew/26#v41)</sup> Watch and pray, that ye enter not into temptation: the spirit indeed is willing, but the flesh is weak.
 
 - Watch and pray, that ye enter not into temptation: the spirit indeed is willing, but the flesh is weak. Christ did not give a license to sin here. He is saying: I know your spirit wants to do right, but do not sleep on that flesh you are in. I know what happened when Adam fell; I know you are tempted; do not fall into the temptation. He gave us the keys.
 
-**[Romans 7:14-25](/bible/romans/7#v14)**  *[[31:54](https://www.youtube.com/watch?v=sswMP7Skv-4&t=1914s)]*
+**[Romans 7:14-25](/bible/romans/7#v14)**  *[[31:57](https://www.youtube.com/watch?v=sswMP7Skv-4&t=1917s)]*
 
 > <sup>[14](/bible/romans/7#v14)</sup> For we know that the law is spiritual: but I am carnal, sold under sin.
 
@@ -213,7 +213,7 @@ Reading from a definition of infirmity  *[[22:15](https://www.youtube.com/watch?
 >
 > <sup>[25](/bible/romans/7#v25)</sup> I thank God through Jesus Christ our Lord. So then with the mind I myself serve the law of God; but with the flesh the law of sin.
 
-**[Wisdom of Solomon 9:14-15](/bible/wisdom-of-solomon/9#v14)**  *[[38:08](https://www.youtube.com/watch?v=sswMP7Skv-4&t=2288s)]*
+**[Wisdom of Solomon 9:14-15](/bible/wisdom-of-solomon/9#v14)**  *[[38:17](https://www.youtube.com/watch?v=sswMP7Skv-4&t=2297s)]*
 
 > <sup>[14](/bible/wisdom-of-solomon/9#v14)</sup> For the thoughts of mortal men are miserable, and our devices are but uncertain.
 >
@@ -246,7 +246,7 @@ Reading from a definition of muse  *[[40:03](https://www.youtube.com/watch?v=ssw
 
 </div>
 
-**[Wisdom of Solomon 7:17-20](/bible/wisdom-of-solomon/7#v17)**  *[[42:39](https://www.youtube.com/watch?v=sswMP7Skv-4&t=2559s)]*
+**[Wisdom of Solomon 7:17-20](/bible/wisdom-of-solomon/7#v17)**  *[[43:44](https://www.youtube.com/watch?v=sswMP7Skv-4&t=2624s)]*
 
 > <sup>[17](/bible/wisdom-of-solomon/7#v17)</sup> For he hath given me certain knowledge of the things that are, namely, to know how the world was made, and the operation of the elements:
 >
@@ -256,7 +256,7 @@ Reading from a definition of muse  *[[40:03](https://www.youtube.com/watch?v=ssw
 - Solomon was not just a king; Solomon was a psychologist, and his father David was too. Go read Psalms and you will see things repeated in Proverbs that were written in Psalms. Abraham, Noah, Moses: these were the men of the Most High God, the sons of God. Stop picturing what the world painted; these men held the way of knowledge.
 - You will fall asleep reading the Bible but stay up watching TED talks about psychology, not knowing that all of that research stands on a foundation, which is the Bible.
 
-**[Baruch 3:35-37](/bible/baruch/3#v35)**  *[[45:04](https://www.youtube.com/watch?v=sswMP7Skv-4&t=2704s)]*
+**[Baruch 3:35-37](/bible/baruch/3#v35)**  *[[45:34](https://www.youtube.com/watch?v=sswMP7Skv-4&t=2734s)]*
 
 > <sup>[35](/bible/baruch/3#v35)</sup> This is our God, and there shall none other be accounted of in comparison of him
 >
@@ -268,7 +268,7 @@ Reading from a definition of muse  *[[40:03](https://www.youtube.com/watch?v=ssw
 - The nations have been trying to replicate what is in this book. At the United Nations they hand you an earpiece so every man hears in his own language; that happened at Pentecost. In Genesis 11 everybody spoke one language and the Lord confounded it. Read your Bible with new eyes; stop reading it from a place of boredom.
 - Afterward did he shew himself upon earth, and conversed with men: the Most High never came down and walked among men; this is the Son of God, Jesus the Christ. He came down and taught us the wisdom, and gave the apostles power to do what he could do for a season.
 
-**[Ecclesiasticus 40:1-8](/bible/sirach/40#v1)**  *[[48:12](https://www.youtube.com/watch?v=sswMP7Skv-4&t=2892s)]*
+**[Ecclesiasticus 40:1-8](/bible/sirach/40#v1)**  *[[48:17](https://www.youtube.com/watch?v=sswMP7Skv-4&t=2897s)]*
 
 - Great travail is created for every man, and an heavy yoke is upon the sons of Adam, from the day they go out of their mother's womb till the day that they return to the mother of all things: from birth to death. Their imagination of things to come, and the day of death, trouble their thoughts and cause fear of heart.
 
@@ -330,7 +330,7 @@ Reading from a chart of the nervous system  *[[51:48](https://www.youtube.com/wa
 
 </div>
 
-**[Luke 10:39-42](/bible/luke/10#v39)**  *[[57:08](https://www.youtube.com/watch?v=sswMP7Skv-4&t=3428s)]*
+**[Luke 10:39-42](/bible/luke/10#v39)**  *[[57:26](https://www.youtube.com/watch?v=sswMP7Skv-4&t=3446s)]*
 
 > <sup>[39](/bible/luke/10#v39)</sup> And she had a sister called Mary, which also sat at Jesus’ feet, and heard his word.
 >
@@ -407,7 +407,7 @@ Reading from an etymology of the word trauma  *[[1:07:44](https://www.youtube.co
 
 </div>
 
-**[Psalms 109:20-22](/bible/psalms/109#v20)**  *[[1:08:17](https://www.youtube.com/watch?v=sswMP7Skv-4&t=4097s)]*
+**[Psalms 109:20-22](/bible/psalms/109#v20)**  *[[1:08:30](https://www.youtube.com/watch?v=sswMP7Skv-4&t=4110s)]*
 
 > <sup>[20](/bible/psalms/109#v20)</sup> Let this be the reward of mine adversaries from the Lord, and of them that speak evil against my soul.
 >
@@ -417,13 +417,13 @@ Reading from an etymology of the word trauma  *[[1:07:44](https://www.youtube.co
 
 - David said, I am poor and needy, and my heart is wounded within me. What is David describing? Trauma. I told you these men were psychologists; they understood emotions and emotional regulation long before the modern terms existed.
 
-**[Proverbs 15:13](/bible/proverbs/15#v13)**  *[[1:09:48](https://www.youtube.com/watch?v=sswMP7Skv-4&t=4188s)]*
+**[Proverbs 15:13](/bible/proverbs/15#v13)**  *[[1:09:51](https://www.youtube.com/watch?v=sswMP7Skv-4&t=4191s)]*
 
 > <sup>[13](/bible/proverbs/15#v13)</sup> A merry heart maketh a cheerful countenance: but by sorrow of the heart the spirit is broken.
 
 - By sorrow of the heart the spirit is broken. A broken spirit: that is trauma.
 
-**[Psalms 34:18](/bible/psalms/34#v18)**  *[[1:10:10](https://www.youtube.com/watch?v=sswMP7Skv-4&t=4210s)]*
+**[Psalms 34:18](/bible/psalms/34#v18)**  *[[1:10:15](https://www.youtube.com/watch?v=sswMP7Skv-4&t=4215s)]*
 
 > <sup>[18](/bible/psalms/34#v18)</sup> The Lord is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.
 
@@ -457,7 +457,7 @@ Reading from a PDF from Prevent Child Abuse America on the adverse childhood exp
 
 </div>
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[1:24:01](https://www.youtube.com/watch?v=sswMP7Skv-4&t=5041s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[1:24:03](https://www.youtube.com/watch?v=sswMP7Skv-4&t=5043s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 
@@ -581,13 +581,13 @@ Reading from *Trauma Letters*  *[[1:33:36](https://www.youtube.com/watch?v=sswMP
 
 </div>
 
-**[1 Maccabees 3:43](/bible/1-maccabees/3#v43)**  *[[1:35:39](https://www.youtube.com/watch?v=sswMP7Skv-4&t=5739s)]*
+**[1 Maccabees 3:43](/bible/1-maccabees/3#v43)**  *[[1:35:46](https://www.youtube.com/watch?v=sswMP7Skv-4&t=5746s)]*
 
 > <sup>[43](/bible/1-maccabees/3#v43)</sup> They said one to another, Let us restore the decayed fortune of our people, and let us fight for our people and the sanctuary.
 
 - They said one to another, Let us restore the decayed estate of our people, and let us fight for our people. That is our mission, brothers: we have to restore the decayed state of our people. That is why we have to learn this terminology, learn the word of God, apply it to our lives, and go out and teach our people.
 
-**[Jeremiah 2:21](/bible/jeremiah/2#v21)**  *[[1:36:14](https://www.youtube.com/watch?v=sswMP7Skv-4&t=5774s)]*
+**[Jeremiah 2:21](/bible/jeremiah/2#v21)**  *[[1:36:35](https://www.youtube.com/watch?v=sswMP7Skv-4&t=5795s)]*
 
 > <sup>[21](/bible/jeremiah/2#v21)</sup> Yet I had planted thee a noble vine, wholly a right seed: how then art thou turned into the degenerate plant of a strange vine unto me?
 
@@ -635,7 +635,7 @@ Reading from a page titled "Born into a Curse: Understanding Generational Bondag
 
 </div>
 
-**[Deuteronomy 28:65-67](/bible/deuteronomy/28#v65)**  *[[1:41:17](https://www.youtube.com/watch?v=sswMP7Skv-4&t=6077s)]*
+**[Deuteronomy 28:65-67](/bible/deuteronomy/28#v65)**  *[[1:41:24](https://www.youtube.com/watch?v=sswMP7Skv-4&t=6084s)]*
 
 - Among these nations shalt thou find no ease; but the Lord shall give thee there a trembling heart, and failing of eyes, and sorrow of mind. What is a trembling heart? Trauma, a wounded heart. Sorrow of mind: constant depression and anxiety. The code switching alone: I have to be one way at work, then decompress before I walk through my own door so my wife and children do not feel the effects of what I endured all day.
 
@@ -653,7 +653,7 @@ Reading from a page titled "Born into a Curse: Understanding Generational Bondag
 
 <div class="reading">
 
-Reading from a definition of intergenerational trauma  *[[1:46:26](https://www.youtube.com/watch?v=sswMP7Skv-4&t=6386s)]*
+Reading from a definition of intergenerational trauma  *[[1:46:28](https://www.youtube.com/watch?v=sswMP7Skv-4&t=6388s)]*
 
 > Intergenerational trauma, also called transgenerational or generational trauma, is the transmission of the psychological and physiological effects of trauma from one generation to the next.
 
@@ -667,13 +667,13 @@ Reading from a definition of intergenerational trauma  *[[1:46:26](https://www.y
 
 </div>
 
-**[Exodus 20:5](/bible/exodus/20#v5)**  *[[1:47:37](https://www.youtube.com/watch?v=sswMP7Skv-4&t=6457s)]*
+**[Exodus 20:5](/bible/exodus/20#v5)**  *[[1:48:04](https://www.youtube.com/watch?v=sswMP7Skv-4&t=6484s)]*
 
 > <sup>[5](/bible/exodus/20#v5)</sup> Thou shalt not bow down thyself to them, nor serve them: for I the Lord thy God am a jealous God, visiting the iniquity of the fathers upon the children unto the third and fourth generation of them that hate me;
 
 - Visiting the iniquity of the fathers upon the children unto the third and fourth generation of them that hate me. What is that called? Intergenerational trauma: those conditions pass down generation after generation. And that is why the Willie Lynch letter said the cycle would continue unless a phenomenon occurs; that phenomenon is repentance and the knowledge of who you are as an Israelite.
 
-**[John 9:1-2](/bible/john/9#v1)**  *[[1:48:40](https://www.youtube.com/watch?v=sswMP7Skv-4&t=6520s)]*
+**[John 9:1-2](/bible/john/9#v1)**  *[[1:48:47](https://www.youtube.com/watch?v=sswMP7Skv-4&t=6527s)]*
 
 > <sup>[1](/bible/john/9#v1)</sup> And as Jesus passed by, he saw a man which was blind from his birth.
 >
@@ -682,7 +682,7 @@ Reading from a definition of intergenerational trauma  *[[1:46:26](https://www.y
 - The disciples asked, Master, who did sin, this man, or his parents, that he was born blind? Why would they ask that? These were not ignorant fishermen; these men had the wisdom of God. They understood epigenetics; they understood intergenerational trauma; they understood Deuteronomy 28. These men were psychologists.
 - Does that not light a fire under you? Your forefathers were the greatest men on earth and we descend from them. There is nothing we cannot do and no knowledge we cannot learn. We have to change our mindset, brothers.
 
-**[Ezekiel 18:1-3](/bible/ezekiel/18#v1)**  *[[1:50:06](https://www.youtube.com/watch?v=sswMP7Skv-4&t=6606s)]*
+**[Ezekiel 18:1-3](/bible/ezekiel/18#v1)**  *[[1:50:17](https://www.youtube.com/watch?v=sswMP7Skv-4&t=6617s)]*
 
 > <sup>[1](/bible/ezekiel/18#v1)</sup> The word of the Lord came unto me again, saying,
 >
@@ -707,7 +707,7 @@ Reading from a definition of intergenerational trauma  *[[1:46:26](https://www.y
 
 <div class="reading">
 
-Reading from the Benson commentary, on Ezekiel 18:2  *[[1:50:35](https://www.youtube.com/watch?v=sswMP7Skv-4&t=6635s)]*
+Reading from the Benson commentary, on Ezekiel 18:2  *[[1:50:36](https://www.youtube.com/watch?v=sswMP7Skv-4&t=6636s)]*
 
 > The fathers have eaten sour grapes, and the children's teeth are set on edge. The present generation is punished for the offenses committed by their forefathers, particularly for the sins committed in the time of Manasseh, king of Judah. See 2 Kings 23:26, Jeremiah 15:4. The Jews were very prone to plead their innocence, however great their crimes were.
 
@@ -715,7 +715,7 @@ Reading from the Benson commentary, on Ezekiel 18:2  *[[1:50:35](https://www.you
 
 </div>
 
-**[Matthew 9:11-13](/bible/matthew/9#v11)**  *[[1:53:20](https://www.youtube.com/watch?v=sswMP7Skv-4&t=6800s)]*
+**[Matthew 9:11-13](/bible/matthew/9#v11)**  *[[1:53:29](https://www.youtube.com/watch?v=sswMP7Skv-4&t=6809s)]*
 
 > <sup>[11](/bible/matthew/9#v11)</sup> And when the Pharisees saw it, they said unto his disciples, Why eateth your Master with publicans and sinners?
 >
@@ -735,7 +735,7 @@ Reading from a slide on the brain's reward system  *[[1:54:30](https://www.youtu
 
 </div>
 
-**[Hebrews 11:24-25](/bible/hebrews/11#v24)**  *[[1:55:28](https://www.youtube.com/watch?v=sswMP7Skv-4&t=6928s)]*
+**[Hebrews 11:24-25](/bible/hebrews/11#v24)**  *[[1:55:35](https://www.youtube.com/watch?v=sswMP7Skv-4&t=6935s)]*
 
 > <sup>[24](/bible/hebrews/11#v24)</sup> By faith Moses, when he was come to years, refused to be called the son of Pharaoh’s daughter;
 >
@@ -743,7 +743,7 @@ Reading from a slide on the brain's reward system  *[[1:54:30](https://www.youtu
 
 - Moses chose rather to suffer affliction with the people of God than to enjoy the pleasures of sin for a season. Because you grew up in a world of sin, your pleasures are in sin; your dopamine hits come from things that are against God. But the brain is not static: it can form new ideas and change habits. You control it.
 
-**[Romans 7:7-8](/bible/romans/7#v7)**  *[[1:56:27](https://www.youtube.com/watch?v=sswMP7Skv-4&t=6987s)]*
+**[Romans 7:7-8](/bible/romans/7#v7)**  *[[1:56:35](https://www.youtube.com/watch?v=sswMP7Skv-4&t=6995s)]*
 
 > <sup>[7](/bible/romans/7#v7)</sup> What shall we say then? Is the law sin? God forbid. Nay, I had not known sin, but by the law: for I had not known lust, except the law had said, Thou shalt not covet.
 
@@ -767,7 +767,7 @@ Reading from a definition of concupiscence  *[[1:57:37](https://www.youtube.com/
 
 </div>
 
-**[Ecclesiasticus 23:16-17](/bible/sirach/23#v16)**  *[[1:58:16](https://www.youtube.com/watch?v=sswMP7Skv-4&t=7096s)]*
+**[Ecclesiasticus 23:16-17](/bible/sirach/23#v16)**  *[[1:58:28](https://www.youtube.com/watch?v=sswMP7Skv-4&t=7108s)]*
 
 > <sup>[16](/bible/sirach/23#v16)</sup> Two sorts of men multiply sin, and the third will bring wrath: a hot mind is as a burning fire, it will never be quenched till it be consumed: a fornicator in the body of his flesh will never cease till he hath kindled a fire.
 
@@ -775,7 +775,7 @@ Reading from a definition of concupiscence  *[[1:57:37](https://www.youtube.com/
 
 > <sup>[17](/bible/sirach/23#v17)</sup> All bread is sweet to a whoremonger, he will not leave off till he die.
 
-**[Hebrews 3:13](/bible/hebrews/3#v13)**  *[[2:00:03](https://www.youtube.com/watch?v=sswMP7Skv-4&t=7203s)]*
+**[Hebrews 3:13](/bible/hebrews/3#v13)**  *[[2:00:10](https://www.youtube.com/watch?v=sswMP7Skv-4&t=7210s)]*
 
 > <sup>[13](/bible/hebrews/3#v13)</sup> But exhort one another daily, while it is called To day; lest any of you be hardened through the deceitfulness of sin.
 
@@ -791,7 +791,7 @@ Reading from a psychological note, its source not named ("I ain't going to tell 
 
 </div>
 
-**[Ecclesiasticus 27:12](/bible/sirach/27#v12)**  *[[2:01:20](https://www.youtube.com/watch?v=sswMP7Skv-4&t=7280s)]*
+**[Ecclesiasticus 27:12](/bible/sirach/27#v12)**  *[[2:01:25](https://www.youtube.com/watch?v=sswMP7Skv-4&t=7285s)]*
 
 > <sup>[12](/bible/sirach/27#v12)</sup> If thou be among the indiscreet, observe the time; but be continually among men of understanding.
 
@@ -832,7 +832,7 @@ Reading from a note on the psychological concept of neuroplasticity  *[[2:04:39]
 
 </div>
 
-**[Romans 12:1-2](/bible/romans/12#v1)**  *[[2:05:24](https://www.youtube.com/watch?v=sswMP7Skv-4&t=7524s)]*
+**[Romans 12:1-2](/bible/romans/12#v1)**  *[[2:05:26](https://www.youtube.com/watch?v=sswMP7Skv-4&t=7526s)]*
 
 > <sup>[1](/bible/romans/12#v1)</sup> I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.
 >
@@ -842,7 +842,7 @@ Reading from a note on the psychological concept of neuroplasticity  *[[2:04:39]
 - So who is going to tell you that you cannot change, when God says you can? You are an Israelite; God gave you the commandments and sent his Son to die for you.
 - Stop saying you cannot lose the weight, you cannot get in shape, you cannot stop the sin. You can do it, thus saith the Lord. And Esau knows you can change; that is why he tells our people and our children, you cannot do it, that the sciences and law and medicine are not for you. They are for the Israelites, because our forefathers held this knowledge first.
 
-**[Ephesians 3:16-19](/bible/ephesians/3#v16)**  *[[2:07:41](https://www.youtube.com/watch?v=sswMP7Skv-4&t=7661s)]*
+**[Ephesians 3:16-19](/bible/ephesians/3#v16)**  *[[2:07:50](https://www.youtube.com/watch?v=sswMP7Skv-4&t=7670s)]*
 
 > <sup>[16](/bible/ephesians/3#v16)</sup> That he would grant you, according to the riches of his glory, to be strengthened with might by his Spirit in the inner man;
 
@@ -856,7 +856,7 @@ Reading from a note on the psychological concept of neuroplasticity  *[[2:04:39]
 
 - That ye might be filled with all the fulness of God: that deletes depression and anxiety. I do not sit around depressed anymore; I know who is in control of my steps, I understand what God called me to do, and I know I have brothers that love and care for me. When they correct me, I know it is not coming from a place of malice. But if you have not rewired your mind to believe that these are the men of God, every correction will send you right back into the old rut and the old excuses.
 
-**[Ephesians 4:22-27](/bible/ephesians/4#v22)**  *[[2:09:23](https://www.youtube.com/watch?v=sswMP7Skv-4&t=7763s)]*
+**[Ephesians 4:22-27](/bible/ephesians/4#v22)**  *[[2:09:35](https://www.youtube.com/watch?v=sswMP7Skv-4&t=7775s)]*
 
 > <sup>[22](/bible/ephesians/4#v22)</sup> That ye put off concerning the former conversation the old man, which is corrupt according to the deceitful lusts;
 >
@@ -875,20 +875,20 @@ Reading from a note on the psychological concept of neuroplasticity  *[[2:04:39]
 - Neither give place to the devil: that is the trauma. Satan can only use what is within you; if you deal with it, he cannot use it. He will whisper the old thoughts: see how they treat you, they never liked you, all of that. Wait a minute: when we paid your rent, was that hate? When we kept your kids for a week while your wife was in the hospital, was that hate? No; that is the same traumatic record replaying. The Lord said forgive. You have to let it go.
 - So the first key to rewiring the brain is repentance. The second is meditation in God's word.
 
-**[Joshua 1:8](/bible/joshua/1#v8)**  *[[2:11:27](https://www.youtube.com/watch?v=sswMP7Skv-4&t=7887s)]*
+**[Joshua 1:8](/bible/joshua/1#v8)**  *[[2:11:33](https://www.youtube.com/watch?v=sswMP7Skv-4&t=7893s)]*
 
 > <sup>[8](/bible/joshua/1#v8)</sup> This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein: for then thou shalt make thy way prosperous, and then thou shalt have good success.
 
 - This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night. For then thou shalt make thy way prosperous: we think that is money; the Lord is saying you are going to change your mind and live a better life.
 - We put our children through the same ACEs we went through and then want them to change; we have to give them an example of what change looks like, so the next generation has the tools and does not fall into what we fell into. We protect our daughters and our sons. We are a family in here.
 
-**[Psalms 119:48](/bible/psalms/119#v48)**  *[[2:12:40](https://www.youtube.com/watch?v=sswMP7Skv-4&t=7960s)]*
+**[Psalms 119:48](/bible/psalms/119#v48)**  *[[2:12:52](https://www.youtube.com/watch?v=sswMP7Skv-4&t=7972s)]*
 
 > <sup>[48](/bible/psalms/119#v48)</sup> My hands also will I lift up unto thy commandments, which I have loved; and I will meditate in thy statutes.
 
 - My hands also will I lift up unto thy commandments, which I have loved; and I will meditate in thy statutes. Where is the meditation? In the statutes.
 
-**[Ecclesiasticus 6:37](/bible/sirach/6#v37)**  *[[2:13:06](https://www.youtube.com/watch?v=sswMP7Skv-4&t=7986s)]*
+**[Ecclesiasticus 6:37](/bible/sirach/6#v37)**  *[[2:13:09](https://www.youtube.com/watch?v=sswMP7Skv-4&t=7989s)]*
 
 > <sup>[37](/bible/sirach/6#v37)</sup> Let thy mind be upon the ordinances of the Lord and meditate continually in his commandments: he shall establish thine heart, and give thee wisdom at thine owns desire.
 
@@ -900,7 +900,7 @@ Reading from a note on the psychological concept of neuroplasticity  *[[2:04:39]
 
 - Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee. Why is your mind at peace? Because you trust in the Lord.
 
-**[Isaiah 28:10-12](/bible/isaiah/28#v10)**  *[[2:14:01](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8041s)]*
+**[Isaiah 28:10-12](/bible/isaiah/28#v10)**  *[[2:14:16](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8056s)]*
 
 > <sup>[10](/bible/isaiah/28#v10)</sup> For precept must be upon precept, precept upon precept; line upon line, line upon line; here a little, and there a little:
 >
@@ -909,14 +909,14 @@ Reading from a note on the psychological concept of neuroplasticity  *[[2:04:39]
 - Precept must be upon precept, line upon line, here a little, and there a little. This is the rest wherewith ye may cause the weary to rest; and this is the refreshing. What is the refreshing, brothers? Precept upon precept.
 - So David said it, Isaiah said it, Sirach said it, Joshua said it. What were these men, by definition, in today's terms? Psychologists, therapists, counselors. They knew how to heal their people, and we must develop the same skill: find out what makes our people tick, and help them heal from it.
 
-**[Wisdom of Solomon 16:12](/bible/wisdom-of-solomon/16#v12)**  *[[2:15:07](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8107s)]*
+**[Wisdom of Solomon 16:12](/bible/wisdom-of-solomon/16#v12)**  *[[2:15:08](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8108s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/16#v12)</sup> For it was neither herb, nor mollifying plaister, that restored them to health: but thy word, O Lord, which healeth all things.
 
 - It was neither herb, nor mollifying plaister, that restored them to health: but thy word, O Lord, which healeth all things. We have been sedated with medication and weed and antidepressants, but the whole time the key to breaking this trauma has been the Bible, the laws of God.
 - The Most High put it on the spirit of Bishop Nathanyel to see it in the scriptures and bring it to the body: Revelation 14:12, keep the commandments of God and the faith of Jesus. The bishops taught the deacons, the deacons the captains, the captains the officers, the officers the soldiers, the soldiers the men, and the men their wives and children, and we take our kingdom back. That has been the solution the whole time.
 
-**[Ecclesiasticus 30:21-23](/bible/sirach/30#v21)**  *[[2:16:25](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8185s)]*
+**[Ecclesiasticus 30:21-23](/bible/sirach/30#v21)**  *[[2:16:36](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8196s)]*
 
 > <sup>[21](/bible/sirach/30#v21)</sup> Give not over thy mind to heaviness, and afflict not thyself in thine own counsel.
 
@@ -978,7 +978,7 @@ Reading from the same book excerpt, its psychological note  *[[2:21:55](https://
 
 </div>
 
-**[Ecclesiasticus 38:17-21](/bible/sirach/38#v17)**  *[[2:22:39](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8559s)]*
+**[Ecclesiasticus 38:17-21](/bible/sirach/38#v17)**  *[[2:22:51](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8571s)]*
 
 > <sup>[17](/bible/sirach/38#v17)</sup> Weep bitterly, and make great moan, and use lamentation, as he is worthy, and that a day or two, lest thou be evil spoken of: and then comfort thyself for thy heaviness.
 
@@ -996,13 +996,13 @@ Reading from the same book excerpt, its psychological note  *[[2:21:55](https://
 
 > <sup>[21](/bible/sirach/38#v21)</sup> Forget it not, for there is no turning again: thou shalt not do him good, but hurt thyself.
 
-**[Hebrews 11:6](/bible/hebrews/11#v6)**  *[[2:24:20](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8660s)]*
+**[Hebrews 11:6](/bible/hebrews/11#v6)**  *[[2:24:23](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8663s)]*
 
 > <sup>[6](/bible/hebrews/11#v6)</sup> But without faith it is impossible to please him: for he that cometh to God must believe that he is, and that he is a rewarder of them that diligently seek him.
 
 - Without faith it is impossible to please him: he that cometh to God must believe that he is, and that he is a rewarder of them that diligently seek him. Believe that he is, meaning that he can heal you from your past and from your trauma.
 
-**[Luke 17:5](/bible/luke/17#v5)**  *[[2:24:48](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8688s)]*
+**[Luke 17:5](/bible/luke/17#v5)**  *[[2:25:01](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8701s)]*
 
 > <sup>[5](/bible/luke/17#v5)</sup> And the apostles said unto the Lord, Increase our faith.
 
@@ -1014,19 +1014,19 @@ Reading from the same book excerpt, its psychological note  *[[2:21:55](https://
 
 - So then faith cometh by hearing, and hearing by the word of God. That is how you build the faith.
 
-**[Matthew 17:21](/bible/matthew/17#v21)**  *[[2:26:00](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8760s)]*
+**[Matthew 17:21](/bible/matthew/17#v21)**  *[[2:26:03](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8763s)]*
 
 > <sup>[21](/bible/matthew/17#v21)</sup> Howbeit this kind goeth not out but by prayer and fasting.
 
 - Howbeit this kind goeth not out but by prayer and fasting. That is the only way to get rid of certain demons: believe his word, meditate in his word, change your mind according to his word, and fast.
 
-**[James 5:16](/bible/james/5#v16)**  *[[2:26:36](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8796s)]*
+**[James 5:16](/bible/james/5#v16)**  *[[2:26:46](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8806s)]*
 
 > <sup>[16](/bible/james/5#v16)</sup> Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.
 
 - Now one you might not have expected: fellowshipping. Confess your faults one to another, and pray one for another, that ye may be healed. Not to yourself: to one another. If you want real healing, you need brothers around, people you trust, and the prayer of the righteous, for the effectual fervent prayer of a righteous man availeth much. You underestimate the power of unity.
 
-**[Ephesians 4:3-6](/bible/ephesians/4#v3)**  *[[2:27:09](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8829s)]*
+**[Ephesians 4:3-6](/bible/ephesians/4#v3)**  *[[2:27:23](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8843s)]*
 
 > <sup>[3](/bible/ephesians/4#v3)</sup> Endeavouring to keep the unity of the Spirit in the bond of peace.
 
@@ -1038,7 +1038,7 @@ Reading from the same book excerpt, its psychological note  *[[2:21:55](https://
 >
 > <sup>[6](/bible/ephesians/4#v6)</sup> One God and Father of all, who is above all, and through all, and in you all.
 
-**[Hebrews 10:24-25](/bible/hebrews/10#v24)**  *[[2:28:00](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8880s)]*
+**[Hebrews 10:24-25](/bible/hebrews/10#v24)**  *[[2:28:03](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8883s)]*
 
 > <sup>[24](/bible/hebrews/10#v24)</sup> And let us consider one another to provoke unto love and to good works:
 >
@@ -1047,7 +1047,7 @@ Reading from the same book excerpt, its psychological note  *[[2:21:55](https://
 - Let us consider one another to provoke unto love and to good works. When you come around the body, you get provoked to love and good works; you do not have time to sit back and pine away in your existence, because you have brothers and sisters exhorting you.
 - Not forsaking the assembling of ourselves together: stop missing the Sabbath, the new moon, the study circle, the Friday night fellowship. Be among these men willingly and sincerely; be sincere about your healing journey, because a lot of us have not yet healed. And so much the more as ye see the day approaching: a day is coming when we will have to lay our lives down for the Son of God, and if you cannot build with your brothers now, you will have no foundation in that day.
 
-**[1 Corinthians 15:49-53](/bible/1-corinthians/15#v49)**  *[[2:29:47](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8987s)]*
+**[1 Corinthians 15:49-53](/bible/1-corinthians/15#v49)**  *[[2:29:54](https://www.youtube.com/watch?v=sswMP7Skv-4&t=8994s)]*
 
 - Flesh and blood cannot inherit the kingdom of God; neither doth corruption inherit incorruption. What we are in now is corruption, and the Lord is going to change this nervous system.
 
@@ -1063,7 +1063,7 @@ Reading from the same book excerpt, its psychological note  *[[2:21:55](https://
 >
 > <sup>[53](/bible/1-corinthians/15#v53)</sup> For this corruptible must put on incorruption, and this mortal must put on immortality.
 
-**[Philippians 3:20-21](/bible/philippians/3#v20)**  *[[2:31:11](https://www.youtube.com/watch?v=sswMP7Skv-4&t=9071s)]*
+**[Philippians 3:20-21](/bible/philippians/3#v20)**  *[[2:31:23](https://www.youtube.com/watch?v=sswMP7Skv-4&t=9083s)]*
 
 > <sup>[20](/bible/philippians/3#v20)</sup> For our conversation is in heaven; from whence also we look for the Saviour, the Lord Jesus Christ:
 >
@@ -1073,7 +1073,7 @@ Reading from the same book excerpt, its psychological note  *[[2:21:55](https://
 
 - According to the working whereby he is able even to subdue all things unto himself: his power is so great that he is going to give us a piece of it, and there will be no traumatic hesitation left in the mind; the old record is gone.
 
-**[Hebrews 8:10-11](/bible/hebrews/8#v10)**  *[[2:32:32](https://www.youtube.com/watch?v=sswMP7Skv-4&t=9152s)]*
+**[Hebrews 8:10-11](/bible/hebrews/8#v10)**  *[[2:32:43](https://www.youtube.com/watch?v=sswMP7Skv-4&t=9163s)]*
 
 > <sup>[10](/bible/hebrews/8#v10)</sup> For this is the covenant that I will make with the house of Israel after those days, saith the Lord; I will put my laws into their mind, and write them in their hearts: and I will be to them a God, and they shall be to me a people:
 
@@ -1081,7 +1081,7 @@ Reading from the same book excerpt, its psychological note  *[[2:21:55](https://
 
 > <sup>[11](/bible/hebrews/8#v11)</sup> And they shall not teach every man his neighbour, and every man his brother, saying, Know the Lord: for all shall know me, from the least to the greatest.
 
-**[Ezekiel 36:24-28](/bible/ezekiel/36#v24)**  *[[2:33:41](https://www.youtube.com/watch?v=sswMP7Skv-4&t=9221s)]*
+**[Ezekiel 36:24-28](/bible/ezekiel/36#v24)**  *[[2:33:52](https://www.youtube.com/watch?v=sswMP7Skv-4&t=9232s)]*
 
 > <sup>[24](/bible/ezekiel/36#v24)</sup> For I will take you from among the heathen, and gather you out of all countries, and will bring you into your own land.
 >

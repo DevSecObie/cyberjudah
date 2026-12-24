@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "christ", "edom-esau", "false
 
 ## Scriptures Opened
 
-**[Lamentations 5:1](/bible/lamentations/5#v1)**  *[[15:57](https://www.youtube.com/watch?v=e51lFpTuIds&t=957s)]*
+**[Lamentations 5:1](/bible/lamentations/5#v1)**  *[[16:10](https://www.youtube.com/watch?v=e51lFpTuIds&t=970s)]*
 
 > <sup>[1](/bible/lamentations/5#v1)</sup> Remember, O Lord, what is come upon us: consider, and behold our reproach.
 
@@ -42,14 +42,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "christ", "edom-esau", "false
 
 *[[20:31](https://www.youtube.com/watch?v=e51lFpTuIds&t=1231s)]* **In The News: Video of a federal agent shooting a woman in her car during an ICE operation, after claims she obstructed agents.** — The rage is natural, but a soldier must not entangle himself with the affairs of this life. Israel was sent to teach, not to protest.
 
-**[2 Timothy 2:3](/bible/2-timothy/2#v3)**  *[[22:17](https://www.youtube.com/watch?v=e51lFpTuIds&t=1337s)]*
+**[2 Timothy 2:3](/bible/2-timothy/2#v3)**  *[[22:41](https://www.youtube.com/watch?v=e51lFpTuIds&t=1361s)]*
 
 > <sup>[3](/bible/2-timothy/2#v3)</sup> Thou therefore endure hardness, as a good soldier of Jesus Christ.
 
 - No man that warreth entangleth himself with the affairs of this life. Israel is called to please God by teaching, not by fighting over immigration.
 
 
-**[Isaiah 19:1](/bible/isaiah/19#v1)**  *[[24:12](https://www.youtube.com/watch?v=e51lFpTuIds&t=1452s)]*
+**[Isaiah 19:1](/bible/isaiah/19#v1)**  *[[24:56](https://www.youtube.com/watch?v=e51lFpTuIds&t=1496s)]*
 
 > <sup>[1](/bible/isaiah/19#v1)</sup> The burden of Egypt. Behold, the Lord rideth upon a swift cloud, and shall come into Egypt: and the idols of Egypt shall be moved at his presence, and the heart of Egypt shall melt in the midst of it.
 
@@ -66,7 +66,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "christ", "edom-esau", "false
 
 *[[30:18](https://www.youtube.com/watch?v=e51lFpTuIds&t=1818s)]* **In The News: A Young Turks host asks where the American patriots are who promised to fight a tyrannical government.** — Isaiah 19:2 is unfolding: Egyptian against Egyptian and city against city. Israel has been warning of it week after week.
 
-**[Revelation 13:11](/bible/revelation/13#v11)**  *[[32:04](https://www.youtube.com/watch?v=e51lFpTuIds&t=1924s)]*
+**[Revelation 13:11](/bible/revelation/13#v11)**  *[[32:47](https://www.youtube.com/watch?v=e51lFpTuIds&t=1967s)]*
 
 > <sup>[11](/bible/revelation/13#v11)</sup> And I beheld another beast coming up out of the earth; and he had two horns like a lamb, and he spake as a dragon.
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "christ", "edom-esau", "false
 - He maketh fire come down from heaven in the sight of men, as at Hiroshima and Nagasaki.
 
 
-**[Revelation 13:14](/bible/revelation/13#v14)**  *[[38:15](https://www.youtube.com/watch?v=e51lFpTuIds&t=2295s)]*
+**[Revelation 13:14](/bible/revelation/13#v14)**  *[[38:16](https://www.youtube.com/watch?v=e51lFpTuIds&t=2296s)]*
 
 > <sup>[14](/bible/revelation/13#v14)</sup> And deceiveth them that dwell on the earth by the means of those miracles which he had power to do in the sight of the beast; saying to them that dwell on the earth, that they should make an image to the beast, which had the wound by a sword, and did live.
 
@@ -104,7 +104,7 @@ Reading from *In the Pillory: Tale of the Borgia Pope* · read by Captain Uri  *
 
 <div class="reading">
 
-Reading from the Wikipedia article *Head of Christ* · read by Captain Uri  *[[41:58](https://www.youtube.com/watch?v=e51lFpTuIds&t=2518s)]*
+Reading from the Wikipedia article *Head of Christ* · read by Captain Uri  *[[42:00](https://www.youtube.com/watch?v=e51lFpTuIds&t=2520s)]*
 
 > Head of Christ. This article is about Sallman's portrait.
 
@@ -124,7 +124,7 @@ Reading from the Wikipedia article *Head of Christ* · read by Captain Uri  *[[4
 
 </div>
 
-**[Revelation 13:16](/bible/revelation/13#v16)**  *[[48:29](https://www.youtube.com/watch?v=e51lFpTuIds&t=2909s)]*
+**[Revelation 13:16](/bible/revelation/13#v16)**  *[[48:17](https://www.youtube.com/watch?v=e51lFpTuIds&t=2897s)]*
 
 > <sup>[16](/bible/revelation/13#v16)</sup> And he causeth all, both small and great, rich and poor, free and bond, to receive a mark in their right hand, or in their foreheads:
 
@@ -147,7 +147,7 @@ Reading from the Wikipedia article *Head of Christ* · read by Captain Uri  *[[4
 
 <div class="reading">
 
-Reading from an article, "US sanctions on special reporter Francesca Albanese threatened human rights system: UN experts" · read by Captain Uri  *[[54:00](https://www.youtube.com/watch?v=e51lFpTuIds&t=3240s)]*
+Reading from an article, "US sanctions on special reporter Francesca Albanese threatened human rights system: UN experts" · read by Captain Uri  *[[54:12](https://www.youtube.com/watch?v=e51lFpTuIds&t=3252s)]*
 
 > UN human rights experts today expressed their continued support for human rights principles and fundamental standards that underpin international human rights and humanitarian law and condemn the United States decision to impose sanctions on the UN special reporter on human rights in the occupied Palestinian territories, Francesca Albanese. They issued the following statement.
 
@@ -157,7 +157,7 @@ Reading from an article, "US sanctions on special reporter Francesca Albanese th
 
 </div>
 
-**[Acts 4:18](/bible/acts/4#v18)**  *[[56:38](https://www.youtube.com/watch?v=e51lFpTuIds&t=3398s)]*
+**[Acts 4:18](/bible/acts/4#v18)**  *[[56:59](https://www.youtube.com/watch?v=e51lFpTuIds&t=3419s)]*
 
 > <sup>[18](/bible/acts/4#v18)</sup> And they called them, and commanded them not to speak at all nor teach in the name of Jesus.
 
@@ -209,7 +209,7 @@ Reading from a Google search on Christian Zionism · read by Captain Uri  *[[1:0
 
 *[[1:06:38](https://www.youtube.com/watch?v=e51lFpTuIds&t=3998s)]* **In The News: Pastors preaching support for the war and praying for the mosque on the Temple Mount to fall.** — Many false prophets shall rise. Christianity is the religion of Edom.
 
-**[Galatians 1:6](/bible/galatians/1#v6)**  *[[1:07:28](https://www.youtube.com/watch?v=e51lFpTuIds&t=4048s)]*
+**[Galatians 1:6](/bible/galatians/1#v6)**  *[[1:07:41](https://www.youtube.com/watch?v=e51lFpTuIds&t=4061s)]*
 
 > <sup>[6](/bible/galatians/1#v6)</sup> I marvel that ye are so soon removed from him that called you into the grace of Christ unto another gospel:
 
@@ -224,7 +224,7 @@ Reading from a Google search on Christian Zionism · read by Captain Uri  *[[1:0
 
 <div class="reading">
 
-Reading from *A History of the Jews* by Solomon Grayzel, published 1968 · read by Captain Uri  *[[1:12:39](https://www.youtube.com/watch?v=e51lFpTuIds&t=4359s)]*
+Reading from *A History of the Jews* by Solomon Grayzel, published 1968 · read by Captain Uri  *[[1:12:52](https://www.youtube.com/watch?v=e51lFpTuIds&t=4372s)]*
 
 > The results of Paul's teachings. It is not what happened to Paul personally that is important, but rather what happened to Paul's teachings. Even while he lived, ample evidence proves that the people to whom he preached had misunderstood him. He had spoken in terms of high and noble idealism, of charity, of personal righteousness. He urged men to believe in Jesus firmly and, believing in so perfect an example of godly living, begin to lead a godly life themselves. Such righteous people could have no difficulty in meeting the awful day of God's judgment. They would surely survive it. And when the day of resurrection came, such people would surely be permitted to live again and forever. But most of the people who listened to Paul remembered only the connection between believing in Jesus and meriting God's mercy and ultimate resurrection.
 
@@ -258,14 +258,14 @@ Reading from an on-screen caption on a video · read by Captain Uri  *[[1:15:39]
 
 </div>
 
-**[Matthew 24:11](/bible/matthew/24#v11)**  *[[1:17:20](https://www.youtube.com/watch?v=e51lFpTuIds&t=4640s)]*
+**[Matthew 24:11](/bible/matthew/24#v11)**  *[[1:17:43](https://www.youtube.com/watch?v=e51lFpTuIds&t=4663s)]*
 
 > <sup>[11](/bible/matthew/24#v11)</sup> And many false prophets shall rise, and shall deceive many.
 
 - Many false prophets shall rise and deceive many. Pastors are paid to preach Israel's cause and pray for the mosque to fall.
 
 
-**[Ezekiel 35:2](/bible/ezekiel/35#v2)**  *[[1:22:57](https://www.youtube.com/watch?v=e51lFpTuIds&t=4977s)]*
+**[Ezekiel 35:2](/bible/ezekiel/35#v2)**  *[[1:22:38](https://www.youtube.com/watch?v=e51lFpTuIds&t=4958s)]*
 
 > <sup>[2](/bible/ezekiel/35#v2)</sup> Son of man, set thy face against mount Seir, and prophesy against it,
 
@@ -300,7 +300,7 @@ Reading from an on-screen definition of Idumea · read by Captain Uri  *[[1:37:2
 
 </div>
 
-**[Ezekiel 36:5](/bible/ezekiel/36#v5)**  *[[1:38:45](https://www.youtube.com/watch?v=e51lFpTuIds&t=5925s)]*
+**[Ezekiel 36:5](/bible/ezekiel/36#v5)**  *[[1:38:47](https://www.youtube.com/watch?v=e51lFpTuIds&t=5927s)]*
 
 > <sup>[5](/bible/ezekiel/36#v5)</sup> Therefore thus saith the Lord God; Surely in the fire of my jealousy have I spoken against the residue of the heathen, and against all Idumea, which have appointed my land into their possession with the joy of all their heart, with despiteful minds, to cast it out for a prey.
 
@@ -315,7 +315,7 @@ Reading from an on-screen definition of Idumea · read by Captain Uri  *[[1:37:2
 
 <div class="reading">
 
-Reading from *The Rise of Christendom*, written in 1890  *[[1:40:50](https://www.youtube.com/watch?v=e51lFpTuIds&t=6050s)]*
+Reading from *The Rise of Christendom*, written in 1890  *[[1:40:59](https://www.youtube.com/watch?v=e51lFpTuIds&t=6059s)]*
 
 > There is the curious notice of R. Benjamin of Tudela, which describes rabbins as forming part of the suite of the pope. The head of the …
 >
@@ -333,7 +333,7 @@ Reading from *The Rise of Christendom*, written in 1890  *[[1:40:50](https://www
 
 <div class="reading">
 
-Reading from *A History of the Jewish People* by Max L. Margolis and Alexander Marx, written in 1956 · read by Captain Uri  *[[1:44:46](https://www.youtube.com/watch?v=e51lFpTuIds&t=6286s)]*
+Reading from *A History of the Jewish People* by Max L. Margolis and Alexander Marx, written in 1956 · read by Captain Uri  *[[1:44:53](https://www.youtube.com/watch?v=e51lFpTuIds&t=6293s)]*
 
 > The voice of Torah and wisdom was hushed,
 
@@ -375,7 +375,7 @@ Reading from *A History of the Jewish People* by Max L. Margolis and Alexander M
 
 <div class="reading">
 
-Reading from *The Destiny of America*, with an appendix, *Who Are the Japanese?*, page 213  *[[1:47:39](https://www.youtube.com/watch?v=e51lFpTuIds&t=6459s)]*
+Reading from *The Destiny of America*, with an appendix, *Who Are the Japanese?*, page 213  *[[1:47:50](https://www.youtube.com/watch?v=e51lFpTuIds&t=6470s)]*
 
 > Esau, as we said before, is also Idumea.
 
@@ -407,7 +407,7 @@ Reading from *The Destiny of America*, with an appendix, *Who Are the Japanese?*
 
 </div>
 
-**[2 Esdras 16:68](/bible/2-esdras/16#v68)**  *[[1:50:17](https://www.youtube.com/watch?v=e51lFpTuIds&t=6617s)]*
+**[2 Esdras 16:68](/bible/2-esdras/16#v68)**  *[[1:50:51](https://www.youtube.com/watch?v=e51lFpTuIds&t=6651s)]*
 
 > <sup>[68](/bible/2-esdras/16#v68)</sup> For, behold, the burning wrath of a great multitude is kindled over you, and they shall take away certain of you, and feed you, being idle, with things offered unto idols.
 
@@ -456,7 +456,7 @@ Reading from a dictionary definition of *idol*, looked up in class  *[[1:58:20](
 
 </div>
 
-**[1 Timothy 4:1](/bible/1-timothy/4#v1)**  *[[1:59:29](https://www.youtube.com/watch?v=e51lFpTuIds&t=7169s)]*
+**[1 Timothy 4:1](/bible/1-timothy/4#v1)**  *[[1:59:22](https://www.youtube.com/watch?v=e51lFpTuIds&t=7162s)]*
 
 > <sup>[1](/bible/1-timothy/4#v1)</sup> Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;
 
@@ -479,7 +479,7 @@ Reading from a dictionary definition of *idol*, looked up in class  *[[1:58:20](
     False Christs and false prophets shall show signs and wonders to seduce, if it were possible, even the elect.
 
 
-**[Revelation 16:12](/bible/revelation/16#v12)**  *[[2:04:22](https://www.youtube.com/watch?v=e51lFpTuIds&t=7462s)]*
+**[Revelation 16:12](/bible/revelation/16#v12)**  *[[2:05:00](https://www.youtube.com/watch?v=e51lFpTuIds&t=7500s)]*
 
 > <sup>[12](/bible/revelation/16#v12)</sup> And the sixth angel poured out his vial upon the great river Euphrates; and the water thereof was dried up, that the way of the kings of the east might be prepared.
 
@@ -536,7 +536,7 @@ Reading from the title of a video on the BRICS Bridge · read by Captain Uri  *[
 
 </div>
 
-**[Isaiah 47:1](/bible/isaiah/47#v1)**  *[[2:19:09](https://www.youtube.com/watch?v=e51lFpTuIds&t=8349s)]*
+**[Isaiah 47:1](/bible/isaiah/47#v1)**  *[[2:19:02](https://www.youtube.com/watch?v=e51lFpTuIds&t=8342s)]*
 
 > <sup>[1](/bible/isaiah/47#v1)</sup> Come down, and sit in the dust, O virgin daughter of Babylon, sit on the ground: there is no throne, O daughter of the Chaldeans: for thou shalt no more be called tender and delicate.
 
@@ -579,7 +579,7 @@ Reading from an article from Al Jazeera, then a headline on Maduro · read by Ca
 
 *[[2:31:55](https://www.youtube.com/watch?v=e51lFpTuIds&t=9115s)]* **In The News: Before-and-after images of Libya, Haiti and Panama after US interventions.** — This is America's nakedness uncovered. Her sorceries and enchantments are her science and weapons.
 
-**[Isaiah 47:6](/bible/isaiah/47#v6)**  *[[2:37:14](https://www.youtube.com/watch?v=e51lFpTuIds&t=9434s)]*
+**[Isaiah 47:6](/bible/isaiah/47#v6)**  *[[2:37:38](https://www.youtube.com/watch?v=e51lFpTuIds&t=9458s)]*
 
 > <sup>[6](/bible/isaiah/47#v6)</sup> I was wroth with my people, I have polluted mine inheritance, and given them into thine hand: thou didst shew them no mercy; upon the ancient hast thou very heavily laid thy yoke.
 
@@ -614,7 +614,7 @@ Reading from an on-screen list of man-made religions · read by Captain Uri  *[[
 
 </div>
 
-**[Isaiah 47:8](/bible/isaiah/47#v8)**  *[[2:42:58](https://www.youtube.com/watch?v=e51lFpTuIds&t=9778s)]*
+**[Isaiah 47:8](/bible/isaiah/47#v8)**  *[[2:43:04](https://www.youtube.com/watch?v=e51lFpTuIds&t=9784s)]*
 
 > <sup>[8](/bible/isaiah/47#v8)</sup> Therefore hear now this, thou that art given to pleasures, that dwellest carelessly, that sayest in thine heart, I am, and none else beside me; I shall not sit as a widow, neither shall I know the loss of children:
 
@@ -645,7 +645,7 @@ Reading from an on-screen search result on Havana syndrome · read by Captain Ur
 
 <div class="reading">
 
-Reading from a *New York Post* article, "US used powerful mystery weapon that brought Venezuelan soldiers to their knees during Maduro raid: witness account"  *[[2:46:26](https://www.youtube.com/watch?v=e51lFpTuIds&t=9986s)]*
+Reading from a *New York Post* article, "US used powerful mystery weapon that brought Venezuelan soldiers to their knees during Maduro raid: witness account"  *[[2:46:44](https://www.youtube.com/watch?v=e51lFpTuIds&t=10004s)]*
 
 > The US used a powerful mystery weapon that brought Venezuelan soldiers to their knees, bleeding through the nose
 
@@ -663,7 +663,7 @@ Reading from a *New York Post* article, "US used powerful mystery weapon that br
 
 *[[2:50:03](https://www.youtube.com/watch?v=e51lFpTuIds&t=10203s)]* **In The News: Trump boasts that the United States has the most powerful weapons in the world and is shown shoving past other leaders and patting the Saudi crown prince.** — Thou hast said in thine heart, I am, and none else beside me.
 
-**[Isaiah 47:12](/bible/isaiah/47#v12)**  *[[2:56:18](https://www.youtube.com/watch?v=e51lFpTuIds&t=10578s)]*
+**[Isaiah 47:12](/bible/isaiah/47#v12)**  *[[2:56:05](https://www.youtube.com/watch?v=e51lFpTuIds&t=10565s)]*
 
 > <sup>[12](/bible/isaiah/47#v12)</sup> Stand now with thine enchantments, and with the multitude of thy sorceries, wherein thou hast laboured from thy youth; if so be thou shalt be able to profit, if so be thou mayest prevail.
 
@@ -688,7 +688,7 @@ Reading from a *New York Post* article, "US used powerful mystery weapon that br
 
 ## In Closing
 
-*[[3:05:39](https://www.youtube.com/watch?v=e51lFpTuIds&t=11139s)]* The heavens and the earth are reserved unto fire, and the elements shall melt with fervent heat. Seeing these things shall be dissolved, what manner of persons ought ye to be in holy conversation and godliness?
+*[[3:03:15](https://www.youtube.com/watch?v=e51lFpTuIds&t=10995s)]* The heavens and the earth are reserved unto fire, and the elements shall melt with fervent heat. Seeing these things shall be dissolved, what manner of persons ought ye to be in holy conversation and godliness?
 
 ## Announcements & References
 

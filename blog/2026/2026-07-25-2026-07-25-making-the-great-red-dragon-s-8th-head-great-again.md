@@ -29,20 +29,20 @@ This is what Trump is basically saying; he's just out pronouncing it. But this h
 
 ## Scriptures Opened
 
-**[Job 9:24](/bible/job/9#v24)**  *[[12:53](https://www.youtube.com/watch?v=Oas2Tg98VMA&t=773s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[14:03](https://www.youtube.com/watch?v=Oas2Tg98VMA&t=843s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
 - They want to keep it this way. The Bible says the earth is given into the hand of the wicked. The wicked cover the faces of the judges. And if not, if Esau is not the wicked, you tell God who and where is the wicked.
 
-**[Proverbs 29:2](/bible/proverbs/29#v2)**  *[[12:53](https://www.youtube.com/watch?v=Oas2Tg98VMA&t=773s)]*
+**[Proverbs 29:2](/bible/proverbs/29#v2)**  *[[14:52](https://www.youtube.com/watch?v=Oas2Tg98VMA&t=892s)]*
 
 > <sup>[2](/bible/proverbs/29#v2)</sup> When the righteous are in authority, the people rejoice: but when the wicked beareth rule, the people mourn.
 
 - When the righteous are in authority: the righteous people, that's the Israelites. The people of the earth rejoice. There's obviously that the righteous ain't winning. The righteous ain't in rulership at all.
 - But when the wicked beareth rule, the people mourn. Everybody mourning. The birds mourning, the sharks are mourning, everything on the planet earth is catching hell because there's a fool in office. There's a fool ruling.
 
-**[Ecclesiastes 10:5-7](/bible/ecclesiastes/10#v5)**  *[[12:53](https://www.youtube.com/watch?v=Oas2Tg98VMA&t=773s)]*
+**[Ecclesiastes 10:5-7](/bible/ecclesiastes/10#v5)**  *[[14:52](https://www.youtube.com/watch?v=Oas2Tg98VMA&t=892s)]*
 
 > <sup>[5](/bible/ecclesiastes/10#v5)</sup> There is an evil which I have seen under the sun, as an error which proceedeth from the ruler:
 
@@ -157,7 +157,7 @@ Reading in class: the 13th Amendment, ratified December 6th, 1865. "Section one:
 - Another example of the fuel, just happened last year under Trump: he was deporting all the Mexican farmers. So the whole agricultural association came to him and said, whoa, whoa, we want you to get these people out the country, but not these ones that farm the land. If you do this, we won't have any workers to work the farms. And Trump went on and said he going to ease back on that, and his whole base got mad at him, and it died down in the news. He not raided them places anymore, cuz they said, we need these guys. Who else is going to do this hard labor and farm work that they do for pennies? One of those major farmers said, if you remove this labor, within a week the American people will feel the effects, meaning the supply chain is going to be disrupted. So what happened? You don't hear about it no more. Keep them working. That's that fuel. They said, but as for an exception of a crime: so if they can induce your children into crime, they got slavery.
 - So that mean they're out to get your children. So when we go and be as hard as we need to be to keep them out of the clutches of what they're trying to do, that's love. That's perseverance.
 
-**[Daniel 7:15-25](/bible/daniel/7#v15)**  *[[1:57:29](https://www.youtube.com/watch?v=Oas2Tg98VMA&t=7049s)]*
+**[Daniel 7:15-25](/bible/daniel/7#v15)**  *[[1:57:43](https://www.youtube.com/watch?v=Oas2Tg98VMA&t=7063s)]*
 
 > <sup>[15](/bible/daniel/7#v15)</sup> I Daniel was grieved in my spirit in the midst of my body, and the visions of my head troubled me.
 >
@@ -251,7 +251,7 @@ Definition read in class: reasoning, the how. Reasoning is the continuous cognit
 - This is what our enemies say: teach them how to read, basically call out words, but you don't understand what they're saying; your reading comprehension is off. We don't know how to get the how. How did it happen? Why did it happen? That's what reasoning does. They have to do an analysis of the information that's around them to draw conclusions.
 - I might understand the answer that you gave, but the way you came to that answer does not make sense, because my reasoning tell me that you did not reach the proper answer based on the information that's around it.
 
-**[Ephesians 6:11](/bible/ephesians/6#v11)**  *[[2:31:52](https://www.youtube.com/watch?v=Oas2Tg98VMA&t=9112s)]*  (officer's teaching)
+**[Ephesians 6:11](/bible/ephesians/6#v11)**  *[[2:32:22](https://www.youtube.com/watch?v=Oas2Tg98VMA&t=9142s)]*  (officer's teaching)
 
 > <sup>[11](/bible/ephesians/6#v11)</sup> Put on the whole armour of God, that ye may be able to stand against the wiles of the devil.
 

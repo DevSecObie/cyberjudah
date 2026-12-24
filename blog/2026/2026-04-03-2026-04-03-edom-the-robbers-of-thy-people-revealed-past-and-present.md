@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages", "greece", "so-c
 
 ## Introduction
 
-*[[5:04](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=304s)]* A new moon and new year class, taught while Iran's missiles fall on Israel, on Edom, the robbers of thy people, past and present. From Rebekah's womb to Mount Seir, the Horite dukes Esau conquered, the perpetual hatred that burned the first temple and moved into Judah's villages, the Macedonian Haman, the rabbis who wrote that Edom holds dominion over all Europe until Messiah ben David appears, the wild men of the caves whom the Moors drove into Covadonga and the Caucasus, the Khazars who became conquistadors, and the sword bathed in heaven that comes down on Idumea, the people devoted to destruction. A question for the apologists runs through it: does Israel's final return to the land come before the Messiah or after?
+*[[0:00](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=0s)]* A new moon and new year class, taught while Iran's missiles fall on Israel, on Edom, the robbers of thy people, past and present. From Rebekah's womb to Mount Seir, the Horite dukes Esau conquered, the perpetual hatred that burned the first temple and moved into Judah's villages, the Macedonian Haman, the rabbis who wrote that Edom holds dominion over all Europe until Messiah ben David appears, the wild men of the caves whom the Moors drove into Covadonga and the Caucasus, the Khazars who became conquistadors, and the sword bathed in heaven that comes down on Idumea, the people devoted to destruction. A question for the apologists runs through it: does Israel's final return to the land come before the Messiah or after?
 
 ## Scriptures Opened
 
-**[Psalms 121:1-8](/bible/psalms/121#v1)**  *[[2:26](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=146s)]*
+**[Psalms 121:1-8](/bible/psalms/121#v1)**  *[[2:39](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=159s)]*
 
 > <sup>[1](/bible/psalms/121#v1)</sup> I will lift up mine eyes unto the hills, from whence cometh my help.
 >
@@ -42,7 +42,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages", "greece", "so-c
 - The opening prayer for the new moon and the new year: he that keepeth Israel shall neither slumber nor sleep.
 
 
-**[Genesis 14:6](/bible/genesis/14#v6)**  *[[8:40](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=520s)]*
+**[Genesis 14:6](/bible/genesis/14#v6)**  *[[9:25](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=565s)]*
 
 > <sup>[6](/bible/genesis/14#v6)</sup> And the Horites in their mount Seir, unto El–paran, which is by the wilderness.
 
@@ -94,7 +94,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages", "greece", "so-c
 
 <div class="reading">
 
-Reading from *The Anatomy and Physiology Workbook for Dummies*  *[[14:07](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=847s)]*
+Reading from *The Anatomy and Physiology Workbook for Dummies*  *[[14:26](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=866s)]*
 
 > The pink to red color of Caucasian skin is caused by hemoglobin, the red pigment of the blood cells.
 
@@ -158,7 +158,7 @@ Reading from *The Anatomy and Physiology Workbook for Dummies*  *[[14:07](https:
 - Blind Isaac heard Jacob's voice but felt Esau's hands, hairy as his brother's, smelled the field on the raiment and blessed him: the dew of heaven, which falls everywhere, is the world; the fatness of the earth; let people serve thee and nations bow down; be lord over thy brethren and let thy mother's son bow down to thee. That is not equality either.
 
 
-**[Genesis 27:30-41](/bible/genesis/27#v30)**  *[[29:33](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=1773s)]*
+**[Genesis 27:30-41](/bible/genesis/27#v30)**  *[[29:17](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=1757s)]*
 
 > <sup>[30](/bible/genesis/27#v30)</sup> And it came to pass, as soon as Isaac had made an end of blessing Jacob, and Jacob was yet scarce gone out from the presence of Isaac his father, that Esau his brother came in from his hunting.
 >
@@ -193,7 +193,7 @@ Reading from *The Anatomy and Physiology Workbook for Dummies*  *[[14:07](https:
 - Esau hated Jacob because of the blessing, and that thought has never left him: the earth belongs to me, I am the oldest, I should be the chosen people; I will enslave them, make them gentiles and make myself Israel. America, Israel, Africa, anywhere Jacob is belongs to him. This is war, and the Christian-brainwashed think the same: the white man is God.
 
 
-**[Genesis 27:41-45](/bible/genesis/27#v41)**  *[[36:23](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=2183s)]*
+**[Genesis 27:41-45](/bible/genesis/27#v41)**  *[[36:10](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=2170s)]*
 
 > <sup>[41](/bible/genesis/27#v41)</sup> And Esau hated Jacob because of the blessing wherewith his father blessed him: and Esau said in his heart, The days of mourning for my father are at hand; then will I slay my brother Jacob.
 >
@@ -210,7 +210,7 @@ Reading from *The Anatomy and Physiology Workbook for Dummies*  *[[14:07](https:
 - She sent Jacob to Laban in Haran until his brother's fury turned, lest she be deprived of both in one day, since God would kill Esau if Esau killed Jacob. Esau himself calmed down and forgave, but his children never forgot and never forgave.
 
 
-**[Genesis 36:1-8](/bible/genesis/36#v1)**  *[[37:46](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=2266s)]*
+**[Genesis 36:1-8](/bible/genesis/36#v1)**  *[[38:21](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=2301s)]*
 
 > <sup>[1](/bible/genesis/36#v1)</sup> Now these are the generations of Esau, who is Edom.
 >
@@ -233,7 +233,7 @@ Reading from *The Anatomy and Physiology Workbook for Dummies*  *[[14:07](https:
 - His sons were born in Canaan, the land promised to Jacob, where the brothers shared the land after he calmed down and both grew very rich. Then he went from the face of his brother, because their riches were more than they could dwell together and the land was not his, and dwelt in Mount Seir, where the Horites were.
 
 
-**[Genesis 36:15-21](/bible/genesis/36#v15)**  *[[41:25](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=2485s)]*
+**[Genesis 36:15-21](/bible/genesis/36#v15)**  *[[41:41](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=2501s)]*
 
 > <sup>[15](/bible/genesis/36#v15)</sup> These were dukes of the sons of Esau: the sons of Eliphaz the firstborn son of Esau; duke Teman, duke Omar, duke Zepho, duke Kenaz,
 >
@@ -266,7 +266,7 @@ Reading from *The Anatomy and Physiology Workbook for Dummies*  *[[14:07](https:
 
 <div class="reading">
 
-Reading from a definition of the Horims or Horites, on the screen  *[[47:42](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=2862s)]*
+Reading from a definition of the Horims or Horites, on the screen  *[[47:45](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=2865s)]*
 
 > The Horims, or Horites, are an ancient biblical people whose name etymologically derived from the Hebrew word Hor or …, commonly understood to mean cave or hole. This indicates they were known as cave dwellers, or troglodytes, referring to their habitation in the mountains of Seir.
 
@@ -277,7 +277,7 @@ Reading from a definition of the Horims or Horites, on the screen  *[[47:42](htt
 </div>
 
 
-**[Malachi 1:1-4](/bible/malachi/1#v1)**  *[[48:01](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=2881s)]*
+**[Malachi 1:1-4](/bible/malachi/1#v1)**  *[[48:45](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=2925s)]*
 
 > <sup>[1](/bible/malachi/1#v1)</sup> The burden of the word of the Lord to Israel by Malachi.
 >
@@ -294,7 +294,7 @@ Reading from a definition of the Horims or Horites, on the screen  *[[47:42](htt
 - Edom says we are impoverished, poor cave dwellers where they had been rich in Canaan, but we will return and build the desolate places; they shall build, and I will throw down. They shall be called the border of wickedness, the beginning and end of it, and the people against whom the Lord hath indignation for ever. Indignation is righteous hatred, until the end. That is their lot.
 
 
-**[Obadiah 1:1-4](/bible/obadiah/1#v1)**  *[[53:00](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=3180s)]*
+**[Obadiah 1:1-4](/bible/obadiah/1#v1)**  *[[53:35](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=3215s)]*
 
 > <sup>[1](/bible/obadiah/1#v1)</sup> The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.
 
@@ -313,14 +313,14 @@ Reading from a definition of the Horims or Horites, on the screen  *[[47:42](htt
 > <sup>[4](/bible/obadiah/1#v4)</sup> Though thou exalt thyself as the eagle, and though thou set thy nest among the stars, thence will I bring thee down, saith the Lord.
 
 
-**[Jeremiah 50:17](/bible/jeremiah/50#v17)**  *[[1:03:47](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=3827s)]*
+**[Jeremiah 50:17](/bible/jeremiah/50#v17)**  *[[1:04:27](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=3867s)]*
 
 > <sup>[17](/bible/jeremiah/50#v17)</sup> Israel is a scattered sheep; the lions have driven him away: first the king of Assyria hath devoured him; and last this Nebuchadrezzar king of Babylon hath broken his bones.
 
 - Israel is a scattered sheep: first Assyria devoured the northern kingdom and last Nebuchadnezzar broke Judah's bones. When both kingdoms fell Edom had no more threat, and that was when he found the time to grow and rise.
 
 
-**[Ezekiel 35:1-10](/bible/ezekiel/35#v1)**  *[[1:05:17](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=3917s)]*
+**[Ezekiel 35:1-10](/bible/ezekiel/35#v1)**  *[[1:05:28](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=3928s)]*
 
 > <sup>[1](/bible/ezekiel/35#v1)</sup> Moreover the word of the Lord came unto me, saying,
 >
@@ -351,7 +351,7 @@ Reading from a definition of the Horims or Horites, on the screen  *[[47:42](htt
 > <sup>[10](/bible/ezekiel/35#v10)</sup> Because thou hast said, These two nations and these two countries shall be mine, and we will possess it; whereas the Lord was there:
 
 
-**[Numbers 24:20](/bible/numbers/24#v20)**  *[[1:09:05](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=4145s)]*
+**[Numbers 24:20](/bible/numbers/24#v20)**  *[[1:09:48](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=4188s)]*
 
 > <sup>[20](/bible/numbers/24#v20)</sup> And when he looked on Amalek, he took up his parable, and said, Amalek was the first of the nations; but his latter end shall be that he perish for ever.
 
@@ -360,14 +360,14 @@ Reading from a definition of the Horims or Horites, on the screen  *[[47:42](htt
 - They attacked from behind, where the elders, the mothers and the children were, cowards then and now, dropping bombs and running off, crying about antisemitism because they are not built for war though they are murderous and very emotional.
 
 
-**[Judges 3:13](/bible/judges/3#v13)**  *[[1:11:23](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=4283s)]*
+**[Judges 3:13](/bible/judges/3#v13)**  *[[1:12:03](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=4323s)]*
 
 > <sup>[13](/bible/judges/3#v13)</sup> And he gathered unto him the children of Ammon and Amalek, and went and smote Israel, and possessed the city of palm trees.
 
 - The king of Moab gathered Ammon and Amalek to smite Israel and possess the city of palm trees: Edom always used as the tool to take our land, back to the birthright he gave away and the blessing he lost.
 
 
-**[1 Esdras 4:45](/bible/1-esdras/4#v45)**  *[[1:12:15](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=4335s)]*
+**[1 Esdras 4:45](/bible/1-esdras/4#v45)**  *[[1:13:05](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=4385s)]*
 
 > <sup>[45](/bible/1-esdras/4#v45)</sup> Thou also hast vowed to build up the temple, which the Edomites burned when Judea was made desolate by the Chaldees.
 
@@ -382,7 +382,7 @@ Reading from a definition of the Horims or Horites, on the screen  *[[47:42](htt
     Persia decreed the Edomites give back the villages of the Jews they held; they moved in the moment we were carried away.
 
 
-**[Sirach 50:26](/bible/sirach/50#v26)**  *[[1:14:35](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=4475s)]*
+**[Sirach 50:26](/bible/sirach/50#v26)**  *[[1:14:59](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=4499s)]*
 
 > <sup>[26](/bible/sirach/50#v26)</sup> They that sit upon the mountain of Samaria, and they that dwell among the Philistines, and that foolish people that dwell in Sichem.
 
@@ -399,14 +399,14 @@ Reading from a definition of the Horims or Horites, on the screen  *[[47:42](htt
     The Greek king sent an old man of Athens to compel the Jews to depart from the laws of their fathers, Hellenization, assimilation like African Americans today, and to call the temple in Jerusalem Jupiter Olympius and the one in Gerizim Jupiter the defender of strangers.
 
 
-**[1 Maccabees 1:1](/bible/1-maccabees/1#v1)**  *[[1:18:40](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=4720s)]*
+**[1 Maccabees 1:1](/bible/1-maccabees/1#v1)**  *[[1:18:52](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=4732s)]*
 
 > <sup>[1](/bible/1-maccabees/1#v1)</sup> And it happened, after that Alexander son of Philip, the Macedonian, who came out of the land of Chettiim, had smitten Darius king of the Persians and Medes, that he reigned in his stead, the first over Greece,
 
 - Alexander, son of Philip the Macedonian, came out of Chittim and smote Darius the Persian: the Greeks began to conquer the dark nations, which is Edom rebuilding the desolate places.
 
 
-**[Esther 3:1](/bible/esther/3#v1)**  *[[1:19:26](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=4766s)]*
+**[Esther 3:1](/bible/esther/3#v1)**  *[[1:19:51](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=4791s)]*
 
 > <sup>[1](/bible/esther/3#v1)</sup> After these things did king Ahasuerus promote Haman the son of Hammedatha the Agagite, and advanced him, and set his seat above all the princes that were with him.
 
@@ -425,7 +425,7 @@ Reading from a definition of the Horims or Horites, on the screen  *[[47:42](htt
 
 <div class="reading">
 
-Reading from a book on Edom, p. 208  *[[1:23:17](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=4997s)]*
+Reading from a book on Edom, p. 208  *[[1:23:20](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=5000s)]*
 
 > The translation, according to the correct text, is Haman, the son of Hammedatha, the Agagite, son of Stench, son of Robbery,
 
@@ -444,7 +444,7 @@ Reading from a book on Edom, p. 208  *[[1:23:17](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from the same book, p. 291  *[[1:24:22](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=5062s)]*
+Reading from the same book, p. 291  *[[1:24:30](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=5070s)]*
 
 > Now, the medieval chroniclers say expressly that Edom means the Roman Empire, or the European powers.
 
@@ -486,7 +486,7 @@ Reading from a book on Edom, on the word Idumean  *[[1:25:56](https://www.youtub
 
 <div class="reading">
 
-Reading from *Modern Judaism* by John Allen, 1830, p. 31  *[[1:27:48](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=5268s)]*
+Reading from *Modern Judaism* by John Allen, 1830, p. 31  *[[1:28:05](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=5285s)]*
 
 > First, that the descendants of Esau, the sworn enemies of the descendants of Jacob, even to the end of the world,
 
@@ -543,7 +543,7 @@ Reading from *Modern Judaism* by John Allen, 1830, p. 31  *[[1:27:48](https://ww
 </div>
 
 
-**[Wisdom of Solomon 7:17-18](/bible/wisdom-of-solomon/7#v17)**  *[[1:32:33](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=5553s)]*
+**[Wisdom of Solomon 7:17-18](/bible/wisdom-of-solomon/7#v17)**  *[[1:32:59](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=5579s)]*
 
 > <sup>[17](/bible/wisdom-of-solomon/7#v17)</sup> For he hath given me certain knowledge of the things that are, namely, to know how the world was made, and the operation of the elements:
 >
@@ -554,7 +554,7 @@ Reading from *Modern Judaism* by John Allen, 1830, p. 31  *[[1:27:48](https://ww
 - The last days began when Christ was born and time restarted and went forward; BC counts backwards, and if the earth were billions of years old we would not be counting 2026 from Christ. The Dark Ages are the middle, and we are now in the last of the last days.
 
 
-**[2 Esdras 12:21](/bible/2-esdras/12#v21)**  *[[1:35:00](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=5700s)]*
+**[2 Esdras 12:21](/bible/2-esdras/12#v21)**  *[[1:35:27](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=5727s)]*
 
 > <sup>[21](/bible/2-esdras/12#v21)</sup> And two of them shall perish, the middle time approaching: four shall be kept until their end begin to approach: but two shall be kept unto the end.
 
@@ -563,7 +563,7 @@ Reading from *Modern Judaism* by John Allen, 1830, p. 31  *[[1:27:48](https://ww
 
 <div class="reading">
 
-Reading from other translations of Sirach 50:26, on the screen  *[[1:39:41](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=5981s)]*
+Reading from other translations of Sirach 50:26, on the screen  *[[1:39:49](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=5989s)]*
 
 > Good News Translation: These are the …, the inhabitants of the Philistine cities, and the stupid Samaritans.
 
@@ -607,7 +607,7 @@ Reading from other translations of Sirach 50:26, on the screen  *[[1:39:41](http
 - One head wounded to death was Rome, wounded by us under Septimius Severus in the Dark Ages, and the deadly wound healed in the Renaissance, the Reconquista, the white power structure back over the earth. All the world wondered after the beast and worshipped the dragon: black people worship the white man as God because Satan gave him power, keeping his New Year, his Christmas, his white Jesus, adoring his technology and his witchcraft that turns a man into a woman. He controls the news, the food, the medicine and your thoughts; most of our brains is the television.
 
 
-**[Job 30:1-10](/bible/job/30#v1)**  *[[1:47:37](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=6457s)]*
+**[Job 30:1-10](/bible/job/30#v1)**  *[[1:47:39](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=6459s)]*
 
 > <sup>[1](/bible/job/30#v1)</sup> But now they that are younger than I have me in derision, whose fathers I would have disdained to have set with the dogs of my flock.
 >
@@ -638,7 +638,7 @@ Reading from other translations of Sirach 50:26, on the screen  *[[1:39:41](http
 
 <div class="reading">
 
-Reading from *Sex and Race*, Volume Three, by J. A. Rogers, p. 320  *[[1:54:42](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=6882s)]*
+Reading from *Sex and Race*, Volume Three, by J. A. Rogers, p. 320  *[[1:54:47](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=6887s)]*
 
 > The palaeanthropus or prehistoric man of Palestine.
 
@@ -657,7 +657,7 @@ Reading from *Sex and Race*, Volume Three, by J. A. Rogers, p. 320  *[[1:54:42](
 
 <div class="reading">
 
-Reading from *The Wild Man: Medieval Myth and Symbolism* by Timothy Husband  *[[1:55:51](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=6951s)]*
+Reading from *The Wild Man: Medieval Myth and Symbolism* by Timothy Husband  *[[1:56:48](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=7008s)]*
 
 > The capture of a wild man. Photograph of a scene from …, performed at …, Switzerland, 1976.
 
@@ -716,7 +716,7 @@ Reading from *The Wild Man: Medieval Myth and Symbolism* by Timothy Husband  *[[
 
 <div class="reading">
 
-Reading from *History of the Conquest of Spain*, Volume One  *[[2:05:35](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=7535s)]*
+Reading from *History of the Conquest of Spain*, Volume One  *[[2:05:54](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=7554s)]*
 
 > The Spanish Goths, at first impelled by the simple instinct of self-preservation,
 
@@ -786,16 +786,16 @@ Reading from *History of the Conquest of Spain*, Volume One, p. 410  *[[2:07:58]
 </div>
 
 
-**[Job 9:24](/bible/job/9#v24)**  *[[2:08:35](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=7715s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[2:09:04](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=7744s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
 - The earth is given into the hand of the wicked and he covereth the faces of the judges thereof: he whitewashed the Messiah, the Father, the angels, the Israelites and our own leaders of the Dark Ages, the black judges of the King's Bench and the black kings.
 
 
-*[[2:09:24](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=7764s)]* **In The News: The court of the King's Bench in the Great Hall at Westminster, and King James's grandson with his counsellors** — Black judges judging matters in England and a black king; we ruled Europe and were the kings and judges of the earth, and it has all been whitewashed.
+*[[2:10:25](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=7825s)]* **In The News: The court of the King's Bench in the Great Hall at Westminster, and King James's grandson with his counsellors** — Black judges judging matters in England and a black king; we ruled Europe and were the kings and judges of the earth, and it has all been whitewashed.
 
-**[Ezekiel 35:10-12](/bible/ezekiel/35#v10)**  *[[2:11:44](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=7904s)]*
+**[Ezekiel 35:10-12](/bible/ezekiel/35#v10)**  *[[2:12:10](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=7930s)]*
 
 > <sup>[10](/bible/ezekiel/35#v10)</sup> Because thou hast said, These two nations and these two countries shall be mine, and we will possess it; whereas the Lord was there:
 >
@@ -830,7 +830,7 @@ Reading from *History of the Conquest of Spain*, Volume One, p. 410  *[[2:07:58]
     To the wicked that hate instruction and take his covenant in their mouth, that sit and slander their own mother's son: thou thoughtest that I was altogether such an one as thyself, a white God with white angels and a white Christ; I will reprove thee and set them in order before thine eyes, lest I tear you in pieces.
 
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[2:15:17](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=8117s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[2:15:33](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=8133s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -845,7 +845,7 @@ Reading from *History of the Conquest of Spain*, Volume One, p. 410  *[[2:07:58]
 
 <div class="reading">
 
-Reading from the Encyclopedia, Volume 4, on the Khazars  *[[2:16:37](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=8197s)]*
+Reading from the Encyclopedia, Volume 4, on the Khazars  *[[2:16:40](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=8200s)]*
 
 > Some centuries ago, King Bulan reigned over the Khazars. To him, God appeared in a dream and promised him might and glory. Encouraged by this dream, Bulan went by the road of Durban to the country of …
 >
@@ -896,7 +896,7 @@ Reading from the Encyclopedia, Volume 4, on the Khazars  *[[2:16:37](https://www
 </div>
 
 
-**[Isaiah 34:1-8](/bible/isaiah/34#v1)**  *[[2:21:23](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=8483s)]*
+**[Isaiah 34:1-8](/bible/isaiah/34#v1)**  *[[2:21:38](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=8498s)]*
 
 > <sup>[1](/bible/isaiah/34#v1)</sup> Come near, ye nations, to hear; and hearken, ye people: let the earth hear, and all that is therein; the world, and all things that come forth of it.
 >
@@ -937,7 +937,7 @@ Reading from the Encyclopedia, Volume 4, on the Khazars  *[[2:16:37](https://www
 
 <div class="reading">
 
-Reading from Isaiah 34:5 in other versions, on Bible Hub  *[[2:22:59](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=8579s)]*
+Reading from Isaiah 34:5 in other versions, on Bible Hub  *[[2:23:18](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=8598s)]*
 
 > NIV: My sword has drunk is filled in the heavens; see, it descends in judgment on Edom, the people I have totally destroyed.
 
@@ -1001,7 +1001,7 @@ Reading from Isaiah 34:5 in other versions, on Bible Hub  *[[2:22:59](https://ww
     Thy people also shall be all righteous and inherit the land for ever: the people over there are not all righteous, so they cannot be the guys.
 
 
-**[Ezekiel 38:8-11](/bible/ezekiel/38#v8)**  *[[2:30:34](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=9034s)]*
+**[Ezekiel 38:8-11](/bible/ezekiel/38#v8)**  *[[2:31:14](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=9074s)]*
 
 > <sup>[8](/bible/ezekiel/38#v8)</sup> After many days thou shalt be visited: in the latter years thou shalt come into the land that is brought back from the sword, and is gathered out of many people, against the mountains of Israel, which have been always waste: but it is brought forth out of the nations, and they shall dwell safely all of them.
 >
@@ -1016,7 +1016,7 @@ Reading from Isaiah 34:5 in other versions, on Bible Hub  *[[2:22:59](https://ww
 - Are the Israelis dwelling safely? They are in bomb shelters, running and crying about the unsanitary conditions. Where is their god, on vacation, with Epstein, at Starbucks? The land of unwalled villages with neither bars nor gates is not the land of walls over there today.
 
 
-**[Joel 3:1-8](/bible/joel/3#v1)**  *[[2:32:44](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=9164s)]*
+**[Joel 3:1-8](/bible/joel/3#v1)**  *[[2:33:03](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=9183s)]*
 
 > <sup>[1](/bible/joel/3#v1)</sup> For, behold, in those days, and in that time, when I shall bring again the captivity of Judah and Jerusalem,
 >
@@ -1041,7 +1041,7 @@ Reading from Isaiah 34:5 in other versions, on Bible Hub  *[[2:22:59](https://ww
 - I will raise them out of the place where ye sold them and sell your sons and daughters into the hand of the children of Judah, who sell them to the Sabeans, the Somalis, a people far off.
 
 
-**[Joel 3:9-21](/bible/joel/3#v9)**  *[[2:35:22](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=9322s)]*
+**[Joel 3:9-21](/bible/joel/3#v9)**  *[[2:35:45](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=9345s)]*
 
 > <sup>[9](/bible/joel/3#v9)</sup> Proclaim ye this among the Gentiles; Prepare war, wake up the mighty men, let all the men of war draw near; let them come up:
 >
@@ -1078,9 +1078,9 @@ Reading from Isaiah 34:5 in other versions, on Bible Hub  *[[2:22:59](https://ww
 - The Lord will be the hope of his people, not all people, and the strength of the children of Israel; then Jerusalem is holy and no strangers pass through her any more. Egypt shall be a desolation and Edom a desolate wilderness for the violence against the children of Judah, no more America and no more Israeli state, but Judah shall dwell for ever and Jerusalem from generation to generation.
 
 
-*[[2:40:07](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=9607s)]* **In The News: A film clip: we must rob and spoil this land, this land will be ours by any means, and the state of Israel is born** — Played to close the class on the robbers of thy people.
+*[[2:40:25](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=9625s)]* **In The News: A film clip: we must rob and spoil this land, this land will be ours by any means, and the state of Israel is born** — Played to close the class on the robbers of thy people.
 
-**[1 Corinthians 11:23-30](/bible/1-corinthians/11#v23)**  *[[2:41:00](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=9660s)]*
+**[1 Corinthians 11:23-30](/bible/1-corinthians/11#v23)**  *[[2:42:35](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=9755s)]*
 
 > <sup>[23](/bible/1-corinthians/11#v23)</sup> For I have received of the Lord that which also I delivered unto you, That the Lord Jesus the same night in which he was betrayed took bread:
 >
@@ -1110,7 +1110,7 @@ Reading from Isaiah 34:5 in other versions, on Bible Hub  *[[2:22:59](https://ww
 
 ## In Closing
 
-*[[2:38:38](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=9518s)]* Egypt shall be a desolation and Edom a desolate wilderness for the violence against the children of Judah, because they have shed innocent blood in their land; but Judah shall dwell for ever, and Jerusalem from generation to generation. Happy new year.
+*[[2:42:35](https://www.youtube.com/watch?v=E7-T_cAwLUc&t=9755s)]* Egypt shall be a desolation and Edom a desolate wilderness for the violence against the children of Judah, because they have shed innocent blood in their land; but Judah shall dwell for ever, and Jerusalem from generation to generation. Happy new year.
 
 ## Announcements & References
 

@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 
 ## Introduction
 
-*[[6:10](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=370s)]* Why do fools fall in love: a class on proving a spouse, taught because of what is happening in the body. A fool is one who despises wisdom and instruction, and the class walks the eight stages people mistake for love, from infatuation and lust to trauma bonding, then the scriptures on lust, fornication and haste, the red flags in a man and in a woman, the counsel God has put in place, and the house built on sand. Prove all things, take counsel before every action, and do not let love blind wisdom.
+*[[0:00](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=0s)]* Why do fools fall in love: a class on proving a spouse, taught because of what is happening in the body. A fool is one who despises wisdom and instruction, and the class walks the eight stages people mistake for love, from infatuation and lust to trauma bonding, then the scriptures on lust, fornication and haste, the red flags in a man and in a woman, the counsel God has put in place, and the house built on sand. Prove all things, take counsel before every action, and do not let love blind wisdom.
 
 ## Scriptures Opened
 
-**[Sirach 36:1-17](/bible/sirach/36#v1)**  *[[1:45](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=105s)]*
+**[Sirach 36:1-17](/bible/sirach/36#v1)**  *[[2:45](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=165s)]*
 
 > <sup>[1](/bible/sirach/36#v1)</sup> Have mercy upon us, O Lord God of all, and behold us:
 >
@@ -62,21 +62,21 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 
 *[[7:17](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=437s)]* **In The News: The dictionary definition and synonyms of a fool: idiot, simpleton, dolt, blockhead, buffoon** — A person who lacks good sense and judgment, and in the Bible one who despises God's wisdom and instruction.
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[10:06](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=606s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[10:33](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=633s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
 - Whatsoever was written aforetime was written for our learning, that through the scriptures we might have hope: the Bible is the cheat book and the greatest almanac, and we let the word of God dictate our thoughts. Otherwise there is no difference between us and the church folk holding a Bible they take no instruction from.
 
 
-**[Ecclesiastes 12:13](/bible/ecclesiastes/12#v13)**  *[[12:22](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=742s)]*
+**[Ecclesiastes 12:13](/bible/ecclesiastes/12#v13)**  *[[12:47](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=767s)]*
 
 > <sup>[13](/bible/ecclesiastes/12#v13)</sup> Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this is the whole duty of man.
 
 - Fear God and keep his commandments, for this is the whole duty of man: God made me, so I do what he said.
 
 
-**[Proverbs 1:7-9](/bible/proverbs/1#v7)**  *[[13:12](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=792s)]*
+**[Proverbs 1:7-9](/bible/proverbs/1#v7)**  *[[13:13](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=793s)]*
 
 > <sup>[7](/bible/proverbs/1#v7)</sup> The fear of the Lord is the beginning of knowledge: but fools despise wisdom and instruction.
 >
@@ -91,7 +91,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 - Hear the instruction of thy father and forsake not the law of thy mother, who are telling you thus saith the Lord: an ornament of grace to thy head and chains about thy neck to restrain you from doing something stupid.
 
 
-**[Sirach 22:14-15](/bible/sirach/22#v14)**  *[[15:32](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=932s)]*
+**[Sirach 22:14-15](/bible/sirach/22#v14)**  *[[16:33](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=993s)]*
 
 > <sup>[14](/bible/sirach/22#v14)</sup> What is heavier than lead? and what is the name thereof, but a fool?
 >
@@ -100,7 +100,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 - What is heavier than lead but a fool: a man without understanding is harder to bear than sand, salt and a mass of iron, because he always has to bump his head instead of taking counsel.
 
 
-**[Proverbs 14:12](/bible/proverbs/14#v12)**  *[[18:11](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=1091s)]*
+**[Proverbs 14:12](/bible/proverbs/14#v12)**  *[[19:04](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=1144s)]*
 
 > <sup>[12](/bible/proverbs/14#v12)</sup> There is a way which seemeth right unto a man, but the end thereof are the ways of death.
 
@@ -117,7 +117,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 
 *[[26:28](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=1588s)]* **In The News: The slideshow of eight stages commonly mistaken for love** — Infatuation, lust, emotional dependency, the honeymoon phase, projection, comfort and routine, possession and control, and trauma bonding: none of them is love, and most of our relationships in the world never got past stage two.
 
-**[Proverbs 14:8](/bible/proverbs/14#v8)**  *[[37:02](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=2222s)]*
+**[Proverbs 14:8](/bible/proverbs/14#v8)**  *[[37:37](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=2257s)]*
 
 > <sup>[8](/bible/proverbs/14#v8)</sup> The wisdom of the prudent is to understand his way: but the folly of fools is deceit.
 
@@ -132,7 +132,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
     Cursed be the man that trusteth in man and maketh flesh his arm: a sister who says I trust him instead of seeing the test results is cursed in her trust.
 
 
-**[Ecclesiastes 7:25-26](/bible/ecclesiastes/7#v25)**  *[[50:42](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=3042s)]*
+**[Ecclesiastes 7:25-26](/bible/ecclesiastes/7#v25)**  *[[50:48](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=3048s)]*
 
 > <sup>[25](/bible/ecclesiastes/7#v25)</sup> I applied mine heart to know, and to search, and to seek out wisdom, and the reason of things, and to know the wickedness of folly, even of foolishness and madness:
 >
@@ -143,7 +143,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 - Whoso pleaseth God shall escape from her, but the sinner shall be taken by her: a wicked woman is the portion of a wicked man. Never fear starting over; you will be proud you did, and the time spent with someone who sabotages everything is the loss.
 
 
-**[James 1:14-15](/bible/james/1#v14)**  *[[1:04:28](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=3868s)]*
+**[James 1:14-15](/bible/james/1#v14)**  *[[1:05:28](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=3928s)]*
 
 > <sup>[14](/bible/james/1#v14)</sup> But every man is tempted, when he is drawn away of his own lust, and enticed.
 
@@ -154,7 +154,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 > <sup>[15](/bible/james/1#v15)</sup> Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death.
 
 
-**[2 Samuel 13:1-15](/bible/2-samuel/13#v1)**  *[[1:08:52](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=4132s)]*
+**[2 Samuel 13:1-15](/bible/2-samuel/13#v1)**  *[[1:09:37](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=4177s)]*
 
 > <sup>[1](/bible/2-samuel/13#v1)</sup> And it came to pass after this, that Absalom the son of David had a fair sister, whose name was Tamar; and Amnon the son of David loved her.
 >
@@ -193,7 +193,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 - Then he hated her more than he had loved her: post-clarity, when the demon leaves and reality hits. The same happens after a hasty decision or after sex: you cannot test drive a wife, and the regret becomes arguments that never stop.
 
 
-**[Proverbs 6:25-26](/bible/proverbs/6#v25)**  *[[1:15:15](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=4515s)]*
+**[Proverbs 6:25-26](/bible/proverbs/6#v25)**  *[[1:15:53](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=4553s)]*
 
 > <sup>[25](/bible/proverbs/6#v25)</sup> Lust not after her beauty in thine heart; neither let her take thee with her eyelids.
 
@@ -224,14 +224,14 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 - Flee fornication means run: if he alludes to anything, sister, run; brother, flee. Not every situation where sex happens is a marriage; you may have laid with a person God did not have for you, and in your simple mind she is your wife now when you just committed fornication. Three years later the adultery shows you she was your hasty decision.
 
 
-**[Proverbs 19:2](/bible/proverbs/19#v2)**  *[[1:27:19](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=5239s)]*
+**[Proverbs 19:2](/bible/proverbs/19#v2)**  *[[1:28:30](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=5310s)]*
 
 > <sup>[2](/bible/proverbs/19#v2)</sup> Also, that the soul be without knowledge, it is not good; and he that hasteth with his feet sinneth.
 
 - He that hasteth with his feet sinneth: when you are quick you do not process, and you make lifelong decisions on short-term gratification. Entice means deceive; all it took was dang girl, you fine.
 
 
-**[Ecclesiastes 7:8](/bible/ecclesiastes/7#v8)**  *[[1:29:26](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=5366s)]*
+**[Ecclesiastes 7:8](/bible/ecclesiastes/7#v8)**  *[[1:29:37](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=5377s)]*
 
 > <sup>[8](/bible/ecclesiastes/7#v8)</sup> Better is the end of a thing than the beginning thereof: and the patient in spirit is better than the proud in spirit.
 
@@ -240,14 +240,14 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 - The patient in spirit is better than the proud in spirit: some have been single and disciplined for years and throw it away in weeks because someone showed interest. That is Satan.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:32:02](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=5522s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:32:14](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=5534s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
 - Examine yourself and prove your own self: know your limitations and where your borders are before you prove with someone else, and when you hear clearly that what he wants is not you, end it instead of forcing it.
 
 
-**[Sirach 6:7-13](/bible/sirach/6#v7)**  *[[1:33:46](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=5626s)]*
+**[Sirach 6:7-13](/bible/sirach/6#v7)**  *[[1:34:05](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=5645s)]*
 
 - If thou wouldest get a friend, prove him first, and be not hasty to credit him; how much more a spouse. Hastiness is what brings sin and backdoor marriages, and sex does not oblige leadership to marry you; in some situations it is fornication and both of you go out of the body.
 
@@ -277,7 +277,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 - Prove all things: a thorough investigation, and yes, sister, look at his phone; if he twitches, that is a nasty one. The DMs work on this side of the room too.
 
 
-**[Proverbs 27:15](/bible/proverbs/27#v15)**  *[[1:40:20](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=6020s)]*
+**[Proverbs 27:15](/bible/proverbs/27#v15)**  *[[1:40:47](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=6047s)]*
 
 > <sup>[15](/bible/proverbs/27#v15)</sup> A continual dropping in a very rainy day and a contentious woman are alike.
 
@@ -286,7 +286,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 - Every red flag you see on the phone, where you can hang up for two days, is heightened a thousand times when you see each other every day; nobody goes into marriage wanting to argue until they hate each other.
 
 
-**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[1:44:20](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=6260s)]*
+**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[1:44:49](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=6289s)]*
 
 > <sup>[17](/bible/hebrews/13#v17)</sup> Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you.
 
@@ -305,7 +305,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
     Do nothing without advice, and when thou hast once done, repent not.
 
 
-**[Proverbs 25:28](/bible/proverbs/25#v28)**  *[[1:47:36](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=6456s)]*
+**[Proverbs 25:28](/bible/proverbs/25#v28)**  *[[1:48:43](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=6523s)]*
 
 > <sup>[28](/bible/proverbs/25#v28)</sup> He that hath no rule over his own spirit is like a city that is broken down, and without walls.
 
@@ -320,7 +320,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
     A double-minded man is unstable in all his ways: you hear it in his speech and daily decisions, and he is not ready to be hopped behind.
 
 
-**[1 Timothy 5:8](/bible/1-timothy/5#v8)**  *[[1:52:38](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=6758s)]*
+**[1 Timothy 5:8](/bible/1-timothy/5#v8)**  *[[1:52:59](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=6779s)]*
 
 > <sup>[8](/bible/1-timothy/5#v8)</sup> But if any provide not for his own, and specially for those of his own house, he hath denied the faith, and is worse than an infidel.
 
@@ -329,7 +329,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 - If any provide not for his own he hath denied the faith and is worse than an infidel: the brother who says he gives alms and does not, who can barely feed himself, whose spot is at his cousin's, is not ready for a wife. He need not be rich, but she needs a roof, food and safety; if you spotted the signs, do not play dumb for the idea of a wedding.
 
 
-**[Titus 2:11-12](/bible/titus/2#v11)**  *[[1:55:15](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=6915s)]*
+**[Titus 2:11-12](/bible/titus/2#v11)**  *[[1:56:00](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=6960s)]*
 
 > <sup>[11](/bible/titus/2#v11)</sup> For the grace of God that bringeth salvation hath appeared to all men,
 >
@@ -340,7 +340,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 - Get off the phone and put him in his place; it is a deal breaker, and the brothers will hear she is about the Lord instead of hearing they had phone sex, which attracts the same brother again. Break the cycle.
 
 
-**[Proverbs 12:1](/bible/proverbs/12#v1)**  *[[1:59:42](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=7182s)]*
+**[Proverbs 12:1](/bible/proverbs/12#v1)**  *[[2:00:23](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=7223s)]*
 
 > <sup>[1](/bible/proverbs/12#v1)</sup> Whoso loveth instruction loveth knowledge: but he that hateth reproof is brutish.
 
@@ -353,7 +353,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 
 *[[2:08:27](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=7707s)]* **In The News: Eleven signs she is a liability, not an asset** — Attention seeking, no accountability, disrespect when upset, materialism, no boundaries, jealousy, insecurity, control, airing the relationship publicly, selfishness; and it goes both ways, because you inherit all of your spouse's problems.
 
-**[Ephesians 5:21-23](/bible/ephesians/5#v21)**  *[[2:09:09](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=7749s)]*
+**[Ephesians 5:21-23](/bible/ephesians/5#v21)**  *[[2:09:44](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=7784s)]*
 
 > <sup>[21](/bible/ephesians/5#v21)</sup> Submitting yourselves one to another in the fear of God.
 >
@@ -366,7 +366,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 - The husband is the head of the wife even as Christ is the head of the church: the same authority. Look for a woman who understands structure and is in full support of what leadership puts in place, as Christ set apostles and deacons; if she does not, do not marry her. Sisters, a man who murmurs about the captains to you will not respect order in the house either.
 
 
-**[Proverbs 21:9](/bible/proverbs/21#v9)**  *[[2:13:06](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=7986s)]*
+**[Proverbs 21:9](/bible/proverbs/21#v9)**  *[[2:13:41](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=8021s)]*
 
 > <sup>[9](/bible/proverbs/21#v9)</sup> It is better to dwell in a corner of the housetop, than with a brawling woman in a wide house.
 
@@ -375,7 +375,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 
 *[[2:15:56](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=8156s)]* **In The News: A clip on the behavioural markers that predict divorce: eye-rolling contempt, and the ratio of positive to negative interactions between five to one and eleven to one** — You want a spouse who supports you and also slaps you down when you are being stupid; think honestly about the ratio in your own house.
 
-**[Matthew 7:26-27](/bible/matthew/7#v26)**  *[[2:18:44](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=8324s)]*
+**[Matthew 7:26-27](/bible/matthew/7#v26)**  *[[2:19:19](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=8359s)]*
 
 > <sup>[26](/bible/matthew/7#v26)</sup> And every one that heareth these sayings of mine, and doeth them not, shall be likened unto a foolish man, which built his house upon the sand:
 >
@@ -386,9 +386,9 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 - The rain, the floods and the winds are the problems and tribulations; anything not founded on Christ falls, and great is the fall of it.
 
 
-*[[2:21:13](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=8473s)]* **In The News: The biggest mistake before marriage is ignoring red flags because of emotions; love should not blind wisdom and excitement should not silence truth** — If something feels wrong now it will not magically fix itself after marriage. Choose wisely.
+*[[2:21:26](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=8486s)]* **In The News: The biggest mistake before marriage is ignoring red flags because of emotions; love should not blind wisdom and excitement should not silence truth** — If something feels wrong now it will not magically fix itself after marriage. Choose wisely.
 
-**[Sirach 25:4-6](/bible/sirach/25#v4)**  *[[2:21:40](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=8500s)]*
+**[Sirach 25:4-6](/bible/sirach/25#v4)**  *[[2:22:01](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=8521s)]*
 
 > <sup>[4](/bible/sirach/25#v4)</sup> O how comely a thing is judgment for gray hairs, and for ancient men to know counsel!
 >
@@ -399,7 +399,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 - How comely is the wisdom of old men and counsel to men of honour; much experience is their crown. Wear down the steps: nobody in this room can say there is no one to ask, with the men who have gone through it and the senior sisters in place, and they can also show you things in yourself that need examining rather than ending the proving.
 
 
-**[Sirach 6:2-3](/bible/sirach/6#v2)**  *[[2:23:01](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=8581s)]*
+**[Sirach 6:2-3](/bible/sirach/6#v2)**  *[[2:23:35](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=8615s)]*
 
 > <sup>[2](/bible/sirach/6#v2)</sup> Extol not thyself in the counsel of thine own heart; that thy soul be not torn in pieces as a bull straying alone.
 >
@@ -423,7 +423,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "sexual-purity"
 
 ## In Closing
 
-*[[2:24:36](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=8676s)]* Let reason go before every enterprise, and counsel before every action. Before you seal the deal, get counsel and find out if this is what you should do, and you will save yourself a whole lot of heartache. All praise be to the Most High God and his son.
+*[[2:24:51](https://www.youtube.com/watch?v=GEZnJtTw5Bs&t=8691s)]* Let reason go before every enterprise, and counsel before every action. Before you seal the deal, get counsel and find out if this is what you should do, and you will save yourself a whole lot of heartache. All praise be to the Most High God and his son.
 
 ## Announcements & References
 

@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "angels", "discipline", "obedience", "prophecy",
 
 *[[12:25](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=745s)]* **In The News: An NBC report: Trump says the war is very complete, Iran has no navy, communications, or air force, and it will be a short excursion. Iran names the assassinated Ayatollah's son as supreme leader, a hardliner with fewer religious credentials, and Trump calls the choice a big mistake. The Iranian women's soccer team refuses to sing the anthem in Australia and five are granted asylum. Iran hits Saudi, Kuwaiti, and Bahraini targets and both sides now strike oil.** — Watch as well as pray, but many are glued to the bombs overseas while their own spirits are rotten. Telling another nation who to put in office is nearly what they did illegally in Panama; the soccer team is propaganda to drown out the people who elected him. The war is about oil, which is why Washington was unhappy that Israel made oil a target, and Iran is driving the price up to pressure a ceasefire.
 
-**[Romans 13:11-14](/bible/romans/13#v11)**  *[[22:04](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=1324s)]*
+**[Romans 13:11-14](/bible/romans/13#v11)**  *[[22:22](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=1342s)]*
 
 > <sup>[11](/bible/romans/13#v11)</sup> And that, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we believed.
 >
@@ -42,7 +42,7 @@ tags: ["IUIC in the ClassRoom", "angels", "discipline", "obedience", "prophecy",
 - Deacon Yoshua's quote by way of Captain Mattathias: prophecy should move us to correction; it is not entertainment. Watch the classes of the leadership with a pencil and pad, and take notes on the breakdown, not just the verse.
 
 
-**[Revelation 17:3-12](/bible/revelation/17#v3)**  *[[28:22](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=1702s)]*
+**[Revelation 17:3-12](/bible/revelation/17#v3)**  *[[29:12](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=1752s)]*
 
 > <sup>[3](/bible/revelation/17#v3)</sup> So he carried me away in the spirit into the wilderness: and I saw a woman sit upon a scarlet coloured beast, full of names of blasphemy, having seven heads and ten horns.
 >
@@ -93,7 +93,7 @@ tags: ["IUIC in the ClassRoom", "angels", "discipline", "obedience", "prophecy",
     They come from a far country, the Lord and the weapons of his indignation, to destroy the whole land. The fire on Babylon is those weapons, with the two hundred million angels riding them.
 
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[49:42](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=2982s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[50:19](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=3019s)]*
 
 > <sup>[17](/bible/revelation/12#v17)</sup> And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
 
@@ -102,7 +102,7 @@ tags: ["IUIC in the ClassRoom", "angels", "discipline", "obedience", "prophecy",
 - Be on that side rather than worrying what America will do. It is a fearful thing to fall into the hands of the living God; Esau can kill your body, but the Most High can destroy your body and put your spirit in hell. Two thirds is a lot of people, and some of that two thirds is sitting in these congregations.
 
 
-**[2 Corinthians 10:4-6](/bible/2-corinthians/10#v4)**  *[[52:37](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=3157s)]*
+**[2 Corinthians 10:4-6](/bible/2-corinthians/10#v4)**  *[[53:06](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=3186s)]*
 
 > <sup>[4](/bible/2-corinthians/10#v4)</sup> (For the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds;)
 >
@@ -135,11 +135,11 @@ tags: ["IUIC in the ClassRoom", "angels", "discipline", "obedience", "prophecy",
     Now therefore set thine house in order, and reprove thy people. Your house cannot be in order while your head is not. Check your own thoughts and temptations before correcting your wife, son, or daughter; then your obedience is fulfilled and you can revenge disobedience.
 
 
-*[[1:09:44](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=4184s)]* **In The News: A young woman who enlisted for a signing bonus after failing to find work is now crying to get out because she may be sent to the Iran theater, and cannot leave without facing military law.** — A ranking brother in the body re-enlisted after the war was announced, going against the prophecy he is supposed to know. Someone in the world is trying to escape what a brother in purple and gold is volunteering for. Recruiting stations sit in black cities like Planned Parenthood: be all you can never be in America. If you go, you will be in the armies that gather against Christ.
+*[[1:10:00](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=4200s)]* **In The News: A young woman who enlisted for a signing bonus after failing to find work is now crying to get out because she may be sent to the Iran theater, and cannot leave without facing military law.** — A ranking brother in the body re-enlisted after the war was announced, going against the prophecy he is supposed to know. Someone in the world is trying to escape what a brother in purple and gold is volunteering for. Recruiting stations sit in black cities like Planned Parenthood: be all you can never be in America. If you go, you will be in the armies that gather against Christ.
 
 *[[1:14:29](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=4469s)]* **In The News: A woman in her car describes a Black Hebrew Israelite in downtown Houston asking whether she has a boyfriend; she answers Jesus, he keeps pressing for her number, and she says he broke character and walked off with his Bible in his hand.** — A woman in the world recognized the post-up game that sisters in the body fall for. People in the world sometimes have better sense than those in the truth.
 
-**[Isaiah 46:10](/bible/isaiah/46#v10)**  *[[1:17:18](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=4638s)]*
+**[Isaiah 46:10](/bible/isaiah/46#v10)**  *[[1:17:41](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=4661s)]*
 
 > <sup>[10](/bible/isaiah/46#v10)</sup> Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure:
 
@@ -152,7 +152,7 @@ tags: ["IUIC in the ClassRoom", "angels", "discipline", "obedience", "prophecy",
 
 *[[1:18:14](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=4694s)]* **In The News: A graphic: 3,500 African Americans lynched between 1882 and 1968, beside 3,500 African Americans aborted every 72 hours, drawn as a noose made from the instrument used to scrape the womb.** — We pay attention to what is sensationalized rather than what is far worse, because discipline is required to change sinful habits. Nobody has the guts to say it for fear of the women who advocate for it.
 
-**[Sirach 26:23](/bible/sirach/26#v23)**  *[[1:24:57](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=5097s)]*
+**[Sirach 26:23](/bible/sirach/26#v23)**  *[[1:24:38](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=5078s)]*
 
 > <sup>[23](/bible/sirach/26#v23)</sup> A wicked woman is given as a portion to a wicked man: but a godly woman is given to him that feareth the Lord.
 
@@ -161,7 +161,7 @@ tags: ["IUIC in the ClassRoom", "angels", "discipline", "obedience", "prophecy",
 - Adam said the woman thou gavest me; that was to expose an impediment in his obedience. A man who complains of a wicked woman while claiming he is not wicked in his words and deeds will, if that is true, escape from her. This is about women in the world and backdoor marriages: start it wrong and it ends wrong.
 
 
-**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[1:26:43](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=5203s)]*
+**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[1:26:58](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=5218s)]*
 
 > <sup>[26](/bible/ecclesiastes/7#v26)</sup> And I find more bitter than death the woman, whose heart is snares and nets, and her hands as bands: whoso pleaseth God shall escape from her; but the sinner shall be taken by her.
 
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "angels", "discipline", "obedience", "prophecy",
     Wives, be in subjection to your own husbands, that if any obey not the word they may without the word be won by the conversation of the wives, while they behold your chaste conversation coupled with fear. A sister at a Passover panel asked when she could leave a husband of ten years who had followed her through Africanism and Islam; to him this truth is one more fad until he sees it is real. Come home disciplined, not cursing him out, dressed properly, and tell him you want him to take command. If he is righteous he comes in behind you; the same goes for a brother who repented last week and wants to turn the house upside down this week. Many wives have said, I did not know he was this serious, he was willing to let me go, and came in. The timetable is the Lord's, not your hormones.
 
 
-**[Exodus 34:6-9](/bible/exodus/34#v6)**  *[[1:54:05](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=6845s)]*
+**[Exodus 34:6-9](/bible/exodus/34#v6)**  *[[1:54:36](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=6876s)]*
 
 > <sup>[6](/bible/exodus/34#v6)</sup> And the Lord passed by before him, and proclaimed, The Lord, The Lord God, merciful and gracious, longsuffering, and abundant in goodness and truth,
 >
@@ -257,7 +257,7 @@ tags: ["IUIC in the ClassRoom", "angels", "discipline", "obedience", "prophecy",
     Steal an ox and you restore five oxen: the whole chapter restrains covetousness, like a speeding ticket raising your insurance. If a man entice a maid that is not betrothed, he coveted her behind her father's back, broke the tenth commandment, and the father can refuse him. Dinah was spoken to sweetly, not raped, and her brothers still would not give her. No backdoor marriages will be approved; if a sister has to be snatched out and sit with that scarlet letter, it is better than being tied to a man who went behind her father's back.
 
 
-**[1 Corinthians 10:4-13](/bible/1-corinthians/10#v4)**  *[[2:09:18](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=7758s)]*
+**[1 Corinthians 10:4-13](/bible/1-corinthians/10#v4)**  *[[2:10:18](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=7818s)]*
 
 > <sup>[4](/bible/1-corinthians/10#v4)</sup> And did all drink the same spiritual drink: for they drank of that spiritual Rock that followed them: and that Rock was Christ.
 >
@@ -342,7 +342,7 @@ tags: ["IUIC in the ClassRoom", "angels", "discipline", "obedience", "prophecy",
     Go, write it before them in a table and note it in a book, that it may be for the time to come for ever and ever, that this is a rebellious people. The Bible is here to correct our rebellious people if they want it.
 
 
-**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[2:38:20](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=9500s)]*
+**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[2:39:22](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=9562s)]*
 
 > <sup>[5](/bible/jeremiah/1#v5)</sup> Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations.
 
@@ -351,7 +351,7 @@ tags: ["IUIC in the ClassRoom", "angels", "discipline", "obedience", "prophecy",
 - The gift of life is to be enjoyed by the manual the Lord made for it, the Bible. Christ told the Pharisees that in the beginning it was not so; Moses had to put parameters on the men because of their covetous, treacherous dealing with women. We are not going back to whoredom; we are going back to how it was meant to be from the beginning.
 
 
-**[2 Esdras 7:2-7](/bible/2-esdras/7#v2)**  *[[2:42:22](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=9742s)]*
+**[2 Esdras 7:2-7](/bible/2-esdras/7#v2)**  *[[2:43:04](https://www.youtube.com/watch?v=mRCyPWIqvlE&t=9784s)]*
 
 > <sup>[2](/bible/2-esdras/7#v2)</sup> And he said unto me, Up, Esdras, and hear the words that I am come to tell thee.
 >

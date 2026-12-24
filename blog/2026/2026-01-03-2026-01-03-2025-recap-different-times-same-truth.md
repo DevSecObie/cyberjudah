@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "the-law"]
 
 ## Scriptures Opened
 
-**[1 Peter 4:11](/bible/1-peter/4#v11)**  *[[8:32](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=512s)]*
+**[1 Peter 4:11](/bible/1-peter/4#v11)**  *[[8:52](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=532s)]*
 
 > <sup>[11](/bible/1-peter/4#v11)</sup> If any man speak, let him speak as the oracles of God; if any man minister, let him do it as of the ability which God giveth: that God in all things may be glorified through Jesus Christ, to whom be praise and dominion for ever and ever. Amen.
 
@@ -62,7 +62,7 @@ Reading from an AI answer to the question, "Does perspective shape how history i
 
 </div>
 
-**[John 8:32](/bible/john/8#v32)**  *[[14:33](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=873s)]*
+**[John 8:32](/bible/john/8#v32)**  *[[14:31](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=871s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
@@ -79,7 +79,7 @@ Reading from an AI answer to the question, "Does perspective shape how history i
 
 *[[23:12](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=1392s)]* **In The News: The Lion King scene in which Mufasa tells Simba, 'Remember who you are.'** — Identity matters. Israel must remember whose son it is.
 
-**[Job 8:8](/bible/job/8#v8)**  *[[24:26](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=1466s)]*
+**[Job 8:8](/bible/job/8#v8)**  *[[25:33](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=1533s)]*
 
 > <sup>[8](/bible/job/8#v8)</sup> For enquire, I pray thee, of the former age, and prepare thyself to the search of their fathers:
 
@@ -108,7 +108,7 @@ Reading from on-screen figures on the genetics industry  *[[27:28](https://www.y
 
 *[[30:53](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=1853s)]* **In The News: A well-known white pastor says race is not a biblical idea but a constructed one.** — The Bible is a family tree, with a table of nations in Genesis 10 and a command to keep one's seed.
 
-**[Sirach 26:20](/bible/sirach/26#v20)**  *[[30:53](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=1853s)]*
+**[Sirach 26:20](/bible/sirach/26#v20)**  *[[31:59](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=1919s)]*
 
 > <sup>[20](/bible/sirach/26#v20)</sup> When thou hast gotten a fruitful possession through all the field, sow it with thine own seed, trusting in the goodness of thy stock.
 
@@ -121,14 +121,14 @@ Reading from on-screen figures on the genetics industry  *[[27:28](https://www.y
     He shall save his people from their sins.
 
 
-**[2 Esdras 6:54](/bible/2-esdras/6#v54)**  *[[35:02](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=2102s)]*
+**[2 Esdras 6:54](/bible/2-esdras/6#v54)**  *[[35:09](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=2109s)]*
 
 > <sup>[54](/bible/2-esdras/6#v54)</sup> And after these, Adam also, whom thou madest lord of all thy creatures: of him come we all, and the people also whom thou hast chosen.
 
 - All people come of Adam, but the world was made for Israel's sake. As for the other people, God said they are nothing and like unto spittle.
 
 
-**[Isaiah 1:3](/bible/isaiah/1#v3)**  *[[37:30](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=2250s)]*
+**[Isaiah 1:3](/bible/isaiah/1#v3)**  *[[37:22](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=2242s)]*
 
 > <sup>[3](/bible/isaiah/1#v3)</sup> The ox knoweth his owner, and the ass his master’s crib: but Israel doth not know, my people doth not consider.
 
@@ -141,7 +141,7 @@ Reading from on-screen figures on the genetics industry  *[[27:28](https://www.y
     Had I sent thee to them of a strange speech, they would have hearkened unto thee.
 
 
-**[Hosea 4:6](/bible/hosea/4#v6)**  *[[44:01](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=2641s)]*
+**[Hosea 4:6](/bible/hosea/4#v6)**  *[[44:03](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=2643s)]*
 
 > <sup>[6](/bible/hosea/4#v6)</sup> My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children.
 
@@ -160,14 +160,14 @@ Reading from on-screen figures on the genetics industry  *[[27:28](https://www.y
     That which is highly esteemed among men is abomination in the sight of God.
 
 
-**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[50:59](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=3059s)]*
+**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[51:11](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=3071s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
 - Thou art an holy people unto the Lord, chosen above all people on the face of the earth. The world's music, sport and style come from Israel.
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[52:24](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=3144s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[52:55](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=3175s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
@@ -190,7 +190,7 @@ Reading from on-screen figures on the genetics industry  *[[27:28](https://www.y
 
 *[[1:02:18](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=3738s)]* **In The News: Reports on Trump's first-day orders revoking the 1965 equal employment order and ending federal DEI, followed by companies like Target, Walmart and Amazon.** — Never trust thine enemy; his wickedness returns like rust on iron.
 
-**[Sirach 12:10](/bible/sirach/12#v10)**  *[[1:07:24](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=4044s)]*
+**[Sirach 12:10](/bible/sirach/12#v10)**  *[[1:07:55](https://www.youtube.com/watch?v=l-1Rp_fFl7U&t=4075s)]*
 
 > <sup>[10](/bible/sirach/12#v10)</sup> Never trust thine enemy: for like as iron rusteth, so is his wickedness.
 

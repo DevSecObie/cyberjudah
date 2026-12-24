@@ -21,9 +21,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "false-religion",
 
 ## Scriptures Opened
 
-*[[18:14](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=1094s)]* **In The News: The class thumbnail animation: is this the man that made the earth to tremble, that did shake kingdoms? The hammer of the earth. In one hour is thy judgment come; the queen becomes ash.** — Fire. Guests in the building from DC, Detroit, Tupelo, Rochester, Austin, and Jacksonville, where a raccoon walked toward the bishop and Captain Enoch at Tabernacles.
+*[[18:51](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=1131s)]* **In The News: The class thumbnail animation: is this the man that made the earth to tremble, that did shake kingdoms? The hammer of the earth. In one hour is thy judgment come; the queen becomes ash.** — Fire. Guests in the building from DC, Detroit, Tupelo, Rochester, Austin, and Jacksonville, where a raccoon walked toward the bishop and Captain Enoch at Tabernacles.
 
-**[Acts 7:37-38](/bible/acts/7#v37)**  *[[21:07](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=1267s)]*
+**[Acts 7:37-38](/bible/acts/7#v37)**  *[[21:20](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=1280s)]*
 
 > <sup>[37](/bible/acts/7#v37)</sup> This is that Moses, which said unto the children of Israel, A prophet shall the Lord your God raise up unto you of your brethren, like unto me; him shall ye hear.
 >
@@ -56,7 +56,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "false-religion",
     Thou art the Christ, the Son of the living God; upon this rock, Christ himself, I will build my church, and the gates of hell shall not prevail against it. They murdered Nat Turner, Denmark Vesey, and Gabriel Prosser, men who knew they were Israelites, and through whispers and hushes the word kept going. Get the proper understanding of the word and it cannot be stopped.
 
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[30:37](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=1837s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[30:58](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=1858s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 
@@ -66,7 +66,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "false-religion",
 
 <div class="reading">
 
-Reading from an on-screen chart of the world's power structure  *[[33:20](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=2000s)]*
+Reading from an on-screen chart of the world's power structure  *[[33:33](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=2013s)]*
 
 > Crown Council of 13 World's Richest Most Powerful Families. Committee of 300 World's Richest Most Powerful Subfamilies.
 
@@ -117,7 +117,7 @@ Reading from an on-screen chart of the world's power structure  *[[33:20](https:
     Woe to the bloody city: America spilled the blood of Gad, Reuben, and Issachar to steal this country and built churches, courthouses, and schools on it. Full of lies and robbery; the prey departeth not; the noise of the whip, the rattling wheels, the prancing horses, and the jumping chariots move through time from stagecoaches to helicopters; a multitude of slain and none end of their corpses. Because of the multitude of the whoredoms of the wellfavoured harlot, everybody wants to live in America and kisses the ground, the mistress of witchcrafts, that selleth nations, the two kingdoms of Judah and Ephraim, and families through her witchcrafts.
 
 
-**[Isaiah 47:1-15](/bible/isaiah/47#v1)**  *[[42:36](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=2556s)]*
+**[Isaiah 47:1-15](/bible/isaiah/47#v1)**  *[[42:45](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=2565s)]*
 
 > <sup>[1](/bible/isaiah/47#v1)</sup> Come down, and sit in the dust, O virgin daughter of Babylon, sit on the ground: there is no throne, O daughter of the Chaldeans: for thou shalt no more be called tender and delicate.
 >
@@ -158,9 +158,9 @@ Reading from an on-screen chart of the world's power structure  *[[33:20](https:
 - Stand now with thine enchantments and thy sorceries from thy youth; let the astrologers, the stargazers, and the monthly prognosticators save thee. Behold, they shall be as stubble; the fire shall burn them; there shall not be a coal to warm at. Thy merchants, the corporations, shall wander every one to his quarter; none shall save thee.
 
 
-*[[50:05](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=3005s)]* **In The News: The street layout of Washington, D.C., forming a pentagram.** — Stand now with thine enchantments and the multitude of thy sorceries wherein thou hast laboured from thy youth: 1776. Not a God-fearing country but witchcraft, and the Epstein letters about killing babies have some truth.
+*[[50:12](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=3012s)]* **In The News: The street layout of Washington, D.C., forming a pentagram.** — Stand now with thine enchantments and the multitude of thy sorceries wherein thou hast laboured from thy youth: 1776. Not a God-fearing country but witchcraft, and the Epstein letters about killing babies have some truth.
 
-**[Jeremiah 2:4-8](/bible/jeremiah/2#v4)**  *[[52:31](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=3151s)]*
+**[Jeremiah 2:4-8](/bible/jeremiah/2#v4)**  *[[52:26](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=3146s)]*
 
 > <sup>[4](/bible/jeremiah/2#v4)</sup> Hear ye the word of the Lord, O house of Jacob, and all the families of the house of Israel:
 >
@@ -177,7 +177,7 @@ Reading from an on-screen chart of the world's power structure  *[[33:20](https:
 - I brought you into a plentiful country, Canaan, but when ye entered ye defiled my land and made mine heritage an abomination. The priests said not, Where is the Lord; they that handle the law knew me not; the pastors also transgressed against me, and the prophets prophesied by Baal, and walked after things that do not profit. It is no different today: Pastor Pam and the pork, and the black church that Du Bois and Booker T. Washington already called unfit, that never challenges white supremacy.
 
 
-*[[54:32](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=3272s)]* **In The News: Pastor Pam saying nothing that goes in you defiles you, bless your food and eat the pork, and a Christian teacher answering that Jesus never called the pig clean and no writer from Genesis to Revelation eats anything unclean.** — The prophets prophesy by Baal, Jeremiah 2:8.
+*[[54:35](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=3275s)]* **In The News: Pastor Pam saying nothing that goes in you defiles you, bless your food and eat the pork, and a Christian teacher answering that Jesus never called the pig clean and no writer from Genesis to Revelation eats anything unclean.** — The prophets prophesy by Baal, Jeremiah 2:8.
 
 *[[55:26](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=3326s)]* **In The News: A commentator on why black men left the black church: name one major thing it has done for the community in sixty years; we are in on the hustle; no man worth his salt will let you elevate a pastor to God status over him; churches full of 300-pounders working out only for a thirst trap; not one school board or governor fears the black church; you have become modern-day Pharisees.** — Sixty years is 1965 to 2025, and now it is going back to before 1965. In Christianity women put the pastor above their husbands, and sisters here have tried to use us as a whipping stick against their husbands; sit down. The churches breed weak beta males who need to get their manhood back from their wife's pocketbook.
 
@@ -185,7 +185,7 @@ Reading from an on-screen chart of the world's power structure  *[[33:20](https:
 
 <div class="reading">
 
-Reading from *African Americans: A Concise History*, third edition, read in a video commentary  *[[1:05:07](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=3907s)]*
+Reading from *African Americans: A Concise History*, third edition, read in a video commentary  *[[1:05:31](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=3931s)]*
 
 > The church service itself was most important aspect of religious life for most black congregations. Parishioners were expected to participate in the service and not merely listen quietly to the minister sermon. Most congregations did not want scholarly sermons or theologically sound addresses.
 >
@@ -201,7 +201,7 @@ Reading from *African Americans: A Concise History*, third edition, read in a vi
 
 </div>
 
-**[Jeremiah 50:1-20](/bible/jeremiah/50#v1)**  *[[1:07:39](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=4059s)]*
+**[Jeremiah 50:1-20](/bible/jeremiah/50#v1)**  *[[1:08:15](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=4095s)]*
 
 > <sup>[1](/bible/jeremiah/50#v1)</sup> The word that the Lord spake against Babylon and against the land of the Chaldeans by Jeremiah the prophet.
 
@@ -270,13 +270,13 @@ Reading from *African Americans: A Concise History*, third edition, read in a vi
 
 *[[1:13:44](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=4424s)]* **In The News: Black men in red dresses at an annual church charity event, and a brother answering that a man has no business in a skirt; just give the money.** — Every time a black man is in the spotlight they slide in something to demasculate him and take away the aggression God gave him to protect and lead.
 
-*[[1:15:37](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=4537s)]* **In The News: A woman gushing that the pastor of the Powerhouse Church of Miami introduced his partner as the first gentleman, then footage of the church.** — Black women who support homosexuality raise the effeminate boys and then say they cannot find a good man. These are the shepherds of our people.
+*[[1:16:02](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=4562s)]* **In The News: A woman gushing that the pastor of the Powerhouse Church of Miami introduced his partner as the first gentleman, then footage of the church.** — Black women who support homosexuality raise the effeminate boys and then say they cannot find a good man. These are the shepherds of our people.
 
 *[[1:17:46](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=4666s)]* **In The News: News reports: a North Tulsa pastor sentenced to fifteen years for raping his own daughter, whose Christianity tells her to forgive him and give him another chance; a Clarksville senior pastor arrested on eight counts of rape of girls thirteen and fifteen; two Baltimore pastors charged with a murder-for-hire of a blind, mentally disabled man for a million dollars in insurance.** — Never trust a fat black pastor: a Christian who cannot discipline his lust or his food. This is how the shepherds have caused them to go astray.
 
 *[[1:25:10](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=5110s)]* **In The News: A prosperity preacher declaring a year of overflow, and a Reformed pastor saying ninety to ninety-five percent of the black church is heretical, that black men lack the theology to pastor, and that the black church should be split up and sent to good God-fearing white churches.** — We agree with everything he said; it is what Du Bois and Booker T. said. But the remedy is not the white church.
 
-**[Jeremiah 50:21-46](/bible/jeremiah/50#v21)**  *[[1:39:25](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=5965s)]*
+**[Jeremiah 50:21-46](/bible/jeremiah/50#v21)**  *[[1:39:22](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=5962s)]*
 
 > <sup>[21](/bible/jeremiah/50#v21)</sup> Go up against the land of Merathaim, even against it, and against the inhabitants of Pekod: waste and utterly destroy after them, saith the Lord, and do according to all that I have commanded thee.
 >
@@ -344,7 +344,7 @@ Reading from *African Americans: A Concise History*, third edition, read in a vi
 
 <div class="reading">
 
-Reading from an article from *The Guardian*  *[[1:55:39](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=6939s)]*
+Reading from an article from *The Guardian*  *[[1:55:48](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=6948s)]*
 
 > Monday briefing. Israel's bombing of Qatar threatens the fabric of Gulf security.
 
@@ -389,7 +389,7 @@ Reading from an article from *The Guardian*  *[[1:55:39](https://www.youtube.com
     How is Sheshach, another name for Babylon, taken, and the praise of the whole earth surprised! God bless America is the praise of the whole earth. The sea is come up upon Babylon, the nations as waves, Ezekiel 26:3; her cities are a desolation wherein no man dwelleth, yet to come. I will punish Bel, Cesare Borgia, and the nations shall not flow together any more unto him, ending the mix of nations in Daniel 2. My people, go ye out of the midst of her, Revelation 18:4, come out of her Christmas, Easter, Kwanzaa, and Memorial Day, or partake of her plagues. A rumour shall come one year, and in another year violence, ruler against ruler: World War III and Armageddon are the rumour now, Matthew 24:6. Then the heaven and the earth shall sing for Babylon, as the whole earth breaks forth into singing in Isaiah 14:7, for the spoilers from the north, and as Babylon caused the slain of Israel to fall, so at Babylon shall fall the slain of all the earth, Revelation 18:24.
 
 
-*[[1:58:42](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=7122s)]* **In The News: An Israeli official: Turkey is the new Iran; Erdogan seeks to encircle Israel, Turkey and Qatar nourish the Islamic Brotherhood, and Turkey is trying to flip Saudi Arabia and establish a hostile Sunni axis with nuclear Pakistan.** — Turkey is north of Israel. Countries from the north are coming down against these people.
+*[[1:59:09](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=7149s)]* **In The News: An Israeli official: Turkey is the new Iran; Erdogan seeks to encircle Israel, Turkey and Qatar nourish the Islamic Brotherhood, and Turkey is trying to flip Saudi Arabia and establish a hostile Sunni axis with nuclear Pakistan.** — Turkey is north of Israel. Countries from the north are coming down against these people.
 
 **[Isaiah 21:1-17](/bible/isaiah/21#v1)**  *[[2:09:26](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=7766s)]*
 
@@ -490,11 +490,11 @@ Reading from the *Zondervan Bible Dictionary*, on Ishmaelite  *[[2:19:42](https:
     A horrible vision from the east: the dragons of Arabia come out with many chariots, the Carmanians, Iran, raging in wrath join battle with them and waste a portion of the land of the Assyrians, the Israelis, and then shall the dragons have the upper hand, remembering their nature. Their nature is Genesis 16:11-12: Ishmael a wild man, C4 strapped to his chest for 72 virgins, his hand against every man, true nationalists with no friends among them, dwelling in the presence of all his brethren. Only black people are not nationalists; we love everybody and die left and right, while Traoré is uniting Mali, Niger, and Burkina Faso and the spirit of life is stirring in Africa. Christ was a nationalist: I am not sent but unto the lost sheep of the house of Israel. If they turn themselves, conspiring together in great power to persecute them, then these shall be troubled and flee, and from the land of the Assyrians shall the enemy besiege them. Clouds from the east, Asia and North Korea, the north, Russia, Turkey, and Europe, and the south, the Arabs and Africa, their ships full of wrath, shall smite down a great multitude of stars, the missiles the Iron Dome shoots, even their own star; then storms from the south, the north, and the west, America and Canada, and a horrible star, the ICBM, fire and hail and flying swords, conventional missiles. They shall go steadfastly unto Babylon and make her afraid, besiege her, and the dust and smoke go up unto heaven, and all that be about her shall bewail her, as the kings of the earth stand afar off in Revelation 18:9-10 crying, in one hour is thy judgment come. 2 Esdras 15:60: they shall return to Babylon that was destroyed, the air force and navy still fighting from a base that is gone.
 
 
-*[[2:22:22](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=8542s)]* **In The News: A report on the Pakistan, Saudi Arabia, and Turkey defense pact: an article-five style alliance with 1.2 million personnel, over a thousand fighter jets, six thousand tanks, 350 naval units, and Pakistan's nuclear weapons, which all Muslim countries may eventually join.** — Turkey is a NATO member, but Erdogan wants a NATO for the Arab nations because he hates the Israelis. That is 2 Esdras 15:28-31 unfolding.
+*[[2:22:25](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=8545s)]* **In The News: A report on the Pakistan, Saudi Arabia, and Turkey defense pact: an article-five style alliance with 1.2 million personnel, over a thousand fighter jets, six thousand tanks, 350 naval units, and Pakistan's nuclear weapons, which all Muslim countries may eventually join.** — Turkey is a NATO member, but Erdogan wants a NATO for the Arab nations because he hates the Israelis. That is 2 Esdras 15:28-31 unfolding.
 
-*[[2:29:12](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=8952s)]* **In The News: Qatar calling an emergency Arab Islamic summit of 57 Muslim countries after the strike on Doha, with Saudi Crown Prince Mohammed bin Salman giving Qatar permission for revenge and options including an oil embargo and cutting ties with Israel.** — The dragons conspiring together, remembering their nature. I like it when Bible prophecy unfolds before our eyes.
+*[[2:29:31](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=8971s)]* **In The News: Qatar calling an emergency Arab Islamic summit of 57 Muslim countries after the strike on Doha, with Saudi Crown Prince Mohammed bin Salman giving Qatar permission for revenge and options including an oil embargo and cutting ties with Israel.** — The dragons conspiring together, remembering their nature. I like it when Bible prophecy unfolds before our eyes.
 
-**[Psalms 41:9-11](/bible/psalms/41#v9)**  *[[2:36:51](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=9411s)]*
+**[Psalms 41:9-11](/bible/psalms/41#v9)**  *[[2:37:23](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=9443s)]*
 
 > <sup>[9](/bible/psalms/41#v9)</sup> Yea, mine own familiar friend, in whom I trusted, which did eat of my bread, hath lifted up his heel against me.
 
@@ -527,7 +527,7 @@ Reading from the definition of *requite*, put up on the screen  *[[2:39:04](http
     Strengthen ye the weak hands, and confirm the feeble knees: build up the spiritually weak brothers in every school, the inner circle and the trustworthy circle outside it. Say to them that are of a fearful heart, be strong, fear not; God hath not given us the spirit of fear. Behold, your God will come with vengeance, even God with a recompence, a requital; he will come and save you. Isaiah 47:3 again: thy nakedness shall be uncovered by the word of God, and I will not meet thee as a man.
 
 
-**[Isaiah 59:1-21](/bible/isaiah/59#v1)**  *[[2:44:45](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=9885s)]*
+**[Isaiah 59:1-21](/bible/isaiah/59#v1)**  *[[2:44:39](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=9879s)]*
 
 > <sup>[1](/bible/isaiah/59#v1)</sup> Behold, the Lord’s hand is not shortened, that it cannot save; neither his ear heavy, that it cannot hear:
 >
@@ -625,7 +625,7 @@ Reading from the definition of *requite*, put up on the screen  *[[2:39:04](http
 
 ## In Closing
 
-*[[2:56:59](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=10619s)]* The righteous live for evermore; their reward is with the Lord, and the care of them is with the most High. There is no death to the righteous in this truth keeping the commandments in the faith of Christ: our brothers and sisters whose bodies have returned to the dust are coming back. They shall receive a glorious kingdom on earth and a beautiful crown from the Lord's hand. Christ is coming back for war, with his jealousy for complete armour, the creature as his weapon, righteousness as a breastplate, true judgment for a helmet, holiness for an invincible shield, and his severe wrath sharpened for a sword, and the world shall fight with him against the unwise; his thunderbolts will not miss, the sea will rage, and ill dealing shall overthrow the thrones of the mighty. That is what we are waiting for, the second coming of Christ, and in the meantime we must be preparing our hearts, our minds, and our souls. Twelve tribes.
+*[[2:57:35](https://www.youtube.com/watch?v=0VT8V-zyVD8&t=10655s)]* The righteous live for evermore; their reward is with the Lord, and the care of them is with the most High. There is no death to the righteous in this truth keeping the commandments in the faith of Christ: our brothers and sisters whose bodies have returned to the dust are coming back. They shall receive a glorious kingdom on earth and a beautiful crown from the Lord's hand. Christ is coming back for war, with his jealousy for complete armour, the creature as his weapon, righteousness as a breastplate, true judgment for a helmet, holiness for an invincible shield, and his severe wrath sharpened for a sword, and the world shall fight with him against the unwise; his thunderbolts will not miss, the sea will rage, and ill dealing shall overthrow the thrones of the mighty. That is what we are waiting for, the second coming of Christ, and in the meantime we must be preparing our hearts, our minds, and our souls. Twelve tribes.
 
 ## Announcements & References
 

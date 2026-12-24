@@ -21,9 +21,9 @@ tags: ["IUIC in the ClassRoom", "health", "islam-arabs", "nations", "sabbath", "
 
 ## Scriptures Opened
 
-*[[5:01](https://www.youtube.com/watch?v=CC4-qipCtzY&t=301s)]* **In The News: The class thumbnail: Wars Are Here, Seek Good Not Evil, with evil in red.** — The tech team made it in a matter of moments. Every Israelite should feel this title in daily life, because we see war.
+*[[5:35](https://www.youtube.com/watch?v=CC4-qipCtzY&t=335s)]* **In The News: The class thumbnail: Wars Are Here, Seek Good Not Evil, with evil in red.** — The tech team made it in a matter of moments. Every Israelite should feel this title in daily life, because we see war.
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[5:54](https://www.youtube.com/watch?v=CC4-qipCtzY&t=354s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[7:03](https://www.youtube.com/watch?v=CC4-qipCtzY&t=423s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "health", "islam-arabs", "nations", "sabbath", "
 - So we take a journey through past times of war and destruction to prepare our minds for what is here and the ultimate war to come. The Most High and his Son are about war.
 
 
-**[Isaiah 1:4-5](/bible/isaiah/1#v4)**  *[[7:38](https://www.youtube.com/watch?v=CC4-qipCtzY&t=458s)]*
+**[Isaiah 1:4-5](/bible/isaiah/1#v4)**  *[[8:36](https://www.youtube.com/watch?v=CC4-qipCtzY&t=516s)]*
 
 > <sup>[4](/bible/isaiah/1#v4)</sup> Ah sinful nation, a people laden with iniquity, a seed of evildoers, children that are corrupters: they have forsaken the Lord, they have provoked the Holy One of Israel unto anger, they are gone away backward.
 >
@@ -59,9 +59,9 @@ tags: ["IUIC in the ClassRoom", "health", "islam-arabs", "nations", "sabbath", "
     He sheweth his word unto Jacob, his statutes and his judgments unto Israel; he hath not dealt so with any nation. The commandments were given to the twelve tribes, and Israel is the nation that gets judged. That is why our people went into the trans-Saharan and trans-Atlantic slave trades.
 
 
-*[[12:05](https://www.youtube.com/watch?v=CC4-qipCtzY&t=725s)]* **In The News: Former Army Colonel Douglas McGregor on China and Russia backing Iran.** — China has the greatest interest in the permanent survival of the Iranian state and will keep providing intelligence, missiles, and technical support, with some Chinese pilots on the ground. Iran is not alone, and this war is not the end.
+*[[11:58](https://www.youtube.com/watch?v=CC4-qipCtzY&t=718s)]* **In The News: Former Army Colonel Douglas McGregor on China and Russia backing Iran.** — China has the greatest interest in the permanent survival of the Iranian state and will keep providing intelligence, missiles, and technical support, with some Chinese pilots on the ground. Iran is not alone, and this war is not the end.
 
-**[2 Esdras 15:28-30](/bible/2-esdras/15#v28)**  *[[13:49](https://www.youtube.com/watch?v=CC4-qipCtzY&t=829s)]*
+**[2 Esdras 15:28-30](/bible/2-esdras/15#v28)**  *[[15:01](https://www.youtube.com/watch?v=CC4-qipCtzY&t=901s)]*
 
 > <sup>[28](/bible/2-esdras/15#v28)</sup> Behold an horrible vision, and the appearance thereof from the east:
 >
@@ -80,9 +80,9 @@ tags: ["IUIC in the ClassRoom", "health", "islam-arabs", "nations", "sabbath", "
 - Also the Carmanians raging in wrath shall go forth as the wild boars of the wood, and with great power shall they come and join battle with them. The Carmanians are the Iranians. The Arabs lead the charge and Iran joins them. That is not happening yet, which is how we know this war is not Armageddon, but we are getting closer.
 
 
-*[[15:36](https://www.youtube.com/watch?v=CC4-qipCtzY&t=936s)]* **In The News: A map of the Persian Gulf with Qatar circled.** — Israel, Lebanon, Syria, Jordan, Iraq, Saudi Arabia, Bahrain, Qatar, the UAE, Oman, Yemen, and Kuwait are where the bulk of the sons of Ishmael live. The peninsula was carved into small states controlled by many US military bases, and Iran is not having any of that.
+*[[16:28](https://www.youtube.com/watch?v=CC4-qipCtzY&t=988s)]* **In The News: A map of the Persian Gulf with Qatar circled.** — Israel, Lebanon, Syria, Jordan, Iraq, Saudi Arabia, Bahrain, Qatar, the UAE, Oman, Yemen, and Kuwait are where the bulk of the sons of Ishmael live. The peninsula was carved into small states controlled by many US military bases, and Iran is not having any of that.
 
-**[Amos 5:18](/bible/amos/5#v18)**  *[[22:15](https://www.youtube.com/watch?v=CC4-qipCtzY&t=1335s)]*
+**[Amos 5:18](/bible/amos/5#v18)**  *[[23:36](https://www.youtube.com/watch?v=CC4-qipCtzY&t=1416s)]*
 
 > <sup>[18](/bible/amos/5#v18)</sup> Woe unto you that desire the day of the Lord! to what end is it for you? the day of the Lord is darkness, and not light.
 
@@ -105,9 +105,9 @@ tags: ["IUIC in the ClassRoom", "health", "islam-arabs", "nations", "sabbath", "
 
 *[[40:29](https://www.youtube.com/watch?v=CC4-qipCtzY&t=2429s)]* **In The News: A definition of the GCC, the Gulf Cooperation Council.** — A political, economic, and military alliance of six Arab monarchies bordering the Persian Gulf: Saudi Arabia, the UAE, Qatar, Kuwait, Oman, and Bahrain. They are kingdoms ruled by kings and crown princes, and their monarchies report to someone.
 
-*[[41:21](https://www.youtube.com/watch?v=CC4-qipCtzY&t=2481s)]* **In The News: A map zoomed to the Strait of Hormuz.** — Look at the sheer size of Iran. It borders the whole Gulf of Oman, the whole Strait of Hormuz, and almost exactly half the shore of the Persian Gulf. All six GCC countries sit on the other side, and the only way in and out is the choke point Iran controls.
+*[[42:04](https://www.youtube.com/watch?v=CC4-qipCtzY&t=2524s)]* **In The News: A map zoomed to the Strait of Hormuz.** — Look at the sheer size of Iran. It borders the whole Gulf of Oman, the whole Strait of Hormuz, and almost exactly half the shore of the Persian Gulf. All six GCC countries sit on the other side, and the only way in and out is the choke point Iran controls.
 
-**[2 Esdras 15:28-30](/bible/2-esdras/15#v28)**  *[[44:09](https://www.youtube.com/watch?v=CC4-qipCtzY&t=2649s)]*
+**[2 Esdras 15:28-30](/bible/2-esdras/15#v28)**  *[[45:36](https://www.youtube.com/watch?v=CC4-qipCtzY&t=2736s)]*
 
 > <sup>[28](/bible/2-esdras/15#v28)</sup> Behold an horrible vision, and the appearance thereof from the east:
 >
@@ -126,7 +126,7 @@ tags: ["IUIC in the ClassRoom", "health", "islam-arabs", "nations", "sabbath", "
 
 *[[50:37](https://www.youtube.com/watch?v=CC4-qipCtzY&t=3037s)]* **In The News: A Chinese professor with his hand on a relief map, thumb on the Strait of Hormuz.** — Even if you know nothing about the participants or the weaponry, the map tells you how this war will progress. Iran is full of mountain ranges; Saudi Arabia and the GCC states across the gulf are arid and flat, and they depend on crossing that little strait for food and water.
 
-**[Exodus 15:1-3](/bible/exodus/15#v1)**  *[[51:30](https://www.youtube.com/watch?v=CC4-qipCtzY&t=3090s)]*
+**[Exodus 15:1-3](/bible/exodus/15#v1)**  *[[52:43](https://www.youtube.com/watch?v=CC4-qipCtzY&t=3163s)]*
 
 > <sup>[1](/bible/exodus/15#v1)</sup> Then sang Moses and the children of Israel this song unto the Lord, and spake, saying, I will sing unto the Lord, for he hath triumphed gloriously: the horse and his rider hath he thrown into the sea.
 
@@ -155,7 +155,7 @@ tags: ["IUIC in the ClassRoom", "health", "islam-arabs", "nations", "sabbath", "
 > <sup>[3](/bible/exodus/15#v3)</sup> The Lord is a man of war: the Lord is his name.
 
 
-**[Revelation 19:12-13](/bible/revelation/19#v12)**  *[[57:28](https://www.youtube.com/watch?v=CC4-qipCtzY&t=3448s)]*
+**[Revelation 19:12-13](/bible/revelation/19#v12)**  *[[58:31](https://www.youtube.com/watch?v=CC4-qipCtzY&t=3511s)]*
 
 > <sup>[12](/bible/revelation/19#v12)</sup> His eyes were as a flame of fire, and on his head were many crowns; and he had a name written, that no man knew, but he himself.
 >
@@ -182,7 +182,7 @@ tags: ["IUIC in the ClassRoom", "health", "islam-arabs", "nations", "sabbath", "
 
 *[[1:05:07](https://www.youtube.com/watch?v=CC4-qipCtzY&t=3907s)]* **In The News: The professor: 20 percent of the world's oil flows through the strait to Asia. India gets about 60 percent of its oil from the Gulf and Japan about 70 percent.** — Japan and India are US allies, and they are going to be weakened. This is Isaiah 14, the man that weakened the nations.
 
-**[Isaiah 14:4,16-17](/bible/isaiah/14#v4)**  *[[1:05:07](https://www.youtube.com/watch?v=CC4-qipCtzY&t=3907s)]*
+**[Isaiah 14:4,16-17](/bible/isaiah/14#v4)**  *[[1:07:22](https://www.youtube.com/watch?v=CC4-qipCtzY&t=4042s)]*
 
 > <sup>[4](/bible/isaiah/14#v4)</sup> That thou shalt take up this proverb against the king of Babylon, and say, How hath the oppressor ceased! the golden city ceased!
 >
@@ -232,7 +232,7 @@ tags: ["IUIC in the ClassRoom", "health", "islam-arabs", "nations", "sabbath", "
     Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure. This is our power: the Most High planned every war, including the third world war, from the time of Adam. He is behind the Israelis in the US government and behind Iran's twenty years of tunnels and munitions. Chattel slavery, Jim Crow, and civil rights were his pleasure too; we had to learn the lesson.
 
 
-**[Jeremiah 50:44-46](/bible/jeremiah/50#v44)**  *[[1:26:21](https://www.youtube.com/watch?v=CC4-qipCtzY&t=5181s)]*
+**[Jeremiah 50:44-46](/bible/jeremiah/50#v44)**  *[[1:27:29](https://www.youtube.com/watch?v=CC4-qipCtzY&t=5249s)]*
 
 - Hear ye the counsel of the Lord that he hath taken against Babylon, and his purposes against the land of the Chaldeans. The counsel that stands, Isaiah 46:10, is against the same Babylon the Great John saw, not the Babylon of Jeremiah's day.
 
@@ -251,7 +251,7 @@ tags: ["IUIC in the ClassRoom", "health", "islam-arabs", "nations", "sabbath", "
 
 *[[1:32:19](https://www.youtube.com/watch?v=CC4-qipCtzY&t=5539s)]* **In The News: A much younger Benjamin Netanyahu addressing US diplomats.** — He guaranteed that taking out Saddam's regime would have enormous positive reverberations, named Libya as a third nation, and said he would like to see regime change in Iran. Saddam was removed and terror did not stop; Gaddafi, who gave his people free schooling and health care, was removed. The least of the flock draws Babylon out to fight its wars, and that is prophecy.
 
-**[Genesis 7:1-23](/bible/genesis/7#v1)**  *[[1:36:39](https://www.youtube.com/watch?v=CC4-qipCtzY&t=5799s)]*
+**[Genesis 7:1-23](/bible/genesis/7#v1)**  *[[1:37:54](https://www.youtube.com/watch?v=CC4-qipCtzY&t=5874s)]*
 
 > <sup>[1](/bible/genesis/7#v1)</sup> And the Lord said unto Noah, Come thou and all thy house into the ark; for thee have I seen righteous before me in this generation.
 >
@@ -316,7 +316,7 @@ tags: ["IUIC in the ClassRoom", "health", "islam-arabs", "nations", "sabbath", "
     God spared not the old world, but saved Noah the eighth person, a preacher of righteousness, bringing in the flood upon the world of the ungodly. Noah was righteous because he preached and kept the commandments. He was the eighth person because a true captain put his wife, his sons, and their wives on first and got on last. Men of God have to be strong; we come to the Sabbath because we are sick, surrounded by the world all week.
 
 
-**[1 Kings 8:47-48](/bible/1-kings/8#v47)**  *[[1:49:24](https://www.youtube.com/watch?v=CC4-qipCtzY&t=6564s)]*
+**[1 Kings 8:47-48](/bible/1-kings/8#v47)**  *[[1:50:30](https://www.youtube.com/watch?v=CC4-qipCtzY&t=6630s)]*
 
 > <sup>[47](/bible/1-kings/8#v47)</sup> Yet if they shall bethink themselves in the land whither they were carried captives, and repent, and make supplication unto thee in the land of them that carried them captives, saying, We have sinned, and have done perversely, we have committed wickedness;
 >

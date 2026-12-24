@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "media", "nation
 
 ## Introduction
 
-*[[9:21](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=561s)]* Back in New York, Bishop Nathanyel teaches Zionism in the face of Syria and Hezbollah while Iran holds the Strait of Hormuz: the man-made waterways of Isaiah 19, Mount Seir's perpetual hatred and the two countries Edom took as Jews and as Christians, the violent man of Psalms 140 who takes the kingdom by force, Stokely Carmichael on Zionism as a satanic movement, the Khazars who converted in the Caucasus, the coup that put an Al-Qaeda emir over Syria as the Romans did in Maccabees, the helpers of Lebanon and the bastard in Ashdod in Jeremiah 47 and Zechariah 9, and the dragons of Arabia and the horrible star of 2 Esdras 15 that go steadfastly unto Babylon. It closes on the prisoners of hope, rendered double, made the sword of a mighty man.
+*[[10:08](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=608s)]* Back in New York, Bishop Nathanyel teaches Zionism in the face of Syria and Hezbollah while Iran holds the Strait of Hormuz: the man-made waterways of Isaiah 19, Mount Seir's perpetual hatred and the two countries Edom took as Jews and as Christians, the violent man of Psalms 140 who takes the kingdom by force, Stokely Carmichael on Zionism as a satanic movement, the Khazars who converted in the Caucasus, the coup that put an Al-Qaeda emir over Syria as the Romans did in Maccabees, the helpers of Lebanon and the bastard in Ashdod in Jeremiah 47 and Zechariah 9, and the dragons of Arabia and the horrible star of 2 Esdras 15 that go steadfastly unto Babylon. It closes on the prisoners of hope, rendered double, made the sword of a mighty man.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from a post on America's food exports to the Caribbean  *[[11:22](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=682s)]*
+Reading from a post on America's food exports to the Caribbean  *[[11:24](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=684s)]*
 
 > The United States is the primary food supplier to the Caribbean. Exporting over $2 billion dollars in processed foods yearly.
 
@@ -34,7 +34,7 @@ Reading from a post on America's food exports to the Caribbean  *[[11:22](https:
 
 <div class="reading">
 
-Reading from a definition of the term Middle East, on the screen  *[[15:10](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=910s)]*
+Reading from a definition of the term Middle East, on the screen  *[[15:12](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=912s)]*
 
 > The term Middle East is a Eurocentric term
 
@@ -49,7 +49,7 @@ Reading from a definition of the term Middle East, on the screen  *[[15:10](http
 </div>
 
 
-**[Isaiah 19:4-10](/bible/isaiah/19#v4)**  *[[16:52](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=1012s)]*
+**[Isaiah 19:4-10](/bible/isaiah/19#v4)**  *[[16:54](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=1014s)]*
 
 > <sup>[4](/bible/isaiah/19#v4)</sup> And the Egyptians will I give over into the hand of a cruel lord; and a fierce king shall rule over them, saith the Lord, the Lord of hosts.
 >
@@ -72,7 +72,7 @@ Reading from a definition of the term Middle East, on the screen  *[[15:10](http
 
 <div class="reading">
 
-Reading from a definition of sluice, on the screen  *[[18:23](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=1103s)]*
+Reading from a definition of sluice, on the screen  *[[18:26](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=1106s)]*
 
 > A sluice is a artificial narrow channel or conduit with a sliding gate. Sluice gate. Used to control or regulate the flow of water. It is commonly used for irrigation, controlling canal levels, or in mining to separate gold from sediment. Sluices can also mean washing with running water.
 
@@ -83,7 +83,7 @@ Reading from a definition of sluice, on the screen  *[[18:23](https://www.youtub
 
 <div class="reading">
 
-Reading from Newt Gingrich, on the screen  *[[19:18](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=1158s)]*
+Reading from Newt Gingrich, on the screen  *[[19:23](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=1163s)]*
 
 > Instead of fighting over a 21-mile-wide bottleneck forever, we cut a new channel through friendly territory.
 
@@ -100,7 +100,7 @@ Reading from Newt Gingrich, on the screen  *[[19:18](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from texts on the Suez Canal, on the screen  *[[20:59](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=1259s)]*
+Reading from texts on the Suez Canal, on the screen  *[[21:00](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=1260s)]*
 
 > The Suez Canal is a 193 km, 120 mile man-made sea level waterway in Egypt connecting the Mediterranean Sea to the Red Sea separating Africa from Asia. Opened in 1869, it provides the shortest maritime route between Europe and Asia significantly cutting shipping times by avoiding the journey around Africa.
 
@@ -156,7 +156,7 @@ Reading from a text on the Suez Crisis, on the screen  *[[26:00](https://www.you
 
 <div class="reading">
 
-Reading from *Chosen People from the Caucasus* by Michael Bradley  *[[26:55](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=1615s)]*
+Reading from *Chosen People from the Caucasus* by Michael Bradley  *[[27:06](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=1626s)]*
 
 > Today, a large number of black Americans think of the Jews as people of the book. And they look more favorably on them than on other Caucasians.
 
@@ -198,7 +198,7 @@ Reading from *Chosen People from the Caucasus*, p. 232  *[[29:30](https://www.yo
 </div>
 
 
-**[Ezekiel 35:1-10](/bible/ezekiel/35#v1)**  *[[30:36](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=1836s)]*
+**[Ezekiel 35:1-10](/bible/ezekiel/35#v1)**  *[[30:42](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=1842s)]*
 
 > <sup>[1](/bible/ezekiel/35#v1)</sup> Moreover the word of the Lord came unto me, saying,
 >
@@ -239,9 +239,9 @@ Reading from *Chosen People from the Caucasus*, p. 232  *[[29:30](https://www.yo
     Esau dwelt in Mount Seir; Esau is Edom.
 
 
-*[[35:14](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=2114s)]* **In The News: A commentator calling Israel crazy white people of Eastern European extraction who founded a colony and said the Bible promised it, armed by American money and ringed by American bases** — When we say it they call us racist; the white man says it of his own and nobody blinks.
+*[[36:34](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=2194s)]* **In The News: A commentator calling Israel crazy white people of Eastern European extraction who founded a colony and said the Bible promised it, armed by American money and ringed by American bases** — When we say it they call us racist; the white man says it of his own and nobody blinks.
 
-**[Psalms 140:1-4](/bible/psalms/140#v1)**  *[[37:36](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=2256s)]*
+**[Psalms 140:1-4](/bible/psalms/140#v1)**  *[[37:32](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=2252s)]*
 
 > <sup>[1](/bible/psalms/140#v1)</sup> Deliver me, O Lord, from the evil man: preserve me from the violent man;
 >
@@ -258,7 +258,7 @@ Reading from *Chosen People from the Caucasus*, p. 232  *[[29:30](https://www.yo
 - Continually gathered for war, tongues sharpened like a serpent is their media, adders' poison under their lips is their philosophies, religions and politics, and they purpose to overthrow the goings of the Israelites.
 
 
-**[Matthew 11:12](/bible/matthew/11#v12)**  *[[40:19](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=2419s)]*
+**[Matthew 11:12](/bible/matthew/11#v12)**  *[[40:54](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=2454s)]*
 
 > <sup>[12](/bible/matthew/11#v12)</sup> And from the days of John the Baptist until now the kingdom of heaven suffereth violence, and the violent take it by force.
 
@@ -284,7 +284,7 @@ Reading from a headline on a New York rabbi, on the screen  *[[43:01](https://ww
 </div>
 
 
-**[Psalms 50:16-17](/bible/psalms/50#v16)**  *[[43:35](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=2615s)]*
+**[Psalms 50:16-17](/bible/psalms/50#v16)**  *[[43:36](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=2616s)]*
 
 > <sup>[16](/bible/psalms/50#v16)</sup> But unto the wicked God saith, What hast thou to do to declare my statutes, or that thou shouldest take my covenant in thy mouth?
 >
@@ -301,7 +301,7 @@ Reading from a headline on a New York rabbi, on the screen  *[[43:01](https://ww
     Edom shall be called the border of wickedness and the people against whom the Lord hath indignation for ever.
 
 
-**[Psalms 58:1-6](/bible/psalms/58#v1)**  *[[46:36](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=2796s)]*
+**[Psalms 58:1-6](/bible/psalms/58#v1)**  *[[46:24](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=2784s)]*
 
 > <sup>[1](/bible/psalms/58#v1)</sup> Do ye indeed speak righteousness, O congregation? do ye judge uprightly, O ye sons of men?
 >
@@ -320,7 +320,7 @@ Reading from a headline on a New York rabbi, on the screen  *[[43:01](https://ww
 - The deaf adder that will not hearken to the charmer charming never so wisely: our people are the charmers, reasoning with the white man over reparations, Ghana at the UN, and no eloquence or documentation moves him. The Bible's only solution is the next verse: break their teeth, O God, in their mouth.
 
 
-**[Amos 5:10](/bible/amos/5#v10)**  *[[48:52](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=2932s)]*
+**[Amos 5:10](/bible/amos/5#v10)**  *[[49:14](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=2954s)]*
 
 > <sup>[10](/bible/amos/5#v10)</sup> They hate him that rebuketh in the gate, and they abhor him that speaketh uprightly.
 
@@ -348,7 +348,7 @@ Reading from Wikipedia, on Kwame Ture  *[[49:42](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from *Atlas Geographicus, or a Complete System of Geography, Ancient and Modern, for Africa*, 1714  *[[52:55](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=3175s)]*
+Reading from *Atlas Geographicus, or a Complete System of Geography, Ancient and Modern, for Africa*, 1714  *[[53:10](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=3190s)]*
 
 > Leo says, "There are other kingdoms on the southern frontiers of this country which are inhabited by a rich, industrious and just sort of people." "Judaism was the religion of the ancient Africans
 
@@ -396,9 +396,9 @@ Reading from definitions of Zionism, Zionists' use of Judaism, and Judaism and t
 
 *[[56:48](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=3408s)]* **In The News: A 2020 Supreme Court filing on Ashkenazi communities, the Talmud's rules on children, metzitzah b'peh and herpes deaths in New York, and the passage on giving seed to Moloch** — Screenshot it and fact-check it; this is the law the Israelis Trump supports live by.
 
-*[[59:33](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=3573s)]* **In The News: Trump saying we have to bring religion back, and that the bullet changed him** — Their god is not the God of the Bible; he supports people who follow the Talmud, which allows pedophilia and the worship of Moloch.
+*[[59:23](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=3563s)]* **In The News: Trump saying we have to bring religion back, and that the bullet changed him** — Their god is not the God of the Bible; he supports people who follow the Talmud, which allows pedophilia and the worship of Moloch.
 
-**[Revelation 13:11](/bible/revelation/13#v11)**  *[[1:00:25](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=3625s)]*
+**[Revelation 13:11](/bible/revelation/13#v11)**  *[[1:01:09](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=3669s)]*
 
 > <sup>[11](/bible/revelation/13#v11)</sup> And I beheld another beast coming up out of the earth; and he had two horns like a lamb, and he spake as a dragon.
 
@@ -422,7 +422,7 @@ Reading from a definition of the number 47, on the screen  *[[1:04:40](https://w
 </div>
 
 
-**[Habakkuk 1:10-11](/bible/habakkuk/1#v10)**  *[[1:04:56](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=3896s)]*
+**[Habakkuk 1:10-11](/bible/habakkuk/1#v10)**  *[[1:05:08](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=3908s)]*
 
 > <sup>[10](/bible/habakkuk/1#v10)</sup> And they shall scoff at the kings, and the princes shall be a scorn unto them: they shall deride every strong hold; for they shall heap dust, and take it.
 >
@@ -433,7 +433,7 @@ Reading from a definition of the number 47, on the screen  *[[1:04:40](https://w
 - Then his mind changed to the democratic white man who is nice to the conquered, still offending, imputing his power unto his god: a god with a small g who is not the God of the Bible, though he has fooled the world.
 
 
-**[Daniel 11:36-39](/bible/daniel/11#v36)**  *[[1:06:03](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=3963s)]*
+**[Daniel 11:36-39](/bible/daniel/11#v36)**  *[[1:06:33](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=3993s)]*
 
 > <sup>[36](/bible/daniel/11#v36)</sup> And the king shall do according to his will; and he shall exalt himself, and magnify himself above every god, and shall speak marvellous things against the God of gods, and shall prosper till the indignation be accomplished: for that that is determined shall be done.
 >
@@ -456,7 +456,7 @@ Reading from a definition of the number 47, on the screen  *[[1:04:40](https://w
 
 <div class="reading">
 
-Reading from *In the Pillory: The Tale of the Borgia Pope*  *[[1:09:34](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=4174s)]*
+Reading from *In the Pillory: The Tale of the Borgia Pope*  *[[1:09:38](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=4178s)]*
 
 > In nine crowded chapters, 39 splendid illustrations by John Bond.
 
@@ -471,16 +471,16 @@ Reading from *In the Pillory: The Tale of the Borgia Pope*  *[[1:09:34](https://
 </div>
 
 
-**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[1:10:06](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=4206s)]*
+**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[1:10:24](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=4224s)]*
 
 > <sup>[4](/bible/2-corinthians/11#v4)</sup> For if he that cometh preacheth another Jesus, whom we have not preached, or if ye receive another spirit, which ye have not received, or another gospel, which ye have not accepted, ye might well bear with him.
 
 - He that cometh preaching another Jesus, whom we have not preached; no scripture describes the Borgia image. With another Jesus comes another spirit, an antichrist spirit, and another gospel: black Christians say it does not matter what he looks like, only the message, but the apostles never taught a gospel where all races come together in the name of a white Jesus.
 
 
-*[[1:11:36](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=4296s)]* **In The News: Bashar al-Assad on Trump: the president is only a performer, the deep state dictates and accepts only puppets and proxies** — Putin says the same and black people are not listening; Israel wants to be the superpower of its region and cannot allow one strong government there, so Syria was handed to a rebel, Iran is attacked, and Saudi Arabia and Turkey are next.
+*[[1:12:20](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=4340s)]* **In The News: Bashar al-Assad on Trump: the president is only a performer, the deep state dictates and accepts only puppets and proxies** — Putin says the same and black people are not listening; Israel wants to be the superpower of its region and cannot allow one strong government there, so Syria was handed to a rebel, Iran is attacked, and Saudi Arabia and Turkey are next.
 
-**[2 Esdras 11:7-10](/bible/2-esdras/11#v7)**  *[[1:14:43](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=4483s)]*
+**[2 Esdras 11:7-10](/bible/2-esdras/11#v7)**  *[[1:14:54](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=4494s)]*
 
 > <sup>[7](/bible/2-esdras/11#v7)</sup> And I beheld, and, lo, the eagle rose upon her talons, and spake to her feathers, saying,
 >
@@ -503,14 +503,14 @@ Reading from *In the Pillory: The Tale of the Borgia Pope*  *[[1:09:34](https://
 
 *[[1:16:19](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=4579s)]* **In The News: The pyramid of world control: the all-seeing eye, the council of thirteen families, the think tanks, the banks, the religions, governments, education and media, and the sheep at the bottom** — The president is a manager; the same eye is on the dollar; only God can bring that down, whatever a Negro in government thinks he will change.
 
-**[Proverbs 19:5](/bible/proverbs/19#v5)**  *[[1:19:24](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=4764s)]*
+**[Proverbs 19:5](/bible/proverbs/19#v5)**  *[[1:19:44](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=4784s)]*
 
 > <sup>[5](/bible/proverbs/19#v5)</sup> A false witness shall not be unpunished, and he that speaketh lies shall not escape.
 
 - A false witness shall not be unpunished and he that speaketh lies shall not escape: Trump says good negotiations, Iran says there have been no talks at all.
 
 
-**[Isaiah 21:1-2](/bible/isaiah/21#v1)**  *[[1:20:10](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=4810s)]*
+**[Isaiah 21:1-2](/bible/isaiah/21#v1)**  *[[1:20:11](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=4811s)]*
 
 > <sup>[1](/bible/isaiah/21#v1)</sup> The burden of the desert of the sea. As whirlwinds in the south pass through; so it cometh from the desert, from a terrible land.
 >
@@ -532,7 +532,7 @@ Reading from the headline of a news video on Iran  *[[1:22:16](https://www.youtu
 </div>
 
 
-**[Proverbs 4:14-17](/bible/proverbs/4#v14)**  *[[1:25:23](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=5123s)]*
+**[Proverbs 4:14-17](/bible/proverbs/4#v14)**  *[[1:25:44](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=5144s)]*
 
 > <sup>[14](/bible/proverbs/4#v14)</sup> Enter not into the path of the wicked, and go not in the way of evil men.
 >
@@ -568,7 +568,7 @@ Reading from the English subtitles of a speech by Syrian President Bashar al-Ass
 
 <div class="reading">
 
-Reading from *The Roman Empire, the Empire of the Edomites*, William Beeston, 1853  *[[1:32:44](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=5564s)]*
+Reading from *The Roman Empire, the Empire of the Edomites*, William Beeston, 1853  *[[1:33:00](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=5580s)]*
 
 > In the 7th century, King Bulan, ruler at that time of the Khazar kingdom, decided to abolish the practice of phallic worship and other forms of idolatrous worship and make one of the three monotheistic religions about which he knew very little, the new state religion. After a historic session with representatives of the three monotheistic religions, King Bulan decided against Christianity and Islam and selected as the future state religion of the religious worship then known as Talmudism and now known and practiced as Judaism. This event is well documented in history.
 >
@@ -589,14 +589,14 @@ Reading from *The Roman Empire, the Empire of the Edomites*, William Beeston, 18
 
 <div class="reading">
 
-Reading from Arthur Koestler, *The Thirteenth Tribe*  *[[1:35:34](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=5734s)]*
+Reading from Arthur Koestler, *The Thirteenth Tribe*  *[[1:35:41](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=5741s)]*
 
 > This was written before the full extent of the Holocaust was known. But that does not alter the fact that the large majority of surviving Jews in the world is of Eastern European, thus perhaps mainly of Khazar origin. If so, this would mean that their ancestors came not from the Jordan, but from the Volga, not from Canaan, but from the Caucasus, once believed to be the cradle of the Aryan race, and that genetically they are more closely related to the Hun, Yugur, and Magyar tribes than to the seed of Abraham, Isaac, and Jacob. Should this turn out to be the case, then the term anti-Semitism would become void of meaning, based on a misapprehension shared by both the killers and their victims. The story of the Khazar Empire, as it slowly emerges from the past, begins to look like the most cruel hoax which history has ever perpetuated.
 
 </div>
 
 
-**[Ezekiel 36:5](/bible/ezekiel/36#v5)**  *[[1:37:51](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=5871s)]*
+**[Ezekiel 36:5](/bible/ezekiel/36#v5)**  *[[1:38:03](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=5883s)]*
 
 > <sup>[5](/bible/ezekiel/36#v5)</sup> Therefore thus saith the Lord God; Surely in the fire of my jealousy have I spoken against the residue of the heathen, and against all Idumea, which have appointed my land into their possession with the joy of all their heart, with despiteful minds, to cast it out for a prey.
 
@@ -607,14 +607,14 @@ Reading from Arthur Koestler, *The Thirteenth Tribe*  *[[1:35:34](https://www.yo
 
 <div class="reading">
 
-Reading from a definition of Idumea, on the screen  *[[1:38:18](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=5898s)]*
+Reading from a definition of Idumea, on the screen  *[[1:38:20](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=5900s)]*
 
 > Idumea, pertaining to Edom. Greek and Roman name for Edom.
 
 </div>
 
 
-**[Ezekiel 36:16-20](/bible/ezekiel/36#v16)**  *[[1:39:27](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=5967s)]*
+**[Ezekiel 36:16-20](/bible/ezekiel/36#v16)**  *[[1:39:32](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=5972s)]*
 
 > <sup>[16](/bible/ezekiel/36#v16)</sup> Moreover the word of the Lord came unto me, saying,
 >
@@ -637,7 +637,7 @@ Reading from a definition of Idumea, on the screen  *[[1:38:18](https://www.yout
     To the twelve tribes which are scattered abroad.
 
 
-**[Job 24:14-17](/bible/job/24#v14)**  *[[1:41:40](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=6100s)]*
+**[Job 24:14-17](/bible/job/24#v14)**  *[[1:41:44](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=6104s)]*
 
 > <sup>[14](/bible/job/24#v14)</sup> The murderer rising with the light killeth the poor and needy, and in the night is as a thief.
 >
@@ -652,7 +652,7 @@ Reading from a definition of Idumea, on the screen  *[[1:38:18](https://www.yout
 - In the dark they dig through houses they marked in the daytime: the settler in Palestine saying if I do not steal your home someone else will. They know not the light; the morning is to them the shadow of death, like vampires; and if one know them they are in terrors, which is why leaders who expose them disappear. We are the last one standing.
 
 
-**[Isaiah 17:9-10](/bible/isaiah/17#v9)**  *[[1:44:32](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=6272s)]*
+**[Isaiah 17:9-10](/bible/isaiah/17#v9)**  *[[1:44:24](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=6264s)]*
 
 > <sup>[9](/bible/isaiah/17#v9)</sup> In that day shall his strong cities be as a forsaken bough, and an uppermost branch, which they left because of the children of Israel: and there shall be desolation.
 >
@@ -682,9 +682,9 @@ Reading from an entry on the word slip, on the screen  *[[1:45:14](https://www.y
 </div>
 
 
-*[[1:47:50](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=6470s)]* **In The News: The fall of Damascus and the flight of Assad** — A man with a ten-million-dollar bounty on his head now shakes Trump's hand in the White House.
+*[[1:47:52](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=6472s)]* **In The News: The fall of Damascus and the flight of Assad** — A man with a ten-million-dollar bounty on his head now shakes Trump's hand in the White House.
 
-**[1 Maccabees 8:13](/bible/1-maccabees/8#v13)**  *[[1:52:53](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=6773s)]*
+**[1 Maccabees 8:13](/bible/1-maccabees/8#v13)**  *[[1:53:31](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=6811s)]*
 
 > <sup>[13](/bible/1-maccabees/8#v13)</sup> Also that, whom they would help to a kingdom, those reign; and whom again they would, they displace: finally, that they were greatly exalted:
 
@@ -711,7 +711,7 @@ Reading from an entry on the word slip, on the screen  *[[1:45:14](https://www.y
 
 <div class="reading">
 
-Reading from a text on Ahmed al-Sharaa, on the screen  *[[1:57:04](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=7024s)]*
+Reading from a text on Ahmed al-Sharaa, on the screen  *[[1:57:06](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=7026s)]*
 
 > Ahmed al-Sharaa, also known by his nom de guerre …
 
@@ -743,7 +743,7 @@ Reading from a text on Ahmed al-Sharaa, on the screen  *[[1:57:04](https://www.y
 - The dead bodies of the spiritually dead Israelites lie in the street of the great city which spiritually is called Sodom and Egypt: not the real Sodom nor the real Egypt, but America, with the all-seeing eye on the dollar bill.
 
 
-**[Romans 9:13-17](/bible/romans/9#v13)**  *[[2:02:58](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=7378s)]*
+**[Romans 9:13-17](/bible/romans/9#v13)**  *[[2:02:55](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=7375s)]*
 
 > <sup>[13](/bible/romans/9#v13)</sup> As it is written, Jacob have I loved, but Esau have I hated.
 >
@@ -766,7 +766,7 @@ Reading from a text on Ahmed al-Sharaa, on the screen  *[[1:57:04](https://www.y
     The Lord will have mercy on Jacob and yet choose Israel and set them in their own land: God, not the League of Nations or the UN.
 
 
-**[Jeremiah 47:1-7](/bible/jeremiah/47#v1)**  *[[2:05:20](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=7520s)]*
+**[Jeremiah 47:1-7](/bible/jeremiah/47#v1)**  *[[2:06:19](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=7579s)]*
 
 > <sup>[1](/bible/jeremiah/47#v1)</sup> The word of the Lord that came to Jeremiah the prophet against the Philistines, before that Pharaoh smote Gaza.
 >
@@ -803,7 +803,7 @@ Reading from a text on Ahmed al-Sharaa, on the screen  *[[1:57:04](https://www.y
 
 *[[2:08:34](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=7714s)]* **In The News: Israel's defence minister announcing the occupation of southern Lebanon to the Litani, and the strikes on fuel stations** — Every helper of Tyre and Sidon is being cut off before our eyes.
 
-**[2 Esdras 15:14-21](/bible/2-esdras/15#v14)**  *[[2:10:53](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=7853s)]*
+**[2 Esdras 15:14-21](/bible/2-esdras/15#v14)**  *[[2:11:25](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=7885s)]*
 
 - Woe to the world, for one people shall stand up to fight against another; sedition, insurrection against government, and invading one another: we are living it.
 
@@ -862,7 +862,7 @@ Reading from a text on Hezbollah, on the screen  *[[2:19:54](https://www.youtube
 
 *[[2:24:38](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=8678s)]* **In The News: Tatbir, the Shia ritual of cutting oneself** — How long wilt thou cut thyself: the Muslims cutting themselves in prayer to their god for help against their enemies, much like the Catholics.
 
-**[Jeremiah 49:23-27](/bible/jeremiah/49#v23)**  *[[2:27:14](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=8834s)]*
+**[Jeremiah 49:23-27](/bible/jeremiah/49#v23)**  *[[2:27:48](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=8868s)]*
 
 > <sup>[23](/bible/jeremiah/49#v23)</sup> Concerning Damascus. Hamath is confounded, and Arpad: for they have heard evil tidings: they are fainthearted; there is sorrow on the sea; it cannot be quiet.
 >
@@ -896,7 +896,7 @@ Reading from a list on Hay'at Tahrir al-Sham's terror network in Syria  *[[2:29:
 </div>
 
 
-**[Zechariah 9:1-8](/bible/zechariah/9#v1)**  *[[2:31:20](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=9080s)]*
+**[Zechariah 9:1-8](/bible/zechariah/9#v1)**  *[[2:32:02](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=9122s)]*
 
 - The burden in the land of Hadrach and Damascus, Syria, when the eyes of all the tribes of Israel are toward the Lord: we have no might against this great company, neither know we what to do, but our eyes are upon thee.
 
@@ -1019,7 +1019,7 @@ Reading from an article on Jeffrey Epstein and the DOJ files  *[[2:41:28](https:
 
 *[[2:43:41](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=9821s)]* **In The News: A commentator calling Israel a militarised vampire nation living on blood, out to return Iran to the Stone Age** — Since thou hast not hated blood, blood shall pursue thee; Dracula is about them.
 
-**[Zechariah 9:9-11](/bible/zechariah/9#v9)**  *[[2:49:25](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=10165s)]*
+**[Zechariah 9:9-11](/bible/zechariah/9#v9)**  *[[2:49:55](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=10195s)]*
 
 - Rejoice greatly, O daughter of Zion, thy king cometh, just and having salvation, lowly and riding upon an ass: the colt Christ sent for in Mark 11, so do not say Christ is not in the Old Testament.
 
@@ -1054,7 +1054,7 @@ Reading from an article on Jeffrey Epstein and the DOJ files  *[[2:41:28](https:
 > <sup>[11](/bible/zechariah/9#v11)</sup> As for thee also, by the blood of thy covenant I have sent forth thy prisoners out of the pit wherein is no water.
 
 
-**[Zechariah 9:12](/bible/zechariah/9#v12)**  *[[2:54:39](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=10479s)]*
+**[Zechariah 9:12](/bible/zechariah/9#v12)**  *[[2:54:37](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=10477s)]*
 
 > <sup>[12](/bible/zechariah/9#v12)</sup> Turn you to the strong hold, ye prisoners of hope: even to day do I declare that I will render double unto thee;
 
@@ -1119,11 +1119,11 @@ Reading from an article on Jeffrey Epstein and the DOJ files  *[[2:41:28](https:
     For your shame ye shall have double and everlasting joy; their seed shall be known among the Gentiles as the seed the Lord hath blessed.
 
 
-*[[2:57:03](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=10623s)]* **In The News: Malcolm X: people reject the truth because it is uncomfortable, and discipline turns knowledge into power** — Black and Latino people hate the discomfort of change, so what they learn just sits there and becomes nothing.
+*[[2:57:15](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=10635s)]* **In The News: Malcolm X: people reject the truth because it is uncomfortable, and discipline turns knowledge into power** — Black and Latino people hate the discomfort of change, so what they learn just sits there and becomes nothing.
 
 *[[3:04:27](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=11067s)]* **In The News: A commentator on America's eight hundred bases, its UN veto against humanity and its expired nuclear treaties: every accusation is a confession** — This week America and Israel voted against a UN motion on slavery; America is the oppressor and the king of Babylon.
 
-**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[3:06:15](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=11175s)]*
+**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[3:06:38](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=11198s)]*
 
 > <sup>[4](/bible/isaiah/14#v4)</sup> That thou shalt take up this proverb against the king of Babylon, and say, How hath the oppressor ceased! the golden city ceased!
 
@@ -1132,7 +1132,7 @@ Reading from an article on Jeffrey Epstein and the DOJ files  *[[2:41:28](https:
 
 *[[3:08:56](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=11336s)]* **In The News: The film Argo and the 1953 coup that installed the Shah** — The embassy burned its records because they were all spies; that is why Iran is still at it today.
 
-**[Isaiah 19:18-20](/bible/isaiah/19#v18)**  *[[3:09:44](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=11384s)]*
+**[Isaiah 19:18-20](/bible/isaiah/19#v18)**  *[[3:10:01](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=11401s)]*
 
 > <sup>[18](/bible/isaiah/19#v18)</sup> In that day shall five cities in the land of Egypt speak the language of Canaan, and swear to the Lord of hosts; one shall be called, The city of destruction.
 >
@@ -1145,7 +1145,7 @@ Reading from an article on Jeffrey Epstein and the DOJ files  *[[2:41:28](https:
 - An altar to the Lord in the midst of Egypt, the sacrifice of Israelites; they cry unto the Lord because of the oppressors on their necks for teaching the gospel, and he sends them a saviour and a great one, Christ, who delivers them.
 
 
-**[Jeremiah 49:20](/bible/jeremiah/49#v20)**  *[[3:11:04](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=11464s)]*
+**[Jeremiah 49:20](/bible/jeremiah/49#v20)**  *[[3:11:28](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=11488s)]*
 
 > <sup>[20](/bible/jeremiah/49#v20)</sup> Therefore hear the counsel of the Lord, that he hath taken against Edom; and his purposes, that he hath purposed against the inhabitants of Teman: Surely the least of the flock shall draw them out: surely he shall make their habitations desolate with them.
 
@@ -1163,7 +1163,7 @@ Reading from a map, on the screen  *[[3:12:02](https://www.youtube.com/watch?v=1
 </div>
 
 
-**[Joel 2:17-20](/bible/joel/2#v17)**  *[[3:12:41](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=11561s)]*
+**[Joel 2:17-20](/bible/joel/2#v17)**  *[[3:12:45](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=11565s)]*
 
 > <sup>[17](/bible/joel/2#v17)</sup> Let the priests, the ministers of the Lord, weep between the porch and the altar, and let them say, Spare thy people, O Lord, and give not thine heritage to reproach, that the heathen should rule over them: wherefore should they say among the people, Where is their God?
 >
@@ -1178,14 +1178,14 @@ Reading from a map, on the screen  *[[3:12:02](https://www.youtube.com/watch?v=1
 - I will no more make you a reproach among the heathen, and I will remove far off the northern army into a land barren and desolate, the land of Israel, his face toward the Dead Sea and his hinder part toward the Mediterranean, and his stink shall come up: the same thing Isaiah 19 says in other words.
 
 
-**[Ezekiel 5:5](/bible/ezekiel/5#v5)**  *[[3:13:59](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=11639s)]*
+**[Ezekiel 5:5](/bible/ezekiel/5#v5)**  *[[3:14:22](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=11662s)]*
 
 > <sup>[5](/bible/ezekiel/5#v5)</sup> Thus saith the Lord God; This is Jerusalem: I have set it in the midst of the nations and countries that are round about her.
 
 - This is Jerusalem, set in the midst of the nations and countries round about her: Jerusalem is the centre of the world, and the compass of 2 Esdras 15 runs from it.
 
 
-**[2 Esdras 15:28-45](/bible/2-esdras/15#v28)**  *[[3:14:45](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=11685s)]*
+**[2 Esdras 15:28-45](/bible/2-esdras/15#v28)**  *[[3:15:08](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=11708s)]*
 
 > <sup>[28](/bible/2-esdras/15#v28)</sup> Behold an horrible vision, and the appearance thereof from the east:
 >
@@ -1255,7 +1255,7 @@ Reading from a list of nations by direction from Israel  *[[3:18:51](https://www
 </div>
 
 
-**[Zechariah 9:13-17](/bible/zechariah/9#v13)**  *[[3:24:34](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=12274s)]*
+**[Zechariah 9:13-17](/bible/zechariah/9#v13)**  *[[3:24:52](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=12292s)]*
 
 > <sup>[13](/bible/zechariah/9#v13)</sup> When I have bent Judah for me, filled the bow with Ephraim, and raised up thy sons, O Zion, against thy sons, O Greece, and made thee as the sword of a mighty man.
 >
@@ -1274,7 +1274,7 @@ Reading from a list of nations by direction from Israel  *[[3:18:51](https://www
 - He saves them in that day as the flock of his people, stones of a crown lifted up as an ensign; corn shall make the young men cheerful and new wine the maids. The brothers and the sisters will be partying, and the only time the black woman is happy is when we are back in power.
 
 
-**[1 Corinthians 11:23-30](/bible/1-corinthians/11#v23)**  *[[3:52:55](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=13975s)]*
+**[1 Corinthians 11:23-30](/bible/1-corinthians/11#v23)**  *[[3:24:52](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=12292s)]*
 
 > <sup>[23](/bible/1-corinthians/11#v23)</sup> For I have received of the Lord that which also I delivered unto you, That the Lord Jesus the same night in which he was betrayed took bread:
 >
@@ -1304,7 +1304,7 @@ Reading from a list of nations by direction from Israel  *[[3:18:51](https://www
 
 ## In Closing
 
-*[[3:25:50](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=12350s)]* The Lord their God shall save them in that day as the flock of his people, for they shall be as the stones of a crown lifted up as an ensign. Corn shall make the young men cheerful and new wine the maids. Twelve tribes, and with that we say shalom.
+*[[3:26:01](https://www.youtube.com/watch?v=1vtxrpoLjyM&t=12361s)]* The Lord their God shall save them in that day as the flock of his people, for they shall be as the stones of a crown lifted up as an ensign. Corn shall make the young men cheerful and new wine the maids. Twelve tribes, and with that we say shalom.
 
 ## Announcements & References
 

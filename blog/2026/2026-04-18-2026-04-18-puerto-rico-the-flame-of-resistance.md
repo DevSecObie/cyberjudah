@@ -27,7 +27,7 @@ Pedro Albizu Campos, El Maestro: a Harvard law valedictorian who was not allowed
 
 <div class="reading">
 
-Reading from the definition of Boriqua  *[[18:51](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=1131s)]*
+Reading from the definition of Boriqua  *[[18:54](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=1134s)]*
 
 > Boriqua is a term of pride used by Puerto Ricans to identify themselves, originating for Borinquen, the indigenous Taino name for the island, translating to the land of valiant and noble lord.
 
@@ -37,7 +37,7 @@ Reading from the definition of Boriqua  *[[18:51](https://www.youtube.com/watch?
 
 ## Scriptures Opened
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[21:46](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=1306s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[21:54](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=1314s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -45,7 +45,7 @@ Reading from the definition of Boriqua  *[[18:51](https://www.youtube.com/watch?
 - We have to have patience and comfort with our people, because they get upset; they have never heard this truth before. Christ is black, the Israelites are black, Puerto Ricans are the tribe of Ephraim. So we deal with them patiently and comfort them through the scriptures, that we might have hope.
 - There is hope in these scriptures, because we are not going to win against an imperialist government with arms, with bombs, with guns. Through patience and comfort of the scriptures we have hope.
 
-**[Isaiah 34:16](/bible/isaiah/34#v16)**  *[[23:33](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=1413s)]*
+**[Isaiah 34:16](/bible/isaiah/34#v16)**  *[[23:37](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=1417s)]*
 
 > <sup>[16](/bible/isaiah/34#v16)</sup> Seek ye out of the book of the Lord, and read: no one of these shall fail, none shall want her mate: for my mouth it hath commanded, and his spirit it hath gathered them.
 
@@ -53,28 +53,28 @@ Reading from the definition of Boriqua  *[[18:51](https://www.youtube.com/watch?
 - No one of these shall fail: the prophecy of what would happen to the tribe of Ephraim in these last days will not fail. We have the history and the books to back it up.
 - None shall want her mate: if the books do not align with the scriptures, we do not bring them out. We bring them out because they line up with what the scriptures say.
 
-**[Revelation 1:3](/bible/revelation/1#v3)**  *[[24:49](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=1489s)]*
+**[Revelation 1:3](/bible/revelation/1#v3)**  *[[24:53](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=1493s)]*
 
 > <sup>[3](/bible/revelation/1#v3)</sup> Blessed is he that readeth, and they that hear the words of this prophecy, and keep those things which are written therein: for the time is at hand.
 
 - Blessed is he that readeth. For a long time we would go to church and just sit there and let the pastor give us his rhetoric, and never read the scriptures for ourselves to see whether what he brought was true.
 - Blessed is he that readeth, because you do not get deceived, you do not get lied to.
 
-**[Daniel 9:2](/bible/daniel/9#v2)**  *[[26:00](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=1560s)]*
+**[Daniel 9:2](/bible/daniel/9#v2)**  *[[26:06](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=1566s)]*
 
 > <sup>[2](/bible/daniel/9#v2)</sup> In the first year of his reign I Daniel understood by books the number of the years, whereof the word of the Lord came to Jeremiah the prophet, that he would accomplish seventy years in the desolations of Jerusalem.
 
 - Daniel understood by books. If the books do not coincide with what the scriptures say, do not follow them.
 - This class shows with books, historical records, and the Bible who the tribe of Ephraim is, who Christ the black Messiah is, and who the devil is that deceived us and gave us a white Jesus and a white God, which is not found in the Bible.
 
-**[1 Kings 8:56](/bible/1-kings/8#v56)**  *[[26:56](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=1616s)]*
+**[1 Kings 8:56](/bible/1-kings/8#v56)**  *[[27:00](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=1620s)]*
 
 > <sup>[56](/bible/1-kings/8#v56)</sup> Blessed be the Lord, that hath given rest unto his people Israel, according to all that he promised: there hath not failed one word of all his good promise, which he promised by the hand of Moses his servant.
 
 - Blessed be the Lord, that hath given rest unto his people Israel. Unto Israel, not everybody. The people of God is Israel.
 - There hath not failed one word of all his good promise. The Bible is a true book: everything in it has come to pass and is coming to pass.
 
-**[Deuteronomy 28:15, 46, 64](/bible/deuteronomy/28#v15)**  *[[28:34](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=1714s)]*
+**[Deuteronomy 28:15, 46, 64](/bible/deuteronomy/28#v15)**  *[[28:37](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=1717s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 >
@@ -107,7 +107,7 @@ Reading from an on-screen result on the main religion in Puerto Rico  *[[31:17](
 
 </div>
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[37:44](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=2264s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[37:46](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=2266s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
@@ -178,7 +178,7 @@ Reading from the monument to Don Alonso, in translation  *[[39:24](https://www.y
 
 </div>
 
-**[Revelation 6:2](/bible/revelation/6#v2)**  *[[43:05](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=2585s)]*
+**[Revelation 6:2](/bible/revelation/6#v2)**  *[[43:08](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=2588s)]*
 
 > <sup>[2](/bible/revelation/6#v2)</sup> And I saw, and behold a white horse: and he that sat on him had a bow; and a crown was given unto him: and he went forth conquering, and to conquer.
 
@@ -356,14 +356,14 @@ Reading from *Modern Judaism* by John Allen, p. 231  *[[54:59](https://www.youtu
 
 </div>
 
-**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[1:05:17](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=3917s)]*
+**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[1:05:21](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=3921s)]*
 
 > <sup>[13](/bible/isaiah/29#v13)</sup> Wherefore the Lord said, Forasmuch as this people draw near me with their mouth, and with their lips do honour me, but have removed their heart far from me, and their fear toward me is taught by the precept of men:
 
 - This people draw near me with their mouth, and with their lips do honour me, but have removed their heart far from me. We say we love God, we say Christ is our Lord and Savior, hallelujah, but we have removed our minds far from what the scriptures say.
 - That is why you have black priests holding up white men on the cross, and our women weeping over statues of white people. That is idol worship. Centuries and centuries of deception were forced upon our people; if we did not accept it we were put to death, and now we cry tears over it.
 
-**[Matthew 15:8](/bible/matthew/15#v8)**  *[[1:07:29](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=4049s)]*
+**[Matthew 15:8](/bible/matthew/15#v8)**  *[[1:07:32](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=4052s)]*
 
 > <sup>[8](/bible/matthew/15#v8)</sup> This people draweth nigh unto me with their mouth, and honoureth me with their lips; but their heart is far from me.
 
@@ -392,7 +392,7 @@ Reading from a sign on man-made religions, continued  *[[1:08:58](https://www.yo
 
 </div>
 
-**[2 Corinthians 11:3-4](/bible/2-corinthians/11#v3)**  *[[1:10:15](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=4215s)]*
+**[2 Corinthians 11:3-4](/bible/2-corinthians/11#v3)**  *[[1:10:18](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=4218s)]*
 
 > <sup>[3](/bible/2-corinthians/11#v3)</sup> But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.
 >
@@ -402,7 +402,7 @@ Reading from a sign on man-made religions, continued  *[[1:08:58](https://www.yo
 - For if he that cometh preacheth another Jesus: who came preaching another Jesus? The conquistadors, Christopher Columbus, Ponce de Leon, Hernan Cortes. The priests were not far behind; they were necessary to indoctrinate the people. Esau knew how to control our people with the religion they created.
 - Images shown: 1923 Christmas cards mocking our people, and a Christian church pulpit surrounded by the Klan, the same men who were burning and lynching black people. Yet our people still think we can be united in the same church building and the same religion.
 
-**[Ecclesiasticus 12:10-12](/bible/sirach/12#v10)**  *[[1:12:49](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=4369s)]*
+**[Ecclesiasticus 12:10-12](/bible/sirach/12#v10)**  *[[1:12:52](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=4372s)]*
 
 > <sup>[10](/bible/sirach/12#v10)</sup> Never trust thine enemy: for like as iron rusteth, so is his wickedness.
 
@@ -456,7 +456,7 @@ Reading from *In the Pillory: The Tale of the Borgia Pope* by John Bond  *[[1:15
 
 </div>
 
-**[Revelation 1:1-3](/bible/revelation/1#v1)**  *[[1:19:00](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=4740s)]*
+**[Revelation 1:1-3](/bible/revelation/1#v1)**  *[[1:19:08](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=4748s)]*
 
 > <sup>[1](/bible/revelation/1#v1)</sup> The Revelation of Jesus Christ, which God gave unto him, to shew unto his servants things which must shortly come to pass; and he sent and signified it by his angel unto his servant John:
 >
@@ -467,7 +467,7 @@ Reading from *In the Pillory: The Tale of the Borgia Pope* by John Bond  *[[1:15
 - The revelation of Jesus Christ, which God gave unto him to show unto his servants: John bore record of all things that he saw. Christ had to leave his image recorded for us in these last days, because in the last days they would come preaching another Jesus.
 - Blessed is he that readeth those records for himself, so a white image does not deceive him. With this Bible you cannot be deceived; you can cast down wicked imaginations and doctrines.
 
-**[Ephesians 1:1-5](/bible/ephesians/1#v1)**  *[[1:21:50](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=4910s)]*
+**[Ephesians 1:1-5](/bible/ephesians/1#v1)**  *[[1:21:53](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=4913s)]*
 
 > <sup>[1](/bible/ephesians/1#v1)</sup> Paul, an apostle of Jesus Christ by the will of God, to the saints which are at Ephesus, and to the faithful in Christ Jesus:
 >
@@ -494,7 +494,7 @@ Reading from *In the Pillory: The Tale of the Borgia Pope* by John Bond  *[[1:15
 
     My brethren, my kinsmen according to the flesh, who are Israelites, to whom pertaineth the adoption. Paul was talking to the twelve tribes scattered in Asia. That is who the adoption is for. Line upon line, here a little and there a little: this is how you get the understanding.
 
-**[Revelation 1:11-15](/bible/revelation/1#v11)**  *[[1:25:45](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=5145s)]*
+**[Revelation 1:11-15](/bible/revelation/1#v11)**  *[[1:25:48](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=5148s)]*
 
 > <sup>[11](/bible/revelation/1#v11)</sup> Saying, I am Alpha and Omega, the first and the last: and, What thou seest, write in a book, and send it unto the seven churches which are in Asia; unto Ephesus, and unto Smyrna, and unto Pergamos, and unto Thyatira, and unto Sardis, and unto Philadelphia, and unto Laodicea.
 >
@@ -586,7 +586,7 @@ Reading from a Wikipedia passage on European slave traders and African ethniciti
 
 </div>
 
-**[Genesis 41:50-52](/bible/genesis/41#v50)**  *[[1:43:14](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=6194s)]*
+**[Genesis 41:50-52](/bible/genesis/41#v50)**  *[[1:43:29](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=6209s)]*
 
 > <sup>[50](/bible/genesis/41#v50)</sup> And unto Joseph were born two sons before the years of famine came, which Asenath the daughter of Poti–pherah priest of On bare unto him.
 >
@@ -597,7 +597,7 @@ Reading from a Wikipedia passage on European slave traders and African ethniciti
 - Joseph is the father of the two tribes, Manasseh and Ephraim, born in Egypt after his brothers sold him into slavery out of jealousy, because he was his father's favorite.
 - Manasseh means made to forget: God hath made me forget all my toil. Ephraim: God hath caused me to be fruitful in the land of my affliction. One of the blessings of Ephraim, the so-called Puerto Ricans, is to have many children.
 
-**[Genesis 48:11-20](/bible/genesis/48#v11)**  *[[1:44:53](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=6293s)]*
+**[Genesis 48:11-20](/bible/genesis/48#v11)**  *[[1:45:03](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=6303s)]*
 
 - Israel thought he would never see Joseph's face, and God showed him his seed also. Joseph set Ephraim toward Israel's left hand and Manasseh toward his right, so the firstborn would get the right hand blessing; and Israel crossed his hands wittingly, guiding them knowingly, laying his right hand on Ephraim the younger.
 
@@ -635,7 +635,7 @@ Reading from a diagram on the Puerto Rican diaspora  *[[1:48:56](https://www.you
 
 </div>
 
-**[Deuteronomy 28:36](/bible/deuteronomy/28#v36)**  *[[1:52:56](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=6776s)]*
+**[Deuteronomy 28:36](/bible/deuteronomy/28#v36)**  *[[1:53:14](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=6794s)]*
 
 > <sup>[36](/bible/deuteronomy/28#v36)</sup> The Lord shall bring thee, and thy king which thou shalt set over thee, unto a nation which neither thou nor thy fathers have known; and there shalt thou serve other gods, wood and stone.
 
@@ -644,7 +644,7 @@ Reading from a diagram on the Puerto Rican diaspora  *[[1:48:56](https://www.you
 - That is what we have to do: take care of our communities ourselves, plant, grow, have some self worth. Common unity, community, all things common like it says in Acts 2 and Acts 4.
 - Video played on Lorain, Ohio: in 1947 Puerto Rico's legislature passed Public Law 89, and the migration division opened, a state run pipeline shipping tens of thousands of workers a year to mainland farms and steel mills in Lorain, Gary, Bridgeport, and Holyoke. They built churches and bodegas and raised families; then the mills closed, urban renewal bulldozed their blocks, and the community was allowed to vanish from the map. Recruited, used, and erased. You shall be scattered, and it was with ships, like the scripture says. They did that to Ephraim too: they sent them to Hawaii to work the sugarcane fields. Just because you're light-skinned, Esau knows. He has the registries. He kept well manicured records of his slaves, of his property. So, even if you're light-skinned, the curses fit you. You're an Israelite.
 
-**[2 Esdras 13:12](/bible/2-esdras/13#v12)**  *[[1:56:50](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=7010s)]*
+**[2 Esdras 13:12](/bible/2-esdras/13#v12)**  *[[1:56:56](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=7016s)]*
 
 > <sup>[12](/bible/2-esdras/13#v12)</sup> Afterward saw I the same man come down from the mountain, and call unto him another peaceable Multitude.
 
@@ -656,7 +656,7 @@ Reading from a diagram on the Puerto Rican diaspora  *[[1:48:56](https://www.you
 
     So he found additional confirmation in the Bible. The story of Hosea. That's where you read it at, Hosea 1 and 10.
 
-**[2 Esdras 13:39-45](/bible/2-esdras/13#v39)**  *[[1:57:30](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=7050s)]*
+**[2 Esdras 13:39-45](/bible/2-esdras/13#v39)**  *[[1:57:40](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=7060s)]*
 
 > <sup>[39](/bible/2-esdras/13#v39)</sup> And whereas thou sawest that he gathered another peaceable multitude unto him;
 >
@@ -722,7 +722,7 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[1:58:41](htt
 
 <div class="reading">
 
-Reading from the *Jewish Encyclopedia*, the definition of Arzareth  *[[2:07:34](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=7654s)]*
+Reading from the *Jewish Encyclopedia*, the definition of Arzareth  *[[2:07:36](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=7656s)]*
 
 > The name of the land beyond the great river, far away from the habitation of men,
 
@@ -830,7 +830,7 @@ Reading from *Origins of the American Indians: European Concepts, 1492-1729* by 
 
 <div class="reading">
 
-Reading from *Lost Tribes and Promised Lands*, p. 364  *[[2:13:32](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=8012s)]*
+Reading from *Lost Tribes and Promised Lands*, p. 364  *[[2:13:43](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=8023s)]*
 
 > Among New World Marranos … Blessed be the name of the Lord who has not made me an idolater, a barbarian, a negro, an Indian, when suddenly he stopped.
 
@@ -918,13 +918,13 @@ Reading from the caption on a photo from the 2017 Puerto Rico trip  *[[2:20:54](
 
 </div>
 
-**[Genesis 49:1](/bible/genesis/49#v1)**  *[[2:23:01](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=8581s)]*
+**[Genesis 49:1](/bible/genesis/49#v1)**  *[[2:23:10](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=8590s)]*
 
 > <sup>[1](/bible/genesis/49#v1)</sup> And Jacob called unto his sons, and said, Gather yourselves together, that I may tell you that which shall befall you in the last days.
 
 - Jacob called unto his sons: gather yourselves together, that I may tell you that which shall befall you in the last days. The last days run from the time Christ walked the earth until now.
 
-**[Genesis 49:22-25](/bible/genesis/49#v22)**  *[[2:23:35](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=8615s)]*
+**[Genesis 49:22-25](/bible/genesis/49#v22)**  *[[2:23:34](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=8614s)]*
 
 > <sup>[22](/bible/genesis/49#v22)</sup> Joseph is a fruitful bough, even a fruitful bough by a well; whose branches run over the wall:
 >
@@ -1048,7 +1048,7 @@ Reading from *The Flame of Resistance*  *[[2:27:32](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from *Christopher Columbus and the Participation of the Jews*, p. 15  *[[2:33:36](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=9216s)]*
+Reading from *Christopher Columbus and the Participation of the Jews*, p. 15  *[[2:33:37](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=9217s)]*
 
 > He was also very fond of reading the Bible
 
@@ -1094,7 +1094,7 @@ Reading from *Christopher Columbus and the Participation of the Jews*, p. 15  *[
 
 <div class="reading">
 
-Reading from *Christopher Columbus and the Participation of the Jews*, p. 96  *[[2:36:34](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=9394s)]*
+Reading from *Christopher Columbus and the Participation of the Jews*, p. 96  *[[2:36:38](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=9398s)]*
 
 > A Portuguese Marrano of …, who, strange to say, also called himself Montezinos,
 
@@ -1150,7 +1150,7 @@ Reading from *Christopher Columbus and the Participation of the Jews*, p. 96  *[
 
 </div>
 
-**[1 Corinthians 4:9](/bible/1-corinthians/4#v9)**  *[[2:40:19](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=9619s)]*
+**[1 Corinthians 4:9](/bible/1-corinthians/4#v9)**  *[[2:40:35](https://www.youtube.com/watch?v=YVvCyl2ZZUQ&t=9635s)]*
 
 > <sup>[9](/bible/1-corinthians/4#v9)</sup> For I think that God hath set forth us the apostles last, as it were appointed to death: for we are made a spectacle unto the world, and to angels, and to men.
 

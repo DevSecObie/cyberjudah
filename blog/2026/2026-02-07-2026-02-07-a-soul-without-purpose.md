@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "leadership", "prayer", "purpose", 
 
 ## Scriptures Opened
 
-**[Colossians 1:28](/bible/colossians/1#v28)**  *[[6:19](https://www.youtube.com/watch?v=k68LEa5wIdY&t=379s)]*
+**[Colossians 1:28](/bible/colossians/1#v28)**  *[[8:11](https://www.youtube.com/watch?v=k68LEa5wIdY&t=491s)]*
 
 > <sup>[28](/bible/colossians/1#v28)</sup> Whom we preach, warning every man, and teaching every man in all wisdom; that we may present every man perfect in Christ Jesus:
 
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "leadership", "prayer", "purpose", 
 
 *[[9:59](https://www.youtube.com/watch?v=k68LEa5wIdY&t=599s)]* **In The News: Bishop explains that the camp puts in so much work because the Lord has everybody numbered: the 144,000 are the leading men, and women, other men and children come in behind them, so there is no time to argue with foolishness while some brothers have never left their block.** — That is why you have to know what your purpose is. Ask yourself whether you are a man with no purpose, sitting through feast days doing nothing, burdened by who hit you or which officer you dislike, instead of focused on the mission.
 
-**[Jeremiah 26:3-5](/bible/jeremiah/26#v3)**  *[[16:23](https://www.youtube.com/watch?v=k68LEa5wIdY&t=983s)]*
+**[Jeremiah 26:3-5](/bible/jeremiah/26#v3)**  *[[16:47](https://www.youtube.com/watch?v=k68LEa5wIdY&t=1007s)]*
 
 > <sup>[3](/bible/jeremiah/26#v3)</sup> If so be they will hearken, and turn every man from his evil way, that I may repent me of the evil, which I purpose to do unto them because of the evil of their doings.
 >
@@ -93,7 +93,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "leadership", "prayer", "purpose", 
 - Prosperity and adversity, life and death, poverty and riches, come of the Lord. You will always find them together; in prosperity you never know a friend, in adversity you learn he never was one. So do not fear these things when they happen, and stop asking the Lord for blessings and jobs while doing nothing to earn them.
 
 
-**[Jeremiah 17:7-8](/bible/jeremiah/17#v7)**  *[[37:29](https://www.youtube.com/watch?v=k68LEa5wIdY&t=2249s)]*
+**[Jeremiah 17:7-8](/bible/jeremiah/17#v7)**  *[[37:51](https://www.youtube.com/watch?v=k68LEa5wIdY&t=2271s)]*
 
 > <sup>[7](/bible/jeremiah/17#v7)</sup> Blessed is the man that trusteth in the Lord, and whose hope the Lord is.
 >
@@ -112,7 +112,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "leadership", "prayer", "purpose", 
     She openeth her mouth with wisdom, and in her tongue is the law of kindness. That is a sister who stays green. If that verse is not fulfilled in your house, that is why the house is not blessed. And 'can I explain myself' after admitting every charge is of the devil; correction cuts both ways, healing the one corrected and the one correcting.
 
 
-**[Proverbs 24:10](/bible/proverbs/24#v10)**  *[[47:10](https://www.youtube.com/watch?v=k68LEa5wIdY&t=2830s)]*
+**[Proverbs 24:10](/bible/proverbs/24#v10)**  *[[47:27](https://www.youtube.com/watch?v=k68LEa5wIdY&t=2847s)]*
 
 > <sup>[10](/bible/proverbs/24#v10)</sup> If thou faint in the day of adversity, thy strength is small.
 
@@ -123,7 +123,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "leadership", "prayer", "purpose", 
 
 *[[48:05](https://www.youtube.com/watch?v=k68LEa5wIdY&t=2885s)]* **In The News: A short on lessons life teaches: nothing lasts forever, so stay humble at your highest and keep faith at your lowest; every failure is a stepping stone; and kindness costs nothing.** — The whole world is set up to challenge us, and you are supposed to challenge it back rather than walk away. Satan tells you that you will be good out in the world, but that good is only for a moment before the full attack comes.
 
-**[Proverbs 15:14](/bible/proverbs/15#v14)**  *[[52:48](https://www.youtube.com/watch?v=k68LEa5wIdY&t=3168s)]*
+**[Proverbs 15:14](/bible/proverbs/15#v14)**  *[[52:57](https://www.youtube.com/watch?v=k68LEa5wIdY&t=3177s)]*
 
 > <sup>[14](/bible/proverbs/15#v14)</sup> The heart of him that hath understanding seeketh knowledge: but the mouth of fools feedeth on foolishness.
 
@@ -140,7 +140,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "leadership", "prayer", "purpose", 
     I will give you pastors according to mine heart, which shall feed you with knowledge and understanding. Your pastors could have been the covetous men of the world; the Lord led you to pastors who help you build. So why stay away from them, or go on the quest to have fun rather than to learn?
 
 
-**[Jeremiah 1:4-10](/bible/jeremiah/1#v4)**  *[[1:02:30](https://www.youtube.com/watch?v=k68LEa5wIdY&t=3750s)]*
+**[Jeremiah 1:4-10](/bible/jeremiah/1#v4)**  *[[1:02:59](https://www.youtube.com/watch?v=k68LEa5wIdY&t=3779s)]*
 
 > <sup>[4](/bible/jeremiah/1#v4)</sup> Then the word of the Lord came unto me, saying,
 >
@@ -180,7 +180,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "leadership", "prayer", "purpose", 
 - If Satan cannot get to you he gets to your wife, your children, your dog, your chickens and your goats, anything to get your attention. Sober means paying attention so you see his work coming, especially when you travel; the attack starts at the airport. But there is a reward, so we do not complain about balance; the little job is temporary and this is the profession.
 
 
-**[Revelation 2:10](/bible/revelation/2#v10)**  *[[1:12:48](https://www.youtube.com/watch?v=k68LEa5wIdY&t=4368s)]*
+**[Revelation 2:10](/bible/revelation/2#v10)**  *[[1:13:02](https://www.youtube.com/watch?v=k68LEa5wIdY&t=4382s)]*
 
 > <sup>[10](/bible/revelation/2#v10)</sup> Fear none of those things which thou shalt suffer: behold, the devil shall cast some of you into prison, that ye may be tried; and ye shall have tribulation ten days: be thou faithful unto death, and I will give thee a crown of life.
 
@@ -203,7 +203,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "leadership", "prayer", "purpose", 
     Keep me, O Lord, from the hands of the wicked; preserve me from the violent man, who have purposed to overthrow my goings. The spiritual Satan and the physical Satan work as a team, in your head asleep or awake and jumping into people at your job.
 
 
-**[Mark 9:21-29](/bible/mark/9#v21)**  *[[1:21:17](https://www.youtube.com/watch?v=k68LEa5wIdY&t=4877s)]*
+**[Mark 9:21-29](/bible/mark/9#v21)**  *[[1:21:39](https://www.youtube.com/watch?v=k68LEa5wIdY&t=4899s)]*
 
 > <sup>[21](/bible/mark/9#v21)</sup> And he asked his father, How long is it ago since this came unto him? And he said, Of a child.
 >
@@ -242,7 +242,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "leadership", "prayer", "purpose", 
 
 *[[1:23:53](https://www.youtube.com/watch?v=k68LEa5wIdY&t=5033s)]* **In The News: A montage of our people in clubs, parties and churches, and in Islam.** — That is us destroying ourselves, the same demon that cast the boy into the fire and the water. The club that gets sprayed, the drunk drive that costs your legs, the religion that keeps you bound: we called it fun, and it was a dumb spirit.
 
-**[John 5:14-15](/bible/john/5#v14)**  *[[1:39:43](https://www.youtube.com/watch?v=k68LEa5wIdY&t=5983s)]*
+**[John 5:14-15](/bible/john/5#v14)**  *[[1:39:59](https://www.youtube.com/watch?v=k68LEa5wIdY&t=5999s)]*
 
 > <sup>[14](/bible/john/5#v14)</sup> Afterward Jesus findeth him in the temple, and said unto him, Behold, thou art made whole: sin no more, lest a worse thing come unto thee.
 
@@ -251,7 +251,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "leadership", "prayer", "purpose", 
 > <sup>[15](/bible/john/5#v15)</sup> The man departed, and told the Jews that it was Jesus, which had made him whole.
 
 
-**[Matthew 9:22-34](/bible/matthew/9#v22)**  *[[1:41:22](https://www.youtube.com/watch?v=k68LEa5wIdY&t=6082s)]*
+**[Matthew 9:22-34](/bible/matthew/9#v22)**  *[[1:41:47](https://www.youtube.com/watch?v=k68LEa5wIdY&t=6107s)]*
 
 > <sup>[22](/bible/matthew/9#v22)</sup> But Jesus turned him about, and when he saw her, he said, Daughter, be of good comfort; thy faith hath made thee whole. And the woman was made whole from that hour.
 >
@@ -284,7 +284,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "leadership", "prayer", "purpose", 
 - When the devil was cast out, the dumb spake, and the multitudes said it was never so seen in Israel. But the Pharisees said he casteth out devils through the prince of the devils. That is the other Israelite camps speaking evil of the work: they say we are of Satan while we are out here casting demons. Come with receipts before you talk; the receipts of IUIC brothers are the passports, twelve countries for one young man, two or three books filled for the top leadership.
 
 
-**[Matthew 8:16-32](/bible/matthew/8#v16)**  *[[1:45:05](https://www.youtube.com/watch?v=k68LEa5wIdY&t=6305s)]*
+**[Matthew 8:16-32](/bible/matthew/8#v16)**  *[[1:45:34](https://www.youtube.com/watch?v=k68LEa5wIdY&t=6334s)]*
 
 > <sup>[16](/bible/matthew/8#v16)</sup> When the even was come, they brought unto him many that were possessed with devils: and he cast out the spirits with his word, and healed all that were sick:
 >
@@ -327,7 +327,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "leadership", "prayer", "purpose", 
 - The devils asked to go into the herd of swine, and the herd ran violently down into the sea. The demons did not die with the swine; they look for other bodies to jump into. That is why correction is grievous to some brothers and why some complain all day with no solution: if the bathroom is dirty, clean it; pick up a broom. Fast and pray and your own demon will show itself.
 
 
-**[Leviticus 17:11](/bible/leviticus/17#v11)**  *[[1:54:16](https://www.youtube.com/watch?v=k68LEa5wIdY&t=6856s)]*
+**[Leviticus 17:11](/bible/leviticus/17#v11)**  *[[1:55:00](https://www.youtube.com/watch?v=k68LEa5wIdY&t=6900s)]*
 
 > <sup>[11](/bible/leviticus/17#v11)</sup> For the life of the flesh is in the blood: and I have given it to you upon the altar to make an atonement for your souls: for it is the blood that maketh an atonement for the soul.
 
@@ -348,7 +348,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "leadership", "prayer", "purpose", 
     Walk in love, as Christ also hath loved us, and hath given himself for us an offering and a sacrifice to God for a sweetsmelling savour.
 
 
-**[Ephesians 2:2](/bible/ephesians/2#v2)**  *[[1:58:55](https://www.youtube.com/watch?v=k68LEa5wIdY&t=7135s)]*
+**[Ephesians 2:2](/bible/ephesians/2#v2)**  *[[1:58:45](https://www.youtube.com/watch?v=k68LEa5wIdY&t=7125s)]*
 
 > <sup>[2](/bible/ephesians/2#v2)</sup> Wherein in time past ye walked according to the course of this world, according to the prince of the power of the air, the spirit that now worketh in the children of disobedience:
 
@@ -361,7 +361,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "leadership", "prayer", "purpose", 
     Woe to the rebellious children, that take counsel, but not of me, and that cover with a covering, but not of my spirit. If you are not covered by God's spirit, you are covered by Satan's.
 
 
-**[Romans 5:17-19](/bible/romans/5#v17)**  *[[2:02:20](https://www.youtube.com/watch?v=k68LEa5wIdY&t=7340s)]*
+**[Romans 5:17-19](/bible/romans/5#v17)**  *[[2:02:34](https://www.youtube.com/watch?v=k68LEa5wIdY&t=7354s)]*
 
 > <sup>[17](/bible/romans/5#v17)</sup> For if by one man’s offence death reigned by one; much more they which receive abundance of grace and of the gift of righteousness shall reign in life by one, Jesus Christ.)
 >
@@ -380,11 +380,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "leadership", "prayer", "purpose", 
     It became him, for whom are all things, in bringing many sons unto glory. That glory is a new body and a new mindset, so keep trying, keep working, do not give up over the little things you are going through.
 
 
-*[[2:07:25](https://www.youtube.com/watch?v=k68LEa5wIdY&t=7645s)]* **In The News: A short: the God who flung the stars into the sky is in control of your life, so stop worrying, trust him, and let him lead you to peace and purpose.** — Most of our problems come from not letting God lead. Hebrews 13:17 says the leaders watch over your soul, but the camp is here to teach the law, not to match-make; if you want a lord or a wife, go to the Lord for it.
+*[[2:07:19](https://www.youtube.com/watch?v=k68LEa5wIdY&t=7639s)]* **In The News: A short: the God who flung the stars into the sky is in control of your life, so stop worrying, trust him, and let him lead you to peace and purpose.** — Most of our problems come from not letting God lead. Hebrews 13:17 says the leaders watch over your soul, but the camp is here to teach the law, not to match-make; if you want a lord or a wife, go to the Lord for it.
 
-*[[2:10:38](https://www.youtube.com/watch?v=k68LEa5wIdY&t=7838s)]* **In The News: A short: you trust the bus without knowing the driver and the plane without knowing the pilot, so why not trust life knowing God is steering it; do your part and leave the rest in his hands.** — People board planes with strangers at the controls but will not trust the leaders God set over them. Desperate sisters would rather take a back-door marriage that is hell on earth than wait for the Lord, and one in a thousand of those works.
+*[[2:11:04](https://www.youtube.com/watch?v=k68LEa5wIdY&t=7864s)]* **In The News: A short: you trust the bus without knowing the driver and the plane without knowing the pilot, so why not trust life knowing God is steering it; do your part and leave the rest in his hands.** — People board planes with strangers at the controls but will not trust the leaders God set over them. Desperate sisters would rather take a back-door marriage that is hell on earth than wait for the Lord, and one in a thousand of those works.
 
-**[Proverbs 3:5](/bible/proverbs/3#v5)**  *[[2:17:42](https://www.youtube.com/watch?v=k68LEa5wIdY&t=8262s)]*
+**[Proverbs 3:5](/bible/proverbs/3#v5)**  *[[2:18:13](https://www.youtube.com/watch?v=k68LEa5wIdY&t=8293s)]*
 
 > <sup>[5](/bible/proverbs/3#v5)</sup> Trust in the Lord with all thine heart; and lean not unto thine own understanding.
 
@@ -402,7 +402,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "leadership", "prayer", "purpose", 
 
 ## In Closing
 
-*[[2:17:42](https://www.youtube.com/watch?v=k68LEa5wIdY&t=8262s)]* Trust in the Lord with all your heart and lean not to your own understanding. The Lord chose you out of thousands and ordained your purpose from the womb, so stop looking for a balanced life, a retirement plan, or someone to blame, and put the work in. Fast and pray until your demon shows itself, humble yourself to correction, and build on the blood of Christ; his hand is not short to bless anyone who fixes themselves.
+*[[2:18:13](https://www.youtube.com/watch?v=k68LEa5wIdY&t=8293s)]* Trust in the Lord with all your heart and lean not to your own understanding. The Lord chose you out of thousands and ordained your purpose from the womb, so stop looking for a balanced life, a retirement plan, or someone to blame, and put the work in. Fast and pray until your demon shows itself, humble yourself to correction, and build on the blood of Christ; his hand is not short to bless anyone who fixes themselves.
 
 ## Announcements & References
 

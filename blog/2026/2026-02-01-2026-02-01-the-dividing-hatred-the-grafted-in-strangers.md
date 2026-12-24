@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
 
 ## Introduction
 
-*[[8:50](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=530s)]* Part two of the Dividing Hatred series, following the class on Cornelius the centurion. A deacon, with Deacon Malachi beside him, works through the stumbling block that Romans 11 has become in Israel: who the Gentiles, the strangers and the wild olive tree really are. The class starts from the command to love your brother, traces how Ephraim became 'not a people' in Hosea and Isaiah, shows the builders appointed to reject the stone so Christ could die for both houses, and ends in Ephesians 2, where the aliens and strangers who were far off are made nigh and the two are made one new man.
+*[[9:21](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=561s)]* Part two of the Dividing Hatred series, following the class on Cornelius the centurion. A deacon, with Deacon Malachi beside him, works through the stumbling block that Romans 11 has become in Israel: who the Gentiles, the strangers and the wild olive tree really are. The class starts from the command to love your brother, traces how Ephraim became 'not a people' in Hosea and Isaiah, shows the builders appointed to reject the stone so Christ could die for both houses, and ends in Ephesians 2, where the aliens and strangers who were far off are made nigh and the two are made one new man.
 
 ## Scriptures Opened
 
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
     Jacob's name changed to Israel: a nation and a company of nations shall be of thee. Prophetically the nation is the southern kingdom and the company of nations the northern kingdom.
 
 
-**[Deuteronomy 32:4-21](/bible/deuteronomy/32#v4)**  *[[15:09](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=909s)]*
+**[Deuteronomy 32:4-21](/bible/deuteronomy/32#v4)**  *[[15:17](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=917s)]*
 
 > <sup>[4](/bible/deuteronomy/32#v4)</sup> He is the Rock, his work is perfect: for all his ways are judgment: a God of truth and without iniquity, just and right is he.
 >
@@ -85,7 +85,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
 - They have moved me to jealousy with that which is not God; I will move them to jealousy with those which are not a people, I will provoke them to anger with a foolish nation. Keep 'not a people' and 'foolish nation' in mind; it is not the other nations, as the rest of the class shows.
 
 
-**[1 John 2:7-11](/bible/1-john/2#v7)**  *[[19:20](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=1160s)]*
+**[1 John 2:7-11](/bible/1-john/2#v7)**  *[[19:14](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=1154s)]*
 
 > <sup>[7](/bible/1-john/2#v7)</sup> Brethren, I write no new commandment unto you, but an old commandment which ye had from the beginning. The old commandment is the word which ye have heard from the beginning.
 >
@@ -134,7 +134,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
     Thou shalt not hate thy brother in thine heart; rebuke thy neighbour; bear no grudge against the children of thy people, but love thy neighbour as thyself. Christ's new commandment was already in the law.
 
 
-**[Genesis 12:6-8](/bible/genesis/12#v6)**  *[[29:00](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=1740s)]*
+**[Genesis 12:6-8](/bible/genesis/12#v6)**  *[[29:44](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=1784s)]*
 
 > <sup>[6](/bible/genesis/12#v6)</sup> And Abram passed through the land unto the place of Sichem, unto the plain of Moreh. And the Canaanite was then in the land.
 >
@@ -145,7 +145,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
 - Abram built altars at Sichem and between Bethel and Hai, in what became the hill country of Ephraim, northern kingdom land. The dividing hatred between Ephraim and Judah is why both fell, the northern kingdom first and the southern after.
 
 
-**[Hosea 1:6-11](/bible/hosea/1#v6)**  *[[32:40](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=1960s)]*
+**[Hosea 1:6-11](/bible/hosea/1#v6)**  *[[32:54](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=1974s)]*
 
 > <sup>[6](/bible/hosea/1#v6)</sup> And she conceived again, and bare a daughter. And God said unto him, Call her name Lo–ruhamah: for I will no more have mercy upon the house of Israel; but I will utterly take them away.
 >
@@ -170,7 +170,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
     I will make them one nation upon the mountains of Israel, and one king shall be king to them all; they shall be no more two nations, neither divided into two kingdoms any more.
 
 
-**[Isaiah 7:8](/bible/isaiah/7#v8)**  *[[36:18](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=2178s)]*
+**[Isaiah 7:8](/bible/isaiah/7#v8)**  *[[36:33](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=2193s)]*
 
 > <sup>[8](/bible/isaiah/7#v8)</sup> For the head of Syria is Damascus, and the head of Damascus is Rezin; and within threescore and five years shall Ephraim be broken, that it be not a people.
 
@@ -194,7 +194,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
 - Christ came to Sychar, a city of Samaria near the parcel of ground Jacob gave to his son Joseph, where Jacob's well was. The woman at the well was northern kingdom, Ephraim and Manasseh's land.
 
 
-**[1 Peter 1:1-2](/bible/1-peter/1#v1)**  *[[40:09](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=2409s)]*
+**[1 Peter 1:1-2](/bible/1-peter/1#v1)**  *[[40:43](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=2443s)]*
 
 > <sup>[1](/bible/1-peter/1#v1)</sup> Peter, an apostle of Jesus Christ, to the strangers scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia,
 >
@@ -236,7 +236,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
     I will sow her unto me in the earth, and I will have mercy upon her that had not obtained mercy, and I will say to them which were not my people, Thou art my people; and they shall say, Thou art my God.
 
 
-**[John 10:15-16](/bible/john/10#v15)**  *[[48:18](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=2898s)]*
+**[John 10:15-16](/bible/john/10#v15)**  *[[48:54](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=2934s)]*
 
 > <sup>[15](/bible/john/10#v15)</sup> As the Father knoweth me, even so know I the Father: and I lay down my life for the sheep.
 >
@@ -257,7 +257,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
     Caiaphas prophesied that it was expedient one man die for the people, that the whole nation perish not; and not for that nation only, but that he should gather together in one the children of God that were scattered abroad. Even the evil high priest saw both kingdoms gathered.
 
 
-**[Deuteronomy 17:14-15](/bible/deuteronomy/17#v14)**  *[[55:27](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=3327s)]*
+**[Deuteronomy 17:14-15](/bible/deuteronomy/17#v14)**  *[[55:48](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=3348s)]*
 
 > <sup>[14](/bible/deuteronomy/17#v14)</sup> When thou art come unto the land which the Lord thy God giveth thee, and shalt possess it, and shalt dwell therein, and shalt say, I will set a king over me, like as all the nations that are about me;
 >
@@ -284,7 +284,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
     Samuel's sons took bribes, so the elders asked for a king like all the nations, and it displeased Samuel. The Lord said, They have not rejected thee, but they have rejected me, that I should not reign over them. The law was written knowing Israel would reject him; so he came down through David's loins to be king over them anyway.
 
 
-**[Isaiah 28:13-19](/bible/isaiah/28#v13)**  *[[1:00:25](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=3625s)]*
+**[Isaiah 28:13-19](/bible/isaiah/28#v13)**  *[[1:01:02](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=3662s)]*
 
 > <sup>[13](/bible/isaiah/28#v13)</sup> But the word of the Lord was unto them precept upon precept, precept upon precept; line upon line, line upon line; here a little, and there a little; that they might go, and fall backward, and be broken, and snared, and taken.
 >
@@ -335,7 +335,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
     The Lord hath poured out upon you the spirit of deep sleep and closed your eyes; the prophets and your rulers, the seers hath he covered.
 
 
-**[Psalms 118:21-23](/bible/psalms/118#v21)**  *[[1:11:56](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=4316s)]*
+**[Psalms 118:21-23](/bible/psalms/118#v21)**  *[[1:12:09](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=4329s)]*
 
 > <sup>[21](/bible/psalms/118#v21)</sup> I will praise thee: for thou hast heard me, and art become my salvation.
 >
@@ -354,7 +354,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
     Concerning the prophets that make my people err: night shall be unto you, that ye shall not have a vision, and the sun shall go down over the prophets. The darkness on the rulers means they could no longer teach, so today they run to the white man's theology schools.
 
 
-**[1 Kings 19:10](/bible/1-kings/19#v10)**  *[[1:19:08](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=4748s)]*
+**[1 Kings 19:10](/bible/1-kings/19#v10)**  *[[1:19:49](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=4789s)]*
 
 > <sup>[10](/bible/1-kings/19#v10)</sup> And he said, I have been very jealous for the Lord God of hosts: for the children of Israel have forsaken thy covenant, thrown down thine altars, and slain thy prophets with the sword; and I, even I only, am left; and they seek my life, to take it away.
 
@@ -405,7 +405,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
     Stephen told the council, As your fathers did, so do ye; which of the prophets have not your fathers persecuted? They were cut to the heart because they knew exactly which grandfathers killed which prophets.
 
 
-**[Matthew 21:33-45](/bible/matthew/21#v33)**  *[[1:31:22](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=5482s)]*
+**[Matthew 21:33-45](/bible/matthew/21#v33)**  *[[1:31:28](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=5488s)]*
 
 > <sup>[33](/bible/matthew/21#v33)</sup> Hear another parable: There was a certain householder, which planted a vineyard, and hedged it round about, and digged a winepress in it, and built a tower, and let it out to husbandmen, and went into a far country:
 >
@@ -454,7 +454,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
     I will bring thy seed from the east and gather thee from the west; bring my sons from far and my daughters from the ends of the earth.
 
 
-**[2 Peter 2:10-17](/bible/2-peter/2#v10)**  *[[1:38:01](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=5881s)]*
+**[2 Peter 2:10-17](/bible/2-peter/2#v10)**  *[[1:38:33](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=5913s)]*
 
 > <sup>[10](/bible/2-peter/2#v10)</sup> But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous are they, selfwilled, they are not afraid to speak evil of dignities.
 >
@@ -517,7 +517,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
     Their minds were blinded; the same vail remaineth in the reading of the old testament, done away in Christ; when it shall turn to the Lord, the vail shall be taken away.
 
 
-**[Romans 10:19-21](/bible/romans/10#v19)**  *[[1:55:34](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=6934s)]*
+**[Romans 10:19-21](/bible/romans/10#v19)**  *[[1:55:53](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=6953s)]*
 
 > <sup>[19](/bible/romans/10#v19)</sup> But I say, Did not Israel know? First Moses saith, I will provoke you to jealousy by them that are no people, and by a foolish nation I will anger you.
 >
@@ -528,7 +528,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
 - Did not Israel know? Moses saith, I will provoke you to jealousy by them that are no people, and by a foolish nation. Isaiah saith, I was found of them that sought me not: the northern kingdom. But to Israel he saith, All day long I have stretched forth my hands unto a disobedient and gainsaying people: the southern kingdom's builders. This is the context of Romans 11.
 
 
-**[Romans 11:1-15](/bible/romans/11#v1)**  *[[1:57:05](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=7025s)]*
+**[Romans 11:1-15](/bible/romans/11#v1)**  *[[1:57:11](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=7031s)]*
 
 - Hath God cast away his people? God forbid, for I also am an Israelite of the tribe of Benjamin. He has not cast away his people which he foreknew. As in Elijah's day, when God reserved seven thousand who had not bowed to Baal, there is a remnant according to the election of grace. When the Bible and street teaching are outlawed, we will see who has not bowed.
 
@@ -593,7 +593,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
 
 *[[2:18:21](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=8301s)]* **In The News: Muhammad Ali on ten thousand rattlesnakes coming to bite him with a thousand good ones among them that all look alike: should he open the door hoping the good thousand save him, or shut it?** — That man was a Muslim with more sense than the Israelites trying to save the nations. Leaders of camps whose allegiance is to the other nations show it over time.
 
-**[Romans 11:16-32](/bible/romans/11#v16)**  *[[2:31:41](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=9101s)]*
+**[Romans 11:16-32](/bible/romans/11#v16)**  *[[2:32:20](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=9140s)]*
 
 > <sup>[16](/bible/romans/11#v16)</sup> For if the firstfruit be holy, the lump is also holy: and if the root be holy, so are the branches.
 >
@@ -664,7 +664,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
 
 *[[2:38:38](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=9518s)]* **In The News: A grower cuts a slot in an olive tree and binds a branch from another olive tree into it.** — That is literal grafting: the northern kingdom cut back into the tree and growing out of it again, which is Ezekiel 37:22 and Hosea 1:10. You can only graft olive into olive, not a mango into an olive; the branches are the same kind.
 
-**[Ephesians 2:1-22](/bible/ephesians/2#v1)**  *[[2:53:51](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=10431s)]*
+**[Ephesians 2:1-22](/bible/ephesians/2#v1)**  *[[2:55:24](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=10524s)]*
 
 > <sup>[1](/bible/ephesians/2#v1)</sup> And you hath he quickened, who were dead in trespasses and sins;
 >
@@ -772,7 +772,7 @@ tags: ["IUIC in the ClassRoom", "anger", "love", "mercy"]
 
 ## In Closing
 
-*[[3:13:28](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=11608s)]* When Christ died and Judah stumbled, the northern kingdom got back its citizenship in the kingdom of heaven: no longer aliens and strangers, but fellow citizens with the saints, one new man with one Shepherd. Christ died for Israel alone, not for any denomination, and the whole New Testament is the blueprint for bringing all twelve tribes back together under him. Take good notes and go back over this class, because it is exactly what will be thrown at you.
+*[[3:12:41](https://www.youtube.com/watch?v=g3Yh2GSq8E4&t=11561s)]* When Christ died and Judah stumbled, the northern kingdom got back its citizenship in the kingdom of heaven: no longer aliens and strangers, but fellow citizens with the saints, one new man with one Shepherd. Christ died for Israel alone, not for any denomination, and the whole New Testament is the blueprint for bringing all twelve tribes back together under him. Take good notes and go back over this class, because it is exactly what will be thrown at you.
 
 ## Announcements & References
 

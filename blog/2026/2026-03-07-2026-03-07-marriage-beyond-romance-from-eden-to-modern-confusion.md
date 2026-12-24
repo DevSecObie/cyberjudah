@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 
 ## Introduction
 
-*[[13:33](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=813s)]* Marriage beyond romance, from Eden to modern confusion. Deacon Yoshua opens with a hot take on Iran and the signs: prophecy should move Israel to correction, not entertain it, and if the days are being shortened then marriage and household order cannot be treated casually. He then lays out how God instituted marriage as a covenant of order and responsibility, how the forefathers' marriages were built on mission rather than attraction, and how every romance-driven story in scripture documents its cost. Romance itself is a Roman word, and kneeling, rings, the white dress, the wedding industry, and the honeymoon are cultural additions. The class closes with the husband's provision, leadership, and integrity, and the wife's unconditional submission and reverence.
+*[[13:48](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=828s)]* Marriage beyond romance, from Eden to modern confusion. Deacon Yoshua opens with a hot take on Iran and the signs: prophecy should move Israel to correction, not entertain it, and if the days are being shortened then marriage and household order cannot be treated casually. He then lays out how God instituted marriage as a covenant of order and responsibility, how the forefathers' marriages were built on mission rather than attraction, and how every romance-driven story in scripture documents its cost. Romance itself is a Roman word, and kneeling, rings, the white dress, the wedding industry, and the honeymoon are cultural additions. The class closes with the husband's provision, leadership, and integrity, and the wife's unconditional submission and reverence.
 
 ## Scriptures Opened
 
-**[Matthew 13:16-17](/bible/matthew/13#v16)**  *[[14:30](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=870s)]*
+**[Matthew 13:16-17](/bible/matthew/13#v16)**  *[[15:09](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=909s)]*
 
 > <sup>[16](/bible/matthew/13#v16)</sup> But blessed are your eyes, for they see: and your ears, for they hear.
 >
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - Prophecy should move us to correction. It is not entertainment. For a certain amount of people it is just something they like, and it never moves them to urgency or self-assessment. What does it profit if you see all the prophecy of the last six years and are still caught in the mess?
 
 
-**[Daniel 4:17](/bible/daniel/4#v17)**  *[[18:03](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=1083s)]*
+**[Daniel 4:17](/bible/daniel/4#v17)**  *[[18:55](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=1135s)]*
 
 > <sup>[17](/bible/daniel/4#v17)</sup> This matter is by the decree of the watchers, and the demand by the word of the holy ones: to the intent that the living may know that the most High ruleth in the kingdom of men, and giveth it to whomsoever he will, and setteth up over it the basest of men.
 
@@ -41,7 +41,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 
 *[[19:22](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=1162s)]* **In The News: Donald Trump saying his own morality and his own mind are the only things that can stop him, and he does not need international law.** — Out of the beast's own mouth: no limits from Congress, no international law. Daniel 4:17 said the Most High sets up over the kingdom of men the basest of men.
 
-**[Matthew 24:6-9](/bible/matthew/24#v6)**  *[[20:02](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=1202s)]*
+**[Matthew 24:6-9](/bible/matthew/24#v6)**  *[[20:14](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=1214s)]*
 
 > <sup>[6](/bible/matthew/24#v6)</sup> And ye shall hear of wars and rumours of wars: see that ye be not troubled: for all these things must come to pass, but the end is not yet.
 >
@@ -68,7 +68,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
     Except those days should be shortened, there should no flesh be saved. Shortened means events accelerate, like a woman in travail: each contraction inches closer. The stage is being set, and the Lord can put spirit on men to move things along quicker.
 
 
-**[1 Thessalonians 5:1-2,11,14-22](/bible/1-thessalonians/5#v1)**  *[[24:48](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=1488s)]*
+**[1 Thessalonians 5:1-2,11,14-22](/bible/1-thessalonians/5#v1)**  *[[25:08](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=1508s)]*
 
 > <sup>[1](/bible/1-thessalonians/5#v1)</sup> But of the times and the seasons, brethren, ye have no need that I write unto you.
 >
@@ -101,7 +101,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - Quench not the Spirit, despise not prophesyings, prove all things, hold fast that which is good, abstain from all appearance of evil. The more signs we see, the more urgently we should repent and strengthen our households. You think you are ready for the affliction when you cannot even endure each other? If the days are getting shorter, marriage and family order cannot be treated casually anymore.
 
 
-**[Genesis 2:21-24](/bible/genesis/2#v21)**  *[[36:58](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=2218s)]*
+**[Genesis 2:21-24](/bible/genesis/2#v21)**  *[[37:33](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=2253s)]*
 
 > <sup>[21](/bible/genesis/2#v21)</sup> And the Lord God caused a deep sleep to fall upon Adam, and he slept: and he took one of his ribs, and closed up the flesh instead thereof;
 >
@@ -130,7 +130,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 
 *[[58:47](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=3527s)]* **In The News: The entry on chivalry, with its picture of a kneeling knight.** — An informal code of conduct that developed in France between 1170 and 1220, tied to Christian knighthood. Keep that picture in mind for the origin of kneeling to propose.
 
-**[Genesis 11:29-31](/bible/genesis/11#v29)**  *[[1:01:58](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=3718s)]*
+**[Genesis 11:29-31](/bible/genesis/11#v29)**  *[[1:02:11](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=3731s)]*
 
 > <sup>[29](/bible/genesis/11#v29)</sup> And Abram and Nahor took them wives: the name of Abram’s wife was Sarai; and the name of Nahor’s wife, Milcah, the daughter of Haran, the father of Milcah, and the father of Iscah.
 >
@@ -143,7 +143,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - Men traditionally date down the scale and marry whoever they are with who provides what they need; women get an inflated view of their rank from the attention and hold out for five-foot-ten with a tape measure. Attention does not always mean you are pretty, sister; it may mean he thought you were an easy mark. If your type is about appearance rather than character, examine where your head is. Partnership and intimacy come later as the marriage progresses.
 
 
-**[Genesis 24:67](/bible/genesis/24#v67)**  *[[1:06:29](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=3989s)]*
+**[Genesis 24:67](/bible/genesis/24#v67)**  *[[1:07:03](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=4023s)]*
 
 > <sup>[67](/bible/genesis/24#v67)</sup> And Isaac brought her into his mother Sarah’s tent, and took Rebekah, and she became his wife; and he loved her: and Isaac was comforted after his mother’s death.
 
@@ -152,7 +152,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - Genesis 26:8: Abimelech looked out a window and saw Isaac sporting with Rebekah his wife. Intimacy is not just sex; it is being the truest form of yourself before your spouse, laughing and having a good time, and it came after they were married, not before. Some of you want that now, knee to knee at the school feeling the electricity, hormones clouding everything so you rationalize what you were warned about.
 
 
-**[Genesis 29:9-11,17-20](/bible/genesis/29#v9)**  *[[1:11:18](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=4278s)]*
+**[Genesis 29:9-11,17-20](/bible/genesis/29#v9)**  *[[1:12:12](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=4332s)]*
 
 > <sup>[9](/bible/genesis/29#v9)</sup> And while he yet spake with them, Rachel came with her father’s sheep: for she kept them.
 >
@@ -173,7 +173,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - Leah was tender eyed, but Rachel was beautiful and well favoured, and Jacob loved Rachel and served seven years that seemed but a few days for the love he had to her. Contrast Isaac: married, then loved. Jacob's love was based on physical beauty, emotional attraction, and romantic motivation, and what followed was deception, competition between Leah, Rachel, and the handmaids, and family tension. Scripture does not hide the cost of romance-driven decisions; it documents it.
 
 
-**[Genesis 34:1-3](/bible/genesis/34#v1)**  *[[1:16:39](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=4599s)]*
+**[Genesis 34:1-3](/bible/genesis/34#v1)**  *[[1:17:32](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=4652s)]*
 
 > <sup>[1](/bible/genesis/34#v1)</sup> And Dinah the daughter of Leah, which she bare unto Jacob, went out to see the daughters of the land.
 >
@@ -186,7 +186,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - His soul clave unto Dinah and he loved the damsel: the love comes after the violation. Then came more deception, the slaughter of the men of Shechem, and turmoil under Jacob. Visual attraction produced violence and bloodshed, as it still does when one man is jealous of another.
 
 
-**[Judges 14:1-3](/bible/judges/14#v1)**  *[[1:19:06](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=4746s)]*
+**[Judges 14:1-3](/bible/judges/14#v1)**  *[[1:19:43](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=4783s)]*
 
 > <sup>[1](/bible/judges/14#v1)</sup> And Samson went down to Timnath, and saw a woman in Timnath of the daughters of the Philistines.
 >
@@ -199,7 +199,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - What came of it: conflict with the Philistines, betrayal, thirty men dead, escalation into war, and in Judges 16 the loss of his vow, his strength, his eyes, and his freedom. A physical cautionary tale that men who move that way give up their preeminence. Attraction is the gateway to destruction if it is the only thing you move on.
 
 
-**[2 Samuel 11:2](/bible/2-samuel/11#v2)**  *[[1:23:02](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=4982s)]*
+**[2 Samuel 11:2](/bible/2-samuel/11#v2)**  *[[1:23:33](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=5013s)]*
 
 > <sup>[2](/bible/2-samuel/11#v2)</sup> And it came to pass in an eveningtide, that David arose from off his bed, and walked upon the roof of the king’s house: and from the roof he saw a woman washing herself; and the woman was very beautiful to look upon.
 
@@ -275,13 +275,13 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 
 *[[1:41:47](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=6107s)]* **In The News: The definition of ravished: to fill with intense delight and rapture; delight, charm, enthrall, captivate, fascinate.** — There is your passion, after the foundation of the marriage is set correctly. You do not seek this first, like buying furniture and rugs before you know the walls of the house will hold.
 
-*[[1:49:04](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=6544s)]* **In The News: The origin of kneeling to propose.** — It comes from medieval chivalry, feudalism, and religious tradition, where kneeling symbolized loyalty, submission, and respect to a higher authority. Knights knelt before lords and noble women, and it was adopted as a romantic gesture of servitude. No man should kneel to propose; the wife submits to the husband. The Bible shows men taking wives, not proposing on one knee.
+*[[1:49:05](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=6545s)]* **In The News: The origin of kneeling to propose.** — It comes from medieval chivalry, feudalism, and religious tradition, where kneeling symbolized loyalty, submission, and respect to a higher authority. Knights knelt before lords and noble women, and it was adopted as a romantic gesture of servitude. No man should kneel to propose; the wife submits to the husband. The Bible shows men taking wives, not proposing on one knee.
 
-*[[1:52:31](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=6751s)]* **In The News: The origin of engagement rings.** — A Roman custom: iron rings signified a binding contract between families and the transfer of the daughter to the man, a legal agreement, not romance. Romans believed a vein ran from the fourth finger to the heart. The first recorded diamond ring was Archduke Maximilian's in 1477, and the diamond only became universal after the De Beers campaign of 1947, A Diamond Is Forever, which added the two-months-salary expectation to sell diamonds through the Depression.
+*[[1:52:35](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=6755s)]* **In The News: The origin of engagement rings.** — A Roman custom: iron rings signified a binding contract between families and the transfer of the daughter to the man, a legal agreement, not romance. Romans believed a vein ran from the fourth finger to the heart. The first recorded diamond ring was Archduke Maximilian's in 1477, and the diamond only became universal after the De Beers campaign of 1947, A Diamond Is Forever, which added the two-months-salary expectation to sell diamonds through the Depression.
 
 *[[1:57:22](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=7042s)]* **In The News: The origin of wedding rings.** — Egyptian, around 3000 BC, braided reeds and leather with the circle for eternity and the hole for a gateway to the unknown. Rome popularized metal rings, and the Catholic Church adopted the ring in the twelfth century, turning a pagan custom into a sacrament. The Bible never commands or describes wedding rings.
 
-**[2 Samuel 13:18](/bible/2-samuel/13#v18)**  *[[2:01:20](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=7280s)]*
+**[2 Samuel 13:18](/bible/2-samuel/13#v18)**  *[[2:01:37](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=7297s)]*
 
 > <sup>[18](/bible/2-samuel/13#v18)</sup> And she had a garment of divers colours upon her: for with such robes were the king’s daughters that were virgins apparelled. Then his servant brought her out, and bolted the door after her.
 
@@ -305,9 +305,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 
 *[[2:15:01](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=8101s)]* **In The News: A commentator on selecting a partner.** — You are choosing a whole lifestyle, not a person: their sleep schedule, money habits, stress, family drama, cleanliness, work ethic, and coping mechanisms. Love does not cancel flaws, it makes you tolerate them longer. Can you live with this person's version of Tuesday for the rest of your life? You do not fix somebody's lifestyle from the inside.
 
-*[[2:17:09](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=8229s)]* **In The News: A commentator on when a man is safe to love.** — A man is safe when he can discipline his own emotions while still experiencing them, then understand other people's emotions and help them through. Otherwise he blows up his own feelings and attacks others for having theirs. Brothers who cannot handle correction blow up outwardly or go sensual and separate themselves; babies, not manly at all.
+*[[2:17:48](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=8268s)]* **In The News: A commentator on when a man is safe to love.** — A man is safe when he can discipline his own emotions while still experiencing them, then understand other people's emotions and help them through. Otherwise he blows up his own feelings and attacks others for having theirs. Brothers who cannot handle correction blow up outwardly or go sensual and separate themselves; babies, not manly at all.
 
-**[Exodus 21:10](/bible/exodus/21#v10)**  *[[2:19:19](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=8359s)]*
+**[Exodus 21:10](/bible/exodus/21#v10)**  *[[2:19:37](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=8377s)]*
 
 > <sup>[10](/bible/exodus/21#v10)</sup> If he take him another wife; her food, her raiment, and her duty of marriage, shall he not diminish.
 
@@ -328,7 +328,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
     Husbands, dwell with them according to knowledge, giving honour unto the wife as unto the weaker vessel. The knowledge and honour is the commitment to play your role in all matters, not hating the wife you were given, since no man ever hated his own flesh.
 
 
-**[Proverbs 20:7](/bible/proverbs/20#v7)**  *[[2:23:10](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=8590s)]*
+**[Proverbs 20:7](/bible/proverbs/20#v7)**  *[[2:23:02](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=8582s)]*
 
 > <sup>[7](/bible/proverbs/20#v7)</sup> The just man walketh in his integrity: his children are blessed after him.
 
@@ -378,7 +378,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 
 *[[2:28:19](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=8899s)]* **In The News: A woman teacher on a wife's conduct: soft, respectful, quiet, and learning to keep her mouth shut, citing 1 Peter 3:1.** — If you fear God you do what he says. Women hear one side and jump to the man's issues to deflect; it is not your job to fix his issues but to stay in your lane. Many wives have never submitted in everything once in their whole marriage.
 
-*[[2:31:44](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=9104s)]* **In The News: The same teacher: if submission depends on his behavior, it is not submission, it is manipulation.** — God said submit in everything with no caveat. Submission is a spiritual assignment from God, not a transactional engagement. If that offends you, you are out of order.
+*[[2:31:34](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=9094s)]* **In The News: The same teacher: if submission depends on his behavior, it is not submission, it is manipulation.** — God said submit in everything with no caveat. Submission is a spiritual assignment from God, not a transactional engagement. If that offends you, you are out of order.
 
 **[Ephesians 5:22-25,32-33](/bible/ephesians/5#v22)**  *[[2:37:14](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=9434s)]*
 
@@ -417,7 +417,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
     Keep the ordinances as I delivered them to you: the head of every man is Christ, the head of the woman is the man, and the head of Christ is God. Grounded in that order, love becomes stronger, joy and passion follow, and the marriage becomes more durable over time.
 
 
-*[[2:40:14](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=9614s)]* **In The News: The definition of reverence.** — A profound, heartfelt attitude of awe, respect, and holy fear toward God, manifesting as obedience, worship, and submission to his authority. Reverence for a husband is beyond respect and cannot be done as a job description; pray for that spirit if you do not have it.
+*[[2:40:12](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=9612s)]* **In The News: The definition of reverence.** — A profound, heartfelt attitude of awe, respect, and holy fear toward God, manifesting as obedience, worship, and submission to his authority. Reverence for a husband is beyond respect and cannot be done as a job description; pray for that spirit if you do not have it.
 
 ## Class Questions
 
@@ -439,7 +439,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 
 ## In Closing
 
-*[[2:44:28](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=9868s)]* Keep the ordinances as they were delivered: the head of every man is Christ, the head of the woman is the man, and the head of Christ is God. When marriage is grounded in that order, love becomes stronger, you have the passion and the joy, not romance but the more meaningful feelings behind it, and the marriage becomes more durable over time. There is a lot going on in the earth, and it behooves us not just to be aware of it but to take urgent action. Prophecy is not entertainment, brothers and sisters; it is a sign for us to correct ourselves and get things in order, individually and as a people.
+*[[2:44:32](https://www.youtube.com/watch?v=zEm9Tb1jLDg&t=9872s)]* Keep the ordinances as they were delivered: the head of every man is Christ, the head of the woman is the man, and the head of Christ is God. When marriage is grounded in that order, love becomes stronger, you have the passion and the joy, not romance but the more meaningful feelings behind it, and the marriage becomes more durable over time. There is a lot going on in the earth, and it behooves us not just to be aware of it but to take urgent action. Prophecy is not entertainment, brothers and sisters; it is a sign for us to correct ourselves and get things in order, individually and as a people.
 
 ## Announcements & References
 

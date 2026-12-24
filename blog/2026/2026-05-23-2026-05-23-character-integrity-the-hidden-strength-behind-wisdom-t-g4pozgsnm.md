@@ -34,7 +34,7 @@ If you missed the retreat sit-downs, you missed hundreds of years of wisdom that
 
 ## Scriptures Opened
 
-**[Proverbs 11:1-3](/bible/proverbs/11#v1)**  *[[19:21](https://www.youtube.com/watch?v=T-g4PozGSnM&t=1161s)]*
+**[Proverbs 11:1-3](/bible/proverbs/11#v1)**  *[[19:46](https://www.youtube.com/watch?v=T-g4PozGSnM&t=1186s)]*
 
 > <sup>[1](/bible/proverbs/11#v1)</sup> A false balance is abomination to the Lord: but a just weight is his delight.
 >
@@ -47,7 +47,7 @@ If you missed the retreat sit-downs, you missed hundreds of years of wisdom that
 - But the perverseness of transgressors shall destroy them: the person that lacks integrity and character is destroyed by that same lack.
 - Discussion in class: a prison interview clip was recalled where a man convicted of multiple murders said he had no reason, felt nothing, and did not think he had any feelings of humanity, and that only a tenth of what he had done was ever found. That shows what the scripture says of the enemy: his soul is not upright in him. Many of the nations lack the ethics, empathy, and sympathy the Lord gave us; that is why we had the rule as a nation, because we showed the example of morals and ethics in the world. Without us in power, the world is in shambles.
 
-Interactive question 1, put on the screen *[[27:36](https://www.youtube.com/watch?v=T-g4PozGSnM&t=1656s)]*: you are alone online late at night, and temptation hits; nobody from the congregation would know. What shows integrity? A, entertain the temptation privately. B, watch a little and justify it later. C, cut it off immediately and fight temptation. D, convince yourself grace covers everything.
+Interactive question 1, put on the screen *[[27:42](https://www.youtube.com/watch?v=T-g4PozGSnM&t=1662s)]*: you are alone online late at night, and temptation hits; nobody from the congregation would know. What shows integrity? A, entertain the temptation privately. B, watch a little and justify it later. C, cut it off immediately and fight temptation. D, convince yourself grace covers everything.
 
 - This is a moment of trial; this is what you call battling. You are fighting your war against yourself: you do not want to push play, but you want to push play, and nobody is there to tell you a thing.
 - The answer is C. The questions are easy and the answers are easy; the problem is when it actually comes to fruition in real time. That is when C gets blurred out.
@@ -59,13 +59,13 @@ Interactive question 1, put on the screen *[[27:36](https://www.youtube.com/watc
 
     Answer D is a scary mindset to have. What shall we say then? Shall we continue in sin, that grace may abound? That is the mindset of the Christian church: I found grace, grace covers me, I can do what I want as long as I believe; I do not have to do what Christ says. That is a terrible mindset, and it is exactly what this verse is warning against.
 
-**[Proverbs 20:11](/bible/proverbs/20#v11)**  *[[34:29](https://www.youtube.com/watch?v=T-g4PozGSnM&t=2069s)]*
+**[Proverbs 20:11](/bible/proverbs/20#v11)**  *[[34:32](https://www.youtube.com/watch?v=T-g4PozGSnM&t=2072s)]*
 
 > <sup>[11](/bible/proverbs/20#v11)</sup> Even a child is known by his doings, whether his work be pure, and whether it be right.
 
 - Even a child is known by his doings, whether his work be pure, and whether it be right. Everybody is going to be accounted for their works, period. The works you choose to get into are dictated by the type of integrity and character you have: how you make decisions, how you give counsel, how you deal with your brother and sister.
 
-**[1 Samuel 2:3](/bible/1-samuel/2#v3)**  *[[35:21](https://www.youtube.com/watch?v=T-g4PozGSnM&t=2121s)]*
+**[1 Samuel 2:3](/bible/1-samuel/2#v3)**  *[[35:23](https://www.youtube.com/watch?v=T-g4PozGSnM&t=2123s)]*
 
 > <sup>[3](/bible/1-samuel/2#v3)</sup> Talk no more so exceeding proudly; let not arrogancy come out of your mouth: for the Lord is a God of knowledge, and by him actions are weighed.
 
@@ -73,7 +73,7 @@ Interactive question 1, put on the screen *[[27:36](https://www.youtube.com/watc
 - Your actions will be weighed. We are going to be judged off our actions, our works, period. You have to prove yourself to the Lord: that you are studying, the works you do in this body, constantly growing, constantly consistent.
 - We are the representation of this truth. When they look at the Israelites as a face, who do they look toward? The brothers in the purple and gold, Israel United in Christ. Why? Because our leadership is heavy on integrity, character, structure, and order: traits we were never taught growing up and have to be taught now, around men who have built themselves up.
 
-**[Psalms 15:1-5](/bible/psalms/15#v1)**  *[[38:25](https://www.youtube.com/watch?v=T-g4PozGSnM&t=2305s)]*
+**[Psalms 15:1-5](/bible/psalms/15#v1)**  *[[38:27](https://www.youtube.com/watch?v=T-g4PozGSnM&t=2307s)]*
 
 > <sup>[1](/bible/psalms/15#v1)</sup> Lord, who shall abide in thy tabernacle? who shall dwell in thy holy hill?
 >
@@ -90,7 +90,7 @@ Interactive question 1, put on the screen *[[27:36](https://www.youtube.com/watc
 - He that backbiteth not with his tongue, nor doeth evil to his neighbour: a person working toward righteousness is not going to do evil to his neighbor, because he has great moral character. He honoureth them that fear the Lord; he that sweareth to his own hurt, and changeth not. He that doeth these things shall never be moved.
 - It comes with consistency, and it also comes with the company you keep. If you are the smartest person in the room, you are in the wrong room. I want to be around men I can learn from, men that will tell me, no, that is not right, that will tell me where I am in error. But a lot of you like yes men and yes women, because that gives you the opportunity for murmuring and backbiting, like the scripture just said. A lot of you are not putting in any action; you lack integrity.
 
-Interactive question 2, put on the screen *[[41:57](https://www.youtube.com/watch?v=T-g4PozGSnM&t=2517s)]*: a brother corrects you and you feel embarrassed. What shows wisdom? A, get defensive immediately. B, talk about them afterward. C, examine yourself honestly. D, leave emotionally.
+Interactive question 2, put on the screen *[[42:19](https://www.youtube.com/watch?v=T-g4PozGSnM&t=2539s)]*: a brother corrects you and you feel embarrassed. What shows wisdom? A, get defensive immediately. B, talk about them afterward. C, examine yourself honestly. D, leave emotionally.
 
 - You got corrected, and you were wrong. A lot of brothers shut down, or explode and cannot control their emotions, because they got corrected.
 - The answer is C: examine yourself honestly. Everybody says C when they are looking at the screen, but when it actually happens in real time, C is blurred out; they do not even consider it.
@@ -99,20 +99,20 @@ Interactive question 2, put on the screen *[[41:57](https://www.youtube.com/watc
 - At the Marriage is Honorable sit-downs we saw the same thing: really only one sister answered honestly. It was not correct, but she answered honestly, and we can deal with that; we can grow from that. A lot of people were being politically correct, and you could tell they were not answering right at all.
 - Couples that went: keep the same energy you built down there. Do not come back and slide into the negative because you got the kids back; that is backtracking and not upholding your integrity.
 
-**[Proverbs 12:1](/bible/proverbs/12#v1)**  *[[45:53](https://www.youtube.com/watch?v=T-g4PozGSnM&t=2753s)]*
+**[Proverbs 12:1](/bible/proverbs/12#v1)**  *[[45:55](https://www.youtube.com/watch?v=T-g4PozGSnM&t=2755s)]*
 
 > <sup>[1](/bible/proverbs/12#v1)</sup> Whoso loveth instruction loveth knowledge: but he that hateth reproof is brutish.
 
 - Whoso loveth instruction loveth knowledge: being corrected is a good thing; that is how you grow. A lot of people do not like being around leadership because they know they will get stood up and asked questions, to see where their biblical knowledge and moral knowledge is. The elders and bishops are trying to build real strong righteous men, and you have to get corrected, because a lot of us lack these abilities.
 - But he that hateth reproof is brutish.
 
-**[Proverbs 15:10](/bible/proverbs/15#v10)**  *[[46:58](https://www.youtube.com/watch?v=T-g4PozGSnM&t=2818s)]*
+**[Proverbs 15:10](/bible/proverbs/15#v10)**  *[[47:00](https://www.youtube.com/watch?v=T-g4PozGSnM&t=2820s)]*
 
 > <sup>[10](/bible/proverbs/15#v10)</sup> Correction is grievous unto him that forsaketh the way: and he that hateth reproof shall die.
 
 - Correction is grievous unto him that forsaketh the way: and he that hateth reproof shall die.
 
-**[Proverbs 15:32](/bible/proverbs/15#v32)**  *[[47:15](https://www.youtube.com/watch?v=T-g4PozGSnM&t=2835s)]*
+**[Proverbs 15:32](/bible/proverbs/15#v32)**  *[[47:18](https://www.youtube.com/watch?v=T-g4PozGSnM&t=2838s)]*
 
 > <sup>[32](/bible/proverbs/15#v32)</sup> He that refuseth instruction despiseth his own soul: but he that heareth reproof getteth understanding.
 
@@ -125,7 +125,7 @@ Interactive question 2, put on the screen *[[41:57](https://www.youtube.com/watc
 
     A reproof entereth more into a wise man than an hundred stripes into a fool. A foolish person cannot allow wisdom to enter in; you sit around the men, you are in the school with all these men, you see everybody growing around you, but the wisdom cannot take hold because you are fighting against it.
 
-**[James 3:13-16](/bible/james/3#v13)**  *[[50:03](https://www.youtube.com/watch?v=T-g4PozGSnM&t=3003s)]*
+**[James 3:13-16](/bible/james/3#v13)**  *[[50:06](https://www.youtube.com/watch?v=T-g4PozGSnM&t=3006s)]*
 
 - Who is a wise man and endued with knowledge among you? Let him shew out of a good conversation his works with meekness of wisdom. These are actions; this is great moral character.
 
@@ -141,7 +141,7 @@ Interactive question 2, put on the screen *[[41:57](https://www.youtube.com/watc
 >
 > <sup>[16](/bible/james/3#v16)</sup> For where envying and strife is, there is confusion and every evil work.
 
-**[Ecclesiasticus 1:26-27](/bible/sirach/1#v26)**  *[[54:59](https://www.youtube.com/watch?v=T-g4PozGSnM&t=3299s)]*
+**[Ecclesiasticus 1:26-27](/bible/sirach/1#v26)**  *[[55:14](https://www.youtube.com/watch?v=T-g4PozGSnM&t=3314s)]*
 
 > <sup>[26](/bible/sirach/1#v26)</sup> If thou desire wisdom, keep the commandments, and the Lord shall give her unto thee.
 >
@@ -151,7 +151,7 @@ Interactive question 2, put on the screen *[[41:57](https://www.youtube.com/watc
 - When you are keeping the commandments with all your heart and all your soul, you really have no choice but to have very good integrity, and a person keeping them willfully will have very good character. You cannot keep the commandments with all your heart and have horrible character; it makes no sense.
 - For the fear of the Lord is wisdom and instruction.
 
-**[Ecclesiasticus 1:18-21](/bible/sirach/1#v18)**  *[[56:15](https://www.youtube.com/watch?v=T-g4PozGSnM&t=3375s)]*
+**[Ecclesiasticus 1:18-21](/bible/sirach/1#v18)**  *[[56:16](https://www.youtube.com/watch?v=T-g4PozGSnM&t=3376s)]*
 
 > <sup>[18](/bible/sirach/1#v18)</sup> The fear of the Lord is a crown of wisdom, making peace and perfect health to flourish; both which are the gifts of God: and it enlargeth their rejoicing that love him.
 
@@ -175,7 +175,7 @@ Interactive question 2, put on the screen *[[41:57](https://www.youtube.com/watc
 
     A wise man will fear in every thing, and in the day of sinning he will beware of offence: but a fool will not observe time. That is integrity guiding you in every step: is this the right move, is this in alignment with the laws of God? In moments of correction, whether you can digest it and receive it is a sign of where your faith is at.
 
-**[Proverbs 11:3](/bible/proverbs/11#v3)**  *[[59:28](https://www.youtube.com/watch?v=T-g4PozGSnM&t=3568s)]*
+**[Proverbs 11:3](/bible/proverbs/11#v3)**  *[[59:29](https://www.youtube.com/watch?v=T-g4PozGSnM&t=3569s)]*
 
 > <sup>[3](/bible/proverbs/11#v3)</sup> The integrity of the upright shall guide them: but the perverseness of transgressors shall destroy them.
 

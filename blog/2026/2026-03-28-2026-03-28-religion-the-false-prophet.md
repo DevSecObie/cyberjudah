@@ -36,7 +36,7 @@ Today's lesson is entitled Religion: The False Prophet. The class opens in Eccle
 
     That which hath been is named already, and it is known that it is man. So the thing that is, is man. Going back to Ecclesiastes 1:9, what man does on the earth is what shall be done again.
 
-**[Genesis 4:1-24](/bible/genesis/4#v1)**  *[[22:18](https://www.youtube.com/watch?v=JLhHPemmiSk&t=1338s)]*
+**[Genesis 4:1-24](/bible/genesis/4#v1)**  *[[22:20](https://www.youtube.com/watch?v=JLhHPemmiSk&t=1340s)]*
 
 > <sup>[1](/bible/genesis/4#v1)</sup> And Adam knew Eve his wife; and she conceived, and bare Cain, and said, I have gotten a man from the Lord.
 >
@@ -108,7 +108,7 @@ Today's lesson is entitled Religion: The False Prophet. The class opens in Eccle
 
     In this the children of God are manifest, and the children of the devil. John was telling the Israelites he wrote to: love one another, not as Cain, who was of that wicked one. Cain was under Satan; Satan was his father. And wherefore slew he him? Because his own works were evil, and his brother's righteous.
 
-**[Genesis 5:3](/bible/genesis/5#v3)**  *[[35:04](https://www.youtube.com/watch?v=JLhHPemmiSk&t=2104s)]*
+**[Genesis 5:3](/bible/genesis/5#v3)**  *[[35:12](https://www.youtube.com/watch?v=JLhHPemmiSk&t=2112s)]*
 
 > <sup>[3](/bible/genesis/5#v3)</sup> And Adam lived an hundred and thirty years, and begat a son in his own likeness, after his image; and called his name Seth:
 
@@ -125,7 +125,7 @@ Today's lesson is entitled Religion: The False Prophet. The class opens in Eccle
 
     The Lord God formed man of the dust of the ground, and man became a living soul. That was Adam. Adam was in God's image; Seth was in the image of Adam, who was in the image of God.
 
-**[Genesis 6:1-14](/bible/genesis/6#v1)**  *[[37:38](https://www.youtube.com/watch?v=JLhHPemmiSk&t=2258s)]*
+**[Genesis 6:1-14](/bible/genesis/6#v1)**  *[[37:40](https://www.youtube.com/watch?v=JLhHPemmiSk&t=2260s)]*
 
 > <sup>[1](/bible/genesis/6#v1)</sup> And it came to pass, when men began to multiply on the face of the earth, and daughters were born unto them,
 >
@@ -171,13 +171,13 @@ Today's lesson is entitled Religion: The False Prophet. The class opens in Eccle
 
     The earnest expectation of the creature waiteth for the manifestation of the sons of God. Everybody is waiting for our manifestation to be called the sons of God.
 
-**[Genesis 8:4](/bible/genesis/8#v4)**  *[[43:05](https://www.youtube.com/watch?v=JLhHPemmiSk&t=2585s)]*
+**[Genesis 8:4](/bible/genesis/8#v4)**  *[[43:08](https://www.youtube.com/watch?v=JLhHPemmiSk&t=2588s)]*
 
 > <sup>[4](/bible/genesis/8#v4)</sup> And the ark rested in the seventh month, on the seventeenth day of the month, upon the mountains of Ararat.
 
 - The ark rested upon the mountains of Ararat: that is Mount Ararat, near Turkey.
 
-**[Genesis 9:1-16](/bible/genesis/9#v1)**  *[[43:21](https://www.youtube.com/watch?v=JLhHPemmiSk&t=2601s)]*
+**[Genesis 9:1-16](/bible/genesis/9#v1)**  *[[43:23](https://www.youtube.com/watch?v=JLhHPemmiSk&t=2603s)]*
 
 > <sup>[1](/bible/genesis/9#v1)</sup> And God blessed Noah and his sons, and said unto them, Be fruitful, and multiply, and replenish the earth.
 >
@@ -207,7 +207,7 @@ Today's lesson is entitled Religion: The False Prophet. The class opens in Eccle
 
     Before the flood our diet was herbs and seeds, and to every beast of the earth God gave every green herb for meat. Even the lions and the tigers and the bears ate herbs and vegetables; nobody ate meat until Genesis 9:3. That is why the animals did not eat each other.
 
-**[Genesis 10:6-16](/bible/genesis/10#v6)**  *[[47:19](https://www.youtube.com/watch?v=JLhHPemmiSk&t=2839s)]*
+**[Genesis 10:6-16](/bible/genesis/10#v6)**  *[[47:22](https://www.youtube.com/watch?v=JLhHPemmiSk&t=2842s)]*
 
 > <sup>[6](/bible/genesis/10#v6)</sup> And the sons of Ham; Cush, and Mizraim, and Phut, and Canaan.
 >
@@ -258,7 +258,7 @@ Reading from a search on Kush in the Bible · read by Captain Uri  *[[50:57](htt
 - And Cush begat Nimrod: he began to be a mighty one in the earth, a mighty hunter before the Lord, meaning he was against the Lord. The beginning of his kingdom was Babel in the land of Shinar. So after the flood, the first empire was Kush: the Ethiopians, the Sudan. These were mighty men with understanding. You look at these Discovery Channel programs and they have white people as the first empire; no, the Bible says the children of Ham were the first ruling empire on the earth after the flood. Before the flood, Cain built the first city.
 - Out of Mizraim came Casluhim, out of whom came Philistim: that is who the Philistines come from. Canaan begat Sidon his firstborn, and Heth: this is Tyre and Zidon that you read about in the Bible.
 
-**[Genesis 11:1-10](/bible/genesis/11#v1)**  *[[53:56](https://www.youtube.com/watch?v=JLhHPemmiSk&t=3236s)]*
+**[Genesis 11:1-10](/bible/genesis/11#v1)**  *[[53:58](https://www.youtube.com/watch?v=JLhHPemmiSk&t=3238s)]*
 
 > <sup>[1](/bible/genesis/11#v1)</sup> And the whole earth was of one language, and of one speech.
 
@@ -288,7 +288,7 @@ Reading from a search on Kush in the Bible · read by Captain Uri  *[[50:57](htt
 >
 > <sup>[10](/bible/genesis/11#v10)</sup> These are the generations of Shem: Shem was an hundred years old, and begat Arphaxad two years after the flood:
 
-**[Obadiah 1:1-4](/bible/obadiah/1#v1)**  *[[58:25](https://www.youtube.com/watch?v=JLhHPemmiSk&t=3505s)]*
+**[Obadiah 1:1-4](/bible/obadiah/1#v1)**  *[[58:29](https://www.youtube.com/watch?v=JLhHPemmiSk&t=3509s)]*
 
 - The vision of Obadiah, concerning Edom: E D O M, which means red, the red people. An ambassador is sent among the heathen: we are seeing ambassadors pop up trying to organize and rally the nations against America, but nobody has fit the bill as of yet. Arise ye, and let us rise up against her in battle: this is going to happen.
 
@@ -306,13 +306,13 @@ Reading from a search on Kush in the Bible · read by Captain Uri  *[[50:57](htt
 
 - Though thou exalt thyself as the eagle: what is the symbol of America? The eagle. Ancient Greece, Rome, Spain, Britain, and Germany at one time all had the eagle; they love that bird of prey. And though thou set thy nest among the stars: who is doing space travel? They just sent up Artemis 2 to the moon the day before yesterday. Thence will I bring thee down, saith the Lord. Esau is doing the same thing that Babylon, the original, did.
 
-**[Jeremiah 51:53](/bible/jeremiah/51#v53)**  *[[1:02:18](https://www.youtube.com/watch?v=JLhHPemmiSk&t=3738s)]*
+**[Jeremiah 51:53](/bible/jeremiah/51#v53)**  *[[1:02:23](https://www.youtube.com/watch?v=JLhHPemmiSk&t=3743s)]*
 
 > <sup>[53](/bible/jeremiah/51#v53)</sup> Though Babylon should mount up to heaven, and though she should fortify the height of her strength, yet from me shall spoilers come unto her, saith the Lord.
 
 - Though Babylon should mount up to heaven: Babylon here is the Edom we just read about, doing the same thing Nimrod did. Though she should fortify the height of her strength, yet from me shall spoilers come unto her, saith the Lord. God is going to bring them down.
 
-**[Habakkuk 2:1-12](/bible/habakkuk/2#v1)**  *[[1:03:01](https://www.youtube.com/watch?v=JLhHPemmiSk&t=3781s)]*
+**[Habakkuk 2:1-12](/bible/habakkuk/2#v1)**  *[[1:03:04](https://www.youtube.com/watch?v=JLhHPemmiSk&t=3784s)]*
 
 - Habakkuk was in the Babylonian captivity, around 606 BC. The princes and the king got taken away; Habakkuk was left because he was a poor prophet, and he was complaining about what ancient Babylon did to us under Nebuchadnezzar.
 
@@ -487,7 +487,7 @@ Reading from an on-screen note on Mars · read by Captain Uri  *[[1:18:00](https
 >
 > <sup>[25](/bible/numbers/24#v25)</sup> And Balaam rose up, and went and returned to his place: and Balak also went his way.
 
-**[Daniel 8:23-25](/bible/daniel/8#v23)**  *[[1:29:07](https://www.youtube.com/watch?v=JLhHPemmiSk&t=5347s)]*
+**[Daniel 8:23-25](/bible/daniel/8#v23)**  *[[1:29:11](https://www.youtube.com/watch?v=JLhHPemmiSk&t=5351s)]*
 
 > <sup>[23](/bible/daniel/8#v23)</sup> And in the latter time of their kingdom, when the transgressors are come to the full, a king of fierce countenance, and understanding dark sentences, shall stand up.
 
@@ -503,7 +503,7 @@ Reading from an on-screen note on Mars · read by Captain Uri  *[[1:18:00](https
 
 <div class="reading">
 
-Reading from a search on Che Guevara and the Congo  *[[1:37:35](https://www.youtube.com/watch?v=JLhHPemmiSk&t=5855s)]*
+Reading from a search on Che Guevara and the Congo  *[[1:37:40](https://www.youtube.com/watch?v=JLhHPemmiSk&t=5860s)]*
 
 > Guevara left Cuba in 1965 to ferment continental revolutions across Africa and South America, first unsuccessfully in Congo-Kinshasa and later in Bolivia, where he was captured by CIA-assisted Bolivian forces and summarily executed.
 
@@ -522,7 +522,7 @@ Reading from a search on Che Guevara and the Congo  *[[1:37:35](https://www.yout
 
     The beast was like unto a leopard: attributes of the Greeks. His feet were as the feet of a bear: ancient Persia and Media. His mouth as the mouth of a lion: ancient Babylon. And the dragon gave him his power, and his seat, and great authority: Satan gave this man power to rule. Who is that? Starting with the United States of America, followed by Britain, France, Germany, Russia, all these empires today.
 
-**[Matthew 24:21-27](/bible/matthew/24#v21)**  *[[1:41:31](https://www.youtube.com/watch?v=JLhHPemmiSk&t=6091s)]*
+**[Matthew 24:21-27](/bible/matthew/24#v21)**  *[[1:41:42](https://www.youtube.com/watch?v=JLhHPemmiSk&t=6102s)]*
 
 > <sup>[21](/bible/matthew/24#v21)</sup> For then shall be great tribulation, such as was not since the beginning of the world to this time, no, nor ever shall be.
 
@@ -615,7 +615,7 @@ Reading from a news article on the Euphrates  *[[1:53:30](https://www.youtube.co
 - The Pharisees said, This fellow doth not cast out devils, but by Beelzebub the prince of the devils. When you look up Beelzebub it says lord of the flies.
 - Video played in class arguing that the other name for Allah, the god of Muhammad, is Beelzebub, the lord of the flies, originally a Philistine god; the video went through hadiths on purification and verses of the Quran to argue that Muhammad was a false prophet and that Muslims are unknowingly worshiping a man rather than the Son of God. And they call Christ the lord of the flies.
 
-**[Jeremiah 3:1-3](/bible/jeremiah/3#v1)**  *[[2:01:39](https://www.youtube.com/watch?v=JLhHPemmiSk&t=7299s)]*
+**[Jeremiah 3:1-3](/bible/jeremiah/3#v1)**  *[[2:01:44](https://www.youtube.com/watch?v=JLhHPemmiSk&t=7304s)]*
 
 - If a man put away his wife, and she go from him, and become another man's, shall he return unto her again? The law is Deuteronomy 24:3, write that down. But thou hast played the harlot with many lovers; yet return again to me, saith the Lord: the Israelites played the harlot with many nations, but the Lord says return to me.
 
@@ -731,7 +731,7 @@ Reading from a page on what Arab countries are still selling slaves · read by C
 
 </div>
 
-**[Acts 15:5](/bible/acts/15#v5)**  *[[2:19:58](https://www.youtube.com/watch?v=JLhHPemmiSk&t=8398s)]*
+**[Acts 15:5](/bible/acts/15#v5)**  *[[2:20:00](https://www.youtube.com/watch?v=JLhHPemmiSk&t=8400s)]*
 
 > <sup>[5](/bible/acts/15#v5)</sup> But there rose up certain of the sect of the Pharisees which believed, saying, That it was needful to circumcise them, and to command them to keep the law of Moses.
 
@@ -759,7 +759,7 @@ Reading from *The Times of Israel*  *[[2:20:33](https://www.youtube.com/watch?v=
 
 <div class="reading">
 
-Reading from *The Times of Israel*  *[[2:21:26](https://www.youtube.com/watch?v=JLhHPemmiSk&t=8486s)]*
+Reading from *The Times of Israel*  *[[2:21:28](https://www.youtube.com/watch?v=JLhHPemmiSk&t=8488s)]*
 
 > Ethiopian women claim Israel forced them to use birth control before letting them immigrate.
 >
@@ -800,7 +800,7 @@ Reading from *The Jewish Onslaught: Dispatches from the Wellesley Battlefront* b
 
 <div class="reading">
 
-Reading from *The Jewish Onslaught: Dispatches from the Wellesley Battlefront* by Tony Martin, inside the book  *[[2:26:23](https://www.youtube.com/watch?v=JLhHPemmiSk&t=8783s)]*
+Reading from *The Jewish Onslaught: Dispatches from the Wellesley Battlefront* by Tony Martin, inside the book  *[[2:26:26](https://www.youtube.com/watch?v=JLhHPemmiSk&t=8786s)]*
 
 > Black solidarity. The solidarity and support of the African-American population has been very gratifying. If out of evil cometh good, then the Jewish onslaught has had its unintended results. Defense against Jewish extremism has brought together nationalists and socialists, middle and working classes, faculty and students.
 
@@ -874,7 +874,7 @@ Reading from *The Jewish Onslaught: Dispatches from the Wellesley Battlefront* b
 
 <div class="reading">
 
-Reading from *The Critical Review, or Annals of Literature* by a Society of Gentlemen, volume the 57th, written in 1783  *[[2:38:54](https://www.youtube.com/watch?v=JLhHPemmiSk&t=9534s)]*
+Reading from *The Critical Review, or Annals of Literature* by a Society of Gentlemen, volume the 57th, written in 1783  *[[2:39:12](https://www.youtube.com/watch?v=JLhHPemmiSk&t=9552s)]*
 
 > Pope Nicholas V, in that famous bull by which he granted the unknown world to the Portuguese and Spaniards, expressly permitted and ordered the Christians to reduce all infidels into slavery,
 
@@ -918,7 +918,7 @@ Reading from the next book shown, on the Portuguese in Africa  *[[2:40:45](https
 
 <div class="reading">
 
-Reading from *The Rise of Christendom*, written in 1890 by Edwin Johnson  *[[2:42:09](https://www.youtube.com/watch?v=JLhHPemmiSk&t=9729s)]*
+Reading from *The Rise of Christendom*, written in 1890 by Edwin Johnson  *[[2:42:18](https://www.youtube.com/watch?v=JLhHPemmiSk&t=9738s)]*
 
 > Again, Idumean is used for Jewish.
 
@@ -940,7 +940,7 @@ Reading from *The Rise of Christendom*, written in 1890 by Edwin Johnson  *[[2:4
 
 - Video played in class touring the Abrahamic Family House in the UAE: a church, a mosque, and a synagogue standing side by side, opened in 2023 to honor the shared values of Islam, Christianity, and Judaism. One thing all three of those religions have in common: they enslaved and destroyed our people. And now they are all trying to get together; it goes right back to what Nimrod did, trying to bring everybody together as one.
 
-**[Mark 4:16-17](/bible/mark/4#v16)**  *[[2:46:36](https://www.youtube.com/watch?v=JLhHPemmiSk&t=9996s)]*
+**[Mark 4:16-17](/bible/mark/4#v16)**  *[[2:46:37](https://www.youtube.com/watch?v=JLhHPemmiSk&t=9997s)]*
 
 > <sup>[16](/bible/mark/4#v16)</sup> And these are they likewise which are sown on stony ground; who, when they have heard the word, immediately receive it with gladness;
 >
@@ -955,7 +955,7 @@ Reading from *The Rise of Christendom*, written in 1890 by Edwin Johnson  *[[2:4
 
     Then shall they deliver you up to be afflicted, and shall kill you: and ye shall be hated of all nations for my name's sake. And then shall many be offended, and shall betray one another, and shall hate one another.
 
-**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[2:47:55](https://www.youtube.com/watch?v=JLhHPemmiSk&t=10075s)]*
+**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[2:47:57](https://www.youtube.com/watch?v=JLhHPemmiSk&t=10077s)]*
 
 > <sup>[1](/bible/1-timothy/4#v1)</sup> Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;
 
@@ -975,13 +975,13 @@ Reading from *The Rise of Christendom*, written in 1890 by Edwin Johnson  *[[2:4
 
     Thy righteousness is an everlasting righteousness, and thy law is the truth. That is the truth these religions would have you depart from.
 
-**[2 Esdras 11:1](/bible/2-esdras/11#v1)**  *[[2:50:56](https://www.youtube.com/watch?v=JLhHPemmiSk&t=10256s)]*
+**[2 Esdras 11:1](/bible/2-esdras/11#v1)**  *[[2:50:58](https://www.youtube.com/watch?v=JLhHPemmiSk&t=10258s)]*
 
 > <sup>[1](/bible/2-esdras/11#v1)</sup> Then saw I a dream, and, behold, there came up from the sea an eagle, which had twelve feathered wings, and three heads.
 
 - Then saw I a dream, and, behold, there came up from the sea an eagle, which had twelve feathered wings, and three heads.
 
-**[2 Esdras 12:11](/bible/2-esdras/12#v11)**  *[[2:51:36](https://www.youtube.com/watch?v=JLhHPemmiSk&t=10296s)]*
+**[2 Esdras 12:11](/bible/2-esdras/12#v11)**  *[[2:51:33](https://www.youtube.com/watch?v=JLhHPemmiSk&t=10293s)]*
 
 > <sup>[11](/bible/2-esdras/12#v11)</sup> The eagle, whom thou sawest come up from the sea, is the kingdom which was seen in the vision of thy brother Daniel.
 
@@ -1015,7 +1015,7 @@ Reading from *The Rise of Christendom*, written in 1890 by Edwin Johnson  *[[2:4
 
     Who opposeth and exalteth himself above all that is called God, or that is worshipped; so that he as God sitteth in the temple of God, shewing himself that he is God. This is the same wording as Daniel: it is identifying the false prophet in the last days.
 
-**[Wisdom of Solomon 14:12-17, 27](/bible/wisdom-of-solomon/14#v12)**  *[[2:55:49](https://www.youtube.com/watch?v=JLhHPemmiSk&t=10549s)]*
+**[Wisdom of Solomon 14:12-17, 27](/bible/wisdom-of-solomon/14#v12)**  *[[2:55:53](https://www.youtube.com/watch?v=JLhHPemmiSk&t=10553s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/14#v12)</sup> For the devising of idols was the beginning of spiritual fornication, and the invention of them the corruption of life.
 >
@@ -1064,7 +1064,7 @@ Reading from a search on Pope Alexander VI and Caesar Borgia  *[[2:58:00](https:
 
 <div class="reading">
 
-Reading from *The Pillory: The Tale of the Borgia Pope in Nine Crowded Chapters* by John Bond  *[[3:00:00](https://www.youtube.com/watch?v=JLhHPemmiSk&t=10800s)]*
+Reading from *The Pillory: The Tale of the Borgia Pope in Nine Crowded Chapters* by John Bond  *[[3:00:17](https://www.youtube.com/watch?v=JLhHPemmiSk&t=10817s)]*
 
 > Bust of the Savior posed for by Caesar Borgia.
 
@@ -1091,7 +1091,7 @@ Reading from *The Pillory: The Tale of the Borgia Pope in Nine Crowded Chapters*
 
     He opened his mouth in blasphemy against God: the white man set himself up as God and went against all God's laws; this is the function of the Roman Catholic Church. It was given unto him to make war with the saints, and to overcome them: Spain and Portugal made war against the saints of God and overcame us in slavery. And power was given him over all kindreds, and tongues, and nations: and all that dwell upon the earth shall worship him.
 
-**[Daniel 7:25](/bible/daniel/7#v25)**  *[[3:03:40](https://www.youtube.com/watch?v=JLhHPemmiSk&t=11020s)]*
+**[Daniel 7:25](/bible/daniel/7#v25)**  *[[3:03:42](https://www.youtube.com/watch?v=JLhHPemmiSk&t=11022s)]*
 
 > <sup>[25](/bible/daniel/7#v25)</sup> And he shall speak great words against the most High, and shall wear out the saints of the most High, and think to change times and laws: and they shall be given into his hand until a time and times and the dividing of time.
 
@@ -1189,13 +1189,13 @@ Reading from an on-screen page, "Origin of Month Names" · read by Captain Uri  
 
 </div>
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[3:15:05](https://www.youtube.com/watch?v=JLhHPemmiSk&t=11705s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[3:15:21](https://www.youtube.com/watch?v=JLhHPemmiSk&t=11721s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
 - Revelation 11:11 is explaining a time, times, and the dividing of time: after three days and an half.
 
-**[Revelation 12:6, 14](/bible/revelation/12#v6)**  *[[3:15:29](https://www.youtube.com/watch?v=JLhHPemmiSk&t=11729s)]*
+**[Revelation 12:6, 14](/bible/revelation/12#v6)**  *[[3:15:41](https://www.youtube.com/watch?v=JLhHPemmiSk&t=11741s)]*
 
 > <sup>[6](/bible/revelation/12#v6)</sup> And the woman fled into the wilderness, where she hath a place prepared of God, that they should feed her there a thousand two hundred and threescore days.
 >
@@ -1210,13 +1210,13 @@ Reading from an on-screen page, "Origin of Month Names" · read by Captain Uri  
 
     Therefore shalt thou serve thine enemies, in hunger, and in thirst, and in nakedness, and in want of all things. Moses used the word enemies; John the revelator called him the serpent. They prophesied the same history: if you want food, water, clothing, education, or medicine, you have to go to your enemies, and he shall put a yoke of iron upon thy neck.
 
-**[Romans 11:1](/bible/romans/11#v1)**  *[[3:18:07](https://www.youtube.com/watch?v=JLhHPemmiSk&t=11887s)]*
+**[Romans 11:1](/bible/romans/11#v1)**  *[[3:18:09](https://www.youtube.com/watch?v=JLhHPemmiSk&t=11889s)]*
 
 > <sup>[1](/bible/romans/11#v1)</sup> I say then, Hath God cast away his people? God forbid. For I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin.
 
 - With all this, they have something called Christian dispensationalism, or replacement theology: that God's people are done away with. I say then, Hath God cast away his people? God forbid. Paul was dealing with that back then. For I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin: Paul was proving the Israelites were not done away with.
 
-**[Jeremiah 31:31-37](/bible/jeremiah/31#v31)**  *[[3:18:39](https://www.youtube.com/watch?v=JLhHPemmiSk&t=11919s)]*
+**[Jeremiah 31:31-37](/bible/jeremiah/31#v31)**  *[[3:18:41](https://www.youtube.com/watch?v=JLhHPemmiSk&t=11921s)]*
 
 - Behold, the days come, saith the Lord, that I will make a new covenant with the house of Israel, and with the house of Judah. The new covenant has nothing to do with all nations; just as the old covenant, it is only for the twelve tribes of Israel.
 
@@ -1242,7 +1242,7 @@ Reading from an on-screen page, "Origin of Month Names" · read by Captain Uri  
 >
 > <sup>[37](/bible/jeremiah/31#v37)</sup> Thus saith the Lord; If heaven above can be measured, and the foundations of the earth searched out beneath, I will also cast off all the seed of Israel for all that they have done, saith the Lord.
 
-**[Jeremiah 33:23-26](/bible/jeremiah/33#v23)**  *[[3:21:17](https://www.youtube.com/watch?v=JLhHPemmiSk&t=12077s)]*
+**[Jeremiah 33:23-26](/bible/jeremiah/33#v23)**  *[[3:21:30](https://www.youtube.com/watch?v=JLhHPemmiSk&t=12090s)]*
 
 > <sup>[23](/bible/jeremiah/33#v23)</sup> Moreover the word of the Lord came to Jeremiah, saying,
 >

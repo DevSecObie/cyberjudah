@@ -54,7 +54,7 @@ There has been, throughout the congregation, in recent reports, a foul spirit of
 
     They are cured with his word. That's why Christ said, I came for the sick, and I'm going to give them my word so they can be healed and cured.
 
-**[Proverbs 21:2-3](/bible/proverbs/21#v2)**  *[[20:12](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=1212s)]*
+**[Proverbs 21:2-3](/bible/proverbs/21#v2)**  *[[20:16](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=1216s)]*
 
 > <sup>[2](/bible/proverbs/21#v2)</sup> Every way of a man is right in his own eyes: but the Lord pondereth the hearts.
 
@@ -70,7 +70,7 @@ There has been, throughout the congregation, in recent reports, a foul spirit of
 
 > <sup>[3](/bible/proverbs/21#v3)</sup> To do justice and judgment is more acceptable to the Lord than sacrifice.
 
-**[1 Corinthians 15:22-26](/bible/1-corinthians/15#v22)**  *[[26:06](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=1566s)]*
+**[1 Corinthians 15:22-26](/bible/1-corinthians/15#v22)**  *[[26:10](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=1570s)]*
 
 - As in Adam all die, even so in Christ shall all be made alive. Prior to this truth we were not spiritually alive; we were dead, following the course of this world.
 
@@ -103,7 +103,7 @@ There has been, throughout the congregation, in recent reports, a foul spirit of
 - Flesh and blood cannot inherit the kingdom of God; neither doth corruption inherit incorruption. This corruptible must put on incorruption: when this corruptible man puts on incorruption, he's walking in the laws of God. Then shall be brought to pass the saying, death is swallowed up in victory.
 - Do not be deceived into thinking we can continue the way we are and the Lord is just going to overlook it in that day. What we do in this body, we answer for. Everything is going to be brought into judgment. So let's stack up good fruits toward God; it's a level of insanity to think anything different. There will be weeping and gnashing of teeth.
 
-**[Ecclesiasticus 9:8](/bible/sirach/9#v8)**  *[[31:47](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=1907s)]*
+**[Ecclesiasticus 9:8](/bible/sirach/9#v8)**  *[[31:51](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=1911s)]*
 
 > <sup>[8](/bible/sirach/9#v8)</sup> Turn away thine eye from a beautiful woman, and look not upon another’s beauty; for many have been deceived by the beauty of a woman; for herewith love is kindled as a fire.
 
@@ -117,7 +117,7 @@ There has been, throughout the congregation, in recent reports, a foul spirit of
 
     Choosing rather to suffer affliction with the people of God, than to enjoy the pleasures of sin for a season. That pleasure is just for a season, and you're going to pay the price for it. Your mind has convinced you it is pleasure because you've made an agreement with your eyes to continue looking. That's what got David caught up: he did not look away, and it brought all the other problems that came with it.
 
-**[Job 31:1-11](/bible/job/31#v1)**  *[[37:02](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=2222s)]*
+**[Job 31:1-11](/bible/job/31#v1)**  *[[38:30](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=2310s)]*
 
 > <sup>[1](/bible/job/31#v1)</sup> I made a covenant with mine eyes; why then should I think upon a maid?
 >
@@ -165,7 +165,7 @@ There has been, throughout the congregation, in recent reports, a foul spirit of
 
 - Cautionary reports read to the school: a brother put out of the body for fornication downloaded a dating app while under judgment and discovered mid-date that the woman had just visited IUIC; his secret found him out and he called to confess. A 12 year old in the youth ministry was exposed when the images he had been viewing were shared to the youth channels; at 12 years old, that tells you about the checks and balances in that house. Watch your children; we have a responsibility to guide them. And a teenager brought before leadership over unclean viewing habits said plainly he did not want to change. Sidebar for the young people: the internet is a trap, and it isn't only porn. YouTube shorts and endless scrolling are brain rot: fifteen second clips training your mind to a short attention span, always hunting a quick dopamine hit, so you can't read a book or watch anything to the end. If you can finish a book even through the parts that aren't exciting, you endured. You're being trained out of the spirit of endurance, and in this truth there will be times when things are not at 100 percent and you have to endure. Satan is playing on a high level.
 
-**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[1:02:40](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=3760s)]*
+**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[1:02:42](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=3762s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/4#v12)</sup> For the bewitching of naughtiness doth obscure things that are honest; and the wandering of concupiscence doth undermine the simple mind.
 
@@ -180,13 +180,13 @@ Reading from a definition of bewitching  *[[1:03:22](https://www.youtube.com/wat
 
 </div>
 
-**[Judith 16:9](/bible/judith/16#v9)**  *[[1:04:53](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=3893s)]*
+**[Judith 16:9](/bible/judith/16#v9)**  *[[1:04:56](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=3896s)]*
 
 > <sup>[9](/bible/judith/16#v9)</sup> Her sandals ravished his eyes, her beauty took his mind prisoner, and the fauchion passed through his neck.
 
 - Her sandals ravished his eyes, her beauty took his mind prisoner, and the fauchion passed through his neck. Because his heart was so full of lust, even her shoes ravished his eyes. Her beauty took his mind prisoner: he had no self-control left, and he got killed behind it. That was the point.
 
-**[James 1:12-16](/bible/james/1#v12)**  *[[1:06:53](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=4013s)]*
+**[James 1:12-16](/bible/james/1#v12)**  *[[1:06:56](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=4016s)]*
 
 > <sup>[12](/bible/james/1#v12)</sup> Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.
 
@@ -208,7 +208,7 @@ Reading from a definition of bewitching  *[[1:03:22](https://www.youtube.com/wat
 >
 > <sup>[16](/bible/james/1#v16)</sup> Do not err, my beloved brethren.
 
-**[James 1:20-27](/bible/james/1#v20)**  *[[1:12:18](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=4338s)]*
+**[James 1:20-27](/bible/james/1#v20)**  *[[1:12:19](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=4339s)]*
 
 > <sup>[20](/bible/james/1#v20)</sup> For the wrath of man worketh not the righteousness of God.
 >
@@ -260,7 +260,7 @@ Reading from a definition of engrafted  *[[1:14:00](https://www.youtube.com/watc
 
 </div>
 
-**[Wisdom of Solomon 9:14-15](/bible/wisdom-of-solomon/9#v14)**  *[[1:22:05](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=4925s)]*
+**[Wisdom of Solomon 9:14-15](/bible/wisdom-of-solomon/9#v14)**  *[[1:22:24](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=4944s)]*
 
 > <sup>[14](/bible/wisdom-of-solomon/9#v14)</sup> For the thoughts of mortal men are miserable, and our devices are but uncertain.
 >
@@ -269,14 +269,14 @@ Reading from a definition of engrafted  *[[1:14:00](https://www.youtube.com/watc
 - For the corruptible body presseth down the soul, and the earthy tabernacle weigheth down the mind that museth upon many things. The corruptible body is at war with your spiritual soul. The only way to have a real chance of defeating it is for the word of God to be engrafted in us. You're supposed to be in that book regularly.
 - It is nearly impossible to be studying this book every day, really applying it, and go straight from that into sinning. And it's very difficult to go from sinning back into that book. Wherever your love is, that's where you're going to dwell. The path to fornication generally leads from this book being kept closed: you're not reading your four chapters, you slowly wander away, and then it's a battle to claw back, because you're bound by your own sins, like Proverbs 5:22 says.
 
-**[Ecclesiasticus 9:12](/bible/sirach/9#v12)**  *[[1:24:44](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=5084s)]*
+**[Ecclesiasticus 9:12](/bible/sirach/9#v12)**  *[[1:24:46](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=5086s)]*
 
 > <sup>[12](/bible/sirach/9#v12)</sup> Delight not in the thing that the ungodly have pleasure in; but remember they shall not go unpunished unto their grave.
 
 - Delight not in the thing that the ungodly have pleasure in. You have to ask yourself: why am I delighted to entertain something that is evil?
 - But remember they shall not go unpunished unto their grave. Remember there is a punishment. You will not go unpunished if you find pleasure in sin.
 
-**[Proverbs 23:17-19](/bible/proverbs/23#v17)**  *[[1:25:53](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=5153s)]*
+**[Proverbs 23:17-19](/bible/proverbs/23#v17)**  *[[1:25:59](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=5159s)]*
 
 > <sup>[17](/bible/proverbs/23#v17)</sup> Let not thine heart envy sinners: but be thou in the fear of the Lord all the day long.
 >
@@ -293,7 +293,7 @@ Reading from a definition of engrafted  *[[1:14:00](https://www.youtube.com/watc
 
     Thine eyes shall behold strange women, and thine heart shall utter perverse things. Your eye is connected to your mind, and your mind is connected to your mouth. You see, you entertain, then you begin to talk: let me get your number. Out of the abundance of the heart the mouth speaketh. Eye, mind, mouth: no control, and then you're caught up.
 
-**[1 Corinthians 10:12-15](/bible/1-corinthians/10#v12)**  *[[1:29:25](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=5365s)]*
+**[1 Corinthians 10:12-15](/bible/1-corinthians/10#v12)**  *[[1:30:17](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=5417s)]*
 
 - Let him that thinketh he standeth take heed lest he fall. A man is wise in his own eyes; walk circumspectly.
 
@@ -313,7 +313,7 @@ Reading from a definition of engrafted  *[[1:14:00](https://www.youtube.com/watc
 >
 > <sup>[15](/bible/1-corinthians/10#v15)</sup> I speak as to wise men; judge ye what I say.
 
-**[James 1:2-5](/bible/james/1#v2)**  *[[1:33:37](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=5617s)]*
+**[James 1:2-5](/bible/james/1#v2)**  *[[1:33:38](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=5618s)]*
 
 > <sup>[2](/bible/james/1#v2)</sup> My brethren, count it all joy when ye fall into divers temptations;
 >
@@ -336,7 +336,7 @@ Reading from a definition of engrafted  *[[1:14:00](https://www.youtube.com/watc
 
 > <sup>[24](/bible/psalms/139#v24)</sup> And see if there be any wicked way in me, and lead me in the way everlasting.
 
-**[James 1:18-19](/bible/james/1#v18)**  *[[1:37:57](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=5877s)]*
+**[James 1:18-19](/bible/james/1#v18)**  *[[1:39:11](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=5951s)]*
 
 > <sup>[18](/bible/james/1#v18)</sup> Of his own will begat he us with the word of truth, that we should be a kind of firstfruits of his creatures.
 >
@@ -345,7 +345,7 @@ Reading from a definition of engrafted  *[[1:14:00](https://www.youtube.com/watc
 - Let every man be swift to hear, slow to speak, slow to wrath. If you're listening, you're not talking, you're not making excuses, and you're fixing yourself. Don't get mad when you hear it.
 - Of his own will begat he us with the word of truth, that we should be a kind of firstfruits of his creatures. As you get right, you're removing the spots, because that's what we have to become to God: firstfruits, without spot, without blemish. We fix it on this end; this is the playing field. If you're brought under subjection of something you can't control, and it's not the word of God engrafted in you, then this isn't for you, and that goes for lust, hatred, whatever the sin is.
 
-**[Wisdom of Solomon 7:25-30](/bible/wisdom-of-solomon/7#v25)**  *[[1:40:23](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=6023s)]*
+**[Wisdom of Solomon 7:25-30](/bible/wisdom-of-solomon/7#v25)**  *[[1:40:35](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=6035s)]*
 
 - It's not impossible, but we need the spirit of Christ. For she is the breath of the power of God, and a pure influence flowing from the glory of the Almighty: therefore can no defiled thing fall into her. She is the unspotted mirror of the power of God, and the image of his goodness; we follow Christ's example, who did no sin.
 
@@ -365,7 +365,7 @@ Reading from a definition of engrafted  *[[1:14:00](https://www.youtube.com/watc
 >
 > <sup>[30](/bible/wisdom-of-solomon/7#v30)</sup> For after this cometh night: but vice shall not prevail against wisdom.
 
-**[Romans 6:23](/bible/romans/6#v23)**  *[[1:43:06](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=6186s)]*
+**[Romans 6:23](/bible/romans/6#v23)**  *[[1:43:21](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=6201s)]*
 
 > <sup>[23](/bible/romans/6#v23)</sup> For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord.
 
@@ -427,7 +427,7 @@ Reading from a definition of wiles  *[[1:54:22](https://www.youtube.com/watch?v=
 
 </div>
 
-**[Numbers 25:1-3](/bible/numbers/25#v1)**  *[[2:01:24](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=7284s)]*
+**[Numbers 25:1-3](/bible/numbers/25#v1)**  *[[2:01:27](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=7287s)]*
 
 > <sup>[1](/bible/numbers/25#v1)</sup> And Israel abode in Shittim, and the people began to commit whoredom with the daughters of Moab.
 >
@@ -443,7 +443,7 @@ Reading from a definition of wiles  *[[1:54:22](https://www.youtube.com/watch?v=
 
     For they vex you with their wiles, wherewith they have beguiled you in the matter of Peor. They knew: we have to get these people to sin against their God. So they used this stratagem to move them away from God. That was the popular plan.
 
-**[Psalms 83:1-5](/bible/psalms/83#v1)**  *[[2:05:02](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=7502s)]*
+**[Psalms 83:1-5](/bible/psalms/83#v1)**  *[[2:05:05](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=7505s)]*
 
 > <sup>[1](/bible/psalms/83#v1)</sup> Keep not thou silence, O God: hold not thy peace, and be not still, O God.
 >
@@ -467,14 +467,14 @@ Reading from a definition of wiles  *[[1:54:22](https://www.youtube.com/watch?v=
 >
 > <sup>[5](/bible/psalms/83#v5)</sup> For they have consulted together with one consent: they are confederate against thee:
 
-**[Numbers 31:16](/bible/numbers/31#v16)**  *[[2:09:26](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=7766s)]*
+**[Numbers 31:16](/bible/numbers/31#v16)**  *[[2:09:29](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=7769s)]*
 
 > <sup>[16](/bible/numbers/31#v16)</sup> Behold, these caused the children of Israel, through the counsel of Balaam, to commit trespass against the Lord in the matter of Peor, and there was a plague among the congregation of the Lord.
 
 - These caused the children of Israel, through the counsel of Balaam, to commit trespass against the Lord in the matter of Peor. The Lord would not allow Balaam to curse us, but Balaam told Balak: I can't curse them, but I can tell you how to make them fall. How? Whoredom.
 - As long as we continue in whoredom, with this porn or whatever people are doing, you will not build healthy marriages. Without healthy marriages you don't produce spiritually healthy children, and the generational curses keep going. Our strength is to come back to the laws of God: that unifies husbands and wives, the children come up in the right frame of mind, prepared to marry other believers' children, and a nation comes back. Stay controlled by lust, and the nation stays dysfunctional.
 
-**[Judges 16:1-6](/bible/judges/16#v1)**  *[[2:17:27](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=8247s)]*
+**[Judges 16:1-6](/bible/judges/16#v1)**  *[[2:17:29](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=8249s)]*
 
 > <sup>[1](/bible/judges/16#v1)</sup> Then went Samson to Gaza, and saw there an harlot, and went in unto her.
 >
@@ -491,7 +491,7 @@ Reading from a definition of wiles  *[[1:54:22](https://www.youtube.com/watch?v=
 - The lords of the Philistines came unto Delilah and said, entice him, and see wherein his great strength lieth, and by what means we may prevail against him. The weapon they used against Samson was his weakness for sex. That was his weakness, so that was the weapon.
 - Brothers in particular: everything you do online is recorded; there is a file on whatever you're looking at. The enemy can read your appetites off your own scrolling and dispatch temptation tailored exactly to your taste, and you'll think she was sent from heaven when it's the oldest infiltration trick there is. Then you're pouring out all your business to her. Be sober, be vigilant.
 
-**[Judith 5:20-21](/bible/judith/5#v20)**  *[[2:20:16](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=8416s)]*
+**[Judith 5:20-21](/bible/judith/5#v20)**  *[[2:20:24](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=8424s)]*
 
 > <sup>[20](/bible/judith/5#v20)</sup> Now therefore, my lord and governor, if there be any error against this people, and they sin against their God, let us consider that this shall be their ruin, and let us go up, and we shall overcome them.
 >
@@ -521,7 +521,7 @@ Reading from a definition of wiles  *[[1:54:22](https://www.youtube.com/watch?v=
 
 <div class="reading">
 
-Reading from the caption on a video put up on the screen  *[[2:24:54](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=8694s)]*
+Reading from the caption on a video put up on the screen  *[[2:24:56](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=8696s)]*
 
 > Lizzo drops new song featuring Sexyy Red with the lyrics saying the world would be boring as … without hoes.
 
@@ -535,14 +535,14 @@ Reading from the caption on a video put up on the screen  *[[2:24:54](https://ww
 
 </div>
 
-**[Genesis 6:5](/bible/genesis/6#v5)**  *[[2:26:15](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=8775s)]*
+**[Genesis 6:5](/bible/genesis/6#v5)**  *[[2:26:20](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=8780s)]*
 
 > <sup>[5](/bible/genesis/6#v5)</sup> And God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.
 
 - God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually. What happened when God saw that? It grieved him, and he flooded the whole earth.
 - Today the people have no shame. The enemy gives riches to a few to destroy the rest, and that music only sells because the minds of the people have already been changed to entertain it. It's flipped so far that an honorable sister gets mocked as a pick me. Somebody picked you to marry you; that's good. The alternative the music is selling is to be used up every weekend and thrown away.
 
-**[Proverbs 23:26-29](/bible/proverbs/23#v26)**  *[[2:28:18](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=8898s)]*
+**[Proverbs 23:26-29](/bible/proverbs/23#v26)**  *[[2:28:19](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=8899s)]*
 
 > <sup>[26](/bible/proverbs/23#v26)</sup> My son, give me thine heart, and let thine eyes observe my ways.
 >
@@ -556,7 +556,7 @@ Reading from the caption on a video put up on the screen  *[[2:24:54](https://ww
 - She also lieth in wait as for a prey. A prey is a weak animal that cannot defend itself; the prey here is a weak-minded man. A man who knows a woman's lifestyle is full of disease and still runs to her is prey. And she increaseth the transgressors among men: she's stacking them up.
 - So the question is: what do you want? You're telling me you want pleasure now? Fine. You're going to get regret later. You're going to pay.
 
-**[Susanna 1:8-9](/bible/susanna/1#v8)**  *[[2:31:15](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=9075s)]*
+**[Susanna 1:8-9](/bible/susanna/1#v8)**  *[[2:31:17](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=9077s)]*
 
 > <sup>[8](/bible/susanna/1#v8)</sup> And the two elders saw her going in every day, and walking; so that their lust was inflamed toward her.
 >
@@ -566,7 +566,7 @@ Reading from the caption on a video put up on the screen  *[[2:24:54](https://ww
 - They turned their eyes away from God. We just read: give me thine heart, turn your eyes this way. They said no, I'm going this way. Well, then that's your god. They would not remember judgment because they were inflamed; they were enticed, like James says, drawn away and enticed.
 - Back to Ecclesiasticus 9:8: love is kindled as a fire. To kindle is to blow on it. It starts as a little ember, and you keep nurturing it by entertaining the thoughts day in and day out, never turning your head, until it becomes inflamed. That's exactly what these two elders did at that man's house, and lust made two old judges into conspirators.
 
-**[Ecclesiasticus 18:30-31](/bible/sirach/18#v30)**  *[[2:37:39](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=9459s)]*
+**[Ecclesiasticus 18:30-31](/bible/sirach/18#v30)**  *[[2:37:40](https://www.youtube.com/watch?v=LmS2WNcC-Rk&t=9460s)]*
 
 > <sup>[30](/bible/sirach/18#v30)</sup> Go not after thy lusts, but refrain thyself from thine appetites.
 >

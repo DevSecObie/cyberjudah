@@ -109,7 +109,7 @@ Reading from a definition of perdition  *[[44:38](https://www.youtube.com/watch?
 
 </div>
 
-**[Revelation 17:8-11](/bible/revelation/17#v8)**  *[[45:16](https://www.youtube.com/watch?v=ND_RbWngH9I&t=2716s)]*
+**[Revelation 17:8-11](/bible/revelation/17#v8)**  *[[45:29](https://www.youtube.com/watch?v=ND_RbWngH9I&t=2729s)]*
 
 - The beast that thou sawest was, in his vision, and is not, currently in existence, and shall ascend out of the bottomless pit: shall ascend out of Europe. The bottomless pit is Europe, where they have very little natural resources. And go into perdition: so there's a country, a nation, a kingdom on earth destined to go into perdition. This ties in with the man of sin, the son of perdition.
 
@@ -125,7 +125,7 @@ Reading from a definition of perdition  *[[44:38](https://www.youtube.com/watch?
 
 > <sup>[11](/bible/revelation/17#v11)</sup> And the beast that was, and is not, even he is the eighth, and is of the seven, and goeth into perdition.
 
-**[Romans 9:13-22](/bible/romans/9#v13)**  *[[46:28](https://www.youtube.com/watch?v=ND_RbWngH9I&t=2788s)]*
+**[Romans 9:13-22](/bible/romans/9#v13)**  *[[48:34](https://www.youtube.com/watch?v=ND_RbWngH9I&t=2914s)]*
 
 - The vessels, or the people, of wrath fitted, which means created, to destruction. Who's that talking about? Verse 13: Jacob have I loved, but Esau have I hated. Paul is addressing Esau. He's telling the Israelites in Rome, remember Esau. Why did he just say Rome? Because these letters were read when they traveled; Rome had checkpoints where they read all your letters and you could not speak any ill against Rome. So they said, all right, we won't say Rome, we'll say Esau.
 
@@ -184,7 +184,7 @@ Reading from a definition of perdition  *[[44:38](https://www.youtube.com/watch?
 
 > <sup>[22](/bible/romans/9#v22)</sup> What if God, willing to shew his wrath, and to make his power known, endured with much longsuffering the vessels of wrath fitted to destruction:
 
-**[Psalms 50:16-21](/bible/psalms/50#v16)**  *[[59:28](https://www.youtube.com/watch?v=ND_RbWngH9I&t=3568s)]*
+**[Psalms 50:16-21](/bible/psalms/50#v16)**  *[[59:53](https://www.youtube.com/watch?v=ND_RbWngH9I&t=3593s)]*
 
 - But unto the wicked God saith, what hast thou to do to declare my statutes? The wicked took up the old covenant as Jewish; the wicked took up the new covenant as Christians. Notice the ones doing all the killing, they are Christians. Never forget that.
 
@@ -267,7 +267,7 @@ Reading from a fact-check article on Elizabeth Warren and Trump's bombings  *[[1
 
 <div class="reading">
 
-Reading from *Dr. William Smith's Dictionary of the Bible, comprising its antiquities, biography, geography, and natural history*, published 1890  *[[1:23:08](https://www.youtube.com/watch?v=ND_RbWngH9I&t=4988s)]*
+Reading from *Dr. William Smith's Dictionary of the Bible, comprising its antiquities, biography, geography, and natural history*, published 1890  *[[1:23:32](https://www.youtube.com/watch?v=ND_RbWngH9I&t=5012s)]*
 
 > I have several times shown that from Edom proceeded the kings who reigned in Italy,
 
@@ -313,7 +313,7 @@ Reading from *Dr. William Smith's Dictionary of the Bible*, read on  *[[1:25:27]
 
 <div class="reading">
 
-Reading from *Modern Judaism, or a brief account of the opinions, traditions, rites, and ceremonies of the Jews in modern times* by John Allen, published 1830  *[[1:26:23](https://www.youtube.com/watch?v=ND_RbWngH9I&t=5183s)]*
+Reading from *Modern Judaism, or a brief account of the opinions, traditions, rites, and ceremonies of the Jews in modern times* by John Allen, published 1830  *[[1:26:46](https://www.youtube.com/watch?v=ND_RbWngH9I&t=5206s)]*
 
 > First, that the descendants of Esau, the sworn enemies of the descendants of Jacob, even to the end of the world, were at first a small nation inhabiting Mount Seir
 
@@ -347,7 +347,7 @@ Reading from *Modern Judaism, or a brief account of the opinions, traditions, ri
 
 </div>
 
-**[2 Thessalonians 2:3-4](/bible/2-thessalonians/2#v3)**  *[[1:31:32](https://www.youtube.com/watch?v=ND_RbWngH9I&t=5492s)]*
+**[2 Thessalonians 2:3-4](/bible/2-thessalonians/2#v3)**  *[[1:31:35](https://www.youtube.com/watch?v=ND_RbWngH9I&t=5495s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 >
@@ -359,7 +359,7 @@ Reading from *Modern Judaism, or a brief account of the opinions, traditions, ri
 
 <div class="reading">
 
-Reading from *In the Pillory: The Tale of the Borgia Pope, in nine crowded chapters* by John Bond, European correspondent of the Fellowship Forum  *[[1:34:00](https://www.youtube.com/watch?v=ND_RbWngH9I&t=5640s)]*
+Reading from *In the Pillory: The Tale of the Borgia Pope, in nine crowded chapters* by John Bond, European correspondent of the Fellowship Forum  *[[1:34:16](https://www.youtube.com/watch?v=ND_RbWngH9I&t=5656s)]*
 
 > The original of this bust was found in the church of San Salvador in Onda, now destroyed. It is an open secret that Cesare Borgia, the son of Pope Alexander, had posed for it.
 
@@ -382,7 +382,7 @@ Reading from *In the Pillory: The Tale of the Borgia Pope, in nine crowded chapt
 
     The king shall do according to his will, and he shall exalt himself, and magnify himself above every god: this is saying the same thing we just read in Thessalonians.
 
-**[2 Thessalonians 2:5-7](/bible/2-thessalonians/2#v5)**  *[[1:41:20](https://www.youtube.com/watch?v=ND_RbWngH9I&t=6080s)]*
+**[2 Thessalonians 2:5-7](/bible/2-thessalonians/2#v5)**  *[[1:41:22](https://www.youtube.com/watch?v=ND_RbWngH9I&t=6082s)]*
 
 - Paul was always warning the disciples about the coming catastrophe, this man of sin. And now ye know what withholdeth: what's being withheld? The return of Christ. Why? Because the man of sin must totally be revealed. Israel already in captivity now.
 
@@ -402,7 +402,7 @@ Reading from *In the Pillory: The Tale of the Borgia Pope, in nine crowded chapt
 
     We went here because of the mystery of iniquity. Here it says Mystery, Babylon the Great: that's the nation, the kingdom of perdition. That's the United States of America, and everyone that follows her policies.
 
-**[Malachi 1:1-4](/bible/malachi/1#v1)**  *[[1:45:31](https://www.youtube.com/watch?v=ND_RbWngH9I&t=6331s)]*
+**[Malachi 1:1-4](/bible/malachi/1#v1)**  *[[1:46:21](https://www.youtube.com/watch?v=ND_RbWngH9I&t=6381s)]*
 
 > <sup>[1](/bible/malachi/1#v1)</sup> The burden of the word of the Lord to Israel by Malachi.
 >
@@ -466,7 +466,7 @@ Reading from a definition of renown  *[[1:52:25](https://www.youtube.com/watch?v
 
 </div>
 
-**[Hebrews 10:32-39](/bible/hebrews/10#v32)**  *[[1:53:48](https://www.youtube.com/watch?v=ND_RbWngH9I&t=6828s)]*
+**[Hebrews 10:32-39](/bible/hebrews/10#v32)**  *[[1:55:46](https://www.youtube.com/watch?v=ND_RbWngH9I&t=6946s)]*
 
 - Listen good: when they go into the gates of the nobles, there's always a consequence for revealing the devil. This white man has done so much evil and taught so much lies; he's hiding in this earth as the righteous, as Jews and Christians. So you think the devil is just going to sit there and let what he's been trying to hide for centuries come out? There's going to be consequences.
 
@@ -496,7 +496,7 @@ Reading from a definition of renown  *[[1:52:25](https://www.youtube.com/watch?v
 
 > <sup>[39](/bible/hebrews/10#v39)</sup> But we are not of them who draw back unto perdition; but of them that believe to the saving of the soul.
 
-**[2 Esdras 16:68-74](/bible/2-esdras/16#v68)**  *[[1:58:02](https://www.youtube.com/watch?v=ND_RbWngH9I&t=7082s)]*
+**[2 Esdras 16:68-74](/bible/2-esdras/16#v68)**  *[[1:59:53](https://www.youtube.com/watch?v=ND_RbWngH9I&t=7193s)]*
 
 > <sup>[68](/bible/2-esdras/16#v68)</sup> For, behold, the burning wrath of a great multitude is kindled over you, and they shall take away certain of you, and feed you, being idle, with things offered unto idols.
 
@@ -522,7 +522,7 @@ Reading from a definition of renown  *[[1:52:25](https://www.youtube.com/watch?v
 >
 > <sup>[74](/bible/2-esdras/16#v74)</sup> Hear, O ye my beloved, saith the Lord: behold, the days of trouble are at hand, but I will deliver you from the same.
 
-**[Philippians 1:27-30](/bible/philippians/1#v27)**  *[[2:02:08](https://www.youtube.com/watch?v=ND_RbWngH9I&t=7328s)]*
+**[Philippians 1:27-30](/bible/philippians/1#v27)**  *[[2:02:48](https://www.youtube.com/watch?v=ND_RbWngH9I&t=7368s)]*
 
 - Only let your conversation be as it becometh the gospel of Christ. The good news of Christ is that he died for the 12 tribes, he's going to deliver the Israelites and have the Israelites rule the planet. Guess what that's called? Treason. They got laws on the books now: you speak against Christianity or America, it falls under extremist laws, terrorist activity.
 
@@ -542,7 +542,7 @@ Reading from a definition of renown  *[[1:52:25](https://www.youtube.com/watch?v
 >
 > <sup>[30](/bible/philippians/1#v30)</sup> Having the same conflict which ye saw in me, and now hear to be in me.
 
-**[Wisdom of Solomon 3:1-6](/bible/wisdom-of-solomon/3#v1)**  *[[2:06:37](https://www.youtube.com/watch?v=ND_RbWngH9I&t=7597s)]*
+**[Wisdom of Solomon 3:1-6](/bible/wisdom-of-solomon/3#v1)**  *[[2:06:48](https://www.youtube.com/watch?v=ND_RbWngH9I&t=7608s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/3#v1)</sup> But the souls of the righteous are in the hand of God, and there shall no torment touch them.
 
@@ -564,7 +564,7 @@ Reading from a definition of renown  *[[1:52:25](https://www.youtube.com/watch?v
 
 > <sup>[6](/bible/wisdom-of-solomon/3#v6)</sup> As gold in the furnace hath he tried them, and received them as a burnt offering.
 
-**[2 Thessalonians 2:8-9](/bible/2-thessalonians/2#v8)**  *[[2:10:39](https://www.youtube.com/watch?v=ND_RbWngH9I&t=7839s)]*
+**[2 Thessalonians 2:8-9](/bible/2-thessalonians/2#v8)**  *[[2:09:46](https://www.youtube.com/watch?v=ND_RbWngH9I&t=7786s)]*
 
 > <sup>[8](/bible/2-thessalonians/2#v8)</sup> And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming:
 
@@ -616,7 +616,7 @@ Reading from a definition of renown  *[[1:52:25](https://www.youtube.com/watch?v
 
     He maketh fire come down from heaven on the earth in the sight of men: that's thermonuclear fire. And deceiveth them by the means of those miracles: see what it's calling it? Miracles. That's signs and wonders; saying the same thing Matthew 24 is saying, but it's a different word.
 
-**[2 Thessalonians 2:10](/bible/2-thessalonians/2#v10)**  *[[2:18:56](https://www.youtube.com/watch?v=ND_RbWngH9I&t=8336s)]*
+**[2 Thessalonians 2:10](/bible/2-thessalonians/2#v10)**  *[[2:19:17](https://www.youtube.com/watch?v=ND_RbWngH9I&t=8357s)]*
 
 > <sup>[10](/bible/2-thessalonians/2#v10)</sup> And with all deceivableness of unrighteousness in them that perish; because they received not the love of the truth, that they might be saved.
 

@@ -33,7 +33,7 @@ A lot of our people is dying from heart attacks and from cancer and from a lot o
 
 ## Scriptures Opened
 
-**[1 Peter 3:7-12](/bible/1-peter/3#v7)**  *[[13:29](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=809s)]*
+**[1 Peter 3:7-12](/bible/1-peter/3#v7)**  *[[13:42](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=822s)]*
 
 - Likewise, ye husbands, dwell with them according to knowledge. So the Lord says that you brothers that's married, you got to deal with them, your wife, according to knowledge. The knowledge is the knowledge of the scriptures.
 
@@ -89,7 +89,7 @@ A lot of our people is dying from heart attacks and from cancer and from a lot o
 
 - So brothers and sisters, y'all don't be in the house calling each other names. Don't be dealing evil with each other and fooling yourself thinking that you serving God. Stop arguing in front of your damn kids and saying hurtful stuff to each other in front of your kids.
 
-**[Psalms 64:2-3](/bible/psalms/64#v2)**  *[[38:10](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=2290s)]*
+**[Psalms 64:2-3](/bible/psalms/64#v2)**  *[[38:18](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=2298s)]*
 
 - Hide me from the secret counsel of the wicked. So guess what, brothers and sisters: there is no such thing as, oh, that's a conspiracy. There is secret counsel of the wicked. The wicked here is talking about white people. There is secret counsel that white people have set up to destroy us, to destroy the people of God, to destroy blacks and Hispanics worldwide.
 
@@ -107,7 +107,7 @@ A lot of our people is dying from heart attacks and from cancer and from a lot o
 
 > <sup>[3](/bible/psalms/64#v3)</sup> Who whet their tongue like a sword, and bend their bows to shoot their arrows, even bitter words:
 
-**[Psalms 83:1-4](/bible/psalms/83#v1)**  *[[38:10](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=2290s)]*
+**[Psalms 83:1-4](/bible/psalms/83#v1)**  *[[39:07](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=2347s)]*
 
 > <sup>[1](/bible/psalms/83#v1)</sup> Keep not thou silence, O God: hold not thy peace, and be not still, O God.
 
@@ -184,13 +184,13 @@ Reading in class: petroleum and medication. "Petroleum works with medication as 
 - The form of healing that he used was that diseases cannot survive in an alkaline body. You could read about it in Genesis: an alkaline body is basically Genesis, when it says God gave man the herbs to eat, the green herbs. Alkaline is basically eating greens and eating food that is not acidic or toxic like meat and beef and chicken. And that's how we were eating in Genesis. When your body alkaline, you eating fruits and vegetables, that's an alkaline body. So diseases can't survive in it, because your body kill the diseases. Your body literally attacks these. And he beat the government; he proved that what he does is better than what they does, cuz they say there ain't no cure for AIDS, they said there's no cure for a lot of these diseases. But he was curing people. And remember it stem all the way back from the Flexner report from 1910.
 
 
-**[Genesis 2:7](/bible/genesis/2#v7)**  *[[1:17:21](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=4641s)]*
+**[Genesis 2:7](/bible/genesis/2#v7)**  *[[1:19:13](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=4753s)]*
 
 > <sup>[7](/bible/genesis/2#v7)</sup> And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 
 - And the Lord God formed man of the dust of the ground: so we were created from the dust of the ground. That's how God created us, from the earth.
 
-**[Psalms 1:1-3](/bible/psalms/1#v1)**  *[[1:21:30](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=4890s)]*
+**[Psalms 1:1-3](/bible/psalms/1#v1)**  *[[1:19:51](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=4791s)]*
 
 > <sup>[1](/bible/psalms/1#v1)</sup> Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful.
 >
@@ -208,7 +208,7 @@ Reading in class: petroleum and medication. "Petroleum works with medication as 
 
     To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they might be called trees of righteousness. So the Lord referred to us as trees of righteousness. In Psalms 1 it referred to us as trees whose leaves not going to wither, meaning those trees is healthy, those trees is nourished.
 
-**[Genesis 1:29](/bible/genesis/1#v29)**  *[[1:25:37](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=5137s)]*
+**[Genesis 1:29](/bible/genesis/1#v29)**  *[[1:27:33](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=5253s)]*
 
 > <sup>[29](/bible/genesis/1#v29)</sup> And God said, Behold, I have given you every herb bearing seed, which is upon the face of all the earth, and every tree, in the which is the fruit of a tree yielding seed; to you it shall be for meat.
 
@@ -237,7 +237,7 @@ Reading in class: petroleum and medication. "Petroleum works with medication as 
 
 - He causeth the grass to grow for the cattle, and herb for the service of man. So you all see why God gave herbs: herbs was given for the service of man. So what the hell the Rockefellers talking about, herbs is quackery? God says he gave the herbs for the service of man, for us to use to help keep our body to function, to keep our body nourished.
 
-**[Revelation 22:2](/bible/revelation/22#v2)**  *[[1:46:40](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=6400s)]*
+**[Revelation 22:2](/bible/revelation/22#v2)**  *[[1:46:31](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=6391s)]*
 
 > <sup>[2](/bible/revelation/22#v2)</sup> In the midst of the street of it, and on either side of the river, was there the tree of life, which bare twelve manner of fruits, and yielded her fruit every month: and the leaves of the tree were for the healing of the nations.
 
@@ -245,7 +245,7 @@ Reading in class: petroleum and medication. "Petroleum works with medication as 
 - And the leaves of the tree were for the healing of the nations: this is going into something spiritual, because we know the Lord heal us, we are healed through the word of God. But why is it saying the leaves of the trees? Because a lot of these trees on the earth, the leaves literally heal you. You all know it got the soursop leaves. Soursop leaves kill cancer cells, medically proven. We all got small amount of cancer cells in us, but it's when it's overgrown. In the morning you get up, you just boil some soursop leaf, boil some lime leaf, boil some cloves, boil the herbs and just drink a cup of tea. Just that alone kill cancer cells. It help you from getting sick. This is stuff you got to do every morning. But they don't teach you all this no more. In the islands when I woke up, we went outside and we put different leaves and we boil it and we drink some tea. That's how I grew up in the islands. I never go to the doctor unless it's something like I break my hand, I chop off my finger one time. But we usually just go outside, pick the herbs and make tea with it and we drink it every day. These things we got to start doing and implementing in your life, and it's going to help you to stay healthy. Don't wait till you get sick, now you running and looking for this and that. You need to start from now. Don't wait till the cancer cells become alert. You got to keep it under control, because the food that we eat, everything we eat get us sick and give us diseases.
 - And they're not talking about ganja, man, for you weed smokers. The leaves is not talking about that. It's talking for medication, healing. You know it was found on King Solomon's grave; he was the wisest man in these days.
 
-**[Genesis 4:11-12](/bible/genesis/4#v11)**  *[[1:50:48](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=6648s)]*
+**[Genesis 4:11-12](/bible/genesis/4#v11)**  *[[1:50:27](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=6627s)]*
 
 > <sup>[11](/bible/genesis/4#v11)</sup> And now art thou cursed from the earth, which hath opened her mouth to receive thy brother’s blood from thy hand;
 >
@@ -255,7 +255,7 @@ Reading in class: petroleum and medication. "Petroleum works with medication as 
 - When thou tillest the ground, it shall not henceforth yield unto thee her strength: the strength that the earth supposed to yield is the minerals, those irons in the soil. So God says when the white man farm, the earth is not going to yield minerals. So you all wonder why white people today, they farming, and you ain't getting no minerals in the food you eating. Because that's a curse that God put on the white man, on that murderous genocidal race of people. The earth say, I ain't giving you no minerals, you murderer.
 - And then they pour all type of fertilizer on the food to force the earth to get minerals. But the earth doesn't naturally give the white man minerals anytime they farm. They create a way to put minerals there in the food. And guess what the fertilizer they get is from? Oil. You also get fertilizer from oil. So the earth does not yield its strength unto the white man when he farm, thus is no nutrients in the food, and that's why a lot of us is getting sick.
 
-**[Ezekiel 4:9-13](/bible/ezekiel/4#v9)**  *[[1:55:02](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=6902s)]*
+**[Ezekiel 4:9-13](/bible/ezekiel/4#v9)**  *[[1:53:13](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=6793s)]*
 
 - Take thou also unto thee wheat, and barley, and beans, and lentiles, and millet, and fitches, and put them in one vessel, and make thee bread thereof. Put them all in one bowl, take all this wheat and flour and put it in one bowl and make some bread.
 
@@ -277,13 +277,13 @@ Reading in class: petroleum and medication. "Petroleum works with medication as 
 
 > <sup>[13](/bible/ezekiel/4#v13)</sup> And the Lord said, Even thus shall the children of Israel eat their defiled bread among the Gentiles, whither I will drive them.
 
-**[Psalms 64:2](/bible/psalms/64#v2)** (read again)  *[[1:59:46](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=7186s)]*
+**[Psalms 64:2](/bible/psalms/64#v2)** (read again)  *[[1:59:22](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=7162s)]*
 
 > <sup>[2](/bible/psalms/64#v2)</sup> Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity:
 
 - Hide me from the secret counsel of the wicked, from the insurrection of the workers of iniquity. So the wicked got secret counsel to destroy us. If any one of you all think that the white man ain't evil and he ain't got things set up to destroy us, after what I showed you all with how the pharmaceutical companies got rid of all natural remedies that could heal you, if you all don't think that they trying to destroy us, something wrong with you all.
 
-**[Revelation 6:7-8](/bible/revelation/6#v7)**  *[[1:59:46](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=7186s)]*
+**[Revelation 6:7-8](/bible/revelation/6#v7)**  *[[1:59:54](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=7194s)]*
 
 > <sup>[7](/bible/revelation/6#v7)</sup> And when he had opened the fourth seal, I heard the voice of the fourth beast say, Come and see.
 >
@@ -299,7 +299,7 @@ Reading in class: petroleum and medication. "Petroleum works with medication as 
 
 - Definition read in class: gain of function research is scientific experimentation that genetically alters an organism to give it new or enhanced biological traits, such as increased virulence, transmissibility, or a broader host range. Its primary goals are understanding disease mechanisms, improving pandemic preparedness, and developing effective vaccines and treatments.
 
-**[Isaiah 14:20](/bible/isaiah/14#v20)**  *[[2:04:13](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=7453s)]*
+**[Isaiah 14:20](/bible/isaiah/14#v20)**  *[[2:03:47](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=7427s)]*
 
 > <sup>[20](/bible/isaiah/14#v20)</sup> Thou shalt not be joined with them in burial, because thou hast destroyed thy land, and slain thy people: the seed of evildoers shall never be renowned.
 
@@ -350,14 +350,14 @@ Reading in class: petroleum and medication. "Petroleum works with medication as 
 
 - And Asa in the thirty and ninth year of his reign was diseased in his feet, until his disease was exceeding great: so he had a disease in his feet. Yet in his disease he sought not to the Lord, but to the physicians. So who you got to seek first and foremost when you sick? You got to go to the Lord, not the physician first. This brother, he did not go to the Lord; he went to the physicians first.
 
-**[Psalms 51:7](/bible/psalms/51#v7)**  *[[2:29:31](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=8971s)]*
+**[Psalms 51:7](/bible/psalms/51#v7)**  *[[2:29:12](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=8952s)]*
 
 > <sup>[7](/bible/psalms/51#v7)</sup> Purge me with hyssop, and I shall be clean: wash me, and I shall be whiter than snow.
 
 - Purge me with hyssop, and I shall be clean. So brothers and sisters, y'all need to do a purge. Every three months in the islands, we do what you call a purge, where you get rid of the parasites out of you and stuff like that. Every couple months you're supposed to do a purge.
 - Hyssop is a herb. Y'all should get this herb in your house; it's a good herb for cleansing. You bathe with it and so forth. God used hyssop; our forefathers used hyssop to cleanse themselves. So it show you God, you could use herbs to do your body cleanse. So you want to do your body cleanse, go to a holistic doctor and use herbs and get them toxins out of your body. All them vegetables that you eat and think you eating healthy, you're not eating healthy; there's all type of stuff in these things that cause cancer. We need to cleanse out every three months. You need to do a body cleanse to get them parasites, not just parasites, but them toxins out of your body.
 
-**[Ecclesiasticus 38:1-5](/bible/sirach/38#v1)**  *[[2:29:31](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=8971s)]*
+**[Ecclesiasticus 38:1-5](/bible/sirach/38#v1)**  *[[2:30:20](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=9020s)]*
 
 > <sup>[1](/bible/sirach/38#v1)</sup> Honour a physician with the honour due unto him for the uses which ye may have of him: for the Lord hath created him.
 
@@ -377,7 +377,7 @@ Reading in class: petroleum and medication. "Petroleum works with medication as 
 
 > <sup>[5](/bible/sirach/38#v5)</sup> Was not the water made sweet with wood, that the virtue thereof might be known?
 
-**[Ecclesiasticus 37:27-31](/bible/sirach/37#v27)**  *[[2:33:45](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=9225s)]*
+**[Ecclesiasticus 37:27-31](/bible/sirach/37#v27)**  *[[2:33:28](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=9208s)]*
 
 - My son, prove thy soul in thy life, and see what is evil for it, and give not that unto it. Prove what your soul want and prove what is evil for it, the things that you should not be eating or consuming.
 
@@ -411,13 +411,13 @@ Reading in class: petroleum and medication. "Petroleum works with medication as 
 
 - It is not good to eat much honey. So it ain't good to eat too much honey, too much sugar. That's what God says, brothers and sisters. Too much sugar is no good for you; too much honey is no good for you. It's okay to have a little cheat days, but to do it all the time, you're going to get sick.
 
-**[Ecclesiasticus 31:19](/bible/sirach/31#v19)**  *[[2:38:18](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=9498s)]*
+**[Ecclesiasticus 31:19](/bible/sirach/31#v19)**  *[[2:37:32](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=9452s)]*
 
 > <sup>[19](/bible/sirach/31#v19)</sup> A very little is sufficient for a man well nurtured, and he fetcheth not his wind short upon his bed.
 
 - A very little is sufficient for a man well nurtured, and he fetcheth not his wind short upon his bed. You ain't going to be farting all the time on the bed. You brothers on the bed lying up next to your wife, you busting, eating a bunch. The worst is if a sister fart around you. Yo brothers, there is some commandments that cannot never be broken. I hope you sisters understand that there's a commandment that could never be broken: don't ever fart around your husband. That's an eternal law that could never be broken. You are a woman; you supposed to be roses and all of that stuff and smelling good.
 
-**[Isaiah 29:15-16](/bible/isaiah/29#v15)**  *[[2:38:18](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=9498s)]*
+**[Isaiah 29:15-16](/bible/isaiah/29#v15)**  *[[2:39:09](https://www.youtube.com/watch?v=hEWhwtZEqxk&t=9549s)]*
 
 > <sup>[15](/bible/isaiah/29#v15)</sup> Woe unto them that seek deep to hide their counsel from the Lord, and their works are in the dark, and they say, Who seeth us? and who knoweth us?
 

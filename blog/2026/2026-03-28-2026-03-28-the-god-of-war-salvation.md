@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "adversity", "prophecy", "salvation", "the-ameri
 
 ## Introduction
 
-*[[11:30](https://www.youtube.com/watch?v=C25twRrhOd0&t=690s)]* The God of War and Salvation, taught two weeks into the war with Iran with Captain Book and other captains at the table: everything on the news is prophecy and the sign of our salvation, and Israel must accept the bloodshed that comes with it. The new Ayatollah has the Punisher's mindset after his family was killed, the nations are confederate against the twelve tribes, the Lord gives men and nations for our ransom and is a man of war, and we are not standing with any of them. The rest is how Israel must move: not troubled by wars and rumours of wars, prepared for famine, faithful unto death when the devil casts some into prison, gathered with the believers with all things common, charitable like Tobit, ready like Rahab to hide the prophets, and holding wisdom's chains as a robe of honour.
+*[[11:55](https://www.youtube.com/watch?v=C25twRrhOd0&t=715s)]* The God of War and Salvation, taught two weeks into the war with Iran with Captain Book and other captains at the table: everything on the news is prophecy and the sign of our salvation, and Israel must accept the bloodshed that comes with it. The new Ayatollah has the Punisher's mindset after his family was killed, the nations are confederate against the twelve tribes, the Lord gives men and nations for our ransom and is a man of war, and we are not standing with any of them. The rest is how Israel must move: not troubled by wars and rumours of wars, prepared for famine, faithful unto death when the devil casts some into prison, gathered with the believers with all things common, charitable like Tobit, ready like Rahab to hide the prophets, and holding wisdom's chains as a robe of honour.
 
 ## Scriptures Opened
 
 *[[13:55](https://www.youtube.com/watch?v=C25twRrhOd0&t=835s)]* **In The News: Iran's state media on the daughter and grandchild of Khamenei killed in the American and Israeli strikes, and the face of the new supreme leader** — America destroys nations and creates enemies with nothing to lose; the old Ayatollah stayed home to be a martyr, and the new one has the face of vengeance.
 
-*[[17:34](https://www.youtube.com/watch?v=C25twRrhOd0&t=1054s)]* **In The News: The Punisher mindset: after his family is murdered he loses all attachment to the system, replaces grief with purpose, becomes judge, jury and executioner, and has nothing left to lose** — That is why Iran stopped negotiating after being bombed during talks; a man in the rage of vengeance takes no ransom, and Esau is too proud to give up the Middle East.
+*[[17:30](https://www.youtube.com/watch?v=C25twRrhOd0&t=1050s)]* **In The News: The Punisher mindset: after his family is murdered he loses all attachment to the system, replaces grief with purpose, becomes judge, jury and executioner, and has nothing left to lose** — That is why Iran stopped negotiating after being bombed during talks; a man in the rage of vengeance takes no ransom, and Esau is too proud to give up the Middle East.
 
-**[Psalms 83:2-7](/bible/psalms/83#v2)**  *[[20:53](https://www.youtube.com/watch?v=C25twRrhOd0&t=1253s)]*
+**[Psalms 83:2-7](/bible/psalms/83#v2)**  *[[21:37](https://www.youtube.com/watch?v=C25twRrhOd0&t=1297s)]*
 
 > <sup>[2](/bible/psalms/83#v2)</sup> For, lo, thine enemies make a tumult: and they that hate thee have lifted up the head.
 >
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prophecy", "salvation", "the-ameri
 - It is a war between a man too proud to humble down and a man known to be wild and crazy, and the Most High's hit list has Edom first and Ishmael second, who ran the biggest slave trade of all. Israel has no business inserting itself between them.
 
 
-**[Joel 3:1-2](/bible/joel/3#v1)**  *[[25:02](https://www.youtube.com/watch?v=C25twRrhOd0&t=1502s)]*
+**[Joel 3:1-2](/bible/joel/3#v1)**  *[[25:43](https://www.youtube.com/watch?v=C25twRrhOd0&t=1543s)]*
 
 > <sup>[1](/bible/joel/3#v1)</sup> For, behold, in those days, and in that time, when I shall bring again the captivity of Judah and Jerusalem,
 >
@@ -55,7 +55,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prophecy", "salvation", "the-ameri
 - When I bring again the captivity of Judah, I will gather all nations into the valley of Jehoshaphat, the valley of decision: the Lord is orchestrating it all like a play, and pleads there for his people and his heritage Israel whom they scattered and whose land they parted. Iran, the Palestinians and the rest are all in our land, and the greater Israel is biblical but not for them.
 
 
-**[Isaiah 43:3-11](/bible/isaiah/43#v3)**  *[[27:39](https://www.youtube.com/watch?v=C25twRrhOd0&t=1659s)]*
+**[Isaiah 43:3-11](/bible/isaiah/43#v3)**  *[[28:46](https://www.youtube.com/watch?v=C25twRrhOd0&t=1726s)]*
 
 > <sup>[3](/bible/isaiah/43#v3)</sup> For I am the Lord thy God, the Holy One of Israel, thy Saviour: I gave Egypt for thy ransom, Ethiopia and Seba for thee.
 
@@ -94,7 +94,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prophecy", "salvation", "the-ameri
 
 *[[35:07](https://www.youtube.com/watch?v=C25twRrhOd0&t=2107s)]* **In The News: The new supreme leader's three demands at thirty-day increments: American forces out of the region, every sanction since 1979 lifted, and eight hundred billion in reparations, or the strait closes, Russian and Chinese bases open in Iran and a nuclear deterrent is deployed** — America will never meet them, so it goes to war; and it is really about the petrodollar and America's dominance of the world economy, not nuclear weapons. Ten-thousand-dollar drones against million-dollar missiles bankrupts America.
 
-**[Exodus 15:3-7](/bible/exodus/15#v3)**  *[[40:47](https://www.youtube.com/watch?v=C25twRrhOd0&t=2447s)]*
+**[Exodus 15:3-7](/bible/exodus/15#v3)**  *[[40:55](https://www.youtube.com/watch?v=C25twRrhOd0&t=2455s)]*
 
 > <sup>[3](/bible/exodus/15#v3)</sup> The Lord is a man of war: the Lord is his name.
 
@@ -127,7 +127,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prophecy", "salvation", "the-ameri
 
 *[[47:55](https://www.youtube.com/watch?v=C25twRrhOd0&t=2875s)]* **In The News: Fuel restrictions by licence plate and the fuel crisis in the Philippines and the countries that depend on the Strait of Hormuz** — Do not think a wave on the other side of the earth will not reach us; that mindset is ignorance of the destruction that comes with our salvation.
 
-**[Matthew 24:4-10](/bible/matthew/24#v4)**  *[[48:47](https://www.youtube.com/watch?v=C25twRrhOd0&t=2927s)]*
+**[Matthew 24:4-10](/bible/matthew/24#v4)**  *[[48:59](https://www.youtube.com/watch?v=C25twRrhOd0&t=2939s)]*
 
 > <sup>[4](/bible/matthew/24#v4)</sup> And Jesus answered and said unto them, Take heed that no man deceive you.
 >
@@ -178,7 +178,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prophecy", "salvation", "the-ameri
 
 *[[1:03:17](https://www.youtube.com/watch?v=C25twRrhOd0&t=3797s)]* **In The News: A white man sends his pet lizard's saliva to 23andMe and it comes back fifty-one per cent Ashkenazi Jewish and forty-eight per cent West Asian** — White hands did it, so believe it: a lizard is not the Jew, and nobody can use DNA testing to prove who the twelve tribes are.
 
-**[Revelation 2:9-11](/bible/revelation/2#v9)**  *[[1:06:01](https://www.youtube.com/watch?v=C25twRrhOd0&t=3961s)]*
+**[Revelation 2:9-11](/bible/revelation/2#v9)**  *[[1:06:32](https://www.youtube.com/watch?v=C25twRrhOd0&t=3992s)]*
 
 - I know thy works, tribulation and poverty, but thou art rich: we built countries and kingdoms, the real Holocaust was ours, and we are the true inheritors as the lineage of Abraham, Isaac and Jacob. Them which say they are Jews and are not are the synagogue of Satan according to Christ.
 
@@ -207,9 +207,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "prophecy", "salvation", "the-ameri
 
 *[[1:16:36](https://www.youtube.com/watch?v=C25twRrhOd0&t=4596s)]* **In The News: A woman on a panel answering a man who says Iran hates our freedoms: America overthrew Mosaddegh for BP's oil and imposed the Shah for twenty-six years** — She destroyed that Edomite; that is why the caterpillars are here.
 
-*[[1:18:53](https://www.youtube.com/watch?v=C25twRrhOd0&t=4733s)]* **In The News: The AI image of the new Ayatollah's face on the Punisher shirt: bring the hat** — In Texas that means bring the judgment. The nations watch us because we are the only ones who can interpret this living book.
+*[[1:18:46](https://www.youtube.com/watch?v=C25twRrhOd0&t=4726s)]* **In The News: The AI image of the new Ayatollah's face on the Punisher shirt: bring the hat** — In Texas that means bring the judgment. The nations watch us because we are the only ones who can interpret this living book.
 
-**[Baruch 3:1-11](/bible/baruch/3#v1)**  *[[1:19:48](https://www.youtube.com/watch?v=C25twRrhOd0&t=4788s)]*
+**[Baruch 3:1-11](/bible/baruch/3#v1)**  *[[1:20:22](https://www.youtube.com/watch?v=C25twRrhOd0&t=4822s)]*
 
 > <sup>[1](/bible/baruch/3#v1)</sup> O Lord Almighty, God of Israel, the soul in anguish the troubled spirit, crieth unto thee.
 >
@@ -242,7 +242,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prophecy", "salvation", "the-ameri
 - The fake Jews are not in captivity; our forefathers understood their day of captivity, and the unrepentant two thirds who party and straddle the fence do not. Ninety-five per cent of what they talk about is money, subject to payments.
 
 
-**[Joel 2:15-18](/bible/joel/2#v15)**  *[[1:24:55](https://www.youtube.com/watch?v=C25twRrhOd0&t=5095s)]*
+**[Joel 2:15-18](/bible/joel/2#v15)**  *[[1:25:00](https://www.youtube.com/watch?v=C25twRrhOd0&t=5100s)]*
 
 > <sup>[15](/bible/joel/2#v15)</sup> Blow the trumpet in Zion, sanctify a fast, call a solemn assembly:
 >
@@ -255,7 +255,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prophecy", "salvation", "the-ameri
 > <sup>[18](/bible/joel/2#v18)</sup> Then will the Lord be jealous for his land, and pity his people.
 
 
-**[Acts 2:42-47](/bible/acts/2#v42)**  *[[1:28:44](https://www.youtube.com/watch?v=C25twRrhOd0&t=5324s)]*
+**[Acts 2:42-47](/bible/acts/2#v42)**  *[[1:28:42](https://www.youtube.com/watch?v=C25twRrhOd0&t=5322s)]*
 
 > <sup>[42](/bible/acts/2#v42)</sup> And they continued stedfastly in the apostles’ doctrine and fellowship, and in breaking of bread, and in prayers.
 >
@@ -284,9 +284,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "prophecy", "salvation", "the-ameri
 
 *[[1:36:25](https://www.youtube.com/watch?v=C25twRrhOd0&t=5785s)]* **In The News: Google's AI mode calling Nasser's quote that the Jews left black and came back white a fabrication** — It is a true quote you could easily find before AI; AI is being used as a weapon, part of the flood cast out of the serpent's mouth.
 
-*[[1:39:24](https://www.youtube.com/watch?v=C25twRrhOd0&t=5964s)]* **In The News: Kindness at home is the real test; graciousness saved for strangers is image management** — As we gather together you have to fix your character flaws; endeavour to keep the brotherhood is an enduring word.
+*[[1:40:22](https://www.youtube.com/watch?v=C25twRrhOd0&t=6022s)]* **In The News: Kindness at home is the real test; graciousness saved for strangers is image management** — As we gather together you have to fix your character flaws; endeavour to keep the brotherhood is an enduring word.
 
-**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[1:41:36](https://www.youtube.com/watch?v=C25twRrhOd0&t=6096s)]*
+**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[1:41:58](https://www.youtube.com/watch?v=C25twRrhOd0&t=6118s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
@@ -303,9 +303,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "prophecy", "salvation", "the-ameri
     Thou shalt rebuke thy neighbour and not suffer sin upon him: a brother in sin may get the rough talk, and it is love to put him back in the righteous mindset.
 
 
-*[[1:44:06](https://www.youtube.com/watch?v=C25twRrhOd0&t=6246s)]* **In The News: Pay attention to those who push you toward hard things, and the study that friends who roast each other are three hundred per cent more honest and loyal** — We need correction, admonishment and counsel among each other, and you cannot take it personally.
+*[[1:44:11](https://www.youtube.com/watch?v=C25twRrhOd0&t=6251s)]* **In The News: Pay attention to those who push you toward hard things, and the study that friends who roast each other are three hundred per cent more honest and loyal** — We need correction, admonishment and counsel among each other, and you cannot take it personally.
 
-**[Tobit 2:1-6](/bible/tobit/2#v1)**  *[[1:46:45](https://www.youtube.com/watch?v=C25twRrhOd0&t=6405s)]*
+**[Tobit 2:1-6](/bible/tobit/2#v1)**  *[[1:47:29](https://www.youtube.com/watch?v=C25twRrhOd0&t=6449s)]*
 
 > <sup>[1](/bible/tobit/2#v1)</sup> Now when I was come home again, and my wife Anna was restored unto me, with my son Tobias, in the feast of Pentecost, which is the holy feast of the seven weeks, there was a good dinner prepared me, in the which I sat down to eat.
 >
@@ -326,7 +326,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prophecy", "salvation", "the-ameri
 - Your family who hate this truth will turn you in for a fiat reward, so we are all we have.
 
 
-**[Joshua 2:3-6](/bible/joshua/2#v3)**  *[[1:50:08](https://www.youtube.com/watch?v=C25twRrhOd0&t=6608s)]*
+**[Joshua 2:3-6](/bible/joshua/2#v3)**  *[[1:50:06](https://www.youtube.com/watch?v=C25twRrhOd0&t=6606s)]*
 
 > <sup>[3](/bible/joshua/2#v3)</sup> And the king of Jericho sent unto Rahab, saying, Bring forth the men that are come to thee, which are entered into thine house: for they be come to search out all the country.
 >
@@ -349,7 +349,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prophecy", "salvation", "the-ameri
     Rahab let them down through the window and sent them to the mountain for three days: not only help, but an exit plan.
 
 
-**[Hebrews 13:1-6](/bible/hebrews/13#v1)**  *[[1:52:38](https://www.youtube.com/watch?v=C25twRrhOd0&t=6758s)]*
+**[Hebrews 13:1-6](/bible/hebrews/13#v1)**  *[[1:52:34](https://www.youtube.com/watch?v=C25twRrhOd0&t=6754s)]*
 
 > <sup>[1](/bible/hebrews/13#v1)</sup> Let brotherly love continue.
 >
@@ -370,7 +370,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prophecy", "salvation", "the-ameri
 - Be content with such things as ye have, for he hath said I will never leave thee nor forsake thee, so do not forsake him; the Lord is my helper and I will not fear what man shall do unto me. You can kill this body.
 
 
-**[2 Maccabees 7:14](/bible/2-maccabees/7#v14)**  *[[1:56:30](https://www.youtube.com/watch?v=C25twRrhOd0&t=6990s)]*
+**[2 Maccabees 7:14](/bible/2-maccabees/7#v14)**  *[[1:56:43](https://www.youtube.com/watch?v=C25twRrhOd0&t=7003s)]*
 
 > <sup>[14](/bible/2-maccabees/7#v14)</sup> So when he was ready to die he said thus, It is good, being put to death by men, to look for hope from God to be raised up again by him: as for thee, thou shalt have no resurrection to life.
 
@@ -383,9 +383,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "prophecy", "salvation", "the-ameri
     Of thy people was accepted both the salvation of the righteous and the destruction of the enemies: do not be scared when your enemies' blood is shed, even if some splatters on you.
 
 
-*[[1:59:17](https://www.youtube.com/watch?v=C25twRrhOd0&t=7157s)]* **In The News: I don't have a favourite place, I have my favourite people** — Until we get our homeland back we are pilgrims with no favourite place, and our favourite people are the faithful who keep the commandments.
+*[[1:59:20](https://www.youtube.com/watch?v=C25twRrhOd0&t=7160s)]* **In The News: I don't have a favourite place, I have my favourite people** — Until we get our homeland back we are pilgrims with no favourite place, and our favourite people are the faithful who keep the commandments.
 
-**[Sirach 6:23-36](/bible/sirach/6#v23)**  *[[2:00:06](https://www.youtube.com/watch?v=C25twRrhOd0&t=7206s)]*
+**[Sirach 6:23-36](/bible/sirach/6#v23)**  *[[2:00:14](https://www.youtube.com/watch?v=C25twRrhOd0&t=7214s)]*
 
 > <sup>[23](/bible/sirach/6#v23)</sup> Give ear, my son, receive my advice, and refuse not my counsel,
 >
@@ -430,7 +430,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prophecy", "salvation", "the-ameri
 
 ## In Closing
 
-*[[2:01:35](https://www.youtube.com/watch?v=C25twRrhOd0&t=7295s)]* Put her on as a robe of honour and about thee as a crown of joy: it is an honour to keep the commandments in these last days, and this is your strength. Study, do not be afraid to be corrected, stand in the multitude of the elders and cleave unto him that is wise. We thank the bishops, the deacons and the captains; with that we say shalom.
+*[[2:01:44](https://www.youtube.com/watch?v=C25twRrhOd0&t=7304s)]* Put her on as a robe of honour and about thee as a crown of joy: it is an honour to keep the commandments in these last days, and this is your strength. Study, do not be afraid to be corrected, stand in the multitude of the elders and cleave unto him that is wise. We thank the bishops, the deacons and the captains; with that we say shalom.
 
 ## Announcements & References
 

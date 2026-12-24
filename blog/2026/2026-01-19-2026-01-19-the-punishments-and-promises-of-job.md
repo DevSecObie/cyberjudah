@@ -18,11 +18,11 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 
 ## Introduction
 
-*[[1:16](https://www.youtube.com/watch?v=fk68vOGCP-w&t=76s)]* As you can see all throughout the earth, I remember some years ago, Bishop brought out Luke chapter 18, where we pray for vengeance. And let me tell you something. When the prophets, when the bishops, the deacons, when they pray and they ask for vengeance upon these heathen, boy, you can see what's going on in the earth. Hey, give me that real quick. This is not class, but as I'm sending up the prayers, give me that in Mark chapter 16. Mark chapter 16. Because don't get squeamish. Don't get fearful. Don't get sidetracked. Don't get faint of heart. Don't get weak. Don't get uncertain. This is our time when our faith should increase.
+*[[1:20](https://www.youtube.com/watch?v=fk68vOGCP-w&t=80s)]* As you can see all throughout the earth, I remember some years ago, Bishop brought out Luke chapter 18, where we pray for vengeance. And let me tell you something. When the prophets, when the bishops, the deacons, when they pray and they ask for vengeance upon these heathen, boy, you can see what's going on in the earth. Hey, give me that real quick. This is not class, but as I'm sending up the prayers, give me that in Mark chapter 16. Mark chapter 16. Because don't get squeamish. Don't get fearful. Don't get sidetracked. Don't get faint of heart. Don't get weak. Don't get uncertain. This is our time when our faith should increase.
 
 ## Scriptures Opened
 
-**[Mark 16:20](/bible/mark/16#v20)**  *[[2:19](https://www.youtube.com/watch?v=fk68vOGCP-w&t=139s)]*
+**[Mark 16:20](/bible/mark/16#v20)**  *[[2:22](https://www.youtube.com/watch?v=fk68vOGCP-w&t=142s)]*
 
 > <sup>[20](/bible/mark/16#v20)</sup> And they went forth, and preached every where, the Lord working with them, and confirming the word with signs following. Amen.
 
@@ -35,7 +35,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - A lot of times we read the book of Job, we just see a brother who lost his family, a brother who was sick, and a brother who regained it in the end. But hopefully by the end of today's class, you'll see some of the layers in the book of Job. Everybody understand that? All praise to the most high.
 
 
-**[Job 11:6](/bible/job/11#v6)**  *[[5:20](https://www.youtube.com/watch?v=fk68vOGCP-w&t=320s)]*
+**[Job 11:6](/bible/job/11#v6)**  *[[5:41](https://www.youtube.com/watch?v=fk68vOGCP-w&t=341s)]*
 
 > <sup>[6](/bible/job/11#v6)</sup> And that he would shew thee the secrets of wisdom, that they are double to that which is! Know therefore that God exacteth of thee less than thine iniquity deserveth.
 
@@ -44,21 +44,21 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So what I want to highlight is, well, you know what, let me not jump ahead. In the book of Job, you have many people playing instrumental parts in the conversations in the book of Job. As many of you probably know, I'm just preaching to the choir. And there are some things that are said by Job and there are things that are said by others. Eliphaz, Elihu, things of that nature. Right? So, I want to try my best to take our time with this.
 
 
-**[Job 2:11](/bible/job/2#v11)**  *[[6:26](https://www.youtube.com/watch?v=fk68vOGCP-w&t=386s)]*
+**[Job 2:11](/bible/job/2#v11)**  *[[7:07](https://www.youtube.com/watch?v=fk68vOGCP-w&t=427s)]*
 
 > <sup>[11](/bible/job/2#v11)</sup> Now when Job’s three friends heard of all this evil that was come upon him, they came every one from his own place; Eliphaz the Temanite, and Bildad the Shuhite, and Zophar the Naamathite: for they had made an appointment together to come to mourn with him and to comfort him.
 
 - So Job's friends came at an appointed time that they agreed upon to visit Job, to mourn with him, and to comfort him. That was the objective. That's the reason for them going.
 
 
-**[Job 11:6](/bible/job/11#v6)**  *[[7:41](https://www.youtube.com/watch?v=fk68vOGCP-w&t=461s)]*
+**[Job 11:6](/bible/job/11#v6)**  *[[7:49](https://www.youtube.com/watch?v=fk68vOGCP-w&t=469s)]*
 
 > <sup>[6](/bible/job/11#v6)</sup> And that he would shew thee the secrets of wisdom, that they are double to that which is! Know therefore that God exacteth of thee less than thine iniquity deserveth.
 
 - So they are double to that which you actually see before you, or you're reading for face value. Everybody understand that? Now this is, and I made mention, this is Zophar, right? So, as this is written, what we're going to see is the things that Job's friends are saying is, I don't want to give it away. I have a tendency to do that because I might ask some questions.
 
 
-**[Job 15:6](/bible/job/15#v6)**  *[[9:07](https://www.youtube.com/watch?v=fk68vOGCP-w&t=547s)]*
+**[Job 15:6](/bible/job/15#v6)**  *[[9:11](https://www.youtube.com/watch?v=fk68vOGCP-w&t=551s)]*
 
 > <sup>[6](/bible/job/15#v6)</sup> Thine own mouth condemneth thee, and not I: yea, thine own lips testify against thee.
 
@@ -79,7 +79,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
     For thy mouth uttereth thine iniquity: they are accusing him of being evil.
 
 
-**[Job 11:6](/bible/job/11#v6)**  *[[11:07](https://www.youtube.com/watch?v=fk68vOGCP-w&t=667s)]*
+**[Job 11:6](/bible/job/11#v6)**  *[[11:21](https://www.youtube.com/watch?v=fk68vOGCP-w&t=681s)]*
 
 > <sup>[6](/bible/job/11#v6)</sup> And that he would shew thee the secrets of wisdom, that they are double to that which is! Know therefore that God exacteth of thee less than thine iniquity deserveth.
 
@@ -88,7 +88,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So that even includes what's being said. It has an alternate meaning, by who is saying it and what they're saying. Correct? Cool.
 
 
-**[Isaiah 20:2-4](/bible/isaiah/20#v2)**  *[[11:07](https://www.youtube.com/watch?v=fk68vOGCP-w&t=667s)]*
+**[Isaiah 20:2-4](/bible/isaiah/20#v2)**  *[[11:51](https://www.youtube.com/watch?v=fk68vOGCP-w&t=711s)]*
 
 > <sup>[2](/bible/isaiah/20#v2)</sup> At the same time spake the Lord by Isaiah the son of Amoz, saying, Go and loose the sackcloth from off thy loins, and put off thy shoe from thy foot. And he did so, walking naked and barefoot.
 >
@@ -103,7 +103,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - To the shame of Egypt, because Egypt was unable to protect themselves and anyone else. But everyone kept trusting in Egypt. So the Lord said, "Okay, since y'all want to keep running to Egypt as though it's some superpower, as though it's greater than anything that God has ordained, I'm going to show you a sign." And that sign came to pass. Correct? Cool.
 
 
-**[Ezekiel 4:12-17](/bible/ezekiel/4#v12)**  *[[13:20](https://www.youtube.com/watch?v=fk68vOGCP-w&t=800s)]*
+**[Ezekiel 4:12-17](/bible/ezekiel/4#v12)**  *[[14:19](https://www.youtube.com/watch?v=fk68vOGCP-w&t=859s)]*
 
 > <sup>[12](/bible/ezekiel/4#v12)</sup> And thou shalt eat it as barley cakes, and thou shalt bake it with dung that cometh out of man, in their sight.
 >
@@ -132,7 +132,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - It says that you may want bread and water. So the reason the Lord is breaking the bread, breaking the water in Jerusalem is what reason? Is because of sin. Okay, cool. Okay, makes sense. So Ezekiel was used for a sign for the nation of Israel. Isaiah was used as a sign for the nation of Israel.
 
 
-**[1 Kings 11:29-33](/bible/1-kings/11#v29)**  *[[18:14](https://www.youtube.com/watch?v=fk68vOGCP-w&t=1094s)]*
+**[1 Kings 11:29-33](/bible/1-kings/11#v29)**  *[[19:11](https://www.youtube.com/watch?v=fk68vOGCP-w&t=1151s)]*
 
 > <sup>[29](/bible/1-kings/11#v29)</sup> And it came to pass at that time when Jeroboam went out of Jerusalem, that the prophet Ahijah the Shilonite found him in the way; and he had clad himself with a new garment; and they two were alone in the field:
 >
@@ -157,7 +157,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - Now Ahijah is now prophesying to Jeroboam of what was to come. And again, it was a sign. It was a sign that was going to be carried out by the Lord.
 
 
-**[Job 29:1-4](/bible/job/29#v1)**  *[[22:09](https://www.youtube.com/watch?v=fk68vOGCP-w&t=1329s)]*
+**[Job 29:1-4](/bible/job/29#v1)**  *[[22:43](https://www.youtube.com/watch?v=fk68vOGCP-w&t=1363s)]*
 
 > <sup>[1](/bible/job/29#v1)</sup> Moreover Job continued his parable, and said,
 >
@@ -172,7 +172,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So now it's easy to say Job is now reflecting upon his... but it says it's a what? It's a parable. So of course he's talking about himself, right? But he's telling us that there is a double meaning, just like what Zophar said, that the wisdom of the Lord is double.
 
 
-**[Psalms 107:10](/bible/psalms/107#v10)**  *[[23:19](https://www.youtube.com/watch?v=fk68vOGCP-w&t=1399s)]*
+**[Psalms 107:10](/bible/psalms/107#v10)**  *[[24:15](https://www.youtube.com/watch?v=fk68vOGCP-w&t=1455s)]*
 
 > <sup>[10](/bible/psalms/107#v10)</sup> Such as sit in darkness and in the shadow of death, being bound in affliction and iron;
 
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - Okay, Egypt is synonymous with what? Okay, we just read that when Israel was a child, or like Job said, in his youth. Everybody understand that Job is talking about his youth. But here in Hosea, when we were youthful, the Lord did what? Then I loved him.
 
 
-**[Job 29:4](/bible/job/29#v4)**  *[[26:18](https://www.youtube.com/watch?v=fk68vOGCP-w&t=1578s)]*
+**[Job 29:4](/bible/job/29#v4)**  *[[25:53](https://www.youtube.com/watch?v=fk68vOGCP-w&t=1553s)]*
 
 > <sup>[4](/bible/job/29#v4)</sup> As I was in the days of my youth, when the secret of God was upon my tabernacle;
 
@@ -203,7 +203,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - As he begins to heal, as he begins to regain certain things, as his friends stop putting things in his head, he starts, wait, the secret of God is upon my tabernacle, when I was in my youth, meaning when I was younger and had it all, the Lord was with me. But why is that a parable? Why would that be in comparison to the nation of Israel? Just give it a few minutes.
 
 
-**[Job 19:9](/bible/job/19#v9)**  *[[28:09](https://www.youtube.com/watch?v=fk68vOGCP-w&t=1689s)]*
+**[Job 19:9](/bible/job/19#v9)**  *[[28:34](https://www.youtube.com/watch?v=fk68vOGCP-w&t=1714s)]*
 
 > <sup>[9](/bible/job/19#v9)</sup> He hath stripped me of my glory, and taken the crown from my head.
 
@@ -212,7 +212,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So, Job said, "He stripped me of my glory and have taken the crown of my head." Crown represent what? Some kingship, rulership, prominence, right?
 
 
-**[Lamentations 2:1](/bible/lamentations/2#v1)**  *[[29:31](https://www.youtube.com/watch?v=fk68vOGCP-w&t=1771s)]*
+**[Lamentations 2:1](/bible/lamentations/2#v1)**  *[[29:40](https://www.youtube.com/watch?v=fk68vOGCP-w&t=1780s)]*
 
 > <sup>[1](/bible/lamentations/2#v1)</sup> How hath the Lord covered the daughter of Zion with a cloud in his anger, and cast down from heaven unto the earth the beauty of Israel, and remembered not his footstool in the day of his anger!
 
@@ -221,7 +221,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - The beauty of Israel. I want to show you something. We're going to flip through real quick.
 
 
-**[Job 7:4-5](/bible/job/7#v4)**  *[[30:31](https://www.youtube.com/watch?v=fk68vOGCP-w&t=1831s)]*
+**[Job 7:4-5](/bible/job/7#v4)**  *[[31:18](https://www.youtube.com/watch?v=fk68vOGCP-w&t=1878s)]*
 
 > <sup>[4](/bible/job/7#v4)</sup> When I lie down, I say, When shall I arise, and the night be gone? and I am full of tossings to and fro unto the dawning of the day.
 >
@@ -234,7 +234,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So now the clods means lumps. So Job is in the dirt.
 
 
-**[Job 2:7-8](/bible/job/2#v7)**  *[[31:35](https://www.youtube.com/watch?v=fk68vOGCP-w&t=1895s)]*
+**[Job 2:7-8](/bible/job/2#v7)**  *[[32:14](https://www.youtube.com/watch?v=fk68vOGCP-w&t=1934s)]*
 
 > <sup>[7](/bible/job/2#v7)</sup> So went Satan forth from the presence of the Lord, and smote Job with sore boils from the sole of his foot unto his crown.
 >
@@ -245,7 +245,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - Trying to get some comfort. Who knows what a potsherd is? Soldier Samson. Oh, dang. You put it up on the screen. These guys. So a potsherd is like a clay pot that you break, and he used it to scrape himself to gain some level of relief.
 
 
-**[Isaiah 1:5-6](/bible/isaiah/1#v5)**  *[[32:38](https://www.youtube.com/watch?v=fk68vOGCP-w&t=1958s)]*
+**[Isaiah 1:5-6](/bible/isaiah/1#v5)**  *[[33:18](https://www.youtube.com/watch?v=fk68vOGCP-w&t=1998s)]*
 
 > <sup>[5](/bible/isaiah/1#v5)</sup> Why should ye be stricken any more? ye will revolt more and more: the whole head is sick, and the whole heart faint.
 >
@@ -260,7 +260,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - Stay depressed and you will wither away. Stay lowly, you will wither away, because you start to forget that there is a God. You only focus on your crown being removed, your glory being removed, and never the restoration of it. Everybody understand that? Okay, cool.
 
 
-**[Job 2:8-9](/bible/job/2#v8)**  *[[34:43](https://www.youtube.com/watch?v=fk68vOGCP-w&t=2083s)]*
+**[Job 2:8-9](/bible/job/2#v8)**  *[[35:19](https://www.youtube.com/watch?v=fk68vOGCP-w&t=2119s)]*
 
 > <sup>[8](/bible/job/2#v8)</sup> And he took him a potsherd to scrape himself withal; and he sat down among the ashes.
 >
@@ -269,14 +269,14 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So what you see is Job is suffering both his own bodily issues. He's suffering spiritual issues, because we just read in verse 7 that Satan went forth from the Lord, and now Satan smote Job with boils from the top of his head to the soles of his feet. So there's spiritual issues, and now he's having marital issues.
 
 
-**[Job 2:11](/bible/job/2#v11)**  *[[35:18](https://www.youtube.com/watch?v=fk68vOGCP-w&t=2118s)]*
+**[Job 2:11](/bible/job/2#v11)**  *[[36:23](https://www.youtube.com/watch?v=fk68vOGCP-w&t=2183s)]*
 
 > <sup>[11](/bible/job/2#v11)</sup> Now when Job’s three friends heard of all this evil that was come upon him, they came every one from his own place; Eliphaz the Temanite, and Bildad the Shuhite, and Zophar the Naamathite: for they had made an appointment together to come to mourn with him and to comfort him.
 
 - Now, so they made an appointment to come and mourn with him and to comfort him.
 
 
-**[Job 19:1-4](/bible/job/19#v1)**  *[[36:25](https://www.youtube.com/watch?v=fk68vOGCP-w&t=2185s)]*
+**[Job 19:1-4](/bible/job/19#v1)**  *[[37:06](https://www.youtube.com/watch?v=fk68vOGCP-w&t=2226s)]*
 
 > <sup>[1](/bible/job/19#v1)</sup> Then Job answered and said,
 >
@@ -295,7 +295,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - He says, my error remain with myself. He says, "If I did the things that you're saying, that you're trying to break me in pieces with your words," he says, "then my error remains with me."
 
 
-**[Job 13:4-5](/bible/job/13#v4)**  *[[37:32](https://www.youtube.com/watch?v=fk68vOGCP-w&t=2252s)]*
+**[Job 13:4-5](/bible/job/13#v4)**  *[[38:23](https://www.youtube.com/watch?v=fk68vOGCP-w&t=2303s)]*
 
 > <sup>[4](/bible/job/13#v4)</sup> But ye are forgers of lies, ye are all physicians of no value.
 >
@@ -308,7 +308,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - Okay. So Job is giving some telltale signs that I'm trying to highlight. As we go on, these will come back to your mind. Right. Cool.
 
 
-**[Job 16:1-9](/bible/job/16#v1)**  *[[39:30](https://www.youtube.com/watch?v=fk68vOGCP-w&t=2370s)]*
+**[Job 16:1-9](/bible/job/16#v1)**  *[[39:45](https://www.youtube.com/watch?v=fk68vOGCP-w&t=2385s)]*
 
 > <sup>[1](/bible/job/16#v1)</sup> Then Job answered and said,
 >
@@ -345,7 +345,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So question. Well, we know Job is not talking about the Lord being his enemy, right? Who is Job telling you is his enemy? So is this double? When Job made mention of speaking in parables.
 
 
-**[Psalms 55:20-21](/bible/psalms/55#v20)**  *[[43:44](https://www.youtube.com/watch?v=fk68vOGCP-w&t=2624s)]*
+**[Psalms 55:20-21](/bible/psalms/55#v20)**  *[[44:37](https://www.youtube.com/watch?v=fk68vOGCP-w&t=2677s)]*
 
 > <sup>[20](/bible/psalms/55#v20)</sup> He hath put forth his hands against such as be at peace with him: he hath broken his covenant.
 >
@@ -354,7 +354,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - He has broken his brotherly covenant.
 
 
-**[Psalms 55:3-5](/bible/psalms/55#v3)**  *[[44:50](https://www.youtube.com/watch?v=fk68vOGCP-w&t=2690s)]*
+**[Psalms 55:3-5](/bible/psalms/55#v3)**  *[[45:01](https://www.youtube.com/watch?v=fk68vOGCP-w&t=2701s)]*
 
 > <sup>[3](/bible/psalms/55#v3)</sup> Because of the voice of the enemy, because of the oppression of the wicked: for they cast iniquity upon me, and in wrath they hate me.
 >
@@ -369,7 +369,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So now let's go back to Job, showing a comparison of those things that befell Israel, as well as Job is speaking in parables about those exact same things.
 
 
-**[Job 7:13-14](/bible/job/7#v13)**  *[[46:53](https://www.youtube.com/watch?v=fk68vOGCP-w&t=2813s)]*
+**[Job 7:13-14](/bible/job/7#v13)**  *[[47:19](https://www.youtube.com/watch?v=fk68vOGCP-w&t=2839s)]*
 
 > <sup>[13](/bible/job/7#v13)</sup> When I say, My bed shall comfort me, my couch shall ease my complaint;
 >
@@ -382,7 +382,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - A brother in the class answered, Leviticus 26 and like 14 and 15. Okay. You in the spirit. You in the spirit. We getting there. We getting there. Actually, read that for him.
 
 
-**[Leviticus 26:14-16](/bible/leviticus/26#v14)**  *[[49:06](https://www.youtube.com/watch?v=fk68vOGCP-w&t=2946s)]*
+**[Leviticus 26:14-16](/bible/leviticus/26#v14)**  *[[49:16](https://www.youtube.com/watch?v=fk68vOGCP-w&t=2956s)]*
 
 > <sup>[14](/bible/leviticus/26#v14)</sup> But if ye will not hearken unto me, and will not do all these commandments;
 >
@@ -395,14 +395,14 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - Wait a minute. Why? Why? Why? Why do we keep reading so many things about Job, but Israel is suffering the exact same thing? I wonder why. Okay, cool.
 
 
-**[Job 7:14](/bible/job/7#v14)**  *[[51:07](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3067s)]*
+**[Job 7:14](/bible/job/7#v14)**  *[[51:12](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3072s)]*
 
 > <sup>[14](/bible/job/7#v14)</sup> Then thou scarest me with dreams, and terrifiest me through visions:
 
 - So now, you scare me with dreams. You terrify me with visions. Horror is appointed unto us.
 
 
-**[Proverbs 3:1-2](/bible/proverbs/3#v1)**  *[[51:07](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3067s)]*
+**[Proverbs 3:1-2](/bible/proverbs/3#v1)**  *[[51:46](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3106s)]*
 
 > <sup>[1](/bible/proverbs/3#v1)</sup> My son, forget not my law; but let thine heart keep my commandments:
 >
@@ -422,7 +422,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So, if we keep the commandments of God, we would not be appointed terror. We would not have sorrow of mind. We would not have horror over us. We would not have these terrible visions, terrible dreams. We would not have the whole head being sick. We wouldn't have any of those issues. We would be able to rest peacefully.
 
 
-**[Job 19:17-20](/bible/job/19#v17)**  *[[53:06](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3186s)]*
+**[Job 19:17-20](/bible/job/19#v17)**  *[[53:52](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3232s)]*
 
 > <sup>[17](/bible/job/19#v17)</sup> My breath is strange to my wife, though I intreated for the children’s sake of mine own body.
 >
@@ -443,7 +443,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - He says, my bones cleave to my skin. So, is Job in the red? Job is not in the red. He is literally skin and bones. Look, all the brothers in the red looking at me like, "You'll be all right." Job is literally skin and bones, filled with sores from his head to his feet. Right? This is the situation Job is in.
 
 
-**[Psalms 41:9](/bible/psalms/41#v9)**  *[[55:25](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3325s)]*
+**[Psalms 41:9](/bible/psalms/41#v9)**  *[[55:44](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3344s)]*
 
 > <sup>[9](/bible/psalms/41#v9)</sup> Yea, mine own familiar friend, in whom I trusted, which did eat of my bread, hath lifted up his heel against me.
 
@@ -452,14 +452,14 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So, it's a constant cycle. It's a constant cycle. And Job is making mention of all of these cycles that we have to go through, that he's going through, as a sign for what Israel will and did go through.
 
 
-**[Job 19:20](/bible/job/19#v20)**  *[[56:32](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3392s)]*
+**[Job 19:20](/bible/job/19#v20)**  *[[56:58](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3418s)]*
 
 > <sup>[20](/bible/job/19#v20)</sup> My bone cleaveth to my skin and to my flesh, and I am escaped with the skin of my teeth.
 
 - What does that mean? I am escaped with the skin of my teeth. He is barely alive. I got to stress these points. Job is barely alive.
 
 
-**[Job 19:1-2](/bible/job/19#v1)**  *[[57:42](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3462s)]*
+**[Job 19:1-2](/bible/job/19#v1)**  *[[58:00](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3480s)]*
 
 > <sup>[1](/bible/job/19#v1)</sup> Then Job answered and said,
 >
@@ -468,7 +468,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - With what? With words.
 
 
-**[Psalms 64:2-4](/bible/psalms/64#v2)**  *[[57:42](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3462s)]*
+**[Psalms 64:2-4](/bible/psalms/64#v2)**  *[[58:22](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3502s)]*
 
 > <sup>[2](/bible/psalms/64#v2)</sup> Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity:
 >
@@ -485,7 +485,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So the wicked is shooting secretly at the perfect. Well, we're reading the Psalm of David when he's talking about the nations coming up against him. Correct.
 
 
-**[Job 1:1](/bible/job/1#v1)**  *[[59:53](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3593s)]*
+**[Job 1:1](/bible/job/1#v1)**  *[[59:54](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3594s)]*
 
 > <sup>[1](/bible/job/1#v1)</sup> There was a man in the land of Uz, whose name was Job; and that man was perfect and upright, and one that feared God, and eschewed evil.
 
@@ -501,7 +501,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So I want you to see in verse one, who is it? Right?
 
 
-**[Job 11:20](/bible/job/11#v20)**  *[[1:01:10](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3670s)]*
+**[Job 11:20](/bible/job/11#v20)**  *[[1:02:24](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3744s)]*
 
 > <sup>[20](/bible/job/11#v20)</sup> But the eyes of the wicked shall fail, and they shall not escape, and their hope shall be as the giving up of the ghost.
 
@@ -514,7 +514,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - And he says you can't escape the hands of God. God is doing this to you because you wicked. This what Zophar is saying, right? So now Zophar has said his piece.
 
 
-**[Job 12:1-2](/bible/job/12#v1)**  *[[1:02:33](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3753s)]*
+**[Job 12:1-2](/bible/job/12#v1)**  *[[1:02:54](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3774s)]*
 
 > <sup>[1](/bible/job/12#v1)</sup> And Job answered and said,
 >
@@ -525,7 +525,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - Maybe it's me. I don't know. I got excited when I read it. Y'all might not be excited, but I'm excited when I go through the scriptures. When the scriptures are read, and when it's being heard, and when you seeing it yourself. Let's prove this further. Y'all want to prove it further?
 
 
-**[Job 26:1-2](/bible/job/26#v1)**  *[[1:04:34](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3874s)]*
+**[Job 26:1-2](/bible/job/26#v1)**  *[[1:05:11](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3911s)]*
 
 > <sup>[1](/bible/job/26#v1)</sup> But Job answered and said,
 >
@@ -545,14 +545,14 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - Who can understand?
 
 
-**[Job 27:1](/bible/job/27#v1)**  *[[1:05:26](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3926s)]*
+**[Job 27:1](/bible/job/27#v1)**  *[[1:06:09](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3969s)]*
 
 > <sup>[1](/bible/job/27#v1)</sup> Moreover Job continued his parable, and said,
 
 - So, hold on a second. So, as Job is speaking, it says he continued his parable. So, what have we been reading? Come on now. He continued his parable. We've been reading parables when Job is speaking. For the most part, he's talking about himself, but he's also giving us insight in other things.
 
 
-**[Job 12:16](/bible/job/12#v16)**  *[[1:06:36](https://www.youtube.com/watch?v=fk68vOGCP-w&t=3996s)]*
+**[Job 12:16](/bible/job/12#v16)**  *[[1:06:47](https://www.youtube.com/watch?v=fk68vOGCP-w&t=4007s)]*
 
 > <sup>[16](/bible/job/12#v16)</sup> With him is strength and wisdom: the deceived and the deceiver are his.
 
@@ -563,7 +563,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So as Job is going into both himself and his friends, confirming that they are the wicked, this is what's appointed even in these days with Israel. The Lord has the deceived and the deceiver. He created both. He created both. Don't forget that.
 
 
-**[Job 27:11-14](/bible/job/27#v11)**  *[[1:07:43](https://www.youtube.com/watch?v=fk68vOGCP-w&t=4063s)]*
+**[Job 27:11-14](/bible/job/27#v11)**  *[[1:08:21](https://www.youtube.com/watch?v=fk68vOGCP-w&t=4101s)]*
 
 > <sup>[11](/bible/job/27#v11)</sup> I will teach you by the hand of God: that which is with the Almighty will I not conceal.
 >
@@ -584,7 +584,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - Wait, hold on. Come on, bro. Can we get that? Where you want to go? See that? That's how I know you Jews in the spirit on the Lord's day. That's how I know you Jews in the spirit.
 
 
-**[Isaiah 14:21](/bible/isaiah/14#v21)**  *[[1:09:40](https://www.youtube.com/watch?v=fk68vOGCP-w&t=4180s)]*
+**[Isaiah 14:21](/bible/isaiah/14#v21)**  *[[1:10:15](https://www.youtube.com/watch?v=fk68vOGCP-w&t=4215s)]*
 
 > <sup>[21](/bible/isaiah/14#v21)</sup> Prepare slaughter for his children for the iniquity of their fathers; that they do not rise, nor possess the land, nor fill the face of the world with cities.
 
@@ -593,7 +593,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - Y'all understand what Job... Listen. Job saying some stuff here again. We read it and we're like, "Yeah, Job was down bad." Oh, I don't want to be like Job. Listen, Job saying some heavy, heavy, heavy stuff, man. Heavy stuff.
 
 
-**[Job 27:14-17](/bible/job/27#v14)**  *[[1:10:40](https://www.youtube.com/watch?v=fk68vOGCP-w&t=4240s)]*
+**[Job 27:14-17](/bible/job/27#v14)**  *[[1:10:54](https://www.youtube.com/watch?v=fk68vOGCP-w&t=4254s)]*
 
 > <sup>[14](/bible/job/27#v14)</sup> If his children be multiplied, it is for the sword: and his offspring shall not be satisfied with bread.
 >
@@ -608,7 +608,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - What is going on in the tech booth? I can't. They went Episcopalian on us real quick.
 
 
-**[Isaiah 60:10-16](/bible/isaiah/60#v10)**  *[[1:11:44](https://www.youtube.com/watch?v=fk68vOGCP-w&t=4304s)]*
+**[Isaiah 60:10-16](/bible/isaiah/60#v10)**  *[[1:12:15](https://www.youtube.com/watch?v=fk68vOGCP-w&t=4335s)]*
 
 > <sup>[10](/bible/isaiah/60#v10)</sup> And the sons of strangers shall build up thy walls, and their kings shall minister unto thee: for in my wrath I smote thee, but in my favour have I had mercy on thee.
 >
@@ -637,7 +637,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So don't go anywhere. We're going to come back here. Can we go to Job 19? He said, "Thou will know that thou art my redeemer, the holy one of Jacob."
 
 
-**[Job 19:25-29](/bible/job/19#v25)**  *[[1:15:48](https://www.youtube.com/watch?v=fk68vOGCP-w&t=4548s)]*
+**[Job 19:25-29](/bible/job/19#v25)**  *[[1:17:07](https://www.youtube.com/watch?v=fk68vOGCP-w&t=4627s)]*
 
 > <sup>[25](/bible/job/19#v25)</sup> For I know that my redeemer liveth, and that he shall stand at the latter day upon the earth:
 >
@@ -672,14 +672,14 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So Job says very confidently, you need to know that there is a judgment that is coming. Right? So real quick, just show how they always look for excuses.
 
 
-**[Revelation 12:10](/bible/revelation/12#v10)**  *[[1:24:19](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5059s)]*
+**[Revelation 12:10](/bible/revelation/12#v10)**  *[[1:25:11](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5111s)]*
 
 > <sup>[10](/bible/revelation/12#v10)</sup> And I heard a loud voice saying in heaven, Now is come salvation, and strength, and the kingdom of our God, and the power of his Christ: for the accuser of our brethren is cast down, which accused them before our God day and night.
 
 - So the accuser of our brethren is cast down, which accused them before God day and night. Everybody understand that? So they're always finding something to hold against us. Again, whether it's medically, whether it's scholastically, you name it. It's criminally, it's always something that they're trying to bring against us, right?
 
 
-**[Daniel 12:13](/bible/daniel/12#v13)**  *[[1:25:13](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5113s)]*
+**[Daniel 12:13](/bible/daniel/12#v13)**  *[[1:26:14](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5174s)]*
 
 > <sup>[13](/bible/daniel/12#v13)</sup> But go thou thy way till the end be: for thou shalt rest, and stand in thy lot at the end of the days.
 
@@ -688,7 +688,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So where will Daniel be at the end? He's going to be here. Daniel is going to be here. Job is going to be here. Jeremiah, Isaiah, so on and so forth, is going to be here in those last days. And the list goes on. I don't know if I really want to go through the list. Maybe I'll do that in a class one day.
 
 
-**[2 Esdras 1:39-40](/bible/2-esdras/1#v39)**  *[[1:26:26](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5186s)]*
+**[2 Esdras 1:39-40](/bible/2-esdras/1#v39)**  *[[1:27:19](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5239s)]*
 
 > <sup>[39](/bible/2-esdras/1#v39)</sup> Unto whom I will give for leaders, Abraham, Isaac, and Jacob, Oseas, Amos, and Micheas, Joel, Abdias, and Jonas,
 >
@@ -699,7 +699,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So these men, who obviously have already perished, correct? But the Lord said he's going to give them for leaders. So, they're going to be where? They're going to be here as leaders in these last days. Whether they're to come, we don't know how much time it is before the Lord send Christ. It might be some of y'all right here, sitting right here.
 
 
-**[2 Esdras 2:18](/bible/2-esdras/2#v18)**  *[[1:28:30](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5310s)]*
+**[2 Esdras 2:18](/bible/2-esdras/2#v18)**  *[[1:28:35](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5315s)]*
 
 > <sup>[18](/bible/2-esdras/2#v18)</sup> For thy help will I send my servants Esay and Jeremy, after whose counsel I have sanctified and prepared for thee twelve trees laden with divers fruits,
 
@@ -708,7 +708,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - And as you see, I don't have a litany of visuals and news articles as normal. No, no, no. I want y'all to understand it. Lord's will. Lord's will. So, as you read it for yourself going forward, you'll be reading it a little bit differently. Correct?
 
 
-**[Job 20:22](/bible/job/20#v22)**  *[[1:29:33](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5373s)]*
+**[Job 20:22](/bible/job/20#v22)**  *[[1:30:03](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5403s)]*
 
 > <sup>[22](/bible/job/20#v22)</sup> In the fulness of his sufficiency he shall be in straits: every hand of the wicked shall come upon him.
 
@@ -717,21 +717,21 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So when that wicked man is full, he shall be in straits. Every hand of the wicked shall come upon him.
 
 
-**[Revelation 17:15](/bible/revelation/17#v15)**  *[[1:30:32](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5432s)]*
+**[Revelation 17:15](/bible/revelation/17#v15)**  *[[1:31:17](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5477s)]*
 
 > <sup>[15](/bible/revelation/17#v15)</sup> And he saith unto me, The waters which thou sawest, where the whore sitteth, are peoples, and multitudes, and nations, and tongues.
 
 - Where the … sitteth, meaning the … of Babylon. Jump to verse one so we can see the context.
 
 
-**[Revelation 17:1](/bible/revelation/17#v1)**  *[[1:30:32](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5432s)]*
+**[Revelation 17:1](/bible/revelation/17#v1)**  *[[1:31:32](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5492s)]*
 
 > <sup>[1](/bible/revelation/17#v1)</sup> And there came one of the seven angels which had the seven vials, and talked with me, saying unto me, Come hither; I will shew unto thee the judgment of the great whore that sitteth upon many waters:
 
 - So the judgment of the great … that sitteth upon many waters. Put that on screen. The … that sitteth upon many waters, because guess what, that symbolism of liberty transitions to almost 900 military bases all over the world. Transitions, or translates, to numerous CIA headquarters all over the world. Translates to all of these different entities from the US that have a foothold in all of these countries all over the world.
 
 
-**[Revelation 17:15-16](/bible/revelation/17#v15)**  *[[1:32:44](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5564s)]*
+**[Revelation 17:15-16](/bible/revelation/17#v15)**  *[[1:32:50](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5570s)]*
 
 > <sup>[15](/bible/revelation/17#v15)</sup> And he saith unto me, The waters which thou sawest, where the whore sitteth, are peoples, and multitudes, and nations, and tongues.
 >
@@ -742,14 +742,14 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So everyone where this nation sits is going to hate the … Everybody understand that?
 
 
-**[Job 20:22](/bible/job/20#v22)**  *[[1:33:49](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5629s)]*
+**[Job 20:22](/bible/job/20#v22)**  *[[1:33:50](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5630s)]*
 
 > <sup>[22](/bible/job/20#v22)</sup> In the fulness of his sufficiency he shall be in straits: every hand of the wicked shall come upon him.
 
 - So, every hand of the wicked of the nations is going to come upon him, who is the wicked. So, guess what? Job's friends are prophesying in the stead of the wicked. They are speaking of what the wicked will be doing in the last days, and the judgment that will befall those wicked nations and the wicked of our people. And we're going to prove that.
 
 
-**[Revelation 17:16-18](/bible/revelation/17#v16)**  *[[1:33:49](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5629s)]*
+**[Revelation 17:16-18](/bible/revelation/17#v16)**  *[[1:34:32](https://www.youtube.com/watch?v=fk68vOGCP-w&t=5672s)]*
 
 > <sup>[16](/bible/revelation/17#v16)</sup> And the ten horns which thou sawest upon the beast, these shall hate the whore, and shall make her desolate and naked, and shall eat her flesh, and burn her with fire.
 >
@@ -778,7 +778,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - Who can make war with him? The scriptures say that. Who can make war with him? This is the pride of this man. Actually, I teach the early class next week. I'm going to go into that. Y'all getting me hyped on the Lord's Sabbath day. Y'all some hype men right now. First was just me by myself, but now y'all in it.
 
 
-**[Job 20:22-23](/bible/job/20#v22)**  *[[1:41:31](https://www.youtube.com/watch?v=fk68vOGCP-w&t=6091s)]*
+**[Job 20:22-23](/bible/job/20#v22)**  *[[1:41:52](https://www.youtube.com/watch?v=fk68vOGCP-w&t=6112s)]*
 
 > <sup>[22](/bible/job/20#v22)</sup> In the fulness of his sufficiency he shall be in straits: every hand of the wicked shall come upon him.
 >
@@ -800,7 +800,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So you see what it says? And the cup which she had filled, fill to her double. Right now that cup is full of its wrath. That cup is the wrath of this damn beastly place. John, in the spirit of the Lord, said, "Listen, reward them double the cup of wrath that they gave unto your people."
 
 
-**[Job 20:23-25](/bible/job/20#v23)**  *[[1:43:28](https://www.youtube.com/watch?v=fk68vOGCP-w&t=6208s)]*
+**[Job 20:23-25](/bible/job/20#v23)**  *[[1:42:34](https://www.youtube.com/watch?v=fk68vOGCP-w&t=6154s)]*
 
 > <sup>[23](/bible/job/20#v23)</sup> When he is about to fill his belly, God shall cast the fury of his wrath upon him, and shall rain it upon him while he is eating.
 >
@@ -823,7 +823,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So think about this. Remember Job said the Lord is terrifying, troubling him with visions and signs. Correct? These are the things Job is seeing and can't sleep. The same, what other prophet said, I'mma give it away. Damn it, Habakkuk. I'm sorry. I don't know how to ask the question sometime. So, Habakkuk doesn't want to be here in that time. Why? Because the vision that the Lord gave him of the end is so terrible. He trembled. He said, "I don't want to be here during that time."
 
 
-**[Habakkuk 3:16](/bible/habakkuk/3#v16)**  *[[1:48:00](https://www.youtube.com/watch?v=fk68vOGCP-w&t=6480s)]*
+**[Habakkuk 3:16](/bible/habakkuk/3#v16)**  *[[1:48:26](https://www.youtube.com/watch?v=fk68vOGCP-w&t=6506s)]*
 
 > <sup>[16](/bible/habakkuk/3#v16)</sup> When I heard, my belly trembled; my lips quivered at the voice: rottenness entered into my bones, and I trembled in myself, that I might rest in the day of trouble: when he cometh up unto the people, he will invade them with his troops.
 
@@ -832,7 +832,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So this is telling you how evil that day is going to be when the Lord returns. When the Lord returns, he said, "Listen, the amount of destruction." He's coming in the midst of that destruction. When he comes back, it's going to be so terrifying. They don't want to be here. So this is what Job was tossing and turning in his bed as the Lord is revealing to him.
 
 
-**[Daniel 7:27-28](/bible/daniel/7#v27)**  *[[1:48:51](https://www.youtube.com/watch?v=fk68vOGCP-w&t=6531s)]*
+**[Daniel 7:27-28](/bible/daniel/7#v27)**  *[[1:49:45](https://www.youtube.com/watch?v=fk68vOGCP-w&t=6585s)]*
 
 > <sup>[27](/bible/daniel/7#v27)</sup> And the kingdom and dominion, and the greatness of the kingdom under the whole heaven, shall be given to the people of the saints of the most High, whose kingdom is an everlasting kingdom, and all dominions shall serve and obey him.
 >
@@ -858,7 +858,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - You hear what Isaiah said. As he sees this destruction, we're talking about men of the Lord who God gave understanding to directly and exactly. They were like, "Shoot, I'm fearful. I'm fearful because I'm seeing a destruction that I've never seen before." You got to think about this. Daniel knew the history of how Assyria took Israel. Isaiah knew the history of how Egypt did with us. They knew about destruction. There were many wars in their time. There was much destruction in their time. But they said, this right here, oh, this is different. Lord, please don't let me be alive during that time.
 
 
-**[Job 20:25-29](/bible/job/20#v25)**  *[[1:53:42](https://www.youtube.com/watch?v=fk68vOGCP-w&t=6822s)]*
+**[Job 20:25-29](/bible/job/20#v25)**  *[[1:53:53](https://www.youtube.com/watch?v=fk68vOGCP-w&t=6833s)]*
 
 > <sup>[25](/bible/job/20#v25)</sup> It is drawn, and cometh out of the body; yea, the glittering sword cometh out of his gall: terrors are upon him.
 >
@@ -888,7 +888,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So it's telling you that the wicked that they're talking about is going to have a certain level of status, a certain level of power.
 
 
-**[Job 21:14-15](/bible/job/21#v14)**  *[[1:55:29](https://www.youtube.com/watch?v=fk68vOGCP-w&t=6929s)]*
+**[Job 21:14-15](/bible/job/21#v14)**  *[[1:56:05](https://www.youtube.com/watch?v=fk68vOGCP-w&t=6965s)]*
 
 > <sup>[14](/bible/job/21#v14)</sup> Therefore they say unto God, Depart from us; for we desire not the knowledge of thy ways.
 >
@@ -901,7 +901,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - Damn. Damn them damn devils.
 
 
-**[Job 21:30](/bible/job/21#v30)**  *[[1:56:38](https://www.youtube.com/watch?v=fk68vOGCP-w&t=6998s)]*
+**[Job 21:30](/bible/job/21#v30)**  *[[1:57:11](https://www.youtube.com/watch?v=fk68vOGCP-w&t=7031s)]*
 
 > <sup>[30](/bible/job/21#v30)</sup> That the wicked is reserved to the day of destruction? they shall be brought forth to the day of wrath.
 
@@ -910,7 +910,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So the wicked shall be brought forth to the day of wrath.
 
 
-**[2 Esdras 2:42-47](/bible/2-esdras/2#v42)**  *[[1:57:30](https://www.youtube.com/watch?v=fk68vOGCP-w&t=7050s)]*
+**[2 Esdras 2:42-47](/bible/2-esdras/2#v42)**  *[[1:58:07](https://www.youtube.com/watch?v=fk68vOGCP-w&t=7087s)]*
 
 > <sup>[42](/bible/2-esdras/2#v42)</sup> I Esdras saw upon the mount Sion a great people, whom I could not number, and they all praised the Lord with songs.
 >
@@ -937,7 +937,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - That stood so stiffly for the name of the Lord. Now, I know I said that was it.
 
 
-**[Job 3:25-26](/bible/job/3#v25)**  *[[2:01:04](https://www.youtube.com/watch?v=fk68vOGCP-w&t=7264s)]*
+**[Job 3:25-26](/bible/job/3#v25)**  *[[2:01:28](https://www.youtube.com/watch?v=fk68vOGCP-w&t=7288s)]*
 
 > <sup>[25](/bible/job/3#v25)</sup> For the thing which I greatly feared is come upon me, and that which I was afraid of is come unto me.
 >
@@ -948,7 +948,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 - So Job is greatly afraid. Remember, we read about the visions that the Lord showed him. The thing that he greatly feared came upon him. Job knew what would come upon Israel. Y'all understand? Because at the time when Job was afflicted, he didn't have the thought of losing all his riches or losing his family. Those thoughts never crossed his mind. So it wasn't something he feared per se. Job is prophesying about what was to come upon the nation of Israel.
 
 
-**[Job 4:3-6](/bible/job/4#v3)**  *[[2:02:09](https://www.youtube.com/watch?v=fk68vOGCP-w&t=7329s)]*
+**[Job 4:3-6](/bible/job/4#v3)**  *[[2:02:16](https://www.youtube.com/watch?v=fk68vOGCP-w&t=7336s)]*
 
 > <sup>[3](/bible/job/4#v3)</sup> Behold, thou hast instructed many, and thou hast strengthened the weak hands.
 >
@@ -965,7 +965,7 @@ tags: ["IUIC in the ClassRoom", "adversity"]
 
 ## In Closing
 
-*[[2:03:08](https://www.youtube.com/watch?v=fk68vOGCP-w&t=7388s)]* So we have to endure until the end. And Lord's will, we'll get our crowns back. So I'm going to end it there. All praise to the most high.
+*[[2:03:04](https://www.youtube.com/watch?v=fk68vOGCP-w&t=7384s)]* So we have to endure until the end. And Lord's will, we'll get our crowns back. So I'm going to end it there. All praise to the most high.
 
 ---
 

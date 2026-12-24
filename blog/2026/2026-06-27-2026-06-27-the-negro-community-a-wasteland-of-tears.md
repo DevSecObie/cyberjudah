@@ -27,25 +27,25 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 
 ## Scriptures Opened
 
-**[Ecclesiasticus 32:24](/bible/sirach/32#v24)**  *[[25:22](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=1522s)]*
+**[Ecclesiasticus 32:24](/bible/sirach/32#v24)**  *[[25:30](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=1530s)]*
 
 > <sup>[24](/bible/sirach/32#v24)</sup> He that believeth in the Lord taketh heed to the commandment; and he that trusteth in him shall fare never the worse.
 
 - He that believeth in the Lord taketh heed to the commandment. That is what belief means. Belief makes you take heed to God's commandments. The black church has not figured that one out yet; most of them do not even know about the Apocrypha.
 
-**[1 John 5:3](/bible/1-john/5#v3)**  *[[26:03](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=1563s)]*
+**[1 John 5:3](/bible/1-john/5#v3)**  *[[26:06](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=1566s)]*
 
 > <sup>[3](/bible/1-john/5#v3)</sup> For this is the love of God, that we keep his commandments: and his commandments are not grievous.
 
 - The pastors keep saying it is all about love, but it is not what the Bible says love is. For this is the love of God, that we keep his commandments: and his commandments are not grievous. You mean they never read that? If they read it, they will still say you do not have to keep them. Then what does the Bible mean? They cannot answer it.
 
-**[2 John 1:6](/bible/2-john/1#v6)**  *[[26:27](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=1587s)]*
+**[2 John 1:6](/bible/2-john/1#v6)**  *[[26:29](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=1589s)]*
 
 > <sup>[6](/bible/2-john/1#v6)</sup> And this is love, that we walk after his commandments. This is the commandment, That, as ye have heard from the beginning, ye should walk in it.
 
 - And this is love, that we walk after his commandments. That is love. This is the commandment, that, as ye have heard from the beginning, ye should walk in it.
 
-**[Romans 7:5-8](/bible/romans/7#v5)**  *[[26:46](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=1606s)]*
+**[Romans 7:5-8](/bible/romans/7#v5)**  *[[26:56](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=1616s)]*
 
 - For when we were in the flesh, the motions of sins did work in our members to bring forth fruit unto death: we did sinful things by nature, adultery, lying, stealing.
 
@@ -61,7 +61,7 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 
 > <sup>[8](/bible/romans/7#v8)</sup> But sin, taking occasion by the commandment, wrought in me all manner of concupiscence. For without the law sin was dead.
 
-**[Isaiah 1:4-5](/bible/isaiah/1#v4)**  *[[33:06](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=1986s)]*
+**[Isaiah 1:4-5](/bible/isaiah/1#v4)**  *[[33:12](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=1992s)]*
 
 > <sup>[4](/bible/isaiah/1#v4)</sup> Ah sinful nation, a people laden with iniquity, a seed of evildoers, children that are corrupters: they have forsaken the Lord, they have provoked the Holy One of Israel unto anger, they are gone away backward.
 >
@@ -71,7 +71,7 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 - Why should ye be stricken any more? Ye will revolt more and more: our people revolt more and more against the Lord, and we are stricken through all the curses God put on us. The whole head is sick, and the whole heart faint: the head is the southern kingdom, starting with Judah.
 - This body is like a hospital: everybody in here is sick, and we are all trying to get right. So when you write letters full of complaints about the brother or sister sitting next to you, understand that the person next to you is battling their own problems too. Maybe she did not talk to you because she is going through something. The Israelite community in IUIC is the greatest community, but we are all still healing.
 
-**[2 Esdras 10:15, 24](/bible/2-esdras/10#v15)**  *[[40:37](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=2437s)]*
+**[2 Esdras 10:15, 24](/bible/2-esdras/10#v15)**  *[[40:49](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=2449s)]*
 
 > <sup>[15](/bible/2-esdras/10#v15)</sup> Now therefore keep thy sorrow to thyself, and bear with a good courage that which hath befallen thee.
 >
@@ -80,7 +80,7 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 - This instruction was given to a woman who lost her child: now therefore keep thy sorrow to thyself, and bear with a good courage that which hath befallen thee. And shake off thy great heaviness, and put away the multitude of sorrows, that the Mighty may be merciful unto thee again, and the Highest shall give thee rest.
 - It does not mean you do not get counsel or help, but you cannot live in a circular situation where people are forever trying to talk you out of things. The scriptures are the healing; you get cured with the word of God. It is not that the leadership does not care, but if you entertain everybody's qualms about everything, you will never get anywhere.
 
-**[Isaiah 59:1-2](/bible/isaiah/59#v1)**  *[[42:03](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=2523s)]*
+**[Isaiah 59:1-2](/bible/isaiah/59#v1)**  *[[42:12](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=2532s)]*
 
 > <sup>[1](/bible/isaiah/59#v1)</sup> Behold, the Lord’s hand is not shortened, that it cannot save; neither his ear heavy, that it cannot hear:
 >
@@ -89,7 +89,7 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 - Behold, the Lord's hand is not shortened, that it cannot save; neither his ear heavy, that it cannot hear. They made a play called Your Arms Too Short to Box with God; the Bible says the opposite. God can save us and deliver us whenever he wants.
 - But your iniquities have separated between you and your God, and your sins have hid his face from you, that he will not hear. That is the problem right there. It is not that his arm is too short or his ear too heavy; we are not right, and we are not changing our lives. That is the problem with Christianity: they are not trying to transform their lives to that of the nation of Israel according to the holy scriptures.
 
-**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[43:28](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=2608s)]*
+**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[43:36](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=2616s)]*
 
 - Know ye not that the unrighteous shall not inherit the kingdom of God? We often read this, but this time we took it slow, word by word, with the videos that go with these issues.
 
@@ -157,7 +157,7 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 
     He is the guide of them who keep his commandments: let not your sins weigh you down. When you fall, Satan gets in your ear and whispers, you are no good, you need to leave this truth, God cannot use a person like you. Well, he used Samson, he used David, he used a lot of our forefathers that fell to sin. And let not your iniquities lift up themselves: do not let them rise back up in your body. But woe be unto them that are bound with their sins, and covered with their iniquities, like as a field is covered over with bushes, and the path thereof covered with thorns, that no man may travel through. Just like no man can travel through that path, we cannot reach you with the scriptures any more; your heart is hardened, sin has dominated your life, and you are not you any more. It is left undressed, and is cast into the fire to be consumed. Death and destruction is the final outcome. Stop.
 
-**[Galatians 4:16](/bible/galatians/4#v16)**  *[[1:21:12](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=4872s)]*
+**[Galatians 4:16](/bible/galatians/4#v16)**  *[[1:21:24](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=4884s)]*
 
 > <sup>[16](/bible/galatians/4#v16)</sup> Am I therefore become your enemy, because I tell you the truth?
 
@@ -176,14 +176,14 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 - The mouth of the wicked and the mouth of the deceitful are opened against me; they have spoken against me with a lying tongue. They compassed me about with words of hatred, and fought against me without a cause. That is the black and brown community toward us. We get hatred every day; people curse us out that have never met us. There is so much venom against us, and for my love they are my adversaries.
 - They are furious at the word of God and want to fight the brothers just for reading the Bible. At one church they brought out a gun on the brothers. They can hear it in the church because they get lies in there; they know a lot of these pastors are no good. Years ago in Detroit, a young man told the brothers on the street that he left his church because the pastor was laundering drug money through the church, putting dealers on the books as ushers to clean the money. Our people are wise to do evil.
 
-**[Proverbs 9:8](/bible/proverbs/9#v8)**  *[[1:24:16](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=5056s)]*
+**[Proverbs 9:8](/bible/proverbs/9#v8)**  *[[1:24:24](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=5064s)]*
 
 > <sup>[8](/bible/proverbs/9#v8)</sup> Reprove not a scorner, lest he hate thee: rebuke a wise man, and he will love thee.
 
 - Reprove not a scorner, lest he hate thee. The scorner does not want to hear how the Bible has the solutions to fix his life; he wants to hear that he can keep living in debauchery. That is a destroyed mind.
 - Rebuke a wise man, and he will love thee. That is every brother and sister in here: we all got rebuked at one time or another, and we said, I want to learn more, because I know that is the word of God.
 
-**[Hosea 4:6](/bible/hosea/4#v6)**  *[[1:25:36](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=5136s)]*
+**[Hosea 4:6](/bible/hosea/4#v6)**  *[[1:25:40](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=5140s)]*
 
 > <sup>[6](/bible/hosea/4#v6)</sup> My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children.
 
@@ -196,14 +196,14 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 
     And ye shall be unto me a kingdom of priests, and an holy nation. That was the promise made to us and our ancestors; that is the priesthood we were rejected from for forgetting the law.
 
-**[Psalms 119:128](/bible/psalms/119#v128)**  *[[1:28:08](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=5288s)]*
+**[Psalms 119:128](/bible/psalms/119#v128)**  *[[1:28:13](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=5293s)]*
 
 > <sup>[128](/bible/psalms/119#v128)</sup> Therefore I esteem all thy precepts concerning all things to be right; and I hate every false way.
 
 - Therefore I esteem all thy precepts concerning all things to be right; and I hate every false way. We must learn to hate every false way, including the false ways we put on ourselves.
 - A video was played teaching that the fake hair is a sign of trauma. This is not talking about alopecia or a medical condition; it is a woman with a head full of hair who hates her God given hair and loves someone else's hair on her head instead. The scripture says love your neighbor as you love yourself; if she cannot love herself, how will she love you? And that trauma gets passed to the daughters. Much of the hair sold to our women was first shaved off in ceremonies dedicated to idols overseas and then shipped here. Take it off, and start getting the mind right with what God gave you.
 
-**[Job 39:13-17](/bible/job/39#v13)**  *[[1:31:55](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=5515s)]*
+**[Job 39:13-17](/bible/job/39#v13)**  *[[1:32:00](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=5520s)]*
 
 > <sup>[13](/bible/job/39#v13)</sup> Gavest thou the goodly wings unto the peacocks? or wings and feathers unto the ostrich?
 >
@@ -224,7 +224,7 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 - Even the sea monsters draw out the breast, they give suck to their young ones: the daughter of my people is become cruel, like the ostriches in the wilderness. God through Jeremiah compares the daughters of Zion, even the most educated with all the degrees, to the bird he deprived of wisdom. This whole class is a class of self reflection, and that includes the teacher: reading Corinthians earlier cut all of us.
 - A mock nature documentary was played that narrates street brawls in the black community like a sporting event or a zoo safari. Those videos are all over social media, and they are making the worst behavior among us the face of all black people. That is called an ethnic image: a stereotype assigned to a whole people by default.
 
-**[Isaiah 59:1-4](/bible/isaiah/59#v1)**  *[[1:37:52](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=5872s)]*
+**[Isaiah 59:1-4](/bible/isaiah/59#v1)**  *[[1:38:01](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=5881s)]*
 
 > <sup>[1](/bible/isaiah/59#v1)</sup> Behold, the Lord’s hand is not shortened, that it cannot save; neither his ear heavy, that it cannot hear:
 >
@@ -259,7 +259,7 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 
     And the nations were angry, and thy wrath is come. All these nations and religious organizations say they want the Messiah to return, but the Bible prophesies the nations will be angry when he comes, because he is coming with justice and judgment, and many of them are living on stolen land. He will give reward unto his servants the prophets, and to the saints: that reward is power. And he shall destroy them which destroy the earth: they blame the aerosols in our community for the ozone while they send up the rockets, drill out the oil, and drop the missiles. They know who has been destroying the earth, and that is why they will be angry at his return.
 
-**[Isaiah 9:6-7](/bible/isaiah/9#v6)**  *[[1:56:03](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=6963s)]*
+**[Isaiah 9:6-7](/bible/isaiah/9#v6)**  *[[1:56:11](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=6971s)]*
 
 > <sup>[6](/bible/isaiah/9#v6)</sup> For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.
 
@@ -321,7 +321,7 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 
 > <sup>[7](/bible/isaiah/9#v7)</sup> Of the increase of his government and peace there shall be no end, upon the throne of David, and upon his kingdom, to order it, and to establish it with judgment and with justice from henceforth even for ever. The zeal of the Lord of hosts will perform this.
 
-**[Isaiah 59:5-8](/bible/isaiah/59#v5)**  *[[2:08:10](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=7690s)]*
+**[Isaiah 59:5-8](/bible/isaiah/59#v5)**  *[[2:08:44](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=7724s)]*
 
 - They hatch cockatrice' eggs, and weave the spider's web. A cockatrice is a poisonous serpent. Put verses two through four together and this is what comes out of it: he that eateth of their eggs dieth, and that which is crushed breaketh out into a viper. The eggs are the children; a generation walking in iniquity produces evil offspring. A story was told of a community meeting where a woman screamed at the police for not stopping the drug dealing in her building; when the sting operation came, the dealers they arrested were her own sons.
 
@@ -369,7 +369,7 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 
     Woe to the rebellious children, saith the Lord, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin: that walk to go down into Egypt, and have not asked at my mouth; to strengthen themselves in the strength of Pharaoh, and to trust in the shadow of Egypt. At that time it was actual Egypt; today America is the shadow of Egypt, and our people trust in it instead of asking at God's mouth.
 
-**[Isaiah 59:9-15](/bible/isaiah/59#v9)**  *[[2:24:38](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=8678s)]*
+**[Isaiah 59:9-15](/bible/isaiah/59#v9)**  *[[2:24:40](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=8680s)]*
 
 > <sup>[9](/bible/isaiah/59#v9)</sup> Therefore is judgment far from us, neither doth justice overtake us: we wait for light, but behold obscurity; for brightness, but we walk in darkness.
 
@@ -429,7 +429,7 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 
 > <sup>[15](/bible/isaiah/59#v15)</sup> Yea, truth faileth; and he that departeth from evil maketh himself a prey: and the Lord saw it, and it displeased him that there was no judgment.
 
-**[Matthew 11:28](/bible/matthew/11#v28)**  *[[2:47:55](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=10075s)]*
+**[Matthew 11:28](/bible/matthew/11#v28)**  *[[2:47:58](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=10078s)]*
 
 > <sup>[28](/bible/matthew/11#v28)</sup> Come unto me, all ye that labour and are heavy laden, and I will give you rest.
 
@@ -441,7 +441,7 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 
     And it shall come to pass in the day that the Lord shall give thee rest from thy sorrow, and from thy fear, and from the hard bondage wherein thou wast made to serve. The rest Christ offers is rest from the sorrow, the fear, and the hard bondage of Israel's captivity. That is who come unto me is addressed to.
 
-**[Prayer of Azariah 1:1-6](/bible/song-of-the-three-children/1#v1)**  *[[2:48:58](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=10138s)]*
+**[Prayer of Azariah 1:1-6](/bible/song-of-the-three-children/1#v1)**  *[[2:49:04](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=10144s)]*
 
 > <sup>[1](/bible/song-of-the-three-children/1#v1)</sup> And they walked in the midst of the fire, praising God, and blessing the Lord.
 >
@@ -464,7 +464,7 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 
 - For the Lord will have mercy on Jacob, and will yet choose Israel. We are messed up as a people, but because of the covenant with Abraham, Isaac, and Jacob, he will yet choose us. That is mercy. Thank God for mercy.
 
-**[Lamentations 4:1-2](/bible/lamentations/4#v1)**  *[[2:51:35](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=10295s)]*
+**[Lamentations 4:1-2](/bible/lamentations/4#v1)**  *[[2:51:42](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=10302s)]*
 
 > <sup>[1](/bible/lamentations/4#v1)</sup> How is the gold become dim! how is the most fine gold changed! the stones of the sanctuary are poured out in the top of every street.
 >
@@ -472,7 +472,7 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 
 - How is the gold become dim! how is the most fine gold changed! The precious sons of Zion, comparable to fine gold, how are they esteemed as earthen pitchers, the work of the hands of the potter! At one time we were the gold, the jewels, the golden cup; today we are esteemed as clay pots. One has value, one does not. That is us today, and that is what this whole class has been looking at.
 
-**[Leviticus 26:44-45](/bible/leviticus/26#v44)**  *[[2:52:52](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=10372s)]*
+**[Leviticus 26:44-45](/bible/leviticus/26#v44)**  *[[2:53:02](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=10382s)]*
 
 > <sup>[44](/bible/leviticus/26#v44)</sup> And yet for all that, when they be in the land of their enemies, I will not cast them away, neither will I abhor them, to destroy them utterly, and to break my covenant with them: for I am the Lord their God.
 
@@ -498,7 +498,7 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 
 > <sup>[45](/bible/leviticus/26#v45)</sup> But I will for their sakes remember the covenant of their ancestors, whom I brought forth out of the land of Egypt in the sight of the heathen, that I might be their God: I am the Lord.
 
-**[Hebrews 8:8-10](/bible/hebrews/8#v8)**  *[[2:54:55](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=10495s)]*
+**[Hebrews 8:8-10](/bible/hebrews/8#v8)**  *[[2:55:18](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=10518s)]*
 
 > <sup>[8](/bible/hebrews/8#v8)</sup> For finding fault with them, he saith, Behold, the days come, saith the Lord, when I will make a new covenant with the house of Israel and with the house of Judah:
 >
@@ -509,13 +509,13 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 - Here is a question to ask Christians who know about the split of the kingdom: where is the northern kingdom in the New Testament? They do not know. Behold, the days come, saith the Lord, when I will make a new covenant with the house of Israel and with the house of Judah. Both kingdoms are mentioned right here.
 - For this is the covenant that I will make with the house of Israel after those days, saith the Lord; I will put my laws into their mind, and write them in their hearts: and I will be to them a God, and they shall be to me a people. The new covenant is God's laws written in Israel's mind and heart, not the laws done away.
 
-**[2 Chronicles 7:14](/bible/2-chronicles/7#v14)**  *[[2:56:24](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=10584s)]*
+**[2 Chronicles 7:14](/bible/2-chronicles/7#v14)**  *[[2:56:45](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=10605s)]*
 
 > <sup>[14](/bible/2-chronicles/7#v14)</sup> If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.
 
 - A famous scripture that hung in many of our mothers' houses, that all the churches use but do not understand. If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways: turn means repent. Then will I hear from heaven: remember, his ear is not heavy that it cannot hear, but our iniquities separated us. Now he gives the solution. And will forgive their sin, and will heal their land.
 
-**[1 Samuel 2:6-8](/bible/1-samuel/2#v6)**  *[[2:57:36](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=10656s)]*
+**[1 Samuel 2:6-8](/bible/1-samuel/2#v6)**  *[[2:57:48](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=10668s)]*
 
 > <sup>[6](/bible/1-samuel/2#v6)</sup> The Lord killeth, and maketh alive: he bringeth down to the grave, and bringeth up.
 
@@ -529,7 +529,7 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 
 - To set them among princes, and to make them inherit the throne of glory: for the pillars of the earth are the Lord's, and he hath set the world upon them. From the dunghill to the throne of glory: that is planet rulership.
 
-**[Isaiah 59:16-21](/bible/isaiah/59#v16)**  *[[3:00:33](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=10833s)]*
+**[Isaiah 59:16-21](/bible/isaiah/59#v16)**  *[[3:00:39](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=10839s)]*
 
 > <sup>[16](/bible/isaiah/59#v16)</sup> And he saw that there was no man, and wondered that there was no intercessor: therefore his arm brought salvation unto him; and his righteousness, it sustained him.
 
@@ -551,14 +551,14 @@ Clips were played from the sit down this week where Captain Mattathias, Captain 
 >
 > <sup>[21](/bible/isaiah/59#v21)</sup> As for me, this is my covenant with them, saith the Lord; My spirit that is upon thee, and my words which I have put in thy mouth, shall not depart out of thy mouth, nor out of the mouth of thy seed, nor out of the mouth of thy seed’s seed, saith the Lord, from henceforth and for ever.
 
-**[Matthew 5:14](/bible/matthew/5#v14)**  *[[3:05:48](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=11148s)]*  (Deacon's addition)
+**[Matthew 5:14](/bible/matthew/5#v14)**  *[[3:06:06](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=11166s)]*  (Deacon's addition)
 
 > <sup>[14](/bible/matthew/5#v14)</sup> Ye are the light of the world. A city that is set on an hill cannot be hid.
 
 - We read in Corinthians a whole list of sins, and then it says, and such were some of you. That is the black community. Christianity wants us to forget God's commandments and confuses the law with animal sacrifice, but it is the commandments that identify if I am a thief, a fornicator, a liar, a covetous man. The law of God has to expose those demons, sin has to be brought out, and repentance has to come forth. That is how we become the righteous city.
 - Ye are the light of the world. A city that is set on an hill cannot be hid. The black community is basically the city, and it is the kingdom. If we do not get rid of the sin, we can never be that proper city the Lord is building where the light shineth. We have to learn how to apply God's commandments; that is how we build that city and grow like that mustard seed into great righteousness.
 
-**[Genesis 1:26-28](/bible/genesis/1#v26)**  *[[3:07:32](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=11252s)]*  (Officer's addition)
+**[Genesis 1:26-28](/bible/genesis/1#v26)**  *[[3:07:38](https://www.youtube.com/watch?v=U39hwR1pDTQ&t=11258s)]*  (Officer's addition)
 
 - Men, we want dominion, we want rulership, we want to subdue the nations. The government must be in place, and in that we must be keeping the commandments; it is the only way we are going to get it.
 

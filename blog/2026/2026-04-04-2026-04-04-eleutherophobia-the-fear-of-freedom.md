@@ -42,7 +42,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "egypt", "leadership",
 - Seek ye the Lord: our people would rather seek Creflo Dollar, Nicki Minaj and every wicked influencer than the Father.
 
 
-**[John 8:25-32](/bible/john/8#v25)**  *[[30:41](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=1841s)]*
+**[John 8:25-32](/bible/john/8#v25)**  *[[31:22](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=1882s)]*
 
 > <sup>[25](/bible/john/8#v25)</sup> Then said they unto him, Who art thou? And Jesus saith unto them, Even the same that I said unto you from the beginning.
 >
@@ -69,7 +69,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "egypt", "leadership",
 
 *[[33:15](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=1995s)]* **In The News: Godfrey telling Shannon Sharpe what the head of an organized crime family said about black people** — Everybody copies us, our music and our style, but the one thing we do not have is unity, so we are easy to break up. We cannot even organize crime; the nations know they have conditioned us, and only under the Father's laws can this people gather.
 
-**[Isaiah 42:7](/bible/isaiah/42#v7)**  *[[39:09](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=2349s)]*
+**[Isaiah 42:7](/bible/isaiah/42#v7)**  *[[39:30](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=2370s)]*
 
 > <sup>[7](/bible/isaiah/42#v7)</sup> To open the blind eyes, to bring out the prisoners from the prison, and them that sit in darkness out of the prison house.
 
@@ -78,7 +78,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "egypt", "leadership",
 - The church is a morgue and a prison house of dead spirits; we all came out of it and our people can repent, but they are institutionalized, and each president is the warden, the modern-day Pharaoh.
 
 
-**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[40:32](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=2432s)]*
+**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[41:12](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=2472s)]*
 
 > <sup>[22](/bible/isaiah/42#v22)</sup> But this is a people robbed and spoiled; they are all of them snared in holes, and they are hid in prison houses: they are for a prey, and none delivereth; for a spoil, and none saith, Restore.
 
@@ -95,7 +95,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "egypt", "leadership",
     All that devour thee shall be devoured and all thine adversaries go into captivity; every nation had a hand in spoiling us, the Arabs included, and what you see overseas is the Lord's righteous judgment.
 
 
-**[Psalms 147:1-7](/bible/psalms/147#v1)**  *[[47:57](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=2877s)]*
+**[Psalms 147:1-7](/bible/psalms/147#v1)**  *[[48:31](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=2911s)]*
 
 > <sup>[1](/bible/psalms/147#v1)</sup> Praise ye the Lord: for it is good to sing praises unto our God; for it is pleasant; and praise is comely.
 >
@@ -124,7 +124,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "egypt", "leadership",
     The heart is the mind: the broken in heart are the broken in mind and spirit.
 
 
-**[Matthew 24:3-6](/bible/matthew/24#v3)**  *[[52:38](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=3158s)]*
+**[Matthew 24:3-6](/bible/matthew/24#v3)**  *[[53:04](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=3184s)]*
 
 - The disciples asked privately when these things would be; the disciples are back on the earth today, and this Bible is a mystery given only to you, being fulfilled while you read it.
 
@@ -153,7 +153,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "egypt", "leadership",
 
 *[[55:07](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=3307s)]* **In The News: A list of every major American war since World War I, with dates, and the smaller interventions** — Wars and rumours of wars have been going on since 1917, through Korea, Vietnam, the Gulf, Afghanistan and Iraq to 2026; these are birthing pains, and brothers see each one and fall back to sleep.
 
-**[Matthew 24:7-10](/bible/matthew/24#v7)**  *[[1:05:41](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=3941s)]*
+**[Matthew 24:7-10](/bible/matthew/24#v7)**  *[[1:06:38](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=3998s)]*
 
 > <sup>[7](/bible/matthew/24#v7)</sup> For nation shall rise against nation, and kingdom against kingdom: and there shall be famines, and pestilences, and earthquakes, in divers places.
 >
@@ -227,7 +227,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "egypt", "leadership",
 > <sup>[17](/bible/hebrews/12#v17)</sup> For ye know how that afterward, when he would have inherited the blessing, he was rejected: for he found no place of repentance, though he sought it carefully with tears.
 
 
-**[Matthew 18:18](/bible/matthew/18#v18)**  *[[1:32:12](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=5532s)]*
+**[Matthew 18:18](/bible/matthew/18#v18)**  *[[1:32:57](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=5577s)]*
 
 > <sup>[18](/bible/matthew/18#v18)</sup> Verily I say unto you, Whatsoever ye shall bind on earth shall be bound in heaven: and whatsoever ye shall loose on earth shall be loosed in heaven.
 
@@ -246,7 +246,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "egypt", "leadership",
 
 *[[1:34:21](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=5661s)]* **In The News: The steak scene from The Matrix: the betrayer who knows the steak is not real and says ignorance is bliss** — That is the face of a brother nine years in the truth who goes back for one puff of the blunt; one morsel of meat, and he becomes a betrayer and an offender of the word.
 
-**[Isaiah 26:3](/bible/isaiah/26#v3)**  *[[1:42:04](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=6124s)]*
+**[Isaiah 26:3](/bible/isaiah/26#v3)**  *[[1:42:17](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=6137s)]*
 
 > <sup>[3](/bible/isaiah/26#v3)</sup> Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.
 
@@ -271,7 +271,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "egypt", "leadership",
     Meditate on the law day and night: that is the mindset that is stayed on him.
 
 
-**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[1:49:44](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=6584s)]*
+**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[1:50:11](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=6611s)]*
 
 > <sup>[7](/bible/wisdom-of-solomon/18#v7)</sup> So of thy people was accepted both the salvation of the righteous, and destruction of the enemies.
 
@@ -282,9 +282,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "egypt", "leadership",
 
 *[[1:52:10](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=6730s)]* **In The News: Drapetomania: the slave's desire to escape once classified as a mental illness** — Not even a dog wants his back beaten, yet the oppressor called wanting to leave the plantation a disease, and did such a job that now our people are fearful of freedom itself.
 
-*[[1:54:46](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=6886s)]* **In The News: Joel Webbon saying most of the black church in America is heretical and that black people should go find a white church with qualified men** — Come home to master and be reconditioned; they know the prophets are back on the earth and cannot stop this truth, so they call for our people to be taught again by the white man.
+*[[1:55:39](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=6939s)]* **In The News: Joel Webbon saying most of the black church in America is heretical and that black people should go find a white church with qualified men** — Come home to master and be reconditioned; they know the prophets are back on the earth and cannot stop this truth, so they call for our people to be taught again by the white man.
 
-**[1 John 2:15-17](/bible/1-john/2#v15)**  *[[1:57:07](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=7027s)]*
+**[1 John 2:15-17](/bible/1-john/2#v15)**  *[[1:57:20](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=7040s)]*
 
 > <sup>[15](/bible/1-john/2#v15)</sup> Love not the world, neither the things that are in the world. If any man love the world, the love of the Father is not in him.
 >
@@ -334,7 +334,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "egypt", "leadership",
 > <sup>[17](/bible/romans/6#v17)</sup> But God be thanked, that ye were the servants of sin, but ye have obeyed from the heart that form of doctrine which was delivered you.
 
 
-**[Revelation 14:12](/bible/revelation/14#v12)**  *[[2:07:09](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=7629s)]*
+**[Revelation 14:12](/bible/revelation/14#v12)**  *[[2:07:31](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=7651s)]*
 
 > <sup>[12](/bible/revelation/14#v12)</sup> Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.
 
@@ -343,7 +343,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "egypt", "leadership",
 - Many cannot function without an oppressor, because freedom comes with change and responsibility: welfare, food stamps and Section 8 are tools to get where you need to be while we gather and create markets and farms for the nation, not a life.
 
 
-**[Deuteronomy 17:14-15](/bible/deuteronomy/17#v14)**  *[[2:10:33](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=7833s)]*
+**[Deuteronomy 17:14-15](/bible/deuteronomy/17#v14)**  *[[2:12:13](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=7933s)]*
 
 > <sup>[14](/bible/deuteronomy/17#v14)</sup> When thou art come unto the land which the Lord thy God giveth thee, and shalt possess it, and shalt dwell therein, and shalt say, I will set a king over me, like as all the nations that are about me;
 >
@@ -354,9 +354,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "egypt", "leadership",
 - Voting your oppressor in is voting yourself further down; no man that wars entangles himself with the affairs of this life. Let the age of decadence play out.
 
 
-*[[2:14:31](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=8071s)]* **In The News: Latinos for Trump rebranded as Latino Americans for Trump, and the deportations that followed** — They hated their own people and voted for the devil, and he kicked them out of the country and did nothing for them. We are not to be voting; our war is spiritual.
+*[[2:14:54](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=8094s)]* **In The News: Latinos for Trump rebranded as Latino Americans for Trump, and the deportations that followed** — They hated their own people and voted for the devil, and he kicked them out of the country and did nothing for them. We are not to be voting; our war is spiritual.
 
-**[Revelation 14:8](/bible/revelation/14#v8)**  *[[2:15:21](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=8121s)]*
+**[Revelation 14:8](/bible/revelation/14#v8)**  *[[2:16:27](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=8187s)]*
 
 > <sup>[8](/bible/revelation/14#v8)</sup> And there followed another angel, saying, Babylon is fallen, is fallen, that great city, because she made all nations drink of the wine of the wrath of her fornication.
 
@@ -371,7 +371,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "egypt", "leadership",
     He that leadeth into captivity shall go into captivity and he that killeth with the sword must be killed with the sword; here is the patience and the faith of the saints, and that faith is revenge.
 
 
-**[Isaiah 19:1-2](/bible/isaiah/19#v1)**  *[[2:18:23](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=8303s)]*
+**[Isaiah 19:1-2](/bible/isaiah/19#v1)**  *[[2:18:54](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=8334s)]*
 
 > <sup>[1](/bible/isaiah/19#v1)</sup> The burden of Egypt. Behold, the Lord rideth upon a swift cloud, and shall come into Egypt: and the idols of Egypt shall be moved at his presence, and the heart of Egypt shall melt in the midst of it.
 
@@ -390,7 +390,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "egypt", "leadership",
     The great city spiritually called Sodom and Egypt, where also our Lord was crucified: they crucify him in his image, his message and in denying that you men are the greatest thing on the earth.
 
 
-**[Mark 3:25-26](/bible/mark/3#v25)**  *[[2:23:38](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=8618s)]*
+**[Mark 3:25-26](/bible/mark/3#v25)**  *[[2:24:18](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=8658s)]*
 
 > <sup>[25](/bible/mark/3#v25)</sup> And if a house be divided against itself, that house cannot stand.
 >
@@ -401,7 +401,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "egypt", "leadership",
 - If Satan rise up against himself and be divided, he cannot stand: Esau's sons fighting each other is not our fight. Trump looks foolish threatening bombs one moment and agreeing the next, but do not sleep on Esau; it is God that takes them down.
 
 
-**[John 11:46-48](/bible/john/11#v46)**  *[[2:26:05](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=8765s)]*
+**[John 11:46-48](/bible/john/11#v46)**  *[[2:26:56](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=8816s)]*
 
 > <sup>[46](/bible/john/11#v46)</sup> But some of them went their ways to the Pharisees, and told them what things Jesus had done.
 >
@@ -414,7 +414,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "egypt", "leadership",
 - The Romans shall come and take away our place and nation: they cared more for their status than for the people, because Esau gave them their position. No different from the black caucus and the bourgeoisie of our people, who receive position only because the white man allows it and will not speak for us without a cheque.
 
 
-**[Numbers 11:5-6](/bible/numbers/11#v5)**  *[[2:29:27](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=8967s)]*
+**[Numbers 11:5-6](/bible/numbers/11#v5)**  *[[2:30:13](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=9013s)]*
 
 > <sup>[5](/bible/numbers/11#v5)</sup> We remember the fish, which we did eat in Egypt freely; the cucumbers, and the melons, and the leeks, and the onions, and the garlick:
 >
@@ -436,7 +436,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "egypt", "leadership",
 
 ## In Closing
 
-*[[2:33:36](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=9216s)]* Those same spirits are back again; they are fearful of freedom and love oppression. We have to come out of that mind state. Do you men understand you are the sons of God? Do you sisters understand you are the daughters of Sarah? Then let it be known: Israel, twelve tribes.
+*[[2:33:34](https://www.youtube.com/watch?v=OArV9VzQQ3U&t=9214s)]* Those same spirits are back again; they are fearful of freedom and love oppression. We have to come out of that mind state. Do you men understand you are the sons of God? Do you sisters understand you are the daughters of Sarah? Then let it be known: Israel, twelve tribes.
 
 ## Announcements & References
 

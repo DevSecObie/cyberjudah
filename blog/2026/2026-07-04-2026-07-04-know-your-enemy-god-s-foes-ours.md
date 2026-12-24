@@ -48,7 +48,7 @@ Shalom, shalom brothers. That's the name of the class: Know Your Enemy, God's Fo
 - This is what you call when dumb black people do not know history, when dumb black people do not read. Their book is social media, television, sport. They never pick up a book and sit down and read. This is what happened when you drop out of high school.
 - And you know what's so crazy? That's an older guy. He's supposed to teach the young man. If this guy knew just a little bit about the history, he would know that the ignorance that's coming out of his mouth make no sense.
 
-**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)**  *[[20:46](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=1246s)]*
+**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)**  *[[22:51](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=1371s)]*
 
 > <sup>[7](/bible/deuteronomy/33#v7)</sup> And this is the blessing of Judah: and he said, Hear, Lord, the voice of Judah, and bring him unto his people: let his hands be sufficient for him; and be thou an help to him from his enemies.
 
@@ -96,7 +96,7 @@ Read in class: Great Africa, top 17 pan-African leaders of all time: Julius Nyer
 - Read on screen: "America officially declared its independence from Great Britain on July 4th, 1776." In 1776, approximately 500,000 black people lived in the 13 colonies; the vast majority were enslaved. What year did slavery end? December 6, 1865. What year was Jim Crow? 1877. What year was redlining? 1930; that's not even long ago. Black codes? 1865 to 1866. Sharecropping? 1865. Lynching? Martin Luther King died 1968. That was like 60 years ago; that wasn't long. We got some people alive today that was there.
 - So my point is this: that 250th anniversary have nothing to do with black people. They actually celebrating they still have their foot on our neck. That's what they're celebrating. For those of you simple negroes about to barbecue: that's what they're celebrating.
 
-**[Deuteronomy 28:15-33](/bible/deuteronomy/28#v15)**  *[[58:27](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=3507s)]*
+**[Deuteronomy 28:15-33](/bible/deuteronomy/28#v15)**  *[[59:08](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=3548s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 >
@@ -174,7 +174,7 @@ Read in class: Great Africa, top 17 pan-African leaders of all time: Julius Nyer
 
 > <sup>[45](/bible/deuteronomy/28#v45)</sup> Moreover all these curses shall come upon thee, and shall pursue thee, and overtake thee, till thou be destroyed; because thou hearkenedst not unto the voice of the Lord thy God, to keep his commandments and his statutes which he commanded thee:
 
-**[Deuteronomy 28:48-49](/bible/deuteronomy/28#v48)**  *[[1:06:35](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=3995s)]*
+**[Deuteronomy 28:48-49](/bible/deuteronomy/28#v48)**  *[[1:08:28](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=4108s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -192,7 +192,7 @@ Read in class: Great Africa, top 17 pan-African leaders of all time: Julius Nyer
 
 > <sup>[49](/bible/deuteronomy/28#v49)</sup> The Lord shall bring a nation against thee from far, from the end of the earth, as swift as the eagle flieth; a nation whose tongue thou shalt not understand;
 
-**[Deuteronomy 28:64-67](/bible/deuteronomy/28#v64)**  *[[1:14:44](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=4484s)]*
+**[Deuteronomy 28:64-67](/bible/deuteronomy/28#v64)**  *[[1:16:02](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=4562s)]*
 
 - And the Lord shall scatter thee among all people. The Israelites is going to scatter among all people. We all know according to Genesis chapter 49 where the bulk of them was going to be: when you go to Haiti, that's the Levite; America, that's Judah; when you go to Jamaica, that's Benjamin. However, no matter where you go, you're going to see maybe a Haitian there, one of Judah here, a so-called Jamaican there. In other words, we're going to scatter, but Genesis 49 is a map where the bulk of them was going to be.
 
@@ -230,13 +230,13 @@ Read in class: Great Africa, top 17 pan-African leaders of all time: Julius Nyer
 
 > <sup>[7](/bible/genesis/49#v7)</sup> Cursed be their anger, for it was fierce; and their wrath, for it was cruel: I will divide them in Jacob, and scatter them in Israel.
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:23:31](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=5011s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:24:31](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=5071s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
 - And the Lord shall bring thee into Egypt again with ships. How did the Haitians get to Haiti? How did the Jamaicans get to Jamaica? When we teaching in the street here, we always refer to America, but this cover the whole 12 tribes. I want you guys to understand that. I'm showing you we are one people. There should not be division in the midst of us.
 
-**[Proverbs 1:24-27](/bible/proverbs/1#v24)**  *[[1:23:31](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=5011s)]*
+**[Proverbs 1:24-27](/bible/proverbs/1#v24)**  *[[1:25:40](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=5140s)]*
 
 > <sup>[24](/bible/proverbs/1#v24)</sup> Because I have called, and ye refused; I have stretched out my hand, and no man regarded;
 >
@@ -251,7 +251,7 @@ Read in class: Great Africa, top 17 pan-African leaders of all time: Julius Nyer
 - Donald Trump is not going to only stop there. I hope you guys understand that. And guess what? Donald Trump going to leave office, somebody else going to come; they're not going to stop either. Don't think it's only Donald Trump, cuz nobody talk about all the people Obama deported. Obama deported so many people, I don't even think Donald Trump in four years can catch up. But everybody look at Donald Trump. Donald Trump sit in the same office, that same chair; Obama sat in the seat of the devil, Obama did the devil's work, Donald Trump is doing the same devil work Obama did. They all serving the same Satan. All of them answer to Satan. We answer to Most High; they answer to Satan.
 - The only thing we can do is pray for our people. That's all we can do, and Most High got to show mercy. But guess what? Our people must repent though. I'm not praying for no Haitian in the middle of sin, in the middle of voodooism, killing their own people. I'm not praying for none of these evil people. If you're evil, God is going to send evil towards you. You in darkness, God is going to send darkness towards you. What you see going on right now in Haiti is a result of sin. That's it. You can hate me, you can love me: what's going on right now in Haiti is the result of sin.
 
-**[Ecclesiasticus 12:10](/bible/sirach/12#v10)**  *[[1:27:37](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=5257s)]*
+**[Ecclesiasticus 12:10](/bible/sirach/12#v10)**  *[[1:29:45](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=5385s)]*
 
 > <sup>[10](/bible/sirach/12#v10)</sup> Never trust thine enemy: for like as iron rusteth, so is his wickedness.
 
@@ -269,7 +269,7 @@ Read in class: Great Africa, top 17 pan-African leaders of all time: Julius Nyer
 - Some of you want to know what is the world's problem. The world's problem is the white man. You want peace on earth? The white man got to go. You talking about celebrating 250 years; I want to celebrate a century without the white man. Listen, I want to celebrate a year without the white man, see how it feel.
 - In other words, Haitians do not run Haiti. That's what he said: America run Haiti. This is for those of you who run your mouth talking about, oh yeah, let them go back to Haiti. Haitians do not own Haiti; the State Department own Haiti. That's why Haiti never going to change. Since some of you do not believe us, do not believe the Bible: let the white man say it, cuz some of you love the white man.
 
-**[Malachi 1:4](/bible/malachi/1#v4)**  *[[1:40:21](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=6021s)]*
+**[Malachi 1:4](/bible/malachi/1#v4)**  *[[1:40:50](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=6050s)]*
 
 > <sup>[4](/bible/malachi/1#v4)</sup> Whereas Edom saith, We are impoverished, but we will return and build the desolate places; thus saith the Lord of hosts, They shall build, but I will throw down; and they shall call them, The border of wickedness, and, The people against whom the Lord hath indignation for ever.
 
@@ -292,7 +292,7 @@ Read in class: Great Africa, top 17 pan-African leaders of all time: Julius Nyer
 >
 > <sup>[8](/bible/malachi/1#v8)</sup> And if ye offer the blind for sacrifice, is it not evil? and if ye offer the lame and sick, is it not evil? offer it now unto thy governor; will he be pleased with thee, or accept thy person? saith the Lord of hosts.
 
-**[Malachi 2:1-9](/bible/malachi/2#v1)**  *[[1:48:45](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=6525s)]*
+**[Malachi 2:1-9](/bible/malachi/2#v1)**  *[[1:49:14](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=6554s)]*
 
 > <sup>[1](/bible/malachi/2#v1)</sup> And now, O ye priests, this commandment is for you.
 >
@@ -382,7 +382,7 @@ Read in class: Great Africa, top 17 pan-African leaders of all time: Julius Nyer
 
 - For, lo, thine enemies, O Lord, for, lo, thine enemies shall perish. God's enemies and our enemies shall perish, shall die. And all the workers of iniquity shall be scattered.
 
-**[2 Thessalonians 2:8-9](/bible/2-thessalonians/2#v8)**  *[[2:01:09](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=7269s)]*
+**[2 Thessalonians 2:8-9](/bible/2-thessalonians/2#v8)**  *[[2:02:15](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=7335s)]*
 
 > <sup>[8](/bible/2-thessalonians/2#v8)</sup> And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming:
 >
@@ -390,7 +390,7 @@ Read in class: Great Africa, top 17 pan-African leaders of all time: Julius Nyer
 
 - And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming. Even him, whose coming is after the working of Satan with all power and signs and lying wonders. So God is going to bring judgment in this place.
 
-**[Psalms 110:1-3](/bible/psalms/110#v1)**  *[[2:01:09](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=7269s)]*
+**[Psalms 110:1-3](/bible/psalms/110#v1)**  *[[2:02:59](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=7379s)]*
 
 - Levi, listen: you better repent, that when the destruction come, you don't fall in it.
 
@@ -402,7 +402,7 @@ Read in class: Great Africa, top 17 pan-African leaders of all time: Julius Nyer
 
 > <sup>[3](/bible/psalms/110#v3)</sup> Thy people shall be willing in the day of thy power, in the beauties of holiness from the womb of the morning: thou hast the dew of thy youth.
 
-**[Psalms 35:1-9, 16-28](/bible/psalms/35#v1)**  *[[2:01:09](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=7269s)]*
+**[Psalms 35:1-9, 16-28](/bible/psalms/35#v1)**  *[[2:02:59](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=7379s)]*
 
 > <sup>[1](/bible/psalms/35#v1)</sup> Plead my cause, O Lord, with them that strive with me: fight against them that fight against me.
 >
@@ -446,7 +446,7 @@ Read in class: Great Africa, top 17 pan-African leaders of all time: Julius Nyer
 
 > <sup>[28](/bible/psalms/69#v28)</sup> Let them be blotted out of the book of the living, and not be written with the righteous.
 
-**[Psalms 109:1-31](/bible/psalms/109#v1)**  *[[2:09:22](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=7762s)]*
+**[Psalms 109:1-31](/bible/psalms/109#v1)**  *[[2:10:37](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=7837s)]*
 
 - I'm not even going to break down this chapter. That's a heavy chapter. That's a heavy prayer. I'm just going to read through it.
 
@@ -576,7 +576,7 @@ Read in class: Great Africa, top 17 pan-African leaders of all time: Julius Nyer
 >
 > <sup>[5](/bible/luke/13#v5)</sup> I tell you, Nay: but, except ye repent, ye shall all likewise perish.
 
-**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)** (return)  *[[2:25:50](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=8750s)]*
+**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)** (return)  *[[2:27:00](https://www.youtube.com/watch?v=XLxd9su1ZIk&t=8820s)]*
 
 > <sup>[7](/bible/deuteronomy/33#v7)</sup> And this is the blessing of Judah: and he said, Hear, Lord, the voice of Judah, and bring him unto his people: let his hands be sufficient for him; and be thou an help to him from his enemies.
 

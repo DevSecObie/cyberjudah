@@ -92,7 +92,7 @@ What inspired the class.
 
 ## Scriptures Opened
 
-**[Revelation 7:1](/bible/revelation/7#v1)**  *[[11:48](https://www.youtube.com/watch?v=qTVrCZZKzes&t=708s)]*
+**[Revelation 7:1](/bible/revelation/7#v1)**  *[[12:02](https://www.youtube.com/watch?v=qTVrCZZKzes&t=722s)]*
 
 > <sup>[1](/bible/revelation/7#v1)</sup> And after these things I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, nor on the sea, nor on any tree.
 
@@ -106,7 +106,7 @@ What inspired the class.
 
     And after this I beheld, and lo, there was gathered together a multitude of men, out of number, from the four winds of the heaven, to subdue the man that came out of the sea. So the winds are the armies of the earth. The winds are the armies of the earth, sent to subdue the man, also sent to bring destruction on this earth.
 
-**[Revelation 7:2-3](/bible/revelation/7#v2)**  *[[12:32](https://www.youtube.com/watch?v=qTVrCZZKzes&t=752s)]*
+**[Revelation 7:2-3](/bible/revelation/7#v2)**  *[[13:11](https://www.youtube.com/watch?v=qTVrCZZKzes&t=791s)]*
 
 > <sup>[2](/bible/revelation/7#v2)</sup> And I saw another angel ascending from the east, having the seal of the living God: and he cried with a loud voice to the four angels, to whom it was given to hurt the earth and the sea,
 >
@@ -120,7 +120,7 @@ What inspired the class.
 
 - Let us see what that seal is. What is the seal that must happen before those armies can hurt the earth?
 
-**[Isaiah 8:16](/bible/isaiah/8#v16)**  *[[14:16](https://www.youtube.com/watch?v=qTVrCZZKzes&t=856s)]*
+**[Isaiah 8:16](/bible/isaiah/8#v16)**  *[[14:25](https://www.youtube.com/watch?v=qTVrCZZKzes&t=865s)]*
 
 > <sup>[16](/bible/isaiah/8#v16)</sup> Bind up the testimony, seal the law among my disciples.
 
@@ -132,7 +132,7 @@ What inspired the class.
 
 - Bind up the testimony, seal the law among my disciples. Our job is to seal the law, seal the law amongst his disciples. And once we do that, once we got 144,000, salvation, deliverance from danger, the kingdom, all of those things will come. That is why it is of the utmost importance for us to learn, teach and apply the laws of God, because that is how we are going to bring about the end of this earth as we know it.
 
-**[Ezekiel 9:4](/bible/ezekiel/9#v4)**  *[[16:02](https://www.youtube.com/watch?v=qTVrCZZKzes&t=962s)]*
+**[Ezekiel 9:4](/bible/ezekiel/9#v4)**  *[[16:21](https://www.youtube.com/watch?v=qTVrCZZKzes&t=981s)]*
 
 > <sup>[4](/bible/ezekiel/9#v4)</sup> And the Lord said unto him, Go through the midst of the city, through the midst of Jerusalem, and set a mark upon the foreheads of the men that sigh and that cry for all the abominations that be done in the midst thereof.
 
@@ -144,7 +144,7 @@ What inspired the class.
 
 - Now, how are you going to sigh and cry about abominations if the law is done away with? What makes something abominable? What makes something abominable, brothers? The law. The law makes it abominable. So the Christian church says there is no law. So are they ever going to get a mark set upon their heads in the church? Absolutely not. It is impossible. To them nothing is abominable. They make no difference between the clean and unclean.
 
-**[Ezekiel 22:26](/bible/ezekiel/22#v26)**  *[[16:48](https://www.youtube.com/watch?v=qTVrCZZKzes&t=1008s)]*
+**[Ezekiel 22:26](/bible/ezekiel/22#v26)**  *[[17:34](https://www.youtube.com/watch?v=qTVrCZZKzes&t=1054s)]*
 
 > <sup>[26](/bible/ezekiel/22#v26)</sup> Her priests have violated my law, and have profaned mine holy things: they have put no difference between the holy and profane, neither have they shewed difference between the unclean and the clean, and have hid their eyes from my sabbaths, and I am profaned among them.
 
@@ -156,7 +156,7 @@ What inspired the class.
 
 - The scriptures say rightly divide. They ain't rightly dividing nothing. Eat everything, drink everything, sleep with anything. Everybody is all-inclusive. They are not doing what the Bible says to do at all.
 
-**[Revelation 7:3-4](/bible/revelation/7#v3)**  *[[19:15](https://www.youtube.com/watch?v=qTVrCZZKzes&t=1155s)]*
+**[Revelation 7:3-4](/bible/revelation/7#v3)**  *[[19:18](https://www.youtube.com/watch?v=qTVrCZZKzes&t=1158s)]*
 
 > <sup>[3](/bible/revelation/7#v3)</sup> Saying, Hurt not the earth, neither the sea, nor the trees, till we have sealed the servants of our God in their foreheads.
 >
@@ -170,7 +170,7 @@ What inspired the class.
 
 - The point is we need 144,000. So to have 144,000 unified in the law — who else knows that we need to reach that number? Esau knows that as well. The enemy knows that as well, that we are trying to reach 144,000.
 
-**[Revelation 12:12](/bible/revelation/12#v12)**  *[[21:02](https://www.youtube.com/watch?v=qTVrCZZKzes&t=1262s)]*
+**[Revelation 12:12](/bible/revelation/12#v12)**  *[[21:19](https://www.youtube.com/watch?v=qTVrCZZKzes&t=1279s)]*
 
 > <sup>[12](/bible/revelation/12#v12)</sup> Therefore rejoice, ye heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time.
 
@@ -194,7 +194,7 @@ What inspired the class.
 - The clip continues: and in that same Bible it said people were addicted to the scriptures. Study the Bible all day. Basically what they teach is that Esau is the white man. He is the enemy of Jacob. Jacob is the black man, the Native Americans and the Latinos, and we make up the twelve tribes of Israel. That is what they preach. They call it camps. Really, it is a cult.
 - There you go. There you go. They ain't reading the Bible. So he said they call it camp, really it is a cult. It is a cult. Why? Because we read and teach the Bible. You got that word addicted?
 
-**[1 Corinthians 16:15](/bible/1-corinthians/16#v15)**  *[[35:22](https://www.youtube.com/watch?v=qTVrCZZKzes&t=2122s)]*
+**[1 Corinthians 16:15](/bible/1-corinthians/16#v15)**  *[[35:49](https://www.youtube.com/watch?v=qTVrCZZKzes&t=2149s)]*
 
 > <sup>[15](/bible/1-corinthians/16#v15)</sup> I beseech you, brethren, (ye know the house of Stephanas, that it is the firstfruits of Achaia, and that they have addicted themselves to the ministry of the saints,)
 
@@ -210,7 +210,7 @@ What inspired the class.
 
 - This is what a lot of brothers and sisters do not want to do. And you know what is funny? When you come into the truth, you do not worry about rank. I remember the first time I talked to somebody like, he is an officer — like, what is that? I do not know what that is. I knew what a deacon was, you had a deacon in the church. I knew what a bishop was. But officer, soldier? Okay, cool. Nobody cared about that. The brothers that are captains now, we did not care about that. That is not why you are here. You are here to save your people. That is why you should be here.
 
-**[2 Timothy 2:4-5](/bible/2-timothy/2#v4)**  *[[38:19](https://www.youtube.com/watch?v=qTVrCZZKzes&t=2299s)]*
+**[2 Timothy 2:4-5](/bible/2-timothy/2#v4)**  *[[38:24](https://www.youtube.com/watch?v=qTVrCZZKzes&t=2304s)]*
 
 > <sup>[4](/bible/2-timothy/2#v4)</sup> No man that warreth entangleth himself with the affairs of this life; that he may please him who hath chosen him to be a soldier.
 >
@@ -228,7 +228,7 @@ What inspired the class.
 
 - You see that? This is what goes on in people's minds. Hopefully you brothers and sisters are paying attention. There are people coming in the same way he was, praying for rank. Guess what, you got brothers that are just praying for a wife, sisters that are just praying for a husband. Everybody that is here is not here for the right reasons. Understand that everybody does not have their mindset on getting the kingdom of heaven. That should be the mindset, but it is not.
 
-**[Sirach 10:21](/bible/sirach/10#v21)**  *[[41:30](https://www.youtube.com/watch?v=qTVrCZZKzes&t=2490s)]*
+**[Sirach 10:21](/bible/sirach/10#v21)**  *[[41:38](https://www.youtube.com/watch?v=qTVrCZZKzes&t=2498s)]*
 
 > <sup>[21](/bible/sirach/10#v21)</sup> The fear of the Lord goeth before the obtaining of authority: but roughness and pride is the losing thereof.
 
@@ -238,7 +238,7 @@ What inspired the class.
 
 - And ultimately you want rank so you can do what? Why does he want rank? So he can be over somebody. I can tell somebody what to do. The scripture says pray for more labourers. That is what it says. Pray for more labourers to do the work. He is praying for rank.
 
-**[Mark 10:42-43](/bible/mark/10#v42)**  *[[42:13](https://www.youtube.com/watch?v=qTVrCZZKzes&t=2533s)]*
+**[Mark 10:42-43](/bible/mark/10#v42)**  *[[42:35](https://www.youtube.com/watch?v=qTVrCZZKzes&t=2555s)]*
 
 > <sup>[42](/bible/mark/10#v42)</sup> But Jesus called them to him, and saith unto them, Ye know that they which are accounted to rule over the Gentiles exercise lordship over them; and their great ones exercise authority upon them.
 >
@@ -255,7 +255,7 @@ What inspired the class.
 - But that should be the mindset. You want to bring people in so you can bring forth the kingdom of heaven, not so you can have ten people that you can tell what to do. That was this brother's mindset.
 
 **Religion on the eugenics tree**
-**[Matthew 24:4-5](/bible/matthew/24#v4)**  *[[44:40](https://www.youtube.com/watch?v=qTVrCZZKzes&t=2680s)]*
+**[Matthew 24:4-5](/bible/matthew/24#v4)**  *[[45:05](https://www.youtube.com/watch?v=qTVrCZZKzes&t=2705s)]*
 
 > <sup>[4](/bible/matthew/24#v4)</sup> And Jesus answered and said unto them, Take heed that no man deceive you.
 >
@@ -269,7 +269,7 @@ What inspired the class.
 
 - How is it that Christianity is the number one religion in the world and white Jesus is all over? You all see that? So is this scripture true? Absolutely.
 
-**[Isaiah 29:9-10](/bible/isaiah/29#v9)**  *[[46:20](https://www.youtube.com/watch?v=qTVrCZZKzes&t=2780s)]*
+**[Isaiah 29:9-10](/bible/isaiah/29#v9)**  *[[46:26](https://www.youtube.com/watch?v=qTVrCZZKzes&t=2786s)]*
 
 > <sup>[9](/bible/isaiah/29#v9)</sup> Stay yourselves, and wonder; cry ye out, and cry: they are drunken, but not with wine; they stagger, but not with strong drink.
 
@@ -343,7 +343,7 @@ What inspired the class.
 
 - As you see, they want you to deny who you are. Christianity, white supremacy, they want you to deny that you are an Israelite. Why? They have to deal with it. They will never deal with that, because they know there is power in it.
 
-**[Romans 3:1-2](/bible/romans/3#v1)**  *[[1:01:24](https://www.youtube.com/watch?v=qTVrCZZKzes&t=3684s)]*
+**[Romans 3:1-2](/bible/romans/3#v1)**  *[[1:01:58](https://www.youtube.com/watch?v=qTVrCZZKzes&t=3718s)]*
 
 > <sup>[1](/bible/romans/3#v1)</sup> What advantage then hath the Jew? or what profit is there of circumcision?
 >
@@ -357,7 +357,7 @@ What inspired the class.
 
 - But guess what happens when you understand you are an Israelite? What can we do as a people once we understand that? It ain't hard. It is the title of the class. We can unite. Black people cannot unite right now because we do not know who we are. That is why they fight tooth and nail to keep you away from that identity. They never want you to know who you are. And that is the gospel. That is the gospel the Bible talks about.
 
-**[Romans 9:3-4](/bible/romans/9#v3)**  *[[1:03:40](https://www.youtube.com/watch?v=qTVrCZZKzes&t=3820s)]*
+**[Romans 9:3-4](/bible/romans/9#v3)**  *[[1:03:41](https://www.youtube.com/watch?v=qTVrCZZKzes&t=3821s)]*
 
 > <sup>[3](/bible/romans/9#v3)</sup> For I could wish that myself were accursed from Christ for my brethren, my kinsmen according to the flesh:
 >
@@ -388,7 +388,7 @@ What inspired the class.
 - Man, I know a false prophecy. Hate to see it, Marcus.
 - So this is what we are dealing with. This is before we can deal with the white walkers. You all see that, right? Before we can even deal with the real enemy, we have got to deal with our own people.
 
-**[Isaiah 28:15](/bible/isaiah/28#v15)**  *[[1:09:46](https://www.youtube.com/watch?v=qTVrCZZKzes&t=4186s)]*
+**[Isaiah 28:15](/bible/isaiah/28#v15)**  *[[1:10:18](https://www.youtube.com/watch?v=qTVrCZZKzes&t=4218s)]*
 
 > <sup>[15](/bible/isaiah/28#v15)</sup> Because ye have said, We have made a covenant with death, and with hell are we at agreement; when the overflowing scourge shall pass through, it shall not come unto us: for we have made lies our refuge, and under falsehood have we hid ourselves:
 
@@ -400,7 +400,7 @@ What inspired the class.
 
 - And under falsehood have we hid ourselves. That is the political system. You know what is so dumb about black people? No matter who won, he would have been doing that same dance. He acted like it was Trump. No matter who they had in there, he would have been cooning, dancing like that. That is a damn shame.
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:12:15](https://www.youtube.com/watch?v=qTVrCZZKzes&t=4335s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:12:38](https://www.youtube.com/watch?v=qTVrCZZKzes&t=4358s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -450,7 +450,7 @@ What inspired the class.
 
 - And Kobe. Fathers in the NBA. Couldn't they cut him off? When you get to certain levels you have got to give up certain things.
 
-**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[1:23:36](https://www.youtube.com/watch?v=qTVrCZZKzes&t=5016s)]*
+**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[1:23:53](https://www.youtube.com/watch?v=qTVrCZZKzes&t=5033s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
@@ -487,7 +487,7 @@ What inspired the class.
 - Now that is just so-called black people. That ain't Hispanics and that ain't Native Americans. But they will tell J. R. Smith, no man, do not open up a store, it ain't probably going to work. Why? Because they want to get all the money for themselves. They do not want you to be invested in your own community, because there is 1.9 to 2.1 trillion dollars out there for them to be made. They do not want you to have any of it. They just want you to show up with your customers and then they leave. You all understand that, right?
 
 - I will tell you a story real quick. My business partner went to a meeting. He was talking with the owner of Wingstop, and he said, yeah man, we are trying to do the same thing but for the black community. It is like, hold on. He is white. The owner is a white dude. He is the owner of Wingstop. He said, yeah man, Wingstop is going good, but we want to do something with the black community. You know, more black-facing. But the white dude understands the money is with you all. You all understand that? It is crazy.
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:32:38](https://www.youtube.com/watch?v=qTVrCZZKzes&t=5558s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:33:03](https://www.youtube.com/watch?v=qTVrCZZKzes&t=5583s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -497,7 +497,7 @@ What inspired the class.
 
 - There is a saying: an enemy of my enemy is what? Is my friend. We have got to understand we are all enemies of the white man. We have got to come together. The pastor proved that.
 
-**[Job 9:24](/bible/job/9#v24)**  *[[1:33:23](https://www.youtube.com/watch?v=qTVrCZZKzes&t=5603s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[1:34:35](https://www.youtube.com/watch?v=qTVrCZZKzes&t=5675s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -533,7 +533,7 @@ What inspired the class.
 - So now he is talking to the queen. He needs this queen because she has got dragons. She has got the superpowers. All right? If he does not get her, they are dead. They are dead in the water.
 - They fought together. Also, there is history. There is history behind it. Just like in the Bible, we have seen it before, right? In the Old Testament, David, he ruled. There was peace for forty years when Solomon came. Likewise we are trying to get back to the kingdom. It is just like this. Now we are in a situation again where the white man is going to rise up.
 
-**[Jeremiah 30:7](/bible/jeremiah/30#v7)**  *[[1:40:49](https://www.youtube.com/watch?v=qTVrCZZKzes&t=6049s)]*
+**[Jeremiah 30:7](/bible/jeremiah/30#v7)**  *[[1:41:19](https://www.youtube.com/watch?v=qTVrCZZKzes&t=6079s)]*
 
 > <sup>[7](/bible/jeremiah/30#v7)</sup> Alas! for that day is great, so that none is like it: it is even the time of Jacob’s trouble; but he shall be saved out of it.
 
@@ -563,7 +563,7 @@ What inspired the class.
 
 - All right. So that is what we are dealing with. There are bigger issues at hand.
 
-**[Matthew 12:25](/bible/matthew/12#v25)**  *[[1:45:30](https://www.youtube.com/watch?v=qTVrCZZKzes&t=6330s)]*
+**[Matthew 12:25](/bible/matthew/12#v25)**  *[[1:45:45](https://www.youtube.com/watch?v=qTVrCZZKzes&t=6345s)]*
 
 > <sup>[25](/bible/matthew/12#v25)</sup> And Jesus knew their thoughts, and said unto them, Every kingdom divided against itself is brought to desolation; and every city or house divided against itself shall not stand:
 
@@ -581,7 +581,7 @@ What inspired the class.
 
 - Exactly. So Cap is giving his Jon Snow speech. He is like, look, this is good, this is fun, but there are bigger issues. You all do not understand, there are bigger things going on that affect our people. That is our plea to the Christian church. We are not your enemy. We are not your enemy. We do not hate you. We want you to keep the commandments and receive salvation. Because at the end of the day, ain't nobody going nowhere until 144,000 men are sealed. That is what the mission is.
 
-**[1 Esdras 5:72-73](/bible/1-esdras/5#v72)**  *[[1:48:29](https://www.youtube.com/watch?v=qTVrCZZKzes&t=6509s)]*
+**[1 Esdras 5:72-73](/bible/1-esdras/5#v72)**  *[[1:48:55](https://www.youtube.com/watch?v=qTVrCZZKzes&t=6535s)]*
 
 > <sup>[72](/bible/1-esdras/5#v72)</sup> But the heathen of the land lying heavy upon the inhabitants of Judea, and holding them strait, hindered their building;
 >
@@ -599,7 +599,7 @@ What inspired the class.
 
 - They hindered the building. Understand these things are set up on purpose to hinder what it is that we have going on. It is not by chance. It is not by chance.
 
-**[Psalms 83:1-4](/bible/psalms/83#v1)**  *[[1:51:45](https://www.youtube.com/watch?v=qTVrCZZKzes&t=6705s)]*
+**[Psalms 83:1-4](/bible/psalms/83#v1)**  *[[1:51:40](https://www.youtube.com/watch?v=qTVrCZZKzes&t=6700s)]*
 
 > <sup>[1](/bible/psalms/83#v1)</sup> Keep not thou silence, O God: hold not thy peace, and be not still, O God.
 
@@ -623,7 +623,7 @@ What inspired the class.
 >
 > <sup>[4](/bible/psalms/83#v4)</sup> They have said, Come, and let us cut them off from being a nation; that the name of Israel may be no more in remembrance.
 
-**[Exodus 1:9-11](/bible/exodus/1#v9)**  *[[1:55:31](https://www.youtube.com/watch?v=qTVrCZZKzes&t=6931s)]*
+**[Exodus 1:9-11](/bible/exodus/1#v9)**  *[[1:55:40](https://www.youtube.com/watch?v=qTVrCZZKzes&t=6940s)]*
 
 > <sup>[9](/bible/exodus/1#v9)</sup> And he said unto his people, Behold, the people of the children of Israel are more and mightier than we:
 >
@@ -639,7 +639,7 @@ What inspired the class.
 
 - Remember also in that show they say gold wins wars. Gold wins wars. Now we know that this fight is spiritual, right? Bishop says it all the time. If we wanted to fight against the white man, do we have the resources to do it? Absolutely not. This country spends more money on weapons than any other country, than most countries combined. You are not fighting against America. It is not happening. But I guarantee you this much: if every dollar that went to a weave was turned into a weapon, we might have a fighting chance. If every dollar that went to Jordans, we might have a chance. If every double cheeseburger came back to us, we might have a chance. 1.9 trillion. That is what it said. That is why they never want you to tap into each other.
 
-**[Psalms 2:1-3](/bible/psalms/2#v1)**  *[[1:57:05](https://www.youtube.com/watch?v=qTVrCZZKzes&t=7025s)]*
+**[Psalms 2:1-3](/bible/psalms/2#v1)**  *[[1:57:42](https://www.youtube.com/watch?v=qTVrCZZKzes&t=7062s)]*
 
 > <sup>[1](/bible/psalms/2#v1)</sup> Why do the heathen rage, and the people imagine a vain thing?
 >
@@ -651,7 +651,7 @@ What inspired the class.
 
 - Let us break their bands asunder, and cast away their cords from us. Ah, here we go. Let us do what? Let us break their bands, and cast away their cords. Let us see what the bands are.
 
-**[Zechariah 11:14](/bible/zechariah/11#v14)**  *[[1:58:01](https://www.youtube.com/watch?v=qTVrCZZKzes&t=7081s)]*
+**[Zechariah 11:14](/bible/zechariah/11#v14)**  *[[1:58:27](https://www.youtube.com/watch?v=qTVrCZZKzes&t=7107s)]*
 
 > <sup>[14](/bible/zechariah/11#v14)</sup> Then I cut asunder mine other staff, even Bands, that I might break the brotherhood between Judah and Israel.
 
@@ -681,7 +681,7 @@ What inspired the class.
 
 - Then you got dumb black people. You got dumb blacks that act like they ain't under the same curses that we are under. Have any of you all ever heard of ICE? Has any of you all ever heard of a reservation? The people are crazy. And they suffer from the same stuff we suffer from. We are the same exact people.
 
-**[Isaiah 11:13](/bible/isaiah/11#v13)**  *[[2:04:19](https://www.youtube.com/watch?v=qTVrCZZKzes&t=7459s)]*
+**[Isaiah 11:13](/bible/isaiah/11#v13)**  *[[2:04:47](https://www.youtube.com/watch?v=qTVrCZZKzes&t=7487s)]*
 
 > <sup>[13](/bible/isaiah/11#v13)</sup> The envy also of Ephraim shall depart, and the adversaries of Judah shall be cut off: Ephraim shall not envy Judah, and Judah shall not vex Ephraim.
 
@@ -716,10 +716,10 @@ What inspired the class.
 - Of revolution. They never wanted you to revolt. Through black liberation theology, this article seeks to present the idea of messianism as both an experience of Africans and oppressed peoples.
 - All right, so that is enough. I know somebody may not know what COINTELPRO is. You have to deal with that when you are dealing with unity amongst black people. You all understand that there are literally plans and plots set up to keep us separated.
 
-**The solutions**  *[[2:13:49](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8029s)]*
+**The solutions**  *[[2:14:35](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8075s)]*
 
 - So from there, solutions, solutions, solutions. We see the division. What is the solution? Number one, we must marry our own people. We must marry our own people. Marriage is a solution that brings about unity, because marriage is the foundation of nationhood.
-**[Tobit 4:12-13](/bible/tobit/4#v12)**  *[[2:13:49](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8029s)]*
+**[Tobit 4:12-13](/bible/tobit/4#v12)**  *[[2:14:35](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8075s)]*
 
 > <sup>[12](/bible/tobit/4#v12)</sup> Beware of all whoredom, my son, and chiefly take a wife of the seed of thy fathers, and take not a strange woman to wife, which is not of thy father’s tribe: for we are the children of the prophets, Noe, Abraham, Isaac, and Jacob: remember, my son, that our fathers from the beginning, even that they all married wives of their own kindred, and were blessed in their children, and their seed shall inherit the land.
 
@@ -733,7 +733,7 @@ What inspired the class.
 
 - So when you marry outside of your race, what does the Bible say that is? Whoredom. That is whoredom. But he says something else. He said do not despise your own people. That is hatred. You hate your own people when you marry outside of your own race. That is hatred. Understand that. Bishop says it all the time: show me who you are married to and I will show you who your allegiance is to. When you marry outside your race, you hate yourself. You hate yourself.
 
-**[Sirach 26:19-21](/bible/sirach/26#v19)**  *[[2:16:15](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8175s)]*
+**[Sirach 26:19-21](/bible/sirach/26#v19)**  *[[2:16:17](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8177s)]*
 
 > <sup>[19](/bible/sirach/26#v19)</sup> My son, keep the flower of thine age sound; and give not thy strength to strangers.
 >
@@ -749,7 +749,7 @@ What inspired the class.
 
 - So thy race which thou leavest shall be magnified, having the confidence of their good descent. So your race is magnified. This is how we break the bands that have been placed on us. This is how we destroy the secret plots. We must marry and love one another.
 
-**[Nehemiah 9:2](/bible/nehemiah/9#v2)**  *[[2:17:02](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8222s)]*
+**[Nehemiah 9:2](/bible/nehemiah/9#v2)**  *[[2:17:34](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8254s)]*
 
 > <sup>[2](/bible/nehemiah/9#v2)</sup> And the seed of Israel separated themselves from all strangers, and stood and confessed their sins, and the iniquities of their fathers.
 
@@ -757,7 +757,7 @@ What inspired the class.
 
 - And stood and confessed their sins, and the iniquities of their fathers. So we must get back to separating ourselves. That is dangerous. That is why Black Wall Street was bombed. Because why? They were separate. They were separate.
 
-**[1 Maccabees 2:19-22](/bible/1-maccabees/2#v19)**  *[[2:17:47](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8267s)]*
+**[1 Maccabees 2:19-22](/bible/1-maccabees/2#v19)**  *[[2:18:28](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8308s)]*
 
 - So the first thing we must do is we must marry ourselves. The second thing is we must separate ourselves in faith. We must all have the same faith to really be unified. To really be unified, we must have the same faith. What is our faith?
 
@@ -775,7 +775,7 @@ What inspired the class.
 >
 > <sup>[22](/bible/1-maccabees/2#v22)</sup> We will not hearken to the king’s words, to go from our religion, either on the right hand, or the left.
 
-**[Baruch 4:1](/bible/baruch/4#v1)**  *[[2:19:21](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8361s)]*
+**[Baruch 4:1](/bible/baruch/4#v1)**  *[[2:19:57](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8397s)]*
 
 > <sup>[1](/bible/baruch/4#v1)</sup> This is the book of the commandments of God, and the law that endureth for ever: all they that keep it shall come to life; but such as leave it shall die.
 
@@ -785,7 +785,7 @@ What inspired the class.
 
 - But such as leave it shall die. But when you leave the laws of God, shall die. Shall what? Shall die. Death is coming. Death is coming. Get down or lay down. That is what it is. Keep the commandments at all costs.
 
-**[Daniel 3:1,5,12,6,13-14](/bible/daniel/3#v1)**  *[[2:20:08](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8408s)]*
+**[Daniel 3:1,5,12,6,13-14](/bible/daniel/3#v1)**  *[[2:20:43](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8443s)]*
 
 > <sup>[1](/bible/daniel/3#v1)</sup> Nebuchadnezzar the king made an image of gold, whose height was threescore cubits, and the breadth thereof six cubits: he set it up in the plain of Dura, in the province of Babylon.
 >
@@ -811,7 +811,7 @@ What inspired the class.
 
 - Then Nebuchadnezzar in his rage and fury commanded to bring Shadrach, Meshach, and Abednego. Then they brought these men before the king. Nebuchadnezzar spake and said unto them, Is it true, O Shadrach, Meshach, and Abednego, do not ye serve my gods, nor worship the golden image which I have set up? So he came and questioned them. We know the story. We are running out of time. But the point is they faced death right in front of them and they did not waver. They did not waver.
 
-**[Ezra 4:1-3](/bible/ezra/4#v1)**  *[[2:22:29](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8549s)]*
+**[Ezra 4:1-3](/bible/ezra/4#v1)**  *[[2:23:09](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8589s)]*
 
 > <sup>[1](/bible/ezra/4#v1)</sup> Now when the adversaries of Judah and Benjamin heard that the children of the captivity builded the temple unto the Lord God of Israel;
 >
@@ -827,7 +827,7 @@ What inspired the class.
 
 - Ye have nothing to do with us to build an house unto our God; but we ourselves together will build unto the Lord God of Israel, as king Cyrus the king of Persia hath commanded us. Right? The same way we were told to build it, that is the way we are going to build it. So we must separate. We must separate.
 
-**[Proverbs 3:31-32](/bible/proverbs/3#v31)**  *[[2:24:04](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8644s)]*
+**[Proverbs 3:31-32](/bible/proverbs/3#v31)**  *[[2:24:54](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8694s)]*
 
 > <sup>[31](/bible/proverbs/3#v31)</sup> Envy thou not the oppressor, and choose none of his ways.
 >
@@ -839,7 +839,7 @@ What inspired the class.
 
 - For the froward is abomination to the Lord: but his secret is with the righteous. So the scripture says, envy thou not the oppressor and choose none of his ways.
 
-**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[2:24:51](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8691s)]*
+**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[2:25:28](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8728s)]*
 
 > <sup>[17](/bible/2-corinthians/6#v17)</sup> Wherefore come out from among them, and be ye separate, saith the Lord, and touch not the unclean thing; and I will receive you,
 
@@ -849,7 +849,7 @@ What inspired the class.
 
 - That is the only time Christ is going to receive us. Once we leave the Christmas, we leave the Thanksgiving, we leave the Fourth of July, the Memorial Day cookouts, that is when Christ can deal with us. That is when we can truly unify as a people. Because what happens at the Martin Luther King parade? Shooting, fighting. What happens at the Christmas club party? Shootout. The same thing happens at all of these festivals. Death. We must leave these things, because these are not our traditions and our culture.
 
-**[Isaiah 8:9](/bible/isaiah/8#v9)**  *[[2:25:44](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8744s)]*
+**[Isaiah 8:9](/bible/isaiah/8#v9)**  *[[2:26:38](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8798s)]*
 
 > <sup>[9](/bible/isaiah/8#v9)</sup> Associate yourselves, O ye people, and ye shall be broken in pieces; and give ear, all ye of far countries: gird yourselves, and ye shall be broken in pieces; gird yourselves, and ye shall be broken in pieces.
 
@@ -865,7 +865,7 @@ What inspired the class.
 
 - Everybody understands that until we actually say it to their face. When we say the white man is the devil, then it is, well, I was with you until you actually said it like that. All right. Is he not the man that controls the power? Yeah. Is he not the one that poisoned the water? Yeah. Is he not the man that poisoned the chicken nuggets? Yeah. So what is the problem? He is the devil, right? Yeah. He is the devil. Doggone right, he is the devil.
 
-**[Genesis 49:10](/bible/genesis/49#v10)**  *[[2:29:36](https://www.youtube.com/watch?v=qTVrCZZKzes&t=8976s)]*
+**[Genesis 49:10](/bible/genesis/49#v10)**  *[[2:30:16](https://www.youtube.com/watch?v=qTVrCZZKzes&t=9016s)]*
 
 > <sup>[10](/bible/genesis/49#v10)</sup> The sceptre shall not depart from Judah, nor a lawgiver from between his feet, until Shiloh come; and unto him shall the gathering of the people be.
 
@@ -877,13 +877,13 @@ What inspired the class.
 
 - We will not unite under the banner of Seventh Day Adventist. We will not unite under the banner of FBA. We will not unite under the banner of the Black Panther Party. It says, and the gathering of the people shall be unto Christ. That is why nobody can do what we are doing. Nobody can unite at the levels and speed at which we can, because the only way black people and Hispanics can unite is under Christ. Understand that. That is why all those movements lasted three, four years and were destroyed. This movement has been around over a hundred years, whether you want to believe it or not. Over a hundred years and it is still moving. It is still moving. We ain't reached our peak yet.
 
-**[2 Thessalonians 2:1](/bible/2-thessalonians/2#v1)**  *[[2:30:26](https://www.youtube.com/watch?v=qTVrCZZKzes&t=9026s)]*
+**[2 Thessalonians 2:1](/bible/2-thessalonians/2#v1)**  *[[2:31:34](https://www.youtube.com/watch?v=qTVrCZZKzes&t=9094s)]*
 
 > <sup>[1](/bible/2-thessalonians/2#v1)</sup> Now we beseech you, brethren, by the coming of our Lord Jesus Christ, and by our gathering together unto him,
 
 - Now we beseech you, brethren, by the coming of our Lord Jesus Christ, and by our gathering together unto him. And what? And by our gathering together unto him. And our gathering together unto him.
 
-**[Ephesians 4:1-3](/bible/ephesians/4#v1)**  *[[2:31:15](https://www.youtube.com/watch?v=qTVrCZZKzes&t=9075s)]*
+**[Ephesians 4:1-3](/bible/ephesians/4#v1)**  *[[2:32:02](https://www.youtube.com/watch?v=qTVrCZZKzes&t=9122s)]*
 
 > <sup>[1](/bible/ephesians/4#v1)</sup> I therefore, the prisoner of the Lord, beseech you that ye walk worthy of the vocation wherewith ye are called,
 >
@@ -895,7 +895,7 @@ What inspired the class.
 
 - Endeavouring to keep the unity. The what? Endeavouring to keep the unity of the Spirit in the bond of peace.
 
-**[Ephesians 4:12-13](/bible/ephesians/4#v12)**  *[[2:32:13](https://www.youtube.com/watch?v=qTVrCZZKzes&t=9133s)]*
+**[Ephesians 4:12-13](/bible/ephesians/4#v12)**  *[[2:32:31](https://www.youtube.com/watch?v=qTVrCZZKzes&t=9151s)]*
 
 > <sup>[12](/bible/ephesians/4#v12)</sup> For the perfecting of the saints, for the work of the ministry, for the edifying of the body of Christ:
 >

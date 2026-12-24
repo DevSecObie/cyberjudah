@@ -83,7 +83,7 @@ And a sister's account of what the class had been describing all along:
 
 ## Scriptures Opened
 
-**[Genesis 29:20-23](/bible/genesis/29#v20)**  *[[18:14](https://www.youtube.com/watch?v=prkbCwWAhfs&t=1094s)]*
+**[Genesis 29:20-23](/bible/genesis/29#v20)**  *[[18:29](https://www.youtube.com/watch?v=prkbCwWAhfs&t=1109s)]*
 
 > <sup>[20](/bible/genesis/29#v20)</sup> And Jacob served seven years for Rachel; and they seemed unto him but a few days, for the love he had to her.
 >
@@ -99,7 +99,7 @@ And a sister's account of what the class had been describing all along:
 
 - It was customary to have a wedding feast. This is the same thing that people mess up in Matthew 1.
 
-**[Matthew 1:18](/bible/matthew/1#v18)**  *[[19:02](https://www.youtube.com/watch?v=prkbCwWAhfs&t=1142s)]*
+**[Matthew 1:18](/bible/matthew/1#v18)**  *[[19:38](https://www.youtube.com/watch?v=prkbCwWAhfs&t=1178s)]*
 
 > <sup>[18](/bible/matthew/1#v18)</sup> Now the birth of Jesus Christ was on this wise: When as his mother Mary was espoused to Joseph, before they came together, she was found with child of the Holy Ghost.
 
@@ -107,7 +107,7 @@ And a sister's account of what the class had been describing all along:
 
 - That part right there, Christianity says before they came together means sex — before they had sex. No. When you read from Genesis, that is why I gave you all those scriptures about the marriage feast and then the consummation in the marriage chamber. Before they came together was before the wedding feast. That is what it is talking about. So she and Joseph had already dealt together sexually.
 
-**[Sirach 36:26](/bible/sirach/36#v26)**  *[[24:44](https://www.youtube.com/watch?v=prkbCwWAhfs&t=1484s)]*
+**[Sirach 36:26](/bible/sirach/36#v26)**  *[[24:50](https://www.youtube.com/watch?v=prkbCwWAhfs&t=1490s)]*
 
 > <sup>[26](/bible/sirach/36#v26)</sup> Who will trust a thief well appointed, that skippeth from city to city? so who will believe a man that hath no house, and lodgeth wheresoever the night taketh him?
 
@@ -115,7 +115,7 @@ And a sister's account of what the class had been describing all along:
 
 - That goes back to the traumatic events we are listing: unstable housing.
 
-**[Sirach 37:29-31](/bible/sirach/37#v29)**  *[[28:35](https://www.youtube.com/watch?v=prkbCwWAhfs&t=1715s)]*
+**[Sirach 37:29-31](/bible/sirach/37#v29)**  *[[28:27](https://www.youtube.com/watch?v=prkbCwWAhfs&t=1707s)]*
 
 > <sup>[29](/bible/sirach/37#v29)</sup> Be not unsatiable in any dainty thing, nor too greedy upon meats:
 >
@@ -135,7 +135,7 @@ And a sister's account of what the class had been describing all along:
 
 - And that falls back on the mother that never taught the daughters how to cook, so she feeds the whole family processed foods, and that brings bad health and all the rest of it. Learn how to cook so you can cook for your family. And by the way, that is an abuse too. When you let your kids do that, that is a type of abuse.
 
-**[Proverbs 22:6](/bible/proverbs/22#v6)**  *[[32:01](https://www.youtube.com/watch?v=prkbCwWAhfs&t=1921s)]*
+**[Proverbs 22:6](/bible/proverbs/22#v6)**  *[[32:34](https://www.youtube.com/watch?v=prkbCwWAhfs&t=1954s)]*
 
 > <sup>[6](/bible/proverbs/22#v6)</sup> Train up a child in the way he should go: and when he is old, he will not depart from it.
 
@@ -145,13 +145,13 @@ And a sister's account of what the class had been describing all along:
 
 - And look at the headline: parents charged with murder in the death of a seven-year-old son who weighed 255 pounds, four feet two and a half inches tall, medically classified as obese. That is the parents' fault. Because a child said, I do not want to eat that, and you are going to listen to the child? Stop it.
 
-**[Proverbs 20:11](/bible/proverbs/20#v11)**  *[[32:51](https://www.youtube.com/watch?v=prkbCwWAhfs&t=1971s)]*
+**[Proverbs 20:11](/bible/proverbs/20#v11)**  *[[32:56](https://www.youtube.com/watch?v=prkbCwWAhfs&t=1976s)]*
 
 > <sup>[11](/bible/proverbs/20#v11)</sup> Even a child is known by his doings, whether his work be pure, and whether it be right.
 
 - Even a child is known by his doings, whether his work be pure, and whether it be right.
 
-**[Sirach 26:10-12](/bible/sirach/26#v10)**  *[[33:00](https://www.youtube.com/watch?v=prkbCwWAhfs&t=1980s)]*
+**[Sirach 26:10-12](/bible/sirach/26#v10)**  *[[33:22](https://www.youtube.com/watch?v=prkbCwWAhfs&t=2002s)]*
 
 - If thy daughter be shameless, keep her in straitly, lest she abuse herself through overmuch liberty.
 
@@ -167,7 +167,7 @@ And a sister's account of what the class had been describing all along:
 
 - She will open her mouth, as a thirsty traveller when he hath found a fountain, and drink of every water near her: by every hedge will she sit down, and open her quiver against every arrow. Her quiver is the vagina, the arrow is the penis. God is saying she will open her vagina against every penis. She does not care. That is it right there. They talk about her numbers do not matter — numbers do matter.
 
-**[Sirach 16:1-3](/bible/sirach/16#v1)**  *[[35:22](https://www.youtube.com/watch?v=prkbCwWAhfs&t=2122s)]*
+**[Sirach 16:1-3](/bible/sirach/16#v1)**  *[[35:57](https://www.youtube.com/watch?v=prkbCwWAhfs&t=2157s)]*
 
 > <sup>[1](/bible/sirach/16#v1)</sup> Desire not a multitude of unprofitable children, neither delight in ungodly sons.
 >
@@ -181,7 +181,7 @@ And a sister's account of what the class had been describing all along:
 
 - Trust not thou in their life, neither respect their multitude: for one that is just is better than a thousand; and better it is to die without children, than to have them that are ungodly. It is better to have one good child than a thousand wicked ones. It is better to have no kids at all than to have them that are ungodly.
 
-**[Deuteronomy 21:18-21](/bible/deuteronomy/21#v18)**  *[[39:35](https://www.youtube.com/watch?v=prkbCwWAhfs&t=2375s)]*
+**[Deuteronomy 21:18-21](/bible/deuteronomy/21#v18)**  *[[39:52](https://www.youtube.com/watch?v=prkbCwWAhfs&t=2392s)]*
 
 - If a man have a stubborn and rebellious son, which will not obey the voice of his father, or the voice of his mother, and that, when they have chastened him, will not hearken unto them. This kid just does not listen.
 
@@ -205,7 +205,7 @@ And a sister's account of what the class had been describing all along:
 
 - And brothers, be very careful with a woman with kids like that. Eventually he will put her to death. And imagine you as a man coming into that household as the stepdaddy — you have just declared World War Two. And you are going to lose, because she is not going to be in your corner. She is going to come with him against you.
 
-**[Ephesians 6:1-4](/bible/ephesians/6#v1)**  *[[55:21](https://www.youtube.com/watch?v=prkbCwWAhfs&t=3321s)]*
+**[Ephesians 6:1-4](/bible/ephesians/6#v1)**  *[[56:00](https://www.youtube.com/watch?v=prkbCwWAhfs&t=3360s)]*
 
 > <sup>[1](/bible/ephesians/6#v1)</sup> Children, obey your parents in the Lord: for this is right.
 
@@ -225,7 +225,7 @@ And a sister's account of what the class had been describing all along:
 >
 > <sup>[4](/bible/ephesians/6#v4)</sup> And, ye fathers, provoke not your children to wrath: but bring them up in the nurture and admonition of the Lord.
 
-**[Sirach 12:10](/bible/sirach/12#v10)**  *[[56:54](https://www.youtube.com/watch?v=prkbCwWAhfs&t=3414s)]*
+**[Sirach 12:10](/bible/sirach/12#v10)**  *[[57:34](https://www.youtube.com/watch?v=prkbCwWAhfs&t=3454s)]*
 
 > <sup>[10](/bible/sirach/12#v10)</sup> Never trust thine enemy: for like as iron rusteth, so is his wickedness.
 
@@ -249,7 +249,7 @@ And a sister's account of what the class had been describing all along:
 
 > <sup>[5](/bible/sirach/22#v5)</sup> She that is bold dishonoureth both her father and her husband, but they both shall despise her.
 
-**[Tobit 8:20-21](/bible/tobit/8#v20)**  *[[1:04:43](https://www.youtube.com/watch?v=prkbCwWAhfs&t=3883s)]*
+**[Tobit 8:20-21](/bible/tobit/8#v20)**  *[[1:05:09](https://www.youtube.com/watch?v=prkbCwWAhfs&t=3909s)]*
 
 > <sup>[20](/bible/tobit/8#v20)</sup> For before the days of the marriage were finished, Raguel had said unto him by an oath, that he should not depart till the fourteen days of the marriage were expired;
 >
@@ -259,7 +259,7 @@ And a sister's account of what the class had been describing all along:
 
 - And then he should take the half of his goods, and go in safety to his father; and should have the rest when I and my wife be dead. So the father gave the daughter an inheritance to go with her husband, to make sure she lived a decent life. That is what the daughter brought to the marriage. Nobody wants to read about that part, though.
 
-**[Proverbs 31:1-9](/bible/proverbs/31#v1)**  *[[1:14:39](https://www.youtube.com/watch?v=prkbCwWAhfs&t=4479s)]*
+**[Proverbs 31:1-9](/bible/proverbs/31#v1)**  *[[1:15:22](https://www.youtube.com/watch?v=prkbCwWAhfs&t=4522s)]*
 
 - The words of king Lemuel, the prophecy that his mother taught him. This goes with Titus 2 and 3 about the aged women. Lemuel was a nickname for Solomon, so this is Bathsheba teaching Solomon.
 
@@ -291,7 +291,7 @@ And a sister's account of what the class had been describing all along:
 >
 > <sup>[9](/bible/proverbs/31#v9)</sup> Open thy mouth, judge righteously, and plead the cause of the poor and needy.
 
-**[1 Esdras 4:26-27](/bible/1-esdras/4#v26)**  *[[1:15:36](https://www.youtube.com/watch?v=prkbCwWAhfs&t=4536s)]*
+**[1 Esdras 4:26-27](/bible/1-esdras/4#v26)**  *[[1:16:11](https://www.youtube.com/watch?v=prkbCwWAhfs&t=4571s)]*
 
 > <sup>[26](/bible/1-esdras/4#v26)</sup> Yea, many there be that have run out of their wits for women, and become servants for their sakes.
 >
@@ -303,7 +303,7 @@ And a sister's account of what the class had been describing all along:
 
 - If you brothers and sisters do not teach your sons that, that is how they grow up to be simps and beta males, always grovelling at some woman's foot while she keeps him on the side and deals with two and three other men. Because you never taught that boy not to give his strength to women.
 
-**[Proverbs 24:30-31](/bible/proverbs/24#v30)**  *[[1:17:48](https://www.youtube.com/watch?v=prkbCwWAhfs&t=4668s)]*
+**[Proverbs 24:30-31](/bible/proverbs/24#v30)**  *[[1:18:12](https://www.youtube.com/watch?v=prkbCwWAhfs&t=4692s)]*
 
 > <sup>[30](/bible/proverbs/24#v30)</sup> I went by the field of the slothful, and by the vineyard of the man void of understanding;
 >
@@ -313,7 +313,7 @@ And a sister's account of what the class had been describing all along:
 
 - And, lo, it was all grown over with thorns, and nettles had covered the face thereof, and the stone wall thereof was broken down.
 
-**[Proverbs 23:30-33](/bible/proverbs/23#v30)**  *[[1:18:37](https://www.youtube.com/watch?v=prkbCwWAhfs&t=4717s)]*
+**[Proverbs 23:30-33](/bible/proverbs/23#v30)**  *[[1:19:08](https://www.youtube.com/watch?v=prkbCwWAhfs&t=4748s)]*
 
 > <sup>[30](/bible/proverbs/23#v30)</sup> They that tarry long at the wine; they that go to seek mixed wine.
 >
@@ -331,13 +331,13 @@ And a sister's account of what the class had been describing all along:
 
 - Thine eyes shall behold strange women, and thine heart shall utter perverse things.
 
-**[Sirach 9:9](/bible/sirach/9#v9)**  *[[1:19:38](https://www.youtube.com/watch?v=prkbCwWAhfs&t=4778s)]*
+**[Sirach 9:9](/bible/sirach/9#v9)**  *[[1:19:53](https://www.youtube.com/watch?v=prkbCwWAhfs&t=4793s)]*
 
 > <sup>[9](/bible/sirach/9#v9)</sup> Sit not at all with another man’s wife, nor sit down with her in thine arms, and spend not thy money with her at the wine; lest thine heart incline unto her, and so through thy desire thou fall into destruction.
 
 - Sit not at all with another man's wife, neither sit down with her in thine arms, and spend not thy money with her at the wine; lest thine heart incline unto her, and so through thy desire thou fall into destruction.
 
-**[Exodus 21:15-17](/bible/exodus/21#v15)**  *[[1:20:30](https://www.youtube.com/watch?v=prkbCwWAhfs&t=4830s)]*
+**[Exodus 21:15-17](/bible/exodus/21#v15)**  *[[1:21:28](https://www.youtube.com/watch?v=prkbCwWAhfs&t=4888s)]*
 
 > <sup>[15](/bible/exodus/21#v15)</sup> And he that smiteth his father, or his mother, shall be surely put to death.
 >
@@ -351,7 +351,7 @@ And a sister's account of what the class had been describing all along:
 
 - And he that curseth his father, or his mother, shall surely be put to death. Read 15 and 17 together.
 
-**[Leviticus 20:9](/bible/leviticus/20#v9)**  *[[1:24:26](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5066s)]*
+**[Leviticus 20:9](/bible/leviticus/20#v9)**  *[[1:25:47](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5147s)]*
 
 > <sup>[9](/bible/leviticus/20#v9)</sup> For every one that curseth his father or his mother shall be surely put to death: he hath cursed his father or his mother; his blood shall be upon him.
 
@@ -359,7 +359,7 @@ And a sister's account of what the class had been describing all along:
 
 - This is where the law said these kids like that have got to die. Now I am not saying kill anybody, I am not saying that. But that is what God was saying.
 
-**[Matthew 15:4-6](/bible/matthew/15#v4)**  *[[1:25:51](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5151s)]*
+**[Matthew 15:4-6](/bible/matthew/15#v4)**  *[[1:26:13](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5173s)]*
 
 > <sup>[4](/bible/matthew/15#v4)</sup> For God commanded, saying, Honour thy father and mother: and, He that curseth father or mother, let him die the death.
 
@@ -373,7 +373,7 @@ And a sister's account of what the class had been describing all along:
 >
 > <sup>[6](/bible/matthew/15#v6)</sup> And honour not his father or his mother, he shall be free. Thus have ye made the commandment of God of none effect by your tradition.
 
-**[2 Maccabees 4:15](/bible/2-maccabees/4#v15)**  *[[1:26:41](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5201s)]*
+**[2 Maccabees 4:15](/bible/2-maccabees/4#v15)**  *[[1:27:28](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5248s)]*
 
 > <sup>[15](/bible/2-maccabees/4#v15)</sup> Not setting by the honours of their fathers, but liking the glory of the Grecians best of all.
 
@@ -383,7 +383,7 @@ And a sister's account of what the class had been describing all along:
 
 - You had better get hold of them while they are young. That is why I said beat them on their side while they are young. If you decide to wait till they are fifteen, it is too late.
 
-**[1 Samuel 2:29](/bible/1-samuel/2#v29)**  *[[1:28:18](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5298s)]*
+**[1 Samuel 2:29](/bible/1-samuel/2#v29)**  *[[1:28:47](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5327s)]*
 
 > <sup>[29](/bible/1-samuel/2#v29)</sup> Wherefore kick ye at my sacrifice and at mine offering, which I have commanded in my habitation; and honourest thy sons above me, to make yourselves fat with the chiefest of all the offerings of Israel my people?
 
@@ -395,7 +395,7 @@ And a sister's account of what the class had been describing all along:
 
 - How does that deal with us today? Easy. Many times you will have a young man or young woman selling drugs, and that young man will give the mother thousands of dollars a week, and she is very happy and quiet. And we have had several cases: as soon as the young man repents and says I am going to change my life, guess who is mad? Mama. You are in a cult. Look what they did to you, they destroyed my baby. But when he was selling drugs, killing half the community, he was her angel. She loved that boy above God.
 
-**[Micah 7:6](/bible/micah/7#v6)**  *[[1:30:05](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5405s)]*
+**[Micah 7:6](/bible/micah/7#v6)**  *[[1:30:49](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5449s)]*
 
 > <sup>[6](/bible/micah/7#v6)</sup> For the son dishonoureth the father, the daughter riseth up against her mother, the daughter in law against her mother in law; a man’s enemies are the men of his own house.
 
@@ -403,7 +403,7 @@ And a sister's account of what the class had been describing all along:
 
 - So brothers, you have to expect that when you repent, if your wife does not repent and your children do not repent, they will be the enemies in your house.
 
-**[Matthew 10:37-38](/bible/matthew/10#v37)**  *[[1:31:01](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5461s)]*
+**[Matthew 10:37-38](/bible/matthew/10#v37)**  *[[1:31:32](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5492s)]*
 
 > <sup>[37](/bible/matthew/10#v37)</sup> He that loveth father or mother more than me is not worthy of me: and he that loveth son or daughter more than me is not worthy of me.
 
@@ -415,7 +415,7 @@ And a sister's account of what the class had been describing all along:
 
 > <sup>[38](/bible/matthew/10#v38)</sup> And he that taketh not his cross, and followeth after me, is not worthy of me.
 
-**[Genesis 18:18-19](/bible/genesis/18#v18)**  *[[1:32:36](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5556s)]*
+**[Genesis 18:18-19](/bible/genesis/18#v18)**  *[[1:33:02](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5582s)]*
 
 > <sup>[18](/bible/genesis/18#v18)</sup> Seeing that Abraham shall surely become a great and mighty nation, and all the nations of the earth shall be blessed in him?
 >
@@ -427,13 +427,13 @@ And a sister's account of what the class had been describing all along:
 
 - And they shall keep the way of the Lord, to do justice and judgment; that the Lord may bring upon Abraham that which he hath spoken of him.
 
-**[Exodus 20:12](/bible/exodus/20#v12)**  *[[1:33:23](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5603s)]*
+**[Exodus 20:12](/bible/exodus/20#v12)**  *[[1:33:59](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5639s)]*
 
 > <sup>[12](/bible/exodus/20#v12)</sup> Honour thy father and thy mother: that thy days may be long upon the land which the Lord thy God giveth thee.
 
 - Honour thy father and thy mother: that thy days may be long upon the land which the Lord thy God giveth thee. That is where we read earlier in Ephesians 6:1-3. So that is where people often say the New Testament is not about God's laws. You are wrong — the New Testament is filled with God's laws.
 
-**[Matthew 19:16-19](/bible/matthew/19#v16)**  *[[1:34:09](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5649s)]*
+**[Matthew 19:16-19](/bible/matthew/19#v16)**  *[[1:34:33](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5673s)]*
 
 > <sup>[16](/bible/matthew/19#v16)</sup> And, behold, one came and said unto him, Good Master, what good thing shall I do, that I may have eternal life?
 >
@@ -451,7 +451,7 @@ And a sister's account of what the class had been describing all along:
 
 - Honour thy father and thy mother: and, Thou shalt love thy neighbour as thyself. So Christ's doctrine was always teaching the commandments, and that is our doctrine: teaching and keeping the commandments.
 
-**[Deuteronomy 6:1-7](/bible/deuteronomy/6#v1)**  *[[1:35:02](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5702s)]*
+**[Deuteronomy 6:1-7](/bible/deuteronomy/6#v1)**  *[[1:35:40](https://www.youtube.com/watch?v=prkbCwWAhfs&t=5740s)]*
 
 - Now these are the commandments, the statutes, and the judgments, which the Lord your God commanded to teach you, that ye might do them in the land whither ye go to possess it.
 
@@ -485,7 +485,7 @@ And a sister's account of what the class had been describing all along:
 
 > <sup>[7](/bible/deuteronomy/6#v7)</sup> And thou shalt teach them diligently unto thy children, and shalt talk of them when thou sittest in thine house, and when thou walkest by the way, and when thou liest down, and when thou risest up.
 
-**[Psalms 78:1-8](/bible/psalms/78#v1)**  *[[1:41:08](https://www.youtube.com/watch?v=prkbCwWAhfs&t=6068s)]*
+**[Psalms 78:1-8](/bible/psalms/78#v1)**  *[[1:41:14](https://www.youtube.com/watch?v=prkbCwWAhfs&t=6074s)]*
 
 > <sup>[1](/bible/psalms/78#v1)</sup> Give ear, O my people, to my law: incline your ears to the words of my mouth.
 
@@ -517,7 +517,7 @@ And a sister's account of what the class had been describing all along:
 >
 > <sup>[8](/bible/psalms/78#v8)</sup> And might not be as their fathers, a stubborn and rebellious generation; a generation that set not their heart aright, and whose spirit was not stedfast with God.
 
-**[Proverbs 6:20-26](/bible/proverbs/6#v20)**  *[[1:42:33](https://www.youtube.com/watch?v=prkbCwWAhfs&t=6153s)]*
+**[Proverbs 6:20-26](/bible/proverbs/6#v20)**  *[[1:43:10](https://www.youtube.com/watch?v=prkbCwWAhfs&t=6190s)]*
 
 > <sup>[20](/bible/proverbs/6#v20)</sup> My son, keep thy father’s commandment, and forsake not the law of thy mother:
 >
@@ -617,7 +617,7 @@ And a sister's account of what the class had been describing all along:
 >
 > <sup>[16](/bible/sirach/3#v16)</sup> He that forsaketh his father is as a blasphemer; and he that angereth his mother is cursed: of God.
 
-**[Sirach 7:27-28](/bible/sirach/7#v27)**  *[[2:02:10](https://www.youtube.com/watch?v=prkbCwWAhfs&t=7330s)]*
+**[Sirach 7:27-28](/bible/sirach/7#v27)**  *[[2:02:19](https://www.youtube.com/watch?v=prkbCwWAhfs&t=7339s)]*
 
 > <sup>[27](/bible/sirach/7#v27)</sup> Honour thy father with thy whole heart, and forget not the sorrows of thy mother.
 >
@@ -627,7 +627,7 @@ And a sister's account of what the class had been describing all along:
 
 - Remember that thou wast begotten of them; and how canst thou recompense them the things that they have done for thee? How could you ever pay back your parents? It is impossible to pay back what your parents have done.
 
-**[Sirach 30:1-13](/bible/sirach/30#v1)**  *[[2:02:52](https://www.youtube.com/watch?v=prkbCwWAhfs&t=7372s)]*
+**[Sirach 30:1-13](/bible/sirach/30#v1)**  *[[2:03:03](https://www.youtube.com/watch?v=prkbCwWAhfs&t=7383s)]*
 
 - He that loveth his son causeth him oft to feel the rod, that he may have joy of him in the end. That is correction. If you love your child, you will correct him. Why? To save his or her life when they get older.
 
@@ -683,7 +683,7 @@ And a sister's account of what the class had been describing all along:
 >
 > <sup>[13](/bible/sirach/30#v13)</sup> Chastise thy son, and hold him to labour, lest his lewd behaviour be an offence unto thee.
 
-**[Psalms 27:10](/bible/psalms/27#v10)**  *[[2:21:14](https://www.youtube.com/watch?v=prkbCwWAhfs&t=8474s)]*
+**[Psalms 27:10](/bible/psalms/27#v10)**  *[[2:21:58](https://www.youtube.com/watch?v=prkbCwWAhfs&t=8518s)]*
 
 > <sup>[10](/bible/psalms/27#v10)</sup> When my father and my mother forsake me, then the Lord will take me up.
 
@@ -693,7 +693,7 @@ And a sister's account of what the class had been describing all along:
 
 - Some of you may not have functioning parents in your lives. There is such a thing as elders in your lives — what you call your OGs today on the street.
 
-**[John 8:56-57](/bible/john/8#v56)**  *[[2:23:21](https://www.youtube.com/watch?v=prkbCwWAhfs&t=8601s)]*
+**[John 8:56-57](/bible/john/8#v56)**  *[[2:24:18](https://www.youtube.com/watch?v=prkbCwWAhfs&t=8658s)]*
 
 > <sup>[56](/bible/john/8#v56)</sup> Your father Abraham rejoiced to see my day: and he saw it, and was glad.
 
@@ -703,7 +703,7 @@ And a sister's account of what the class had been describing all along:
 
 > <sup>[57](/bible/john/8#v57)</sup> Then said the Jews unto him, Thou art not yet fifty years old, and hast thou seen Abraham?
 
-**[Numbers 8:23-26](/bible/numbers/8#v23)**  *[[2:24:59](https://www.youtube.com/watch?v=prkbCwWAhfs&t=8699s)]*
+**[Numbers 8:23-26](/bible/numbers/8#v23)**  *[[2:25:11](https://www.youtube.com/watch?v=prkbCwWAhfs&t=8711s)]*
 
 > <sup>[23](/bible/numbers/8#v23)</sup> And the Lord spake unto Moses, saying,
 >
@@ -721,13 +721,13 @@ And a sister's account of what the class had been describing all along:
 >
 > <sup>[26](/bible/numbers/8#v26)</sup> But shall minister with their brethren in the tabernacle of the congregation, to keep the charge, and shall do no service. Thus shalt thou do unto the Levites touching their charge.
 
-**[Luke 3:23](/bible/luke/3#v23)**  *[[2:25:56](https://www.youtube.com/watch?v=prkbCwWAhfs&t=8756s)]*
+**[Luke 3:23](/bible/luke/3#v23)**  *[[2:26:24](https://www.youtube.com/watch?v=prkbCwWAhfs&t=8784s)]*
 
 > <sup>[23](/bible/luke/3#v23)</sup> And Jesus himself began to be about thirty years of age, being (as was supposed) the son of Joseph, which was the son of Heli,
 
 - And Jesus himself began to be about thirty years of age, being (as was supposed) the son of Joseph, which was the son of Heli. So when Christ started teaching he was thirty years of age. It was not by accident — that was the age when the priesthood started.
 
-**[Numbers 4:3](/bible/numbers/4#v3)**  *[[2:26:22](https://www.youtube.com/watch?v=prkbCwWAhfs&t=8782s)]*
+**[Numbers 4:3](/bible/numbers/4#v3)**  *[[2:26:46](https://www.youtube.com/watch?v=prkbCwWAhfs&t=8806s)]*
 
 > <sup>[3](/bible/numbers/4#v3)</sup> From thirty years old and upward even until fifty years old, all that enter into the host, to do the work in the tabernacle of the congregation.
 
@@ -735,7 +735,7 @@ And a sister's account of what the class had been describing all along:
 
 - So how come in Numbers 4 it says thirty, and in Numbers 8 it says twenty-five? From twenty-five to thirty they were learning — from who? From the elders that stopped doing the service, who were fifty and up. They were teaching them from the age of twenty-five to thirty. At thirty they entered in to do the service.
 
-**[2 Maccabees 6:18-26](/bible/2-maccabees/6#v18)**  *[[2:27:42](https://www.youtube.com/watch?v=prkbCwWAhfs&t=8862s)]*
+**[2 Maccabees 6:18-26](/bible/2-maccabees/6#v18)**  *[[2:28:29](https://www.youtube.com/watch?v=prkbCwWAhfs&t=8909s)]*
 
 > <sup>[18](/bible/2-maccabees/6#v18)</sup> Eleazar, one of the principal scribes, an aged man, and of a well favoured countenance, was constrained to open his mouth, and to eat swine’s flesh.
 >
@@ -777,7 +777,7 @@ And a sister's account of what the class had been describing all along:
 
 - For though for the present time I should be delivered from the punishment of men: yet should I not escape the hand of the Almighty, neither alive, nor dead. He said, now let us say I did do that — I might be spared from the punishment of men, you might not kill me. But there is no escape from the Almighty.
 
-**[1 Timothy 5:1-2](/bible/1-timothy/5#v1)**  *[[2:32:00](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9120s)]*
+**[1 Timothy 5:1-2](/bible/1-timothy/5#v1)**  *[[2:32:28](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9148s)]*
 
 > <sup>[1](/bible/1-timothy/5#v1)</sup> Rebuke not an elder, but intreat him as a father; and the younger men as brethren;
 >
@@ -789,7 +789,7 @@ And a sister's account of what the class had been describing all along:
 
 - We had two situations where young women were calling young brothers abba, meaning father. An elder was fifty years old and up — not a twenty-five-year-old, not a thirty-year-old, not a thirty-five-year-old, not a forty-year-old. When a young girl calls you abba, she is calling you daddy. And you married sisters, if you hear these young girls calling your husband daddy or abba, you had better wake up. There is some lust going on in there. Do not be deceived. These young girls come here trying to be slick — oh, that is my abba. Here he is, twenty-six years old.
 
-**[Leviticus 19:32](/bible/leviticus/19#v32)**  *[[2:33:00](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9180s)]*
+**[Leviticus 19:32](/bible/leviticus/19#v32)**  *[[2:33:41](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9221s)]*
 
 > <sup>[32](/bible/leviticus/19#v32)</sup> Thou shalt rise up before the hoary head, and honour the face of the old man, and fear thy God: I am the Lord.
 
@@ -797,7 +797,7 @@ And a sister's account of what the class had been describing all along:
 
 - A lot of times brothers say, why do we have to stand up when you older guys come into the room? Because black people do not know honour. We do not know respect. I remember when we had to stand up, and when the older people spoke you had to shut up or get smacked in the mouth. All that is gone today. So it is not an ego thing with us — it is God's law.
 
-**[Isaiah 3:5](/bible/isaiah/3#v5)**  *[[2:33:46](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9226s)]*
+**[Isaiah 3:5](/bible/isaiah/3#v5)**  *[[2:34:35](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9275s)]*
 
 > <sup>[5](/bible/isaiah/3#v5)</sup> And the people shall be oppressed, every one by another, and every one by his neighbour: the child shall behave himself proudly against the ancient, and the base against the honourable.
 
@@ -805,7 +805,7 @@ And a sister's account of what the class had been describing all along:
 
 - The child shall behave himself proudly against the ancient, meaning the old. And the base — the low kids — against the honourable. This happened back then, and guess what is happening today. No respect in the black and brown community.
 
-**[1 Timothy 5:17-21](/bible/1-timothy/5#v17)**  *[[2:35:25](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9325s)]*
+**[1 Timothy 5:17-21](/bible/1-timothy/5#v17)**  *[[2:35:31](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9331s)]*
 
 > <sup>[17](/bible/1-timothy/5#v17)</sup> Let the elders that rule well be counted worthy of double honour, especially they who labour in the word and doctrine.
 >
@@ -827,13 +827,13 @@ And a sister's account of what the class had been describing all along:
 
 - I charge thee before God, and the Lord Jesus Christ, and the elect angels, that thou observe these things without preferring one before another, doing nothing by partiality.
 
-**[Hebrews 13:7](/bible/hebrews/13#v7)**  *[[2:36:13](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9373s)]*
+**[Hebrews 13:7](/bible/hebrews/13#v7)**  *[[2:36:42](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9402s)]*
 
 > <sup>[7](/bible/hebrews/13#v7)</sup> Remember them which have the rule over you, who have spoken unto you the word of God: whose faith follow, considering the end of their conversation.
 
 - Remember them which have the rule over you, who have spoken unto you the word of God: whose faith follow, considering the end of their conversation.
 
-**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[2:36:40](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9400s)]*
+**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[2:36:57](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9417s)]*
 
 > <sup>[17](/bible/hebrews/13#v17)</sup> Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you.
 
@@ -843,7 +843,7 @@ And a sister's account of what the class had been describing all along:
 
 - That they may do it with joy. We want to hear good things: this brother is in the spirit, he is getting married next week, his job and his finances are good. That is the joy. And not with grief, because you did some sin — for that is unprofitable for you, because we might have to say you have got to leave the body for some amount of time.
 
-**[Titus 3:1-2](/bible/titus/3#v1)**  *[[2:38:29](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9509s)]*
+**[Titus 3:1-2](/bible/titus/3#v1)**  *[[2:38:41](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9521s)]*
 
 > <sup>[1](/bible/titus/3#v1)</sup> Put them in mind to be subject to principalities and powers, to obey magistrates, to be ready to every good work,
 >
@@ -855,7 +855,7 @@ And a sister's account of what the class had been describing all along:
 
 - We never say all police are good — some of them are no damn good. But you have got to teach your kids to obey the powers that be and keep the laws of the land, as long as they do not contradict God's laws.
 
-**[Zechariah 13:1-3](/bible/zechariah/13#v1)**  *[[2:41:34](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9694s)]*
+**[Zechariah 13:1-3](/bible/zechariah/13#v1)**  *[[2:42:35](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9755s)]*
 
 - In that day there shall be a fountain opened to the house of David and to the inhabitants of Jerusalem for sin and for uncleanness. That fountain is Christ, cleansing us with the word of God — that is what the water is. And it is only for the inhabitants of Jerusalem and the house of David. It is not for all nations on the earth.
 
@@ -871,7 +871,7 @@ And a sister's account of what the class had been describing all along:
 
 - That is in the kingdom. Churches do not tell us about this. This is New Jerusalem. Let a child get out of hand — there is not going to be any oh, he is just a child. God is going to make sure mommy and daddy put that child to death. Not now, in case there are some crazy people listening. We are talking about the future New Jerusalem on the earth.
 
-**[Psalms 103:17-18](/bible/psalms/103#v17)**  *[[2:44:00](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9840s)]*
+**[Psalms 103:17-18](/bible/psalms/103#v17)**  *[[2:44:32](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9872s)]*
 
 > <sup>[17](/bible/psalms/103#v17)</sup> But the mercy of the Lord is from everlasting to everlasting upon them that fear him, and his righteousness unto children’s children;
 >
@@ -881,7 +881,7 @@ And a sister's account of what the class had been describing all along:
 
 - To such as keep his covenant, and to those that remember his commandments to do them. That is the stipulation. There is no God just loves you for whatever.
 
-**[Psalms 112:1-3](/bible/psalms/112#v1)**  *[[2:44:53](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9893s)]*
+**[Psalms 112:1-3](/bible/psalms/112#v1)**  *[[2:45:10](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9910s)]*
 
 - Praise ye the Lord. Blessed is the man that feareth the Lord, that delighteth greatly in his commandments.
 
@@ -895,13 +895,13 @@ And a sister's account of what the class had been describing all along:
 
 - Wealth and riches shall be in his house: and his righteousness endureth for ever.
 
-**[Isaiah 59:21](/bible/isaiah/59#v21)**  *[[2:45:46](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9946s)]*
+**[Isaiah 59:21](/bible/isaiah/59#v21)**  *[[2:45:49](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9949s)]*
 
 > <sup>[21](/bible/isaiah/59#v21)</sup> As for me, this is my covenant with them, saith the Lord; My spirit that is upon thee, and my words which I have put in thy mouth, shall not depart out of thy mouth, nor out of the mouth of thy seed, nor out of the mouth of thy seed’s seed, saith the Lord, from henceforth and for ever.
 
 - As for me, this is my covenant with them, saith the Lord; My spirit that is upon thee, and my words which I have put in thy mouth, shall not depart out of thy mouth, nor out of the mouth of thy seed, nor out of the mouth of thy seed's seed, saith the Lord, from henceforth and for ever. Nor out of the mouth of your children, nor out of the mouth of your grandchildren.
 
-**[Isaiah 65:20-23](/bible/isaiah/65#v20)**  *[[2:46:36](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9996s)]*
+**[Isaiah 65:20-23](/bible/isaiah/65#v20)**  *[[2:46:26](https://www.youtube.com/watch?v=prkbCwWAhfs&t=9986s)]*
 
 - There shall be no more thence an infant of days, nor an old man that hath not filled his days. No children are going to die at an early age, and there will not be an old man that has not seen his children's children.
 
@@ -961,7 +961,7 @@ And a sister's account of what the class had been describing all along:
 
 - And their seed shall be known among the Gentiles, and their offspring among the people: all that see them shall acknowledge them, that they are the seed which the Lord hath blessed. All the Gentiles are going to know our children by name. Imagine the nations bowing when your children walk down the street, and moving out of their way. That is what we are going to get.
 
-**[Psalms 58:10-11](/bible/psalms/58#v10)**  *[[2:56:27](https://www.youtube.com/watch?v=prkbCwWAhfs&t=10587s)]*
+**[Psalms 58:10-11](/bible/psalms/58#v10)**  *[[2:56:42](https://www.youtube.com/watch?v=prkbCwWAhfs&t=10602s)]*
 
 > <sup>[10](/bible/psalms/58#v10)</sup> The righteous shall rejoice when he seeth the vengeance: he shall wash his feet in the blood of the wicked.
 >
@@ -975,7 +975,7 @@ And a sister's account of what the class had been describing all along:
 
 - Why is the Lord going to do this? Because he is going to allow us to get vengeance on our enemies. He says the same thing in Psalms: this honour have all his saints. Praise ye the Lord, for getting vengeance on our enemies that did all this evil to us. And in Revelation 13 and 9: he that leadeth into captivity shall go into captivity. Here is the patience and the faith of the saints. That is therapy. The Lord is showing us therapy all through the Bible.
 
-**[1 Corinthians 11:23-30](/bible/1-corinthians/11#v23)**  *[[3:31:17](https://www.youtube.com/watch?v=prkbCwWAhfs&t=12677s)]*
+**[1 Corinthians 11:23-30](/bible/1-corinthians/11#v23)**  *[[3:32:05](https://www.youtube.com/watch?v=prkbCwWAhfs&t=12725s)]*
 
 - For I have received of the Lord that which also I delivered unto you, That the Lord Jesus the same night in which he was betrayed took bread.
 

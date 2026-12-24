@@ -61,7 +61,7 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 - You get a good understanding by doing God's commandments. You don't get a good understanding because you quote a few scriptures and want to run to the Hebrew and the Greek. The Bible speaks for itself. You don't have that good understanding yet because you're not keeping the law of commandments.
 - Fred Price was the most sincere out of the rest of them. The other ones wasn't sincere at all. Who knows? If they tried to trick us, the Lord reversed that role on them quick. His praise endureth for ever.
 
-**[2 Corinthians 11:3-4](/bible/2-corinthians/11#v3)**  *[[19:20](https://www.youtube.com/watch?v=kxiMez1I0_U&t=1160s)]*
+**[2 Corinthians 11:3-4](/bible/2-corinthians/11#v3)**  *[[19:24](https://www.youtube.com/watch?v=kxiMez1I0_U&t=1164s)]*
 
 > <sup>[3](/bible/2-corinthians/11#v3)</sup> But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.
 >
@@ -105,7 +105,7 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 - If any man speak, let him speak as the oracles of God. Let him speak as thus saith the Lord; let God speak for himself. That's why he said precept upon precept, line upon line, here a little and there a little, in Isaiah 28:9-11. They said, y'all keep moving around; and we explaining it to them while we moving around, cuz it's a precept. But it's not for them to get; it's for you righteous brothers and sisters to understand.
 - That God in all things may be glorified through Jesus Christ. God going to get the glory at the end of the day. That debate was a discussion they couldn't sustain; it was too heavy for them. But the Lord going to wake up more people through that discussion.
 
-**[Isaiah 8:20](/bible/isaiah/8#v20)**  *[[31:06](https://www.youtube.com/watch?v=kxiMez1I0_U&t=1866s)]*
+**[Isaiah 8:20](/bible/isaiah/8#v20)**  *[[31:11](https://www.youtube.com/watch?v=kxiMez1I0_U&t=1871s)]*
 
 > <sup>[20](/bible/isaiah/8#v20)</sup> To the law and to the testimony: if they speak not according to this word, it is because there is no light in them.
 
@@ -113,14 +113,14 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 - God said do not add to the word and do not diminish from it, in Revelation 22 and Deuteronomy 4. Brothers was adding like it was no problem. After he read it to him plain, out of all the families of the earth, you only have I known, the brother said, no, the scripture don't mean that.
 - The light is the spirit of God. The spirit of God is not working in them; that's why they don't understand this word.
 
-**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[32:49](https://www.youtube.com/watch?v=kxiMez1I0_U&t=1969s)]*
+**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[32:52](https://www.youtube.com/watch?v=kxiMez1I0_U&t=1972s)]*
 
 > <sup>[3](/bible/1-corinthians/11#v3)</sup> But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God.
 
 - But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God. There's no equality there. We ain't got no equality with Christ, and the woman has no equality with the man, and Christ has no equality with God.
 - It is the father first, then Christ, then man, then woman, then children. That's the order that's set up. It ain't say God and Christ is one; it said the father, Christ, man, woman.
 
-**[Mark 4:9-12](/bible/mark/4#v9)**  *[[34:25](https://www.youtube.com/watch?v=kxiMez1I0_U&t=2065s)]*
+**[Mark 4:9-12](/bible/mark/4#v9)**  *[[34:28](https://www.youtube.com/watch?v=kxiMez1I0_U&t=2068s)]*
 
 - We living in these last days and the Most High's word is going out faster than you believe. Bible prophecies is being fulfilled faster than we understand. God said you're going to see your teachers; they will not be hidden in the corner anymore. You're going to see who's telling the truth and who's not.
 
@@ -140,14 +140,14 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 
 > <sup>[12](/bible/mark/4#v12)</sup> That seeing they may see, and not perceive; and hearing they may hear, and not understand; lest at any time they should be converted, and their sins should be forgiven them.
 
-**[1 Thessalonians 5:21](/bible/1-thessalonians/5#v21)**  *[[38:43](https://www.youtube.com/watch?v=kxiMez1I0_U&t=2323s)]*
+**[1 Thessalonians 5:21](/bible/1-thessalonians/5#v21)**  *[[38:49](https://www.youtube.com/watch?v=kxiMez1I0_U&t=2329s)]*
 
 > <sup>[21](/bible/1-thessalonians/5#v21)</sup> Prove all things; hold fast that which is good.
 
 - This is another thing we kept asking them: with your Bible, prove it. Open your Bible up and prove it. They want to have long speeches and goodly words to deceive the minds of the simple, like Romans 16:18 says.
 - Prove all things; hold fast that which is good. We know the Lord's statutes and commandments is good, according to Romans 7:12.
 
-**[Isaiah 41:21-22](/bible/isaiah/41#v21)**  *[[39:24](https://www.youtube.com/watch?v=kxiMez1I0_U&t=2364s)]*
+**[Isaiah 41:21-22](/bible/isaiah/41#v21)**  *[[39:28](https://www.youtube.com/watch?v=kxiMez1I0_U&t=2368s)]*
 
 > <sup>[21](/bible/isaiah/41#v21)</sup> Produce your cause, saith the Lord; bring forth your strong reasons, saith the King of Jacob.
 >
@@ -156,7 +156,7 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 - Produce your cause, saith the Lord; bring forth your strong reasons, saith the King of Jacob. Why you believing what you saying? You got to bring it forth. It has to be biblical; it can't be your own words.
 - Let them shew the former things, what they be. You have to go to the Old Testament to understand what they talking about in the New Testament. When the apostles and Christ walked the earth, it wasn't no New Testament. Everything they spoke was coming out of the Old Testament: as it is written, thus saith the Lord. It's all going back to the Old Testament.
 
-**[Matthew 5:17-19](/bible/matthew/5#v17)**  *[[41:03](https://www.youtube.com/watch?v=kxiMez1I0_U&t=2463s)]*
+**[Matthew 5:17-19](/bible/matthew/5#v17)**  *[[41:06](https://www.youtube.com/watch?v=kxiMez1I0_U&t=2466s)]*
 
 - They kept talking about the law the Lord has done away with. We tell them the law you talking about is the law of animal sacrifice, and they said no.
 
@@ -174,14 +174,14 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 
 - He shall be called the least in the kingdom of heaven. There's no least in the kingdom of heaven; everybody is great in the kingdom of heaven. He's saying you won't make it to the kingdom. But whosoever shall do and teach them, the same shall be called great in the kingdom of heaven. The laws is not done away with. We have to uphold the law of commandments till this day.
 
-**[Matthew 15:24](/bible/matthew/15#v24)**  *[[43:51](https://www.youtube.com/watch?v=kxiMez1I0_U&t=2631s)]*
+**[Matthew 15:24](/bible/matthew/15#v24)**  *[[43:54](https://www.youtube.com/watch?v=kxiMez1I0_U&t=2634s)]*
 
 > <sup>[24](/bible/matthew/15#v24)</sup> But he answered and said, I am not sent but unto the lost sheep of the house of Israel.
 
 - Christ said, I am not sent. Can you send yourself to the store? No, somebody has to send you. His father sent him to the lost sheep of the house of Israel.
 - He had a list, and that list was the twelve tribes of the children of Israel. His father sent him to give himself up for the twelve tribes. We read it all through the Bible; there's no confusion.
 
-**[Revelation 11:8-9](/bible/revelation/11#v8)**  *[[45:45](https://www.youtube.com/watch?v=kxiMez1I0_U&t=2745s)]*
+**[Revelation 11:8-9](/bible/revelation/11#v8)**  *[[45:47](https://www.youtube.com/watch?v=kxiMez1I0_U&t=2747s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -275,14 +275,14 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 - Truth shall spring out of the earth; and righteousness shall look down from heaven. God going to look down upon us and the truth going to come out. Right now you see their tongue falling upon themselves: they lying, getting caught up in their lies, and telling on each other.
 - News discussed in class: in the Nolan Wells case the examiner removed the brother's throat and certain organs to determine whether he drowned; and around Juneteenth several of our people were found hanging from trees and it was ruled suicide. The Lord going to make the truth come out of this case and many other cases. Trust me, the Lord going to let us know what's really going on behind the scenes.
 
-**[Psalms 58:3](/bible/psalms/58#v3)**  *[[1:20:12](https://www.youtube.com/watch?v=kxiMez1I0_U&t=4812s)]*
+**[Psalms 58:3](/bible/psalms/58#v3)**  *[[1:20:16](https://www.youtube.com/watch?v=kxiMez1I0_U&t=4816s)]*
 
 > <sup>[3](/bible/psalms/58#v3)</sup> The wicked are estranged from the womb: they go astray as soon as they be born, speaking lies.
 
 - The wicked are estranged from the womb: they go astray as soon as they be born, speaking lies. From birth they go astray.
 - We got to understand who we dealing with: a wicked, demonic being, the children of the devil. They are ready to lie from birth. That's what he telling us.
 
-**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[1:21:47](https://www.youtube.com/watch?v=kxiMez1I0_U&t=4907s)]*
+**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[1:21:50](https://www.youtube.com/watch?v=kxiMez1I0_U&t=4910s)]*
 
 > <sup>[17](/bible/lamentations/4#v17)</sup> As for us, our eyes as yet failed for our vain help: in our watching we have watched for a nation that could not save us.
 
@@ -290,7 +290,7 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 - They said one of them is a trillionaire, and you got billionaires on top of billionaires here. You telling me they can't help us? They could help us, but they're not going to, because it ain't in their spirit to do it.
 - God got us going through this so we can get through that great tribulation and make it to the kingdom of heaven. We got to go through these trials, these rough paths, these hard times, so we can make it back to the father, because we departed from him. Now he bringing us back, and we must go through this to show ourselves faithful to the Lord.
 
-**[Isaiah 30:1-3](/bible/isaiah/30#v1)**  *[[1:23:14](https://www.youtube.com/watch?v=kxiMez1I0_U&t=4994s)]*
+**[Isaiah 30:1-3](/bible/isaiah/30#v1)**  *[[1:23:16](https://www.youtube.com/watch?v=kxiMez1I0_U&t=4996s)]*
 
 > <sup>[1](/bible/isaiah/30#v1)</sup> Woe to the rebellious children, saith the Lord, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin:
 >
@@ -304,14 +304,14 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 - News read in class: a mother and her child went out to eat; the child came home, laid down, went to sleep, and never woke up. They tested the leftover food and the food had fentanyl in it. Everything here is defiled. Europe gets three ingredients and we get fifteen for the same product. This place is not for our best interest at all.
 - Therefore shall the strength of Pharaoh be your shame. We have to come out of this place mentally, spiritually, physically. I ain't talking about physically leaving it yet; I'm talking about coming out of these false holidays and these customs they set up to make us think we are part of it, when we not.
 
-**[Hosea 13:9](/bible/hosea/13#v9)**  *[[1:28:33](https://www.youtube.com/watch?v=kxiMez1I0_U&t=5313s)]*
+**[Hosea 13:9](/bible/hosea/13#v9)**  *[[1:29:01](https://www.youtube.com/watch?v=kxiMez1I0_U&t=5341s)]*
 
 > <sup>[9](/bible/hosea/13#v9)</sup> O Israel, thou hast destroyed thyself; but in me is thine help.
 
 - O Israel, thou hast destroyed thyself. We destroyed ourselves because we've been depending on this nation to help us, like Proverbs 13:12 says, hope deferred maketh the heart sick. We looking for change and no change coming.
 - But in me is thine help. In the Lord is our help. We got to come back to this Bible, y'all; that's the only change we going to have. Everything here is for our demise. The only thing that is not for our demise is this Bible, and that's what's protecting all of us who keep the law of commandments in sincerity.
 
-**[Deuteronomy 28:45-46](/bible/deuteronomy/28#v45)**  *[[1:29:51](https://www.youtube.com/watch?v=kxiMez1I0_U&t=5391s)]*
+**[Deuteronomy 28:45-46](/bible/deuteronomy/28#v45)**  *[[1:29:54](https://www.youtube.com/watch?v=kxiMez1I0_U&t=5394s)]*
 
 > <sup>[45](/bible/deuteronomy/28#v45)</sup> Moreover all these curses shall come upon thee, and shall pursue thee, and overtake thee, till thou be destroyed; because thou hearkenedst not unto the voice of the Lord thy God, to keep his commandments and his statutes which he commanded thee:
 >
@@ -327,7 +327,7 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 
     The Spirit itself beareth witness with our spirit, that we are the children of God. Not the whole world: the Israelites are the children of God. The Bible bears witness with our spirit that we are them children.
 
-**[Baruch 1:17-22](/bible/baruch/1#v17)**  *[[1:33:27](https://www.youtube.com/watch?v=kxiMez1I0_U&t=5607s)]*
+**[Baruch 1:17-22](/bible/baruch/1#v17)**  *[[1:33:32](https://www.youtube.com/watch?v=kxiMez1I0_U&t=5612s)]*
 
 > <sup>[17](/bible/baruch/1#v17)</sup> For we have sinned before the Lord,
 >
@@ -380,7 +380,7 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 
 > <sup>[10](/bible/baruch/2#v10)</sup> Yet we have not hearkened unto his voice, to walk in the commandments of the Lord, that he hath set before us.
 
-**[Psalms 34:1-4](/bible/psalms/34#v1)**  *[[1:45:15](https://www.youtube.com/watch?v=kxiMez1I0_U&t=6315s)]*
+**[Psalms 34:1-4](/bible/psalms/34#v1)**  *[[1:45:20](https://www.youtube.com/watch?v=kxiMez1I0_U&t=6320s)]*
 
 > <sup>[1](/bible/psalms/34#v1)</sup> I will bless the Lord at all times: his praise shall continually be in my mouth.
 
@@ -396,7 +396,7 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 >
 > <sup>[4](/bible/psalms/34#v4)</sup> I sought the Lord, and he heard me, and delivered me from all my fears.
 
-**[Luke 16:14-15](/bible/luke/16#v14)**  *[[1:46:56](https://www.youtube.com/watch?v=kxiMez1I0_U&t=6416s)]*
+**[Luke 16:14-15](/bible/luke/16#v14)**  *[[1:46:59](https://www.youtube.com/watch?v=kxiMez1I0_U&t=6419s)]*
 
 > <sup>[14](/bible/luke/16#v14)</sup> And the Pharisees also, who were covetous, heard all these things: and they derided him.
 
@@ -406,14 +406,14 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 
 > <sup>[15](/bible/luke/16#v15)</sup> And he said unto them, Ye are they which justify yourselves before men; but God knoweth your hearts: for that which is highly esteemed among men is abomination in the sight of God.
 
-**[Revelation 21:27](/bible/revelation/21#v27)**  *[[1:48:21](https://www.youtube.com/watch?v=kxiMez1I0_U&t=6501s)]*
+**[Revelation 21:27](/bible/revelation/21#v27)**  *[[1:48:26](https://www.youtube.com/watch?v=kxiMez1I0_U&t=6506s)]*
 
 > <sup>[27](/bible/revelation/21#v27)</sup> And there shall in no wise enter into it any thing that defileth, neither whatsoever worketh abomination, or maketh a lie: but they which are written in the Lamb’s book of life.
 
 - There shall in no wise enter into it any thing that defileth, neither whatsoever worketh abomination, or maketh a lie: but they which are written in the Lamb's book of life. Only they that is written in the Lamb's book of life is going to make it.
 - We can't play no games and be like the Pharisees and Sadducees, be covetous, be wicked, committing adultery and fornicating and lying. We want to be heard by the Lord. In our captivity we got to pray. A lot of people do not pray like they supposed to; I know, because I ask people. We got to pray, y'all; we got to fast more; we got to get closer to God in these last days, cuz things going to turn up. Jacob's trouble is at the doorstep right now, and Satan is mad because he knows he has a short time.
 
-**[Isaiah 44:21-22](/bible/isaiah/44#v21)**  *[[1:50:12](https://www.youtube.com/watch?v=kxiMez1I0_U&t=6612s)]*
+**[Isaiah 44:21-22](/bible/isaiah/44#v21)**  *[[1:50:16](https://www.youtube.com/watch?v=kxiMez1I0_U&t=6616s)]*
 
 > <sup>[21](/bible/isaiah/44#v21)</sup> Remember these, O Jacob and Israel; for thou art my servant: I have formed thee; thou art my servant: O Israel, thou shalt not be forgotten of me.
 
@@ -425,7 +425,7 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 
 - I have blotted out, as a thick cloud, thy transgressions, and, as a cloud, thy sins: return unto me; for I have redeemed thee. We have to return to our Lord.
 
-**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[1:51:46](https://www.youtube.com/watch?v=kxiMez1I0_U&t=6706s)]*
+**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[1:51:50](https://www.youtube.com/watch?v=kxiMez1I0_U&t=6710s)]*
 
 > <sup>[17](/bible/2-corinthians/6#v17)</sup> Wherefore come out from among them, and be ye separate, saith the Lord, and touch not the unclean thing; and I will receive you,
 
@@ -433,7 +433,7 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 - And touch not the unclean thing: don't touch these fake holidays, don't touch unclean food, don't touch nothing that's unclean in the sight of God if you want him to heal you.
 - And I will receive you, and will be a Father unto you, and ye shall be my sons and daughters, saith the Lord Almighty. We will be his sons and daughters once we come out of this place. America got us hypnotized with their lies. Everybody in the world wants to come to America, but they don't know we being oppressed as much as they are; many of them are living freer than we are.
 
-**[Malachi 4:4-6](/bible/malachi/4#v4)**  *[[1:53:54](https://www.youtube.com/watch?v=kxiMez1I0_U&t=6834s)]*
+**[Malachi 4:4-6](/bible/malachi/4#v4)**  *[[1:53:56](https://www.youtube.com/watch?v=kxiMez1I0_U&t=6836s)]*
 
 - Remember ye the law of Moses my servant, which I commanded unto him in Horeb for all Israel, with the statutes and judgments. He telling us again: remember, remember, remember, because we was going to forget his statutes and his judgments.
 
@@ -461,7 +461,7 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 >
 > <sup>[11](/bible/ecclesiastes/1#v11)</sup> There is no remembrance of former things; neither shall there be any remembrance of things that are to come with those that shall come after.
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:58:34](https://www.youtube.com/watch?v=kxiMez1I0_U&t=7114s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:58:40](https://www.youtube.com/watch?v=kxiMez1I0_U&t=7120s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
@@ -485,7 +485,7 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 - For now is our salvation nearer than when we believed. We in the last days; Christ is on his way back. You can see wars and rumours of wars popping off all over the world. We knocking on the door right now.
 - The night is far spent, the day is at hand: let us therefore cast off the works of darkness, and let us put on the armour of light. We got to put on this Bible, living it day in and day out, keeping the commandments of God.
 
-**[Revelation 2:4-5](/bible/revelation/2#v4)**  *[[2:02:37](https://www.youtube.com/watch?v=kxiMez1I0_U&t=7357s)]*
+**[Revelation 2:4-5](/bible/revelation/2#v4)**  *[[2:02:40](https://www.youtube.com/watch?v=kxiMez1I0_U&t=7360s)]*
 
 > <sup>[4](/bible/revelation/2#v4)</sup> Nevertheless I have somewhat against thee, because thou hast left thy first love.
 >
@@ -495,7 +495,7 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 - Remember therefore from whence thou art fallen, and repent, and do the first works; or else I will come unto thee quickly, and will remove thy candlestick out of his place. If we don't repent, he going to take his spirit away from you.
 - We got to come out of this hypnosis we've been in too long in America, thinking we could get away with things and God ain't paying attention. For every idle word a man shall be justified or condemned; you will be held accountable.
 
-**[Ezekiel 18:30-32](/bible/ezekiel/18#v30)**  *[[2:04:02](https://www.youtube.com/watch?v=kxiMez1I0_U&t=7442s)]*
+**[Ezekiel 18:30-32](/bible/ezekiel/18#v30)**  *[[2:04:08](https://www.youtube.com/watch?v=kxiMez1I0_U&t=7448s)]*
 
 > <sup>[30](/bible/ezekiel/18#v30)</sup> Therefore I will judge you, O house of Israel, every one according to his ways, saith the Lord God. Repent, and turn yourselves from all your transgressions; so iniquity shall not be your ruin.
 >
@@ -508,7 +508,7 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 - For why will ye die, O house of Israel? Why would you die being stuck in foolishness, stuck in theology? Why would you die committing sins against our brothers and sisters, selling drugs to your people, when you could live for something righteous and get a glorious end?
 - For I have no pleasure in the death of him that dieth, saith the Lord God: wherefore turn yourselves, and live ye. We all going to die, but at least die for your people, die for your nation. Most of the evil we do is against each other, while every nation is looking to hurt us. We got to cast them things away and return to the Lord.
 
-**[Baruch 3:5-8](/bible/baruch/3#v5)**  *[[2:06:31](https://www.youtube.com/watch?v=kxiMez1I0_U&t=7591s)]*
+**[Baruch 3:5-8](/bible/baruch/3#v5)**  *[[2:06:35](https://www.youtube.com/watch?v=kxiMez1I0_U&t=7595s)]*
 
 > <sup>[5](/bible/baruch/3#v5)</sup> Remember not the iniquities of our forefathers: but think upon thy power and thy name now at this time.
 
@@ -524,7 +524,7 @@ We had a sit down this week. Frederick K. Price Jr. said he wanted to sit down a
 >
 > <sup>[8](/bible/baruch/3#v8)</sup> Behold, we are yet this day in our captivity, where thou hast scattered us, for a reproach and a curse, and to be subject to payments, according to all the iniquities of our fathers, which departed from the Lord our God.
 
-**[2 Maccabees 1:2-6](/bible/2-maccabees/1#v2)**  *[[2:08:29](https://www.youtube.com/watch?v=kxiMez1I0_U&t=7709s)]*
+**[2 Maccabees 1:2-6](/bible/2-maccabees/1#v2)**  *[[2:08:33](https://www.youtube.com/watch?v=kxiMez1I0_U&t=7713s)]*
 
 > <sup>[2](/bible/2-maccabees/1#v2)</sup> God be gracious unto you, and remember his covenant that he made with Abraham, Isaac, and Jacob, his faithful servants;
 >

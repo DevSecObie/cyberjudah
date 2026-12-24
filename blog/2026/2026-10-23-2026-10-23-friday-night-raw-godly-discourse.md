@@ -25,7 +25,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 
 ## Scriptures Opened
 
-**[2 Corinthians 12:7](/bible/2-corinthians/12#v7)**  *[[7:08](https://www.youtube.com/watch?v=Aa19K56gGL0&t=428s)]*
+**[2 Corinthians 12:7](/bible/2-corinthians/12#v7)**  *[[7:11](https://www.youtube.com/watch?v=Aa19K56gGL0&t=431s)]*
 
 > <sup>[7](/bible/2-corinthians/12#v7)</sup> And lest I should be exalted above measure through the abundance of the revelations, there was given to me a thorn in the flesh, the messenger of Satan to buffet me, lest I should be exalted above measure.
 
@@ -46,7 +46,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
     A chosen vessel to bear Christ's name before the Gentiles, kings and the children of Israel, and Christ would show him how great things he must suffer for his name's sake. That suffering was part of the thorn.
 
 
-**[2 Corinthians 11:22-28](/bible/2-corinthians/11#v22)**  *[[9:13](https://www.youtube.com/watch?v=Aa19K56gGL0&t=553s)]*
+**[2 Corinthians 11:22-28](/bible/2-corinthians/11#v22)**  *[[9:16](https://www.youtube.com/watch?v=Aa19K56gGL0&t=556s)]*
 
 > <sup>[22](/bible/2-corinthians/11#v22)</sup> Are they Hebrews? so am I. Are they Israelites? so am I. Are they the seed of Abraham? so am I.
 >
@@ -75,7 +75,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 - That which cometh upon me daily, the care of all the churches: On top of all that he had to take care of all the churches, with no telegram, no social media, no emails; writing letters on house arrest and trusting men to carry them to the churches correctly.
 
 
-**[Psalms 141:5](/bible/psalms/141#v5)**  *[[13:39](https://www.youtube.com/watch?v=Aa19K56gGL0&t=819s)]*
+**[Psalms 141:5](/bible/psalms/141#v5)**  *[[13:42](https://www.youtube.com/watch?v=Aa19K56gGL0&t=822s)]*
 
 > <sup>[5](/bible/psalms/141#v5)</sup> Let the righteous smite me; it shall be a kindness: and let him reprove me; it shall be an excellent oil, which shall not break my head: for yet my prayer also shall be in their calamities.
 
@@ -99,9 +99,9 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 - And let not the parables of understanding escape thee: Don't let what the leadership is trying to guide you in escape you. Take it back to your schools and put the correction in your life.
 
 
-*[[15:41](https://www.youtube.com/watch?v=Aa19K56gGL0&t=941s)]* **In The News: Definition of the hot seat in Gestalt therapy: a patient sits directly in front of the therapist or in the centre of a group therapy circle to work through emotions, conflict or unfinished business in real time** — When brothers come together, that is what ends up happening. Hey, you've been out of the spirit lately; how's your wife, how's your job? Sometimes a brother has to sit in front of all his peers and explain himself. Sisters say all we do is class about the women, but you have never been in the centre of 30, 40, 100 or 200 men, a captain in front of all the brothers that look up to him, with leadership calling out his sin in front of everybody. That is the hot seat, and even Esau's therapy knows that is what makes you better.
+*[[15:38](https://www.youtube.com/watch?v=Aa19K56gGL0&t=938s)]* **In The News: Definition of the hot seat in Gestalt therapy: a patient sits directly in front of the therapist or in the centre of a group therapy circle to work through emotions, conflict or unfinished business in real time** — When brothers come together, that is what ends up happening. Hey, you've been out of the spirit lately; how's your wife, how's your job? Sometimes a brother has to sit in front of all his peers and explain himself. Sisters say all we do is class about the women, but you have never been in the centre of 30, 40, 100 or 200 men, a captain in front of all the brothers that look up to him, with leadership calling out his sin in front of everybody. That is the hot seat, and even Esau's therapy knows that is what makes you better.
 
-**[Proverbs 27:5-6](/bible/proverbs/27#v5)**  *[[18:26](https://www.youtube.com/watch?v=Aa19K56gGL0&t=1106s)]*
+**[Proverbs 27:5-6](/bible/proverbs/27#v5)**  *[[18:30](https://www.youtube.com/watch?v=Aa19K56gGL0&t=1110s)]*
 
 > <sup>[5](/bible/proverbs/27#v5)</sup> Open rebuke is better than secret love.
 >
@@ -116,7 +116,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 
 *[[19:25](https://www.youtube.com/watch?v=Aa19K56gGL0&t=1165s)]* **In The News: Gestalt therapy results: 75 to 80 percent of people report significant improvement, up to 93 percent an improved quality of life, around 77 percent maintain their gains a year after treatment** — God is telling you it is good to be in the hot seat so you can examine yourself and fix yourself. Meanwhile, when the Bishop's leadership is around and the potential hot seat is there, brothers stay all the way in the back. Even after the hot seat you maintain, because you learned from it: I ain't going back to doing that again.
 
-**[Sirach 20:1-3](/bible/sirach/20#v1)**  *[[21:05](https://www.youtube.com/watch?v=Aa19K56gGL0&t=1265s)]*
+**[Sirach 20:1-3](/bible/sirach/20#v1)**  *[[21:13](https://www.youtube.com/watch?v=Aa19K56gGL0&t=1273s)]*
 
 > <sup>[1](/bible/sirach/20#v1)</sup> There is a reproof that is not comely: again, some man holdeth his tongue, and he is wise.
 >
@@ -208,7 +208,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
     Whosoever compounded any like it, or put it upon a stranger, was cut off from his people. You could not duplicate that oil; it was only for the high priests. So King David compares the unity of the brethren to that special oil. That is the way we are supposed to be moving.
 
 
-*[[34:44](https://www.youtube.com/watch?v=Aa19K56gGL0&t=2084s)]* Sisters, three key components to keep your husband happy: learn to be quiet and give him time to decompress when he first comes in the house; keep his belly full, and if you can't cook, call the sisters for recipes, there is no shame in it; and keep his balls empty. Silence, sustenance and sex, as a wise man put it. Married men only have 21 days: the law says she is separated seven days for her uncleanness, and I am not trying to spend them arguing.
+*[[34:46](https://www.youtube.com/watch?v=Aa19K56gGL0&t=2086s)]* Sisters, three key components to keep your husband happy: learn to be quiet and give him time to decompress when he first comes in the house; keep his belly full, and if you can't cook, call the sisters for recipes, there is no shame in it; and keep his balls empty. Silence, sustenance and sex, as a wise man put it. Married men only have 21 days: the law says she is separated seven days for her uncleanness, and I am not trying to spend them arguing.
 
 **[1 Corinthians 7:3-5](/bible/1-corinthians/7#v3)**  *[[38:10](https://www.youtube.com/watch?v=Aa19K56gGL0&t=2290s)]*
 
@@ -255,11 +255,11 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 
 *[[44:59](https://www.youtube.com/watch?v=Aa19K56gGL0&t=2699s)]* **In The News: Video: the wife should be initiating intimacy in her marriage, not every time; a man wants to feel wanted, and when he always has to initiate he starts wondering whether anything would happen if he stopped** — The way you used to flirt with your husband when you first got together is the same way you need to flirt right now. You already know he wants you; why are you playing hard to get? I pay the bills up in this junk. There is no hard to get. Take the bonnet off, throw on something; those stretch marks came from me putting children in you. Married people playing childish games for weeks, months and years are going to fall into sin.
 
-*[[54:38](https://www.youtube.com/watch?v=Aa19K56gGL0&t=3278s)]* **In The News: Video: begging for intimacy destroys a man mentally; a husband should never feel he has to beg to be desired, and couples should protect their intimacy before resentment replaces connection** — Resentment replaces connection. That is Satan tempting you for your incontinency.
+*[[54:33](https://www.youtube.com/watch?v=Aa19K56gGL0&t=3273s)]* **In The News: Video: begging for intimacy destroys a man mentally; a husband should never feel he has to beg to be desired, and couples should protect their intimacy before resentment replaces connection** — Resentment replaces connection. That is Satan tempting you for your incontinency.
 
 *[[59:10](https://www.youtube.com/watch?v=Aa19K56gGL0&t=3550s)]* **In The News: Graphic on marital obligations, consummation and cohabitation: historically the law viewed marriage as a contract, sex as a legal duty, and a total and unjustified refusal as a breach of that contract** — The so-called white man understood it when he set up the laws of America, and he took it from God's laws. Marriage is a covenant; that is why you get paperwork. That is the defrauding. There is no clean-up woman in Israel: a wife defrauding her husband does not give him a licence to commit adultery, but you are pushing him further and further towards Satan, and the same with a husband who defrauds his wife.
 
-**[1 Corinthians 7:33](/bible/1-corinthians/7#v33)**  *[[1:02:48](https://www.youtube.com/watch?v=Aa19K56gGL0&t=3768s)]*
+**[1 Corinthians 7:33](/bible/1-corinthians/7#v33)**  *[[1:02:51](https://www.youtube.com/watch?v=Aa19K56gGL0&t=3771s)]*
 
 > <sup>[33](/bible/1-corinthians/7#v33)</sup> But he that is married careth for the things that are of the world, how he may please his wife.
 
@@ -278,9 +278,9 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
     Our forefathers had game. Isaac said Rebekah was his sister, but Abimelech looked out of a window and saw Isaac sporting with Rebekah his wife: hand on her waist, in her personal space, whispering in her ear. Brothers don't touch their sisters like that; Abimelech said, of a surety she is thy wife. It is not really game: it is knowing how to entice a maid and how to deal with a woman. If you struggle with it, if you are a virgin, haven't been with a woman in a long time or are socially awkward, let it be known to the leadership.
 
 
-*[[1:06:59](https://www.youtube.com/watch?v=Aa19K56gGL0&t=4019s)]* **In The News: How pornography relates to social awkwardness: replacement of real interactions, reward system and dopamine changes, avoidance and isolation, unrealistic expectations** — Porn makes you socially awkward. That is why when you get around a woman you don't know how to talk to her, and why a sister you are proving says he doesn't know how to engage. Dopamine is the chemical that tells your brain to do something again; train it on porn and twerk videos and the reward system becomes dysregulated and destroys your social confidence. Bishop told us years ago in Battling the Lust Within: you start opening doors, and behind them is all manner of wickedness, the sexual deviancy door. A brother with us six, eight, ten years who still says he is not ready to be married: you are watching porn, and you don't think you can live up to it. And it is the same for the sisters who go years in the truth not getting themselves together.
+*[[1:06:57](https://www.youtube.com/watch?v=Aa19K56gGL0&t=4017s)]* **In The News: How pornography relates to social awkwardness: replacement of real interactions, reward system and dopamine changes, avoidance and isolation, unrealistic expectations** — Porn makes you socially awkward. That is why when you get around a woman you don't know how to talk to her, and why a sister you are proving says he doesn't know how to engage. Dopamine is the chemical that tells your brain to do something again; train it on porn and twerk videos and the reward system becomes dysregulated and destroys your social confidence. Bishop told us years ago in Battling the Lust Within: you start opening doors, and behind them is all manner of wickedness, the sexual deviancy door. A brother with us six, eight, ten years who still says he is not ready to be married: you are watching porn, and you don't think you can live up to it. And it is the same for the sisters who go years in the truth not getting themselves together.
 
-**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[1:09:34](https://www.youtube.com/watch?v=Aa19K56gGL0&t=4174s)]*
+**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[1:09:37](https://www.youtube.com/watch?v=Aa19K56gGL0&t=4177s)]*
 
 > <sup>[11](/bible/1-peter/2#v11)</sup> Dearly beloved, I beseech you as strangers and pilgrims, abstain from fleshly lusts, which war against the soul;
 
@@ -295,7 +295,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 
 *[[1:13:45](https://www.youtube.com/watch?v=Aa19K56gGL0&t=4425s)]* **In The News: LRae's podcast (75,000 views in two days) with a Christian and a Hebrew Israelite from Israel of God, calling the twelve tribes chart trash, "an attempt in the 60s and 70s to shine a light" for the "oppressed in your mind"** — He is a Christian rapper, very effeminate; white folks love him, and anytime the nations love you, you're compromised. The intro is all IUIC, yet he won't speak with Bishop Nathanyel or the mighty deacons, because Amalek is coming for that page. A Kushite saved Jeremiah, so Africans must be in the chart? A Kushite is not one of the twelve tribes; there are Israelites living amongst Kush. How do you know the tribes? Language, the curses of Deuteronomy 28, and the ancient customs: separating the women at their menstrual time, a feast at the beginning of the year like Passover, the new moon. Our elders were teaching the chart in the 70s, 80s and 90s before the books were found; now books from the 1600s, like *Lost Tribes and Promised Land*, confirm the Native American Indians. From Montserrat you can see Antigua; our brothers the Taino and Amerindians could see the next island where Zebulun and Naphtali were. The chart is ever evolving and expanding until Christ comes. And the Israel of God brother calls it opinion: when a man starts saying his opinion, shut the video down.
 
-**[Isaiah 11:11-12](/bible/isaiah/11#v11)**  *[[1:17:07](https://www.youtube.com/watch?v=Aa19K56gGL0&t=4627s)]*
+**[Isaiah 11:11-12](/bible/isaiah/11#v11)**  *[[1:17:10](https://www.youtube.com/watch?v=Aa19K56gGL0&t=4630s)]*
 
 > <sup>[11](/bible/isaiah/11#v11)</sup> And it shall come to pass in that day, that the Lord shall set his hand again the second time to recover the remnant of his people, which shall be left, from Assyria, and from Egypt, and from Pathros, and from Cush, and from Elam, and from Shinar, and from Hamath, and from the islands of the sea.
 >
@@ -322,7 +322,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
     Ye Ethiopians also, ye shall be slain by my sword. There is the distinction. God always makes the distinction of who he is for: amongst the Ethiopians are Israelites naively calling themselves Ethiopians, a remnant of them like captives brought out; but the actual Ethiopians, Nebuchadnezzar's people that did much evil to our people, are getting judged.
 
 
-**[Romans 11:7](/bible/romans/11#v7)**  *[[1:25:01](https://www.youtube.com/watch?v=Aa19K56gGL0&t=5101s)]*
+**[Romans 11:7](/bible/romans/11#v7)**  *[[1:25:06](https://www.youtube.com/watch?v=Aa19K56gGL0&t=5106s)]*
 
 > <sup>[7](/bible/romans/11#v7)</sup> What then? Israel hath not obtained that which he seeketh for; but the election hath obtained it, and the rest were blinded
 
@@ -331,7 +331,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 - They want us to sit down and break down every single tribe. Do your own damn research. We have already done the research to proclaim the chart in front of the world. Go to the website.
 
 
-**[Revelation 7:4-8](/bible/revelation/7#v4)**  *[[1:27:10](https://www.youtube.com/watch?v=Aa19K56gGL0&t=5230s)]*
+**[Revelation 7:4-8](/bible/revelation/7#v4)**  *[[1:27:13](https://www.youtube.com/watch?v=Aa19K56gGL0&t=5233s)]*
 
 > <sup>[4](/bible/revelation/7#v4)</sup> And I heard the number of them which were sealed: and there were sealed an hundred and forty and four thousand of all the tribes of the children of Israel.
 >
@@ -354,7 +354,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
     The blessing of Judah: bring him unto his people. The scriptures tell you Judah has got to go find the twelve tribes. When the Bishops, Deacons and Captains come together, do the research and find Naphtali, Zebulun, Ecuador, that is the spirit of the Lord moving amongst these men. Let his hands be sufficient for him; and be thou an help to him from his enemies: help Judah find the twelve while being persecuted by the nations. That is the great commission of Matthew 28:19. Ask the man calling the chart trash where the twelve tribes are.
 
 
-**[Psalms 73:8](/bible/psalms/73#v8)**  *[[1:31:00](https://www.youtube.com/watch?v=Aa19K56gGL0&t=5460s)]*
+**[Psalms 73:8](/bible/psalms/73#v8)**  *[[1:31:48](https://www.youtube.com/watch?v=Aa19K56gGL0&t=5508s)]*
 
 > <sup>[8](/bible/psalms/73#v8)</sup> They are corrupt, and speak wickedly concerning oppression: they speak loftily.
 
@@ -372,7 +372,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 - The people which sat in darkness saw great light: He says the camps are spreading a little light in the 60s and 70s, but God told us to do that. We needed that light, and that light is Christ.
 
 
-**[Matthew 16:18-19](/bible/matthew/16#v18)**  *[[1:36:11](https://www.youtube.com/watch?v=Aa19K56gGL0&t=5771s)]*
+**[Matthew 16:18-19](/bible/matthew/16#v18)**  *[[1:36:14](https://www.youtube.com/watch?v=Aa19K56gGL0&t=5774s)]*
 
 > <sup>[18](/bible/matthew/16#v18)</sup> And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it.
 >
@@ -387,7 +387,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 - Whatsoever thou shalt bind on earth shall be bound in heaven: When the leadership came up with the twelve tribes chart from what they saw in the scriptures, Christ is with that.
 
 
-**[Ezekiel 37:15-19](/bible/ezekiel/37#v15)**  *[[1:37:10](https://www.youtube.com/watch?v=Aa19K56gGL0&t=5830s)]*
+**[Ezekiel 37:15-19](/bible/ezekiel/37#v15)**  *[[1:37:17](https://www.youtube.com/watch?v=Aa19K56gGL0&t=5837s)]*
 
 > <sup>[15](/bible/ezekiel/37#v15)</sup> The word of the Lord came again unto me, saying,
 >
@@ -422,14 +422,14 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 
 *[[1:42:18](https://www.youtube.com/watch?v=Aa19K56gGL0&t=6138s)]* The definition of grafting is read: a horticultural technique that joins tissues from two separate plants so they heal and grow together as a single unified plant; the scion is the upper part that determines the fruit, and the rootstock the lower part that provides the root system. When the Bible says grafted together, that is the northern and southern kingdom being brought back together. The lower part provides the root system: let's talk about the root.
 
-**[Revelation 22:16](/bible/revelation/22#v16)**  *[[1:43:36](https://www.youtube.com/watch?v=Aa19K56gGL0&t=6216s)]*
+**[Revelation 22:16](/bible/revelation/22#v16)**  *[[1:43:38](https://www.youtube.com/watch?v=Aa19K56gGL0&t=6218s)]*
 
 > <sup>[16](/bible/revelation/22#v16)</sup> I Jesus have sent mine angel to testify unto you these things in the churches. I am the root and the offspring of David, and the bright and morning star.
 
 - I am the root and the offspring of David: The root is Jesus Christ. Christ is the root that provides the foundation for the whole nation to come back together. The root is at the bottom, the southern kingdom; that is where Christ came from.
 
 
-**[Romans 11:16](/bible/romans/11#v16)**  *[[1:44:12](https://www.youtube.com/watch?v=Aa19K56gGL0&t=6252s)]*
+**[Romans 11:16](/bible/romans/11#v16)**  *[[1:44:16](https://www.youtube.com/watch?v=Aa19K56gGL0&t=6256s)]*
 
 > <sup>[16](/bible/romans/11#v16)</sup> For if the firstfruit be holy, the lump is also holy: and if the root be holy, so are the branches.
 
@@ -482,7 +482,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
     The Prince of Peace, of the increase of whose government and peace there shall be no end, upon the throne of David. The zeal of the Lord of hosts will perform this: the Lord is moving his spirit amongst these men to gather the twelve tribes for the day our king comes to reign and bring peace on the earth. The nations are not getting grafted into nothing. The grafting is for the twelve tribes.
 
 
-**[Romans 11:17-21](/bible/romans/11#v17)**  *[[1:54:27](https://www.youtube.com/watch?v=Aa19K56gGL0&t=6867s)]*
+**[Romans 11:17-21](/bible/romans/11#v17)**  *[[1:54:29](https://www.youtube.com/watch?v=Aa19K56gGL0&t=6869s)]*
 
 > <sup>[17](/bible/romans/11#v17)</sup> And if some of the branches be broken off, and thou, being a wild olive tree, wert graffed in among them, and with them partakest of the root and fatness of the olive tree;
 >
@@ -566,7 +566,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 
 *[[2:03:38](https://www.youtube.com/watch?v=Aa19K56gGL0&t=7418s)]* **In The News: A woman on a podcast debate: Christ "came only for the lost sheep of Israel", "and with that you get to get grafted in"; he could only do so much in three years, and his goal was for all nations to be saved** — Women should not be on the platform debating. If he came only for Israel, how are the nations grafted in? That is fear: they feel the persecution coming. It is racial self-censorship and white-centred framing: holding back what you say about race because you expect to be banned and blacklisted. She conceded her own prompt. They learned they were Israel, learned a few scriptures, and ran to social media. Later, answering how the Bible identifies the Israelites, she did all right: Deuteronomy 28, sent into slavery by ships, forgetting our heritage, our language, our name and our God, and then awakening in the land of captivity. Nobody has an answer for that.
 
-**[John 21:25](/bible/john/21#v25)**  *[[2:06:55](https://www.youtube.com/watch?v=Aa19K56gGL0&t=7615s)]*
+**[John 21:25](/bible/john/21#v25)**  *[[2:06:58](https://www.youtube.com/watch?v=Aa19K56gGL0&t=7618s)]*
 
 > <sup>[25](/bible/john/21#v25)</sup> And there are also many other things which Jesus did, the which, if they should be written every one, I suppose that even the world itself could not contain the books that should be written. Amen.
 
@@ -582,7 +582,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 - Preaching the word to none but unto the Jews only: When they travelled, they were teaching the Jews only. Saying he came for all nations forever is whitewashing.
 
 
-**[Acts 15:14-16](/bible/acts/15#v14)**  *[[2:09:55](https://www.youtube.com/watch?v=Aa19K56gGL0&t=7795s)]*
+**[Acts 15:14-16](/bible/acts/15#v14)**  *[[2:10:02](https://www.youtube.com/watch?v=Aa19K56gGL0&t=7802s)]*
 
 > <sup>[14](/bible/acts/15#v14)</sup> Simeon hath declared how God at the first did visit the Gentiles, to take out of them a people for his name.
 >
@@ -611,7 +611,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 
 *[[2:19:00](https://www.youtube.com/watch?v=Aa19K56gGL0&t=8340s)]* **In The News: A white man asking whether, from ISUPK's perspective, he will go to heaven, and a commentator calling Esau as the white man "a bad reading of what it means in Romans"** — That is not in Romans; it is Hebrews 12. He does not know the Bible. They get on these platforms and try to talk without scripture. The Bible says Esau has a perpetual hatred for Jacob, and that Esau is the end of the world and Jacob the beginning of it that followeth.
 
-**[Revelation 13:9-10](/bible/revelation/13#v9)**  *[[2:20:31](https://www.youtube.com/watch?v=Aa19K56gGL0&t=8431s)]*
+**[Revelation 13:9-10](/bible/revelation/13#v9)**  *[[2:20:42](https://www.youtube.com/watch?v=Aa19K56gGL0&t=8442s)]*
 
 > <sup>[9](/bible/revelation/13#v9)</sup> If any man have an ear, let him hear.
 >
@@ -624,7 +624,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 - He that killeth with the sword must be killed with the sword: Here is the patience and the faith of the saints.
 
 
-**[Exodus 17:16](/bible/exodus/17#v16)**  *[[2:22:49](https://www.youtube.com/watch?v=Aa19K56gGL0&t=8569s)]*
+**[Exodus 17:16](/bible/exodus/17#v16)**  *[[2:22:53](https://www.youtube.com/watch?v=Aa19K56gGL0&t=8573s)]*
 
 > <sup>[16](/bible/exodus/17#v16)</sup> For he said, Because the Lord hath sworn that the Lord will have war with Amalek from generation to generation.
 
@@ -645,7 +645,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 
 *[[2:27:21](https://www.youtube.com/watch?v=Aa19K56gGL0&t=8841s)]* **In The News: Umar Johnson on his oldest daughter's mother: her ex broke her car windows and left a note threatening to kill her and the baby; he bought his first gun to protect them; after a custody argument she brought a stack of Polaroids to family court with bruises drawn on in makeup to get a restraining order** — Women will try to manipulate men through the court system to destroy his career and his life. He hooked up with the wrong sister. And maybe there never was an ex: she may have thrown the rock and written the note herself.
 
-**[Deuteronomy 19:15-19](/bible/deuteronomy/19#v15)**  *[[2:32:40](https://www.youtube.com/watch?v=Aa19K56gGL0&t=9160s)]*
+**[Deuteronomy 19:15-19](/bible/deuteronomy/19#v15)**  *[[2:32:43](https://www.youtube.com/watch?v=Aa19K56gGL0&t=9163s)]*
 
 > <sup>[15](/bible/deuteronomy/19#v15)</sup> One witness shall not rise up against a man for any iniquity, or for any sin, in any sin that he sinneth: at the mouth of two witnesses, or at the mouth of three witnesses, shall the matter be established.
 >
@@ -697,7 +697,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 - They that tarry long at the wine: Why? Because they are stressed out by that evil woman. She drives a brother to drinking.
 
 
-**[1 Timothy 5:14-15](/bible/1-timothy/5#v14)**  *[[2:44:03](https://www.youtube.com/watch?v=Aa19K56gGL0&t=9843s)]*
+**[1 Timothy 5:14-15](/bible/1-timothy/5#v14)**  *[[2:44:09](https://www.youtube.com/watch?v=Aa19K56gGL0&t=9849s)]*
 
 > <sup>[14](/bible/1-timothy/5#v14)</sup> I will therefore that the younger women marry, bear children, guide the house, give none occasion to the adversary to speak reproachfully.
 >
@@ -726,14 +726,14 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 
 *[[2:49:25](https://www.youtube.com/watch?v=Aa19K56gGL0&t=10165s)]* **In The News: A mother on a talk show crashing out over "single parent", and a guest saying "my mother didn't cause me trauma, but the absence of my father did"; "pour into your grandbabies"** — She is talking to the men that left her, justifying herself. If a woman made bad decisions but raised her children, they are alive and have a chance to repent. But we don't want our children to become this. Single mothers create single mothers: if her daughter had a husband, why does the grandmother have to pour into the grandbabies? Three men left you; who is the common denominator? These shows strengthen the hands of evildoers, and the men on the panel sugar-coat it for the money, because there are four or five thousand black women in that crowd. That is why these sisters hate Bishop Nathanyel: he is the father they never had, telling them to fix their stuff before God kills them, while he has been married to a black woman for 37 years and raised a black daughter who just graduated medical school. Bishop Yawasap has been married 25 years raising daughters. These are the men of God back on the earth to set our nation in order. Like Tyler Perry: his mother told him on her deathbed that the father didn't really leave, and he still hated him; every movie of his is his trauma.
 
-**[Titus 2:5](/bible/titus/2#v5)**  *[[2:53:47](https://www.youtube.com/watch?v=Aa19K56gGL0&t=10427s)]*
+**[Titus 2:5](/bible/titus/2#v5)**  *[[2:53:55](https://www.youtube.com/watch?v=Aa19K56gGL0&t=10435s)]*
 
 > <sup>[5](/bible/titus/2#v5)</sup> To be discreet, chaste, keepers at home, good, obedient to their own husbands, that the word of God be not blasphemed.
 
 - To be discreet, chaste, keepers at home, good, obedient to their own husbands, that the word of God be not blasphemed: Outside of those attributes you blaspheme the word of God. That is why we are always getting on the sisters. That collage of sisters blasting the black man gives the adversary occasion to speak reproachfully, and they call the black women who want to be married pick-mes.
 
 
-**[Ezekiel 16:44-45](/bible/ezekiel/16#v44)**  *[[2:55:09](https://www.youtube.com/watch?v=Aa19K56gGL0&t=10509s)]*
+**[Ezekiel 16:44-45](/bible/ezekiel/16#v44)**  *[[2:55:15](https://www.youtube.com/watch?v=Aa19K56gGL0&t=10515s)]*
 
 > <sup>[44](/bible/ezekiel/16#v44)</sup> Behold, every one that useth proverbs shall use this proverb against thee, saying, As is the mother, so is her daughter.
 >
@@ -746,7 +746,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 - And her children: And they hate their children too.
 
 
-**[Wisdom of Solomon 16:12](/bible/wisdom-of-solomon/16#v12)**  *[[3:03:20](https://www.youtube.com/watch?v=Aa19K56gGL0&t=11000s)]*
+**[Wisdom of Solomon 16:12](/bible/wisdom-of-solomon/16#v12)**  *[[3:03:17](https://www.youtube.com/watch?v=Aa19K56gGL0&t=10997s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/16#v12)</sup> For it was neither herb, nor mollifying plaister, that restored them to health: but thy word, O Lord, which healeth all things.
 
@@ -757,7 +757,7 @@ The night runs from what the brothers were reading at the house, Paul's thorn in
 
 ## In Closing
 
-*[[3:03:54](https://www.youtube.com/watch?v=Aa19K56gGL0&t=11034s)]* All praise to the Most High. Shout out to Deacon Asaph and the leadership of Friday Night Raw; it has been an honour. Thank you, Deacon, for allowing us to fill in for you tonight. We pray everybody has a blessed Sabbath, gets some rest and is rejuvenated for the Sabbath day. The leadership is going to be bringing out some mighty, mighty classes, and we look forward to fellowshipping and keeping the holy Sabbath. Shalom, Most High Christ bless.
+*[[3:03:52](https://www.youtube.com/watch?v=Aa19K56gGL0&t=11032s)]* All praise to the Most High. Shout out to Deacon Asaph and the leadership of Friday Night Raw; it has been an honour. Thank you, Deacon, for allowing us to fill in for you tonight. We pray everybody has a blessed Sabbath, gets some rest and is rejuvenated for the Sabbath day. The leadership is going to be bringing out some mighty, mighty classes, and we look forward to fellowshipping and keeping the holy Sabbath. Shalom, Most High Christ bless.
 
 ---
 

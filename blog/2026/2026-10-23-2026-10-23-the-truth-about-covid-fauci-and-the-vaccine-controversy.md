@@ -21,15 +21,15 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "media", "pride", "the-americas", "
 
 ## Scriptures Opened
 
-*[[2:12](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=132s)]* **In The News: Fauci declining to answer more than 100 times in a GOP-led hearing on his handling of the pandemic, pleading the Fifth** — Fauci is just a fall guy. There are powers above him; one man did not kill millions of people on the earth. They kicked his lawyer out of the courtroom so he had to defend himself, which is why he pleaded the Fifth over a hundred times. Esau does not even like applying the laws to themselves. But that plandemic has a lasting effect on society: people still wear a mask every day and will not let you in their house without one. When it was happening they were shutting down our YouTube pages for saying certain words on live. The people pushing it and the people who control YouTube had the same agenda. That is no coincidence.
+*[[2:17](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=137s)]* **In The News: Fauci declining to answer more than 100 times in a GOP-led hearing on his handling of the pandemic, pleading the Fifth** — Fauci is just a fall guy. There are powers above him; one man did not kill millions of people on the earth. They kicked his lawyer out of the courtroom so he had to defend himself, which is why he pleaded the Fifth over a hundred times. Esau does not even like applying the laws to themselves. But that plandemic has a lasting effect on society: people still wear a mask every day and will not let you in their house without one. When it was happening they were shutting down our YouTube pages for saying certain words on live. The people pushing it and the people who control YouTube had the same agenda. That is no coincidence.
 
-*[[6:29](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=389s)]* **In The News: Dr. Peter McCullough on the most serious side effects of the COVID-19 vaccines: myocarditis, and a Harvard paper finding the messenger RNA physically in the heart** — They got the shot in the arm, and somehow the chemical went straight to the heart. That is what it was made for. It might have treated one thing, but it brought another issue behind it. So many people we know got the first, the second and the third one so as not to get COVID, and still died from it. That should have let you know something is up. Brothers and sisters that took it: fast, pray, and eat healthy foods to get that stuff out of your system.
+*[[6:23](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=383s)]* **In The News: Dr. Peter McCullough on the most serious side effects of the COVID-19 vaccines: myocarditis, and a Harvard paper finding the messenger RNA physically in the heart** — They got the shot in the arm, and somehow the chemical went straight to the heart. That is what it was made for. It might have treated one thing, but it brought another issue behind it. So many people we know got the first, the second and the third one so as not to get COVID, and still died from it. That should have let you know something is up. Brothers and sisters that took it: fast, pray, and eat healthy foods to get that stuff out of your system.
 
-*[[8:04](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=484s)]* **In The News: Bill Gates: the world has 6.8 billion people headed to 9 billion, and with new vaccines, health care and reproductive health services that could be lowered by 10 or 15 percent** — He talked about population control, and how to do it was vaccinations. The pandemic happened, and then they pushed for everybody to get vaccinated. It was population control.
+*[[8:02](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=482s)]* **In The News: Bill Gates: the world has 6.8 billion people headed to 9 billion, and with new vaccines, health care and reproductive health services that could be lowered by 10 or 15 percent** — He talked about population control, and how to do it was vaccinations. The pandemic happened, and then they pushed for everybody to get vaccinated. It was population control.
 
 *[[8:49](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=529s)]* **In The News: Study on the duration of mRNA vaccine persistence: vaccine detected in the axillary lymph nodes and in the myocardium of patients dying within 30 days of vaccination** — The Edomite himself says the thing is at the scene of the crime. What they were pushing back then was all about population control, about trying to kill off the Israelites. They are trying to stop the Messiah from returning; they think they can fight God. But you can't do nothing, Esau. Hard times are coming, and the Lord is going to let him loose on us again, but the Lord said, I will never leave you nor forsake you.
 
-*[[10:49](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=649s)]* **In The News: Report: blacks, Latinos and Native Americans disproportionately killed by COVID-19, an estimated 477,200 more deaths from March to December 2020** — That jab was directly targeted at the blacks, Hispanics and Native Americans. Before COVID came out they were already planning population control through vaccines. It also shows they know who the Israelites are, because they specifically went after blacks, Hispanics and Native Americans. And the fact check claiming Gates was misinterpreted only repeats what he said: lowering population growth by 10 to 15 percent through vaccines. That is population control.
+*[[10:48](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=648s)]* **In The News: Report: blacks, Latinos and Native Americans disproportionately killed by COVID-19, an estimated 477,200 more deaths from March to December 2020** — That jab was directly targeted at the blacks, Hispanics and Native Americans. Before COVID came out they were already planning population control through vaccines. It also shows they know who the Israelites are, because they specifically went after blacks, Hispanics and Native Americans. And the fact check claiming Gates was misinterpreted only repeats what he said: lowering population growth by 10 to 15 percent through vaccines. That is population control.
 
 **[Psalms 10:2](/bible/psalms/10#v2)**  *[[13:09](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=789s)]*
 
@@ -51,9 +51,9 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "media", "pride", "the-americas", "
 - His eyes are privily set against the poor: They do this thing in secret. That is why they have these meetings we are not allowed to go to, the meetings in NATO.
 
 
-*[[14:30](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=870s)]* **In The News: Image: the shadow government, unelected, unaccountable, unseen: controlling money and banking, media, education, military and police, health care, big pharma, technology, energy and the food supply; its goal one world government, currency and religion; its methods propaganda, censorship, surveillance, divide and conquer, false flags, psychological warfare, debt slavery, assassination, media control and war for profit** — Fauci is a fall guy; these are the spiritual wickedness in high places, the bankers you do not see. The president and governor are pawns. Surveillance: smartphones, smart TVs and iPads are Esau's eyes and ears, keeping track of the Israelite. Divide and conquer is his trump card to keep the twelve tribes from gathering, why so-called blacks and Hispanics do not see each other as brothers. Psychological warfare is that COVID and that vaccine; people still behind masks, and Esau knows how to tap into the trauma our people have gone through. Assassination: Martin Luther King, Medgar Evers, Patrice Lumumba, Malcolm X, countless leaders who stood up to the white man. Media control is the mouth of the dragon, from the Twilight Zone on a box with four channels to Netflix and satellite. And war for profit: Esau is a warmonger, war on top of war, and then they talk about peace.
+*[[14:54](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=894s)]* **In The News: Image: the shadow government, unelected, unaccountable, unseen: controlling money and banking, media, education, military and police, health care, big pharma, technology, energy and the food supply; its goal one world government, currency and religion; its methods propaganda, censorship, surveillance, divide and conquer, false flags, psychological warfare, debt slavery, assassination, media control and war for profit** — Fauci is a fall guy; these are the spiritual wickedness in high places, the bankers you do not see. The president and governor are pawns. Surveillance: smartphones, smart TVs and iPads are Esau's eyes and ears, keeping track of the Israelite. Divide and conquer is his trump card to keep the twelve tribes from gathering, why so-called blacks and Hispanics do not see each other as brothers. Psychological warfare is that COVID and that vaccine; people still behind masks, and Esau knows how to tap into the trauma our people have gone through. Assassination: Martin Luther King, Medgar Evers, Patrice Lumumba, Malcolm X, countless leaders who stood up to the white man. Media control is the mouth of the dragon, from the Twilight Zone on a box with four channels to Netflix and satellite. And war for profit: Esau is a warmonger, war on top of war, and then they talk about peace.
 
-**[Genesis 27:38-40](/bible/genesis/27#v38)**  *[[19:48](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=1188s)]*
+**[Genesis 27:38-40](/bible/genesis/27#v38)**  *[[19:50](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=1190s)]*
 
 > <sup>[38](/bible/genesis/27#v38)</sup> And Esau said unto his father, Hast thou but one blessing, my father? bless me, even me also, O my father. And Esau lifted up his voice, and wept.
 >
@@ -74,7 +74,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "media", "pride", "the-americas", "
 - And by thy sword shalt thou live: He is going to get these places by the sword.
 
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[21:01](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=1261s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[21:03](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=1263s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 
@@ -94,7 +94,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "media", "pride", "the-americas", "
 - And in the power of his might: The Lord is going to destroy all those wicked people. They can't stand against God. He is our God, and he is going to fight for us. There is no need to worry.
 
 
-**[1 Esdras 5:72-73](/bible/1-esdras/5#v72)**  *[[23:30](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=1410s)]*
+**[1 Esdras 5:72-73](/bible/1-esdras/5#v72)**  *[[23:33](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=1413s)]*
 
 > <sup>[72](/bible/1-esdras/5#v72)</sup> But the heathen of the land lying heavy upon the inhabitants of Judea, and holding them strait, hindered their building;
 >
@@ -111,7 +111,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "media", "pride", "the-americas", "
 - So they were hindered from building for the space of two years: But they are not going to stop this. It is already written; we are just reading the script. In the boxing world this is a fixed fight: we know who is going to win and what round he gets knocked out in; we just don't know when.
 
 
-**[Psalms 64:2-6](/bible/psalms/64#v2)**  *[[24:58](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=1498s)]*
+**[Psalms 64:2-6](/bible/psalms/64#v2)**  *[[25:01](https://www.youtube.com/watch?v=h3WA9e_MPWI&t=1501s)]*
 
 > <sup>[2](/bible/psalms/64#v2)</sup> Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity:
 >

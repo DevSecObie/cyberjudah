@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "money", "prayer", "sabbath"]
 
 ## Scriptures Opened
 
-**[Galatians 5:16-17](/bible/galatians/5#v16)**  *[[8:46](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=526s)]*
+**[Galatians 5:16-17](/bible/galatians/5#v16)**  *[[9:16](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=556s)]*
 
 > <sup>[16](/bible/galatians/5#v16)</sup> This I say then, Walk in the Spirit, and ye shall not fulfil the lust of the flesh.
 >
@@ -61,7 +61,7 @@ tags: ["IUIC in the ClassRoom", "money", "prayer", "sabbath"]
     This is the book of the commandments of God, and the law that endureth for ever: all they that keep it shall come to life, but such as leave it shall die. The churches say the law is done away, yet keep tithing, the one law that is, which proves they are covetous.
 
 
-**[Sirach 7:36](/bible/sirach/7#v36)**  *[[24:57](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=1497s)]*
+**[Sirach 7:36](/bible/sirach/7#v36)**  *[[25:34](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=1534s)]*
 
 > <sup>[36](/bible/sirach/7#v36)</sup> Whatsoever thou takest in hand, remember the end, and thou shalt never do amiss.
 
@@ -74,7 +74,7 @@ tags: ["IUIC in the ClassRoom", "money", "prayer", "sabbath"]
 - Acknowledge that you are a sinner; that is the only way to become righteous, because once you know the sin is there you work on it. When people keep bringing your name up without being asked, the Lord is exposing you so that you fix yourself.
 
 
-**[1 Timothy 6:6-10](/bible/1-timothy/6#v6)**  *[[31:12](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=1872s)]*
+**[1 Timothy 6:6-10](/bible/1-timothy/6#v6)**  *[[31:23](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=1883s)]*
 
 > <sup>[6](/bible/1-timothy/6#v6)</sup> But godliness with contentment is great gain.
 >
@@ -97,7 +97,7 @@ tags: ["IUIC in the ClassRoom", "money", "prayer", "sabbath"]
 
 *[[36:24](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=2184s)]* **In The News: A retired athlete asked whether any sum could bring him back to the ring says no, because that would be selling his soul. His podcast co-host answers that for a hundred million dollars, you can have his soul.** — Now we know his character. A covetous man will sell his soul, and some do it for a five-dollar rock or a cheeseburger. Character makes you predictable and dependable, and once people know yours they know whether to do business with you.
 
-**[Exodus 20:15-17](/bible/exodus/20#v15)**  *[[42:00](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=2520s)]*
+**[Exodus 20:15-17](/bible/exodus/20#v15)**  *[[42:43](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=2563s)]*
 
 > <sup>[15](/bible/exodus/20#v15)</sup> Thou shalt not steal.
 >
@@ -112,7 +112,7 @@ tags: ["IUIC in the ClassRoom", "money", "prayer", "sabbath"]
 - When you are covetous you are your own god. You only see you, and you never seek counsel.
 
 
-**[Colossians 3:5-6](/bible/colossians/3#v5)**  *[[47:11](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=2831s)]*
+**[Colossians 3:5-6](/bible/colossians/3#v5)**  *[[47:27](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=2847s)]*
 
 > <sup>[5](/bible/colossians/3#v5)</sup> Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry:
 >
@@ -129,7 +129,7 @@ tags: ["IUIC in the ClassRoom", "money", "prayer", "sabbath"]
 - We sift every man through the Bible, not through his explanations. If the Bible calls the behaviour idolatry or theft, that is what the man is, and no excuse changes it.
 
 
-**[Matthew 6:24](/bible/matthew/6#v24)**  *[[54:25](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=3265s)]*
+**[Matthew 6:24](/bible/matthew/6#v24)**  *[[54:40](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=3280s)]*
 
 > <sup>[24](/bible/matthew/6#v24)</sup> No man can serve two masters: for either he will hate the one, and love the other; or else he will hold to the one, and despise the other. Ye cannot serve God and mammon.
 
@@ -161,7 +161,7 @@ tags: ["IUIC in the ClassRoom", "money", "prayer", "sabbath"]
 - Unless a man hold himself diligently in the fear of the Lord, his house shall soon be overthrown. Diligent means steady, earnest, painstaking effort. Idleness teaches much evil, so stay busy and stay in the Bible, where the stories teach you the do's and don'ts, like Joseph who ran.
 
 
-**[James 5:12](/bible/james/5#v12)**  *[[1:10:16](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=4216s)]*
+**[James 5:12](/bible/james/5#v12)**  *[[1:10:56](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=4256s)]*
 
 > <sup>[12](/bible/james/5#v12)</sup> But above all things, my brethren, swear not, neither by heaven, neither by the earth, neither by any other oath: but let your yea be yea; and your nay, nay; lest ye fall into condemnation.
 
@@ -182,7 +182,7 @@ tags: ["IUIC in the ClassRoom", "money", "prayer", "sabbath"]
     Lie not one to another. We must be men of honour so the world says surely this is a wise and understanding people. You cannot be in the Bible and doing evil at the same time; the word has to be far from your head for you to do it.
 
 
-**[1 Timothy 3:7](/bible/1-timothy/3#v7)**  *[[1:19:08](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=4748s)]*
+**[1 Timothy 3:7](/bible/1-timothy/3#v7)**  *[[1:19:22](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=4762s)]*
 
 > <sup>[7](/bible/1-timothy/3#v7)</sup> Moreover he must have a good report of them which are without; lest he fall into reproach and the snare of the devil.
 
@@ -195,7 +195,7 @@ tags: ["IUIC in the ClassRoom", "money", "prayer", "sabbath"]
 
 *[[1:22:36](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=4956s)]* **In The News: A cartoon scene of a debt collector beating a man who asked for another week to pay.** — That is what happens to men who owe and do not pay. After the beating you still owe the money, so deal righteously and never put yourself there.
 
-**[Ephesians 4:28](/bible/ephesians/4#v28)**  *[[1:25:26](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=5126s)]*
+**[Ephesians 4:28](/bible/ephesians/4#v28)**  *[[1:25:28](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=5128s)]*
 
 > <sup>[28](/bible/ephesians/4#v28)</sup> Let him that stole steal no more: but rather let him labour, working with his hands the thing which is good, that he may have to give to him that needeth.
 
@@ -204,7 +204,7 @@ tags: ["IUIC in the ClassRoom", "money", "prayer", "sabbath"]
 - The poor will always be with us, so be the brother who can give five dollars to one in need, not the one robbing a brother of his last two.
 
 
-**[Romans 13:7-10](/bible/romans/13#v7)**  *[[1:26:16](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=5176s)]*
+**[Romans 13:7-10](/bible/romans/13#v7)**  *[[1:26:56](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=5216s)]*
 
 > <sup>[7](/bible/romans/13#v7)</sup> Render therefore to all their dues: tribute to whom tribute is due; custom to whom custom; fear to whom fear; honour to whom honour.
 >
@@ -221,7 +221,7 @@ tags: ["IUIC in the ClassRoom", "money", "prayer", "sabbath"]
 - He that loveth another hath fulfilled the law. Bad dealing with your brother is hatred, and by being covetous you break many laws at once and carry a legion of demons that only fasting and prayer will move.
 
 
-**[Deuteronomy 25:13-15](/bible/deuteronomy/25#v13)**  *[[1:28:32](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=5312s)]*
+**[Deuteronomy 25:13-15](/bible/deuteronomy/25#v13)**  *[[1:29:08](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=5348s)]*
 
 > <sup>[13](/bible/deuteronomy/25#v13)</sup> Thou shalt not have in thy bag divers weights, a great and a small.
 >
@@ -250,7 +250,7 @@ tags: ["IUIC in the ClassRoom", "money", "prayer", "sabbath"]
     Stolen waters are sweet, and bread eaten in secret is pleasant, but he knoweth not that the dead are there, and that her guests are in the depths of hell.
 
 
-**[Proverbs 16:18](/bible/proverbs/16#v18)**  *[[1:34:00](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=5640s)]*
+**[Proverbs 16:18](/bible/proverbs/16#v18)**  *[[1:34:23](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=5663s)]*
 
 > <sup>[18](/bible/proverbs/16#v18)</sup> Pride goeth before destruction, and an haughty spirit before a fall.
 
@@ -265,7 +265,7 @@ tags: ["IUIC in the ClassRoom", "money", "prayer", "sabbath"]
     Let reason go before every enterprise, and counsel before every action. Apply the counsel and things go well.
 
 
-**[2 Kings 5:1-27](/bible/2-kings/5#v1)**  *[[1:36:52](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=5812s)]*
+**[2 Kings 5:1-27](/bible/2-kings/5#v1)**  *[[1:37:12](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=5832s)]*
 
 > <sup>[1](/bible/2-kings/5#v1)</sup> Now Naaman, captain of the host of the king of Syria, was a great man with his master, and honourable, because by him the Lord had given deliverance unto Syria: he was also a mighty man in valour, but he was a leper.
 >
@@ -334,7 +334,7 @@ tags: ["IUIC in the ClassRoom", "money", "prayer", "sabbath"]
 - The leprosy of Naaman shall cleave unto thee and thy seed for ever, and Gehazi went out a leper white as snow. God does not like covetous people; Gehazi was judged immediately. Many of us are not judged right away and think we are good, but the money we love will destroy us.
 
 
-**[Proverbs 8:32-36](/bible/proverbs/8#v32)**  *[[1:48:02](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=6482s)]*
+**[Proverbs 8:32-36](/bible/proverbs/8#v32)**  *[[1:48:23](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=6503s)]*
 
 > <sup>[32](/bible/proverbs/8#v32)</sup> Now therefore hearken unto me, O ye children: for blessed are they that keep my ways.
 >
@@ -353,7 +353,7 @@ tags: ["IUIC in the ClassRoom", "money", "prayer", "sabbath"]
 - Whoso findeth me findeth life and shall obtain favour of the Lord, but he that sinneth against me wrongeth his own soul; all they that hate me love death. You show you hate God when he says do A and you do B. Measure every word and action against the law and it is easy to see where you stand.
 
 
-**[Wisdom of Solomon 2:12-17](/bible/wisdom-of-solomon/2#v12)**  *[[1:53:02](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=6782s)]*
+**[Wisdom of Solomon 2:12-17](/bible/wisdom-of-solomon/2#v12)**  *[[1:53:41](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=6821s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/2#v12)</sup> Therefore let us lie in wait for the righteous; because he is not for our turn, and he is clean contrary to our doings: he upbraideth us with our offending the law, and objecteth to our infamy the transgressings of our education.
 >
@@ -372,7 +372,7 @@ tags: ["IUIC in the ClassRoom", "money", "prayer", "sabbath"]
 - He calleth himself the child of the Lord and boasts that God is his father. Let us see if his words be true. You talk a good one, so you will be tested and put in situations where you have to back it up. If it is just a Sabbath face over bad dealings, how will you survive your trial?
 
 
-**[Sirach 21:2](/bible/sirach/21#v2)**  *[[1:56:16](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=6976s)]*
+**[Sirach 21:2](/bible/sirach/21#v2)**  *[[1:56:32](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=6992s)]*
 
 > <sup>[2](/bible/sirach/21#v2)</sup> Flee from sin as from the face of a serpent: for if thou comest too near it, it will bite thee: the teeth thereof are as the teeth of a lion, slaying the souls of men.
 
@@ -381,7 +381,7 @@ tags: ["IUIC in the ClassRoom", "money", "prayer", "sabbath"]
 - The teeth thereof are as the teeth of a lion, slaying the souls of men. The devil is the roaring lion of 1 Peter 5:8, smelling everyone daily until one day something is different about you, and then you are done.
 
 
-**[2 Esdras 16:61-67](/bible/2-esdras/16#v61)**  *[[1:58:38](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=7118s)]*
+**[2 Esdras 16:61-67](/bible/2-esdras/16#v61)**  *[[1:59:31](https://www.youtube.com/watch?v=wwW7PKHkqjs&t=7171s)]*
 
 > <sup>[61](/bible/2-esdras/16#v61)</sup> He made man, and put his heart in the midst of the body, and gave him breath, life, and understanding.
 >

@@ -21,9 +21,9 @@ tags: ["IUIC in the ClassRoom", "discipline", "health", "media", "satan", "sexua
 
 ## Scriptures Opened
 
-*[[8:37](https://www.youtube.com/watch?v=MSghv3QbJAo&t=517s)]* **In The News: The class thumbnail, Power Under Control: Food, Sex & Self-Mastery, with the AI image.** — This is not a diet or nutrition class; it is a spiritual nutrition class. All praise for the thumbnail and AV teams working behind the scenes.
+*[[8:35](https://www.youtube.com/watch?v=MSghv3QbJAo&t=515s)]* **In The News: The class thumbnail, Power Under Control: Food, Sex & Self-Mastery, with the AI image.** — This is not a diet or nutrition class; it is a spiritual nutrition class. All praise for the thumbnail and AV teams working behind the scenes.
 
-**[2 Peter 3:9-11](/bible/2-peter/3#v9)**  *[[10:19](https://www.youtube.com/watch?v=MSghv3QbJAo&t=619s)]*
+**[2 Peter 3:9-11](/bible/2-peter/3#v9)**  *[[10:56](https://www.youtube.com/watch?v=MSghv3QbJAo&t=656s)]*
 
 > <sup>[9](/bible/2-peter/3#v9)</sup> The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance.
 >
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "health", "media", "satan", "sexua
 - We cannot control the politics, the media, or the world leaders, and cannot predict Israel's or Iran's next move. The one thing the Lord gave us control over is our mind and our vessel. We have to level up to self-control, mastery, and perfection, because the time is at hand.
 
 
-**[Genesis 1:28-29](/bible/genesis/1#v28)**  *[[15:38](https://www.youtube.com/watch?v=MSghv3QbJAo&t=938s)]*
+**[Genesis 1:28-29](/bible/genesis/1#v28)**  *[[16:10](https://www.youtube.com/watch?v=MSghv3QbJAo&t=970s)]*
 
 > <sup>[28](/bible/genesis/1#v28)</sup> And God blessed them, and God said unto them, Be fruitful, and multiply, and replenish the earth, and subdue it: and have dominion over the fish of the sea, and over the fowl of the air, and over every living thing that moveth upon the earth.
 
@@ -51,7 +51,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "health", "media", "satan", "sexua
 > <sup>[29](/bible/genesis/1#v29)</sup> And God said, Behold, I have given you every herb bearing seed, which is upon the face of all the earth, and every tree, in the which is the fruit of a tree yielding seed; to you it shall be for meat.
 
 
-**[Luke 21:34](/bible/luke/21#v34)**  *[[17:24](https://www.youtube.com/watch?v=MSghv3QbJAo&t=1044s)]*
+**[Luke 21:34](/bible/luke/21#v34)**  *[[18:11](https://www.youtube.com/watch?v=MSghv3QbJAo&t=1091s)]*
 
 > <sup>[34](/bible/luke/21#v34)</sup> And take heed to yourselves, lest at any time your hearts be overcharged with surfeiting, and drunkenness, and cares of this life, and so that day come upon you unawares.
 
@@ -60,9 +60,9 @@ tags: ["IUIC in the ClassRoom", "discipline", "health", "media", "satan", "sexua
 - And drunkenness: drink in moderation, because past a blood alcohol level you activate demons, tapping into the spiritual realm and giving Satan access to your vessel. That is why it is called wine and spirits. Even the gym can be excessive; everything in moderation, or spirits attach. And cares of this life, and so that day come upon you unawares.
 
 
-*[[18:20](https://www.youtube.com/watch?v=MSghv3QbJAo&t=1100s)]* **In The News: The definition of surfeiting: excess, an excessive amount, an uncomfortably full or crapulous feeling from excessive eating or drinking.** — To overindulge and go beyond your limits of discipline, whether food, drink, or sex.
+*[[18:35](https://www.youtube.com/watch?v=MSghv3QbJAo&t=1115s)]* **In The News: The definition of surfeiting: excess, an excessive amount, an uncomfortably full or crapulous feeling from excessive eating or drinking.** — To overindulge and go beyond your limits of discipline, whether food, drink, or sex.
 
-**[Philippians 3:18-19](/bible/philippians/3#v18)**  *[[21:26](https://www.youtube.com/watch?v=MSghv3QbJAo&t=1286s)]*
+**[Philippians 3:18-19](/bible/philippians/3#v18)**  *[[22:28](https://www.youtube.com/watch?v=MSghv3QbJAo&t=1348s)]*
 
 > <sup>[18](/bible/philippians/3#v18)</sup> (For many walk, of whom I have told you often, and now tell you even weeping, that they are the enemies of the cross of Christ:
 >
@@ -87,7 +87,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "health", "media", "satan", "sexua
     They that are such serve not our Lord Jesus Christ, but their own belly. Biggie said he only sold crack to feed his family; his stomach became his god. Your vessel is an indicator of who you serve: your look, conduct, speech, and character tell who your god is. If you are grotesquely overweight, outside a natural diet, you are your own god, the same self-worship as a birthday. The good news is you can control it.
 
 
-**[1 Corinthians 6:12-13](/bible/1-corinthians/6#v12)**  *[[32:34](https://www.youtube.com/watch?v=MSghv3QbJAo&t=1954s)]*
+**[1 Corinthians 6:12-13](/bible/1-corinthians/6#v12)**  *[[32:37](https://www.youtube.com/watch?v=MSghv3QbJAo&t=1957s)]*
 
 > <sup>[12](/bible/1-corinthians/6#v12)</sup> All things are lawful unto me, but all things are not expedient: all things are lawful for me, but I will not be brought under the power of any.
 >
@@ -130,7 +130,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "health", "media", "satan", "sexua
 
 *[[1:12:15](https://www.youtube.com/watch?v=MSghv3QbJAo&t=4335s)]* **In The News: A preacher on our culture's unhealthy relationship with food: we look to food for affirmation, to feel good and safe, and if you cannot control it, it is quite literally sin; you cannot flee from something in your refrigerator.** — People go after sex for the same comfort and affirmation. If you are overweight you are in gluttony, and the brain fires the same reward vectors for the food as for sex; it does not distinguish the two.
 
-**[Sirach 21:2](/bible/sirach/21#v2)**  *[[1:14:31](https://www.youtube.com/watch?v=MSghv3QbJAo&t=4471s)]*
+**[Sirach 21:2](/bible/sirach/21#v2)**  *[[1:14:38](https://www.youtube.com/watch?v=MSghv3QbJAo&t=4478s)]*
 
 > <sup>[2](/bible/sirach/21#v2)</sup> Flee from sin as from the face of a serpent: for if thou comest too near it, it will bite thee: the teeth thereof are as the teeth of a lion, slaying the souls of men.
 
@@ -155,9 +155,9 @@ tags: ["IUIC in the ClassRoom", "discipline", "health", "media", "satan", "sexua
     My son, prove thy soul and thy life, and see what is evil for it, and give not that unto it; for all things are not profitable for all men, neither hath every soul pleasure in every thing. Be not unsatiable in any dainty thing, nor too greedy upon meats, for excess of meats bringeth sickness, and surfeiting will turn into choler. It is literally about food, and spiritually about proving your spirit: see what is evil for you and give it not, whether a food or a show like Spartacus full of sex scenes. A fat brother's diet is different from a slim officer's.
 
 
-*[[1:16:57](https://www.youtube.com/watch?v=MSghv3QbJAo&t=4617s)]* **In The News: A medical program on how food porn affects the brain: pictures of greasy, sugary food activate the pleasure and reward centers with dopamine, supernormal stimuli, and the advice to pick healthier food porn like strawberries and dark chocolate.** — Food is pornography to the brain, one nourishing the flesh and the other the marriage. You can have the same pleasure the healthy way, with healthy food and with your wife.
+*[[1:16:35](https://www.youtube.com/watch?v=MSghv3QbJAo&t=4595s)]* **In The News: A medical program on how food porn affects the brain: pictures of greasy, sugary food activate the pleasure and reward centers with dopamine, supernormal stimuli, and the advice to pick healthier food porn like strawberries and dark chocolate.** — Food is pornography to the brain, one nourishing the flesh and the other the marriage. You can have the same pleasure the healthy way, with healthy food and with your wife.
 
-**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[1:21:46](https://www.youtube.com/watch?v=MSghv3QbJAo&t=4906s)]*
+**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[1:22:02](https://www.youtube.com/watch?v=MSghv3QbJAo&t=4922s)]*
 
 > <sup>[11](/bible/1-peter/2#v11)</sup> Dearly beloved, I beseech you as strangers and pilgrims, abstain from fleshly lusts, which war against the soul;
 
@@ -176,9 +176,9 @@ tags: ["IUIC in the ClassRoom", "discipline", "health", "media", "satan", "sexua
 
 *[[1:31:30](https://www.youtube.com/watch?v=MSghv3QbJAo&t=5490s)]* **In The News: Al Pacino's speech from The Devil's Advocate: God gives man instincts and sets the rules in opposition, look but don't touch, touch but don't taste, taste but don't swallow; I have nurtured every sensation man has been inspired to have, I am a humanist.** — One sense leads to the next: the eye signals the hand, the hand the tongue. That is the ladder to fornication. Satan's job is to nurture every sensation; God's job is to discipline the senses through his commandments.
 
-*[[1:38:40](https://www.youtube.com/watch?v=MSghv3QbJAo&t=5920s)]* **In The News: A Medium article: your brain is running an algorithm, learn how to change it. Inputs through the senses, outputs in feelings and actions, working memory and long-term memory as RAM and hard drive, the central nervous system as the processor, and thought patterns as code that can be edited.** — Esau, wiser than Daniel, built the computer after the brain, then built TikTok and Instagram to hook the brain's own algorithm, which is why none of us can put the phone down. The elites program the schools, politics, and TV as one operating system. Christ is the only one who hacked the system and broke the code, wiping out the virus called sin.
+*[[1:36:20](https://www.youtube.com/watch?v=MSghv3QbJAo&t=5780s)]* **In The News: A Medium article: your brain is running an algorithm, learn how to change it. Inputs through the senses, outputs in feelings and actions, working memory and long-term memory as RAM and hard drive, the central nervous system as the processor, and thought patterns as code that can be edited.** — Esau, wiser than Daniel, built the computer after the brain, then built TikTok and Instagram to hook the brain's own algorithm, which is why none of us can put the phone down. The elites program the schools, politics, and TV as one operating system. Christ is the only one who hacked the system and broke the code, wiping out the virus called sin.
 
-**[Matthew 15:16-18](/bible/matthew/15#v16)**  *[[1:45:06](https://www.youtube.com/watch?v=MSghv3QbJAo&t=6306s)]*
+**[Matthew 15:16-18](/bible/matthew/15#v16)**  *[[1:45:37](https://www.youtube.com/watch?v=MSghv3QbJAo&t=6337s)]*
 
 > <sup>[16](/bible/matthew/15#v16)</sup> And Jesus said, Are ye also yet without understanding?
 >
@@ -207,7 +207,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "health", "media", "satan", "sexua
 
 *[[1:57:06](https://www.youtube.com/watch?v=MSghv3QbJAo&t=7026s)]* **In The News: The devil in The Devil's Advocate: I have been watching, but I am no puppeteer; free will; I only set the stage, you pull your own strings.** — The devil does not make you do anything. He watches, seeking who gives him access to their senses, and sets the stage; America is his stage. You choose which script you act.
 
-**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[1:59:08](https://www.youtube.com/watch?v=MSghv3QbJAo&t=7148s)]*
+**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[1:59:28](https://www.youtube.com/watch?v=MSghv3QbJAo&t=7168s)]*
 
 > <sup>[8](/bible/1-peter/5#v8)</sup> Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:
 
@@ -246,7 +246,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "health", "media", "satan", "sexua
 
 *[[2:09:45](https://www.youtube.com/watch?v=MSghv3QbJAo&t=7785s)]* **In The News: Nefarious: a demon explaining that it makes Edward do things he does not want to do, that demons have knowledge rather than beliefs, and that possession cannot just happen; it needs a series of yeses.** — Spirits can only communicate through your thoughts and set the stage. A demon takes control of your mouth, eyes, and hands only when you agree with the thought and act on it.
 
-**[Galatians 5:16-17](/bible/galatians/5#v16)**  *[[2:13:45](https://www.youtube.com/watch?v=MSghv3QbJAo&t=8025s)]*
+**[Galatians 5:16-17](/bible/galatians/5#v16)**  *[[2:13:47](https://www.youtube.com/watch?v=MSghv3QbJAo&t=8027s)]*
 
 > <sup>[16](/bible/galatians/5#v16)</sup> This I say then, Walk in the Spirit, and ye shall not fulfil the lust of the flesh.
 >
@@ -257,7 +257,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "health", "media", "satan", "sexua
 - Reprogram your mindset, refire and rewire the brain into godly habits, and control what you hear, see, taste, and smell. For the flesh lusteth against the Spirit, and the Spirit against the flesh.
 
 
-**[John 4:31-34](/bible/john/4#v31)**  *[[2:15:11](https://www.youtube.com/watch?v=MSghv3QbJAo&t=8111s)]*
+**[John 4:31-34](/bible/john/4#v31)**  *[[2:15:43](https://www.youtube.com/watch?v=MSghv3QbJAo&t=8143s)]*
 
 > <sup>[31](/bible/john/4#v31)</sup> In the mean while his disciples prayed him, saying, Master, eat.
 >
@@ -291,7 +291,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "health", "media", "satan", "sexua
 
 ## In Closing
 
-*[[2:15:59](https://www.youtube.com/watch?v=MSghv3QbJAo&t=8159s)]* My meat is to do the will of him that sent me, and to finish his work. Christ was in complete control of his own vessel, his own senses, and his own thoughts, the programmer of his own operating system, and nobody could influence him but the Father who programmed him from the beginning. That should be all of our agendas: to eat the will of the Father, to consume the scriptures, to see them, taste them, hear them, and believe them. Brothers, this is our meat, this is our nourishment, this is our life. Shalom, happy Sabbath.
+*[[2:16:47](https://www.youtube.com/watch?v=MSghv3QbJAo&t=8207s)]* My meat is to do the will of him that sent me, and to finish his work. Christ was in complete control of his own vessel, his own senses, and his own thoughts, the programmer of his own operating system, and nobody could influence him but the Father who programmed him from the beginning. That should be all of our agendas: to eat the will of the Father, to consume the scriptures, to see them, taste them, hear them, and believe them. Brothers, this is our meat, this is our nourishment, this is our life. Shalom, happy Sabbath.
 
 ## Announcements & References
 

@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "heaven-hell"]
 
 ## Introduction
 
-*[[3:22](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=202s)]* This class goes into the estate and mindset of our people: why the so-called Negroes, Hispanics and Native Indians of slave descent are hated by all nations and living in a hellish condition of captivity, slavery and confinement. The answer is that God chose us, gave us laws different from everybody else, and we broke them, so he used the nations that hate us to rule over us. But our hell can be redeemed out of by repentance, while Esau, who is hated by God, will not be redeemed from his. With the Day of Atonement approaching, we have to examine ourselves and be honest about how we offended God.
+*[[4:39](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=279s)]* This class goes into the estate and mindset of our people: why the so-called Negroes, Hispanics and Native Indians of slave descent are hated by all nations and living in a hellish condition of captivity, slavery and confinement. The answer is that God chose us, gave us laws different from everybody else, and we broke them, so he used the nations that hate us to rule over us. But our hell can be redeemed out of by repentance, while Esau, who is hated by God, will not be redeemed from his. With the Day of Atonement approaching, we have to examine ourselves and be honest about how we offended God.
 
 ## Scriptures Opened
 
-**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[4:39](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=279s)]*
+**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[5:26](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=326s)]*
 
 > <sup>[7](/bible/wisdom-of-solomon/18#v7)</sup> So of thy people was accepted both the salvation of the righteous, and destruction of the enemies.
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "heaven-hell"]
 - Look at what is going on in the news with Nolan Wells: our people praying for justice, hoping justice comes, finding evidence of wrongdoing, but Esau just like, nah, we're not going to include that. We are a hated people, and not only in the United States of America: the Caribbean islands, Europe, wherever the Most High scattered us.
 
 
-**[Ecclesiastes 3:18](/bible/ecclesiastes/3#v18)**  *[[7:12](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=432s)]*
+**[Ecclesiastes 3:18](/bible/ecclesiastes/3#v18)**  *[[8:11](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=491s)]*
 
 > <sup>[18](/bible/ecclesiastes/3#v18)</sup> I said in mine heart concerning the estate of the sons of men, that God might manifest them, and that they might see that they themselves are beasts.
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "heaven-hell"]
 - When we understand that we are the sons of God, we realize how special we are, and therefore why we are the most hated.
 
 
-**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[8:48](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=528s)]*
+**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[10:03](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=603s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "heaven-hell"]
     The peculiar commandments are the strange, odd laws that set us apart; God's laws are a refuge that keeps our children without hurt, which is why the testimony must be passed down to them.
 
 
-**[Exodus 4:22](/bible/exodus/4#v22)**  *[[11:52](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=712s)]*
+**[Exodus 4:22](/bible/exodus/4#v22)**  *[[12:37](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=757s)]*
 
 > <sup>[22](/bible/exodus/4#v22)</sup> And thou shalt say unto Pharaoh, Thus saith the Lord, Israel is my son, even my firstborn:
 
@@ -79,7 +79,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "heaven-hell"]
     God is talking about the Israelites only. We stumbled wherever we were scattered by following the religions and philosophies of the nations; he will make us walk a straight way. I am a father to Israel, and Israel only: that is what makes us sons of God.
 
 
-**[Psalms 89:7,22-27](/bible/psalms/89#v7)**  *[[15:52](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=952s)]*
+**[Psalms 89:7,22-27](/bible/psalms/89#v7)**  *[[16:03](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=963s)]*
 
 > <sup>[7](/bible/psalms/89#v7)</sup> God is greatly to be feared in the assembly of the saints, and to be had in reverence of all them that are about him.
 >
@@ -106,7 +106,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "heaven-hell"]
 - Higher than the kings of the earth. This is what the nations hate about us, us being the firstborn of the Most High.
 
 
-**[Romans 9:3-4](/bible/romans/9#v3)**  *[[17:32](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=1052s)]*
+**[Romans 9:3-4](/bible/romans/9#v3)**  *[[18:27](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=1107s)]*
 
 > <sup>[3](/bible/romans/9#v3)</sup> For I could wish that myself were accursed from Christ for my brethren, my kinsmen according to the flesh:
 >
@@ -131,7 +131,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "heaven-hell"]
 
 *[[20:36](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=1236s)]* **In The News: The Edomite woman explaining why white people hate black people** — Let her tell it, because when we tell it we are called racist. She says the cruelty of slavery comes down through their DNA: that is the perpetual hatred, and Esau cannot change. Can a leopard change his spots? No. Nolan Wells's family should be praying for destruction of their enemies every night: send a hurricane and have the meteorologist call it Hurricane Nolan. Destroy Ocean Springs. Wipe that place out. Destroy their posterity. Cut off their children. That is what they should be praying for.
 
-**[2 Esdras 11:40](/bible/2-esdras/11#v40)**  *[[26:12](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=1572s)]*
+**[2 Esdras 11:40](/bible/2-esdras/11#v40)**  *[[27:12](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=1632s)]*
 
 > <sup>[40](/bible/2-esdras/11#v40)</sup> And the fourth came, and overcame all the beasts that were past, and had power over the world with great fearfulness, and over the whole compass of the earth with much wicked oppression; and so long time dwelt he upon the earth with deceit.
 
@@ -144,7 +144,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "heaven-hell"]
 
 *[[27:17](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=1637s)]* **In The News: A black man from the 1960s demanding that America keep its word on freedom and justice** — They are not going to give us anything. When one people oppresses another, that is war, as at Tulsa, Oklahoma, the first time the US government ever dropped bombs on people. That is that perpetual hatred; they will always hate us no matter what you do. Nolan Wells had to learn the hard way: how can you be comfortable the only Jake on a boat full of red pasty milky Edomite devils?
 
-**[Amos 3:1-2](/bible/amos/3#v1)**  *[[30:32](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=1832s)]*
+**[Amos 3:1-2](/bible/amos/3#v1)**  *[[31:05](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=1865s)]*
 
 > <sup>[1](/bible/amos/3#v1)</sup> Hear this word that the Lord hath spoken against you, O children of Israel, against the whole family which I brought up from the land of Egypt, saying,
 >
@@ -159,7 +159,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "heaven-hell"]
 
 <div class="reading">
 
-Reading from an article on Timbuktu, "the snapshot", page 86 as he gave it  *[[32:42](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=1962s)]*
+Reading from an article on Timbuktu, "the snapshot", page 86 as he gave it  *[[33:13](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=1993s)]*
 
 > The black Jews had an advantage over the African tribes. They carried their culture, history, laws, and written record with them. This assured them a constant precedent for the development of a higher social organization.
 
@@ -177,7 +177,7 @@ Reading from an article on Timbuktu, "the snapshot", page 86 as he gave it  *[[3
 
 </div>
 
-**[John 15:18-19](/bible/john/15#v18)**  *[[35:55](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=2155s)]*
+**[John 15:18-19](/bible/john/15#v18)**  *[[37:00](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=2220s)]*
 
 > <sup>[18](/bible/john/15#v18)</sup> If the world hate you, ye know that it hated me before it hated you.
 >
@@ -198,7 +198,7 @@ Reading from an article on Timbuktu, "the snapshot", page 86 as he gave it  *[[3
 
 <div class="reading">
 
-Reading from the memorandum to Nixon on the Igbos, which he gave as Henry Kissinger's letter  *[[38:49](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=2329s)]*
+Reading from the memorandum to Nixon on the Igbos, which he gave as Henry Kissinger's letter  *[[39:15](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=2355s)]*
 
 > The Ibos are the wandering Jews of West Africa:
 
@@ -228,7 +228,7 @@ Reading from the memorandum to Nixon on the Igbos, which he gave as Henry Kissin
 
 </div>
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[41:42](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=2502s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[41:54](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=2514s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
@@ -241,7 +241,7 @@ Reading from the memorandum to Nixon on the Igbos, which he gave as Henry Kissin
 - Seek God's face in the Bible. When we realize we are hated and in hell, we seek him in our affliction. The Most High has to put his boot to us to wake us up.
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[44:51](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=2691s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[45:26](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=2726s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
@@ -256,7 +256,7 @@ Reading from the memorandum to Nixon on the Igbos, which he gave as Henry Kissin
     Our forefathers that came up out of Egypt said Amen to this. We agreed to the covenant and to everything written in it.
 
 
-**[Judges 2:14](/bible/judges/2#v14)**  *[[45:40](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=2740s)]*
+**[Judges 2:14](/bible/judges/2#v14)**  *[[46:04](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=2764s)]*
 
 > <sup>[14](/bible/judges/2#v14)</sup> And the anger of the Lord was hot against Israel, and he delivered them into the hands of spoilers that spoiled them, and he sold them into the hands of their enemies round about, so that they could not any longer stand before their enemies.
 
@@ -273,13 +273,13 @@ Reading from the memorandum to Nixon on the Igbos, which he gave as Henry Kissin
     This is how the Negro was spoiled: the many that came in Christ's name were white Edomite Christians by way of Spain, Portugal, Italy, France, Britain and America, spoiling us through philosophy and vain deceit, the religious lies all of us came out of.
 
 
-**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[49:39](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=2979s)]*
+**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[50:20](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=3020s)]*
 
 > <sup>[37](/bible/deuteronomy/28#v37)</sup> And thou shalt become an astonishment, a proverb, and a byword, among all nations whither the Lord shall lead thee.
 
 <div class="reading">
 
-Reading from the Jim Crow Museum  *[[51:45](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=3105s)]*
+Reading from the Jim Crow Museum  *[[51:47](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=3107s)]*
 
 > Chicken Inn. Chicken Inn was a small restaurant chain in the American West from the late 1920s through the 1950s.
 
@@ -376,7 +376,7 @@ Reading from Wikipedia's list of anti-black slurs  *[[58:28](https://www.youtube
     The other name is American, black, Negro, Hispanic, Latino, Puerto Rican, Haitian, Papua New Guinean: none of it is in the Bible, and now the Most High woke us up through our leadership to show our people their nationality according to the Bible.
 
 
-**[Deuteronomy 28:33](/bible/deuteronomy/28#v33)**  *[[1:03:14](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=3794s)]*
+**[Deuteronomy 28:33](/bible/deuteronomy/28#v33)**  *[[1:03:45](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=3825s)]*
 
 > <sup>[33](/bible/deuteronomy/28#v33)</sup> The fruit of thy land, and all thy labours, shall a nation which thou knowest not eat up; and thou shalt be only oppressed and crushed alway:
 
@@ -389,7 +389,7 @@ Reading from Wikipedia's list of anti-black slurs  *[[58:28](https://www.youtube
 
 *[[1:05:09](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=3909s)]* **In The News: A former mercenary describing a planned 1981-82 coup in Haiti backed by the Vatican, the CIA and Mobil Oil, including buying a nuclear device** — The Most High is allowing them to tell on themselves: the plot was to steal resources, the fruit of thy land eaten up by a nation thou knowest not.
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:09:13](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=4153s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:09:53](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=4193s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -412,7 +412,7 @@ Reading from Wikipedia's list of anti-black slurs  *[[58:28](https://www.youtube
     Nehemiah prays on behalf of Israel that God is just in all the evil he brought on us because we did wickedly; we went after Molech, Chemosh and the Hamite and Canaanite deities, and so we are servants in the land, and they have dominion over our bodies and we are in great distress.
 
 
-**[Deuteronomy 28:19](/bible/deuteronomy/28#v19)**  *[[1:12:29](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=4349s)]*
+**[Deuteronomy 28:19](/bible/deuteronomy/28#v19)**  *[[1:13:03](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=4383s)]*
 
 > <sup>[19](/bible/deuteronomy/28#v19)</sup> Cursed shalt thou be when thou comest in, and cursed shalt thou be when thou goest out.
 
@@ -439,7 +439,7 @@ Reading from Wikipedia's list of anti-black slurs  *[[58:28](https://www.youtube
     Jeremiah lamented the same thing. He findeth no rest wherever Judah is at, and so do all the other tribes, not just Judah.
 
 
-**[Ezekiel 5:10](/bible/ezekiel/5#v10)**  *[[1:14:09](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=4449s)]*
+**[Ezekiel 5:10](/bible/ezekiel/5#v10)**  *[[1:15:23](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=4523s)]*
 
 > <sup>[10](/bible/ezekiel/5#v10)</sup> Therefore the fathers shall eat the sons in the midst of thee, and the sons shall eat their fathers; and I will execute judgments in thee, and the whole remnant of thee will I scatter into all the winds.
 
@@ -456,7 +456,7 @@ Reading from Wikipedia's list of anti-black slurs  *[[58:28](https://www.youtube
     He besieged us in all our gates, that is the white man, Rome, and we ate the fruit of our own body; it happened again in the Liberian war when, for lack of food, men dug up the dead and ate them.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:19:57](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=4797s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:20:35](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=4835s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -477,7 +477,7 @@ Reading from Wikipedia's list of anti-black slurs  *[[58:28](https://www.youtube
 
 *[[1:21:39](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=4899s)]* **In The News: Maxine Waters asking the Secretary of State why the administration is cutting off oil to Cuba and starving the children** — She speaks as if they just changed now. Esau does not take us seriously, and they can cut off a whole island by the snap of a finger: dominion over our bodies.
 
-**[Isaiah 5:13-14](/bible/isaiah/5#v13)**  *[[1:24:06](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=5046s)]*
+**[Isaiah 5:13-14](/bible/isaiah/5#v13)**  *[[1:25:04](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=5104s)]*
 
 > <sup>[13](/bible/isaiah/5#v13)</sup> Therefore my people are gone into captivity, because they have no knowledge: and their honourable men are famished, and their multitude dried up with thirst.
 >
@@ -510,7 +510,7 @@ Reading from Wikipedia's list of anti-black slurs  *[[58:28](https://www.youtube
     They that devoured Jacob are the other nations, and Jacob is the Israelites; being brought very low, to a low estate, is also hell.
 
 
-**[Psalms 44:19-26](/bible/psalms/44#v19)**  *[[1:27:27](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=5247s)]*
+**[Psalms 44:19-26](/bible/psalms/44#v19)**  *[[1:28:00](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=5280s)]*
 
 > <sup>[19](/bible/psalms/44#v19)</sup> Though thou hast sore broken us in the place of dragons, and covered us with the shadow of death.
 >
@@ -537,7 +537,7 @@ Reading from Wikipedia's list of anti-black slurs  *[[58:28](https://www.youtube
 - He is hiding his face, which is why we have to seek his face. He redeems us for his mercy's sake, for the oath to Abraham, Isaac and Jacob, not because of anything special we are doing.
 
 
-**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[1:29:55](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=5395s)]*
+**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[1:30:39](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=5439s)]*
 
 > <sup>[22](/bible/isaiah/42#v22)</sup> But this is a people robbed and spoiled; they are all of them snared in holes, and they are hid in prison houses: they are for a prey, and none delivereth; for a spoil, and none saith, Restore.
 
@@ -562,7 +562,7 @@ Reading from Wikipedia's list of anti-black slurs  *[[58:28](https://www.youtube
     The ten tribes were carried away prisoners out of their own land; that has always been our reputation, and God used those who hate us to enslave and chastise us because we broke his commandments.
 
 
-**[Jeremiah 2:23-24](/bible/jeremiah/2#v23)**  *[[1:31:35](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=5495s)]*
+**[Jeremiah 2:23-24](/bible/jeremiah/2#v23)**  *[[1:32:33](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=5553s)]*
 
 > <sup>[23](/bible/jeremiah/2#v23)</sup> How canst thou say, I am not polluted, I have not gone after Baalim? see thy way in the valley, know what thou hast done: thou art a swift dromedary traversing her ways;
 >
@@ -581,7 +581,7 @@ Reading from Wikipedia's list of anti-black slurs  *[[58:28](https://www.youtube
     Moses knew that after his death we would utterly corrupt ourselves with idolatry and different religions, and that evil would befall us in the latter days; we spoiled ourselves.
 
 
-**[Isaiah 10:6](/bible/isaiah/10#v6)**  *[[1:37:40](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=5860s)]*
+**[Isaiah 10:6](/bible/isaiah/10#v6)**  *[[1:38:17](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=5897s)]*
 
 > <sup>[6](/bible/isaiah/10#v6)</sup> I will send him against an hypocritical nation, and against the people of my wrath will I give him a charge, to take the spoil, and to take the prey, and to tread them down like the mire of the streets.
 
@@ -618,7 +618,7 @@ Reading from Wikipedia's list of anti-black slurs  *[[58:28](https://www.youtube
     Jeremiah was not taken into Babylon but saw the affliction of our people. Brought into darkness and not into light, compassed with gall and travail, set in dark places: that is the hell, the captivity, his people were catching.
 
 
-**[Jeremiah 30:10-16](/bible/jeremiah/30#v10)**  *[[1:42:32](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=6152s)]*
+**[Jeremiah 30:10-16](/bible/jeremiah/30#v10)**  *[[1:43:10](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=6190s)]*
 
 - Israel suffers because we broke God's commandments. But does God excuse the nations who did these things to us? Absolutely not.
 
@@ -659,7 +659,7 @@ Reading from Wikipedia's list of anti-black slurs  *[[58:28](https://www.youtube
 > <sup>[16](/bible/jeremiah/30#v16)</sup> Therefore all they that devour thee shall be devoured; and all thine adversaries, every one of them, shall go into captivity; and they that spoil thee shall be a spoil, and all that prey upon thee will I give for a prey.
 
 
-**[Isaiah 14:1-3](/bible/isaiah/14#v1)**  *[[1:48:05](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=6485s)]*
+**[Isaiah 14:1-3](/bible/isaiah/14#v1)**  *[[1:48:42](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=6522s)]*
 
 > <sup>[1](/bible/isaiah/14#v1)</sup> For the Lord will have mercy on Jacob, and will yet choose Israel, and set them in their own land: and the strangers shall be joined with them, and they shall cleave to the house of Jacob.
 >
@@ -678,7 +678,7 @@ Reading from Wikipedia's list of anti-black slurs  *[[58:28](https://www.youtube
 - Our hell is only for a dispensation of time. Those of us who are saved inherit eternal life under Christ, and there will be no more hell.
 
 
-**[Genesis 25:21-25](/bible/genesis/25#v21)**  *[[1:51:05](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=6665s)]*
+**[Genesis 25:21-25](/bible/genesis/25#v21)**  *[[1:51:17](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=6677s)]*
 
 - There are two different groups of people that are hated and in hell. Our hell we can redeem ourselves out of; now read about our long-lost brother.
 
@@ -699,7 +699,7 @@ Reading from Wikipedia's list of anti-black slurs  *[[58:28](https://www.youtube
 > <sup>[25](/bible/genesis/25#v25)</sup> And the first came out red, all over like an hairy garment; and they called his name Esau.
 
 
-**[Psalms 137:7-8](/bible/psalms/137#v7)**  *[[1:52:35](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=6755s)]*
+**[Psalms 137:7-8](/bible/psalms/137#v7)**  *[[1:53:08](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=6788s)]*
 
 > <sup>[7](/bible/psalms/137#v7)</sup> Remember, O Lord, the children of Edom in the day of Jerusalem; who said, Rase it, rase it, even to the foundation thereof.
 >
@@ -718,7 +718,7 @@ Reading from Wikipedia's list of anti-black slurs  *[[58:28](https://www.youtube
     Edom are the foxes that walk upon desolate Zion: a base person, a usurper. They always wanted the land, until this very day.
 
 
-**[Luke 13:31-32](/bible/luke/13#v31)**  *[[1:55:18](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=6918s)]*
+**[Luke 13:31-32](/bible/luke/13#v31)**  *[[1:55:53](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=6953s)]*
 
 > <sup>[31](/bible/luke/13#v31)</sup> The same day there came certain of the Pharisees, saying unto him, Get thee out, and depart hence: for Herod will kill thee.
 >
@@ -728,7 +728,7 @@ Reading from Wikipedia's list of anti-black slurs  *[[58:28](https://www.youtube
 
 <div class="reading">
 
-Reading from an article on the fox  *[[1:56:58](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=7018s)]*
+Reading from an article on the fox  *[[1:57:00](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=7020s)]*
 
 > Consider the following list of possibilities for fox in its negative sense: weakling, small fry, usurper,
 
@@ -767,7 +767,7 @@ Reading from an article on the fox  *[[1:56:58](https://www.youtube.com/watch?v=
     Them which say they are Jews and are not: posers and usurpers, not the people of God.
 
 
-**[Malachi 1:1-4](/bible/malachi/1#v1)**  *[[1:59:31](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=7171s)]*
+**[Malachi 1:1-4](/bible/malachi/1#v1)**  *[[2:00:27](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=7227s)]*
 
 > <sup>[1](/bible/malachi/1#v1)</sup> The burden of the word of the Lord to Israel by Malachi.
 >
@@ -798,7 +798,7 @@ Reading from an article on the fox  *[[1:56:58](https://www.youtube.com/watch?v=
     The New Testament says the same: God elected us before the children were born, not of works, the elder shall serve the younger is future prophecy, and Esau have I hated; I would rather be hated by men than hated by God.
 
 
-**[Obadiah 1:1-18](/bible/obadiah/1#v1)**  *[[2:03:50](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=7430s)]*
+**[Obadiah 1:1-18](/bible/obadiah/1#v1)**  *[[2:04:17](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=7457s)]*
 
 > <sup>[1](/bible/obadiah/1#v1)</sup> The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.
 
@@ -859,7 +859,7 @@ Reading from an article on the fox  *[[1:56:58](https://www.youtube.com/watch?v=
 > <sup>[18](/bible/obadiah/1#v18)</sup> And the house of Jacob shall be a fire, and the house of Joseph a flame, and the house of Esau for stubble, and they shall kindle in them, and devour them; and there shall not be any remaining of the house of Esau; for the Lord hath spoken it.
 
 
-**[Isaiah 34:5-10](/bible/isaiah/34#v5)**  *[[2:17:24](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=8244s)]*
+**[Isaiah 34:5-10](/bible/isaiah/34#v5)**  *[[2:17:58](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=8278s)]*
 
 > <sup>[5](/bible/isaiah/34#v5)</sup> For my sword shall be bathed in heaven: behold, it shall come down upon Idumea, and upon the people of my curse, to judgment.
 >
@@ -882,7 +882,7 @@ Reading from an article on the fox  *[[1:56:58](https://www.youtube.com/watch?v=
 - The smoke goes up for ever, and none shall pass through it for ever and ever.
 
 
-**[Isaiah 63:1-6](/bible/isaiah/63#v1)**  *[[2:19:41](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=8381s)]*
+**[Isaiah 63:1-6](/bible/isaiah/63#v1)**  *[[2:20:30](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=8430s)]*
 
 > <sup>[1](/bible/isaiah/63#v1)</sup> Who is this that cometh from Edom, with dyed garments from Bozrah? this that is glorious in his apparel, travelling in the greatness of his strength? I that speak in righteousness, mighty to save.
 >
@@ -913,7 +913,7 @@ Reading from an article on the fox  *[[1:56:58](https://www.youtube.com/watch?v=
     Esau is going to drink of the same cup and the same hell we received, but his is worse, unforgiving and unquenchable. Rejoice and be glad is the Most High being sarcastic: laugh now, cry later. The punishment of the daughter of Zion is accomplished, but he will visit the iniquity of the daughter of Edom.
 
 
-**[Isaiah 47:7-11](/bible/isaiah/47#v7)**  *[[2:23:31](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=8611s)]*
+**[Isaiah 47:7-11](/bible/isaiah/47#v7)**  *[[2:24:07](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=8647s)]*
 
 - Esau does not think this is going to happen. I shall be a lady for ever is Esau thinking his kingdom will go on forever.
 
@@ -932,7 +932,7 @@ Reading from an article on the fox  *[[1:56:58](https://www.youtube.com/watch?v=
 > <sup>[11](/bible/isaiah/47#v11)</sup> Therefore shall evil come upon thee; thou shalt not know from whence it riseth: and mischief shall fall upon thee; thou shalt not be able to put it off: and desolation shall come upon thee suddenly, which thou shalt not know.
 
 
-**[Revelation 18:2-3](/bible/revelation/18#v2)**  *[[2:27:21](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=8841s)]*
+**[Revelation 18:2-3](/bible/revelation/18#v2)**  *[[2:27:28](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=8848s)]*
 
 > <sup>[2](/bible/revelation/18#v2)</sup> And he cried mightily with a strong voice, saying, Babylon the great is fallen, is fallen, and is become the habitation of devils, and the hold of every foul spirit, and a cage of every unclean and hateful bird.
 >
@@ -963,7 +963,7 @@ Reading from an article on the fox  *[[1:56:58](https://www.youtube.com/watch?v=
     That is thermonuclear destruction, that hellfire, and God says she shall be utterly burned with fire.
 
 
-**[Revelation 19:2-3](/bible/revelation/19#v2)**  *[[2:30:47](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=9047s)]*
+**[Revelation 19:2-3](/bible/revelation/19#v2)**  *[[2:31:06](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=9066s)]*
 
 > <sup>[2](/bible/revelation/19#v2)</sup> For true and righteous are his judgments: for he hath judged the great whore, which did corrupt the earth with her fornication, and hath avenged the blood of his servants at her hand.
 >
@@ -982,7 +982,7 @@ Reading from an article on the fox  *[[1:56:58](https://www.youtube.com/watch?v=
     The beast is America and its system, the false prophet is the white man whose miracles are the dropping of the atom bomb, and the lake of fire burning with brimstone is hell.
 
 
-**[2 Peter 3:10-11](/bible/2-peter/3#v10)**  *[[2:33:02](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=9182s)]*
+**[2 Peter 3:10-11](/bible/2-peter/3#v10)**  *[[2:33:24](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=9204s)]*
 
 > <sup>[10](/bible/2-peter/3#v10)</sup> But the day of the Lord will come as a thief in the night; in the which the heavens shall pass away with a great noise, and the elements shall melt with fervent heat, the earth also and the works that are therein shall be burned up.
 >
@@ -1007,7 +1007,7 @@ Reading from an article on the fox  *[[1:56:58](https://www.youtube.com/watch?v=
     Howl from the pain of that fire, not rejoice. We are already catching hell; we do not want the hell Esau is going to get.
 
 
-**[Revelation 19:7](/bible/revelation/19#v7)**  *[[2:36:14](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=9374s)]*
+**[Revelation 19:7](/bible/revelation/19#v7)**  *[[2:36:27](https://www.youtube.com/watch?v=TVP5_nyFcHs&t=9387s)]*
 
 > <sup>[7](/bible/revelation/19#v7)</sup> Let us be glad and rejoice, and give honour to him: for the marriage of the Lamb is come, and his wife hath made herself ready.
 

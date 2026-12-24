@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion"]
 
 ## Introduction
 
-*[[12:04](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=724s)]* I pray all of y'all enjoyed the Feast of Tabernacles. I know I did. I had a good time. I mean, the first two days, it was Thursday, Friday before the feast, it was rainy and stormy. But by Saturday night, Sunday morning, everything cleared up and it was good the rest of the week. All praise to the Most High. The name of today's class: Black Christians choose approval over truth.
+*[[12:58](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=778s)]* I pray all of y'all enjoyed the Feast of Tabernacles. I know I did. I had a good time. I mean, the first two days, it was Thursday, Friday before the feast, it was rainy and stormy. But by Saturday night, Sunday morning, everything cleared up and it was good the rest of the week. All praise to the Most High. The name of today's class: Black Christians choose approval over truth.
 
 ## Scriptures Opened
 
 *[[16:25](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=985s)]* **In The News: Thumbnail video for the class: black Christians in church, "Jesus, the reason for the season", "We are all one", and the Black Messiah answering them** — And image is everything. It's good to see those images. We have to see those things. It puts a thought in our mind for diligence and perseverance. So all praise to the Lord for that.
 
-**[Wisdom of Solomon 14:16-17](/bible/wisdom-of-solomon/14#v16)**  *[[18:13](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=1093s)]*
+**[Wisdom of Solomon 14:16-17](/bible/wisdom-of-solomon/14#v16)**  *[[18:54](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=1134s)]*
 
 > <sup>[16](/bible/wisdom-of-solomon/14#v16)</sup> Thus in process of time an ungodly custom grown strong was kept as a law, and graven images were worshipped by the commandments of kings.
 
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion"]
 - And made an express image of a king whom they honored, to the end that by this their forwardness they might flatter him that was absent as if he were present: So this image started in the 1400s, late 1400s, actually I'll say mid 1400s, around 1453, somewhere around there. His name is Cesare Borgia. His father's name was Rodrigo Borgia. When you become pope you have to take on a saint's name, or someone they think is a saint, and Rodrigo Borgia took the name of Alexander, Pope Alexander VI of Rome.
 
 
-**[Revelation 13:6](/bible/revelation/13#v6)**  *[[20:45](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=1245s)]*
+**[Revelation 13:6](/bible/revelation/13#v6)**  *[[21:17](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=1277s)]*
 
 > <sup>[6](/bible/revelation/13#v6)</sup> And he opened his mouth in blasphemy against God, to blaspheme his name, and his tabernacle, and them that dwell in heaven.
 
@@ -73,7 +73,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion"]
     That's the blasphemy. So, they painted the likeness of their images throughout the scriptures and made those images go worldwide. That is blasphemy. And not only that, so remember it said they would blaspheme his name, and they would blaspheme the word of God. White man's on top. During that time, you know what they taught? That we were the cursed seed of Ham. That's what they taught. We were the cursed seed of Ham and the white man was God.
 
 
-**[Revelation 13:7-8](/bible/revelation/13#v7)**  *[[24:56](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=1496s)]*
+**[Revelation 13:7-8](/bible/revelation/13#v7)**  *[[24:57](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=1497s)]*
 
 > <sup>[7](/bible/revelation/13#v7)</sup> And it was given unto him to make war with the saints, and to overcome them: and power was given him over all kindreds, and tongues, and nations.
 
@@ -90,7 +90,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion"]
 
 <div class="reading">
 
-Reading from *In the Pillory, the tale of the Borgia pope in nine crowded chapters* by John Bond  *[[25:39](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=1539s)]*
+Reading from *In the Pillory, the tale of the Borgia pope in nine crowded chapters* by John Bond  *[[25:48](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=1548s)]*
 
 > In the Pillory, the tale of the Borgia pope in nine crowded chapters by John Bond.
 
@@ -107,9 +107,9 @@ Reading from *In the Pillory, the tale of the Borgia pope in nine crowded chapte
 </div>
 
 
-*[[27:40](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=1660s)]* Now, what did this white man do during the time of the 1800s? Jumping up in time, brothers and sisters. Listen good.
+*[[27:39](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=1659s)]* Now, what did this white man do during the time of the 1800s? Jumping up in time, brothers and sisters. Listen good.
 
-**[Revelation 22:19](/bible/revelation/22#v19)**  *[[28:03](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=1683s)]*
+**[Revelation 22:19](/bible/revelation/22#v19)**  *[[27:53](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=1673s)]*
 
 > <sup>[19](/bible/revelation/22#v19)</sup> And if any man shall take away from the words of the book of this prophecy, God shall take away his part out of the book of life, and out of the holy city, and from the things which are written in this book.
 
@@ -118,7 +118,7 @@ Reading from *In the Pillory, the tale of the Borgia pope in nine crowded chapte
 
 <div class="reading">
 
-Reading from On-screen: Parts of the Holy Bible selected for the use of the Negro slaves · read by Captain Uri  *[[28:12](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=1692s)]*
+Reading from On-screen: Parts of the Holy Bible selected for the use of the Negro slaves · read by Captain Uri  *[[28:35](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=1715s)]*
 
 > Parts of the Holy Bible selected for the use of the Negro slaves in the British West India Islands. London law in Gilbert 1808.
 
@@ -129,7 +129,7 @@ Reading from On-screen: Parts of the Holy Bible selected for the use of the Negr
 
 <div class="reading">
 
-Reading from On-screen: ChatGPT answer on the 1807 slave Bible · read by Captain Uri  *[[29:11](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=1751s)]*
+Reading from On-screen: ChatGPT answer on the 1807 slave Bible · read by Captain Uri  *[[29:33](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=1773s)]*
 
 > The 1807 slave Bible, Parts of the Holy Bible selected for the use of the Negro slaves in the British West India Islands, omitted about 90% of the Old Testament and 50% of the New Testament, dropping 1,189 standard chapters down to 232 to remove themes of freedom and rebellion.
 
@@ -182,7 +182,7 @@ Reading from On-screen: ChatGPT answer on the 1807 slave Bible · read by Captai
 
 <div class="reading">
 
-Reading from On-screen: ChatGPT answer on Ebony magazine, March 1969, "The Quest for a Black Christ" · read by Captain Uri  *[[36:20](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=2180s)]*
+Reading from On-screen: ChatGPT answer on Ebony magazine, March 1969, "The Quest for a Black Christ" · read by Captain Uri  *[[37:01](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=2221s)]*
 
 
 
@@ -211,7 +211,7 @@ Reading from On-screen: ChatGPT answer on Ebony magazine, March 1969, "The Quest
 
 *[[41:59](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=2519s)]* Here's the go-to scripture when they say it's his message, not his color, that's important. This is the go-to scripture.
 
-**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[42:10](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=2530s)]*
+**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[42:12](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=2532s)]*
 
 > <sup>[4](/bible/2-corinthians/11#v4)</sup> For if he that cometh preacheth another Jesus, whom we have not preached, or if ye receive another spirit, which ye have not received, or another gospel, which ye have not accepted, ye might well bear with him.
 
@@ -224,7 +224,7 @@ Reading from On-screen: ChatGPT answer on Ebony magazine, March 1969, "The Quest
 - Ye might well bear with him: We bear with you by correcting you with the scriptures. Everybody got that?
 
 
-**[Galatians 1:6-9](/bible/galatians/1#v6)**  *[[43:39](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=2619s)]*
+**[Galatians 1:6-9](/bible/galatians/1#v6)**  *[[43:47](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=2627s)]*
 
 > <sup>[6](/bible/galatians/1#v6)</sup> I marvel that ye are so soon removed from him that called you into the grace of Christ unto another gospel:
 
@@ -257,9 +257,9 @@ Reading from On-screen: ChatGPT answer on Ebony magazine, March 1969, "The Quest
 
 *[[46:53](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=2813s)]* You have to consciously sit down with them and break the lies. Even if they say they don't teach them that, it's already in them. They're already dipped, battered, fried in that damn lie. You got to break that head open and get that false image out of there.
 
-*[[47:18](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=2838s)]* I remember there's a pastor on there and I asked him, I said, 'You believe Jesus is white?' 'No, sir. Jesus is black. I know that. I teach church that.' I said, 'Really? You celebrate Easter?' He says, 'No, sir.' I said, 'What about Christmas?' He said, 'No, sir.' So I said, 'What's your name again?' He gave me the name and we Googled it. Sure enough, his Instagram: white Jesus, Easter, Christmas. They just lie, lie, lie. They can't help it.
+*[[47:21](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=2841s)]* I remember there's a pastor on there and I asked him, I said, 'You believe Jesus is white?' 'No, sir. Jesus is black. I know that. I teach church that.' I said, 'Really? You celebrate Easter?' He says, 'No, sir.' I said, 'What about Christmas?' He said, 'No, sir.' So I said, 'What's your name again?' He gave me the name and we Googled it. Sure enough, his Instagram: white Jesus, Easter, Christmas. They just lie, lie, lie. They can't help it.
 
-**[Proverbs 14:5](/bible/proverbs/14#v5)**  *[[47:50](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=2870s)]*
+**[Proverbs 14:5](/bible/proverbs/14#v5)**  *[[47:52](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=2872s)]*
 
 > <sup>[5](/bible/proverbs/14#v5)</sup> A faithful witness will not lie: but a false witness will utter lies.
 
@@ -268,9 +268,9 @@ Reading from On-screen: ChatGPT answer on Ebony magazine, March 1969, "The Quest
 - But a false witness will utter lies: But a liar will utter lies. That's that false witness.
 
 
-*[[48:05](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=2885s)]* I'm going to give you an example of lies. Now, we know that one about Christ. We always go to that. But I'm going to go to Abraham now.
+*[[48:08](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=2888s)]* I'm going to give you an example of lies. Now, we know that one about Christ. We always go to that. But I'm going to go to Abraham now.
 
-**[Genesis 12:1-3](/bible/genesis/12#v1)**  *[[48:45](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=2925s)]*
+**[Genesis 12:1-3](/bible/genesis/12#v1)**  *[[48:26](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=2906s)]*
 
 > <sup>[1](/bible/genesis/12#v1)</sup> Now the Lord had said unto Abram, Get thee out of thy country, and from thy kindred, and from thy father’s house, unto a land that I will shew thee:
 >
@@ -317,7 +317,7 @@ Reading from On-screen: ChatGPT answer on Ebony magazine, March 1969, "The Quest
 
 <div class="reading">
 
-Reading from *Chosen People from the Caucasus* by Michael Bradley, p. 197  *[[1:04:10](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=3850s)]*
+Reading from *Chosen People from the Caucasus* by Michael Bradley, p. 197  *[[1:05:08](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=3908s)]*
 
 
 
@@ -362,9 +362,9 @@ Reading from *Chosen People from the Caucasus* by Michael Bradley, p. 197  *[[1:
 </div>
 
 
-*[[1:12:40](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=4360s)]* So, what are we going to do now? Christianity teaches us self-hate. It does. Modern day Judaism teaches us self-hate, meaning we're always on the bottom. They will never say hate yourself. They don't say that. But by the images of a European, a Caucasian Jesus, a white god, all that foolishness, it leads to self-hate. It teaches us to be blind to the truth.
+*[[1:12:43](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=4363s)]* So, what are we going to do now? Christianity teaches us self-hate. It does. Modern day Judaism teaches us self-hate, meaning we're always on the bottom. They will never say hate yourself. They don't say that. But by the images of a European, a Caucasian Jesus, a white god, all that foolishness, it leads to self-hate. It teaches us to be blind to the truth.
 
-**[Isaiah 59:10](/bible/isaiah/59#v10)**  *[[1:13:26](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=4406s)]*
+**[Isaiah 59:10](/bible/isaiah/59#v10)**  *[[1:13:28](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=4408s)]*
 
 > <sup>[10](/bible/isaiah/59#v10)</sup> We grope for the wall like the blind, and we grope as if we had no eyes: we stumble at noonday as in the night; we are in desolate places as dead men.
 
@@ -377,7 +377,7 @@ Reading from *Chosen People from the Caucasus* by Michael Bradley, p. 197  *[[1:
 - We are in desolate places as dead men: God said we're like dead men. That's why, like we said earlier, our people are a shell of a man. To be a shell of a man, you are a dead man. You are the walking dead. You have no purpose in life but to serve, to cowtow, bow down, and kiss the feet of your oppressor. You're not a man.
 
 
-**[Isaiah 59:11-13](/bible/isaiah/59#v11)**  *[[1:14:10](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=4450s)]*
+**[Isaiah 59:11-13](/bible/isaiah/59#v11)**  *[[1:14:50](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=4490s)]*
 
 > <sup>[11](/bible/isaiah/59#v11)</sup> We roar all like bears, and mourn sore like doves: we look for judgment, but there is none; for salvation, but it is far off from us.
 
@@ -404,7 +404,7 @@ Reading from *Chosen People from the Caucasus* by Michael Bradley, p. 197  *[[1:
 - Conceiving and uttering from the heart words of falsehood: Jesus is white, God is white, or they have no color. 'God don't see color. In fact, my brother, there's no color in heaven.' Really? God created all this with color and there's no color in heaven.
 
 
-**[Revelation 4:2-4](/bible/revelation/4#v2)**  *[[1:16:32](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=4592s)]*
+**[Revelation 4:2-4](/bible/revelation/4#v2)**  *[[1:17:10](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=4630s)]*
 
 > <sup>[2](/bible/revelation/4#v2)</sup> And immediately I was in the spirit: and, behold, a throne was set in heaven, and one sat on the throne.
 
@@ -423,7 +423,7 @@ Reading from *Chosen People from the Caucasus* by Michael Bradley, p. 197  *[[1:
 - Clothed in white raiment; and they had on their heads crowns of gold: So Christians don't know what the hell they're talking about.
 
 
-**[Isaiah 59:13](/bible/isaiah/59#v13)**  *[[1:18:13](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=4693s)]*
+**[Isaiah 59:13](/bible/isaiah/59#v13)**  *[[1:18:24](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=4704s)]*
 
 > <sup>[13](/bible/isaiah/59#v13)</sup> In transgressing and lying against the Lord, and departing away from our God, speaking oppression and revolt, conceiving and uttering from the heart words of falsehood.
 
@@ -436,7 +436,7 @@ Reading from *Chosen People from the Caucasus* by Michael Bradley, p. 197  *[[1:
 
 <div class="reading">
 
-Reading from On-screen: definition of "cuck" · read by Captain Uri  *[[1:24:47](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5087s)]*
+Reading from On-screen: definition of "cuck" · read by Captain Uri  *[[1:25:25](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5125s)]*
 
 
 
@@ -449,14 +449,14 @@ Reading from On-screen: definition of "cuck" · read by Captain Uri  *[[1:24:47]
 </div>
 
 
-**[1 Maccabees 11:21](/bible/1-maccabees/11#v21)**  *[[1:26:36](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5196s)]*
+**[1 Maccabees 11:21](/bible/1-maccabees/11#v21)**  *[[1:26:47](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5207s)]*
 
 > <sup>[21](/bible/1-maccabees/11#v21)</sup> Then certain ungodly persons, who hated their own people, went unto the king, and told him that Jonathan besieged the tower.
 
 - Then certain ungodly persons, who hated their own people, went unto the king, and told him that Jonathan besieged the tower: So you see it says certain ungodly people that hated their own people. That's what we got today. Things have not changed from the time of the Greeks. You've always had a remnant of our people who hate themselves.
 
 
-**[1 Maccabees 1:11](/bible/1-maccabees/1#v11)**  *[[1:26:36](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5196s)]*
+**[1 Maccabees 1:11](/bible/1-maccabees/1#v11)**  *[[1:27:22](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5242s)]*
 
 > <sup>[11](/bible/1-maccabees/1#v11)</sup> In those days went there out of Israel wicked men, who persuaded many, saying, Let us go and make a covenant with the heathen that are round about us: for since we departed from them we have had much sorrow.
 
@@ -469,7 +469,7 @@ Reading from On-screen: definition of "cuck" · read by Captain Uri  *[[1:24:47]
 - We have had much sorrow: See, we left too early. The white man left us too early.
 
 
-**[Psalms 44:15-16](/bible/psalms/44#v15)**  *[[1:27:34](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5254s)]*
+**[Psalms 44:15-16](/bible/psalms/44#v15)**  *[[1:28:18](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5298s)]*
 
 > <sup>[15](/bible/psalms/44#v15)</sup> My confusion is continually before me, and the shame of my face hath covered me,
 
@@ -478,7 +478,7 @@ Reading from On-screen: definition of "cuck" · read by Captain Uri  *[[1:24:47]
 > <sup>[16](/bible/psalms/44#v16)</sup> For the voice of him that reproacheth and blasphemeth; by reason of the enemy and avenger.
 
 
-**[Daniel 9:7](/bible/daniel/9#v7)**  *[[1:28:24](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5304s)]*
+**[Daniel 9:7](/bible/daniel/9#v7)**  *[[1:29:25](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5365s)]*
 
 > <sup>[7](/bible/daniel/9#v7)</sup> O Lord, righteousness belongeth unto thee, but unto us confusion of faces, as at this day; to the men of Judah, and to the inhabitants of Jerusalem, and unto all Israel, that are near, and that are far off, through all the countries whither thou hast driven them, because of their trespass that they have trespassed against thee.
 
@@ -497,11 +497,11 @@ Reading from On-screen: definition of "cuck" · read by Captain Uri  *[[1:24:47]
 
 *[[1:30:49](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5449s)]* **Daniel 10:5-6** — When they say people have made God out of color, that's all Daniel 7:9, Daniel 10:5 and 6, there's color attributed to God. We just read Revelation 4:2 and 3, color, the jasper stone and the sardine stone, attributing color to God. But that's evil to them. That is evil to these dumb evil cucks.
 
-*[[1:33:53](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5633s)]* **In The News: Video of a prayer to Satan given as the invocation at a city council meeting, with a commentator reacting** — So the black church believes that their god is the white man's god. But let me tell you something: when the white man talks about Jesus, God, Jehovah, and all that, it is not the God of Abraham, Isaac, and Jacob in the Holy Bible. It's not. Let's just tell the truth.' See, y'all thought following the white man's God is the same God of the Bible. It's not. It's not at all.
+*[[1:33:56](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5636s)]* **In The News: Video of a prayer to Satan given as the invocation at a city council meeting, with a commentator reacting** — So the black church believes that their god is the white man's god. But let me tell you something: when the white man talks about Jesus, God, Jehovah, and all that, it is not the God of Abraham, Isaac, and Jacob in the Holy Bible. It's not. Let's just tell the truth.' See, y'all thought following the white man's God is the same God of the Bible. It's not. It's not at all.
 
 <div class="reading">
 
-Reading from On-screen: the KKK and Christianity · read by Captain Uri  *[[1:35:13](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5713s)]*
+Reading from On-screen: the KKK and Christianity · read by Captain Uri  *[[1:35:55](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5755s)]*
 
 
 
@@ -514,7 +514,7 @@ Reading from On-screen: the KKK and Christianity · read by Captain Uri  *[[1:35
 
 *[[1:36:25](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5785s)]* This is why it's paramount. All we can do is warn our people. We can't force them to leave the gut of religion. Cuz if they don't believe what God says, they ain't going to believe us.
 
-**[Revelation 18:4](/bible/revelation/18#v4)**  *[[1:36:38](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5798s)]*
+**[Revelation 18:4](/bible/revelation/18#v4)**  *[[1:36:36](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5796s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
@@ -527,9 +527,9 @@ Reading from On-screen: the KKK and Christianity · read by Captain Uri  *[[1:35
     Babylon the great is fallen: Come out of her Babylon. Come out of Babylon. My people: So God's people is in Babylon. That's talking about us. So come out of her ways, her politics, her religion. Come out of it all. That ye be not partakers of her sins: Don't be partakers of her sins. And that ye receive not of her plagues: And that you don't receive the destruction that's coming.
 
 
-*[[1:37:38](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5858s)]* The apostle Paul said the same thing the apostle John said. Watch this.
+*[[1:37:40](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5860s)]* The apostle Paul said the same thing the apostle John said. Watch this.
 
-**[2 Corinthians 6:17-18](/bible/2-corinthians/6#v17)**  *[[1:37:47](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5867s)]*
+**[2 Corinthians 6:17-18](/bible/2-corinthians/6#v17)**  *[[1:37:49](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=5869s)]*
 
 > <sup>[17](/bible/2-corinthians/6#v17)</sup> Wherefore come out from among them, and be ye separate, saith the Lord, and touch not the unclean thing; and I will receive you,
 
@@ -560,7 +560,7 @@ Reading from On-screen: the KKK and Christianity · read by Captain Uri  *[[1:35
     Cuz we have to sever from the father, Satan, and let God be our father. That's why he says separate from them. Cuz right now, we've made the white man our father. The woman is the 12 tribes of Israel. Two wings of a great eagle: A great escape from the destruction of Herod coming in and destroying us. Caesar Titus in 70 AD. That she might fly into the wilderness: Wilderness is Africa. That's where we fled into. Into her place: Into her place is America. Primarily Babylon the great. Where she is nourished: Where she is nourished by who? From the face of the serpent: So the serpent is our father. The Lord has said, 'Separate from that father and let me be a father unto you.' Separate yourselves from Satan.
 
 
-**[Joshua 24:20](/bible/joshua/24#v20)**  *[[1:40:41](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6041s)]*
+**[Joshua 24:20](/bible/joshua/24#v20)**  *[[1:40:52](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6052s)]*
 
 > <sup>[20](/bible/joshua/24#v20)</sup> If ye forsake the Lord, and serve strange gods, then he will turn and do you hurt, and consume you, after that he hath done you good.
 
@@ -571,7 +571,7 @@ Reading from On-screen: the KKK and Christianity · read by Captain Uri  *[[1:35
 - And consume you, after that he hath done you good: Because he gave us the promised land, and after the promised land we said, you know what, we want to be like the other nations. Now today we say we want to worship the white man's god. In fact, we want to worship the white man, because he is our god.
 
 
-**[Psalms 44:20-21](/bible/psalms/44#v20)**  *[[1:41:28](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6088s)]*
+**[Psalms 44:20-21](/bible/psalms/44#v20)**  *[[1:41:42](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6102s)]*
 
 > <sup>[20](/bible/psalms/44#v20)</sup> If we have forgotten the name of our God, or stretched out our hands to a strange god;
 
@@ -584,7 +584,7 @@ Reading from On-screen: the KKK and Christianity · read by Captain Uri  *[[1:35
 - Shall not God search this out? for he knoweth the secrets of the heart: See that? Stretch out our hands to a strange god. This a god that does not even favor you, that does not look like you. That's a strange god.
 
 
-**[Psalms 81:9](/bible/psalms/81#v9)**  *[[1:42:16](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6136s)]*
+**[Psalms 81:9](/bible/psalms/81#v9)**  *[[1:42:40](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6160s)]*
 
 > <sup>[9](/bible/psalms/81#v9)</sup> There shall no strange god be in thee; neither shalt thou worship any strange god.
 
@@ -595,7 +595,7 @@ Reading from On-screen: the KKK and Christianity · read by Captain Uri  *[[1:35
 
 *[[1:43:10](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6190s)]* **In The News: ABC News report: Vox Booker, a black man pinned against a tree at Lake Monroe near Bloomington, Indiana, while white men called to get a noose** — This is a few years ago, but it's still paramount for today. Y'all see the black man? They got him bent over. Y'all see him right with his body around the tree right there. And guess what, with that brother right there, he give credit to his white friends for saving, not the Lord. He gave credit to the white man for saving him. There's no scripture you could help them with. They love the white man. He don't want to hear nothing the Bible got to say. He loved the white man too much.
 
-**[Psalms 38:12](/bible/psalms/38#v12)**  *[[1:45:32](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6332s)]*
+**[Psalms 38:12](/bible/psalms/38#v12)**  *[[1:45:58](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6358s)]*
 
 > <sup>[12](/bible/psalms/38#v12)</sup> They also that seek after my life lay snares for me: and they that seek my hurt speak mischievous things, and imagine deceits all the day long.
 
@@ -604,7 +604,7 @@ Reading from On-screen: the KKK and Christianity · read by Captain Uri  *[[1:35
 - And they that seek my hurt speak mischievous things, and imagine deceits all the day long: Mischievous. Call that dude … 28 times. And tried to lynch him. You can't make this stuff up.
 
 
-**[Psalms 54:3](/bible/psalms/54#v3)**  *[[1:46:15](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6375s)]*
+**[Psalms 54:3](/bible/psalms/54#v3)**  *[[1:46:32](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6392s)]*
 
 > <sup>[3](/bible/psalms/54#v3)</sup> For strangers are risen up against me, and oppressors seek after my soul: they have not set God before them. Selah.
 
@@ -615,7 +615,7 @@ Reading from On-screen: the KKK and Christianity · read by Captain Uri  *[[1:35
 - They have not set God before them. Selah: Selah meaning it is true.
 
 
-**[Psalms 56:6](/bible/psalms/56#v6)**  *[[1:46:15](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6375s)]*
+**[Psalms 56:6](/bible/psalms/56#v6)**  *[[1:46:52](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6412s)]*
 
 > <sup>[6](/bible/psalms/56#v6)</sup> They gather themselves together, they hide themselves, they mark my steps, when they wait for my soul.
 
@@ -628,7 +628,7 @@ Reading from On-screen: the KKK and Christianity · read by Captain Uri  *[[1:35
 - When they wait for my soul: When they wait for your soul. They said, 'Where's he going?' They watch you.
 
 
-**[Psalms 140:1-5](/bible/psalms/140#v1)**  *[[1:46:59](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6419s)]*
+**[Psalms 140:1-5](/bible/psalms/140#v1)**  *[[1:47:34](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6454s)]*
 
 > <sup>[1](/bible/psalms/140#v1)</sup> Deliver me, O Lord, from the evil man: preserve me from the violent man;
 
@@ -657,7 +657,7 @@ Reading from On-screen: the KKK and Christianity · read by Captain Uri  *[[1:35
 
 <div class="reading">
 
-Reading from On-screen: NBC News on the 2016 US bombings, and a search on President Trump's strikes · read by Captain Uri  *[[1:50:22](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6622s)]*
+Reading from On-screen: NBC News on the 2016 US bombings, and a search on President Trump's strikes · read by Captain Uri  *[[1:50:27](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6627s)]*
 
 > US bombed Iraq, Syria, Pakistan, Afghanistan, Libya, Yemen, Somalia in 2016.
 
@@ -682,7 +682,7 @@ Reading from On-screen: NBC News on the 2016 US bombings, and a search on Presid
 </div>
 
 
-**[Psalms 35:3-9](/bible/psalms/35#v3)**  *[[1:53:04](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6784s)]*
+**[Psalms 35:3-9](/bible/psalms/35#v3)**  *[[1:53:47](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=6827s)]*
 
 > <sup>[3](/bible/psalms/35#v3)</sup> Draw out also the spear, and stop the way against them that persecute me: say unto my soul, I am thy salvation.
 >
@@ -725,7 +725,7 @@ Reading from On-screen: NBC News on the 2016 US bombings, and a search on Presid
 - And my soul shall be joyful in the Lord: it shall rejoice in his salvation: We ain't supposed to be sad when we see destruction of the enemy. Where did y'all get that from? We supposed to praise the Lord when we see the destruction of our enemies. We supposed to stomp our feet and do a jig.
 
 
-*[[1:57:25](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=7045s)]* **In The News: Video monologue: "You people, you're not a race. You are a virus"** — I love this video. That's some good stuff right there.
+*[[1:57:27](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=7047s)]* **In The News: Video monologue: "You people, you're not a race. You are a virus"** — I love this video. That's some good stuff right there.
 
 **[Habakkuk 3:1-2](/bible/habakkuk/3#v1)**  *[[1:59:06](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=7146s)]*
 
@@ -750,7 +750,7 @@ Reading from On-screen: NBC News on the 2016 US bombings, and a search on Presid
 - In the midst of the years make known; in wrath remember mercy: In the midst of the years, make known your word. But then it says, 'In wrath, remember mercy.' Mercy upon us.
 
 
-**[Habakkuk 3:3-5](/bible/habakkuk/3#v3)**  *[[2:00:46](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=7246s)]*
+**[Habakkuk 3:3-5](/bible/habakkuk/3#v3)**  *[[2:00:43](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=7243s)]*
 
 > <sup>[3](/bible/habakkuk/3#v3)</sup> God came from Teman, and the Holy One from mount Paran. Selah. His glory covered the heavens, and the earth was full of his praise.
 >
@@ -777,7 +777,7 @@ Reading from On-screen: NBC News on the 2016 US bombings, and a search on Presid
     Do you see how Christ is going to come back? It says, and fell with, what's that word, Yuri? Violence upon the multitude. Christ is going to fall with violence upon a multitude.
 
 
-**[Habakkuk 3:5-8](/bible/habakkuk/3#v5)**  *[[2:02:36](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=7356s)]*
+**[Habakkuk 3:5-8](/bible/habakkuk/3#v5)**  *[[2:03:08](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=7388s)]*
 
 > <sup>[5](/bible/habakkuk/3#v5)</sup> Before him went the pestilence, and burning coals went forth at his feet.
 >
@@ -814,7 +814,7 @@ Reading from On-screen: NBC News on the 2016 US bombings, and a search on Presid
 - Was thy wrath against the sea: The sea are races of people.
 
 
-**[Habakkuk 3:9-11](/bible/habakkuk/3#v9)**  *[[2:04:50](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=7490s)]*
+**[Habakkuk 3:9-11](/bible/habakkuk/3#v9)**  *[[2:05:28](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=7528s)]*
 
 > <sup>[9](/bible/habakkuk/3#v9)</sup> Thy bow was made quite naked, according to the oaths of the tribes, even thy word. Selah. Thou didst cleave the earth with rivers.
 
@@ -851,7 +851,7 @@ Reading from On-screen: NBC News on the 2016 US bombings, and a search on Presid
     What is he talking about? In the land of Babylon, weapons, missiles going to come and destroy.
 
 
-**[Habakkuk 3:12-13](/bible/habakkuk/3#v12)**  *[[2:07:57](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=7677s)]*
+**[Habakkuk 3:12-13](/bible/habakkuk/3#v12)**  *[[2:08:10](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=7690s)]*
 
 > <sup>[12](/bible/habakkuk/3#v12)</sup> Thou didst march through the land in indignation, thou didst thresh the heathen in anger.
 
@@ -864,7 +864,7 @@ Reading from On-screen: NBC News on the 2016 US bombings, and a search on Presid
 - Thou wentest forth for the salvation of thy people: I thought he was coming for the salvation of all races on the planet Earth.
 
 
-**[Habakkuk 3:13-14](/bible/habakkuk/3#v13)**  *[[2:08:45](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=7725s)]*
+**[Habakkuk 3:13-14](/bible/habakkuk/3#v13)**  *[[2:08:25](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=7705s)]*
 
 > <sup>[13](/bible/habakkuk/3#v13)</sup> Thou wentest forth for the salvation of thy people, even for salvation with thine anointed; thou woundedst the head out of the house of the wicked, by discovering the foundation unto the neck. Selah.
 
@@ -897,7 +897,7 @@ Reading from On-screen: NBC News on the 2016 US bombings, and a search on Presid
     So when the Bible talks about the poor, it's referring to the poor of Zion. That's what it's talking about.
 
 
-**[Psalms 64:2](/bible/psalms/64#v2)**  *[[2:11:44](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=7904s)]*
+**[Psalms 64:2](/bible/psalms/64#v2)**  *[[2:12:47](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=7967s)]*
 
 > <sup>[2](/bible/psalms/64#v2)</sup> Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity:
 
@@ -912,7 +912,7 @@ Reading from On-screen: NBC News on the 2016 US bombings, and a search on Presid
 
 *[[2:15:13](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=8113s)]* **In The News: Undercover series "The Lobby USA": the pro-Israel lobby, the Canary Mission blacklist and smears against supporters of Palestinian rights** — I'm showing you another example of secret counsel.
 
-**[Psalms 64:2-4](/bible/psalms/64#v2)**  *[[2:16:42](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=8202s)]*
+**[Psalms 64:2-4](/bible/psalms/64#v2)**  *[[2:16:45](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=8205s)]*
 
 > <sup>[2](/bible/psalms/64#v2)</sup> Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity:
 
@@ -927,7 +927,7 @@ Reading from On-screen: NBC News on the 2016 US bombings, and a search on Presid
 > <sup>[4](/bible/psalms/64#v4)</sup> That they may shoot in secret at the perfect: suddenly do they shoot at him, and fear not.
 
 
-**[Habakkuk 3:14-16](/bible/habakkuk/3#v14)**  *[[2:17:27](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=8247s)]*
+**[Habakkuk 3:14-16](/bible/habakkuk/3#v14)**  *[[2:17:45](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=8265s)]*
 
 > <sup>[14](/bible/habakkuk/3#v14)</sup> Thou didst strike through with his staves the head of his villages: they came out as a whirlwind to scatter me: their rejoicing was as to devour the poor secretly.
 
@@ -989,11 +989,11 @@ Reading from On-screen: NBC News on the 2016 US bombings, and a search on Presid
 - And he will make me to walk upon mine high places: He will make me walk upon mine high places. I mean all my enemies.
 
 
-*[[2:20:46](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=8446s)]* Christ will invade this world with his troops. The angels.
+*[[2:20:50](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=8450s)]* Christ will invade this world with his troops. The angels.
 
-*[[2:23:44](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=8624s)]* Now, April of last year, they banned IUIC from France.
+*[[2:23:34](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=8614s)]* Now, April of last year, they banned IUIC from France.
 
-**[Psalms 105:13-15](/bible/psalms/105#v13)**  *[[2:23:50](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=8630s)]*
+**[Psalms 105:13-15](/bible/psalms/105#v13)**  *[[2:23:52](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=8632s)]*
 
 > <sup>[13](/bible/psalms/105#v13)</sup> When they went from one nation to another, from one kingdom to another people;
 >
@@ -1032,7 +1032,7 @@ Reading from On-screen: definition of "enmity" · read by Captain Uri  *[[2:32:5
 </div>
 
 
-**[Romans 8:7-8](/bible/romans/8#v7)**  *[[2:33:10](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=9190s)]*
+**[Romans 8:7-8](/bible/romans/8#v7)**  *[[2:33:16](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=9196s)]*
 
 > <sup>[7](/bible/romans/8#v7)</sup> Because the carnal mind is enmity against God: for it is not subject to the law of God, neither indeed can be.
 
@@ -1049,7 +1049,7 @@ Reading from On-screen: definition of "enmity" · read by Captain Uri  *[[2:32:5
 - So then they that are in the flesh cannot please God: So then they that are in the flesh cannot please God.
 
 
-**[Romans 8:14-19](/bible/romans/8#v14)**  *[[2:33:59](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=9239s)]*
+**[Romans 8:14-19](/bible/romans/8#v14)**  *[[2:34:06](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=9246s)]*
 
 > <sup>[14](/bible/romans/8#v14)</sup> For as many as are led by the Spirit of God, they are the sons of God.
 
@@ -1096,7 +1096,7 @@ Reading from On-screen: definition of "enmity" · read by Captain Uri  *[[2:32:5
 - For the earnest expectation of the creature waiteth for the manifestation of the sons of God: Everybody's waiting for the manifestation of the sons of God, brother.
 
 
-**[Exodus 4:22](/bible/exodus/4#v22)**  *[[2:36:17](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=9377s)]*
+**[Exodus 4:22](/bible/exodus/4#v22)**  *[[2:36:32](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=9392s)]*
 
 > <sup>[22](/bible/exodus/4#v22)</sup> And thou shalt say unto Pharaoh, Thus saith the Lord, Israel is my son, even my firstborn:
 
@@ -1111,7 +1111,7 @@ Reading from On-screen: definition of "enmity" · read by Captain Uri  *[[2:32:5
     For whereas they would not believe any thing by reason of the enchantments: The Egyptians did not believe anything of the enchantments. Upon the destruction of the firstborn: Up until the destruction of the firstborn in Egypt. They acknowledged this people to be the sons of God: Only then did the Egyptians acknowledge that we are the sons of God.
 
 
-**[John 1:12](/bible/john/1#v12)**  *[[2:37:10](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=9430s)]*
+**[John 1:12](/bible/john/1#v12)**  *[[2:37:23](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=9443s)]*
 
 > <sup>[12](/bible/john/1#v12)</sup> But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name:
 
@@ -1120,7 +1120,7 @@ Reading from On-screen: definition of "enmity" · read by Captain Uri  *[[2:32:5
 - To them gave he power to become the sons of God: Gave he power to do what? To become the sons of God.
 
 
-**[John 10:33-35](/bible/john/10#v33)**  *[[2:37:10](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=9430s)]*
+**[John 10:33-35](/bible/john/10#v33)**  *[[2:37:47](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=9467s)]*
 
 > <sup>[33](/bible/john/10#v33)</sup> The Jews answered him, saying, For a good work we stone thee not; but for blasphemy; and because that thou, being a man, makest thyself God.
 
@@ -1141,7 +1141,7 @@ Reading from On-screen: definition of "enmity" · read by Captain Uri  *[[2:32:5
 - And the scripture cannot be broken: The scripture can't be changed, brothers and sisters.
 
 
-**[Psalms 82:1-8](/bible/psalms/82#v1)**  *[[2:38:03](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=9483s)]*
+**[Psalms 82:1-8](/bible/psalms/82#v1)**  *[[2:38:31](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=9511s)]*
 
 > <sup>[1](/bible/psalms/82#v1)</sup> God standeth in the congregation of the mighty; he judgeth among the gods.
 
@@ -1198,7 +1198,7 @@ Reading from On-screen: definition of "enmity" · read by Captain Uri  *[[2:32:5
 - For thou shalt inherit all nations: Meaning you going to make slaves of all nations.
 
 
-**[Philippians 2:15-16](/bible/philippians/2#v15)**  *[[2:40:10](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=9610s)]*
+**[Philippians 2:15-16](/bible/philippians/2#v15)**  *[[2:40:31](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=9631s)]*
 
 > <sup>[15](/bible/philippians/2#v15)</sup> That ye may be blameless and harmless, the sons of God, without rebuke, in the midst of a crooked and perverse nation, among whom ye shine as lights in the world;
 
@@ -1217,7 +1217,7 @@ Reading from On-screen: definition of "enmity" · read by Captain Uri  *[[2:32:5
 - That I may rejoice in the day of Christ: That I may rejoice in the day of Christ.
 
 
-**[1 John 3:1-2](/bible/1-john/3#v1)**  *[[2:40:55](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=9655s)]*
+**[1 John 3:1-2](/bible/1-john/3#v1)**  *[[2:41:13](https://www.youtube.com/watch?v=sBoGbQK5zMA&t=9673s)]*
 
 > <sup>[1](/bible/1-john/3#v1)</sup> Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: therefore the world knoweth us not, because it knew him not.
 

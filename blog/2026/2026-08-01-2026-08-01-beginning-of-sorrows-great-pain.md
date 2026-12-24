@@ -43,7 +43,7 @@ The surge at Ceuta:
 
 ## Scriptures Opened
 
-**[Deuteronomy 28:60-61](/bible/deuteronomy/28#v60)**  *[[30:42](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=1842s)]*
+**[Deuteronomy 28:60-61](/bible/deuteronomy/28#v60)**  *[[30:52](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=1852s)]*
 
 > <sup>[60](/bible/deuteronomy/28#v60)</sup> Moreover he will bring upon thee all the diseases of Egypt, which thou wast afraid of; and they shall cleave unto thee.
 >
@@ -53,7 +53,7 @@ The surge at Ceuta:
 - Also every sickness, and every plague, which is not written in the book of this law. What sickness and plague is that? If it is not written in the law and our forefathers never knew about it back then, it means it is something new, something that was going to be created. He is talking about man-made sicknesses and plagues.
 - Like what? Like Ebola, like HIV and AIDS, like the coronavirus. All of those things came through gain of function research; a lot of these diseases were created by Edom. To do what? To kill us, to destroy us. Them will the Lord bring upon thee, until thou be destroyed. That is a curse the Lord said would fall upon us.
 
-**[Matthew 16:1-3](/bible/matthew/16#v1)**  *[[33:10](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=1990s)]*
+**[Matthew 16:1-3](/bible/matthew/16#v1)**  *[[33:30](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=2010s)]*
 
 > <sup>[1](/bible/matthew/16#v1)</sup> The Pharisees also with the Sadducees came, and tempting desired him that he would shew them a sign from heaven.
 >
@@ -64,7 +64,7 @@ The surge at Ceuta:
 - When did the beginning of sorrows start? Christ told the Pharisees and Sadducees: when it is evening, ye say it will be fair weather, for the sky is red; and in the morning, foul weather today, for the sky is red and lowring. You go outside, look at the sky, and you can tell it is going to rain today.
 - O ye hypocrites, ye can discern the face of the sky; but can ye not discern the signs of the times? We must be able to discern the signs of the times. The Most High gave us signs to look for so we would know what time we are living in. If you are able to look at the signs of the sky and read them, you should be able to watch the signs of the time and read that also.
 
-**[2 Esdras 9:1-8](/bible/2-esdras/9#v1)**  *[[35:41](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=2141s)]*
+**[2 Esdras 9:1-8](/bible/2-esdras/9#v1)**  *[[35:48](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=2148s)]*
 
 > <sup>[1](/bible/2-esdras/9#v1)</sup> He answered me then, and said, Measure thou the time diligently in itself: and when thou seest part of the signs past, which I have told thee before,
 
@@ -90,13 +90,13 @@ The surge at Ceuta:
 
 > <sup>[8](/bible/2-esdras/9#v8)</sup> Shall be preserved from the said perils, and shall see my salvation in my land, and within my borders: for I have sanctified them for me from the beginning.
 
-**[Genesis 15:13](/bible/genesis/15#v13)**  *[[42:42](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=2562s)]*
+**[Genesis 15:13](/bible/genesis/15#v13)**  *[[42:51](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=2571s)]*
 
 > <sup>[13](/bible/genesis/15#v13)</sup> And he said unto Abram, Know of a surety that thy seed shall be a stranger in a land that is not theirs, and shall serve them; and they shall afflict them four hundred years;
 
 - The Lord told Abram: know of a surety that thy seed shall be a stranger in a land that is not theirs, and shall serve them; and they shall afflict them four hundred years. How long did the prophecy say we would be in Egypt, serving the Egyptians? Four hundred years.
 
-**[Exodus 12:40-41](/bible/exodus/12#v40)**  *[[43:29](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=2609s)]*
+**[Exodus 12:40-41](/bible/exodus/12#v40)**  *[[43:34](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=2614s)]*
 
 > <sup>[40](/bible/exodus/12#v40)</sup> Now the sojourning of the children of Israel, who dwelt in Egypt, was four hundred and thirty years.
 >
@@ -113,7 +113,7 @@ The surge at Ceuta:
 - When the Lord came unto Moses he said, I am the God of Abraham, the God of Isaac, and the God of Jacob. And the Lord said, I have surely seen the affliction of my people which are in Egypt, and have heard their cry by reason of their taskmasters; for I know their sorrows.
 - So when we were in Egypt, God came down and saw what the Egyptians were doing to us. He heard their cry. He knew their sorrows. What was taking place? He was visiting us in Egypt, and he was making preparation to deliver us out of Egypt. After 400 years, the Lord came, saw our affliction, and started making preparation to deliver us from ancient Egypt.
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[46:59](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=2819s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[47:03](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=2823s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -145,7 +145,7 @@ The surge at Ceuta:
 
 > <sup>[11](/bible/2-esdras/15#v11)</sup> But I will bring them with a mighty hand and a stretched out arm, and smite Egypt with plagues, as before, and will destroy all the land thereof.
 
-**[Matthew 24:3-8](/bible/matthew/24#v3)**  *[[1:00:32](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=3632s)]*
+**[Matthew 24:3-8](/bible/matthew/24#v3)**  *[[1:00:38](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=3638s)]*
 
 - As he sat upon the mount of Olives, the disciples came unto him privately, saying, Tell us, when shall these things be? And what shall be the sign of thy coming, and of the end of the world? The end of the world meaning the destruction of the people that are ruling the earth today. Christ is going to explain what we have to look for.
 
@@ -199,7 +199,7 @@ The surge at Ceuta:
 >
 > <sup>[21](/bible/2-esdras/16#v21)</sup> Behold, victuals shall be so good cheap upon earth, that they shall think themselves to be in good case, and even then shall evils grow upon earth, sword, famine, and great confusion.
 
-**[Revelation 6:7-10](/bible/revelation/6#v7)**  *[[1:25:04](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=5104s)]*
+**[Revelation 6:7-10](/bible/revelation/6#v7)**  *[[1:25:33](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=5133s)]*
 
 - What seal are we living in? The seal we are living in is the fourth seal. When he opened the fourth seal: behold, a pale horse, and his name that sat on him was Death, and hell followed with him. And power was given unto them over the fourth part of the earth. The fourth part of the earth is talking about America.
 
@@ -219,7 +219,7 @@ The surge at Ceuta:
 >
 > <sup>[10](/bible/revelation/6#v10)</sup> And they cried with a loud voice, saying, How long, O Lord, holy and true, dost thou not judge and avenge our blood on them that dwell on the earth?
 
-**[Isaiah 14:3-11, 16-19](/bible/isaiah/14#v3)**  *[[1:31:47](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=5507s)]*
+**[Isaiah 14:3-11, 16-19](/bible/isaiah/14#v3)**  *[[1:32:03](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=5523s)]*
 
 > <sup>[3](/bible/isaiah/14#v3)</sup> And it shall come to pass in the day that the Lord shall give thee rest from thy sorrow, and from thy fear, and from the hard bondage wherein thou wast made to serve,
 >
@@ -258,14 +258,14 @@ The surge at Ceuta:
 - That opened not the house of his prisoners: we are his prisoners, and he will never let go. A lot of you think you are free; you are not free; you were never free.
 - All the kings of the nations lie in glory, every one in his own house: after this, every nation in its own land. But thou art cast out of thy grave like an abominable branch: this place will be destroyed and cast out.
 
-**[Jeremiah 51:7](/bible/jeremiah/51#v7)**  *[[1:42:51](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=6171s)]*
+**[Jeremiah 51:7](/bible/jeremiah/51#v7)**  *[[1:45:19](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=6319s)]*
 
 > <sup>[7](/bible/jeremiah/51#v7)</sup> Babylon hath been a golden cup in the Lord’s hand, that made all the earth drunken: the nations have drunken of her wine; therefore the nations are mad.
 
 - Babylon hath been a golden cup in the Lord's hand, that made all the earth drunken. America is that golden cup in the Lord's hand. The nations have drunken of her wine; therefore the nations are mad. Why are the nations mad? Because they drank of that wine, and that wine is going into oppression, affliction, war, judgment, death, famine, destruction, America dealing unjustly with all nations.
 - God used ancient Babylon to bring judgment on all the nations back then, including us. The same way the Lord used ancient Babylon, he is going to use America today, and America is going to bring death and destruction and judgment on all nations. And who is using America to do that? The Lord. Who is sending the plagues on the earth? The Lord. Remember, the Most High rules in the kingdom of men.
 
-**[Jeremiah 25:15-16](/bible/jeremiah/25#v15)**  *[[1:46:11](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=6371s)]*
+**[Jeremiah 25:15-16](/bible/jeremiah/25#v15)**  *[[1:46:17](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=6377s)]*
 
 > <sup>[15](/bible/jeremiah/25#v15)</sup> For thus saith the Lord God of Israel unto me; Take the wine cup of this fury at my hand, and cause all the nations, to whom I send thee, to drink it.
 >
@@ -274,7 +274,7 @@ The surge at Ceuta:
 - The Lord told Jeremiah, take the wine cup of this fury at my hand, and cause all the nations to whom I send thee to drink it. So when the Lord says Babylon has been a golden cup in his hand, that cup is going into the Lord's fury. It is going into the fourth seal: America bringing death, famine, and destruction on the earth.
 - And they shall drink, and be moved, and be mad, because of the sword that I will send among them. How did the Lord send the sword amongst all nations back then? He used Babylon. Babylon came and conquered Egypt; Babylon destroyed us; Babylon conquered all those lands. The same way God used ancient Babylon as his cup and as his sword to bring judgment on the whole earth, Mystery Babylon the great holds that golden cup today, and they are bringing forth the fury, death, and destruction on all nations. Their brothers in Europe are going to feel it too.
 
-**[Revelation 18:1-4](/bible/revelation/18#v1)**  *[[1:49:45](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=6585s)]*
+**[Revelation 18:1-4](/bible/revelation/18#v1)**  *[[1:49:54](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=6594s)]*
 
 - Babylon the great is fallen, is fallen, and is become the habitation of devils, and the hold of every foul spirit. This Babylon is talking about America, Mystery Babylon the great, the mother of harlots.
 
@@ -292,7 +292,7 @@ The surge at Ceuta:
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
-**[Micah 4:10](/bible/micah/4#v10)**  *[[2:03:47](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=7427s)]*
+**[Micah 4:10](/bible/micah/4#v10)**  *[[2:04:00](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=7440s)]*
 
 > <sup>[10](/bible/micah/4#v10)</sup> Be in pain, and labour to bring forth, O daughter of Zion, like a woman in travail: for now shalt thou go forth out of the city, and thou shalt dwell in the field, and thou shalt go even to Babylon; there shalt thou be delivered; there the Lord shall redeem thee from the hand of thine enemies.
 
@@ -301,7 +301,7 @@ The surge at Ceuta:
 - Be in pain, and labour to bring forth, O daughter of Zion, like a woman in travail. A woman in travail is bringing forth a baby: as the time gets closer, the pain increases, it gets stronger, and it comes closer together. Remember back in the day it would be a couple of years before some war popped off. After 2019, every year something crazy is happening; every month; matter of fact, every week.
 - For now shalt thou go forth out of the city, and thou shalt dwell in the field, and thou shalt go even to Babylon; there shalt thou be delivered. Right here in Babylon we are going to be delivered. The Lord is going to deliver us here in Babylon.
 
-**[2 Esdras 16:36-46](/bible/2-esdras/16#v36)**  *[[2:05:51](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=7551s)]*
+**[2 Esdras 16:36-46](/bible/2-esdras/16#v36)**  *[[2:06:02](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=7562s)]*
 
 > <sup>[36](/bible/2-esdras/16#v36)</sup> Behold, the word of the Lord, receive it: believe not the gods of whom the Lord spake.
 >
@@ -337,7 +337,7 @@ The surge at Ceuta:
 
 > <sup>[46](/bible/2-esdras/16#v46)</sup> For strangers shall reap their fruits, and spoil their goods, overthrow their houses, and take their children captives, for in captivity and famine shall they get children.
 
-**[Jeremiah 51:8-9](/bible/jeremiah/51#v8)**  *[[2:13:32](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=8012s)]*
+**[Jeremiah 51:8-9](/bible/jeremiah/51#v8)**  *[[2:13:51](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=8031s)]*
 
 > <sup>[8](/bible/jeremiah/51#v8)</sup> Babylon is suddenly fallen and destroyed: howl for her; take balm for her pain, if so be she may be healed.
 
@@ -347,7 +347,7 @@ The surge at Ceuta:
 
 > <sup>[9](/bible/jeremiah/51#v9)</sup> We would have healed Babylon, but she is not healed: forsake her, and let us go every one into his own country: for her judgment reacheth unto heaven, and is lifted up even to the skies.
 
-**[Jeremiah 30:5-7](/bible/jeremiah/30#v5)**  *[[2:15:59](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=8159s)]*
+**[Jeremiah 30:5-7](/bible/jeremiah/30#v5)**  *[[2:16:12](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=8172s)]*
 
 > <sup>[5](/bible/jeremiah/30#v5)</sup> For thus saith the Lord; We have heard a voice of trembling, of fear, and not of peace.
 >
@@ -359,7 +359,7 @@ The surge at Ceuta:
 - Wherefore do I see every man with his hands on his loins, as a woman in travail, and all faces are turned into paleness? Everybody holding their stomach; everybody scared.
 - Alas! for that day is great, so that none is like it: it is even the time of Jacob's trouble. Jacob's trouble is coming; great pains are coming. Brothers and sisters, prepare your mind; prepare yourself for what is coming. That is what the Lord commands us to do.
 
-**[2 Esdras 15:15-24](/bible/2-esdras/15#v15)**  *[[2:17:49](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=8269s)]*
+**[2 Esdras 15:15-24](/bible/2-esdras/15#v15)**  *[[2:17:58](https://www.youtube.com/watch?v=6gzqYKSUmS4&t=8278s)]*
 
 > <sup>[15](/bible/2-esdras/15#v15)</sup> For the sword and their destruction draweth nigh, and one people shall stand up and fight against another, and swords in their hands.
 >

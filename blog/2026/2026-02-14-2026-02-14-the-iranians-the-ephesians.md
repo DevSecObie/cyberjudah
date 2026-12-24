@@ -25,7 +25,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "idolatry", "med
 
 <div class="reading">
 
-Reading from an on-screen entry on Little Satan  *[[12:50](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=770s)]*
+Reading from an on-screen entry on Little Satan  *[[12:52](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=772s)]*
 
 > Little Satan is an anti-Zionist derogatory epithet used especially by Iranian leaders for Israel. The mirror term for the United States is Great Satan.
 
@@ -33,7 +33,7 @@ Reading from an on-screen entry on Little Satan  *[[12:50](https://www.youtube.c
 
 </div>
 
-*[[13:13](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=793s)]* **In The News: Rallies marking 47 years since the Islamic Revolution, weeks after the regime killed thousands of protesters; the president apologizes for government failings and blames America and Europe for inciting the unrest.** — The riots came from economic turmoil the United States caused. Trump threatened to come over if Iran did not get it under control, when America was the one that destabilized it.
+*[[13:40](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=820s)]* **In The News: Rallies marking 47 years since the Islamic Revolution, weeks after the regime killed thousands of protesters; the president apologizes for government failings and blames America and Europe for inciting the unrest.** — The riots came from economic turmoil the United States caused. Trump threatened to come over if Iran did not get it under control, when America was the one that destabilized it.
 
 <div class="reading">
 
@@ -61,7 +61,7 @@ Reading from a wiki on the Iranian Revolution  *[[16:32](https://www.youtube.com
 
 *[[17:19](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=1039s)]* **In The News: A short on Operation Ajax: the 1953 CIA and MI6 coup that overthrew Prime Minister Mossadegh after he nationalized the Anglo-Persian Oil Company, reinstated the Shah, and handed 40 percent of Iran's oil to US companies.** — Nothing has changed: Trump just took the president of Venezuela and the oil.
 
-**[Daniel 11:39](/bible/daniel/11#v39)**  *[[20:49](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=1249s)]*
+**[Daniel 11:39](/bible/daniel/11#v39)**  *[[21:01](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=1261s)]*
 
 > <sup>[39](/bible/daniel/11#v39)</sup> Thus shall he do in the most strong holds with a strange god, whom he shall acknowledge and increase with glory: and he shall cause them to rule over many, and shall divide the land for gain.
 
@@ -88,7 +88,7 @@ Reading from an on-screen entry on the Iran hostage crisis  *[[22:21](https://ww
 
 <div class="reading">
 
-Reading from an on-screen entry on the Algiers Accords  *[[26:05](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=1565s)]*
+Reading from an on-screen entry on the Algiers Accords  *[[26:06](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=1566s)]*
 
 > The Algiers Accords, 1981. The Algiers Accords of January 19th, 1981 was a set of obligations and commitments undertaken independently by the United States and Iran to resolve the Iran hostage crisis, brokered by the Algerian government and signed in Algiers on January 19th, 1981. The crisis began …
 
@@ -98,7 +98,7 @@ Reading from an on-screen entry on the Algiers Accords  *[[26:05](https://www.yo
 
 *[[26:51](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=1611s)]* **In The News: A giant poster in Revolution Square, Tehran, warning the Trump administration: if you sow the wind, you will reap the whirlwind.** — Isaiah 21 opens with whirlwinds in the south passing through and calls on Media to besiege. The Iranians are speaking the Bible's own words because God made them say it.
 
-**[Isaiah 21:1-2](/bible/isaiah/21#v1)**  *[[27:40](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=1660s)]*
+**[Isaiah 21:1-2](/bible/isaiah/21#v1)**  *[[28:06](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=1686s)]*
 
 > <sup>[1](/bible/isaiah/21#v1)</sup> The burden of the desert of the sea. As whirlwinds in the south pass through; so it cometh from the desert, from a terrible land.
 >
@@ -111,7 +111,7 @@ Reading from an on-screen entry on the Algiers Accords  *[[26:05](https://www.yo
 - All the sighing thereof have I made to cease. The Medes were sighing three weeks ago under economic crisis with thousands put to death, but the day is coming when they reap the whirlwind on Babylon.
 
 
-**[Jeremiah 51:9-11](/bible/jeremiah/51#v9)**  *[[30:43](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=1843s)]*
+**[Jeremiah 51:9-11](/bible/jeremiah/51#v9)**  *[[31:13](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=1873s)]*
 
 > <sup>[9](/bible/jeremiah/51#v9)</sup> We would have healed Babylon, but she is not healed: forsake her, and let us go every one into his own country: for her judgment reacheth unto heaven, and is lifted up even to the skies.
 >
@@ -134,7 +134,7 @@ Reading from an on-screen entry on the Algiers Accords  *[[26:05](https://www.yo
 
 <div class="reading">
 
-Reading from a report on the death toll of the protests in Iran  *[[33:56](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=2036s)]*
+Reading from a report on the death toll of the protests in Iran  *[[33:58](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=2038s)]*
 
 > Staggering 33,000 Iran protesters killed in just two weeks as shock death toll from genocide revealed.
 
@@ -156,7 +156,7 @@ Reading from a report on the death toll of the protests in Iran  *[[33:56](https
 
 *[[35:26](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=2126s)]* **In The News: 2018 report on Trump withdrawing from the nuclear deal and imposing the highest level of sanctions: no US dollars, gold, steel, oil, shipping or banking; and a report from weeks ago of new Treasury sanctions on a shadow banking network.** — Seven or eight years of sanctions caused the uprising. America is not stopping, and Iran has a legitimate reason to be angry. That is why no silver or gold will buy them off.
 
-**[Isaiah 13:17-19](/bible/isaiah/13#v17)**  *[[39:59](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=2399s)]*
+**[Isaiah 13:17-19](/bible/isaiah/13#v17)**  *[[40:11](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=2411s)]*
 
 > <sup>[17](/bible/isaiah/13#v17)</sup> Behold, I will stir up the Medes against them, which shall not regard silver; and as for gold, they shall not delight in it.
 >
@@ -181,7 +181,7 @@ Reading from an on-screen entry on Media  *[[41:42](https://www.youtube.com/watc
 </div>
 
 
-**[Esther 1:1-3](/bible/esther/1#v1)**  *[[42:56](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=2576s)]*
+**[Esther 1:1-3](/bible/esther/1#v1)**  *[[43:11](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=2591s)]*
 
 > <sup>[1](/bible/esther/1#v1)</sup> Now it came to pass in the days of Ahasuerus, (this is Ahasuerus which reigned, from India even unto Ethiopia, over an hundred and seven and twenty provinces:)
 >
@@ -194,7 +194,7 @@ Reading from an on-screen entry on Media  *[[41:42](https://www.youtube.com/watc
 - The Lord put the spirit on Hadassah to be brave for her nation when Haman the Edomite tried to put Mordecai and the Israelites to death. Haman ended up hanged instead.
 
 
-**[Daniel 7:1-5](/bible/daniel/7#v1)**  *[[44:33](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=2673s)]*
+**[Daniel 7:1-5](/bible/daniel/7#v1)**  *[[44:44](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=2684s)]*
 
 > <sup>[1](/bible/daniel/7#v1)</sup> In the first year of Belshazzar king of Babylon Daniel had a dream and visions of his head upon his bed: then he wrote the dream, and told the sum of the matters.
 >
@@ -219,7 +219,7 @@ Reading from an on-screen entry on Media  *[[41:42](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from an on-screen entry on the Achaemenid Empire  *[[46:45](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=2805s)]*
+Reading from an on-screen entry on the Achaemenid Empire  *[[46:52](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=2812s)]*
 
 > The Achaemenid Empire. Old Persian … the empire or the kingdom, was an ancient Iranian empire founded by Cyrus the Great of the Achaemenid dynasty in 550 BC.
 
@@ -227,7 +227,7 @@ Reading from an on-screen entry on the Achaemenid Empire  *[[46:45](https://www.
 
 </div>
 
-**[Ezra 1:1-2](/bible/ezra/1#v1)**  *[[47:16](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=2836s)]*
+**[Ezra 1:1-2](/bible/ezra/1#v1)**  *[[47:28](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=2848s)]*
 
 > <sup>[1](/bible/ezra/1#v1)</sup> Now in the first year of Cyrus king of Persia, that the word of the Lord by the mouth of Jeremiah might be fulfilled, the Lord stirred up the spirit of Cyrus king of Persia, that he made a proclamation throughout all his kingdom, and put it also in writing, saying,
 >
@@ -248,7 +248,7 @@ Reading from an on-screen entry on the Achaemenid Empire  *[[46:45](https://www.
     Thus saith the Lord to his anointed, to Cyrus, whose right hand I have holden to subdue nations before him.
 
 
-**[2 Esdras 13:40-46](/bible/2-esdras/13#v40)**  *[[48:26](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=2906s)]*
+**[2 Esdras 13:40-46](/bible/2-esdras/13#v40)**  *[[49:10](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=2950s)]*
 
 > <sup>[40](/bible/2-esdras/13#v40)</sup> Those are the ten tribes, which were carried away prisoners out of their own land in the time of Osea the king, whom Salmanasar the king of Assyria led away captive, and he carried them over the waters, and so came they into another land.
 >
@@ -268,7 +268,7 @@ Reading from an on-screen entry on the Achaemenid Empire  *[[46:45](https://www.
 
 <div class="reading">
 
-Reading from the *Jewish Encyclopedia*, on Arzareth  *[[50:29](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=3029s)]*
+Reading from the *Jewish Encyclopedia*, on Arzareth  *[[50:33](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=3033s)]*
 
 > Arzareth: the name of the land beyond the great river, far away from the habitation of man, in the which the ten tribes of Israel will dwell, observing the laws of Moses until the time of the restoration, according to … Fourth Esdras … Columbus identified America with this land.
 
@@ -278,7 +278,7 @@ Reading from the *Jewish Encyclopedia*, on Arzareth  *[[50:29](https://www.youtu
 
 <div class="reading">
 
-Reading from an on-screen entry on Carmania  *[[51:26](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=3086s)]*
+Reading from an on-screen entry on Carmania  *[[51:27](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=3087s)]*
 
 > Carmania. Region east of Fars Province, approximately equivalent to modern Kerman.
 
@@ -287,7 +287,7 @@ Reading from an on-screen entry on Carmania  *[[51:26](https://www.youtube.com/w
 </div>
 
 
-**[2 Esdras 15:29-30](/bible/2-esdras/15#v29)**  *[[52:25](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=3145s)]*
+**[2 Esdras 15:29-30](/bible/2-esdras/15#v29)**  *[[52:29](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=3149s)]*
 
 > <sup>[29](/bible/2-esdras/15#v29)</sup> Where the nations of the dragons of Arabia shall come out with many chariots, and the multitude of them shall be carried as the wind upon earth, that all they which hear them may fear and tremble.
 >
@@ -298,7 +298,7 @@ Reading from an on-screen entry on Carmania  *[[51:26](https://www.youtube.com/w
 - The Assyrians conquered the northern kingdom and moved into our land, which is exactly what Esau has done with our land today. They are thieves and the Lord is against them.
 
 
-**[Ezekiel 35:2-11](/bible/ezekiel/35#v2)**  *[[53:31](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=3211s)]*
+**[Ezekiel 35:2-11](/bible/ezekiel/35#v2)**  *[[53:56](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=3236s)]*
 
 > <sup>[2](/bible/ezekiel/35#v2)</sup> Son of man, set thy face against mount Seir, and prophesy against it,
 >
@@ -347,7 +347,7 @@ Reading from an on-screen entry on Kerman  *[[56:36](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from an article, *When did Persia become Iran and why?*  *[[57:12](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=3432s)]*
+Reading from an article, *When did Persia become Iran and why?*  *[[57:24](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=3444s)]*
 
 > Why did the name Iran emerge? The name Iran had long been used, dating back to the Zoroastrians, 100 BC, along with other variations of the same, including Arya, literally land of the Aryans. Certainly by the 4th century AD the term Iran was being used in writing and literature, and some Western texts noted an internal preference for the name Iran by the 19th century. In the 1930s steps began to be taken by Reza Shah to formalize the change in name from Persia to Iran, and the request came into force in March 1935.
 
@@ -381,7 +381,7 @@ Reading from a news video on the Houthis and the burning of Baal idols, read off
 
 </div>
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:00:08](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=3608s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:00:42](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=3642s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -396,7 +396,7 @@ Reading from a news video on the Houthis and the burning of Baal idols, read off
     That day shall not come except there come a falling away first, and that man of sin be revealed, the son of perdition. The man of sin is being revealed now.
 
 
-**[Acts 7:43](/bible/acts/7#v43)**  *[[1:02:20](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=3740s)]*
+**[Acts 7:43](/bible/acts/7#v43)**  *[[1:02:56](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=3776s)]*
 
 > <sup>[43](/bible/acts/7#v43)</sup> Yea, ye took up the tabernacle of Moloch, and the star of your god Remphan, figures which ye made to worship them: and I will carry you away beyond Babylon.
 
@@ -409,11 +409,11 @@ Reading from a news video on the Houthis and the burning of Baal idols, read off
     Ye have borne the tabernacle of your Moloch and Chiun your images, the star of your god, which ye made to yourselves. It is idolatry. God never gave us that star; Solomon picked it up dabbling in witchcraft.
 
 
-*[[1:03:55](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=3835s)]* **In The News: The 1933 Chicago World's Fair 'Romance of a People' Jewish Day celebration with a bull's-head statue set aflame, and the giant mechanical bull at the 2022 Birmingham Commonwealth Games.** — America and Israel are Baal worshippers in the open. The same bull imagery shows up in the Marvel character Rintrah.
+*[[1:04:08](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=3848s)]* **In The News: The 1933 Chicago World's Fair 'Romance of a People' Jewish Day celebration with a bull's-head statue set aflame, and the giant mechanical bull at the 2022 Birmingham Commonwealth Games.** — America and Israel are Baal worshippers in the open. The same bull imagery shows up in the Marvel character Rintrah.
 
 <div class="reading">
 
-Reading from an on-screen definition of *bullheaded*  *[[1:07:12](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4032s)]*
+Reading from an on-screen definition of *bullheaded*  *[[1:07:16](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4036s)]*
 
 > And the term bullheaded is derived from Baal worship. Bullheaded: not willing to change an opinion, plan. Very stubborn in a foolish or annoying way. Stupidly stubborn, headstrong.
 
@@ -423,7 +423,7 @@ Reading from an on-screen definition of *bullheaded*  *[[1:07:12](https://www.yo
 
 <div class="reading">
 
-Reading from an on-screen definition of Baal  *[[1:07:50](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4070s)]*
+Reading from an on-screen definition of Baal  *[[1:07:52](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4072s)]*
 
 > Baal definition: Canaanite god of fertility. He is often portrayed as the god of storms, lightning, thunder, and rain. He was worshiped in horrible ways.
 
@@ -435,7 +435,7 @@ Reading from an on-screen definition of Baal  *[[1:07:50](https://www.youtube.co
 
 <div class="reading">
 
-Reading from an on-screen article, *The King of Demons*  *[[1:08:21](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4101s)]*
+Reading from an on-screen article, *The King of Demons*  *[[1:08:24](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4104s)]*
 
 > The king of demons. Baal and the worship thereof is coming back to light. Yet, I believe the reason we never really hear about Baal and Ashtoreth is because they have taken on so very many names over the ages.
 
@@ -443,7 +443,7 @@ Reading from an on-screen article, *The King of Demons*  *[[1:08:21](https://www
 
 </div>
 
-**[Judges 2:11-13](/bible/judges/2#v11)**  *[[1:08:43](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4123s)]*
+**[Judges 2:11-13](/bible/judges/2#v11)**  *[[1:08:53](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4133s)]*
 
 > <sup>[11](/bible/judges/2#v11)</sup> And the children of Israel did evil in the sight of the Lord, and served Baalim:
 >
@@ -466,7 +466,7 @@ Reading from an on-screen article, *The King of Demons*  *[[1:08:21](https://www
 
 *[[1:10:55](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4255s)]* **In The News: Thousands gather on a Rio beach six days ago to offer tributes to the Afro-Brazilian sea goddess Yemanja.** — Even in 2026 our people in the northern kingdom are still serving the devil, and then wonder why America starves out and destabilizes their countries.
 
-**[Sirach 3:26](/bible/sirach/3#v26)**  *[[1:12:25](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4345s)]*
+**[Sirach 3:26](/bible/sirach/3#v26)**  *[[1:12:55](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4375s)]*
 
 > <sup>[26](/bible/sirach/3#v26)</sup> A stubborn heart shall fare evil at the last; and he that loveth danger shall perish therein.
 
@@ -479,7 +479,7 @@ Reading from an on-screen article, *The King of Demons*  *[[1:08:21](https://www
     Bow down his neck while he is young, and beat him on the sides while he is a child, lest he wax stubborn. That is why the camp teaches God's laws without going left or right; we know we got here through stubbornness.
 
 
-**[Judges 2:19](/bible/judges/2#v19)**  *[[1:13:51](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4431s)]*
+**[Judges 2:19](/bible/judges/2#v19)**  *[[1:14:01](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4441s)]*
 
 > <sup>[19](/bible/judges/2#v19)</sup> And it came to pass, when the judge was dead, that they returned, and corrupted themselves more than their fathers, in following other gods to serve them, and to bow down unto them; they ceased not from their own doings, nor from their stubborn way.
 
@@ -498,7 +498,7 @@ Reading from an on-screen article, *The King of Demons*  *[[1:08:21](https://www
     Sorcerers and idolaters and all liars shall have their part in the lake which burneth with fire and brimstone. If you are stubborn and rebellious you are dabbling in the mystic arts whether you think so or not.
 
 
-**[Psalms 78:8-11](/bible/psalms/78#v8)**  *[[1:16:06](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4566s)]*
+**[Psalms 78:8-11](/bible/psalms/78#v8)**  *[[1:16:33](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4593s)]*
 
 > <sup>[8](/bible/psalms/78#v8)</sup> And might not be as their fathers, a stubborn and rebellious generation; a generation that set not their heart aright, and whose spirit was not stedfast with God.
 >
@@ -527,7 +527,7 @@ Reading from the twelve tribes chart  *[[1:18:28](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from *Ancient American Indians*, p. 30  *[[1:19:02](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4742s)]*
+Reading from *Ancient American Indians*, p. 30  *[[1:19:10](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4750s)]*
 
 > We are Sidonian Canaanites from the city of the merchant king. We are cast up on his distant island, a land of mountains, and embarks from Ezion-geber into the Red Sea. We voyaged with 10 ships and were at sea together for 2 years around Africa.
 
@@ -547,7 +547,7 @@ Reading from *Ancient American Indians*, p. 30  *[[1:19:02](https://www.youtube.
 
 </div>
 
-**[Deuteronomy 33:24-25](/bible/deuteronomy/33#v24)**  *[[1:20:36](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4836s)]*
+**[Deuteronomy 33:24-25](/bible/deuteronomy/33#v24)**  *[[1:20:42](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4842s)]*
 
 > <sup>[24](/bible/deuteronomy/33#v24)</sup> And of Asher he said, Let Asher be blessed with children; let him be acceptable to his brethren, and let him dip his foot in oil.
 >
@@ -572,7 +572,7 @@ Reading from an on-screen entry on Yemanja  *[[1:21:20](https://www.youtube.com/
 
 </div>
 
-**[Jeremiah 7:18](/bible/jeremiah/7#v18)**  *[[1:21:50](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4910s)]*
+**[Jeremiah 7:18](/bible/jeremiah/7#v18)**  *[[1:22:00](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4920s)]*
 
 > <sup>[18](/bible/jeremiah/7#v18)</sup> The children gather wood, and the fathers kindle the fire, and the women knead their dough, to make cakes to the queen of heaven, and to pour out drink offerings unto other gods, that they may provoke me to anger.
 
@@ -580,7 +580,7 @@ Reading from an on-screen entry on Yemanja  *[[1:21:20](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from *The Lost Tribes of Israel*, p. 593  *[[1:22:20](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4940s)]*
+Reading from *The Lost Tribes of Israel*, p. 593  *[[1:22:31](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4951s)]*
 
 > In line with the Israelite figures of Ajaka, Isaac, Arana, Jacob, and Azloo, Joash, the Yoruba name seems to be derived from Jeroboam,
 
@@ -594,7 +594,7 @@ Reading from *The Lost Tribes of Israel*, p. 593  *[[1:22:20](https://www.youtub
 
 <div class="reading">
 
-Reading from *The Lost Tribes, a Myth*, p. 30  *[[1:23:09](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=4989s)]*
+Reading from *The Lost Tribes, a Myth*, p. 30  *[[1:23:31](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=5011s)]*
 
 > These Yoruba Jews claimed that their ancestors were driven from oasis to oasis by Muslim persecution, not finding rest even when they reach Timbuktu. It suggests that these ancestors may have been of the Dagatans still scattered along the trade routes west of Timbuktu, or of the vanished Jewish kingdom of Kamuri, or of the later trading colony of Lambl. At present, they number about 2,000 people in 20 little villages and call themselves by the Hebrew name Bnai Ephraim.
 
@@ -607,7 +607,7 @@ Reading from *The Lost Tribes, a Myth*, p. 30  *[[1:23:09](https://www.youtube.c
 
 *[[1:24:40](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=5080s)]* **In The News: A lecturer announces a suppressed discovery: long before Columbus there were four major migrations of Blacks to the Americas, the latest 400 years before Columbus was born.** — Black nations coming to the Americas is documented history. The claim that the northern kingdom came over the Bering Strait is meant to discredit the fact that the Israelites are found, not lost.
 
-**[1 Kings 9:26](/bible/1-kings/9#v26)**  *[[1:26:11](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=5171s)]*
+**[1 Kings 9:26](/bible/1-kings/9#v26)**  *[[1:26:47](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=5207s)]*
 
 > <sup>[26](/bible/1-kings/9#v26)</sup> And king Solomon made a navy of ships in Ezion–geber, which is beside Eloth, on the shore of the Red sea, in the land of Edom.
 
@@ -615,7 +615,7 @@ Reading from *The Lost Tribes, a Myth*, p. 30  *[[1:23:09](https://www.youtube.c
 
 <div class="reading">
 
-Reading from *Lost Tribes and Promised Lands*, p. 364  *[[1:28:19](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=5299s)]*
+Reading from *Lost Tribes and Promised Lands*, p. 364  *[[1:28:30](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=5310s)]*
 
 > Blessed be the name of the Lord who has not made me an idolater, a barbarian, a negro, an Indian. When suddenly … stopped. Those Indians, he told himself, they are Hebrews.
 
@@ -628,9 +628,9 @@ Reading from *Lost Tribes and Promised Lands*, p. 364  *[[1:28:19](https://www.y
 </div>
 
 
-*[[1:29:32](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=5372s)]* **In The News: 'Black and Latin America: The Whitening Campaign' on blanqueamiento, the state policies in Brazil, Cuba, the Dominican Republic, Argentina, Mexico and Puerto Rico to breed out the Black population, with Brazil predicting Black Brazilians would disappear by 2012.** — This is what Edom wanted to do to Ephraim. Hosea calls Ephraim a cake not turned, white on top and brown underneath. The Lord knows who they are regardless of skin tone.
+*[[1:30:08](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=5408s)]* **In The News: 'Black and Latin America: The Whitening Campaign' on blanqueamiento, the state policies in Brazil, Cuba, the Dominican Republic, Argentina, Mexico and Puerto Rico to breed out the Black population, with Brazil predicting Black Brazilians would disappear by 2012.** — This is what Edom wanted to do to Ephraim. Hosea calls Ephraim a cake not turned, white on top and brown underneath. The Lord knows who they are regardless of skin tone.
 
-**[Hosea 7:8](/bible/hosea/7#v8)**  *[[1:33:40](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=5620s)]*
+**[Hosea 7:8](/bible/hosea/7#v8)**  *[[1:34:14](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=5654s)]*
 
 > <sup>[8](/bible/hosea/7#v8)</sup> Ephraim, he hath mixed himself among the people; Ephraim is a cake not turned.
 
@@ -647,7 +647,7 @@ Reading from *Lost Tribes and Promised Lands*, p. 364  *[[1:28:19](https://www.y
 
 *[[1:35:13](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=5713s)]* **In The News: Cuba's jet-fuel crisis: Mexico cancels oil shipments under US pressure, Russia reduces supply, Trump threatens tariffs and a naval blockade, and Cuba is reported to have days of fuel left.** — The curses follow us to the islands because of the idolatry. Strangling a nation's fuel and bank accounts to force surrender is the mark-of-the-beast method, and it is coming here too.
 
-**[Isaiah 14:12](/bible/isaiah/14#v12)**  *[[1:39:04](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=5944s)]*
+**[Isaiah 14:12](/bible/isaiah/14#v12)**  *[[1:39:24](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=5964s)]*
 
 > <sup>[12](/bible/isaiah/14#v12)</sup> How art thou fallen from heaven, O Lucifer, son of the morning! how art thou cut down to the ground, which didst weaken the nations!
 
@@ -664,11 +664,11 @@ Reading from *Lost Tribes and Promised Lands*, p. 364  *[[1:28:19](https://www.y
     Art not thou it that remainest of the four beasts, whom I made to reign in my world, that the end of their times might come through them? The fourth beast overcame all with much wicked oppression over the whole compass of the earth.
 
 
-*[[1:39:42](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=5982s)]* **In The News: Trump on Truth Social: no more oil or money going to Cuba, zero; and an earlier clip calling Venezuela and Colombia 'sick neighbors' and pressing Mexico on the cartels.** — It is the same playbook used on Iran. The fourth beast has power over the whole compass of the earth with much wicked oppression.
+*[[1:40:23](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=6023s)]* **In The News: Trump on Truth Social: no more oil or money going to Cuba, zero; and an earlier clip calling Venezuela and Colombia 'sick neighbors' and pressing Mexico on the cartels.** — It is the same playbook used on Iran. The fourth beast has power over the whole compass of the earth with much wicked oppression.
 
 <div class="reading">
 
-Reading from an on-screen entry on Ashtoreth  *[[1:42:52](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=6172s)]*
+Reading from an on-screen entry on Ashtoreth  *[[1:42:55](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=6175s)]*
 
 > Ashtoreth, … to the left. Canaanite fertility … figurines have been found throughout Israel beginning in 1400 BC, throughout the conquest, judges period and monarchy, confirming the Old Testament accounts.
 
@@ -684,7 +684,7 @@ Reading from an on-screen entry on Ephesus  *[[1:43:29](https://www.youtube.com/
 
 </div>
 
-**[Acts 19:18-24](/bible/acts/19#v18)**  *[[1:44:08](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=6248s)]*
+**[Acts 19:18-24](/bible/acts/19#v18)**  *[[1:45:23](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=6323s)]*
 
 > <sup>[18](/bible/acts/19#v18)</sup> And many that believed came, and confessed, and shewed their deeds.
 >
@@ -725,7 +725,7 @@ Reading from a search for the meaning of *curious arts*  *[[1:45:59](https://www
     I am the way, the truth, and the life: no man cometh unto the Father, but by me.
 
 
-**[Acts 19:28-34](/bible/acts/19#v28)**  *[[1:48:27](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=6507s)]*
+**[Acts 19:28-34](/bible/acts/19#v28)**  *[[1:48:53](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=6533s)]*
 
 > <sup>[28](/bible/acts/19#v28)</sup> And when they heard these sayings, they were full of wrath, and cried out, saying, Great is Diana of the Ephesians.
 >
@@ -756,7 +756,7 @@ Reading from a blog on the Greco-Roman world  *[[1:49:34](https://www.youtube.co
 - Diana is the queen of heaven, Ashtoreth, the same as Yemanja. Our people were caught up in it in ancient times and are today.
 
 
-**[Ephesians 5:1-3](/bible/ephesians/5#v1)**  *[[1:49:56](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=6596s)]*
+**[Ephesians 5:1-3](/bible/ephesians/5#v1)**  *[[1:50:32](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=6632s)]*
 
 > <sup>[1](/bible/ephesians/5#v1)</sup> Be ye therefore followers of God, as dear children;
 >
@@ -779,7 +779,7 @@ Reading from a blog on the Greco-Roman world  *[[1:49:34](https://www.youtube.co
     Walk not as other Gentiles walk, in the vanity of their mind, alienated from the life of God through the blindness of their heart, given over unto lasciviousness. But ye have not so learned Christ.
 
 
-**[Ephesians 2:11-19](/bible/ephesians/2#v11)**  *[[1:52:14](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=6734s)]*
+**[Ephesians 2:11-19](/bible/ephesians/2#v11)**  *[[1:52:29](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=6749s)]*
 
 > <sup>[11](/bible/ephesians/2#v11)</sup> Wherefore remember, that ye being in time past Gentiles in the flesh, who are called Uncircumcision by that which is called the Circumcision in the flesh made by hands;
 >
@@ -823,7 +823,7 @@ Reading from a blog on the Greco-Roman world  *[[1:49:34](https://www.youtube.co
     Come out of her, my people, that ye be not partakers of her sins. God hath remembered her iniquities; reward her double according to her works. Come out of the ways and idolatry of America, or receive the same judgment.
 
 
-**[Hosea 11:10](/bible/hosea/11#v10)**  *[[1:56:28](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=6988s)]*
+**[Hosea 11:10](/bible/hosea/11#v10)**  *[[1:56:49](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=7009s)]*
 
 > <sup>[10](/bible/hosea/11#v10)</sup> They shall walk after the Lord: he shall roar like a lion: when he shall roar, then the children shall tremble from the west.
 
@@ -842,7 +842,7 @@ Reading from a blog on the Greco-Roman world  *[[1:49:34](https://www.youtube.co
     I will save my people from the east country and from the west country and bring them to dwell in the midst of Jerusalem, as the encyclopedia itself says we remain here until the time of restoration.
 
 
-**[Wisdom of Solomon 14:27](/bible/wisdom-of-solomon/14#v27)**  *[[1:57:48](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=7068s)]*
+**[Wisdom of Solomon 14:27](/bible/wisdom-of-solomon/14#v27)**  *[[1:58:02](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=7082s)]*
 
 > <sup>[27](/bible/wisdom-of-solomon/14#v27)</sup> For the worshipping of idols not to be named is the beginning, the cause, and the end, of all evil.
 
@@ -864,7 +864,7 @@ Reading from a blog on the Greco-Roman world  *[[1:49:34](https://www.youtube.co
 
 ## In Closing
 
-*[[1:57:48](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=7068s)]* Idolatry is the beginning, the cause, and the end of all evil, and it lives in stubbornness and disdain for God's commandments. Flee from idolatry. The Lord is bringing evil first on the city called by his name, then on all the earth, and the camp will keep hitting the streets and traveling to wake the northern kingdom up before the judgment of the nations comes.
+*[[1:58:04](https://www.youtube.com/watch?v=0FPiXYsd-z8&t=7084s)]* Idolatry is the beginning, the cause, and the end of all evil, and it lives in stubbornness and disdain for God's commandments. Flee from idolatry. The Lord is bringing evil first on the city called by his name, then on all the earth, and the camp will keep hitting the streets and traveling to wake the northern kingdom up before the judgment of the nations comes.
 
 ## Announcements & References
 

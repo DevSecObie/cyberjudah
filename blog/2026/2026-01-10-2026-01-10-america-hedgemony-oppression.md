@@ -21,28 +21,28 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "europe-dark-ages
 
 ## Scriptures Opened
 
-**[Romans 11:29](/bible/romans/11#v29)**  *[[9:58](https://www.youtube.com/watch?v=udNwS8tEwrg&t=598s)]*
+**[Romans 11:29](/bible/romans/11#v29)**  *[[10:04](https://www.youtube.com/watch?v=udNwS8tEwrg&t=604s)]*
 
 > <sup>[29](/bible/romans/11#v29)</sup> For the gifts and calling of God are without repentance.
 
 - The gifts and calling of God are without repentance. God calls people as they are, but once they learn, they must put away adultery, fornication and lust.
 
 
-**[1 Corinthians 6:9](/bible/1-corinthians/6#v9)**  *[[12:40](https://www.youtube.com/watch?v=udNwS8tEwrg&t=760s)]*
+**[1 Corinthians 6:9](/bible/1-corinthians/6#v9)**  *[[12:30](https://www.youtube.com/watch?v=udNwS8tEwrg&t=750s)]*
 
 > <sup>[9](/bible/1-corinthians/6#v9)</sup> Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind,
 
 - Be not deceived: fornicators, idolaters, adulterers, thieves and drunkards shall not inherit the kingdom. And such were some of you, but they repented.
 
 
-**[2 Corinthians 12:20](/bible/2-corinthians/12#v20)**  *[[15:25](https://www.youtube.com/watch?v=udNwS8tEwrg&t=925s)]*
+**[2 Corinthians 12:20](/bible/2-corinthians/12#v20)**  *[[15:53](https://www.youtube.com/watch?v=udNwS8tEwrg&t=953s)]*
 
 > <sup>[20](/bible/2-corinthians/12#v20)</sup> For I fear, lest, when I come, I shall not find you such as I would, and that I shall be found unto you such as ye would not: lest there be debates, envyings, wraths, strifes, backbitings, whisperings, swellings, tumults:
 
 - Paul feared he would bewail many which had sinned already and had not repented of their uncleanness and fornication. Brethren who once repented are going backwards, often because they are idle.
 
 
-**[1 Peter 4:15](/bible/1-peter/4#v15)**  *[[20:08](https://www.youtube.com/watch?v=udNwS8tEwrg&t=1208s)]*
+**[1 Peter 4:15](/bible/1-peter/4#v15)**  *[[20:34](https://www.youtube.com/watch?v=udNwS8tEwrg&t=1234s)]*
 
 > <sup>[15](/bible/1-peter/4#v15)</sup> But let none of you suffer as a murderer, or as a thief, or as an evildoer, or as a busybody in other men’s matters.
 
@@ -51,7 +51,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "europe-dark-ages
 - Judgment must begin at the house of God; if the righteous scarcely be saved, where shall the ungodly appear? Leaders are there to help those who ask.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[27:12](https://www.youtube.com/watch?v=udNwS8tEwrg&t=1632s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[29:03](https://www.youtube.com/watch?v=udNwS8tEwrg&t=1743s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
@@ -64,7 +64,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "europe-dark-ages
     The Lord knoweth them that are his. Let every one that nameth the name of Christ depart from iniquity; in a great house are vessels to honour and to dishonour.
 
 
-**[Daniel 12:9](/bible/daniel/12#v9)**  *[[35:54](https://www.youtube.com/watch?v=udNwS8tEwrg&t=2154s)]*
+**[Daniel 12:9](/bible/daniel/12#v9)**  *[[36:09](https://www.youtube.com/watch?v=udNwS8tEwrg&t=2169s)]*
 
 > <sup>[9](/bible/daniel/12#v9)</sup> And he said, Go thy way, Daniel: for the words are closed up and sealed till the time of the end.
 
@@ -73,14 +73,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "europe-dark-ages
 - Many shall be purified, but none of the wicked shall understand; the wise shall understand. The wicked cannot understand why America is turning on its own people.
 
 
-**[Judges 10:14](/bible/judges/10#v14)**  *[[43:39](https://www.youtube.com/watch?v=udNwS8tEwrg&t=2619s)]*
+**[Judges 10:14](/bible/judges/10#v14)**  *[[44:18](https://www.youtube.com/watch?v=udNwS8tEwrg&t=2658s)]*
 
 > <sup>[14](/bible/judges/10#v14)</sup> Go and cry unto the gods which ye have chosen; let them deliver you in the time of your tribulation.
 
 - Go and cry unto the gods which ye have chosen; let them deliver you in the time of your tribulation. Let white Jesus deliver the Christians from Trump.
 
 
-**[Luke 12:49](/bible/luke/12#v49)**  *[[45:35](https://www.youtube.com/watch?v=udNwS8tEwrg&t=2735s)]*
+**[Luke 12:49](/bible/luke/12#v49)**  *[[46:05](https://www.youtube.com/watch?v=udNwS8tEwrg&t=2765s)]*
 
 > <sup>[49](/bible/luke/12#v49)</sup> I am come to send fire on the earth; and what will I, if it be already kindled?
 
@@ -95,7 +95,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "europe-dark-ages
 
 *[[51:58](https://www.youtube.com/watch?v=udNwS8tEwrg&t=3118s)]* **In The News: Reports of a failed assassination plot against Burkina Faso's Ibrahim Traoré, and accounts that a Venezuelan general betrayed Maduro before the raid.** — There is no forgiveness for traitors. Judas sold Christ; loving your neighbour means loving your own people and race.
 
-**[Revelation 17:1](/bible/revelation/17#v1)**  *[[58:20](https://www.youtube.com/watch?v=udNwS8tEwrg&t=3500s)]*
+**[Revelation 17:1](/bible/revelation/17#v1)**  *[[59:20](https://www.youtube.com/watch?v=udNwS8tEwrg&t=3560s)]*
 
 > <sup>[1](/bible/revelation/17#v1)</sup> And there came one of the seven angels which had the seven vials, and talked with me, saying unto me, Come hither; I will shew unto thee the judgment of the great whore that sitteth upon many waters:
 
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "europe-dark-ages
 - The ten horns are ten kings, Europe, which receive power one hour with the beast and have one mind to give their power and strength to him. That happened after 1945 through NATO and the Marshall Plan.
 
 
-**[Revelation 17:16](/bible/revelation/17#v16)**  *[[1:07:17](https://www.youtube.com/watch?v=udNwS8tEwrg&t=4037s)]*
+**[Revelation 17:16](/bible/revelation/17#v16)**  *[[1:07:09](https://www.youtube.com/watch?v=udNwS8tEwrg&t=4029s)]*
 
 > <sup>[16](/bible/revelation/17#v16)</sup> And the ten horns which thou sawest upon the beast, these shall hate the whore, and shall make her desolate and naked, and shall eat her flesh, and burn her with fire.
 
@@ -115,7 +115,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "europe-dark-ages
 
 *[[1:13:05](https://www.youtube.com/watch?v=udNwS8tEwrg&t=4385s)]* **In The News: European leaders warn of interlocking security threats and pledge to rearm, and the US Congress sees a bill to withdraw from NATO that Trump says he would sign.** — The ten horns gave their power to the beast for a time. Now the alliance is falling apart as Revelation 17 foretold.
 
-**[Habakkuk 1:10](/bible/habakkuk/1#v10)**  *[[1:20:35](https://www.youtube.com/watch?v=udNwS8tEwrg&t=4835s)]*
+**[Habakkuk 1:10](/bible/habakkuk/1#v10)**  *[[1:20:57](https://www.youtube.com/watch?v=udNwS8tEwrg&t=4857s)]*
 
 > <sup>[10](/bible/habakkuk/1#v10)</sup> And they shall scoff at the kings, and the princes shall be a scorn unto them: they shall deride every strong hold; for they shall heap dust, and take it.
 
@@ -130,7 +130,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "europe-dark-ages
     Never trust thine enemy: for like as iron rusteth, so is his wickedness.
 
 
-**[Revelation 6:8](/bible/revelation/6#v8)**  *[[1:37:35](https://www.youtube.com/watch?v=udNwS8tEwrg&t=5855s)]*
+**[Revelation 6:8](/bible/revelation/6#v8)**  *[[1:38:35](https://www.youtube.com/watch?v=udNwS8tEwrg&t=5915s)]*
 
 > <sup>[8](/bible/revelation/6#v8)</sup> And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth.
 
@@ -149,7 +149,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "europe-dark-ages
     Wars and rumours of wars, famines and pestilences: all these are the beginning of sorrows.
 
 
-**[Isaiah 14:13](/bible/isaiah/14#v13)**  *[[1:46:09](https://www.youtube.com/watch?v=udNwS8tEwrg&t=6369s)]*
+**[Isaiah 14:13](/bible/isaiah/14#v13)**  *[[1:47:36](https://www.youtube.com/watch?v=udNwS8tEwrg&t=6456s)]*
 
 > <sup>[13](/bible/isaiah/14#v13)</sup> For thou hast said in thine heart, I will ascend into heaven, I will exalt my throne above the stars of God: I will sit also upon the mount of the congregation, in the sides of the north:
 
@@ -164,7 +164,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "europe-dark-ages
     The Lord liveth, that brought up the children of Israel from the land of the north.
 
 
-**[Daniel 4:17](/bible/daniel/4#v17)**  *[[1:52:33](https://www.youtube.com/watch?v=udNwS8tEwrg&t=6753s)]*
+**[Daniel 4:17](/bible/daniel/4#v17)**  *[[1:53:02](https://www.youtube.com/watch?v=udNwS8tEwrg&t=6782s)]*
 
 > <sup>[17](/bible/daniel/4#v17)</sup> This matter is by the decree of the watchers, and the demand by the word of the holy ones: to the intent that the living may know that the most High ruleth in the kingdom of men, and giveth it to whomsoever he will, and setteth up over it the basest of men.
 
@@ -204,7 +204,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "europe-dark-ages
 
 *[[2:03:31](https://www.youtube.com/watch?v=udNwS8tEwrg&t=7411s)]* **In The News: Trump says Venezuela sent $4 billion of oil 'because they respect us again,' threatens to take Greenland, and a defense official says America can project its will anywhere at any time.** — He enlargeth his desire as hell and cannot be satisfied. The taking is what will turn the nations against him.
 
-**[Obadiah 1:1](/bible/obadiah/1#v1)**  *[[2:10:44](https://www.youtube.com/watch?v=udNwS8tEwrg&t=7844s)]*
+**[Obadiah 1:1](/bible/obadiah/1#v1)**  *[[2:11:02](https://www.youtube.com/watch?v=udNwS8tEwrg&t=7862s)]*
 
 > <sup>[1](/bible/obadiah/1#v1)</sup> The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.
 
@@ -213,7 +213,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "europe-dark-ages
 - Europe cannot fight America now, but God's will shall be fulfilled.
 
 
-**[Isaiah 14:3](/bible/isaiah/14#v3)**  *[[2:14:53](https://www.youtube.com/watch?v=udNwS8tEwrg&t=8093s)]*
+**[Isaiah 14:3](/bible/isaiah/14#v3)**  *[[2:15:33](https://www.youtube.com/watch?v=udNwS8tEwrg&t=8133s)]*
 
 > <sup>[3](/bible/isaiah/14#v3)</sup> And it shall come to pass in the day that the Lord shall give thee rest from thy sorrow, and from thy fear, and from the hard bondage wherein thou wast made to serve,
 
@@ -232,7 +232,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "europe-dark-ages
 
 ## In Closing
 
-*[[2:20:28](https://www.youtube.com/watch?v=udNwS8tEwrg&t=8428s)]* The oppressor who made the world as a wilderness will fall, but things will get worse first. Prepare yourselves for what is coming.
+*[[2:20:19](https://www.youtube.com/watch?v=udNwS8tEwrg&t=8419s)]* The oppressor who made the world as a wilderness will fall, but things will get worse first. Prepare yourselves for what is coming.
 
 ---
 

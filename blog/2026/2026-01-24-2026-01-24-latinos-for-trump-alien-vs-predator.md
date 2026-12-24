@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "christ", "edom-esau", "the-americas"]
 
 *[[7:38](https://www.youtube.com/watch?v=uXeqc75txGk&t=458s)]* **In The News: A young man is shown bruised after an arrest for lacking immigration papers, and ICE agents hold a five-year-old girl while demanding her parents' identification.** — Deuteronomy 28:50 describes a nation of fierce countenance that shows no favour to the young. Perfect English and military service will not save anyone from it.
 
-**[Deuteronomy 28:50](/bible/deuteronomy/28#v50)**  *[[9:21](https://www.youtube.com/watch?v=uXeqc75txGk&t=561s)]*
+**[Deuteronomy 28:50](/bible/deuteronomy/28#v50)**  *[[10:11](https://www.youtube.com/watch?v=uXeqc75txGk&t=611s)]*
 
 > <sup>[50](/bible/deuteronomy/28#v50)</sup> A nation of fierce countenance, which shall not regard the person of the old, nor shew favour to the young:
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "christ", "edom-esau", "the-americas"]
 
 *[[12:35](https://www.youtube.com/watch?v=uXeqc75txGk&t=755s)]* **In The News: A commentator tells Latino Trump voters they voted their own families out, and describes a proud Cuban janitor in New Jersey who was reported at work and deported.** — They thought only the dark-skinned would be taken. Whatever the shade, Latinos are under the same curse as their brethren.
 
-**[Jeremiah 50:33](/bible/jeremiah/50#v33)**  *[[15:06](https://www.youtube.com/watch?v=uXeqc75txGk&t=906s)]*
+**[Jeremiah 50:33](/bible/jeremiah/50#v33)**  *[[15:35](https://www.youtube.com/watch?v=uXeqc75txGk&t=935s)]*
 
 > <sup>[33](/bible/jeremiah/50#v33)</sup> Thus saith the Lord of hosts; The children of Israel and the children of Judah were oppressed together: and all that took them captives held them fast; they refused to let them go.
 
@@ -43,7 +43,7 @@ tags: ["IUIC in the ClassRoom", "christ", "edom-esau", "the-americas"]
 - Spanish is not the native tongue; it is the language of the oppressor.
 
 
-**[Daniel 4:17](/bible/daniel/4#v17)**  *[[19:54](https://www.youtube.com/watch?v=uXeqc75txGk&t=1194s)]*
+**[Daniel 4:17](/bible/daniel/4#v17)**  *[[20:24](https://www.youtube.com/watch?v=uXeqc75txGk&t=1224s)]*
 
 > <sup>[17](/bible/daniel/4#v17)</sup> This matter is by the decree of the watchers, and the demand by the word of the holy ones: to the intent that the living may know that the most High ruleth in the kingdom of men, and giveth it to whomsoever he will, and setteth up over it the basest of men.
 
@@ -58,7 +58,7 @@ tags: ["IUIC in the ClassRoom", "christ", "edom-esau", "the-americas"]
     Thou mayest not set a stranger over thee, which is not thy brother.
 
 
-**[2 Timothy 2:4](/bible/2-timothy/2#v4)**  *[[24:03](https://www.youtube.com/watch?v=uXeqc75txGk&t=1443s)]*
+**[2 Timothy 2:4](/bible/2-timothy/2#v4)**  *[[24:18](https://www.youtube.com/watch?v=uXeqc75txGk&t=1458s)]*
 
 > <sup>[4](/bible/2-timothy/2#v4)</sup> No man that warreth entangleth himself with the affairs of this life; that he may please him who hath chosen him to be a soldier.
 
@@ -69,14 +69,14 @@ tags: ["IUIC in the ClassRoom", "christ", "edom-esau", "the-americas"]
 
 *[[27:31](https://www.youtube.com/watch?v=uXeqc75txGk&t=1651s)]* **In The News: A Cuban Trump supporter from Florida is deported to Eswatini in Africa and goes on hunger strike; a young Salvadoran in a MAGA hat says his own parents should have been deported.** — Those who hate their own people are like the ungodly men of 1 Maccabees 11:21. A red hat will never lift anyone above the condition of their people.
 
-**[Daniel 9:7](/bible/daniel/9#v7)**  *[[31:23](https://www.youtube.com/watch?v=uXeqc75txGk&t=1883s)]*
+**[Daniel 9:7](/bible/daniel/9#v7)**  *[[31:49](https://www.youtube.com/watch?v=uXeqc75txGk&t=1909s)]*
 
 > <sup>[7](/bible/daniel/9#v7)</sup> O Lord, righteousness belongeth unto thee, but unto us confusion of faces, as at this day; to the men of Judah, and to the inhabitants of Jerusalem, and unto all Israel, that are near, and that are far off, through all the countries whither thou hast driven them, because of their trespass that they have trespassed against thee.
 
 - Unto us confusion of faces, as at this day, to the men of Judah and all Israel, near and far off. Bleached skin, dyed hair and surgery are the confusion Esau has put on the people.
 
 
-**[1 Maccabees 11:21](/bible/1-maccabees/11#v21)**  *[[35:58](https://www.youtube.com/watch?v=uXeqc75txGk&t=2158s)]*
+**[1 Maccabees 11:21](/bible/1-maccabees/11#v21)**  *[[36:29](https://www.youtube.com/watch?v=uXeqc75txGk&t=2189s)]*
 
 > <sup>[21](/bible/1-maccabees/11#v21)</sup> Then came ungodly persons, who hated their own people, went unto the king, and told him that Jonathan besieged the tower,
 
@@ -97,7 +97,7 @@ tags: ["IUIC in the ClassRoom", "christ", "edom-esau", "the-americas"]
 
 *[[41:09](https://www.youtube.com/watch?v=uXeqc75txGk&t=2469s)]* **In The News: A historical article explains that Portuguese kings exiled Iberian Hebrews to Africa in the 1490s, where the Ladinos, or Latinized Negroes, became the first slaves on sugar plantations.** — The name Latino is a racist term for scattered Israelites. The history of deportation to Africa is repeating.
 
-**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[45:48](https://www.youtube.com/watch?v=uXeqc75txGk&t=2748s)]*
+**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[45:49](https://www.youtube.com/watch?v=uXeqc75txGk&t=2749s)]*
 
 > <sup>[37](/bible/deuteronomy/28#v37)</sup> And thou shalt become an astonishment, a proverb, and a byword, among all nations whither the Lord shall lead thee.
 
@@ -110,7 +110,7 @@ tags: ["IUIC in the ClassRoom", "christ", "edom-esau", "the-americas"]
     Ye shall leave your name for a curse unto my chosen, and he shall call his servants by another name.
 
 
-**[Deuteronomy 33:24](/bible/deuteronomy/33#v24)**  *[[49:33](https://www.youtube.com/watch?v=uXeqc75txGk&t=2973s)]*
+**[Deuteronomy 33:24](/bible/deuteronomy/33#v24)**  *[[50:34](https://www.youtube.com/watch?v=uXeqc75txGk&t=3034s)]*
 
 > <sup>[24](/bible/deuteronomy/33#v24)</sup> And of Asher he said, Let Asher be blessed with children; let him be acceptable to his brethren, and let him dip his foot in oil.
 
@@ -129,7 +129,7 @@ tags: ["IUIC in the ClassRoom", "christ", "edom-esau", "the-americas"]
 
 *[[57:54](https://www.youtube.com/watch?v=uXeqc75txGk&t=3474s)]* **In The News: Chicago's mayor refuses to call immigrants illegal aliens, saying the legal term for his people was once slaves.** — In Lamentations 5:2 the aliens are the strangers who took Israel's houses. Israel are the natives of these lands, not the aliens.
 
-**[Lamentations 5:1](/bible/lamentations/5#v1)**  *[[58:42](https://www.youtube.com/watch?v=uXeqc75txGk&t=3522s)]*
+**[Lamentations 5:1](/bible/lamentations/5#v1)**  *[[59:06](https://www.youtube.com/watch?v=uXeqc75txGk&t=3546s)]*
 
 > <sup>[1](/bible/lamentations/5#v1)</sup> Remember, O Lord, what is come upon us: consider, and behold our reproach.
 
@@ -146,7 +146,7 @@ tags: ["IUIC in the ClassRoom", "christ", "edom-esau", "the-americas"]
     Thy sons and thy daughters shall be given unto another people.
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:05:40](https://www.youtube.com/watch?v=uXeqc75txGk&t=3940s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:05:51](https://www.youtube.com/watch?v=uXeqc75txGk&t=3951s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
@@ -161,7 +161,7 @@ tags: ["IUIC in the ClassRoom", "christ", "edom-esau", "the-americas"]
     Arise ye, and depart; for this is not your rest: because it is polluted, it shall destroy you.
 
 
-**[Lamentations 5:6](/bible/lamentations/5#v6)**  *[[1:10:28](https://www.youtube.com/watch?v=uXeqc75txGk&t=4228s)]*
+**[Lamentations 5:6](/bible/lamentations/5#v6)**  *[[1:11:11](https://www.youtube.com/watch?v=uXeqc75txGk&t=4271s)]*
 
 > <sup>[6](/bible/lamentations/5#v6)</sup> We have given the hand to the Egyptians, and to the Assyrians, to be satisfied with bread.
 
@@ -180,7 +180,7 @@ tags: ["IUIC in the ClassRoom", "christ", "edom-esau", "the-americas"]
     We have watched for a nation that could not save us.
 
 
-**[Lamentations 5:7](/bible/lamentations/5#v7)**  *[[1:15:34](https://www.youtube.com/watch?v=uXeqc75txGk&t=4534s)]*
+**[Lamentations 5:7](/bible/lamentations/5#v7)**  *[[1:15:50](https://www.youtube.com/watch?v=uXeqc75txGk&t=4550s)]*
 
 > <sup>[7](/bible/lamentations/5#v7)</sup> Our fathers have sinned, and are not; and we have borne their iniquities.
 
@@ -199,7 +199,7 @@ tags: ["IUIC in the ClassRoom", "christ", "edom-esau", "the-americas"]
     I have seen servants upon horses, and princes walking as servants upon the earth.
 
 
-**[Lamentations 5:8](/bible/lamentations/5#v8)**  *[[1:19:20](https://www.youtube.com/watch?v=uXeqc75txGk&t=4760s)]*
+**[Lamentations 5:8](/bible/lamentations/5#v8)**  *[[1:19:06](https://www.youtube.com/watch?v=uXeqc75txGk&t=4746s)]*
 
 > <sup>[8](/bible/lamentations/5#v8)</sup> Servants have ruled over us: there is none that doth deliver us out of their hand.
 
@@ -216,7 +216,7 @@ tags: ["IUIC in the ClassRoom", "christ", "edom-esau", "the-americas"]
 
 *[[1:26:16](https://www.youtube.com/watch?v=uXeqc75txGk&t=5176s)]* **In The News: Reports warn Latin America after the seizure of Venezuela's president; Trump signals Cuba will fall once its oil is cut off, and the White House calls the hemisphere its own.** — The Monroe Doctrine claimed the fourth part of the world. Esau plunders as in war and kills with the sword and with hunger.
 
-**[Genesis 25:25](/bible/genesis/25#v25)**  *[[1:30:33](https://www.youtube.com/watch?v=uXeqc75txGk&t=5433s)]*
+**[Genesis 25:25](/bible/genesis/25#v25)**  *[[1:30:55](https://www.youtube.com/watch?v=uXeqc75txGk&t=5455s)]*
 
 > <sup>[25](/bible/genesis/25#v25)</sup> And the first came out red, all over like an hairy garment; and they called his name Esau.
 
@@ -231,7 +231,7 @@ tags: ["IUIC in the ClassRoom", "christ", "edom-esau", "the-americas"]
     By thy sword shalt thou live; when thou shalt have the dominion, thou shalt break his yoke from off thy neck.
 
 
-**[Revelation 6:8](/bible/revelation/6#v8)**  *[[1:35:43](https://www.youtube.com/watch?v=uXeqc75txGk&t=5743s)]*
+**[Revelation 6:8](/bible/revelation/6#v8)**  *[[1:36:06](https://www.youtube.com/watch?v=uXeqc75txGk&t=5766s)]*
 
 > <sup>[8](/bible/revelation/6#v8)</sup> And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth.
 
@@ -244,7 +244,7 @@ tags: ["IUIC in the ClassRoom", "christ", "edom-esau", "the-americas"]
     The Chaldeans march through the breadth of the land to possess dwelling places that are not theirs.
 
 
-**[Daniel 8:25](/bible/daniel/8#v25)**  *[[1:41:29](https://www.youtube.com/watch?v=uXeqc75txGk&t=6089s)]*
+**[Daniel 8:25](/bible/daniel/8#v25)**  *[[1:42:17](https://www.youtube.com/watch?v=uXeqc75txGk&t=6137s)]*
 
 > <sup>[25](/bible/daniel/8#v25)</sup> And through his policy also he shall cause craft to prosper in his hand; and he shall magnify himself in his heart, and by peace shall destroy many: he shall also stand up against the Prince of princes; but he shall be broken without hand.
 
@@ -253,7 +253,7 @@ tags: ["IUIC in the ClassRoom", "christ", "edom-esau", "the-americas"]
 - He stands up against the Prince of princes but shall be broken without hand, by the word of Christ.
 
 
-**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[1:47:52](https://www.youtube.com/watch?v=uXeqc75txGk&t=6472s)]*
+**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[1:48:28](https://www.youtube.com/watch?v=uXeqc75txGk&t=6508s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -274,7 +274,7 @@ tags: ["IUIC in the ClassRoom", "christ", "edom-esau", "the-americas"]
 
 *[[1:50:34](https://www.youtube.com/watch?v=uXeqc75txGk&t=6634s)]* **In The News: A report says Israel's government set aside large sums for public campaigns to repair its image after two years of televised killing in Gaza.** — The man of sin is being revealed. No amount of money can cover it.
 
-**[2 Thessalonians 2:8](/bible/2-thessalonians/2#v8)**  *[[1:54:47](https://www.youtube.com/watch?v=uXeqc75txGk&t=6887s)]*
+**[2 Thessalonians 2:8](/bible/2-thessalonians/2#v8)**  *[[1:54:38](https://www.youtube.com/watch?v=uXeqc75txGk&t=6878s)]*
 
 > <sup>[8](/bible/2-thessalonians/2#v8)</sup> And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming:
 

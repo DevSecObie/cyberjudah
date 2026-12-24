@@ -160,7 +160,7 @@ Books read to open the class:
 
     This is where Paul was quoting from. Many of the things Paul is saying, he is getting from the scriptures, the Old Testament. He is not pulling things out of thin air.
 
-**[Colossians 2:4](/bible/colossians/2#v4)**  *[[52:44](https://www.youtube.com/watch?v=AP1-gbdhOv8&t=3164s)]*
+**[Colossians 2:4](/bible/colossians/2#v4)**  *[[52:40](https://www.youtube.com/watch?v=AP1-gbdhOv8&t=3160s)]*
 
 > <sup>[4](/bible/colossians/2#v4)</sup> And this I say, lest any man should beguile you with enticing words.
 
@@ -203,7 +203,7 @@ Books read to open the class:
 
     I marvel that ye are so soon removed from him that called you into the grace of Christ unto another gospel: which is not another. Why does it say which is not another? Because the Pharisees were using the same scriptures to manipulate the followers of Christ to go back to animal sacrifice. These Christians use the same scriptures to manipulate people that Jesus is white and it is okay to celebrate Christmas. They were using the same text, but lying with deceitful words. There be some that trouble you, and would pervert the gospel of Christ: that is what the Christian church does today. That is their livelihood.
 
-**[Colossians 2:5](/bible/colossians/2#v5)**  *[[1:04:01](https://www.youtube.com/watch?v=AP1-gbdhOv8&t=3841s)]*
+**[Colossians 2:5](/bible/colossians/2#v5)**  *[[1:03:59](https://www.youtube.com/watch?v=AP1-gbdhOv8&t=3839s)]*
 
 > <sup>[5](/bible/colossians/2#v5)</sup> For though I be absent in the flesh, yet am I with you in the spirit, joying and beholding your order, and the stedfastness of your faith in Christ.
 
@@ -241,7 +241,7 @@ Books read to open the class:
 
     There is one that is wise and teacheth many, and yet is unprofitable to himself. When difficult situations come, he does not apply anything he has been teaching. That is called a hypocrite. You can only find that out when he or she is in a difficult situation, whether it is covetousness, stealing, adultery, or hatred.
 
-**[Colossians 2:6-7](/bible/colossians/2#v6)**  *[[1:32:30](https://www.youtube.com/watch?v=AP1-gbdhOv8&t=5550s)]*
+**[Colossians 2:6-7](/bible/colossians/2#v6)**  *[[1:33:20](https://www.youtube.com/watch?v=AP1-gbdhOv8&t=5600s)]*
 
 > <sup>[6](/bible/colossians/2#v6)</sup> As ye have therefore received Christ Jesus the Lord, so walk ye in him:
 
@@ -330,7 +330,7 @@ Books read to open the class:
 
     For from within, out of the heart of men, proceed evil thoughts: that is how you know your heart is your mind, because evil thoughts do not come from the middle of your chest. Adulteries, fornications, murders, thefts, covetousness, wickedness, deceit, lasciviousness, an evil eye, blasphemy, pride, foolishness: all these evil things come from within, and defile the man. Definition read in class: lascivious describes someone or something driven by or tending to arouse unrestrained sexual desire; pornography falls under that.
 
-**[Colossians 2:12](/bible/colossians/2#v12)**  *[[1:53:59](https://www.youtube.com/watch?v=AP1-gbdhOv8&t=6839s)]*
+**[Colossians 2:12](/bible/colossians/2#v12)**  *[[1:54:00](https://www.youtube.com/watch?v=AP1-gbdhOv8&t=6840s)]*
 
 > <sup>[12](/bible/colossians/2#v12)</sup> Buried with him in baptism, wherein also ye are risen with him through the faith of the operation of God, who hath raised him from the dead.
 
@@ -425,7 +425,7 @@ Books read to open the class:
 
     God raised him from the dead and set him at his own right hand, far above all principality, and power, and might, and dominion, and every name that is named, not only in this world, but also in that which is to come. Not only does he have a name above everything now, he is going to have a name above every name even in the world to come. And hath put all things under his feet, and gave him to be the head over all things to the church, which is his body.
 
-**[Colossians 2:16](/bible/colossians/2#v16)**  *[[2:13:12](https://www.youtube.com/watch?v=AP1-gbdhOv8&t=7992s)]*
+**[Colossians 2:16](/bible/colossians/2#v16)**  *[[2:13:10](https://www.youtube.com/watch?v=AP1-gbdhOv8&t=7990s)]*
 
 > <sup>[16](/bible/colossians/2#v16)</sup> Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days:
 
@@ -487,7 +487,7 @@ Books read to open the class:
 
     It shall be the prince's part to give burnt offerings, and meat offerings, and drink offerings, in the feasts, and in the new moons, and in the sabbaths, to make reconciliation for the house of Israel. The meat and drink of Colossians 2:16 are these offerings.
 
-**[Colossians 2:17](/bible/colossians/2#v17)**  *[[2:27:51](https://www.youtube.com/watch?v=AP1-gbdhOv8&t=8871s)]*
+**[Colossians 2:17](/bible/colossians/2#v17)**  *[[2:27:46](https://www.youtube.com/watch?v=AP1-gbdhOv8&t=8866s)]*
 
 > <sup>[17](/bible/colossians/2#v17)</sup> Which are a shadow of things to come; but the body is of Christ.
 
@@ -608,7 +608,7 @@ Books read to open the class:
 
     Moses truly said, a prophet shall the Lord your God raise up unto you of your brethren, like unto me; him shall ye hear in all things. And it shall come to pass, that every soul, which will not hear that prophet, shall be destroyed from among the people. You reject Christ and what he said, that is your outcome. This is what Paul was warning them about.
 
-**[Colossians 2:23](/bible/colossians/2#v23)**  *[[2:50:06](https://www.youtube.com/watch?v=AP1-gbdhOv8&t=10206s)]*
+**[Colossians 2:23](/bible/colossians/2#v23)**  *[[2:50:02](https://www.youtube.com/watch?v=AP1-gbdhOv8&t=10202s)]*
 
 > <sup>[23](/bible/colossians/2#v23)</sup> Which things have indeed a shew of wisdom in will worship, and humility, and neglecting of the body; not in any honour to the satisfying of the flesh.
 

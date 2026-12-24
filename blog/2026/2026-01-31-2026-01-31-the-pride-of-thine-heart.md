@@ -29,11 +29,11 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "false-religion", "pride", "sabbath
 
 *[[15:51](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=951s)]* **In The News: A Catholic quotation offering a thousand dollars to anyone who can prove from the Bible alone that Sunday must be kept holy: it is a law of the Catholic Church alone, which abolished the Sabbath by its own divine power.** — Their own tongue falls upon them. Esau tells you the lie and keeps doing it without remorse; that is pride.
 
-*[[17:36](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=1056s)]* **In The News: Metropolitan Museum of Art history: Christianity reached Aksum in the fourth century under Emperor Ezana through Frumentius of Tyre and Roman Christian merchants.** — Stop saying Christianity was in Africa before Europe. Ethiopia is not all of Africa, and what arrived there was what Rome's councils taught in the 300s, not what the disciples taught the Ethiopian eunuch.
+*[[17:26](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=1046s)]* **In The News: Metropolitan Museum of Art history: Christianity reached Aksum in the fourth century under Emperor Ezana through Frumentius of Tyre and Roman Christian merchants.** — Stop saying Christianity was in Africa before Europe. Ethiopia is not all of Africa, and what arrived there was what Rome's councils taught in the 300s, not what the disciples taught the Ethiopian eunuch.
 
 *[[20:49](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=1249s)]* **In The News: A traveller attending Sunday mass in Ethiopia remarks how much it resembles Islam: men and women pray separately, shoes come off, head covering is mandatory, prostration is common, and there is a call to prayer.** — That is nothing like the Western Christianity Black Americans practise, which is what the white man taught in slavery.
 
-**[Proverbs 22:20-21](/bible/proverbs/22#v20)**  *[[22:55](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=1375s)]*
+**[Proverbs 22:20-21](/bible/proverbs/22#v20)**  *[[23:42](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=1422s)]*
 
 > <sup>[20](/bible/proverbs/22#v20)</sup> Have not I written to thee excellent things in counsels and knowledge,
 >
@@ -56,7 +56,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "false-religion", "pride", "sabbath
     Verily thou art a God that hidest thyself, O God of Israel, the Saviour. He does not reveal himself to everyone, so if he has shown you who you are, you cannot take it lightly.
 
 
-**[Romans 12:3](/bible/romans/12#v3)**  *[[27:44](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=1664s)]*
+**[Romans 12:3](/bible/romans/12#v3)**  *[[27:41](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=1661s)]*
 
 > <sup>[3](/bible/romans/12#v3)</sup> For I say, through the grace given unto me, to every man that is among you, not to think of himself more highly than he ought to think; but to think soberly, according as God hath dealt to every man the measure of faith.
 
@@ -95,7 +95,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "false-religion", "pride", "sabbath
     The wages of sin is death, but the gift of God is eternal life through Jesus Christ. Sin entered when Adam hearkened to his wife, and death with it; the gift comes after we pass through that covenant, and pride will keep us from it.
 
 
-**[2 Peter 3:8](/bible/2-peter/3#v8)**  *[[36:40](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=2200s)]*
+**[2 Peter 3:8](/bible/2-peter/3#v8)**  *[[36:52](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=2212s)]*
 
 > <sup>[8](/bible/2-peter/3#v8)</sup> But, beloved, be not ignorant of this one thing, that one day is with the Lord as a thousand years, and a thousand years as one day.
 
@@ -207,7 +207,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "false-religion", "pride", "sabbath
 
 *[[1:06:23](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=3983s)]* **In The News: A young man explains that 'pride comes before the fall' is a warning: when you catch yourself feeling yourself and puffing your chest out, choose to be humble and loving.** — When you see someone fall off, there was pride in them, even if they masked it as confidence.
 
-**[Isaiah 28:1-3](/bible/isaiah/28#v1)**  *[[1:07:47](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=4067s)]*
+**[Isaiah 28:1-3](/bible/isaiah/28#v1)**  *[[1:08:41](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=4121s)]*
 
 > <sup>[1](/bible/isaiah/28#v1)</sup> Woe to the crown of pride, to the drunkards of Ephraim, whose glorious beauty is a fading flower, which are on the head of the fat valleys of them that are overcome with wine!
 >
@@ -244,7 +244,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "false-religion", "pride", "sabbath
 
 *[[1:12:29](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=4349s)]* **In The News: A man says he never thought of himself as prideful until God showed him that pride hides in subtle things: not asking for help, holding grudges, saying 'I'm fine,' shutting down, thinking you need nobody, and always pointing the finger elsewhere.** — Pride does not have to be loud. It can be quiet and still hold you back.
 
-**[2 Corinthians 2:8-11](/bible/2-corinthians/2#v8)**  *[[1:14:29](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=4469s)]*
+**[2 Corinthians 2:8-11](/bible/2-corinthians/2#v8)**  *[[1:14:40](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=4480s)]*
 
 > <sup>[8](/bible/2-corinthians/2#v8)</sup> Wherefore I beseech you that ye would confirm your love toward him.
 >
@@ -273,7 +273,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "false-religion", "pride", "sabbath
     A man's pride shall bring him low, but honour shall uphold the humble in spirit.
 
 
-**[Isaiah 36:1-21](/bible/isaiah/36#v1)**  *[[1:18:22](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=4702s)]*
+**[Isaiah 36:1-21](/bible/isaiah/36#v1)**  *[[1:18:24](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=4704s)]*
 
 > <sup>[1](/bible/isaiah/36#v1)</sup> Now it came to pass in the fourteenth year of king Hezekiah, that Sennacherib king of Assyria came up against all the defenced cities of Judah, and took them.
 >
@@ -360,7 +360,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "false-religion", "pride", "sabbath
     The virgin, the daughter of Zion, hath despised thee and laughed thee to scorn. The angel of the Lord smote a hundred and eighty-five thousand Assyrians overnight, and Sennacherib returned to Nineveh, where his own sons killed him with the sword while he worshipped his god. You will not one-up God; he will one-up you, and that includes the online mockers of God's prophets.
 
 
-**[Daniel 4:24-37](/bible/daniel/4#v24)**  *[[1:23:42](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=5022s)]*
+**[Daniel 4:24-37](/bible/daniel/4#v24)**  *[[1:25:40](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=5140s)]*
 
 > <sup>[24](/bible/daniel/4#v24)</sup> This is the interpretation, O king, and this is the decree of the most High, which is come upon my lord the king:
 >
@@ -411,7 +411,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "false-religion", "pride", "sabbath
     Nebuchadnezzar made an image of gold and decreed that whoever fell not down and worshipped it should be cast into the burning fiery furnace.
 
 
-**[2 Maccabees 9:4-12](/bible/2-maccabees/9#v4)**  *[[1:28:02](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=5282s)]*
+**[2 Maccabees 9:4-12](/bible/2-maccabees/9#v4)**  *[[1:28:47](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=5327s)]*
 
 > <sup>[4](/bible/2-maccabees/9#v4)</sup> Then swelling with anger. he thought to avenge upon the Jews the disgrace done unto him by those that made him flee. Therefore commanded he his chariotman to drive without ceasing, and to dispatch the journey, the judgment of God now following him. For he had spoken proudly in this sort, That he would come to Jerusalem and make it a common burying place of the Jews.
 >
@@ -446,7 +446,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "false-religion", "pride", "sabbath
     Herod, in royal apparel, gave an oration and the people shouted, It is the voice of a god; immediately the angel of the Lord smote him because he gave not God the glory, and he was eaten of worms. Our people always think the white man is God; God always reminds them.
 
 
-**[Wisdom of Solomon 6:1-21](/bible/wisdom-of-solomon/6#v1)**  *[[1:32:32](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=5552s)]*
+**[Wisdom of Solomon 6:1-21](/bible/wisdom-of-solomon/6#v1)**  *[[1:32:56](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=5576s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/6#v1)</sup> Hear therefore, O ye kings, and understand; learn, ye that be judges of the ends of the earth.
 >
@@ -503,7 +503,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "false-religion", "pride", "sabbath
     All the gods of the nations are idols. Name a kingdom that kept God's commandments; they fall because they serve idols, and Babylon the Great holds all the idols of every kingdom.
 
 
-**[Obadiah 1:1-4](/bible/obadiah/1#v1)**  *[[1:36:22](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=5782s)]*
+**[Obadiah 1:1-4](/bible/obadiah/1#v1)**  *[[1:36:27](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=5787s)]*
 
 > <sup>[1](/bible/obadiah/1#v1)</sup> The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.
 >
@@ -528,7 +528,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "false-religion", "pride", "sabbath
     The devil showed Christ all the kingdoms and said, All this power will I give thee, for that is delivered unto me. Esau's pride and power come from Satan, who gave him the moon and the weapons to destroy mankind. 'In God we trust' is not the God of the Bible.
 
 
-**[Psalms 10:2-9](/bible/psalms/10#v2)**  *[[1:39:23](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=5963s)]*
+**[Psalms 10:2-9](/bible/psalms/10#v2)**  *[[1:40:02](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=6002s)]*
 
 > <sup>[2](/bible/psalms/10#v2)</sup> The wicked in his pride doth persecute the poor: let them be taken in the devices that they have imagined.
 >
@@ -553,7 +553,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "false-religion", "pride", "sabbath
 
 *[[1:44:59](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=6299s)]* **In The News: A Black man on the street asks where the reparations are if Trump can offer money to Greenlanders; a white bystander answers that his ancestors, not he, generated the wealth from slavery.** — He is still living off the slave money and feels no remorse. Isaiah 14:21 says prepare slaughter for his children for the iniquity of their fathers.
 
-**[Jeremiah 49:7-18](/bible/jeremiah/49#v7)**  *[[1:47:04](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=6424s)]*
+**[Jeremiah 49:7-18](/bible/jeremiah/49#v7)**  *[[1:47:19](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=6439s)]*
 
 > <sup>[7](/bible/jeremiah/49#v7)</sup> Concerning Edom, thus saith the Lord of hosts; Is wisdom no more in Teman? is counsel perished from the prudent? is their wisdom vanished?
 
@@ -588,7 +588,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "false-religion", "pride", "sabbath
 
 *[[1:51:32](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=6692s)]* **In The News: Trump, asked what could check his power on the world stage, answers: 'My own morality, my own mind. It's the only thing that can stop me.'** — He sounds just like Antiochus speaking proudly. God answered with a diagnosis of chronic venous insufficiency in his legs: not life-threatening, because he still has prophecy to fulfil, but a touch to say I heard you.
 
-**[Jeremiah 50:31-32](/bible/jeremiah/50#v31)**  *[[1:53:12](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=6792s)]*
+**[Jeremiah 50:31-32](/bible/jeremiah/50#v31)**  *[[1:53:51](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=6831s)]*
 
 > <sup>[31](/bible/jeremiah/50#v31)</sup> Behold, I am against thee, O thou most proud, saith the Lord God of hosts: for thy day is come, the time that I will visit thee.
 >
@@ -599,9 +599,9 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "false-religion", "pride", "sabbath
 - The most proud shall stumble and fall, and none shall raise him up, and I will kindle a fire in his cities, and it shall devour all round about him: Canada, Mexico and everything on this side of the earth, like Sodom.
 
 
-*[[1:55:33](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=6933s)]* **In The News: Trump says he believes God is very proud of the job he has done protecting Christians and Jews.** — Behold, I am against thee, O thou most proud.
+*[[1:56:02](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=6962s)]* **In The News: Trump says he believes God is very proud of the job he has done protecting Christians and Jews.** — Behold, I am against thee, O thou most proud.
 
-**[2 Esdras 11:37-43](/bible/2-esdras/11#v37)**  *[[1:56:16](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=6976s)]*
+**[2 Esdras 11:37-43](/bible/2-esdras/11#v37)**  *[[1:56:46](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=7006s)]*
 
 > <sup>[37](/bible/2-esdras/11#v37)</sup> And I beheld, and lo, as it were a roaring lion chased out of the wood: and I saw that he sent out a man’s voice unto the eagle, and said,
 >
@@ -639,7 +639,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "false-religion", "pride", "sabbath
 
 ## In Closing
 
-*[[1:59:16](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=7156s)]* Esau's wrongful dealing and his pride have come up unto the Mighty, and the Lion of the tribe of Judah is coming to answer the eagle. Every kingdom that walked in pride has fallen, ours included. Humble yourself under the mighty hand of God, depart from pride before it departs you from your Maker, and honour wisdom, because only a humble Israel will reign for evermore.
+*[[1:59:44](https://www.youtube.com/watch?v=_zOB4Ip0MNk&t=7184s)]* Esau's wrongful dealing and his pride have come up unto the Mighty, and the Lion of the tribe of Judah is coming to answer the eagle. Every kingdom that walked in pride has fallen, ours included. Humble yourself under the mighty hand of God, depart from pride before it departs you from your Maker, and honour wisdom, because only a humble Israel will reign for evermore.
 
 ## Announcements & References
 

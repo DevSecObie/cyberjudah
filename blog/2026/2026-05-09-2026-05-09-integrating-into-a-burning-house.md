@@ -28,20 +28,20 @@ Shalom, Israel. The Deacon brings forth the class, following the brothers who ta
 
 ## Scriptures Opened
 
-**[Leviticus 19:17](/bible/leviticus/19#v17)**  *[[19:40](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=1180s)]*
+**[Leviticus 19:17](/bible/leviticus/19#v17)**  *[[19:42](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=1182s)]*
 
 > <sup>[17](/bible/leviticus/19#v17)</sup> Thou shalt not hate thy brother in thine heart: thou shalt in any wise rebuke thy neighbour, and not suffer sin upon him.
 
 - Thou shalt not hate thy brother in thine heart; thou shalt not avenge, nor bear any grudge against the children of thy people. What you see going on in South Africa is the same thing you see going on in the United States of America. We as a people were destroyed in slavery and colonization; we have been taught to hate ourselves and to bear grudges against each other, and it manifests itself through violence: the gun violence in the streets of America, and the mobs in South Africa.
 - The people doing it there are the Zulu, and the Zulu tribe is Israel; they are Simeon. That does not mean all of them enter the kingdom, and it does not mean everybody in South Africa is our people, but that is who they are.
 
-**[Jeremiah 4:22](/bible/jeremiah/4#v22)**  *[[21:24](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=1284s)]*
+**[Jeremiah 4:22](/bible/jeremiah/4#v22)**  *[[21:32](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=1292s)]*
 
 > <sup>[22](/bible/jeremiah/4#v22)</sup> For my people is foolish, they have not known me; they are sottish children, and they have none understanding: they are wise to do evil, but to do good they have no knowledge.
 
 - For my people is foolish, they have not known me; they are sottish children, and they have none understanding. Sottish means stupid. God says it himself about his own people. People that look just like you come in and open little stores, and you are angry at them, when you are not angry at who you are supposed to be angry at: the ones who colonized you and carried off half the gold in the world from your own land.
 
-**[Hosea 7:11, 9-10](/bible/hosea/7#v11)**  *[[31:00](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=1860s)]*
+**[Hosea 7:11, 9-10](/bible/hosea/7#v11)**  *[[31:03](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=1863s)]*
 
 > <sup>[11](/bible/hosea/7#v11)</sup> Ephraim also is like a silly dove without heart: they call to Egypt, they go to Assyria.
 >
@@ -53,7 +53,7 @@ Shalom, Israel. The Deacon brings forth the class, following the brothers who ta
 - Strangers have devoured his strength, and he knoweth it not. The strength is the riches: the gold of South Africa devoured by strangers, and the people do not know it. Gray hairs are here and there upon him, yet he knoweth not: you got old under the robbery and never understood who was robbing you.
 - The pride of Israel testifieth to his face: and they do not return to the Lord their God. The misplaced anger at Nigerians and Ghanaians instead of the real enemy is the silly dove in real time.
 
-**[Ecclesiastes 1:9](/bible/ecclesiastes/1#v9)**  *[[41:21](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=2481s)]*
+**[Ecclesiastes 1:9](/bible/ecclesiastes/1#v9)**  *[[41:24](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=2484s)]*
 
 > <sup>[9](/bible/ecclesiastes/1#v9)</sup> The thing that hath been, it is that which shall be; and that which is done is that which shall be done: and there is no new thing under the sun.
 
@@ -66,7 +66,7 @@ Shalom, Israel. The Deacon brings forth the class, following the brothers who ta
 
     That which hath been is named already, and it is known that it is man. The thing that repeats is man himself.
 
-**[2 Esdras 15:7-11](/bible/2-esdras/15#v7)**  *[[45:02](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=2702s)]*
+**[2 Esdras 15:7-11](/bible/2-esdras/15#v7)**  *[[45:05](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=2705s)]*
 
 > <sup>[7](/bible/2-esdras/15#v7)</sup> Therefore saith the Lord,
 >
@@ -104,13 +104,13 @@ Shalom, Israel. The Deacon brings forth the class, following the brothers who ta
 
 > <sup>[11](/bible/exodus/1#v11)</sup> Therefore they did set over them taskmasters to afflict them with their burdens. And they built for Pharaoh treasure cities, Pithom and Raamses.
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:06:36](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=3996s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:06:40](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=4000s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
 - The great city, which spiritually is called Sodom and Egypt: America is spiritual Egypt. The same way ancient Egypt set up institutions of oppression and slavery to keep us down in their society, modern day Egypt has done the same thing.
 
-**[Isaiah 28:14-15](/bible/isaiah/28#v14)**  *[[1:07:24](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=4044s)]*
+**[Isaiah 28:14-15](/bible/isaiah/28#v14)**  *[[1:07:28](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=4048s)]*
 
 > <sup>[14](/bible/isaiah/28#v14)</sup> Wherefore hear the word of the Lord, ye scornful men, that rule this people which is in Jerusalem.
 
@@ -122,7 +122,7 @@ Shalom, Israel. The Deacon brings forth the class, following the brothers who ta
 
 - For we have made lies our refuge, and under falsehood have we hid ourselves: our people are comfortable in the lies that were sold to us in the 1960s. We trust in the lies of Christianity, the lies of their politics, the lies of Santa Claus and Easter, and we teach our children the lies. And some of those leaders hid themselves under falsehood, acting like they were for the people while they sold the people out. Not all of them: Dr. Martin Luther King really loved his people, and that is why he was killed. To see who sold him out, always look at who benefited the most when he died, and who was put up as the next leader for the black community.
 
-**[Habakkuk 2:4-5](/bible/habakkuk/2#v4)**  *[[1:09:19](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=4159s)]*
+**[Habakkuk 2:4-5](/bible/habakkuk/2#v4)**  *[[1:09:55](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=4195s)]*
 
 > <sup>[4](/bible/habakkuk/2#v4)</sup> Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.
 
@@ -134,13 +134,13 @@ Shalom, Israel. The Deacon brings forth the class, following the brothers who ta
 
 - But gathereth unto him all nations, and heapeth unto him all people: which nation on earth gathers all people, the great melting pot? Mystery Babylon the great: the United States of America, where every nation dwells, including the twelve tribes of Israel.
 
-**[Matthew 16:18](/bible/matthew/16#v18)**  *[[1:13:04](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=4384s)]*
+**[Matthew 16:18](/bible/matthew/16#v18)**  *[[1:13:07](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=4387s)]*
 
 > <sup>[18](/bible/matthew/16#v18)</sup> And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it.
 
 - Upon this rock I will build my church, and the gates of hell shall not prevail against it. The church is the body of Christ, the twelve tribes. The gates of hell Christ was speaking of at that time was Rome.
 
-**[John 11:48](/bible/john/11#v48)**  *[[1:13:49](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=4429s)]*
+**[John 11:48](/bible/john/11#v48)**  *[[1:13:52](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=4432s)]*
 
 > <sup>[48](/bible/john/11#v48)</sup> If we let him thus alone, all men will believe on him: and the Romans shall come and take away both our place and nation.
 
@@ -154,7 +154,7 @@ A history run down through the covenant with hell and death. In 1619 we were bro
 - Video played in class: Dr. King five days before his death, recounted by a friend: "We fought long for integration. It looks like we're going to get it. But I'm afraid that we're integrating into a burning house. America's lost whatever little moral vision it had, and a nation not governed by moral principles is headed for an abyss. Black people may be getting into a system that in the final analysis is a Sodom and Gomorrah." He was shown something. And in the mountaintop speech the night before he was killed: "I may not get there with you, but we as a people will get to the promised land. Mine eyes have seen the glory of the coming of the Lord." The promised land he spoke of was not America; he had already said America was a burning house. His dream changed from little boys and girls holding hands to we as a people. He heard and saw things that got him killed, and none of you speak evil against this man, because this man died for his people. Which one of you is ready to die for your people?
 - The big six of the civil rights movement were shown, and footage played of one of the national leaders of that era, an advisor to presidents, whose stated program was to give the Negro a stake in the system and to have the business community consciously include us: integration into corporate America. That is the angle Dr. King was against. The bargain took away our spending power: we had our own restaurants, our own buses, our own doctors and nurses, and our money circulated among us; integration sent it all into their corporations. They pacified the people with jobs, the way relief programs did in 1932, and the votes were sold to one party for generations, exactly as the thumbnail boast said.
 
-**[2 Maccabees 4:14-15](/bible/2-maccabees/4#v14)**  *[[2:28:25](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=8905s)]*
+**[2 Maccabees 4:14-15](/bible/2-maccabees/4#v14)**  *[[2:28:28](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=8908s)]*
 
 > <sup>[14](/bible/2-maccabees/4#v14)</sup> That the priests had no courage to serve any more at the altar, but despising the temple, and neglecting the sacrifices, hastened to be partakers of the unlawful allowance in the place of exercise, after the game of Discus called them forth;
 >
@@ -163,13 +163,13 @@ A history run down through the covenant with hell and death. In 1619 we were bro
 - Definition read in class: assimilation is the process where a minority group adopts the dominant culture's norms and becomes indistinguishable from them, often losing their original culture; integration allows individuals to join a new society while retaining their original culture. The Chinese in America kept their customs, their own city, their own economic power; the Arabs kept their religion and their garments. All nations integrate. But the children of the slave trade were not integrated into American society; we were assimilated. We lost our culture.
 - The priests had no courage to serve any more at the altar, but, despising the temple and neglecting the sacrifices, hastened to be partakers of the unlawful allowance; not setting by the honours of their fathers, but liking the glory of the Grecians best of all. That is what happened to our people here: we love the white man's culture, his ways, and his god better than our own. You do not see the other nations worshipping the god of the people who enslaved them. What holidays do we keep? Fourth of July, Christmas, Easter: European holidays we learned in slavery.
 
-**[Deuteronomy 28:29](/bible/deuteronomy/28#v29)**  *[[2:32:33](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=9153s)]*
+**[Deuteronomy 28:29](/bible/deuteronomy/28#v29)**  *[[2:32:39](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=9159s)]*
 
 > <sup>[29](/bible/deuteronomy/28#v29)</sup> And thou shalt grope at noonday, as the blind gropeth in darkness, and thou shalt not prosper in thy ways: and thou shalt be only oppressed and spoiled evermore, and no man shall save thee.
 
 - Thou shalt grope at noonday, as the blind gropeth in darkness, and thou shalt not prosper in thy ways: and thou shalt be only oppressed and spoiled evermore. When Jim Crow ended and civil rights began, they did not end the oppression; they implemented another form of it, through the prisons, through war and crime in our communities. Only oppressed and spoiled evermore, until the Lord ends it.
 
-**[Isaiah 30:12-13](/bible/isaiah/30#v12)**  *[[2:33:11](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=9191s)]*
+**[Isaiah 30:12-13](/bible/isaiah/30#v12)**  *[[2:33:55](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=9235s)]*
 
 > <sup>[12](/bible/isaiah/30#v12)</sup> Wherefore thus saith the Holy One of Israel, Because ye despise this word, and trust in oppression and perverseness, and stay thereon:
 >
@@ -184,7 +184,7 @@ A history run down through the covenant with hell and death. In 1619 we were bro
 
 - For they have healed the hurt of the daughter of my people slightly, saying, Peace, peace; when there is no peace. That slight healing was the civil rights settlement: the leaders said peace, the white man has changed, he is not lynching us any more. But the institutions were built on racism and set up to keep us at the bottom of society, and the work simply moved out of sight. Slightly healed is not healed.
 
-**[Wisdom of Solomon 14:21-22](/bible/wisdom-of-solomon/14#v21)**  *[[2:38:03](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=9483s)]*
+**[Wisdom of Solomon 14:21-22](/bible/wisdom-of-solomon/14#v21)**  *[[2:38:08](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=9488s)]*
 
 > <sup>[21](/bible/wisdom-of-solomon/14#v21)</sup> And this was an occasion to deceive the world: for men, serving either calamity or tyranny, did ascribe unto stones and stocks the incommunicable name.
 
@@ -194,7 +194,7 @@ A history run down through the covenant with hell and death. In 1619 we were bro
 
 > <sup>[22](/bible/wisdom-of-solomon/14#v22)</sup> Moreover this was not enough for them, that they erred in the knowledge of God; but whereas they lived in the great war of ignorance, those so great plagues called they peace.
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:43:01](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=9781s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:43:06](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=9786s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -208,7 +208,7 @@ A history run down through the covenant with hell and death. In 1619 we were bro
 
 - Neither with you only do I make this covenant and this oath; but also with him that is not here with us this day: that is us, the generations to come, the slaves that would go into the second Egypt on ships. Chapter 29 is a continuation of chapter 28.
 
-**[Deuteronomy 29:19-23](/bible/deuteronomy/29#v19)**  *[[2:44:30](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=9870s)]*
+**[Deuteronomy 29:19-23](/bible/deuteronomy/29#v19)**  *[[2:44:23](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=9863s)]*
 
 > <sup>[19](/bible/deuteronomy/29#v19)</sup> And it come to pass, when he heareth the words of this curse, that he bless himself in his heart, saying, I shall have peace, though I walk in the imagination of mine heart, to add drunkenness to thirst:
 
@@ -226,7 +226,7 @@ A history run down through the covenant with hell and death. In 1619 we were bro
 >
 > <sup>[23](/bible/deuteronomy/29#v23)</sup> And that the whole land thereof is brimstone, and salt, and burning, that it is not sown, nor beareth, nor any grass groweth therein, like the overthrow of Sodom, and Gomorrah, Admah, and Zeboim, which the Lord overthrew in his anger, and in his wrath:
 
-**[Jeremiah 50:31-38](/bible/jeremiah/50#v31)**  *[[2:47:25](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=10045s)]*
+**[Jeremiah 50:31-38](/bible/jeremiah/50#v31)**  *[[2:47:33](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=10053s)]*
 
 > <sup>[31](/bible/jeremiah/50#v31)</sup> Behold, I am against thee, O thou most proud, saith the Lord God of hosts: for thy day is come, the time that I will visit thee.
 
@@ -250,7 +250,7 @@ A history run down through the covenant with hell and death. In 1619 we were bro
 >
 > <sup>[38](/bible/jeremiah/50#v38)</sup> A drought is upon her waters; and they shall be dried up: for it is the land of graven images, and they are mad upon their idols.
 
-**[Jeremiah 51:25](/bible/jeremiah/51#v25)**  *[[2:50:53](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=10253s)]*
+**[Jeremiah 51:25](/bible/jeremiah/51#v25)**  *[[2:50:57](https://www.youtube.com/watch?v=Bb3r5SDV3PI&t=10257s)]*
 
 > <sup>[25](/bible/jeremiah/51#v25)</sup> Behold, I am against thee, O destroying mountain, saith the Lord, which destroyest all the earth: and I will stretch out mine hand upon thee, and roll thee down from the rocks, and will make thee a burnt mountain.
 

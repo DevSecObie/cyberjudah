@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "nations", "purpose", "the-la
 
 ## Introduction
 
-*[[7:04](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=424s)]* Navigating through Paul's letters: a walk through Galatians, continuing a series that began with Acts 10, Romans 11, and Romans 3 through 5. Peter vouched for all of Paul's epistles as written by the wisdom given him, hard to be understood, and twisted by the unlearned and unstable. The class works Galatians 1 through 4 verse by verse: the gospel is exclusive to Israel and any other gospel is accursed; the Gentiles Paul writes to are the dispersed Israelites among the nations; the works of the law that no man is justified by are the sacrificial law of Nehemiah 10:33; the curse of the law is death, which Christ took by hanging on a tree; the schoolmaster, the bondage, and the weak and beggarly elements are animal sacrifice, which the Pharisees kept trying to bring the churches back into; and Peter's first letter names the strangers scattered in Galatia a chosen generation and a holy nation.
+*[[7:34](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=454s)]* Navigating through Paul's letters: a walk through Galatians, continuing a series that began with Acts 10, Romans 11, and Romans 3 through 5. Peter vouched for all of Paul's epistles as written by the wisdom given him, hard to be understood, and twisted by the unlearned and unstable. The class works Galatians 1 through 4 verse by verse: the gospel is exclusive to Israel and any other gospel is accursed; the Gentiles Paul writes to are the dispersed Israelites among the nations; the works of the law that no man is justified by are the sacrificial law of Nehemiah 10:33; the curse of the law is death, which Christ took by hanging on a tree; the schoolmaster, the bondage, and the weak and beggarly elements are animal sacrifice, which the Pharisees kept trying to bring the churches back into; and Peter's first letter names the strangers scattered in Galatia a chosen generation and a holy nation.
 
 ## Scriptures Opened
 
-**[Nehemiah 10:33](/bible/nehemiah/10#v33)**  *[[7:50](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=470s)]*
+**[Nehemiah 10:33](/bible/nehemiah/10#v33)**  *[[8:56](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=536s)]*
 
 > <sup>[33](/bible/nehemiah/10#v33)</sup> For the shewbread, and for the continual meat offering, and for the continual burnt offering, of the sabbaths, of the new moons, for the set feasts, and for the holy things, and for the sin offerings to make an atonement for Israel, and for all the work of the house of our God.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "nations", "purpose", "the-la
 - The comment boards on these classes are not chalkboards. Christians who cower on Clubhouse and will not come on stage do not get to teach in the comments.
 
 
-**[2 Peter 3:15-18](/bible/2-peter/3#v15)**  *[[11:10](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=670s)]*
+**[2 Peter 3:15-18](/bible/2-peter/3#v15)**  *[[11:12](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=672s)]*
 
 > <sup>[15](/bible/2-peter/3#v15)</sup> And account that the longsuffering of our Lord is salvation; even as our beloved brother Paul also according to the wisdom given unto him hath written unto you;
 >
@@ -57,7 +57,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "nations", "purpose", "the-la
     He expounded the kingdom of God, persuading them concerning Jesus both out of the law of Moses and out of the prophets, from morning till evening. Paul's letters, from the forties to sixties AD, predate the gospels except Mark, who scribed for Peter, and possibly Matthew; John was written around 90 AD, twenty years after Rome's siege of Jerusalem. Paul was not quoting John 3:16. Luke, who travelled with him, wrote Luke and Acts, a second Luke.
 
 
-**[Galatians 1:2-16](/bible/galatians/1#v2)**  *[[20:10](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=1210s)]*
+**[Galatians 1:2-16](/bible/galatians/1#v2)**  *[[21:10](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=1270s)]*
 
 > <sup>[2](/bible/galatians/1#v2)</sup> And all the brethren which are with me, unto the churches of Galatia:
 >
@@ -100,7 +100,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "nations", "purpose", "the-la
 - It pleased God, who separated me from my mother's womb, to reveal his Son in me, that I might preach him among the heathen. Paul was called from birth despite the harm he did to the church, and Christ speaks through him; the error of the wicked calls that his opinion. Among the heathen, among the Gentiles: Israel was scattered among the nations, and that is who he writes to the entire time.
 
 
-**[Galatians 2:1-16](/bible/galatians/2#v1)**  *[[28:49](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=1729s)]*
+**[Galatians 2:1-16](/bible/galatians/2#v1)**  *[[29:22](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=1762s)]*
 
 > <sup>[1](/bible/galatians/2#v1)</sup> Then fourteen years after I went up again to Jerusalem with Barnabas, and took Titus with me also.
 >
@@ -151,7 +151,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "nations", "purpose", "the-la
     Then said the Jews, whither will he go that we shall not find him? Will he go unto the dispersed among the Gentiles, and teach the Gentiles? The dispersed are Israelites, and the Jews of the circumcision call the dispersed Israelites Gentiles. Now you know who the Gentiles are that Paul writes to.
 
 
-**[Galatians 3:1-9](/bible/galatians/3#v1)**  *[[46:18](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=2778s)]*
+**[Galatians 3:1-9](/bible/galatians/3#v1)**  *[[48:26](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=2906s)]*
 
 > <sup>[1](/bible/galatians/3#v1)</sup> O foolish Galatians, who hath bewitched you, that ye should not obey the truth, before whose eyes Jesus Christ hath been evidently set forth, crucified among you?
 >
@@ -194,7 +194,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "nations", "purpose", "the-la
     In the Lord shall all the seed of Israel be justified, and shall glory. Whether called Jews or Gentiles, all the seed of Israel is justified by faith in Christ. Show me one precept where all the seed of Edom, Moab, Ishmael, or Canaan is justified; it is nowhere in the law and prophets.
 
 
-**[Galatians 3:10-14](/bible/galatians/3#v10)**  *[[1:00:19](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=3619s)]*
+**[Galatians 3:10-14](/bible/galatians/3#v10)**  *[[1:00:26](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=3626s)]*
 
 > <sup>[10](/bible/galatians/3#v10)</sup> For as many as are of the works of the law are under the curse: for it is written, Cursed is every one that continueth not in all things which are written in the book of the law to do them.
 >
@@ -263,7 +263,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "nations", "purpose", "the-la
     If a man have committed a sin worthy of death, and thou hang him on a tree, his body shall not remain all night upon the tree, for he that is hanged is accursed of God. Hanging was our capital punishment, and Christ took on the curse, the consequence of violating the covenant, when he was hung. Acts 5:30 and Acts 10:39: whom they slew and hanged on a tree, Peter says twice.
 
 
-**[Galatians 3:15-22](/bible/galatians/3#v15)**  *[[1:18:19](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=4699s)]*
+**[Galatians 3:15-22](/bible/galatians/3#v15)**  *[[1:18:30](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=4710s)]*
 
 > <sup>[15](/bible/galatians/3#v15)</sup> Brethren, I speak after the manner of men; Though it be but a man’s covenant, yet if it be confirmed, no man disannulleth, or addeth thereto.
 >
@@ -290,7 +290,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "nations", "purpose", "the-la
 - The scripture hath concluded all under sin, that the promise by faith of Jesus Christ might be given to them that believe. All nations are sinful, but not all are under sin. Romans 3:9: we have before proved both Jews and Gentiles, that they are all under sin. Romans 11:26-32: all Israel shall be saved, for God hath concluded them all in unbelief, that he might have mercy upon all; the all under sin and in unbelief is all Israel.
 
 
-**[Galatians 3:23-29](/bible/galatians/3#v23)**  *[[1:26:32](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=5192s)]*
+**[Galatians 3:23-29](/bible/galatians/3#v23)**  *[[1:27:07](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=5227s)]*
 
 > <sup>[23](/bible/galatians/3#v23)</sup> But before faith came, we were kept under the law, shut up unto the faith which should afterwards be revealed.
 >
@@ -339,7 +339,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "nations", "purpose", "the-la
 
 *[[1:38:25](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=5905s)]* **In The News: An AI answer on the term Antiochians, read on screen.** — In 175 BC Jason bribed Antiochus IV to turn Jerusalem into a Greek-style polis and enrol its people as citizens of Antioch. Registered Israelites were called Antiochians, a betrayal of their ancestral laws and a shift to the Greek way of life that triggered the Maccabean revolt. Antiochian and Greek are synonymous, so neither Jew nor Greek is written to those Israelites' descendants.
 
-**[Galatians 4:1-10](/bible/galatians/4#v1)**  *[[1:43:18](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=6198s)]*
+**[Galatians 4:1-10](/bible/galatians/4#v1)**  *[[1:43:36](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=6216s)]*
 
 > <sup>[1](/bible/galatians/4#v1)</sup> Now I say, That the heir, as long as he is a child, differeth nothing from a servant, though he be lord of all;
 >
@@ -402,7 +402,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "nations", "purpose", "the-la
     Almost all things are by the law purged with blood. Almost, not all, so stop saying blood sacrifice; the heathen will come with that. Leviticus 5:11-12: if he be not able to bring two turtledoves or two young pigeons, he shall bring the tenth part of an ephah of fine flour for a sin offering, with no oil or frankincense, and the priest burns a memorial of it. Sirach 35:1-3: he that keepeth the law bringeth offerings enough; he that requiteth a good turn offereth fine flour; to depart from wickedness is pleasing to the Lord, and to forsake unrighteousness is a propitiation. Israel never got there; it thought it could sin and sacrifice endlessly, and the Lord said enough.
 
 
-**[Galatians 4:21-31](/bible/galatians/4#v21)**  *[[2:07:12](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=7632s)]*
+**[Galatians 4:21-31](/bible/galatians/4#v21)**  *[[2:07:35](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=7655s)]*
 
 > <sup>[21](/bible/galatians/4#v21)</sup> Tell me, ye that desire to be under the law, do ye not hear the law?
 >
@@ -435,7 +435,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "nations", "purpose", "the-la
 - Nevertheless what saith the scripture? Cast out the bondwoman and her son, for the son of the bondwoman shall not be heir with the son of the freewoman. Twofold: get the old covenant and those who maintain sacrificial law out of here, and no fleshly heathen, no Ishmael, gets our inheritance. So then, brethren, we are not children of the bondwoman, but of the free.
 
 
-**[1 Peter 1:1-2](/bible/1-peter/1#v1)**  *[[2:11:35](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=7895s)]*
+**[1 Peter 1:1-2](/bible/1-peter/1#v1)**  *[[2:12:04](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=7924s)]*
 
 > <sup>[1](/bible/1-peter/1#v1)</sup> Peter, an apostle of Jesus Christ, to the strangers scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia,
 >
@@ -468,7 +468,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "nations", "purpose", "the-la
 
 ## In Closing
 
-*[[2:13:05](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=7985s)]* Ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people, that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light; which in time past were not a people, but are now the people of God, which had not obtained mercy, but now have obtained mercy. The Galatians were Israelites, primarily of the northern kingdom, who were deceived but were being reasoned with by Paul in his letter. Happy Sabbath. All praise to the Most High God. This is war.
+*[[2:12:55](https://www.youtube.com/watch?v=XOMlLvwK8mI&t=7975s)]* Ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people, that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light; which in time past were not a people, but are now the people of God, which had not obtained mercy, but now have obtained mercy. The Galatians were Israelites, primarily of the northern kingdom, who were deceived but were being reasoned with by Paul in his letter. Happy Sabbath. All praise to the Most High God. This is war.
 
 ## Announcements & References
 

@@ -25,7 +25,7 @@ They pay archaeologists hundreds of thousands of dollars to do these digs, they 
 
 <div class="reading">
 
-Reading from a Google search on J. A. Rogers  *[[20:56](https://www.youtube.com/watch?v=075qOUs8Sbc&t=1256s)]*
+Reading from a Google search on J. A. Rogers  *[[20:58](https://www.youtube.com/watch?v=075qOUs8Sbc&t=1258s)]*
 
 - Now, a lot of y'all may have questions about J. Rogers. He was married to a black woman initially. Then, I'm not sure if she died or they got divorced. Google it real quick. J. A. Rogers. But, I do know, later on in life, he married the white woman. The white woman gave him access to all the things that he discovered and found out. She was able to get him into certain museums, certain parties, get him certain books. She got him access to a whole lot of stuff.
 
@@ -37,7 +37,7 @@ Reading from a Google search on J. A. Rogers  *[[20:56](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from *Nature Knows No Color Line* by J. A. Rogers  *[[21:33](https://www.youtube.com/watch?v=075qOUs8Sbc&t=1293s)]*
+Reading from *Nature Knows No Color Line* by J. A. Rogers  *[[21:35](https://www.youtube.com/watch?v=075qOUs8Sbc&t=1295s)]*
 
 > It could be that the Jews before they left Egypt imbibed some of the color prejudice mentioned by Massey, but it could not have been strong among them because they were dark or even black.
 
@@ -71,7 +71,7 @@ Reading from *Nature Knows No Color Line* by J. A. Rogers  *[[21:33](https://www
 
 <div class="reading">
 
-Reading from *Sex and Race: Negro-Caucasian Mixing in All Ages and All Lands* by J. A. Rogers, volume one, The Old World  *[[26:54](https://www.youtube.com/watch?v=075qOUs8Sbc&t=1614s)]*
+Reading from *Sex and Race: Negro-Caucasian Mixing in All Ages and All Lands* by J. A. Rogers, volume one, The Old World  *[[27:08](https://www.youtube.com/watch?v=075qOUs8Sbc&t=1628s)]*
 
 > But the earliest Jews were in all probability Negroes. Abraham, their ancestor, is said to have come from Chaldea and the ancient Chaldeans were black. The Chaldees, says Higgins, were originally Negroes, as was said. Two, relics of prehistoric Negroes have been discovered in this region. It is even possible that the Jews originated not in Asia, but in Africa. Gerald Massey has advanced considerable argument in proof of that theory. Whatever was the original color of the Jews, they lived for more than four centuries among the Negroid Egyptians. Only 70 Jews went to Egypt, but according to the Bible, 600,000 men left it. Which must have meant an additional two or three million women and children. Since the Jews were slaves, their women were undoubtedly concubines of the Egyptians and must have produced mixed offspring. After more than three centuries of slavery, almost every trace of the first century Jews must have been lost together with their culture.
 >
@@ -85,7 +85,7 @@ Reading from *Sex and Race: Negro-Caucasian Mixing in All Ages and All Lands* by
 
 <div class="reading">
 
-Reading from *Lost Civilizations: Ramses the Second, Magnificence on the Nile*  *[[30:24](https://www.youtube.com/watch?v=075qOUs8Sbc&t=1824s)]*
+Reading from *Lost Civilizations: Ramses the Second, Magnificence on the Nile*  *[[31:22](https://www.youtube.com/watch?v=075qOUs8Sbc&t=1882s)]*
 
 - I just want to show y'all what they found inside the tombs. Those are the slaves in Egypt working for the Egyptians. What color are they? Black. You can't get … out of those.
 
@@ -131,7 +131,7 @@ Reading from *Lost Civilizations: Ramses the Second, Magnificence on the Nile*  
 
 </div>
 
-**[Psalms 64:6](/bible/psalms/64#v6)**  *[[35:12](https://www.youtube.com/watch?v=075qOUs8Sbc&t=2112s)]*
+**[Psalms 64:6](/bible/psalms/64#v6)**  *[[35:15](https://www.youtube.com/watch?v=075qOUs8Sbc&t=2115s)]*
 
 > <sup>[6](/bible/psalms/64#v6)</sup> They search out iniquities; they accomplish a diligent search: both the inward thought of every one of them, and the heart, is deep.
 
@@ -140,7 +140,7 @@ Reading from *Lost Civilizations: Ramses the Second, Magnificence on the Nile*  
 
 <div class="reading">
 
-Reading from *Pictorial History of Israel* by Jacob A. Rubin and Meyer Barkai, the first page  *[[36:54](https://www.youtube.com/watch?v=075qOUs8Sbc&t=2214s)]*
+Reading from *Pictorial History of Israel* by Jacob A. Rubin and Meyer Barkai, the first page  *[[37:48](https://www.youtube.com/watch?v=075qOUs8Sbc&t=2268s)]*
 
 - So, again, this one of my favorite books. When you open a book, you just flip through it, Esau, Esau, Esau, Esau, Esau, Esau, Esau. But, the first page here. This is the first page in the book. And they got from the tombs of Egypt, the Israelites are black.
 
@@ -162,7 +162,7 @@ Reading from *Pictorial History of Israel* by Jacob A. Rubin and Meyer Barkai, t
 
 <div class="reading">
 
-Reading from *Picture History of Jewish Civilization*  *[[38:33](https://www.youtube.com/watch?v=075qOUs8Sbc&t=2313s)]*
+Reading from *Picture History of Jewish Civilization*  *[[38:54](https://www.youtube.com/watch?v=075qOUs8Sbc&t=2334s)]*
 
 - Got some of these books, get these books. Build your library. Cuz I'm telling you they're going to do a big clean on the internet.
 
@@ -184,7 +184,7 @@ Reading from *Picture History of Jewish Civilization*  *[[38:33](https://www.you
 
 <div class="reading">
 
-Reading from *The Israelites*, a Time-Life book  *[[42:18](https://www.youtube.com/watch?v=075qOUs8Sbc&t=2538s)]*
+Reading from *The Israelites*, a Time-Life book  *[[42:44](https://www.youtube.com/watch?v=075qOUs8Sbc&t=2564s)]*
 
 - On the cover, soon as I saw the cover I was going to throw the book back, but then our spirit said just open the book. So, I opened the book and it flipped to this. I said, "Wait a minute. Wait a minute. Wait a minute. I see a black guy right there."
 
@@ -228,7 +228,7 @@ Reading from *The Israelites*, a Time-Life book  *[[42:18](https://www.youtube.c
 
 <div class="reading">
 
-Reading from *Our Living Bible*  *[[48:57](https://www.youtube.com/watch?v=075qOUs8Sbc&t=2937s)]*
+Reading from *Our Living Bible*  *[[49:26](https://www.youtube.com/watch?v=075qOUs8Sbc&t=2966s)]*
 
 - Our Living Bible, another good book. Now, there's a series of this, which comes in a set of five, but this one here sums all five up to make an abbreviation of the five books.
 
@@ -252,7 +252,7 @@ Reading from *Our Living Bible*  *[[48:57](https://www.youtube.com/watch?v=075qO
 
 </div>
 
-**[Genesis 37:1-2](/bible/genesis/37#v1)**  *[[52:39](https://www.youtube.com/watch?v=075qOUs8Sbc&t=3159s)]*
+**[Genesis 37:1-2](/bible/genesis/37#v1)**  *[[52:40](https://www.youtube.com/watch?v=075qOUs8Sbc&t=3160s)]*
 
 > <sup>[1](/bible/genesis/37#v1)</sup> And Jacob dwelt in the land wherein his father was a stranger, in the land of Canaan.
 >
@@ -338,7 +338,7 @@ Reading from *Our Living Bible*  *[[48:57](https://www.youtube.com/watch?v=075qO
 
     He that is faithful in that which is least is faithful also in much. This explains why Joseph was faithful. He's in slavery now, but he was faithful to Potiphar, and Potiphar raised him up. A lot of brothers and sisters have jobs; the Most High is observing us in whatever we're doing. The least that we're faithful in is these little jobs out here. Just like Joseph was in captivity, we're in captivity, but that doesn't mean we can steal, lie, or rob. When you're on your jobs, deal right. God is watching each and every one of us.
 
-**[Genesis 39:7-12](/bible/genesis/39#v7)**  *[[1:02:58](https://www.youtube.com/watch?v=075qOUs8Sbc&t=3778s)]*
+**[Genesis 39:7-12](/bible/genesis/39#v7)**  *[[1:02:53](https://www.youtube.com/watch?v=075qOUs8Sbc&t=3773s)]*
 
 > <sup>[7](/bible/genesis/39#v7)</sup> And it came to pass after these things, that his master’s wife cast her eyes upon Joseph; and she said, Lie with me.
 >
@@ -368,7 +368,7 @@ Reading from *Our Living Bible*  *[[48:57](https://www.youtube.com/watch?v=075qO
 >
 > <sup>[12](/bible/genesis/39#v12)</sup> And she caught him by his garment, saying, Lie with me: and he left his garment in her hand, and fled, and got him out.
 
-**[Genesis 39:13-20](/bible/genesis/39#v13)**  *[[1:07:07](https://www.youtube.com/watch?v=075qOUs8Sbc&t=4027s)]*
+**[Genesis 39:13-20](/bible/genesis/39#v13)**  *[[1:07:18](https://www.youtube.com/watch?v=075qOUs8Sbc&t=4038s)]*
 
 > <sup>[13](/bible/genesis/39#v13)</sup> And it came to pass, when she saw that he had left his garment in her hand, and was fled forth,
 >
@@ -412,7 +412,7 @@ Reading from *Our Living Bible*  *[[48:57](https://www.youtube.com/watch?v=075qO
 
     My son, if thou come to serve the Lord, prepare thy soul for temptation. Joseph understood this, because his father taught him. Make not haste in time of trouble: don't leave this truth in your time of trouble, because Satan will tell you that you had it better when you served him. Whatsoever is brought upon thee take cheerfully, and be patient when thou art changed to a low estate. Joseph's family was rich; Jacob was wealthy. Joseph was taken from all that, and now he's in the midst of poverty, in prison. Just as it goes for us, it went for our father Joseph.
 
-**[Genesis 39:21-23](/bible/genesis/39#v21)**  *[[1:12:56](https://www.youtube.com/watch?v=075qOUs8Sbc&t=4376s)]*
+**[Genesis 39:21-23](/bible/genesis/39#v21)**  *[[1:13:06](https://www.youtube.com/watch?v=075qOUs8Sbc&t=4386s)]*
 
 > <sup>[21](/bible/genesis/39#v21)</sup> But the Lord was with Joseph, and shewed him mercy, and gave him favour in the sight of the keeper of the prison.
 >
@@ -428,7 +428,7 @@ Reading from *Our Living Bible*  *[[48:57](https://www.youtube.com/watch?v=075qO
 
     When a man's ways please the Lord, he maketh even his enemies to be at peace with him. That's what happened with Joseph.
 
-**[Genesis 40:1-23](/bible/genesis/40#v1)**  *[[1:14:26](https://www.youtube.com/watch?v=075qOUs8Sbc&t=4466s)]*
+**[Genesis 40:1-23](/bible/genesis/40#v1)**  *[[1:14:28](https://www.youtube.com/watch?v=075qOUs8Sbc&t=4468s)]*
 
 > <sup>[1](/bible/genesis/40#v1)</sup> And it came to pass after these things, that the butler of the king of Egypt and his baker had offended their lord the king of Egypt.
 >
@@ -761,7 +761,7 @@ Reading from *Our Living Bible*  *[[48:57](https://www.youtube.com/watch?v=075qO
 
 <div class="reading">
 
-Reading from a news headline, on screen  *[[1:48:44](https://www.youtube.com/watch?v=075qOUs8Sbc&t=6524s)]*
+Reading from a news headline, on screen  *[[1:48:47](https://www.youtube.com/watch?v=075qOUs8Sbc&t=6527s)]*
 
 > Texas GOP's new map would move Representative Crockett's home out of her district / dem seats.
 
@@ -905,7 +905,7 @@ Reading from the Book of Jasher, chapter 54  *[[2:01:37](https://www.youtube.com
 
 <div class="reading">
 
-Reading from signs from the Jim Crow era, shown on screen  *[[2:18:38](https://www.youtube.com/watch?v=075qOUs8Sbc&t=8318s)]*
+Reading from signs from the Jim Crow era, shown on screen  *[[2:18:41](https://www.youtube.com/watch?v=075qOUs8Sbc&t=8321s)]*
 
 > We serve whites only. No Spanish or Mexicans.
 
@@ -938,7 +938,7 @@ Reading from signs from the Jim Crow era, shown on screen  *[[2:18:38](https://w
 
     The great city is Babylon the Great, which spiritually is called Sodom and Egypt, where also our Lord was crucified. This isn't the real Sodom or the real Egypt; it is a spiritual Sodom and a spiritual Egypt. On the dollar bill you have the pyramid with 1776 at the bottom, Novus Ordo Seclorum, and the obelisk stands in Washington. America knows this is a spiritual Egypt where they have captured tribes of Israel. And our Lord was crucified in Jerusalem; those same spirits that hated and murdered Christ are here again. They hate his image and they hate his teachings.
 
-**[Genesis 47:1-4](/bible/genesis/47#v1)**  *[[2:23:12](https://www.youtube.com/watch?v=075qOUs8Sbc&t=8592s)]*
+**[Genesis 47:1-4](/bible/genesis/47#v1)**  *[[2:23:15](https://www.youtube.com/watch?v=075qOUs8Sbc&t=8595s)]*
 
 > <sup>[1](/bible/genesis/47#v1)</sup> Then Joseph came and told Pharaoh, and said, My father and my brethren, and their flocks, and their herds, and all that they have, are come out of the land of Canaan; and, behold, they are in the land of Goshen.
 >
@@ -952,7 +952,7 @@ Reading from signs from the Jim Crow era, shown on screen  *[[2:18:38](https://w
 
 <div class="reading">
 
-Reading from *Lost Civilizations: Ramses the Second, Magnificence on the Nile*, again  *[[2:24:19](https://www.youtube.com/watch?v=075qOUs8Sbc&t=8659s)]*
+Reading from *Lost Civilizations: Ramses the Second, Magnificence on the Nile*, again  *[[2:24:46](https://www.youtube.com/watch?v=075qOUs8Sbc&t=8686s)]*
 
 - Why was Joseph telling them to say that you are shepherds? You see where it says 15th Dynasty Hyksos?
 
@@ -966,7 +966,7 @@ Reading from *Lost Civilizations: Ramses the Second, Magnificence on the Nile*, 
 
 </div>
 
-**[Genesis 47:15-20](/bible/genesis/47#v15)**  *[[2:26:10](https://www.youtube.com/watch?v=075qOUs8Sbc&t=8770s)]*
+**[Genesis 47:15-20](/bible/genesis/47#v15)**  *[[2:26:12](https://www.youtube.com/watch?v=075qOUs8Sbc&t=8772s)]*
 
 > <sup>[15](/bible/genesis/47#v15)</sup> And when money failed in the land of Egypt, and in the land of Canaan, all the Egyptians came unto Joseph, and said, Give us bread: for why should we die in thy presence? for the money faileth.
 >
@@ -1006,7 +1006,7 @@ Reading from *Lost Civilizations: Ramses the Second, Magnificence on the Nile*, 
 
     The burden of Egypt: this Egypt is Babylon the Great, like we read in Revelation 11:8. I will set the Egyptians against the Egyptians: that's civil war, everyone against his brother, city against city, kingdom against kingdom. Don't be surprised if it's blue states against red states, Democrats against Republicans, and everybody picks a side. And the Egyptians will I give over into the hand of a cruel lord; and a fierce king shall rule over them.
 
-**[Psalms 105:17-22](/bible/psalms/105#v17)**  *[[2:38:51](https://www.youtube.com/watch?v=075qOUs8Sbc&t=9531s)]*
+**[Psalms 105:17-22](/bible/psalms/105#v17)**  *[[2:38:57](https://www.youtube.com/watch?v=075qOUs8Sbc&t=9537s)]*
 
 > <sup>[17](/bible/psalms/105#v17)</sup> He sent a man before them, even Joseph, who was sold for a servant:
 
@@ -1022,7 +1022,7 @@ Reading from *Lost Civilizations: Ramses the Second, Magnificence on the Nile*, 
 >
 > <sup>[22](/bible/psalms/105#v22)</sup> To bind his princes at his pleasure; and teach his senators wisdom.
 
-**[Genesis 49:1-2](/bible/genesis/49#v1)**  *[[2:39:39](https://www.youtube.com/watch?v=075qOUs8Sbc&t=9579s)]*
+**[Genesis 49:1-2](/bible/genesis/49#v1)**  *[[2:39:41](https://www.youtube.com/watch?v=075qOUs8Sbc&t=9581s)]*
 
 > <sup>[1](/bible/genesis/49#v1)</sup> And Jacob called unto his sons, and said, Gather yourselves together, that I may tell you that which shall befall you in the last days.
 >
@@ -1052,7 +1052,7 @@ Reading from *Lost Civilizations: Ramses the Second, Magnificence on the Nile*, 
 
 <div class="reading">
 
-Reading from *Lost Tribes and Promised Land*  *[[2:42:27](https://www.youtube.com/watch?v=075qOUs8Sbc&t=9747s)]*
+Reading from *Lost Tribes and Promised Land*  *[[2:42:37](https://www.youtube.com/watch?v=075qOUs8Sbc&t=9757s)]*
 
 - Now, I got this back in the '90s. Y'all can probably get this today.
 
@@ -1094,7 +1094,7 @@ Reading from *Lost Tribes and Promised Land*  *[[2:42:27](https://www.youtube.co
 
 <div class="reading">
 
-Reading from *Lost Tribes and Promised Land*, continued  *[[2:45:39](https://www.youtube.com/watch?v=075qOUs8Sbc&t=9939s)]*
+Reading from *Lost Tribes and Promised Land*, continued  *[[2:45:49](https://www.youtube.com/watch?v=075qOUs8Sbc&t=9949s)]*
 
 > Upon his return to Cartagena, the Judaizing Montesinos had found himself accused by the Inquisition and put in prison. Praying for salvation in his cell one day, he was reciting what was by then a standard formula among New World Marranos, "Blessed be the name of the Lord, who has not made me an idolater, a barbarian, a negro, an Indian." When suddenly he stopped. "Those Indians," he told himself, "they are Hebrews."
 >
@@ -1254,7 +1254,7 @@ Reading from *Lost Tribes and Promised Land*, continued  *[[2:45:39](https://www
 
     Behold, I will take the stick of Joseph, which is in the hand of Ephraim. See that? Joseph, which is in the hand of Ephraim. That's how you know Joseph stands for Ephraim in Revelation 7. And he will put them with the stick of Judah, and make them one stick.
 
-**[Genesis 50:15-20](/bible/genesis/50#v15)**  *[[3:05:11](https://www.youtube.com/watch?v=075qOUs8Sbc&t=11111s)]*
+**[Genesis 50:15-20](/bible/genesis/50#v15)**  *[[3:05:23](https://www.youtube.com/watch?v=075qOUs8Sbc&t=11123s)]*
 
 - When Jacob died, the brothers were scared that Joseph would seek revenge, and they sent a messenger begging forgiveness. And Joseph wept when they spake unto him.
 
@@ -1308,7 +1308,7 @@ Reading from *Lost Tribes and Promised Land*, continued  *[[2:45:39](https://www
 
 > <sup>[20](/bible/genesis/50#v20)</sup> But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.
 
-**[Isaiah 43:3-7](/bible/isaiah/43#v3)**  *[[3:10:13](https://www.youtube.com/watch?v=075qOUs8Sbc&t=11413s)]*
+**[Isaiah 43:3-7](/bible/isaiah/43#v3)**  *[[3:10:22](https://www.youtube.com/watch?v=075qOUs8Sbc&t=11422s)]*
 
 > <sup>[3](/bible/isaiah/43#v3)</sup> For I am the Lord thy God, the Holy One of Israel, thy Saviour: I gave Egypt for thy ransom, Ethiopia and Seba for thee.
 >
@@ -1330,7 +1330,7 @@ Reading from *Lost Tribes and Promised Land*, continued  *[[2:45:39](https://www
 
 > <sup>[7](/bible/isaiah/43#v7)</sup> Even every one that is called by my name: for I have created him for my glory, I have formed him; yea, I have made him.
 
-**[Isaiah 11:13](/bible/isaiah/11#v13)**  *[[3:12:16](https://www.youtube.com/watch?v=075qOUs8Sbc&t=11536s)]*
+**[Isaiah 11:13](/bible/isaiah/11#v13)**  *[[3:12:23](https://www.youtube.com/watch?v=075qOUs8Sbc&t=11543s)]*
 
 > <sup>[13](/bible/isaiah/11#v13)</sup> The envy also of Ephraim shall depart, and the adversaries of Judah shall be cut off: Ephraim shall not envy Judah, and Judah shall not vex Ephraim.
 
@@ -1355,7 +1355,7 @@ Reading from *Lost Tribes and Promised Land*, continued  *[[2:45:39](https://www
 
     Thou shalt love thy neighbour as thyself. When it says thy neighbour, like we read in Leviticus, it means the children of thy people: your own nation. That's something we have not learned; you look at South Africa and they have not learned it either, despising their own people. God's laws must continue to be pushed and taught in this earth. No one is entering New Jerusalem with hatred in their heart.
 
-**[Zechariah 9:11-17](/bible/zechariah/9#v11)**  *[[3:14:28](https://www.youtube.com/watch?v=075qOUs8Sbc&t=11668s)]*
+**[Zechariah 9:11-17](/bible/zechariah/9#v11)**  *[[3:14:39](https://www.youtube.com/watch?v=075qOUs8Sbc&t=11679s)]*
 
 - As for thee also, by the blood of thy covenant I have sent forth thy prisoners out of the pit wherein is no water. The blood of the covenant is the new covenant blood of Christ. We are the prisoners; the pit is the same valley as Ezekiel 37, and that pit is Babylon the Great. No water means no truth in this land.
 

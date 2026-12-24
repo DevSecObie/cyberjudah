@@ -22,7 +22,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "mental-health", "satan"]
 ## Scriptures Opened
 
 
-**[Ephesians 6:11-12](/bible/ephesians/6#v11)**  *[[2:52](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=172s)]*
+**[Ephesians 6:11-12](/bible/ephesians/6#v11)**  *[[2:55](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=175s)]*
 
 > <sup>[11](/bible/ephesians/6#v11)</sup> Put on the whole armour of God, that ye may be able to stand against the wiles of the devil.
 >
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "mental-health", "satan"]
 
 - For we wrestle not against flesh and blood: We don't fight flesh and blood. The way we fight is spiritual, which is why we put on the armor of God, the spirit of God. In the spirit God raises up that exceeding great army, with sword, shield and buckler, to fight the spiritual wickedness in high places.
 
-**[Revelation 18:23](/bible/revelation/18#v23)**  *[[3:46](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=226s)]*
+**[Revelation 18:23](/bible/revelation/18#v23)**  *[[4:14](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=254s)]*
 
 > <sup>[23](/bible/revelation/18#v23)</sup> And the light of a candle shall shine no more at all in thee; and the voice of the bridegroom and of the bride shall be heard no more at all in thee: for thy merchants were the great men of the earth; for by thy sorceries were all nations deceived.
 
@@ -42,11 +42,11 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "mental-health", "satan"]
 
 - For by thy sorceries were all nations deceived: By your witchcraft every nation was deceived, and the main nation deceived was the Israelites.
 
-- *[[34:16](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=2056s)]* The Druids kept their new year on October 31st, Halloween, the night of the dead. Companies set their fiscal year to end on October 31st and call it their natural business cycle. So the merchants that deceived all nations by their sorceries keep the same new year as the necromancy of Halloween, while the populace keeps January 1st.
+- *[[4:14](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=254s)]* The Druids kept their new year on October 31st, Halloween, the night of the dead. Companies set their fiscal year to end on October 31st and call it their natural business cycle. So the merchants that deceived all nations by their sorceries keep the same new year as the necromancy of Halloween, while the populace keeps January 1st.
 
-*[[7:00](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=420s)]* **In The News: Secretary of War Pete Hegseth creates the Office of Religious Affairs in the Pentagon** — Chaplains now have a direct line to the Secretary of War, at the same time the governors are pitching new high-tech army bases. What would interfere with a chaplain's ministry? Church blitzes: Israelites teaching. If they put tech in the new bases, what comes after those who interfere with their religious affairs will be drones and robots controlled by AI and by men behind the scenes. He quoted Psalm 33:12 and George Washington, who made sure the Continental Army had chaplains. Washington was of the Whig party, which split into the Democrats and Republicans; behind both is what we now call the shadow government. Make America great again is a return to its zenith. King James and his translators wanted the people to read for themselves, and the Catholic church and its confessionals, which held the people's secrets, wanted to kill him for it in the Gunpowder Plot. They want chaplains ruling over the people again. Things are repeating.
+*[[6:55](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=415s)]* **In The News: Secretary of War Pete Hegseth creates the Office of Religious Affairs in the Pentagon** — Chaplains now have a direct line to the Secretary of War, at the same time the governors are pitching new high-tech army bases. What would interfere with a chaplain's ministry? Church blitzes: Israelites teaching. If they put tech in the new bases, what comes after those who interfere with their religious affairs will be drones and robots controlled by AI and by men behind the scenes. He quoted Psalm 33:12 and George Washington, who made sure the Continental Army had chaplains. Washington was of the Whig party, which split into the Democrats and Republicans; behind both is what we now call the shadow government. Make America great again is a return to its zenith. King James and his translators wanted the people to read for themselves, and the Catholic church and its confessionals, which held the people's secrets, wanted to kill him for it in the Gunpowder Plot. They want chaplains ruling over the people again. Things are repeating.
 
-**[Ecclesiastes 1:9-10](/bible/ecclesiastes/1#v9)**  *[[13:00](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=780s)]*
+**[Ecclesiastes 1:9-10](/bible/ecclesiastes/1#v9)**  *[[14:13](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=853s)]*
 
 > <sup>[9](/bible/ecclesiastes/1#v9)</sup> The thing that hath been, it is that which shall be; and that which is done is that which shall be done: and there is no new thing under the sun.
 >
@@ -56,13 +56,13 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "mental-health", "satan"]
 
 - And there is no new thing under the sun: Nothing is new; it has been already, of old time.
 
-**[Deuteronomy 32:17](/bible/deuteronomy/32#v17)**  *[[13:46](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=826s)]*
+**[Deuteronomy 32:17](/bible/deuteronomy/32#v17)**  *[[14:29](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=869s)]*
 
 > <sup>[17](/bible/deuteronomy/32#v17)</sup> They sacrificed unto devils, not to God; to gods whom they knew not, to new gods that came newly up, whom your fathers feared not.
 
 - They sacrificed unto devils, not to God; to gods whom they knew not, to new gods that came newly up: There is no new thing under the sun, but in prophecy there are new gods. They sacrifice to the same devils with new faces, new ways and new administrations behind how you worship the idols. For a while they were asleep, while the liberals and the Democrats ran things. Now they are doing it again.
 
-**[Habakkuk 1:6,9-11](/bible/habakkuk/1#v6)**  *[[15:15](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=915s)]*
+**[Habakkuk 1:6,9-11](/bible/habakkuk/1#v6)**  *[[15:24](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=924s)]*
 
 > <sup>[6](/bible/habakkuk/1#v6)</sup> For, lo, I raise up the Chaldeans, that bitter and hasty nation, which shall march through the breadth of the land, to possess the dwellingplaces that are not theirs.
 >
@@ -88,9 +88,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "mental-health", "satan"]
 
 - And offend, imputing this his power unto his god: His god with a lowercase g, the same new gods that came newly up. Pete Hegseth is doing the same thing. God's judgment is as a ring: it slowed down, and with make America great again it is coming right back up.
 
-*[[19:25](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=1165s)]* **In The News: Out of the Shadows: mind control through comedy** — Desensitizing you is mind control. Put it in a comedy and you think it's fiction; then when someone brings documents, you've watched too much TV. The CIA invented the term conspiracy theory for the same purpose. Comedy, music and holiday shows are the best way to get under your skin: Harry Potter's theme, Charlie Brown, Polar Express, the Grinch, Scrooge, Mickey Mouse Clubhouse. A little laughter softens the mind so they can slide the doctrine in. Media, medium: media has witchcraft in it.
+*[[19:28](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=1168s)]* **In The News: Out of the Shadows: mind control through comedy** — Desensitizing you is mind control. Put it in a comedy and you think it's fiction; then when someone brings documents, you've watched too much TV. The CIA invented the term conspiracy theory for the same purpose. Comedy, music and holiday shows are the best way to get under your skin: Harry Potter's theme, Charlie Brown, Polar Express, the Grinch, Scrooge, Mickey Mouse Clubhouse. A little laughter softens the mind so they can slide the doctrine in. Media, medium: media has witchcraft in it.
 
-**[2 Esdras 5:37](/bible/2-esdras/5#v37)**  *[[25:15](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=1515s)]*
+**[2 Esdras 5:37](/bible/2-esdras/5#v37)**  *[[25:43](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=1543s)]*
 
 > <sup>[37](/bible/2-esdras/5#v37)</sup> Open me the places that are closed, and bring me forth the winds that in them are shut up, shew me the image of a voice: and then I will declare to thee the thing that thou labourest to know.
 
@@ -102,7 +102,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "mental-health", "satan"]
 
 - The most wicked time of the year is October to December. Summer's sins are obscure next to it. This evil is in your face: devil worship, necromancy, another god, and even knowing that, you still miss it.
 
-**[Isaiah 19:3](/bible/isaiah/19#v3)**  *[[29:51](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=1791s)]*
+**[Isaiah 19:3](/bible/isaiah/19#v3)**  *[[29:56](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=1796s)]*
 
 > <sup>[3](/bible/isaiah/19#v3)</sup> And the spirit of Egypt shall fail in the midst thereof; and I will destroy the counsel thereof: and they shall seek to the idols, and to the charmers, and to them that have familiar spirits, and to the wizards.
 
@@ -110,7 +110,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "mental-health", "satan"]
 
 - And they shall seek to the idols, and to the charmers, and to them that have familiar spirits, and to the wizards: The scientists, the religious leaders and the technological giants are the charmers, the ones with familiar spirits and the wizards. That's wizardry. That's witchcraft.
 
-**[Wisdom of Solomon 7:17-20](/bible/wisdom-of-solomon/7#v17)**  *[[30:33](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=1833s)]*
+**[Wisdom of Solomon 7:17-20](/bible/wisdom-of-solomon/7#v17)**  *[[31:27](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=1887s)]*
 
 > <sup>[17](/bible/wisdom-of-solomon/7#v17)</sup> For he hath given me certain knowledge of the things that are, namely, to know how the world was made, and the operation of the elements:
 >
@@ -128,7 +128,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "mental-health", "satan"]
 
 - And the reasonings of men: They can get into your mind. Psychology: they are given understanding of these things, not by righteous discernment from the scriptures and the commandments, but by witchcraft, sacrifices and wicked experiments. They find out how a man's mind works and program it to go the way they want, and that's what they put on television.
 
-**[Mark 12:26-27](/bible/mark/12#v26)**  *[[36:52](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=2212s)]*
+**[Mark 12:26-27](/bible/mark/12#v26)**  *[[37:38](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=2258s)]*
 
 > <sup>[26](/bible/mark/12#v26)</sup> And as touching the dead, that they rise: have ye not read in the book of Moses, how in the bush God spake unto him, saying, I am the God of Abraham, and the God of Isaac, and the God of Jacob?
 >
@@ -138,7 +138,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "mental-health", "satan"]
 
 *[[41:46](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=2506s)]* **In The News: The Mitchells vs. the Machines: the Wi-Fi goes out** — Digitally dependent people say, to restore the Wi-Fi we must make a sacrifice to the router. People really act like that. Israelites are outside teaching. Don't come to Psalms 133 with no Bible and only your phone. Learn to read books, history books, even a fantasy or a thriller: reading slows your thoughts, helps you articulate your mind, and stops you being scared of words.
 
-**[Revelation 13:16](/bible/revelation/13#v16)**  *[[53:52](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=3232s)]*
+**[Revelation 13:16](/bible/revelation/13#v16)**  *[[54:40](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=3280s)]*
 
 > <sup>[16](/bible/revelation/13#v16)</sup> And he causeth all, both small and great, rich and poor, free and bond, to receive a mark in their right hand, or in their foreheads:
 
@@ -154,7 +154,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "mental-health", "satan"]
 
 *[[1:06:13](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=3973s)]* **In The News: The Social Dilemma** — Everything you do online is watched and recorded: what image you stop on, for how long. The deleted message isn't deleted, the incognito window isn't private, and cookies only clear on your end. Look at a woman a second too long and she'll be all over your feed; use it for good and it will feed you books and history. Phones listen and scan, TVs have been caught watching, and information passes between phones as you walk past. Engineers use your psychology against you. Each tag and like gives a hit of dopamine, and with repetition it takes more to get the same effect. Teen girls hospitalized for self-harm since 2011: up 62 percent for older teens and 189 percent for preteens. Search results differ by where you live, so two close friends see two different worlds. The prefrontal cortex is not finished until the mid to late twenties, so children get these tools when they can least control themselves. That's why your kids fight you when you take the phone.
 
-**[Wisdom of Solomon 15:4-5](/bible/wisdom-of-solomon/15#v4)**  *[[1:13:03](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=4383s)]*
+**[Wisdom of Solomon 15:4-5](/bible/wisdom-of-solomon/15#v4)**  *[[1:14:53](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=4493s)]*
 
 > <sup>[4](/bible/wisdom-of-solomon/15#v4)</sup> For neither did the mischievous invention of men deceive us, nor an image spotted with divers colours, the painter’s fruitless labour;
 >
@@ -170,7 +170,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "mental-health", "satan"]
 
 - And so they desire the form of a dead image, that hath no breath: It isn't even actual people in front of you. That's the inordinate affection of the last days. Your whole idea of a woman or a man is swipe right, so you can't talk to a sister in a regular way.
 
-**[Isaiah 47:12-13](/bible/isaiah/47#v12)**  *[[1:23:54](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=5034s)]*
+**[Isaiah 47:12-13](/bible/isaiah/47#v12)**  *[[1:24:05](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=5045s)]*
 
 > <sup>[12](/bible/isaiah/47#v12)</sup> Stand now with thine enchantments, and with the multitude of thy sorceries, wherein thou hast laboured from thy youth; if so be thou shalt be able to profit, if so be thou mayest prevail.
 >
@@ -180,7 +180,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "mental-health", "satan"]
 
 - Let now the astrologers, the stargazers, the monthly prognosticators, stand up, and save thee from these things that shall come upon thee: They believe their witchcraft, their social media and everything they have, will save them from what is to come. Walk into an Apple store and your phone pings: it knows what phone you have and how many you've had. Information passes from phone to phone as you walk by, and that's how scammers work. Then you put your whole life on social media.
 
-**[Deuteronomy 22:5](/bible/deuteronomy/22#v5)**  *[[1:28:19](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=5299s)]*
+**[Deuteronomy 22:5](/bible/deuteronomy/22#v5)**  *[[1:28:54](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=5334s)]*
 
 > <sup>[5](/bible/deuteronomy/22#v5)</sup> The woman shall not wear that which pertaineth unto a man, neither shall a man put on a woman’s garment: for all that do so are abomination unto the Lord thy God.
 
@@ -192,13 +192,13 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "mental-health", "satan"]
 
 - Brothers snatch up a sister used to dressing immodest and then try to make her dress in order: you picked up a crackhead and you're taking her pipe away. As the Hulk was bewitched by the witch and destroyed a town, so wives act with their husbands, and brothers with their brothers and their wives: a beast let out on the people you're supposed to protect, tricked into believing right is wrong and wrong is right.
 
-**[Job 14:4](/bible/job/14#v4)**  *[[1:36:42](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=5802s)]*
+**[Job 14:4](/bible/job/14#v4)**  *[[1:36:56](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=5816s)]*
 
 > <sup>[4](/bible/job/14#v4)</sup> Who can bring a clean thing out of an unclean? not one.
 
 - Who can bring a clean thing out of an unclean? not one: Nobody can make clean what is naturally unclean. Read every dictionary since Greece and you can never make me believe pork is clean, that a woman should wear men's attire, that a woman isn't to be under a man, or that you should give all your time to another god. I don't care how you explain it.
 
-**[2 Corinthians 10:12](/bible/2-corinthians/10#v12)**  *[[1:44:01](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=6241s)]*
+**[2 Corinthians 10:12](/bible/2-corinthians/10#v12)**  *[[1:44:23](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=6263s)]*
 
 > <sup>[12](/bible/2-corinthians/10#v12)</sup> For we dare not make ourselves of the number, or compare ourselves with some that commend themselves: but they measuring themselves by themselves, and comparing themselves among themselves, are not wise.
 
@@ -206,7 +206,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "mental-health", "satan"]
 
 - But they measuring themselves by themselves, and comparing themselves among themselves, are not wise: That's the social bubble: comparing yourself by yourself with a feed that tells you what you want to hear and never lets you know when you're off. You are not wise.
 
-**[2 Corinthians 11:3-4](/bible/2-corinthians/11#v3)**  *[[1:47:09](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=6429s)]*
+**[2 Corinthians 11:3-4](/bible/2-corinthians/11#v3)**  *[[1:47:21](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=6441s)]*
 
 > <sup>[3](/bible/2-corinthians/11#v3)</sup> But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.
 >
@@ -218,25 +218,25 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "mental-health", "satan"]
 
 - Or if ye receive another spirit: You're not supposed to have a different spirit from the one these scriptures give you. To study this book: turn the phone off, put it down, turn the TV off, and get inside the book.
 
-**[Revelation 1:3](/bible/revelation/1#v3)**  *[[1:51:04](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=6664s)]*
+**[Revelation 1:3](/bible/revelation/1#v3)**  *[[1:51:05](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=6665s)]*
 
 > <sup>[3](/bible/revelation/1#v3)</sup> Blessed is he that readeth, and they that hear the words of this prophecy, and keep those things which are written therein: for the time is at hand.
 
 - Blessed is he that readeth, and they that hear the words of this prophecy: The only way you'll hear it is to start reading it, and God gives you the spirit of it.
 
-**[1 Timothy 4:13](/bible/1-timothy/4#v13)**  *[[1:51:30](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=6690s)]*
+**[1 Timothy 4:13](/bible/1-timothy/4#v13)**  *[[1:51:45](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=6705s)]*
 
 > <sup>[13](/bible/1-timothy/4#v13)</sup> Till I come, give attendance to reading, to exhortation, to doctrine.
 
 - Till I come, give attendance to reading, to exhortation, to doctrine: Reading rewires the brain and protects long-term cognitive health. If you only give attention to social media and TikTok, you have a weak brain.
 
-**[2 Esdras 14:40](/bible/2-esdras/14#v40)**  *[[1:52:48](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=6768s)]*
+**[2 Esdras 14:40](/bible/2-esdras/14#v40)**  *[[1:53:29](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=6809s)]*
 
 > <sup>[40](/bible/2-esdras/14#v40)</sup> And I took it, and drank: and when I had drunk of it, my heart uttered understanding, and wisdom grew in my breast, for my spirit strengthened my memory:
 
 - For my spirit strengthened my memory: Regular reading strengthens the brain's pathways for language and memory. Ezra drank, understood, and his spirit strengthened his memory. If you want to remember the scriptures, read more and they will stick. Repetition is the key to mastery, as the Bishop says. Deep reading trains your attention span; on TikTok your brain moves about as fast as a clock ticks.
 
-**[Isaiah 33:6](/bible/isaiah/33#v6)**  *[[1:57:35](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=7055s)]*
+**[Isaiah 33:6](/bible/isaiah/33#v6)**  *[[1:57:46](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=7066s)]*
 
 > <sup>[6](/bible/isaiah/33#v6)</sup> And wisdom and knowledge shall be the stability of thy times, and strength of salvation: the fear of the Lord is his treasure.
 
@@ -244,7 +244,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "mental-health", "satan"]
 
 - And strength of salvation: Reading builds empathy and delays cognitive decline. Moses was still strong before he died. Reading expands your mind's library, and the Bible has a multitude of scenarios and events to draw on when solving a problem.
 
-**[Revelation 13:10](/bible/revelation/13#v10)**  *[[1:59:16](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=7156s)]*
+**[Revelation 13:10](/bible/revelation/13#v10)**  *[[2:00:02](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=7202s)]*
 
 > <sup>[10](/bible/revelation/13#v10)</sup> He that leadeth into captivity shall go into captivity: he that killeth with the sword must be killed with the sword. Here is the patience and the faith of the saints.
 
@@ -252,7 +252,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "media", "mental-health", "satan"]
 
 ## In Closing
 
-*[[2:01:47](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=7307s)]* Up until not long before this started, I didn't know what I would talk about, but social media was always going to be a topic. Put the phone down and pick up the book. All praise to the Most High. I'm your host, Officer Abraham, and this is the Armor of God radio show.
+*[[2:01:59](https://www.youtube.com/watch?v=fS9jmG1zhCI&t=7319s)]* Up until not long before this started, I didn't know what I would talk about, but social media was always going to be a topic. Put the phone down and pick up the book. All praise to the Most High. I'm your host, Officer Abraham, and this is the Armor of God radio show.
 
 ---
 

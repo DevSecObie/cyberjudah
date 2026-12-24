@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "discipline", "endurance", "i
 
 ## Scriptures Opened
 
-**[Sirach 6:6](/bible/sirach/6#v6)**  *[[7:35](https://www.youtube.com/watch?v=HXteD06sNrk&t=455s)]*
+**[Sirach 6:6](/bible/sirach/6#v6)**  *[[7:45](https://www.youtube.com/watch?v=HXteD06sNrk&t=465s)]*
 
 > <sup>[6](/bible/sirach/6#v6)</sup> Be in peace with many: nevertheless have but one counsellor of a thousand.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "discipline", "endurance", "i
 - Married or single, no brother should be on the phone during the week counselling a sister, and no sister should skip hundreds of sisters to ask a brother for counsel. That is the devil at the door, and some of you who think you can handle it will fall for the okey-doke. The higher you are, the more Satan comes for you, and he will use a brother or a sister to get you.
 
 
-**[Sirach 2:1-2](/bible/sirach/2#v1)**  *[[11:01](https://www.youtube.com/watch?v=HXteD06sNrk&t=661s)]*
+**[Sirach 2:1-2](/bible/sirach/2#v1)**  *[[11:04](https://www.youtube.com/watch?v=HXteD06sNrk&t=664s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 >
@@ -41,7 +41,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "discipline", "endurance", "i
 - Set thy heart aright; it is all about your mind. Constantly endure means keep fighting, do not give up, and watch for the devil, who only needs a little crack in the door to fit himself in. Make not haste in time of trouble: when correction comes, do not run; take it, repent, and keep moving.
 
 
-**[Psalms 58:3](/bible/psalms/58#v3)**  *[[14:26](https://www.youtube.com/watch?v=HXteD06sNrk&t=866s)]*
+**[Psalms 58:3](/bible/psalms/58#v3)**  *[[14:48](https://www.youtube.com/watch?v=HXteD06sNrk&t=888s)]*
 
 > <sup>[3](/bible/psalms/58#v3)</sup> The wicked are estranged from the womb: they go astray as soon as they be born, speaking lies.
 
@@ -58,7 +58,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "discipline", "endurance", "i
 
 *[[27:40](https://www.youtube.com/watch?v=HXteD06sNrk&t=1660s)]* **In The News: A Qatari official says Iran has targeted seven countries in two weeks, that Qatar produces about ten percent of the world's urea and thirty percent of its helium, and that a prolonged war will hit energy bills and aviation worldwide.** — A country the media calls weak is at war with nine countries. Iran is hitting the American bases in Muslim countries run by puppet governments, wrecking their economies so the people turn on the governments and expel the bases. Whoever planned that is uniting the Arab world, exactly as 2 Esdras 15 says.
 
-**[2 Esdras 15:16](/bible/2-esdras/15#v16)**  *[[29:10](https://www.youtube.com/watch?v=HXteD06sNrk&t=1750s)]*
+**[2 Esdras 15:16](/bible/2-esdras/15#v16)**  *[[29:57](https://www.youtube.com/watch?v=HXteD06sNrk&t=1797s)]*
 
 > <sup>[16](/bible/2-esdras/15#v16)</sup> For there shall be sedition among men, and invading one another; they shall not regard their kings nor princes, and the course of their actions shall stand in their power.
 
@@ -67,7 +67,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "discipline", "endurance", "i
 - Killing Soleimani was a big mistake, because the Arab world looked at him like the pope. Iran turned this into a holy war and is uniting the Arab world. It is just the beginning, oil is already a hundred dollars a barrel, and they intend two hundred.
 
 
-**[2 Esdras 15:29-30](/bible/2-esdras/15#v29)**  *[[32:48](https://www.youtube.com/watch?v=HXteD06sNrk&t=1968s)]*
+**[2 Esdras 15:29-30](/bible/2-esdras/15#v29)**  *[[32:49](https://www.youtube.com/watch?v=HXteD06sNrk&t=1969s)]*
 
 > <sup>[29](/bible/2-esdras/15#v29)</sup> Where the nations of the dragons of Arabia shall come out with many chariots, and the multitude of them shall be carried as the wind upon earth, that all they which hear them may fear and tremble.
 >
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "discipline", "endurance", "i
 - If you believe Iran hit eight American bases and only six soldiers died, you are more foolish than I thought. They will not tell you the number because they do not want you to think Iran has power.
 
 
-**[Sirach 3:23-24](/bible/sirach/3#v23)**  *[[35:05](https://www.youtube.com/watch?v=HXteD06sNrk&t=2105s)]*
+**[Sirach 3:23-24](/bible/sirach/3#v23)**  *[[35:36](https://www.youtube.com/watch?v=HXteD06sNrk&t=2136s)]*
 
 > <sup>[23](/bible/sirach/3#v23)</sup> Be not curious in unnecessary matters: for more things are shewed unto thee than men understand.
 >
@@ -97,7 +97,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "discipline", "endurance", "i
 
 *[[42:30](https://www.youtube.com/watch?v=HXteD06sNrk&t=2550s)]* **In The News: A commentator explains that the American empire rests on its military and on the dollar as reserve currency, enforced by bases around the world; Iran has shut the Strait of Hormuz with cheap drones and missiles, the Gulf bases are under attack, the Gulf states cannot get defense missiles from America and are asking Italy, and America is moving systems out of South Korea and Japan.** — Mike Tyson in his prime knocked everyone out until God raised a nobody named Buster Douglas and one punch erased his history. That is America, and the one punch is one black man, Jesus the Christ, in one hour. The Gulf states are learning America cannot protect them and sends their weapons to Israel instead; after this war the Arab countries will unite.
 
-**[Isaiah 43:1-10](/bible/isaiah/43#v1)**  *[[56:12](https://www.youtube.com/watch?v=HXteD06sNrk&t=3372s)]*
+**[Isaiah 43:1-10](/bible/isaiah/43#v1)**  *[[56:30](https://www.youtube.com/watch?v=HXteD06sNrk&t=3390s)]*
 
 > <sup>[1](/bible/isaiah/43#v1)</sup> But now thus saith the Lord that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine.
 >
@@ -130,7 +130,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "discipline", "endurance", "i
 
 *[[57:58](https://www.youtube.com/watch?v=HXteD06sNrk&t=3478s)]* **In The News: A March 12, 2026 report on attacks across the United States, including a shooter at Old Dominion University who shouted Allahu Akbar, with warnings that this is just the beginning.** — Yes, there are sleeper cells here as the Bible says, and some of it will be Amalek behind it. September 11 was an inside job that produced the Patriot Act and Homeland Security; America creates chaos to introduce laws. With eighty percent against the war, expect something big here in the coming months to turn the people. Sisters, get off the phone in the parking lot and pay attention to your surroundings.
 
-**[Proverbs 14:25-26](/bible/proverbs/14#v25)**  *[[1:05:26](https://www.youtube.com/watch?v=HXteD06sNrk&t=3926s)]*
+**[Proverbs 14:25-26](/bible/proverbs/14#v25)**  *[[1:05:53](https://www.youtube.com/watch?v=HXteD06sNrk&t=3953s)]*
 
 > <sup>[25](/bible/proverbs/14#v25)</sup> A true witness delivereth souls: but a deceitful witness speaketh lies.
 >
@@ -157,7 +157,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "discipline", "endurance", "i
     Having predestinated us unto the adoption of children by Jesus Christ to himself.
 
 
-**[1 Corinthians 9:16-19](/bible/1-corinthians/9#v16)**  *[[1:14:48](https://www.youtube.com/watch?v=HXteD06sNrk&t=4488s)]*
+**[1 Corinthians 9:16-19](/bible/1-corinthians/9#v16)**  *[[1:15:09](https://www.youtube.com/watch?v=HXteD06sNrk&t=4509s)]*
 
 > <sup>[16](/bible/1-corinthians/9#v16)</sup> For though I preach the gospel, I have nothing to glory of: for necessity is laid upon me; yea, woe is unto me, if I preach not the gospel!
 >
@@ -186,7 +186,7 @@ Reading from an on-screen chart of how long past empires lasted  *[[1:21:08](htt
 
 </div>
 
-**[Sirach 5:15](/bible/sirach/5#v15)**  *[[1:25:24](https://www.youtube.com/watch?v=HXteD06sNrk&t=5124s)]*
+**[Sirach 5:15](/bible/sirach/5#v15)**  *[[1:25:48](https://www.youtube.com/watch?v=HXteD06sNrk&t=5148s)]*
 
 > <sup>[15](/bible/sirach/5#v15)</sup> Be not ignorant of any thing in a great matter or a small.
 
@@ -195,7 +195,7 @@ Reading from an on-screen chart of how long past empires lasted  *[[1:21:08](htt
 - Get news from videos that just came out, not from the regular news that lies. The war has been going three weeks and some of you have no clue because you live in la-la land.
 
 
-**[Psalms 91:1-10](/bible/psalms/91#v1)**  *[[1:29:19](https://www.youtube.com/watch?v=HXteD06sNrk&t=5359s)]*
+**[Psalms 91:1-10](/bible/psalms/91#v1)**  *[[1:30:02](https://www.youtube.com/watch?v=HXteD06sNrk&t=5402s)]*
 
 > <sup>[1](/bible/psalms/91#v1)</sup> He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.
 >
@@ -226,7 +226,7 @@ Reading from an on-screen chart of how long past empires lasted  *[[1:21:08](htt
 - Because thou hast made the Lord thy habitation, there shall no evil befall thee.
 
 
-**[2 Esdras 14:1-6](/bible/2-esdras/14#v1)**  *[[1:35:36](https://www.youtube.com/watch?v=HXteD06sNrk&t=5736s)]*
+**[2 Esdras 14:1-6](/bible/2-esdras/14#v1)**  *[[1:36:32](https://www.youtube.com/watch?v=HXteD06sNrk&t=5792s)]*
 
 > <sup>[1](/bible/2-esdras/14#v1)</sup> And it came to pass upon the third day, I sat under an oak, and, behold, there came a voice out of a bush over against me, and said, Esdras, Esdras.
 >
@@ -255,7 +255,7 @@ Reading from an on-screen chart of how long past empires lasted  *[[1:21:08](htt
     He hath given me certain knowledge of the things that are, to know how the world was made and the operation of the elements, the beginning, ending, and midst of the times. God showed Solomon how the world was created, where air comes from, the spirit in fire, why the ocean never overflows. The greatest king who ever walked the earth almost was consumed by what he knew, and we have not been shown ten percent of it. Anyone who says he knows everything in the Bible is a fool; the Bishops teach more today because more of the spiritual world opens to them as time goes by.
 
 
-**[Isaiah 46:8-10](/bible/isaiah/46#v8)**  *[[1:45:21](https://www.youtube.com/watch?v=HXteD06sNrk&t=6321s)]*
+**[Isaiah 46:8-10](/bible/isaiah/46#v8)**  *[[1:46:29](https://www.youtube.com/watch?v=HXteD06sNrk&t=6389s)]*
 
 - Remember this, and shew yourselves men; bring it again to mind, O ye transgressors. Some of you are still little boys after four years. Bring to mind who you are, the mission, why you walked through that door, why you left the Christian church, why you know you are an Israelite. Some of you have one foot in and one foot out and have forgotten.
 
@@ -282,7 +282,7 @@ Reading from an on-screen chart of how long past empires lasted  *[[1:21:08](htt
 
 *[[1:52:40](https://www.youtube.com/watch?v=HXteD06sNrk&t=6760s)]* **In The News: Night footage of missiles streaking across the sky.** — That is what stars falling from heaven looks like. The prophets never saw a missile or an iron dome and described it the best they could; you are the prophets who wrote it, and it is your job to put it together.
 
-**[John 14:15-27](/bible/john/14#v15)**  *[[2:07:19](https://www.youtube.com/watch?v=HXteD06sNrk&t=7639s)]*
+**[John 14:15-27](/bible/john/14#v15)**  *[[2:08:21](https://www.youtube.com/watch?v=HXteD06sNrk&t=7701s)]*
 
 > <sup>[15](/bible/john/14#v15)</sup> If ye love me, keep my commandments.
 >
@@ -315,7 +315,7 @@ Reading from an on-screen chart of how long past empires lasted  *[[1:21:08](htt
 - Go to work, pay your bills, spend time with your wife and children, but the work of Messiah comes first. Not your job, not your wife, not your children: the kingdom of heaven first, everything else second.
 
 
-**[2 Timothy 1:7](/bible/2-timothy/1#v7)**  *[[2:09:41](https://www.youtube.com/watch?v=HXteD06sNrk&t=7781s)]*
+**[2 Timothy 1:7](/bible/2-timothy/1#v7)**  *[[2:10:23](https://www.youtube.com/watch?v=HXteD06sNrk&t=7823s)]*
 
 > <sup>[7](/bible/2-timothy/1#v7)</sup> For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.
 
@@ -354,7 +354,7 @@ Reading from the definition of *roared*, pulled up in class  *[[2:19:22](https:/
 
 </div>
 
-**[Sirach 30:21-23](/bible/sirach/30#v21)**  *[[2:26:16](https://www.youtube.com/watch?v=HXteD06sNrk&t=8776s)]*
+**[Sirach 30:21-23](/bible/sirach/30#v21)**  *[[2:26:47](https://www.youtube.com/watch?v=HXteD06sNrk&t=8807s)]*
 
 > <sup>[21](/bible/sirach/30#v21)</sup> Give not over thy mind to heaviness, and afflict not thyself in thine own counsel.
 >
@@ -381,7 +381,7 @@ Reading from the definition of *roared*, pulled up in class  *[[2:19:22](https:/
     Weep bitterly a day or two for the dead, then comfort thyself for thy heaviness, for of heaviness cometh death and the heaviness of the heart breaketh strength. Stress makes a man weak: you do not want to work out, you eat more, you gain weight, and eventually it is death. Brothers, do not let stress keep you from the work; some of you have sat in regular clothes for years with the prophecies coming to pass. What is keeping you back is sin. Examine yourself. The Most High is doing his part; it is time we do ours.
 
 
-**[Proverbs 15:13](/bible/proverbs/15#v13)**  *[[2:38:28](https://www.youtube.com/watch?v=HXteD06sNrk&t=9508s)]*
+**[Proverbs 15:13](/bible/proverbs/15#v13)**  *[[2:38:45](https://www.youtube.com/watch?v=HXteD06sNrk&t=9525s)]*
 
 > <sup>[13](/bible/proverbs/15#v13)</sup> A merry heart maketh a cheerful countenance: but by sorrow of the heart the spirit is broken.
 
@@ -410,7 +410,7 @@ Reading from the definition of *roared*, pulled up in class  *[[2:19:22](https:/
 
 ## In Closing
 
-*[[2:38:28](https://www.youtube.com/watch?v=HXteD06sNrk&t=9508s)]* A merry heart maketh a cheerful countenance, but by sorrow of the heart the spirit is broken. When correction comes and you hold a grudge and keep to yourself, we can see the dark cloud in your face, and that is when Satan gets in your head. Correction can be a good thing or a bad thing; it is up to you. Use it to build yourself up. Twelve tribes, worldwide.
+*[[2:38:45](https://www.youtube.com/watch?v=HXteD06sNrk&t=9525s)]* A merry heart maketh a cheerful countenance, but by sorrow of the heart the spirit is broken. When correction comes and you hold a grudge and keep to yourself, we can see the dark cloud in your face, and that is when Satan gets in your head. Correction can be a good thing or a bad thing; it is up to you. Use it to build yourself up. Twelve tribes, worldwide.
 
 ---
 

@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "media", "mental-health", "substance-abuse"]
 
 ## Introduction
 
-*[[11:04](https://www.youtube.com/watch?v=lTjnCZsWsng&t=664s)]* A Sabbath class from Bishop Yawasap on the eve of the new moon: The Image of Dysfunction or the Image of God, which one are you? It opens by anchoring everything in the book of the Lord, the everlasting kingdom of Daniel 7, and Romans 9 on God raising up Esau to be destroyed, then reads 2 Esdras 7 on the narrow entrance to the kingdom and Judges 3 on the nations left to teach Israel war. The heart of the class works through Captain Gedaliah's book When Trauma Speaks: were you created or conditioned? You were made in the image of God, known before the womb, and the composite of slavery, trauma, and self-doubt is not the real you. The Bishop traces the conditioning to the enemy's secret councils, the seasoning of slaves, the fourth-grade failure syndrome, frolic as a betraying comfort, and painkillers that never treat the cause, and closes with where to start: shut down the wicked holidays as a nation and keep God's feast days.
+*[[0:00](https://www.youtube.com/watch?v=lTjnCZsWsng&t=0s)]* A Sabbath class from Bishop Yawasap on the eve of the new moon: The Image of Dysfunction or the Image of God, which one are you? It opens by anchoring everything in the book of the Lord, the everlasting kingdom of Daniel 7, and Romans 9 on God raising up Esau to be destroyed, then reads 2 Esdras 7 on the narrow entrance to the kingdom and Judges 3 on the nations left to teach Israel war. The heart of the class works through Captain Gedaliah's book When Trauma Speaks: were you created or conditioned? You were made in the image of God, known before the womb, and the composite of slavery, trauma, and self-doubt is not the real you. The Bishop traces the conditioning to the enemy's secret councils, the seasoning of slaves, the fourth-grade failure syndrome, frolic as a betraying comfort, and painkillers that never treat the cause, and closes with where to start: shut down the wicked holidays as a nation and keep God's feast days.
 
 ## Scriptures Opened
 
-**[Psalms 91:1-16](/bible/psalms/91#v1)**  *[[4:30](https://www.youtube.com/watch?v=lTjnCZsWsng&t=270s)]*
+**[Psalms 91:1-16](/bible/psalms/91#v1)**  *[[6:08](https://www.youtube.com/watch?v=lTjnCZsWsng&t=368s)]*
 
 > <sup>[1](/bible/psalms/91#v1)</sup> He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.
 >
@@ -60,7 +60,7 @@ tags: ["IUIC in the ClassRoom", "media", "mental-health", "substance-abuse"]
 - Prayers went up for Officer Jair's household and his wife with seed, for our people in Hawaii facing the hurricane, for leadership travelling into danger, and for the brothers and sisters on the fence to find repentance.
 
 
-**[Isaiah 34:16-17](/bible/isaiah/34#v16)**  *[[12:03](https://www.youtube.com/watch?v=lTjnCZsWsng&t=723s)]*
+**[Isaiah 34:16-17](/bible/isaiah/34#v16)**  *[[12:56](https://www.youtube.com/watch?v=lTjnCZsWsng&t=776s)]*
 
 > <sup>[16](/bible/isaiah/34#v16)</sup> Seek ye out of the book of the Lord, and read: no one of these shall fail, none shall want her mate: for my mouth it hath commanded, and his spirit it hath gathered them.
 >
@@ -85,7 +85,7 @@ tags: ["IUIC in the ClassRoom", "media", "mental-health", "substance-abuse"]
     They read in the book of the law distinctly, gave the sense, and caused them to understand the reading. That is why tangible references are used: to illuminate what is written.
 
 
-**[Daniel 7:9-28](/bible/daniel/7#v9)**  *[[17:07](https://www.youtube.com/watch?v=lTjnCZsWsng&t=1027s)]*
+**[Daniel 7:9-28](/bible/daniel/7#v9)**  *[[18:09](https://www.youtube.com/watch?v=lTjnCZsWsng&t=1089s)]*
 
 > <sup>[9](/bible/daniel/7#v9)</sup> I beheld till the thrones were cast down, and the Ancient of days did sit, whose garment was white as snow, and the hair of his head like the pure wool: his throne was like the fiery flame, and his wheels as burning fire.
 
@@ -156,9 +156,9 @@ tags: ["IUIC in the ClassRoom", "media", "mental-health", "substance-abuse"]
 > <sup>[28](/bible/daniel/7#v28)</sup> Hitherto is the end of the matter. As for me Daniel, my cogitations much troubled me, and my countenance changed in me: but I kept the matter in my heart.
 
 
-*[[19:30](https://www.youtube.com/watch?v=lTjnCZsWsng&t=1170s)]* **In The News: An image of the Ancient of Days with hair like pure wool.** — If God sat, had a garment, and had hair like wool, he has a body, and it is not the Caucasian painted in the churches. Black people. How you like me now?
+*[[19:19](https://www.youtube.com/watch?v=lTjnCZsWsng&t=1159s)]* **In The News: An image of the Ancient of Days with hair like pure wool.** — If God sat, had a garment, and had hair like wool, he has a body, and it is not the Caucasian painted in the churches. Black people. How you like me now?
 
-**[Isaiah 54:16-17](/bible/isaiah/54#v16)**  *[[38:07](https://www.youtube.com/watch?v=lTjnCZsWsng&t=2287s)]*
+**[Isaiah 54:16-17](/bible/isaiah/54#v16)**  *[[38:31](https://www.youtube.com/watch?v=lTjnCZsWsng&t=2311s)]*
 
 > <sup>[16](/bible/isaiah/54#v16)</sup> Behold, I have created the smith that bloweth the coals in the fire, and that bringeth forth an instrument for his work; and I have created the waster to destroy.
 >
@@ -175,7 +175,7 @@ tags: ["IUIC in the ClassRoom", "media", "mental-health", "substance-abuse"]
 
 *[[45:51](https://www.youtube.com/watch?v=lTjnCZsWsng&t=2751s)]* **In The News: The class trailer: Hosea warned that Israel would abide many days without an image; stripped of identity, now accepting a counterfeit; fornication or marriage, drunkenness or sobriety, mercy or murder, coons or kings, one man or the army of God; the image of dysfunction or the image of God.** — Shout out to the media team. That is the question for every one of us, as individuals and as a nation.
 
-**[2 Esdras 7:6-14](/bible/2-esdras/7#v6)**  *[[52:47](https://www.youtube.com/watch?v=lTjnCZsWsng&t=3167s)]*
+**[2 Esdras 7:6-14](/bible/2-esdras/7#v6)**  *[[53:27](https://www.youtube.com/watch?v=lTjnCZsWsng&t=3207s)]*
 
 > <sup>[6](/bible/2-esdras/7#v6)</sup> There is also another thing; A city is builded, and set upon a broad field, and is full of all good things:
 >
@@ -393,7 +393,7 @@ Reading from *When Trauma Speaks* by Captain Gedaliah, chapter 10, "Created vers
     This people have I formed for myself; they shall shew forth my praise. Teach your children they are superior, because they are; the world shows them Superman and Batman and tells them they are criminals. Sons need fathers in the household who think like that.
 
 
-**[Judith 5:17-21](/bible/judith/5#v17)**  *[[1:29:12](https://www.youtube.com/watch?v=lTjnCZsWsng&t=5352s)]*
+**[Judith 5:17-21](/bible/judith/5#v17)**  *[[1:29:50](https://www.youtube.com/watch?v=lTjnCZsWsng&t=5390s)]*
 
 > <sup>[17](/bible/judith/5#v17)</sup> And whilst they sinned not before their God, they prospered, because the God that hateth iniquity was with them.
 >
@@ -484,7 +484,7 @@ Reading from *They Stole It, But You Must Return It* by Richard Williams, chapte
 
 <div class="reading">
 
-Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor  *[[1:48:43](https://www.youtube.com/watch?v=lTjnCZsWsng&t=6523s)]*
+Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor  *[[1:48:48](https://www.youtube.com/watch?v=lTjnCZsWsng&t=6528s)]*
 
 > The black Jews had an advantage over the African tribes. They carried their culture, history, laws, and written records with them.
 
@@ -526,7 +526,7 @@ Reading from a definition of the squeaky wheel gets the oil  *[[2:03:45](https:/
 
 </div>
 
-**[Isaiah 62:6-7](/bible/isaiah/62#v6)**  *[[2:04:32](https://www.youtube.com/watch?v=lTjnCZsWsng&t=7472s)]*
+**[Isaiah 62:6-7](/bible/isaiah/62#v6)**  *[[2:04:56](https://www.youtube.com/watch?v=lTjnCZsWsng&t=7496s)]*
 
 > <sup>[6](/bible/isaiah/62#v6)</sup> I have set watchmen upon thy walls, O Jerusalem, which shall never hold their peace day nor night: ye that make mention of the Lord, keep not silence,
 >
@@ -549,7 +549,7 @@ Reading from a definition of the squeaky wheel gets the oil  *[[2:03:45](https:/
 
 <div class="reading">
 
-Reading from the squeaky wheel slides, on its meaning and usage  *[[2:06:46](https://www.youtube.com/watch?v=lTjnCZsWsng&t=7606s)]*
+Reading from the squeaky wheel slides, on its meaning and usage  *[[2:06:47](https://www.youtube.com/watch?v=lTjnCZsWsng&t=7607s)]*
 
 > Meaning and usage. Core concept: quiet people are often ignored,
 
@@ -601,7 +601,7 @@ Reading from a definition of frolic  *[[2:12:48](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from *Lest We Forget: The Passage from Africa to Slavery and Emancipation* by Velma Maia Thomas, "To Make a Slave"  *[[2:20:27](https://www.youtube.com/watch?v=lTjnCZsWsng&t=8427s)]*
+Reading from *Lest We Forget: The Passage from Africa to Slavery and Emancipation* by Velma Maia Thomas, "To Make a Slave"  *[[2:20:26](https://www.youtube.com/watch?v=lTjnCZsWsng&t=8426s)]*
 
 > To make a slave. How does one become a slave? What is the process that turns a human being into a creature of self-hatred and self-doubt, someone fully controlled and in fearful awe of another?
 
@@ -643,7 +643,7 @@ Reading from *Lest We Forget: The Passage from Africa to Slavery and Emancipatio
 
 <div class="reading">
 
-Reading from *Lest We Forget: The Passage from Africa to Slavery and Emancipation* by Velma Maia Thomas, "To Make a Slave", continued  *[[2:24:48](https://www.youtube.com/watch?v=lTjnCZsWsng&t=8688s)]*
+Reading from *Lest We Forget: The Passage from Africa to Slavery and Emancipation* by Velma Maia Thomas, "To Make a Slave", continued  *[[2:24:51](https://www.youtube.com/watch?v=lTjnCZsWsng&t=8691s)]*
 
 > The wise slave master never took seriously the belief that my people were natural-born slaves.
 
@@ -694,7 +694,7 @@ Reading from *Lest We Forget: The Passage from Africa to Slavery and Emancipatio
 
 ## In Closing
 
-*[[2:44:03](https://www.youtube.com/watch?v=lTjnCZsWsng&t=9843s)]* How and where do we start? Right here and right now, with what you have, because everything grows from a small seed; IUIC started in a basement. If we are tired of the Nolan Wells and Rasheem Carter situations, start by divesting from the demonic holidays God is not part of. Come Christmas, Thanksgiving, Easter, Halloween, and the Fourth of July, none of the twelve tribes buy anything; let the chocolate bunnies melt and the trees grow. Keep your money or support this gospel, and keep the Sabbath, the new moon we celebrate tonight, and all of God's high holy days. Do that as a collective and watch how fast things change, because the Lord will be on our side. Twelve tribes, worldwide. Happy new moon.
+*[[2:44:15](https://www.youtube.com/watch?v=lTjnCZsWsng&t=9855s)]* How and where do we start? Right here and right now, with what you have, because everything grows from a small seed; IUIC started in a basement. If we are tired of the Nolan Wells and Rasheem Carter situations, start by divesting from the demonic holidays God is not part of. Come Christmas, Thanksgiving, Easter, Halloween, and the Fourth of July, none of the twelve tribes buy anything; let the chocolate bunnies melt and the trees grow. Keep your money or support this gospel, and keep the Sabbath, the new moon we celebrate tonight, and all of God's high holy days. Do that as a collective and watch how fast things change, because the Lord will be on our side. Twelve tribes, worldwide. Happy new moon.
 
 ## Announcements & References
 

@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "deceit", "edom-esau", "unity", "war"]
 
 ## Introduction
 
-*[[13:31](https://www.youtube.com/watch?v=36emQd9wjts&t=811s)]* Deacon Yoshua traces the spirit of Cain, the son of perdition, from the first murder to the United States. Cain's hatred and deceit, Tubal-cain's weapons and Lamech's boast pass into Esau, who lives by the sword and waits to kill his brother. The same pattern shows today: America labels a leader a drug lord, strips him of legitimacy, sanctions and isolates his country, then removes him, as it did to Maduro. The class sets this beside the merchants of Revelation 18 and the School of the Americas. It shows how the northern kingdom in Latin America was mixed and whitened, and ends on the promise that God will not give up Ephraim, but will bend Judah and fill the bow with Ephraim.
+*[[15:28](https://www.youtube.com/watch?v=36emQd9wjts&t=928s)]* Deacon Yoshua traces the spirit of Cain, the son of perdition, from the first murder to the United States. Cain's hatred and deceit, Tubal-cain's weapons and Lamech's boast pass into Esau, who lives by the sword and waits to kill his brother. The same pattern shows today: America labels a leader a drug lord, strips him of legitimacy, sanctions and isolates his country, then removes him, as it did to Maduro. The class sets this beside the merchants of Revelation 18 and the School of the Americas. It shows how the northern kingdom in Latin America was mixed and whitened, and ends on the promise that God will not give up Ephraim, but will bend Judah and fill the bow with Ephraim.
 
 ## Scriptures Opened
 
-**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[19:38](https://www.youtube.com/watch?v=36emQd9wjts&t=1178s)]*
+**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[19:31](https://www.youtube.com/watch?v=36emQd9wjts&t=1171s)]*
 
 > <sup>[8](/bible/jeremiah/28#v8)</sup> The prophets that have been before me and before thee of old prophesied both against many countries, and against great kingdoms, of war, and of evil, and of pestilence.
 
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "edom-esau", "unity", "war"]
 
 <div class="reading">
 
-Reading from a quote on capitalism, put up on the screen  *[[31:18](https://www.youtube.com/watch?v=36emQd9wjts&t=1878s)]*
+Reading from a quote on capitalism, put up on the screen  *[[31:20](https://www.youtube.com/watch?v=36emQd9wjts&t=1880s)]*
 
 > Capitalism is based on ridiculous notion that you can enjoy limitless growth in a closed finite system.
 >
@@ -91,7 +91,7 @@ Reading from a post by Max Blumenthal  *[[35:06](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from an article on the US strikes on Venezuela's air defenses  *[[46:14](https://www.youtube.com/watch?v=36emQd9wjts&t=2774s)]*
+Reading from an article on the US strikes on Venezuela's air defenses  *[[46:17](https://www.youtube.com/watch?v=36emQd9wjts&t=2777s)]*
 
 > US forces wipe out Chinese and Russian air defense systems in Venezuela.
 >
@@ -176,7 +176,7 @@ Reading from two screen grabs on General Dan Caine's nickname  *[[56:33](https:/
 </div>
 
 
-**[Genesis 4:3](/bible/genesis/4#v3)**  *[[1:00:33](https://www.youtube.com/watch?v=36emQd9wjts&t=3633s)]*
+**[Genesis 4:3](/bible/genesis/4#v3)**  *[[1:00:48](https://www.youtube.com/watch?v=36emQd9wjts&t=3648s)]*
 
 > <sup>[3](/bible/genesis/4#v3)</sup> And in process of time it came to pass, that Cain brought of the fruit of the ground an offering unto the Lord.
 
@@ -206,7 +206,7 @@ Reading from a definition of Satan  *[[1:06:09](https://www.youtube.com/watch?v=
 </div>
 
 
-**[Genesis 4:8](/bible/genesis/4#v8)**  *[[1:06:55](https://www.youtube.com/watch?v=36emQd9wjts&t=4015s)]*
+**[Genesis 4:8](/bible/genesis/4#v8)**  *[[1:06:47](https://www.youtube.com/watch?v=36emQd9wjts&t=4007s)]*
 
 > <sup>[8](/bible/genesis/4#v8)</sup> And Cain talked with Abel his brother: and it came to pass, when they were in the field, that Cain rose up against Abel his brother, and slew him.
 
@@ -215,7 +215,7 @@ Reading from a definition of Satan  *[[1:06:09](https://www.youtube.com/watch?v=
 - Murder was premeditated from the first. The violence is systemic, even in their economics.
 
 
-**[Genesis 4:9](/bible/genesis/4#v9)**  *[[1:09:58](https://www.youtube.com/watch?v=36emQd9wjts&t=4198s)]*
+**[Genesis 4:9](/bible/genesis/4#v9)**  *[[1:10:23](https://www.youtube.com/watch?v=36emQd9wjts&t=4223s)]*
 
 > <sup>[9](/bible/genesis/4#v9)</sup> And the Lord said unto Cain, Where is Abel thy brother? And he said, I know not: Am I my brother’s keeper?
 
@@ -234,7 +234,7 @@ Reading from a definition of Satan  *[[1:06:09](https://www.youtube.com/watch?v=
     The bewitching of naughtiness doth obscure things that are honest.
 
 
-**[Malachi 1:1](/bible/malachi/1#v1)**  *[[1:18:16](https://www.youtube.com/watch?v=36emQd9wjts&t=4696s)]*
+**[Malachi 1:1](/bible/malachi/1#v1)**  *[[1:18:26](https://www.youtube.com/watch?v=36emQd9wjts&t=4706s)]*
 
 > <sup>[1](/bible/malachi/1#v1)</sup> The burden of the word of the Lord to Israel by Malachi.
 
@@ -251,7 +251,7 @@ Reading from a definition of Satan  *[[1:06:09](https://www.youtube.com/watch?v=
     Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
 
-**[Obadiah 1:3](/bible/obadiah/1#v3)**  *[[1:23:30](https://www.youtube.com/watch?v=36emQd9wjts&t=5010s)]*
+**[Obadiah 1:3](/bible/obadiah/1#v3)**  *[[1:23:49](https://www.youtube.com/watch?v=36emQd9wjts&t=5029s)]*
 
 > <sup>[3](/bible/obadiah/1#v3)</sup> The pride of thine heart hath deceived thee, thou that dwellest in the clefts of the rock, whose habitation is high; that saith in his heart, Who shall bring me down to the ground?
 
@@ -285,7 +285,7 @@ Reading from a definition of Satan  *[[1:06:09](https://www.youtube.com/watch?v=
     I have created the smith that bringeth forth an instrument, and I have created the waster to destroy.
 
 
-**[Zechariah 14:12](/bible/zechariah/14#v12)**  *[[1:34:32](https://www.youtube.com/watch?v=36emQd9wjts&t=5672s)]*
+**[Zechariah 14:12](/bible/zechariah/14#v12)**  *[[1:35:11](https://www.youtube.com/watch?v=36emQd9wjts&t=5711s)]*
 
 > <sup>[12](/bible/zechariah/14#v12)</sup> And this shall be the plague wherewith the Lord will smite all the people that have fought against Jerusalem; Their flesh shall consume away while they stand upon their feet, and their eyes shall consume away in their holes, and their tongue shall consume away in their mouth.
 
@@ -308,7 +308,7 @@ Reading from a definition of Satan  *[[1:06:09](https://www.youtube.com/watch?v=
     The heavens being on fire shall be dissolved, and the elements shall melt with fervent heat.
 
 
-**[1 Thessalonians 5:2](/bible/1-thessalonians/5#v2)**  *[[1:40:45](https://www.youtube.com/watch?v=36emQd9wjts&t=6045s)]*
+**[1 Thessalonians 5:2](/bible/1-thessalonians/5#v2)**  *[[1:40:54](https://www.youtube.com/watch?v=36emQd9wjts&t=6054s)]*
 
 > <sup>[2](/bible/1-thessalonians/5#v2)</sup> For yourselves know perfectly that the day of the Lord so cometh as a thief in the night.
 
@@ -317,7 +317,7 @@ Reading from a definition of Satan  *[[1:06:09](https://www.youtube.com/watch?v=
 - Being sober means not drinking the wine of the beast and not thinking of yourself as an American. It is time to unite, not to be divided.
 
 
-**[Isaiah 29:5](/bible/isaiah/29#v5)**  *[[1:44:51](https://www.youtube.com/watch?v=36emQd9wjts&t=6291s)]*
+**[Isaiah 29:5](/bible/isaiah/29#v5)**  *[[1:45:03](https://www.youtube.com/watch?v=36emQd9wjts&t=6303s)]*
 
 > <sup>[5](/bible/isaiah/29#v5)</sup> Moreover the multitude of thy strangers shall be like small dust, and the multitude of the terrible ones shall be as chaff that passeth away: yea, it shall be at an instant suddenly.
 
@@ -326,7 +326,7 @@ Reading from a definition of Satan  *[[1:06:09](https://www.youtube.com/watch?v=
 - All the nations that fight against Ariel shall be as a hungry man who dreams he eats and awakes empty.
 
 
-**[Genesis 4:23](/bible/genesis/4#v23)**  *[[1:47:51](https://www.youtube.com/watch?v=36emQd9wjts&t=6471s)]*
+**[Genesis 4:23](/bible/genesis/4#v23)**  *[[1:47:37](https://www.youtube.com/watch?v=36emQd9wjts&t=6457s)]*
 
 > <sup>[23](/bible/genesis/4#v23)</sup> And Lamech said unto his wives, Adah and Zillah, Hear my voice; ye wives of Lamech, hearken unto my speech: for I have slain a man to my wounding, and a young man to my hurt.
 
@@ -339,7 +339,7 @@ Reading from a definition of Satan  *[[1:06:09](https://www.youtube.com/watch?v=
     Esau hated Jacob and comforted himself, purposing to kill him.
 
 
-**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[1:50:45](https://www.youtube.com/watch?v=36emQd9wjts&t=6645s)]*
+**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[1:50:58](https://www.youtube.com/watch?v=36emQd9wjts&t=6658s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -358,7 +358,7 @@ Reading from a definition of Satan  *[[1:06:09](https://www.youtube.com/watch?v=
     Those that thou gavest me I have kept, and none of them is lost, but the son of perdition.
 
 
-**[2 Thessalonians 2:8](/bible/2-thessalonians/2#v8)**  *[[2:01:09](https://www.youtube.com/watch?v=36emQd9wjts&t=7269s)]*
+**[2 Thessalonians 2:8](/bible/2-thessalonians/2#v8)**  *[[2:01:19](https://www.youtube.com/watch?v=36emQd9wjts&t=7279s)]*
 
 > <sup>[8](/bible/2-thessalonians/2#v8)</sup> And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming:
 
@@ -367,7 +367,7 @@ Reading from a definition of Satan  *[[1:06:09](https://www.youtube.com/watch?v=
 - His coming is after the working of Satan with power, signs and lying wonders: the bomb, the dollar, the empire. Israelites who receive not the love of the truth fall with him.
 
 
-**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[2:04:41](https://www.youtube.com/watch?v=36emQd9wjts&t=7481s)]*
+**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[2:04:43](https://www.youtube.com/watch?v=36emQd9wjts&t=7483s)]*
 
 > <sup>[4](/bible/isaiah/14#v4)</sup> That thou shalt take up this proverb against the king of Babylon, and say, How hath the oppressor ceased! the golden city ceased!
 
@@ -378,7 +378,7 @@ Reading from a definition of Satan  *[[1:06:09](https://www.youtube.com/watch?v=
 
 *[[2:11:56](https://www.youtube.com/watch?v=36emQd9wjts&t=7916s)]* **In The News: Trump says the only limit on his use of military force is his own morality.** — The son of perdition exalts himself above all that is called God.
 
-**[Psalms 94:20](/bible/psalms/94#v20)**  *[[2:13:36](https://www.youtube.com/watch?v=36emQd9wjts&t=8016s)]*
+**[Psalms 94:20](/bible/psalms/94#v20)**  *[[2:13:46](https://www.youtube.com/watch?v=36emQd9wjts&t=8026s)]*
 
 > <sup>[20](/bible/psalms/94#v20)</sup> Shall the throne of iniquity have fellowship with thee, which frameth mischief by a law?
 
@@ -425,7 +425,7 @@ Reading from a news report on fires in the Argentinian Patagonia  *[[2:37:39](ht
 
 *[[2:39:15](https://www.youtube.com/watch?v=36emQd9wjts&t=9555s)]* **In The News: A guest on a political show complains that most of Congress takes money from AIPAC for a country with no resources.** — Those who say they are Jews and are not need America's power to keep up the lie and take the land.
 
-**[Hosea 12:7](/bible/hosea/12#v7)**  *[[2:44:06](https://www.youtube.com/watch?v=36emQd9wjts&t=9846s)]*
+**[Hosea 12:7](/bible/hosea/12#v7)**  *[[2:44:29](https://www.youtube.com/watch?v=36emQd9wjts&t=9869s)]*
 
 > <sup>[7](/bible/hosea/12#v7)</sup> He is a merchant, the balances of deceit are in his hand: he loveth to oppress.
 
@@ -445,14 +445,14 @@ Reading from a report on Trump's bond purchases  *[[2:47:15](https://www.youtube
 </div>
 
 
-**[1 Maccabees 1:41](/bible/1-maccabees/1#v41)**  *[[2:48:21](https://www.youtube.com/watch?v=36emQd9wjts&t=10101s)]*
+**[1 Maccabees 1:41](/bible/1-maccabees/1#v41)**  *[[2:49:48](https://www.youtube.com/watch?v=36emQd9wjts&t=10188s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 
 - Antiochus wrote that all should be one people and leave their laws, and many Israelites consented to his religion. America demands the nations align with its interests or die.
 
 
-**[1 Maccabees 8:1](/bible/1-maccabees/8#v1)**  *[[2:52:38](https://www.youtube.com/watch?v=36emQd9wjts&t=10358s)]*
+**[1 Maccabees 8:1](/bible/1-maccabees/8#v1)**  *[[2:52:49](https://www.youtube.com/watch?v=36emQd9wjts&t=10369s)]*
 
 > <sup>[1](/bible/1-maccabees/8#v1)</sup> Now Judas had heard of the fame of the Romans, that they were mighty and valiant men, and such as would lovingly accept all that joined themselves unto them, and make a league of amity with all that came unto them;
 
@@ -469,7 +469,7 @@ Reading from a report on Trump's bond purchases  *[[2:47:15](https://www.youtube
 
 <div class="reading">
 
-Reading from a graphic of US military interventions in Latin America  *[[2:57:43](https://www.youtube.com/watch?v=36emQd9wjts&t=10663s)]*
+Reading from a graphic of US military interventions in Latin America  *[[2:57:47](https://www.youtube.com/watch?v=36emQd9wjts&t=10667s)]*
 
 > 56 US military interventions in Latin America.
 
@@ -501,11 +501,11 @@ Reading from an article on the Western Hemisphere Institute for Security Coopera
 </div>
 
 
-*[[3:03:57](https://www.youtube.com/watch?v=36emQd9wjts&t=11037s)]* **In The News: A report on the School of the Americas, which trained Latin American officers in torture, coercion and death squads, including Noriega and Ríos Montt.** — Rome set up and removed kings; America does the same. They set up kings, but not by me.
+*[[3:04:10](https://www.youtube.com/watch?v=36emQd9wjts&t=11050s)]* **In The News: A report on the School of the Americas, which trained Latin American officers in torture, coercion and death squads, including Noriega and Ríos Montt.** — Rome set up and removed kings; America does the same. They set up kings, but not by me.
 
-*[[3:09:36](https://www.youtube.com/watch?v=36emQd9wjts&t=11376s)]* **In The News: A speaker says the Third World is not poor but overexploited, stripped of its timber, cocoa, tin, copper, rubber and slaves.** — That is the merchandise of Revelation 18, down to slaves and souls of men.
+*[[3:09:48](https://www.youtube.com/watch?v=36emQd9wjts&t=11388s)]* **In The News: A speaker says the Third World is not poor but overexploited, stripped of its timber, cocoa, tin, copper, rubber and slaves.** — That is the merchandise of Revelation 18, down to slaves and souls of men.
 
-**[Revelation 18:12](/bible/revelation/18#v12)**  *[[3:11:15](https://www.youtube.com/watch?v=36emQd9wjts&t=11475s)]*
+**[Revelation 18:12](/bible/revelation/18#v12)**  *[[3:11:44](https://www.youtube.com/watch?v=36emQd9wjts&t=11504s)]*
 
 > <sup>[12](/bible/revelation/18#v12)</sup> The merchandise of gold, and silver, and precious stones, and of pearls, and fine linen, and purple, and silk, and scarlet, and all thyine wood, and all manner vessels of ivory, and all manner vessels of most precious wood, and of brass, and iron, and marble,
 
@@ -524,7 +524,7 @@ Reading from an article on the Western Hemisphere Institute for Security Coopera
 
 *[[3:19:51](https://www.youtube.com/watch?v=36emQd9wjts&t=11991s)]* **In The News: Venezuelans march in support of Maduro while the celebrations shown on television are in Miami.** — The revelation of the son of perdition is waking the northern kingdom. It cannot be put back in the box.
 
-**[Matthew 13:24](/bible/matthew/13#v24)**  *[[3:29:10](https://www.youtube.com/watch?v=36emQd9wjts&t=12550s)]*
+**[Matthew 13:24](/bible/matthew/13#v24)**  *[[3:29:49](https://www.youtube.com/watch?v=36emQd9wjts&t=12589s)]*
 
 > <sup>[24](/bible/matthew/13#v24)</sup> Another parable put he forth unto them, saying, The kingdom of heaven is likened unto a man which sowed good seed in his field:
 
@@ -584,7 +584,7 @@ Reading from an article on blanqueamiento  *[[3:31:28](https://www.youtube.com/w
 </div>
 
 
-**[Hosea 7:8](/bible/hosea/7#v8)**  *[[3:39:18](https://www.youtube.com/watch?v=36emQd9wjts&t=13158s)]*
+**[Hosea 7:8](/bible/hosea/7#v8)**  *[[3:39:32](https://www.youtube.com/watch?v=36emQd9wjts&t=13172s)]*
 
 > <sup>[8](/bible/hosea/7#v8)</sup> Ephraim, he hath mixed himself among the people; Ephraim is a cake not turned.
 
@@ -607,7 +607,7 @@ Reading from an article on blanqueamiento  *[[3:31:28](https://www.youtube.com/w
     Mine heritage is unto me as a speckled bird.
 
 
-**[Hosea 9:13](/bible/hosea/9#v13)**  *[[3:47:25](https://www.youtube.com/watch?v=36emQd9wjts&t=13645s)]*
+**[Hosea 9:13](/bible/hosea/9#v13)**  *[[3:47:33](https://www.youtube.com/watch?v=36emQd9wjts&t=13653s)]*
 
 > <sup>[13](/bible/hosea/9#v13)</sup> Ephraim, as I saw Tyrus, is planted in a pleasant place: but Ephraim shall bring forth his children to the murderer.
 
@@ -622,7 +622,7 @@ Reading from an article on blanqueamiento  *[[3:31:28](https://www.youtube.com/w
 
 *[[3:48:48](https://www.youtube.com/watch?v=36emQd9wjts&t=13728s)]* **In The News: A Hebrew Israelite explains that the identity is not new but an unbroken chain, and that waking up to it baffles the world.** — The scattering that was a curse also preserved Israel. Now they are coming back together.
 
-**[Hosea 1:10](/bible/hosea/1#v10)**  *[[3:56:24](https://www.youtube.com/watch?v=36emQd9wjts&t=14184s)]*
+**[Hosea 1:10](/bible/hosea/1#v10)**  *[[3:56:55](https://www.youtube.com/watch?v=36emQd9wjts&t=14215s)]*
 
 > <sup>[10](/bible/hosea/1#v10)</sup> Yet the number of the children of Israel shall be as the sand of the sea, which cannot be measured nor numbered; and it shall come to pass, that in the place where it was said unto them, Ye are not my people, there it shall be said unto them, Ye are the sons of the living God.
 
@@ -641,7 +641,7 @@ Reading from an article on blanqueamiento  *[[3:31:28](https://www.youtube.com/w
     It pleased God by the foolishness of preaching to save them that believe.
 
 
-**[Psalms 149:1](/bible/psalms/149#v1)**  *[[4:00:46](https://www.youtube.com/watch?v=36emQd9wjts&t=14446s)]*
+**[Psalms 149:1](/bible/psalms/149#v1)**  *[[4:00:57](https://www.youtube.com/watch?v=36emQd9wjts&t=14457s)]*
 
 > <sup>[1](/bible/psalms/149#v1)</sup> Praise ye the Lord. Sing unto the Lord a new song, and his praise in the congregation of saints.
 
@@ -650,7 +650,7 @@ Reading from an article on blanqueamiento  *[[3:31:28](https://www.youtube.com/w
 - The saints will have a two-edged sword to execute vengeance on the heathen and bind their kings with chains. Now we preach; later God fights for us.
 
 
-**[Hosea 11:8](/bible/hosea/11#v8)**  *[[4:02:46](https://www.youtube.com/watch?v=36emQd9wjts&t=14566s)]*
+**[Hosea 11:8](/bible/hosea/11#v8)**  *[[4:02:50](https://www.youtube.com/watch?v=36emQd9wjts&t=14570s)]*
 
 > <sup>[8](/bible/hosea/11#v8)</sup> How shall I give thee up, Ephraim? how shall I deliver thee, Israel? how shall I make thee as Admah? how shall I set thee as Zeboim? mine heart is turned within me, my repentings are kindled together.
 
@@ -675,7 +675,7 @@ Reading from an article on blanqueamiento  *[[3:31:28](https://www.youtube.com/w
 
 ## In Closing
 
-*[[4:10:34](https://www.youtube.com/watch?v=36emQd9wjts&t=15034s)]* This is the eleventh hour. Cain is raised and the son of perdition is revealed; the northern kingdom tribes are waking. Unite, keep the law and gather the dispersed from the four corners of the earth.
+*[[4:11:21](https://www.youtube.com/watch?v=36emQd9wjts&t=15081s)]* This is the eleventh hour. Cain is raised and the son of perdition is revealed; the northern kingdom tribes are waking. Unite, keep the law and gather the dispersed from the four corners of the earth.
 
 ## Announcements & References
 

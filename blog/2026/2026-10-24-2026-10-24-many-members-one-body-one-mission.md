@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "faith", "media", "purpose", "the-body", "unity"
 
 ## Introduction
 
-*[[8:04](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=484s)]* Hey, before we jump to the title of the class and everything, I want to talk about something right quick, something that's been going on that I've not noticed, and I just don't want your brothers and sisters to worry about what you see is going on.
+*[[8:16](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=496s)]* Hey, before we jump to the title of the class and everything, I want to talk about something right quick, something that's been going on that I've not noticed, and I just don't want your brothers and sisters to worry about what you see is going on.
 
 ## Scriptures Opened
 
-**[Psalms 89:48](/bible/psalms/89#v48)**  *[[8:04](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=484s)]*
+**[Psalms 89:48](/bible/psalms/89#v48)**  *[[8:48](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=528s)]*
 
 > <sup>[48](/bible/psalms/89#v48)</sup> What man is he that liveth, and shall not see death? shall he deliver his soul from the hand of the grave? Selah.
 
 - What man is he that liveth, and shall not see death?: So all of us in this room, we're going to see death.
 
 
-**[Psalms 116:15](/bible/psalms/116#v15)**  *[[9:00](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=540s)]*
+**[Psalms 116:15](/bible/psalms/116#v15)**  *[[10:00](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=600s)]*
 
 > <sup>[15](/bible/psalms/116#v15)</sup> Precious in the sight of the Lord is the death of his saints.
 
@@ -39,7 +39,7 @@ tags: ["IUIC in the ClassRoom", "faith", "media", "purpose", "the-body", "unity"
 - Precious in the sight of the Lord: I pray you guys take comfort. It's easier said than done. So we understand it's painful. So we understand we're going to lose brothers and sisters, especially in these last days. We understand that and it's painful. But I just want to read this scripture so it can give you guys some type of comfort.
 
 
-**[Sirach 41:3](/bible/sirach/41#v3)**  *[[11:20](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=680s)]*
+**[Sirach 41:3](/bible/sirach/41#v3)**  *[[11:37](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=697s)]*
 
 > <sup>[3](/bible/sirach/41#v3)</sup> Fear not the sentence of death, remember them that have been before thee, and that come after; for this is the sentence of the Lord over all flesh.
 
@@ -50,14 +50,14 @@ tags: ["IUIC in the ClassRoom", "faith", "media", "purpose", "the-body", "unity"
 - For this is the sentence of the Lord over all flesh: One thing all of us in this room, we have in common: we all going to see this. This is the sentence of Messiah to all flesh. That's what that's saying. Yes, the body might be gone, but the spirit live on forever. The spirit is it through you. This is just a vessel. Your spirit live on forever.
 
 
-**[Sirach 30:17](/bible/sirach/30#v17)**  *[[12:47](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=767s)]*
+**[Sirach 30:17](/bible/sirach/30#v17)**  *[[13:39](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=819s)]*
 
 > <sup>[17](/bible/sirach/30#v17)</sup> Death is better than a bitter life or continual sickness.
 
 - Death is better than a bitter life or continual sickness: Death is better than continuous sickness. So if Most High God say death is better, what is that saying? The death you think it is not what it is. You misunderstand what death is. They might call it death, but it's not really death. It's just the flesh is gone. That's why most guy tell you, hey, death is better than suffering. You in this flesh, you continue to suffer. But once you close your eyes, you at rest, at peace. There's no more captivity. When you're at peace, there is no more captivity in death. No more suffering in death.
 
 
-**[Wisdom of Solomon 3:1-7](/bible/wisdom-of-solomon/3#v1)**  *[[14:48](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=888s)]*
+**[Wisdom of Solomon 3:1-7](/bible/wisdom-of-solomon/3#v1)**  *[[15:16](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=916s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/3#v1)</sup> But the souls of the righteous are in the hand of God, and there shall no torment touch them.
 
@@ -112,7 +112,7 @@ tags: ["IUIC in the ClassRoom", "faith", "media", "purpose", "the-body", "unity"
 - And run to and fro like sparks among the stubble: So I just read that to give you guys some type of strength, that we just here in Atlanta, we just lost two brothers in less than a month. Faithful brothers, brothers that was doing the work. I pray Most High God receive their spirit. I pray they at peace, and also I pray also keep their families they left behind, and pray prayers. Again, it's not easy for the one they left behind. It's not easy. But I know some of you used to be close with these brothers. That should give you some type of comfort to keep going. Lord willing, we see our brothers again.
 
 
-*[[26:52](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=1612s)]* **In The News: Video for the title of the class, made by Officer Morai** — Opening the title of the class: Many members, one body, one mission.
+*[[27:17](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=1637s)]* **In The News: Video for the title of the class, made by Officer Morai** — Opening the title of the class: Many members, one body, one mission.
 
 **[Luke 11:17-18](/bible/luke/11#v17)**  *[[30:43](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=1843s)]*
 
@@ -141,7 +141,7 @@ tags: ["IUIC in the ClassRoom", "faith", "media", "purpose", "the-body", "unity"
 
 *[[36:47](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=2207s)]* He said the African-American poverty, the Hispanic poverty, the native poverty, he say is, in other words, is the worst ever. And you hear the people clapping. Now, why he mentioned those three? Why he didn't say the Arab? Why he didn't say the Pakistanian? Why he didn't say the East Indian? Why he didn't say them? Why he didn't say the Chinese, the Korean? Why he said the African-American, the Hispanic, and the Native American Indian? Why mention those three? Those are the Israelite. They know those are the Israelite. They know those are the chosen people. They know. He know that. And I know what some people say right now: it's a slip of the tongue. No, it's not. He know exactly what he's saying. He know exactly what he's saying. I'm playing this for those of you thinking these people love us.
 
-*[[38:07](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=2287s)]* Listen, let me something by you. Some of you continue underestimate white people. White America did not vote for Donald Trump because they know Donald Trump was going to make their life better. That's not what they vote for Donald Trump. MAGA, that's not what MAGA stand for. MAGA did not stand for, "I'm going to vote MAGA because he can make my life better." That's not what white people vote for. This is why white people vote for. This is why white America vote for. They vote for because they know. They say, listen, if you can make these people life miserable, it doesn't matter about my life. You see, again, you underestimate white society, white supremacy. Underestimate white supremacy. Everything Donald Trump is doing right now, Donald Trump told them he was going to do it.
+*[[38:02](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=2282s)]* Listen, let me something by you. Some of you continue underestimate white people. White America did not vote for Donald Trump because they know Donald Trump was going to make their life better. That's not what they vote for Donald Trump. MAGA, that's not what MAGA stand for. MAGA did not stand for, "I'm going to vote MAGA because he can make my life better." That's not what white people vote for. This is why white people vote for. This is why white America vote for. They vote for because they know. They say, listen, if you can make these people life miserable, it doesn't matter about my life. You see, again, you underestimate white society, white supremacy. Underestimate white supremacy. Everything Donald Trump is doing right now, Donald Trump told them he was going to do it.
 
 *[[39:37](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=2377s)]* **In The News: Video number seven: a black woman asked to leave a Ken Paxton campaign event in San Antonio, and a follow-up clip where she still has no answer why** — Some of us still think these people love us; insanity, not understanding reality.
 
@@ -151,7 +151,7 @@ tags: ["IUIC in the ClassRoom", "faith", "media", "purpose", "the-body", "unity"
 
 <div class="reading">
 
-Reading from Definition of insanity (read on screen)  *[[42:44](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=2564s)]*
+Reading from Definition of insanity (read on screen)  *[[43:01](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=2581s)]*
 
 > Insanity is a severe mental illness that stops a person from understanding reality.
 
@@ -172,7 +172,7 @@ Reading from Definition of insanity (read on screen)  *[[42:44](https://www.yout
 </div>
 
 
-**[Proverbs 3:31](/bible/proverbs/3#v31)**  *[[46:30](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=2790s)]*
+**[Proverbs 3:31](/bible/proverbs/3#v31)**  *[[47:08](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=2828s)]*
 
 > <sup>[31](/bible/proverbs/3#v31)</sup> Envy thou not the oppressor, and choose none of his ways.
 
@@ -185,7 +185,7 @@ Reading from Definition of insanity (read on screen)  *[[42:44](https://www.yout
 
 *[[49:15](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=2955s)]* This what happened when he called the black woman a dog? The whole crowd cheers.
 
-**[Jeremiah 50:33](/bible/jeremiah/50#v33)**  *[[49:35](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=2975s)]*
+**[Jeremiah 50:33](/bible/jeremiah/50#v33)**  *[[50:30](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=3030s)]*
 
 > <sup>[33](/bible/jeremiah/50#v33)</sup> Thus saith the Lord of hosts; The children of Israel and the children of Judah were oppressed together: and all that took them captives held them fast; they refused to let them go.
 
@@ -200,11 +200,11 @@ Reading from Definition of insanity (read on screen)  *[[42:44](https://www.yout
 
 *[[51:14](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=3074s)]* She ended up getting fired in her job for thanking President Trump.
 
-*[[52:51](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=3171s)]* I don't mean to curse, but where the f she been for the past 400 years? She said they don't think about color. Let me tell you guys something. This country was built based on color.
+*[[52:48](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=3168s)]* I don't mean to curse, but where the f she been for the past 400 years? She said they don't think about color. Let me tell you guys something. This country was built based on color.
 
 <div class="reading">
 
-Reading from Definition of insanity, read again (on screen)  *[[53:14](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=3194s)]*
+Reading from Definition of insanity, read again (on screen)  *[[53:23](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=3203s)]*
 
 > Insanity is a severe mental illness that stops a person from understanding reality.
 
@@ -215,7 +215,7 @@ Reading from Definition of insanity, read again (on screen)  *[[53:14](https://w
 </div>
 
 
-**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[55:38](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=3338s)]*
+**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[56:22](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=3382s)]*
 
 > <sup>[17](/bible/lamentations/4#v17)</sup> As for us, our eyes as yet failed for our vain help: in our watching we have watched for a nation that could not save us.
 
@@ -228,7 +228,7 @@ Reading from Definition of insanity, read again (on screen)  *[[53:14](https://w
 - That could not save us: We are watching for a nation that could not save us. America is not going to save us.
 
 
-**[Isaiah 30:1-4](/bible/isaiah/30#v1)**  *[[56:39](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=3399s)]*
+**[Isaiah 30:1-4](/bible/isaiah/30#v1)**  *[[57:50](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=3470s)]*
 
 > <sup>[1](/bible/isaiah/30#v1)</sup> Woe to the rebellious children, saith the Lord, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin:
 
@@ -259,7 +259,7 @@ Reading from Definition of insanity, read again (on screen)  *[[53:14](https://w
 - For his princes were at Zoan, and his ambassadors came to Hanes: So when you look at us as a people, when you look at the black, I'm talking just the black community, you got a church on every corner. Look at all these mega churches. Nothing ever change. But guess what we do? Every Sunday we go to the same place. The pastor every Sunday said the same thing: "If you give money, you're going to get money back." That ain't going to work. I never get money back. Guess what I did? I keep continue to give my money. That's insanity. That's insanity. Guess what? 10 years later, 50 years later, I'm still taking the bus. That's insanity. That is crazy. That's our people. That is our people. Same place every week. We do the same thing over and over. That's our people. That's a crazy person.
 
 
-**[1 Esdras 5:73](/bible/1-esdras/5#v73)**  *[[1:03:50](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=3830s)]*
+**[1 Esdras 5:73](/bible/1-esdras/5#v73)**  *[[1:04:47](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=3887s)]*
 
 > <sup>[73](/bible/1-esdras/5#v73)</sup> And by their secret plots, and popular persuasions and commotions, they hindered the finishing of the building all the time that king Cyrus lived: so they were hindered from building for the space of two years, until the reign of Darius.
 
@@ -276,25 +276,25 @@ Reading from Definition of insanity, read again (on screen)  *[[53:14](https://w
 
 *[[1:09:55](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=4195s)]* **In The News: Video number three: a sister saying the entire civilization is built on keeping the black man and the black woman apart, and how she was fought for saying it back in 1990** — The Israelite are closing that gap, and they are watching it.
 
-*[[1:10:15](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=4215s)]* She said the entire civilization is built on keeping us apart. So guess what the Israelite is doing now? The Israelite is bringing us back together. The Israelite is closing that gap. They seeing this. I'm telling you, they're seeing, they're watching this. They're watching it. They like, "Listen, we got to do something about this." They're watching it.
+*[[1:10:38](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=4238s)]* She said the entire civilization is built on keeping us apart. So guess what the Israelite is doing now? The Israelite is bringing us back together. The Israelite is closing that gap. They seeing this. I'm telling you, they're seeing, they're watching this. They're watching it. They like, "Listen, we got to do something about this." They're watching it.
 
 *[[1:11:12](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=4272s)]* She's saying, back in 1990s, "I was telling you guys this. You guys did not believe me. You guys was fighting against me with this. That's what she's saying. She said, "Yes, you guys come against me. You guys did not like me for saying it. So she's telling you she was saying that.
 
 *[[1:11:57](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=4317s)]* **In The News: Video number four: a video about a viral post saying black men are hard to love** — Esau is pushing the gender war against unity.
 
-*[[1:13:04](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=4384s)]* Stop. So let's examine what she said. She said, "Black men are extremely hard to love." Black men is not hard to love. You know why now black women say black men is extremely hard to love? Black men finally waking up. Black men is waking up. Listen, there's a new breed of black men. And those I'm talking about, the Israelite black men. I'm talking about we, the Israelite. Black is not difficult to love. The thing is, we no longer want to deal with your bullish. That's why you say we so hard to love. Give us the food, a TV, and a sofa. We good. We good. We are the easiest one. Listen, we good.
+*[[1:13:22](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=4402s)]* Stop. So let's examine what she said. She said, "Black men are extremely hard to love." Black men is not hard to love. You know why now black women say black men is extremely hard to love? Black men finally waking up. Black men is waking up. Listen, there's a new breed of black men. And those I'm talking about, the Israelite black men. I'm talking about we, the Israelite. Black is not difficult to love. The thing is, we no longer want to deal with your bullish. That's why you say we so hard to love. Give us the food, a TV, and a sofa. We good. We good. We are the easiest one. Listen, we good.
 
-*[[1:14:52](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=4492s)]* Listen, but what you see is my point is this: Isos pushing this gender war. Another thing Isos pushing is interracial. Every single show there is, every single movie there is some type of interracial. Who do you think behind this thing? Esau is watching. Esau is watching us. Esau say, "Listen, we cannot let these people unite." It's called unity. I'm going to show the white men say it. I ain't say it. The white men say it.
+*[[1:14:45](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=4485s)]* Listen, but what you see is my point is this: Isos pushing this gender war. Another thing Isos pushing is interracial. Every single show there is, every single movie there is some type of interracial. Who do you think behind this thing? Esau is watching. Esau is watching us. Esau say, "Listen, we cannot let these people unite." It's called unity. I'm going to show the white men say it. I ain't say it. The white men say it.
 
 *[[1:15:59](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=4559s)]* **In The News: Video number two: a woman thanking black men and telling them not to let social media rob them of their plan (played again at 1:25:46)** — This class is about unity; don't let social media fool you.
 
-*[[1:16:26](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=4586s)]* You see, this class is not about being a black man. That's not what this class is about. This class is about unity. We should work together as one. One body, one mission. Do you realize, brothers? Do you realize the whole world hate black men? The whole world hate the black man. There's a video Bishop was playing last night. How the blood was saying how America dropped two bomb, one in Yoshima, one in Nagasaki. Guess what? Guess what the Japanese do? The Japanese love white people, but they hate black people. We did not drop bomb on nobody. We didn't drop bomb on nobody, but they hate us. Listen, nobody got more hate than the black men in America.
+*[[1:16:24](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=4584s)]* You see, this class is not about being a black man. That's not what this class is about. This class is about unity. We should work together as one. One body, one mission. Do you realize, brothers? Do you realize the whole world hate black men? The whole world hate the black man. There's a video Bishop was playing last night. How the blood was saying how America dropped two bomb, one in Yoshima, one in Nagasaki. Guess what? Guess what the Japanese do? The Japanese love white people, but they hate black people. We did not drop bomb on nobody. We didn't drop bomb on nobody, but they hate us. Listen, nobody got more hate than the black men in America.
 
-*[[1:17:41](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=4661s)]* And you thinking they only hate you here? Oh, okay. Some of you haven't been to Europe yet, huh? You haven't been to Europe yet. We been hate all over the world. They hate us. All over the world, we got hate. And I'm not talking about all black woman. This is not about black women hate. No, that's not what it's about. I'm showing you how Esau is pushing, as we teaching come together. Love your wife. Sisters, get a husband. Stop slipping around. Brothers, stop slipping around. Get a wife. Taking care of your kids. Brother, you got to take care of your kids. You got to get a job. As a matter of fact, you cannot be around us if you don't have a job. As we pushing that, the enemy is also pushing contrary to what you're pushing. The enemy said, "No, we cannot allow that to happen. We got to keep them. We got to keep them separate."
+*[[1:17:39](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=4659s)]* And you thinking they only hate you here? Oh, okay. Some of you haven't been to Europe yet, huh? You haven't been to Europe yet. We been hate all over the world. They hate us. All over the world, we got hate. And I'm not talking about all black woman. This is not about black women hate. No, that's not what it's about. I'm showing you how Esau is pushing, as we teaching come together. Love your wife. Sisters, get a husband. Stop slipping around. Brothers, stop slipping around. Get a wife. Taking care of your kids. Brother, you got to take care of your kids. You got to get a job. As a matter of fact, you cannot be around us if you don't have a job. As we pushing that, the enemy is also pushing contrary to what you're pushing. The enemy said, "No, we cannot allow that to happen. We got to keep them. We got to keep them separate."
 
 <div class="reading">
 
-Reading from Quote on J. Edgar Hoover (read on screen)  *[[1:18:32](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=4712s)]*
+Reading from Quote on J. Edgar Hoover (read on screen)  *[[1:19:05](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=4745s)]*
 
 > When FBI Director J. Edgar Hoover was asked what in his opinion was the single greatest threat to the United States of America, he responded, "Negro unity." Take a moment to let that sink in.
 
@@ -307,7 +307,7 @@ Reading from Quote on J. Edgar Hoover (read on screen)  *[[1:18:32](https://www.
 
 *[[1:23:41](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5021s)]* You ain't lying. Everybody hate us. Everybody hate us, brothers, sisters. Everybody hate our guts. But guess what? We don't do nothing to nobody. Like he said, we ain't dropped no bomb. Believe it or not, they hate us. We ain't killing nobody. We ain't kill nobody. We don't produce no gun. We don't make no gun. We don't make no bullet. Even the drugs that in our community, we don't create that. We said it to each other, kill each other with it, but we ain't create that. But guess who they hate? They hate us. Bishop, thank you for that video. That's heavy.
 
-**[Amos 3:3-4](/bible/amos/3#v3)**  *[[1:24:40](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5080s)]*
+**[Amos 3:3-4](/bible/amos/3#v3)**  *[[1:25:37](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5137s)]*
 
 > <sup>[3](/bible/amos/3#v3)</sup> Can two walk together, except they be agreed?
 
@@ -318,9 +318,9 @@ Reading from Quote on J. Edgar Hoover (read on screen)  *[[1:18:32](https://www.
 
 *[[1:28:15](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5295s)]* So she said, "Stop let social media fool you. Because I did a video yesterday, and I was telling in Facebook, I was telling brothers and sisters, social media can be a curse. Social media can also be a blessing. The blessing is, some of you, you here today because of social media, because you might see a video on YouTube, on Facebook, and you say, "You know what? This is talking about me. But social media can be a curse. A lot of you let social media control your life. Some of you live your life according to social media. Social media is not real. What I mean by that? There's a lot of fake people in social media. You know what social media produce? Social media produce a lot of coward. Cuz I see people in social media, they will never say to somebody face. That's coward.
 
-*[[1:29:24](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5364s)]* This gender war, they make you believe that. Listen, let me tell you something, right? When you look at the study, the studies show the percentage of black men that marry black women is higher than anything social media are going to tell you. "Oh no, the black men hate the black woman. That's not true. That is not true. We have some … in the midst of us. Absolutely. Listen, every nation have … in the midst of them. Every nation got knuckleheads. Yes, we do. But guess what? Majority of black men, the percentage is high, that married to black women, is very high. Black men don't file for divorce. The black women file for divorce. So what that's saying: black men want to save their family. Is the black women who always get up. So, stop let social media propaganda telling you, "Oh no, this woman is better. Let me tell you guys something, right? The best, the greatest relationship, marriage, family in the planet Earth is between a black man and a black woman. I'm telling you right now, that's the strongest. That's the best. You know why it's the best?
+*[[1:29:22](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5362s)]* This gender war, they make you believe that. Listen, let me tell you something, right? When you look at the study, the studies show the percentage of black men that marry black women is higher than anything social media are going to tell you. "Oh no, the black men hate the black woman. That's not true. That is not true. We have some … in the midst of us. Absolutely. Listen, every nation have … in the midst of them. Every nation got knuckleheads. Yes, we do. But guess what? Majority of black men, the percentage is high, that married to black women, is very high. Black men don't file for divorce. The black women file for divorce. So what that's saying: black men want to save their family. Is the black women who always get up. So, stop let social media propaganda telling you, "Oh no, this woman is better. Let me tell you guys something, right? The best, the greatest relationship, marriage, family in the planet Earth is between a black man and a black woman. I'm telling you right now, that's the strongest. That's the best. You know why it's the best?
 
-**[Genesis 2:21-24](/bible/genesis/2#v21)**  *[[1:30:46](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5446s)]*
+**[Genesis 2:21-24](/bible/genesis/2#v21)**  *[[1:31:34](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5494s)]*
 
 > <sup>[21](/bible/genesis/2#v21)</sup> And the Lord God caused a deep sleep to fall upon Adam, and he slept: and he took one of his ribs, and closed up the flesh instead thereof;
 
@@ -335,14 +335,14 @@ Reading from Quote on J. Edgar Hoover (read on screen)  *[[1:18:32](https://www.
 - And they shall be one flesh: What that's called today, brothers? Is called marriage. We create marriage. Marriage start with us. The other nation copy it from us. Family start with us. Adam and Eve was black. That's what I mean. Family stuck with us. So don't let nobody fool you. Now all of a sudden now we hate each other. No. You see, when you look at the 40s, the 50s, the 60s, even early '70s, black men and black women understand who the enemy was. Black men and black women understand for them to survive, they have to work together. It's only today you see all this foolishness going on. "I don't need a man. I'm independent." Shut up. You need a man, and the man need a woman. Because without a man, sister, you cannot build a family. Without a woman, brother, you cannot build a family. Stop let the lies run your life. Stop it.
 
 
-**[Proverbs 11:14](/bible/proverbs/11#v14)**  *[[1:32:46](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5566s)]*
+**[Proverbs 11:14](/bible/proverbs/11#v14)**  *[[1:33:58](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5638s)]*
 
 > <sup>[14](/bible/proverbs/11#v14)</sup> Where no counsel is, the people fall: but in the multitude of counsellors there is safety.
 
 - But in the multitude of counsellors there is safety: In the multitude of counsel, there is safety.
 
 
-**[Colossians 3:19](/bible/colossians/3#v19)**  *[[1:34:02](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5642s)]*
+**[Colossians 3:19](/bible/colossians/3#v19)**  *[[1:34:21](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5661s)]*
 
 > <sup>[19](/bible/colossians/3#v19)</sup> Husbands, love your wives, and be not bitter against them.
 
@@ -351,7 +351,7 @@ Reading from Quote on J. Edgar Hoover (read on screen)  *[[1:18:32](https://www.
 - And be not bitter against them: Don't be bitter against your wives.
 
 
-**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[1:34:02](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5642s)]*
+**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[1:34:41](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5681s)]*
 
 > <sup>[7](/bible/1-peter/3#v7)</sup> Likewise, ye husbands, dwell with them according to knowledge, giving honour unto the wife, as unto the weaker vessel, and as being heirs together of the grace of life; that your prayers be not hindered.
 
@@ -360,7 +360,7 @@ Reading from Quote on J. Edgar Hoover (read on screen)  *[[1:18:32](https://www.
 - Giving honour unto the wife, as unto the weaker vessel: So we understand, brothers, they are the weaker vessel. They're not going to know the Bible like you. Yeah, they going to the basic. Because I heard brother said, "Oh, she cannot break this scripture, Deac. I'm mad. She cannot tell me what this prophecy said. I'm mad." Brother, what is wrong with you? As the weaker vessel. As the weaker vessel. Be patient. Be patient with one another.
 
 
-**[Ecclesiastes 4:9](/bible/ecclesiastes/4#v9)**  *[[1:34:59](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5699s)]*
+**[Ecclesiastes 4:9](/bible/ecclesiastes/4#v9)**  *[[1:35:42](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5742s)]*
 
 > <sup>[9](/bible/ecclesiastes/4#v9)</sup> Two are better than one; because they have a good reward for their labour.
 
@@ -369,14 +369,14 @@ Reading from Quote on J. Edgar Hoover (read on screen)  *[[1:18:32](https://www.
 - Because they have a good reward for their labour: Instead of complaining, come with a solution. Listen, you know most I got hate a complainer who do not have a solution. Stop complain. No matter how bad you think you got it. So this is what you call survival. And guess what? It's not going to change. It's only going to get worse. I hope you guys know it's going to get worse. It's going to get worse. So imagine, sister, you complain right now. What happen when it get worse? You going to leave? No. No. Help out. Help out. Help. Do whatever you have to for your family, to save that family, for your family to survive.
 
 
-**[Colossians 3:13](/bible/colossians/3#v13)**  *[[1:37:39](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5859s)]*
+**[Colossians 3:13](/bible/colossians/3#v13)**  *[[1:38:01](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5881s)]*
 
 > <sup>[13](/bible/colossians/3#v13)</sup> Forbearing one another, and forgiving one another, if any man have a quarrel against any: even as Christ forgave you, so also do ye.
 
 - Forbearing one another, and forgiving one another: Brothers, believe it or not, you know that's called unity. Think about it. You don't want to forgive your wife you sleep in the same bed with. You don't forgive your husband you sleep in the same bed with. But you come here, you're going to tell me, "Deac, can I forgive you?" What? That make no sense. That's make no sense. The scripture say forgive one another. Forgive one another.
 
 
-**[Ecclesiastes 9:9](/bible/ecclesiastes/9#v9)**  *[[1:38:22](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5902s)]*
+**[Ecclesiastes 9:9](/bible/ecclesiastes/9#v9)**  *[[1:38:49](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5929s)]*
 
 > <sup>[9](/bible/ecclesiastes/9#v9)</sup> Live joyfully with the wife whom thou lovest all the days of the life of thy vanity, which he hath given thee under the sun, all the days of thy vanity: for that is thy portion in this life, and in thy labour which thou takest under the sun.
 
@@ -385,7 +385,7 @@ Reading from Quote on J. Edgar Hoover (read on screen)  *[[1:18:32](https://www.
 
 <div class="reading">
 
-Reading from Definition of joyfully (read on screen)  *[[1:39:25](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5965s)]*
+Reading from Definition of joyfully (read on screen)  *[[1:39:45](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=5985s)]*
 
 > Joyfully is an adverb meaning to do something in a very happy, delighted or enthusiastic way.
 
@@ -398,15 +398,15 @@ Reading from Definition of joyfully (read on screen)  *[[1:39:25](https://www.yo
 
 *[[1:42:08](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=6128s)]* They vote for Donald Trump because they thought Donald Trump was going to make black people life miserable. Listen, brothers, there is a God. Listen, man, God is something else. God always found a way to turn you evil into your own head.
 
-*[[1:42:39](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=6159s)]* Some of you, do not fall for this. Don't fall for this. No, he's not sorry. Trust me. You know how you know he's not sorry? He will vote for Trump again tomorrow. These same people, if they know that, "I'm going to make black people laugh miserable," they will vote for him again tomorrow. He's not sorry.
+*[[1:42:33](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=6153s)]* Some of you, do not fall for this. Don't fall for this. No, he's not sorry. Trust me. You know how you know he's not sorry? He will vote for Trump again tomorrow. These same people, if they know that, "I'm going to make black people laugh miserable," they will vote for him again tomorrow. He's not sorry.
 
-*[[1:43:35](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=6215s)]* Bro, you know what's so crazy? I don't know how many of you was watching the news two months ago. Donald Trump has not been in office two years. Donald Trump make $1.2 billion. What? Donald Trump is going to be end up the most corrupt president in the history of the United States after he left office. That's why they don't want Democrat to take over next month, because they say Democrat is going to prosecute a lot of people. That's why they don't want him to take over, because, bro, listen, they're doing some of the most evil stuff. You know how many lawsuit this guy have against them? You know how many times this guy filed for bankruptcy? And that's who you want to be a president?
+*[[1:43:36](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=6216s)]* Bro, you know what's so crazy? I don't know how many of you was watching the news two months ago. Donald Trump has not been in office two years. Donald Trump make $1.2 billion. What? Donald Trump is going to be end up the most corrupt president in the history of the United States after he left office. That's why they don't want Democrat to take over next month, because they say Democrat is going to prosecute a lot of people. That's why they don't want him to take over, because, bro, listen, they're doing some of the most evil stuff. You know how many lawsuit this guy have against them? You know how many times this guy filed for bankruptcy? And that's who you want to be a president?
 
-*[[1:44:58](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=6298s)]* Listen, that's why I'm telling you about the white society. They don't care. Whatever, right now, they don't care. Uh-uh. The only question is: if he going to make black people life miserable, I'm fine with him. They don't care. Racism is very expensive. Racism is very expensive. You see all these million of dollars they throw at this guy? They just want him to pass laws against black people. That's it, right: gerrymandering. And they try to take some stuff out of the right to vote things. Guess what? Guess what just happened? He's coming back to bite them. He's a god. He's coming back to bite them now. Yes, he's biting them now.
+*[[1:44:42](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=6282s)]* Listen, that's why I'm telling you about the white society. They don't care. Whatever, right now, they don't care. Uh-uh. The only question is: if he going to make black people life miserable, I'm fine with him. They don't care. Racism is very expensive. Racism is very expensive. You see all these million of dollars they throw at this guy? They just want him to pass laws against black people. That's it, right: gerrymandering. And they try to take some stuff out of the right to vote things. Guess what? Guess what just happened? He's coming back to bite them. He's a god. He's coming back to bite them now. Yes, he's biting them now.
 
-*[[1:45:55](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=6355s)]* Me, this right here, listen, I just want to buy a bottle of champagne and drink and celebrate. When I watch this stuff right here, I don't cry for stuff like that. I celebrate, cuz that's what you wanted. You got what you wanted. Why you complaining? Why you crying now? Don't cry. You should be happy. That's what you wanted.
+*[[1:45:51](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=6351s)]* Me, this right here, listen, I just want to buy a bottle of champagne and drink and celebrate. When I watch this stuff right here, I don't cry for stuff like that. I celebrate, cuz that's what you wanted. You got what you wanted. Why you complaining? Why you crying now? Don't cry. You should be happy. That's what you wanted.
 
-**[Ephesians 4:3](/bible/ephesians/4#v3)**  *[[1:47:02](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=6422s)]*
+**[Ephesians 4:3](/bible/ephesians/4#v3)**  *[[1:48:15](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=6495s)]*
 
 > <sup>[3](/bible/ephesians/4#v3)</sup> Endeavouring to keep the unity of the Spirit in the bond of peace.
 
@@ -415,7 +415,7 @@ Reading from Definition of joyfully (read on screen)  *[[1:39:25](https://www.yo
 
 <div class="reading">
 
-Reading from Definition of endeavor (read on screen)  *[[1:48:20](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=6500s)]*
+Reading from Definition of endeavor (read on screen)  *[[1:49:06](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=6546s)]*
 
 > An endeavor is a serious determined
 
@@ -424,7 +424,7 @@ Reading from Definition of endeavor (read on screen)  *[[1:48:20](https://www.yo
 </div>
 
 
-**[Hebrews 3:1-2](/bible/hebrews/3#v1)**  *[[1:49:38](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=6578s)]*
+**[Hebrews 3:1-2](/bible/hebrews/3#v1)**  *[[1:50:17](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=6617s)]*
 
 > <sup>[1](/bible/hebrews/3#v1)</sup> Wherefore, holy brethren, partakers of the heavenly calling, consider the Apostle and High Priest of our profession, Christ Jesus;
 
@@ -460,7 +460,7 @@ Reading from Definition of endeavor (read on screen)  *[[1:48:20](https://www.yo
 - And if in any thing ye be otherwise minded: So in other words, be mindful of the law. That's what he's saying. Be mindful of the law.
 
 
-**[Hebrews 3:1-4](/bible/hebrews/3#v1)**  *[[1:57:31](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=7051s)]*
+**[Hebrews 3:1-4](/bible/hebrews/3#v1)**  *[[1:57:45](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=7065s)]*
 
 > <sup>[1](/bible/hebrews/3#v1)</sup> Wherefore, holy brethren, partakers of the heavenly calling, consider the Apostle and High Priest of our profession, Christ Jesus;
 
@@ -487,14 +487,14 @@ Reading from Definition of endeavor (read on screen)  *[[1:48:20](https://www.yo
 - For every house is builded by some man; but he that built all things is God: Every house is builded by some man. Every house is built by some man. Remember the scripture, Christ give a compassion, compared to a man who build a house on sand and a man who build a house on rocks. Brothers, I pray none of you build your house on sand, cuz I'm telling you right now, the flood is coming. Make no mistake about it, the flood is coming. When the flood come, do not say we didn't warn you of you building your house on sand. Your house should build on the rock, which is, that rock is Christ. Do not build your house on that men that sit next to you. Do not build your house on your wife. Do not build your house on your husband, sisters. Do not build your house on leadership. Leadership is still man. Leadership can make mistake. Build your house. Make sure your house build on Christ, because when the flood come, when tribulation come, that you don't fall. Always remember that. Build your house on Christ.
 
 
-**[Sirach 35:1](/bible/sirach/35#v1)**  *[[2:00:09](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=7209s)]*
+**[Sirach 35:1](/bible/sirach/35#v1)**  *[[2:00:57](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=7257s)]*
 
 > <sup>[1](/bible/sirach/35#v1)</sup> He that keepeth the law bringeth offerings enough: he that taketh heed to the commandment offereth a peace offering.
 
 - He that keepeth the law bringeth offerings enough: So he that keepeth the law bring offering enough.
 
 
-**[Ephesians 4:1-5](/bible/ephesians/4#v1)**  *[[2:01:29](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=7289s)]*
+**[Ephesians 4:1-5](/bible/ephesians/4#v1)**  *[[2:01:50](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=7310s)]*
 
 > <sup>[1](/bible/ephesians/4#v1)</sup> I therefore, the prisoner of the Lord, beseech you that ye walk worthy of the vocation wherewith ye are called,
 
@@ -540,7 +540,7 @@ Reading from Definition of endeavor (read on screen)  *[[1:48:20](https://www.yo
 - He shall baptize you with the Holy Ghost, and with fire: And with fire.
 
 
-**[Ephesians 4:12-13](/bible/ephesians/4#v12)**  *[[2:11:06](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=7866s)]*
+**[Ephesians 4:12-13](/bible/ephesians/4#v12)**  *[[2:12:00](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=7920s)]*
 
 > <sup>[12](/bible/ephesians/4#v12)</sup> For the perfecting of the saints, for the work of the ministry, for the edifying of the body of Christ:
 >
@@ -553,14 +553,14 @@ Reading from Definition of endeavor (read on screen)  *[[1:48:20](https://www.yo
 - Unto the measure of the stature of the fulness of Christ: Of Christ.
 
 
-**[John 14:6](/bible/john/14#v6)**  *[[2:12:12](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=7932s)]*
+**[John 14:6](/bible/john/14#v6)**  *[[2:13:03](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=7983s)]*
 
 > <sup>[6](/bible/john/14#v6)</sup> Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.
 
 - No man cometh unto the Father, but by me: The only person who can call you unto the father in this truth is Christ. You're here because you was called. That's a holy calling. That's a holy calling. Special calling. That's what that's saying.
 
 
-**[1 Corinthians 12:12-15](/bible/1-corinthians/12#v12)**  *[[2:13:14](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=7994s)]*
+**[1 Corinthians 12:12-15](/bible/1-corinthians/12#v12)**  *[[2:13:42](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=8022s)]*
 
 > <sup>[12](/bible/1-corinthians/12#v12)</sup> For as the body is one, and hath many members, and all the members of that one body, being many, are one body: so also is Christ.
 
@@ -587,7 +587,7 @@ Reading from Definition of endeavor (read on screen)  *[[1:48:20](https://www.yo
 > <sup>[15](/bible/1-corinthians/12#v15)</sup> If the foot shall say, Because I am not the hand, I am not of the body; is it therefore not of the body?
 
 
-**[Romans 12:4-10](/bible/romans/12#v4)**  *[[2:16:41](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=8201s)]*
+**[Romans 12:4-10](/bible/romans/12#v4)**  *[[2:16:52](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=8212s)]*
 
 > <sup>[4](/bible/romans/12#v4)</sup> For as we have many members in one body, and all members have not the same office:
 
@@ -638,7 +638,7 @@ Reading from Definition of endeavor (read on screen)  *[[1:48:20](https://www.yo
 - In honour preferring one another: And what? Honor. In what? Honor. How do you spell honor? Spell that: H O N O U R. In honor. You see, the problem with some of us is we don't want to honor each other. We want to honor the other nations. I got news for you. If we don't honor each other, nobody else will. If we don't love each other, nobody else will. Because I show you earlier, they hate us. They hate our guts. That nation hate our guts. We in this together, brothers and sisters. Learn to work together. Learn to back each other up. Learn to watch out for each other. Learn to watch each other back. Learn to support each other. One thing about black people, boy, we do not know how to work together. Learn to respect each other. Respect each other. And most of all, learn to honor each other.
 
 
-**[Romans 15:4-6](/bible/romans/15#v4)**  *[[2:21:13](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=8473s)]*
+**[Romans 15:4-6](/bible/romans/15#v4)**  *[[2:21:57](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=8517s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -667,7 +667,7 @@ Reading from Definition of endeavor (read on screen)  *[[1:48:20](https://www.yo
 
 ## In Closing
 
-*[[2:25:48](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=8748s)]* Never give up. Never give up. With that, we say shalom. Happy Sabbath. I think Bishop Kani is next.
+*[[2:25:46](https://www.youtube.com/watch?v=UR6FvAGkTxo&t=8746s)]* Never give up. Never give up. With that, we say shalom. Happy Sabbath. I think Bishop Kani is next.
 
 ---
 

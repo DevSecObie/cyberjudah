@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "nations", "the-word", "unity"]
 
 ## Introduction
 
-*[[12:47](https://www.youtube.com/watch?v=wSzqf-nAr98&t=767s)]* True unity will only be found amongst the Israelites, under the banner of Christ and his commandments. Drawing on the mission to Haiti, the class exposed how Esau, the oligarchs and their vassal kings keep the nations of our people down, then showed why the zealot movements, from the Zealots of Rome's day to the Black Panthers, failed: a zeal of God, but not according to knowledge.
+*[[13:46](https://www.youtube.com/watch?v=wSzqf-nAr98&t=826s)]* True unity will only be found amongst the Israelites, under the banner of Christ and his commandments. Drawing on the mission to Haiti, the class exposed how Esau, the oligarchs and their vassal kings keep the nations of our people down, then showed why the zealot movements, from the Zealots of Rome's day to the Black Panthers, failed: a zeal of God, but not according to knowledge.
 
 ## Scriptures Opened
 
-**[2 Timothy 3:16-17](/bible/2-timothy/3#v16)**  *[[14:33](https://www.youtube.com/watch?v=wSzqf-nAr98&t=873s)]*
+**[2 Timothy 3:16-17](/bible/2-timothy/3#v16)**  *[[14:45](https://www.youtube.com/watch?v=wSzqf-nAr98&t=885s)]*
 
 > <sup>[16](/bible/2-timothy/3#v16)</sup> All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "nations", "the-word", "unity"]
 > <sup>[17](/bible/2-timothy/3#v17)</sup> That the man of God may be perfect, throughly furnished unto all good works.
 
 
-**[Sirach 44:1-3](/bible/sirach/44#v1)**  *[[15:33](https://www.youtube.com/watch?v=wSzqf-nAr98&t=933s)]*
+**[Sirach 44:1-3](/bible/sirach/44#v1)**  *[[15:36](https://www.youtube.com/watch?v=wSzqf-nAr98&t=936s)]*
 
 > <sup>[1](/bible/sirach/44#v1)</sup> Let us now praise famous men, and our fathers that begat us.
 >
@@ -51,9 +51,9 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "nations", "the-word", "unity"]
 
 *[[17:00](https://www.youtube.com/watch?v=wSzqf-nAr98&t=1020s)]* **In The News: Mission promo: the community cleanup in Haiti** — Don't wait for any other nation to clean up our communities; as men we are ordained to do the work, and not one church in that neighborhood ever thought to.
 
-*[[20:18](https://www.youtube.com/watch?v=wSzqf-nAr98&t=1218s)]* **In The News: A Haitian man saying black countries are poor because of their religion and that America worships the devil** — Our people envy the riches of the golden city, Babylon the Great, to the point of being willing to serve Satan; they need the Israelites to bring them the light. There is no power in voodoo.
+*[[20:29](https://www.youtube.com/watch?v=wSzqf-nAr98&t=1229s)]* **In The News: A Haitian man saying black countries are poor because of their religion and that America worships the devil** — Our people envy the riches of the golden city, Babylon the Great, to the point of being willing to serve Satan; they need the Israelites to bring them the light. There is no power in voodoo.
 
-**[Colossians 3:17](/bible/colossians/3#v17)**  *[[24:42](https://www.youtube.com/watch?v=wSzqf-nAr98&t=1482s)]*
+**[Colossians 3:17](/bible/colossians/3#v17)**  *[[24:44](https://www.youtube.com/watch?v=wSzqf-nAr98&t=1484s)]*
 
 > <sup>[17](/bible/colossians/3#v17)</sup> And whatsoever ye do in word or deed, do all in the name of the Lord Jesus, giving thanks to God and the Father by him.
 
@@ -81,7 +81,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "nations", "the-word", "unity"]
     His people were scattered among all the nations because of our disobedience, which is why Christ said teach all nations.
 
 
-**[Deuteronomy 32:7](/bible/deuteronomy/32#v7)**  *[[28:47](https://www.youtube.com/watch?v=wSzqf-nAr98&t=1727s)]*
+**[Deuteronomy 32:7](/bible/deuteronomy/32#v7)**  *[[28:52](https://www.youtube.com/watch?v=wSzqf-nAr98&t=1732s)]*
 
 > <sup>[7](/bible/deuteronomy/32#v7)</sup> Remember the days of old, consider the years of many generations: ask thy father, and he will shew thee; thy elders, and they will tell thee.
 
@@ -92,7 +92,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "nations", "the-word", "unity"]
 - We must put in their face the history they are embarrassed about: we are descendants of the slave trade, but it was by God's design, because of our disobedience.
 
 
-**[Isaiah 30:20-21](/bible/isaiah/30#v20)**  *[[29:27](https://www.youtube.com/watch?v=wSzqf-nAr98&t=1767s)]*
+**[Isaiah 30:20-21](/bible/isaiah/30#v20)**  *[[29:33](https://www.youtube.com/watch?v=wSzqf-nAr98&t=1773s)]*
 
 > <sup>[20](/bible/isaiah/30#v20)</sup> And though the Lord give you the bread of adversity, and the water of affliction, yet shall not thy teachers be removed into a corner any more, but thine eyes shall see thy teachers:
 >
@@ -125,7 +125,7 @@ Reading from an article on the mission to Haiti  *[[31:59](https://www.youtube.c
 
 </div>
 
-**[Ezekiel 11:16-17](/bible/ezekiel/11#v16)**  *[[32:22](https://www.youtube.com/watch?v=wSzqf-nAr98&t=1942s)]*
+**[Ezekiel 11:16-17](/bible/ezekiel/11#v16)**  *[[32:30](https://www.youtube.com/watch?v=wSzqf-nAr98&t=1950s)]*
 
 > <sup>[16](/bible/ezekiel/11#v16)</sup> Therefore say, Thus saith the Lord God; Although I have cast them far off among the heathen, and although I have scattered them among the countries, yet will I be to them as a little sanctuary in the countries where they shall come.
 >
@@ -156,7 +156,7 @@ Reading from the mission's posts from Haiti  *[[35:15](https://www.youtube.com/w
 
 </div>
 
-**[Isaiah 8:20](/bible/isaiah/8#v20)**  *[[37:23](https://www.youtube.com/watch?v=wSzqf-nAr98&t=2243s)]*
+**[Isaiah 8:20](/bible/isaiah/8#v20)**  *[[37:25](https://www.youtube.com/watch?v=wSzqf-nAr98&t=2245s)]*
 
 > <sup>[20](/bible/isaiah/8#v20)</sup> To the law and to the testimony: if they speak not according to this word, it is because there is no light in them.
 
@@ -167,7 +167,7 @@ Reading from the mission's posts from Haiti  *[[35:15](https://www.youtube.com/w
 - Whatever organization you have going for the people, if it is not according to the law and the testimony, it will not work. The missing formula is the commandments.
 
 
-**[Ezekiel 35:5-7](/bible/ezekiel/35#v5)**  *[[38:36](https://www.youtube.com/watch?v=wSzqf-nAr98&t=2316s)]*
+**[Ezekiel 35:5-7](/bible/ezekiel/35#v5)**  *[[38:39](https://www.youtube.com/watch?v=wSzqf-nAr98&t=2319s)]*
 
 > <sup>[5](/bible/ezekiel/35#v5)</sup> Because thou hast had a perpetual hatred, and hast shed the blood of the children of Israel by the force of the sword in the time of their calamity, in the time that their iniquity had an end:
 >
@@ -224,7 +224,7 @@ Reading from a picture of Haiti's hidden rulers  *[[43:08](https://www.youtube.c
 
 </div>
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[44:34](https://www.youtube.com/watch?v=wSzqf-nAr98&t=2674s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[44:44](https://www.youtube.com/watch?v=wSzqf-nAr98&t=2684s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 
@@ -273,7 +273,7 @@ Reading from a definition of principalities  *[[51:01](https://www.youtube.com/w
 
 </div>
 
-**[Matthew 28:19](/bible/matthew/28#v19)**  *[[52:03](https://www.youtube.com/watch?v=wSzqf-nAr98&t=3123s)]*
+**[Matthew 28:19](/bible/matthew/28#v19)**  *[[52:05](https://www.youtube.com/watch?v=wSzqf-nAr98&t=3125s)]*
 
 > <sup>[19](/bible/matthew/28#v19)</sup> Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:
 
@@ -292,7 +292,7 @@ Reading from a definition of principalities  *[[51:01](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from an article, *Haiti, the Puppet Master's Coronation*  *[[53:37](https://www.youtube.com/watch?v=wSzqf-nAr98&t=3217s)]*
+Reading from an article, *Haiti, the Puppet Master's Coronation*  *[[54:08](https://www.youtube.com/watch?v=wSzqf-nAr98&t=3248s)]*
 
 > As American warships enforce stability, a businessman assumes sole power in a nation run for centuries by six families who profit from chaos.
 
@@ -348,7 +348,7 @@ Reading from a definition of vassal king  *[[57:25](https://www.youtube.com/watc
 
 *[[58:31](https://www.youtube.com/watch?v=wSzqf-nAr98&t=3511s)]* **In The News: Interview with Aristide, accused of inciting the lower classes against the ruling elite** — Even the president is answerable to the oligarchs; he forgot he was a vassal king. Coups are designed by these families.
 
-**[1 Maccabees 8:13](/bible/1-maccabees/8#v13)**  *[[1:02:47](https://www.youtube.com/watch?v=wSzqf-nAr98&t=3767s)]*
+**[1 Maccabees 8:13](/bible/1-maccabees/8#v13)**  *[[1:02:52](https://www.youtube.com/watch?v=wSzqf-nAr98&t=3772s)]*
 
 > <sup>[13](/bible/1-maccabees/8#v13)</sup> Also that, whom they would help to a kingdom, those reign; and whom again they would, they displace: finally, that they were greatly exalted:
 
@@ -422,7 +422,7 @@ Reading from an article on the death of Gilbert Bigio  *[[1:11:50](https://www.y
 
 *[[1:14:06](https://www.youtube.com/watch?v=wSzqf-nAr98&t=4446s)]* **In The News: Former CIA and National Security Council testimony: the weekly kill list tasked by the president** — They don't see the bloodshed as wrong; this is the beast with two horns like a lamb that speaks as a dragon.
 
-**[Psalms 58:3-4](/bible/psalms/58#v3)**  *[[1:16:15](https://www.youtube.com/watch?v=wSzqf-nAr98&t=4575s)]*
+**[Psalms 58:3-4](/bible/psalms/58#v3)**  *[[1:16:17](https://www.youtube.com/watch?v=wSzqf-nAr98&t=4577s)]*
 
 > <sup>[3](/bible/psalms/58#v3)</sup> The wicked are estranged from the womb: they go astray as soon as they be born, speaking lies.
 >
@@ -437,7 +437,7 @@ Reading from an article on the death of Gilbert Bigio  *[[1:11:50](https://www.y
 - The closer you align with America's ideology, the closer you get to Satan; you can't serve two masters.
 
 
-**[Revelation 13:11](/bible/revelation/13#v11)**  *[[1:20:41](https://www.youtube.com/watch?v=wSzqf-nAr98&t=4841s)]*
+**[Revelation 13:11](/bible/revelation/13#v11)**  *[[1:20:53](https://www.youtube.com/watch?v=wSzqf-nAr98&t=4853s)]*
 
 > <sup>[11](/bible/revelation/13#v11)</sup> And I beheld another beast coming up out of the earth; and he had two horns like a lamb, and he spake as a dragon.
 
@@ -534,7 +534,7 @@ Reading from an article on a missionary in Haiti  *[[1:32:52](https://www.youtub
 
 <div class="reading">
 
-Reading from an article on a missionary in Haiti  *[[1:34:32](https://www.youtube.com/watch?v=wSzqf-nAr98&t=5672s)]*
+Reading from an article on a missionary in Haiti  *[[1:34:33](https://www.youtube.com/watch?v=wSzqf-nAr98&t=5673s)]*
 
 > Popular Creole-speaking TikToker Melon Fosi charged with sexually abusing three Haitian boys while working as a missionary.
 
@@ -558,7 +558,7 @@ Reading from a news report on two Texas men  *[[1:35:57](https://www.youtube.com
 
 </div>
 
-**[Psalms 94:16](/bible/psalms/94#v16)**  *[[1:38:16](https://www.youtube.com/watch?v=wSzqf-nAr98&t=5896s)]*
+**[Psalms 94:16](/bible/psalms/94#v16)**  *[[1:38:20](https://www.youtube.com/watch?v=wSzqf-nAr98&t=5900s)]*
 
 > <sup>[16](/bible/psalms/94#v16)</sup> Who will rise up for me against the evildoers? or who will stand up for me against the workers of iniquity?
 
@@ -663,7 +663,7 @@ Reading from a news report from South Africa  *[[1:54:56](https://www.youtube.co
 
 *[[1:56:35](https://www.youtube.com/watch?v=wSzqf-nAr98&t=6995s)]* **In The News: Video: US policy treats any country that rises economically or militarily as an enemy** — A godly nation would help weaker countries; this one wants them kept down. People say China is next, but God's kingdom will reign.
 
-**[Daniel 2:44](/bible/daniel/2#v44)**  *[[2:01:00](https://www.youtube.com/watch?v=wSzqf-nAr98&t=7260s)]*
+**[Daniel 2:44](/bible/daniel/2#v44)**  *[[2:01:03](https://www.youtube.com/watch?v=wSzqf-nAr98&t=7263s)]*
 
 > <sup>[44](/bible/daniel/2#v44)</sup> And in the days of these kings shall the God of heaven set up a kingdom, which shall never be destroyed: and the kingdom shall not be left to other people, but it shall break in pieces and consume all these kingdoms, and it shall stand for ever.
 
@@ -676,7 +676,7 @@ Reading from a news report from South Africa  *[[1:54:56](https://www.youtube.co
 - It will break in pieces and consume all these kingdoms, putting them under the rulership of God, under the Israelites.
 
 
-**[Romans 10:1-2](/bible/romans/10#v1)**  *[[2:02:41](https://www.youtube.com/watch?v=wSzqf-nAr98&t=7361s)]*
+**[Romans 10:1-2](/bible/romans/10#v1)**  *[[2:02:43](https://www.youtube.com/watch?v=wSzqf-nAr98&t=7363s)]*
 
 > <sup>[1](/bible/romans/10#v1)</sup> Brethren, my heart’s desire and prayer to God for Israel is, that they might be saved.
 >
@@ -781,7 +781,7 @@ Reading from another text on the Zealots  *[[2:04:44](https://www.youtube.com/wa
 
 <div class="reading">
 
-Reading from a book, on the Jewish revolt  *[[2:13:22](https://www.youtube.com/watch?v=wSzqf-nAr98&t=8002s)]*
+Reading from a book, on the Jewish revolt  *[[2:13:24](https://www.youtube.com/watch?v=wSzqf-nAr98&t=8004s)]*
 
 > The Jewish revolt. There was continual discontent among the Jews, who longed for independence and who were outraged by the Romans' idolatrous ways. Members of the revolutionary party were known as Zealots. They believed that God had given the land to his chosen people and the presence of the Romans was a sacrilege. In 66 CE, a Roman legion and a group of pro-Roman Jews were killed in a Zealot uprising. The rebels captured land in Galilee round Caesarea and overthrew the government in Jerusalem. The Roman emperor's son Titus was put in charge of the campaign, and with Rome's superior forces, the final outcome was inevitable. In 70 CE, the Romans laid siege to Jerusalem, and by the end of September the city was in Roman hands and the entire temple had gone up in flames. All that remained was the mighty Western Wall, which stands to this day and is recognized as the most sacred place in the Jewish world.
 
@@ -877,7 +877,7 @@ Reading from a text on the NFAC  *[[2:28:16](https://www.youtube.com/watch?v=wSz
 
 </div>
 
-**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[2:29:20](https://www.youtube.com/watch?v=wSzqf-nAr98&t=8960s)]*
+**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[2:29:25](https://www.youtube.com/watch?v=wSzqf-nAr98&t=8965s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 >

@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "europe-dark-ages", "f
 
 *[[10:49](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=649s)]* **In The News: The class intro video: the Borgia family in Rome, Rodrigo with the authority of the papacy summoning a painter to paint the Messiah in Cesare's likeness, then the Inquisition and the Atlantic slave trade** — The history behind the image: a face repeated long enough, and generations forget who chose it.
 
-**[Hosea 4:17](/bible/hosea/4#v17)**  *[[15:48](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=948s)]*
+**[Hosea 4:17](/bible/hosea/4#v17)**  *[[16:04](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=964s)]*
 
 > <sup>[17](/bible/hosea/4#v17)</sup> Ephraim is joined to idols: let him alone.
 
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "europe-dark-ages", "f
 - Our job as Israelites is to expose the Catholic Church and reveal to our people that Catholicism is not the way.
 
 
-**[Amos 8:11-12](/bible/amos/8#v11)**  *[[17:42](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=1062s)]*
+**[Amos 8:11-12](/bible/amos/8#v11)**  *[[17:51](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=1071s)]*
 
 > <sup>[11](/bible/amos/8#v11)</sup> Behold, the days come, saith the Lord God, that I will send a famine in the land, not a famine of bread, nor a thirst for water, but of hearing the words of the Lord:
 >
@@ -49,7 +49,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "europe-dark-ages", "f
 - This is the dark ages: they seek the word of the Lord and shall not find it.
 
 
-**[2 Esdras 7:28-30](/bible/2-esdras/7#v28)**  *[[18:31](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=1111s)]*
+**[2 Esdras 7:28-30](/bible/2-esdras/7#v28)**  *[[19:02](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=1142s)]*
 
 > <sup>[28](/bible/2-esdras/7#v28)</sup> For my son Jesus shall be revealed with those that be with him, and they that remain shall rejoice within four hundred years.
 >
@@ -66,7 +66,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "europe-dark-ages", "f
 - But in the dark ages we were ruling. The old silence begins in 193 AD, when Rome fell, and runs until 1453, when Rome came back in power as Spain.
 
 
-**[Malachi 1:1-4](/bible/malachi/1#v1)**  *[[21:32](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=1292s)]*
+**[Malachi 1:1-4](/bible/malachi/1#v1)**  *[[21:44](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=1304s)]*
 
 > <sup>[1](/bible/malachi/1#v1)</sup> The burden of the word of the Lord to Israel by Malachi.
 >
@@ -85,7 +85,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "europe-dark-ages", "f
 - Edom saith we are impoverished: Esau became impoverished during the dark ages, when the northern kingdom ruled on one side and we ruled over the Byzantine Empire in the eastern hemisphere.
 
 
-**[2 Esdras 12:13-15,18,21](/bible/2-esdras/12#v13)**  *[[23:13](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=1393s)]*
+**[2 Esdras 12:13-15,18,21](/bible/2-esdras/12#v13)**  *[[23:39](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=1419s)]*
 
 > <sup>[13](/bible/2-esdras/12#v13)</sup> Behold, the days will come, that there shall rise up a kingdom upon earth, and it shall be feared above all the kingdoms that were before it.
 >
@@ -106,7 +106,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "europe-dark-ages", "f
 - The middle time approaching is the middle ages. That's the dark ages.
 
 
-**[Wisdom of Solomon 7:17-18](/bible/wisdom-of-solomon/7#v17)**  *[[24:11](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=1451s)]*
+**[Wisdom of Solomon 7:17-18](/bible/wisdom-of-solomon/7#v17)**  *[[25:11](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=1511s)]*
 
 > <sup>[17](/bible/wisdom-of-solomon/7#v17)</sup> For he hath given me certain knowledge of the things that are, namely, to know how the world was made, and the operation of the elements:
 >
@@ -119,7 +119,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "europe-dark-ages", "f
 - The midst of the times is the middle ages, the dark ages.
 
 
-**[Job 30:1-6](/bible/job/30#v1)**  *[[25:07](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=1507s)]*
+**[Job 30:1-6](/bible/job/30#v1)**  *[[26:01](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=1561s)]*
 
 - This is how Esau lived during the dark ages. They that are younger than I are the nations, and they have us in derision because we would fall.
 
@@ -158,7 +158,7 @@ Reading from a book on the Ghuzz Turks  *[[28:16](https://www.youtube.com/watch?
 
 </div>
 
-**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[32:45](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=1965s)]*
+**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[33:43](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=2023s)]*
 
 > <sup>[48](/bible/1-maccabees/3#v48)</sup> And laid open the book of the law, wherein the heathen had sought to paint the likeness of their images.
 
@@ -203,7 +203,7 @@ Reading from *Art Treasures of Russia*  *[[36:22](https://www.youtube.com/watch?
 
 </div>
 
-**[Isaiah 29:15-16](/bible/isaiah/29#v15)**  *[[38:06](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=2286s)]*
+**[Isaiah 29:15-16](/bible/isaiah/29#v15)**  *[[39:06](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=2346s)]*
 
 > <sup>[15](/bible/isaiah/29#v15)</sup> Woe unto them that seek deep to hide their counsel from the Lord, and their works are in the dark, and they say, Who seeth us? and who knoweth us?
 >
@@ -218,7 +218,7 @@ Reading from *Art Treasures of Russia*  *[[36:22](https://www.youtube.com/watch?
 - Surely your turning of things upside down shall be esteemed as the potter's clay.
 
 
-**[Psalms 83:1-8](/bible/psalms/83#v1)**  *[[39:56](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=2396s)]*
+**[Psalms 83:1-8](/bible/psalms/83#v1)**  *[[40:21](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=2421s)]*
 
 > <sup>[1](/bible/psalms/83#v1)</sup> Keep not thou silence, O God: hold not thy peace, and be not still, O God.
 >
@@ -247,7 +247,7 @@ Reading from *Art Treasures of Russia*  *[[36:22](https://www.youtube.com/watch?
 - The tabernacles of Edom led the movement, joined by Gebal (Africa), Ammon (the Japanese), Amalek (the so-called white man that claims he's a Jew) and the rest.
 
 
-**[Deuteronomy 28:15,48-49](/bible/deuteronomy/28#v15)**  *[[44:22](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=2662s)]*
+**[Deuteronomy 28:15,48-49](/bible/deuteronomy/28#v15)**  *[[44:32](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=2672s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 >
@@ -266,7 +266,7 @@ Reading from *Art Treasures of Russia*  *[[36:22](https://www.youtube.com/watch?
 - This is why your grandmothers worship Cesare Borgia; this is how we all ended up in the Catholic Church.
 
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[47:07](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=2827s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[47:48](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=2868s)]*
 
 > <sup>[4](/bible/jeremiah/17#v4)</sup> And thou, even thyself, shalt discontinue from thine heritage that I gave thee; and I will cause thee to serve thine enemies in the land which thou knowest not: for ye have kindled a fire in mine anger, which shall burn for ever.
 
@@ -277,7 +277,7 @@ Reading from *Art Treasures of Russia*  *[[36:22](https://www.youtube.com/watch?
 - When you went to the Catholic Church you believed Gabriel and Raphael were Caucasian. We were forced to worship this.
 
 
-**[Jeremiah 22:10](/bible/jeremiah/22#v10)**  *[[50:18](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=3018s)]*
+**[Jeremiah 22:10](/bible/jeremiah/22#v10)**  *[[50:44](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=3044s)]*
 
 > <sup>[10](/bible/jeremiah/22#v10)</sup> Weep ye not for the dead, neither bemoan him: but weep sore for him that goeth away: for he shall return no more, nor see his native country.
 
@@ -288,7 +288,7 @@ Reading from *Art Treasures of Russia*  *[[36:22](https://www.youtube.com/watch?
 - The curse is that you would lose your native country. Christopher Columbus knew the northern kingdom were Jews.
 
 
-**[2 Esdras 13:40-45](/bible/2-esdras/13#v40)**  *[[51:14](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=3074s)]*
+**[2 Esdras 13:40-45](/bible/2-esdras/13#v40)**  *[[52:10](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=3130s)]*
 
 > <sup>[40](/bible/2-esdras/13#v40)</sup> Those are the ten tribes, which were carried away prisoners out of their own land in the time of Osea the king, whom Salmanasar the king of Assyria led away captive, and he carried them over the waters, and so came they into another land.
 >
@@ -343,7 +343,7 @@ Reading from *Feats and Wisdom of the Ancients*, on the Phoenicians in America  
 
 <div class="reading">
 
-Reading from *Christopher Columbus and the Participation of the Jews in the Spanish and Portuguese Discoveries*, p. 99  *[[1:01:38](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=3698s)]*
+Reading from *Christopher Columbus and the Participation of the Jews in the Spanish and Portuguese Discoveries*, p. 99  *[[1:01:42](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=3702s)]*
 
 > Rhodon's chief argument in support of his view is the language of the Indians in Española,
 
@@ -405,7 +405,7 @@ Reading from *Lost Tribes and Promised Lands*, p. 91  *[[1:10:33](https://www.yo
 
 </div>
 
-**[Isaiah 5:20](/bible/isaiah/5#v20)**  *[[1:12:06](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=4326s)]*
+**[Isaiah 5:20](/bible/isaiah/5#v20)**  *[[1:12:33](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=4353s)]*
 
 > <sup>[20](/bible/isaiah/5#v20)</sup> Woe unto them that call evil good, and good evil; that put darkness for light, and light for darkness; that put bitter for sweet, and sweet for bitter!
 
@@ -416,7 +416,7 @@ Reading from *Lost Tribes and Promised Lands*, p. 91  *[[1:10:33](https://www.yo
 - Pope Nicholas V orchestrated the slave trade in 1443 with Spain and Portugal leading it; Columbus came over here in 1492, but they were already destroying our people in Africa, Spain and Portugal.
 
 
-**[Galatians 1:6-7](/bible/galatians/1#v6)**  *[[1:13:02](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=4382s)]*
+**[Galatians 1:6-7](/bible/galatians/1#v6)**  *[[1:14:10](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=4450s)]*
 
 > <sup>[6](/bible/galatians/1#v6)</sup> I marvel that ye are so soon removed from him that called you into the grace of Christ unto another gospel:
 >
@@ -429,7 +429,7 @@ Reading from *Lost Tribes and Promised Lands*, p. 91  *[[1:10:33](https://www.yo
 - This is the Catholic Church that you love so dearly.
 
 
-**[Romans 1:25-26](/bible/romans/1#v25)**  *[[1:14:00](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=4440s)]*
+**[Romans 1:25-26](/bible/romans/1#v25)**  *[[1:15:04](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=4504s)]*
 
 > <sup>[25](/bible/romans/1#v25)</sup> Who changed the truth of God into a lie, and worshipped and served the creature more than the Creator, who is blessed for ever. Amen.
 >
@@ -442,7 +442,7 @@ Reading from *Lost Tribes and Promised Lands*, p. 91  *[[1:10:33](https://www.yo
 
 <div class="reading">
 
-Reading from *American Holocaust*  *[[1:16:04](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=4564s)]*
+Reading from *American Holocaust*  *[[1:16:03](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=4563s)]*
 
 > The industrial city of Hiroshima was leveled by nuclear blast.
 
@@ -464,7 +464,7 @@ Reading from *American Holocaust*  *[[1:16:04](https://www.youtube.com/watch?v=q
 
 </div>
 
-**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[1:17:44](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=4664s)]*
+**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[1:18:39](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=4719s)]*
 
 > <sup>[1](/bible/ecclesiastes/4#v1)</sup> So I returned, and considered all the oppressions that are done under the sun: and behold the tears of such as were oppressed, and they had no comforter; and on the side of their oppressors there was power; but they had no comforter.
 
@@ -473,7 +473,7 @@ Reading from *American Holocaust*  *[[1:16:04](https://www.youtube.com/watch?v=q
 - They did this in the name of their false god, and nobody could do anything.
 
 
-**[Habakkuk 1:6-11](/bible/habakkuk/1#v6)**  *[[1:18:42](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=4722s)]*
+**[Habakkuk 1:6-11](/bible/habakkuk/1#v6)**  *[[1:19:26](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=4766s)]*
 
 > <sup>[6](/bible/habakkuk/1#v6)</sup> For, lo, I raise up the Chaldeans, that bitter and hasty nation, which shall march through the breadth of the land, to possess the dwellingplaces that are not theirs.
 >
@@ -498,7 +498,7 @@ Reading from *American Holocaust*  *[[1:16:04](https://www.youtube.com/watch?v=q
 - Imputing his power unto his god: who's his god? Cesare Borgia.
 
 
-**[Wisdom of Solomon 14:15-17](/bible/wisdom-of-solomon/14#v15)**  *[[1:22:22](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=4942s)]*
+**[Wisdom of Solomon 14:15-17](/bible/wisdom-of-solomon/14#v15)**  *[[1:22:29](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=4949s)]*
 
 > <sup>[15](/bible/wisdom-of-solomon/14#v15)</sup> For a father afflicted with untimely mourning, when he hath made an image of his child soon taken away, now honoured him as a god, which was then a dead man, and delivered to those that were under him ceremonies and sacrifices.
 >
@@ -549,7 +549,7 @@ Reading from a page on Cesare Borgia's life, “How their lives intersected”  
 
 </div>
 
-**[Daniel 11:39](/bible/daniel/11#v39)**  *[[1:29:09](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=5349s)]*
+**[Daniel 11:39](/bible/daniel/11#v39)**  *[[1:29:35](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=5375s)]*
 
 > <sup>[39](/bible/daniel/11#v39)</sup> Thus shall he do in the most strong holds with a strange god, whom he shall acknowledge and increase with glory: and he shall cause them to rule over many, and shall divide the land for gain.
 
@@ -568,7 +568,7 @@ Reading from a page on Cesare Borgia's life, “How their lives intersected”  
     He covereth the faces of the judges: they covered them by whitewashing.
 
 
-**[Habakkuk 2:1-2](/bible/habakkuk/2#v1)**  *[[1:31:06](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=5466s)]*
+**[Habakkuk 2:1-2](/bible/habakkuk/2#v1)**  *[[1:31:38](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=5498s)]*
 
 > <sup>[1](/bible/habakkuk/2#v1)</sup> I will stand upon my watch, and set me upon the tower, and will watch to see what he will say unto me, and what I shall answer when I am reproved.
 >
@@ -591,7 +591,7 @@ Reading from a page on Cesare Borgia's life, “How their lives intersected”  
     The Lord multiplied visions and used similitudes, comparisons, by the ministry of the prophets.
 
 
-**[Revelation 13:1-6](/bible/revelation/13#v1)**  *[[1:32:52](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=5572s)]*
+**[Revelation 13:1-6](/bible/revelation/13#v1)**  *[[1:33:18](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=5598s)]*
 
 > <sup>[1](/bible/revelation/13#v1)</sup> And I stood upon the sand of the sea, and saw a beast rise up out of the sea, having seven heads and ten horns, and upon his horns ten crowns, and upon his heads the name of blasphemy.
 >
@@ -618,7 +618,7 @@ Reading from a page on Cesare Borgia's life, “How their lives intersected”  
 - Forty and two months is 350 years.
 
 
-**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[1:38:22](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=5902s)]*
+**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[1:38:52](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=5932s)]*
 
 > <sup>[1](/bible/1-timothy/4#v1)</sup> Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;
 >
@@ -637,9 +637,9 @@ Reading from a page on Cesare Borgia's life, “How their lives intersected”  
 - The Catholic Church does not teach our people to keep God's commandments; this is why a lot of our brothers are adulterers and fornicators.
 
 
-*[[1:40:03](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=6003s)]* **In The News: A news report: local Catholics call on Pope Leo XIV to address clergy sex abuse, with the Archbishop of New Orleans calling it one of the major issues** — Forbidding to marry: the Catholic Church does not teach our people God's commandments, and this is why so many end up in a life of sin.
+*[[1:40:29](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=6029s)]* **In The News: A news report: local Catholics call on Pope Leo XIV to address clergy sex abuse, with the Archbishop of New Orleans calling it one of the major issues** — Forbidding to marry: the Catholic Church does not teach our people God's commandments, and this is why so many end up in a life of sin.
 
-*[[1:41:46](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=6106s)]* **In The News: A news report: an Iowa church covered up a priest's abuse of 50 boys; the Diocese of Sioux City let Father Jerome Coyle live with the Ortiz family in New Mexico** — They always cover it up. **Captain Zeph:** In the background sits an image of Cesare Borgia; they still believe in the white man Jesus while the church molests their children. Why is the Catholic Church not called a hate group?
+*[[1:41:49](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=6109s)]* **In The News: A news report: an Iowa church covered up a priest's abuse of 50 boys; the Diocese of Sioux City let Father Jerome Coyle live with the Ortiz family in New Mexico** — They always cover it up. **Captain Zeph:** In the background sits an image of Cesare Borgia; they still believe in the white man Jesus while the church molests their children. Why is the Catholic Church not called a hate group?
 
 *[[1:45:55](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=6355s)]* **In The News: A still from the movie Spotlight** — When you watch Spotlight, it goes into the Catholic Church and how they cover up sex abuse, the big scandals, and how they pay it out in settlements. An excellent movie.
 
@@ -657,7 +657,7 @@ Reading from a report on Catholic sex abuse settlements  *[[1:46:46](https://www
 
 *[[1:47:55](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=6475s)]* **In The News: A video of people lining up to shake Pope Leo's hand** — Look how Esau feels about you: everybody happy to shake the white man's hand, and look at his face when they do.
 
-**[Revelation 13:6-8](/bible/revelation/13#v6)**  *[[1:49:25](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=6565s)]*
+**[Revelation 13:6-8](/bible/revelation/13#v6)**  *[[1:49:37](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=6577s)]*
 
 > <sup>[6](/bible/revelation/13#v6)</sup> And he opened his mouth in blasphemy against God, to blaspheme his name, and his tabernacle, and them that dwell in heaven.
 >
@@ -720,7 +720,7 @@ Reading from *America, Being the Latest and Most Accurate Description of the New
 
 </div>
 
-**[Revelation 13:9-15](/bible/revelation/13#v9)**  *[[1:57:20](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=7040s)]*
+**[Revelation 13:9-15](/bible/revelation/13#v9)**  *[[1:57:38](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=7058s)]*
 
 > <sup>[9](/bible/revelation/13#v9)</sup> If any man have an ear, let him hear.
 >
@@ -749,9 +749,9 @@ Reading from *America, Being the Latest and Most Accurate Description of the New
 - As many as would not worship the image of the beast should be killed: if you didn't worship this image, they killed you. This is history.
 
 
-*[[1:59:53](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=7193s)]* **In The News: A documentary on the atom bomb and the nuclear chain reaction** — John saw the dropping of the atom bomb: fire come down from heaven in the sight of men in 1945, 130,000 people disintegrated, something the world never saw before.
+*[[2:00:46](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=7246s)]* **In The News: A documentary on the atom bomb and the nuclear chain reaction** — John saw the dropping of the atom bomb: fire come down from heaven in the sight of men in 1945, 130,000 people disintegrated, something the world never saw before.
 
-**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[2:04:33](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=7473s)]*
+**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[2:06:46](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=7606s)]*
 
 > <sup>[15](/bible/2-timothy/2#v15)</sup> Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.
 
@@ -770,7 +770,7 @@ Reading from *America, Being the Latest and Most Accurate Description of the New
     Rightly dividing is precept upon precept: here a little in the Old Testament, there a little in the New Testament, here a little in the Apocrypha.
 
 
-**[Psalms 50:20-21](/bible/psalms/50#v20)**  *[[2:11:55](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=7915s)]*
+**[Psalms 50:20-21](/bible/psalms/50#v20)**  *[[2:12:20](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=7940s)]*
 
 > <sup>[20](/bible/psalms/50#v20)</sup> Thou sittest and speakest against thy brother; thou slanderest thine own mother’s son.
 >
@@ -787,7 +787,7 @@ Reading from *America, Being the Latest and Most Accurate Description of the New
 - We must all be teachers and learn to persuade men. Walk into a room like an ambassador, already plotting who you're going to teach, and be a good listener; persuasion is an art. Persecution will come, as it came to Marcus Garvey, the Black Panthers and the NOI.
 
 
-**[Isaiah 29:14](/bible/isaiah/29#v14)**  *[[2:13:40](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=8020s)]*
+**[Isaiah 29:14](/bible/isaiah/29#v14)**  *[[2:14:18](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=8058s)]*
 
 > <sup>[14](/bible/isaiah/29#v14)</sup> Therefore, behold, I will proceed to do a marvellous work among this people, even a marvellous work and a wonder: for the wisdom of their wise men shall perish, and the understanding of their prudent men shall be hid.
 
@@ -806,7 +806,7 @@ Reading from *America, Being the Latest and Most Accurate Description of the New
     The Lord didn't call the celebrities, the senators or congressional leaders to lead the movement; he called us, the lowest. See your calling and start teaching.
 
 
-**[Daniel 12:1-3](/bible/daniel/12#v1)**  *[[2:16:40](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=8200s)]*
+**[Daniel 12:1-3](/bible/daniel/12#v1)**  *[[2:17:35](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=8255s)]*
 
 > <sup>[1](/bible/daniel/12#v1)</sup> And at that time shall Michael stand up, the great prince which standeth for the children of thy people: and there shall be a time of trouble, such as never was since there was a nation even to that same time: and at that time thy people shall be delivered, every one that shall be found written in the book.
 >
@@ -823,7 +823,7 @@ Reading from *America, Being the Latest and Most Accurate Description of the New
 - They that be wise are the teachers, and they that turn many to righteousness shall shine as the stars for ever and ever.
 
 
-**[Isaiah 30:20-21](/bible/isaiah/30#v20)**  *[[2:19:53](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=8393s)]*
+**[Isaiah 30:20-21](/bible/isaiah/30#v20)**  *[[2:20:17](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=8417s)]*
 
 > <sup>[20](/bible/isaiah/30#v20)</sup> And though the Lord give you the bread of adversity, and the water of affliction, yet shall not thy teachers be removed into a corner any more, but thine eyes shall see thy teachers:
 >
@@ -836,7 +836,7 @@ Reading from *America, Being the Latest and Most Accurate Description of the New
 - Daniel said they that turn many to righteousness: I want to be in that number, but we got to study and endure. Be not weary in well doing.
 
 
-**[Isaiah 13:1-17](/bible/isaiah/13#v1)**  *[[2:21:24](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=8484s)]*
+**[Isaiah 13:1-17](/bible/isaiah/13#v1)**  *[[2:21:57](https://www.youtube.com/watch?v=qD75Jw_f-NU&t=8517s)]*
 
 - The banner upon the high mountain is the Bible. Exalt the voice: don't speak soft. Shake the hand: correct them.
 

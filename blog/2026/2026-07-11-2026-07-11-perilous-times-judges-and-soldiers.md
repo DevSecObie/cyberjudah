@@ -43,7 +43,7 @@ I'm Captain Dy, for those of you who don't know. Today's class is called Perilou
 - This is Jeremiah speaking about the plight, the condition of Israel during this time period. Jeremiah used to feel in his spirit for the calamities that was going on with our people also during his day. He said, man, I want to cry; I wish I could just cry all day for the slain of my people.
 - For death is come up into our windows: every time we turn on the news, the television, social media, all we see is our people being put to death. Police lynchings unsolved left and right. Every time we turn around, another one of our people's put to death: Sandra Bland, Sonia Macy, Tamir Rice, Eric Garner; the list goes on and on and on. And it's entered into our palaces: we can't escape it; sometimes it hit close to home, loved ones getting put to death. To cut off the children from without, and the young men from the streets: our people dropping like flies left and right.
 
-**[Lamentations 3:48-50](/bible/lamentations/3#v48)**  *[[16:24](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=984s)]*
+**[Lamentations 3:48-50](/bible/lamentations/3#v48)**  *[[12:20](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=740s)]*
 
 - My eye runneth down with rivers of water for the destruction of the daughter of my people. Hands up, don't shoot. Unarmed, busted into their houses, no search warrant. You got ICE out and about collecting our people, some of them actually citizens, being taken to foreign states, being dropped off. Cell phones being taken. All this is going on, and it's natural for us as repenting Israelites caught up in the midst of this to have that sympathy and empathy for our people in the world who being mistreated.
 
@@ -55,7 +55,7 @@ I'm Captain Dy, for those of you who don't know. Today's class is called Perilou
 
 > <sup>[50](/bible/lamentations/3#v50)</sup> Till the Lord look down, and behold from heaven.
 
-**[Jeremiah 8:21](/bible/jeremiah/8#v21)**  *[[16:24](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=984s)]*
+**[Jeremiah 8:21](/bible/jeremiah/8#v21)**  *[[16:21](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=981s)]*
 
 > <sup>[21](/bible/jeremiah/8#v21)</sup> For the hurt of the daughter of my people am I hurt; I am black; astonishment hath taken hold on me.
 
@@ -105,7 +105,7 @@ I'm Captain Dy, for those of you who don't know. Today's class is called Perilou
 - The word perilous means danger: full of hazard, uncertainty. It says you must know. So we reading the Bible, and then we see what's going on with Cyrus being put to death. The brother ran 120 yards; that's over a football field. Self-defense is not chasing somebody 120 yards. Sorry, not sorry. That is not self-defense. But what did the Bible say? In the last days perilous times shall come. It's going to be hardship. This is not our kingdom. We are prisoners of war. The other nations hate our guts. There is no constitution that's made for us.
 - I can't stand when a negro is shocked: why are they treating us this way? That's your enemy. What are you talking about? Did you forget how you arrived? It wasn't on a yacht. It wasn't first class, negro.
 
-**[Daniel 2:40-42](/bible/daniel/2#v40)**  *[[29:21](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=1761s)]*
+**[Daniel 2:40-42](/bible/daniel/2#v40)**  *[[29:41](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=1781s)]*
 
 > <sup>[40](/bible/daniel/2#v40)</sup> And the fourth kingdom shall be strong as iron: forasmuch as iron breaketh in pieces and subdueth all things: and as iron that breaketh all these, shall it break in pieces and bruise.
 >
@@ -154,7 +154,7 @@ Article read in class, CNN: "What we know about the killings of a Cincinnati dep
 - So we seeing what we seeing. They firing everybody: oh, they DEI hires. Let's fire all the black people, when truth of the matter is DEI mostly affects white women; they're the real DEI hires, unqualified with the Midas touch. They get all the good jobs. It's blacks who got to be overqualified, overexperienced, and then they got to perform twice as good as their white and Asian counterparts just to get the job. And those are the ones losing their job.
 - They saying, oh, we got to scrap affirmative action, we got to scrap EBT, when white people, even Amalek, the tiny hat, one of the most prominent consumers of EBT. But all this is why: because this whole country, this whole system is designed off of our bloodshed and our suffering. We the fuel to keep the whole system running: our blood and bones.
 
-**[Micah 2:10](/bible/micah/2#v10)**  *[[46:01](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=2761s)]*
+**[Micah 2:10](/bible/micah/2#v10)**  *[[48:28](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=2908s)]*
 
 > <sup>[10](/bible/micah/2#v10)</sup> Arise ye, and depart; for this is not your rest: because it is polluted, it shall destroy you, even with a sore destruction.
 
@@ -163,7 +163,7 @@ Article read in class, CNN: "What we know about the killings of a Cincinnati dep
 - Because it is polluted: the whole system is corrupt. It is polluted from the very foundation. They was writing, I hold these truths to be self-evident, that all men are created equal: we was in the cotton field while they was writing that. Beyond hypocrisy, beyond devilish.
 - It shall destroy you, even with a sore destruction: the whole thing is designed to destroy our people, the whole system. And that's when our people start thinking, you know what, maybe I can circumvent God and I can make my way in America; I can make my way in politics; I can be a Herodian. The Lord said, no, no: this is not your rest; it's going to destroy you with a sore destruction.
 
-**[Psalms 94:20](/bible/psalms/94#v20)**  *[[50:03](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=3003s)]*
+**[Psalms 94:20](/bible/psalms/94#v20)**  *[[50:28](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=3028s)]*
 
 > <sup>[20](/bible/psalms/94#v20)</sup> Shall the throne of iniquity have fellowship with thee, which frameth mischief by a law?
 
@@ -171,7 +171,7 @@ Article read in class, CNN: "What we know about the killings of a Cincinnati dep
 - Which frame mischief by a law: whether it's executive branch, legislative branch, judicial branch, every single branch. They hate the Israelites. They frame mischief by law: the whole legislative system is designed to target our people. That's why the laws and the penalties for breaking the laws, they are things that happen in urban communities, in ghettos, inner cities, all the little dog whistle terms for where we dwell.
 - So we got to keep these things in mind, but at the same time we must maintain the mind of a judge. God is calling us as Israelites, especially the men, God is calling us to be judges. We can't be blind. We cannot be soldiers without discipline.
 
-**[Deuteronomy 16:18-19](/bible/deuteronomy/16#v18)**  *[[50:03](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=3003s)]*
+**[Deuteronomy 16:18-19](/bible/deuteronomy/16#v18)**  *[[52:08](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=3128s)]*
 
 > <sup>[18](/bible/deuteronomy/16#v18)</sup> Judges and officers shalt thou make thee in all thy gates, which the Lord thy God giveth thee, throughout thy tribes: and they shall judge the people with just judgment.
 >
@@ -179,7 +179,7 @@ Article read in class, CNN: "What we know about the killings of a Cincinnati dep
 
 - Judges and officers shalt thou make thee in all thy gates, and they shall judge the people with just judgment. Thou shalt not respect persons: you see why I say that? Cuz it's easy for us to overlook the wickedness of our people and then respect them and side with them just because they our people. God says, no, thou shalt not respect persons in judgment. Yeah, our heart goes out to our brothers being killed, but God says thou shalt not respect persons in judgment. As a judge, we must stay level-headed. We cannot lay hands on any man suddenly. We cannot join hand in hand with every cause, lest we bring evil upon ourselves, lest the Lord God break our works, as we read earlier in Chronicles.
 
-**[Proverbs 24:21-23](/bible/proverbs/24#v21)**  *[[50:03](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=3003s)]*
+**[Proverbs 24:21-23](/bible/proverbs/24#v21)**  *[[52:08](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=3128s)]*
 
 > <sup>[21](/bible/proverbs/24#v21)</sup> My son, fear thou the Lord and the king: and meddle not with them that are given to change:
 >
@@ -242,7 +242,7 @@ Quote read in class: "A soldier without biblical education is nothing more than 
 
 - Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath. For the wrath of man worketh not the righteousness of God: your opinions, your ideas, your feelings do not work the righteousness of God. These things that are happening are not outside of God's program. So we got to be very mindful. Don't get caught up.
 
-**[Ecclesiasticus 11:7-10](/bible/sirach/11#v7)**  *[[1:02:55](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=3775s)]*
+**[Ecclesiasticus 11:7-10](/bible/sirach/11#v7)**  *[[1:02:59](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=3779s)]*
 
 > <sup>[7](/bible/sirach/11#v7)</sup> Blame not before thou hast examined the truth: understand first, and then rebuke.
 
@@ -258,37 +258,37 @@ Quote read in class: "A soldier without biblical education is nothing more than 
 
 - Strive not in a matter that concerneth thee not, and sit not in judgment with sinners. My son, meddle not with many matters: for if thou meddle much, thou shalt not be innocent. We just read that in Chronicles, Jehoshaphat. God going to have to deal with us too. We got to be careful.
 
-**[Proverbs 18:13](/bible/proverbs/18#v13)**  *[[1:02:55](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=3775s)]*
+**[Proverbs 18:13](/bible/proverbs/18#v13)**  *[[1:04:25](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=3865s)]*
 
 > <sup>[13](/bible/proverbs/18#v13)</sup> He that answereth a matter before he heareth it, it is folly and shame unto him.
 
 - He that answereth a matter before he heareth it, it is folly and shame unto him. We cannot bring shame upon the ministry. It says, if you answer a matter before you hear the whole thing, it is foolishness. It is folly, and it is shame unto him. We cannot engage in foolishness.
 
-**[John 7:51](/bible/john/7#v51)**  *[[1:02:55](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=3775s)]*
+**[John 7:51](/bible/john/7#v51)**  *[[1:05:16](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=3916s)]*
 
 > <sup>[51](/bible/john/7#v51)</sup> Doth our law judge any man, before it hear him, and know what he doeth?
 
 - Doth our law judge any man, before it hear him, and know what he doeth? Does our law judge any man before it hear the whole matter and know all the doings thereof? We have been trained throughout the scriptures to hear the whole conclusion. Our forefathers were excellent judges. We got Daniel, who made diligent inquisition in the days of Susanna. We got King Solomon, when the two women, one had the child that died and the other one had the child that was alive. We got many examples of our forefathers having good judgment, being able to discern between good and evil, right and wrong, this way or that way.
 
-**[Proverbs 14:15](/bible/proverbs/14#v15)**  *[[1:02:55](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=3775s)]*
+**[Proverbs 14:15](/bible/proverbs/14#v15)**  *[[1:05:16](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=3916s)]*
 
 > <sup>[15](/bible/proverbs/14#v15)</sup> The simple believeth every word: but the prudent man looketh well to his going.
 
 - The simple believeth every word: we can't be simple, family. We cannot be simple. But the prudent man looketh well to his going: that's how we got to be.
 
-**[Ecclesiastes 8:5](/bible/ecclesiastes/8#v5)**  *[[1:02:55](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=3775s)]*
+**[Ecclesiastes 8:5](/bible/ecclesiastes/8#v5)**  *[[1:05:16](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=3916s)]*
 
 > <sup>[5](/bible/ecclesiastes/8#v5)</sup> Whoso keepeth the commandment shall feel no evil thing: and a wise man’s heart discerneth both time and judgment.
 
 - A wise man's heart discerneth both time and judgment. Why is time important? Because sometime you need time to be able to think on a matter properly. Sometime you need time for things to play themselves out. That's why in a court case, when things is going to trial, they have a discovery, where they bring forth evidence that maybe wasn't seen when the trial first started, when probable cause was commissioned. So things go from allegedly to, no, this person is innocent, or proven guilty.
 
-**[Proverbs 25:2](/bible/proverbs/25#v2)**  *[[1:07:04](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=4024s)]*
+**[Proverbs 25:2](/bible/proverbs/25#v2)**  *[[1:08:02](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=4082s)]*
 
 > <sup>[2](/bible/proverbs/25#v2)</sup> It is the glory of God to conceal a thing: but the honour of kings is to search out a matter.
 
 - It is the glory of God to conceal a thing: to hide situations, to hide matters, to hide wisdom. But the honor of kings is to search out a matter: to figure things out, get to the bottom of something, examine all the facts, don't leave no stone unturned. That is the glory of a king, the honor of a king, to search out a matter. Cuz remember, we must remember God's divine will for our people. We cannot get caught up and forget God's divine will for our people: the big picture, the large picture.
 
-**[Deuteronomy 32:16-20](/bible/deuteronomy/32#v16)**  *[[1:07:04](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=4024s)]*
+**[Deuteronomy 32:16-20](/bible/deuteronomy/32#v16)**  *[[1:08:57](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=4137s)]*
 
 > <sup>[16](/bible/deuteronomy/32#v16)</sup> They provoked him to jealousy with strange gods, with abominations provoked they him to anger.
 
@@ -375,14 +375,14 @@ Quote read in class: "A soldier without biblical education is nothing more than 
 - For I have no pleasure in the death of him that dieth: that's what the Lord said. Same with us: we don't see those things in a happy body, because we share the same blood, the same complexion. That's our people. That's our brother; that's our sister. It hurt us, but we got to move in wisdom.
 - Wherefore turn yourselves, and live: that's what the Lord want for all his people. Turn yourself, and live, and live, and live. That's all you got to do. That's what we got to do as a people.
 
-**[Titus 2:6](/bible/titus/2#v6)**  *[[1:19:35](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=4775s)]*
+**[Titus 2:6](/bible/titus/2#v6)**  *[[1:20:11](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=4811s)]*
 
 > <sup>[6](/bible/titus/2#v6)</sup> Young men likewise exhort to be sober minded.
 
 - So, Israel, we got to play our position as disciplined soldiers, soldiers with a biblical education. We can't get caught up. We cannot get caught up.
 - Young men likewise exhort to be sober minded: when it say be sober minded, a lot of times we think, okay, yeah, don't smoke weed, don't be drunk. Yeah, absolutely. But it's also going to keep a clear head in all situations. Keep a clear head. Possess your soul.
 
-**[Ephesians 6:10-15](/bible/ephesians/6#v10)**  *[[1:19:35](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=4775s)]*
+**[Ephesians 6:10-15](/bible/ephesians/6#v10)**  *[[1:21:12](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=4872s)]*
 
 - We got to keep a clear head. We cannot be emotional. Men cannot be emotional; soldiers cannot be emotional. Do we feel emotion? Yes; we proved that earlier. The prophets have always had a heart and a compassion for their people. But as servants of God, we got to move in the spirit of Christ, who was an austere man.
 
@@ -402,7 +402,7 @@ Quote read in class: "A soldier without biblical education is nothing more than 
 >
 > <sup>[15](/bible/ephesians/6#v15)</sup> And your feet shod with the preparation of the gospel of peace;
 
-**[2 Corinthians 10:3-6](/bible/2-corinthians/10#v3)**  *[[1:19:35](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=4775s)]*
+**[2 Corinthians 10:3-6](/bible/2-corinthians/10#v3)**  *[[1:21:12](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=4872s)]*
 
 > <sup>[3](/bible/2-corinthians/10#v3)</sup> For though we walk in the flesh, we do not war after the flesh:
 
@@ -515,13 +515,13 @@ Quote read in class: "A soldier without biblical education is nothing more than 
 
 - And remember, our God is not to be played with. Vengeance belongeth unto me, I will recompense, saith the Lord: God gonna pay back the wicked. God will pay back the wicked. And again, The Lord shall judge his people: that's what we always got to remember, cuz we seeing all this death, and we get caught up sometime. God gonna repay the heathen, and God dealing with his people. Remember where judgment starts at first.
 
-**[Amos 9:10](/bible/amos/9#v10)**  *[[1:40:54](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=6054s)]*
+**[Amos 9:10](/bible/amos/9#v10)**  *[[1:41:33](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=6093s)]*
 
 > <sup>[10](/bible/amos/9#v10)</sup> All the sinners of my people shall die by the sword, which say, The evil shall not overtake nor prevent us.
 
 - All the sinners of my people shall die by the sword, which say, The evil shall not overtake nor prevent us: because we prophesy on the corners and we warn them that God's judgment is going to come upon our people if they remain in their sins. So God says all the sinners of my people shall die, because they say, no, ain't nothing going to happen to us. Oh, here y'all go with that Bible. Here y'all go again. But surely evil does come. Evil do overtake them. A lot of times when we prophesy, what happens? We go to an event, we leave the event: gunfire, stabbings, shootings.
 
-**[1 Peter 4:15-17](/bible/1-peter/4#v15)**  *[[1:40:54](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=6054s)]*
+**[1 Peter 4:15-17](/bible/1-peter/4#v15)**  *[[1:42:40](https://www.youtube.com/watch?v=lLFXQr1FYm0&t=6160s)]*
 
 > <sup>[15](/bible/1-peter/4#v15)</sup> But let none of you suffer as a murderer, or as a thief, or as an evildoer, or as a busybody in other men’s matters.
 >

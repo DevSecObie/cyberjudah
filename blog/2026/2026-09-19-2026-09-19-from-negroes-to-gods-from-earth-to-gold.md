@@ -28,12 +28,12 @@ tags: ["IUIC in the ClassRoom", "angels", "leadership", "mercy"]
 > <sup>[47](/bible/1-kings/8#v47)</sup> Yet if they shall bethink themselves in the land whither they were carried captives, and repent, and make supplication unto thee in the land of them that carried them captives, saying, We have sinned, and have done perversely, we have committed wickedness;
 
 
-**[Ezekiel 3:17](/bible/ezekiel/3#v17)**  *[[9:43](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=583s)]*
+**[Ezekiel 3:17](/bible/ezekiel/3#v17)**  *[[9:41](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=581s)]*
 
 > <sup>[17](/bible/ezekiel/3#v17)</sup> Son of man, I have made thee a watchman unto the house of Israel: therefore hear the word at my mouth, and give them warning from me.
 
 
-**[Baruch 3:10-11](/bible/baruch/3#v10)**  *[[11:01](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=661s)]*
+**[Baruch 3:10-11](/bible/baruch/3#v10)**  *[[11:12](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=672s)]*
 
 > <sup>[10](/bible/baruch/3#v10)</sup> How happeneth it, Israel, that thou art in thine enemies’ land, that thou art waxen old in a strange country, that thou art defiled with the dead,
 
@@ -180,7 +180,7 @@ tags: ["IUIC in the ClassRoom", "angels", "leadership", "mercy"]
 
 <div class="reading">
 
-Reading from Cultivate, defined  *[[30:13](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=1813s)]*
+Reading from Cultivate, defined  *[[30:32](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=1832s)]*
 
 > Cultivate: to prepare and use for the raising of crops. To foster the growth of. To improve by labor, care or study. Refine.
 
@@ -284,7 +284,7 @@ Reading from Cultivate, defined  *[[30:13](https://www.youtube.com/watch?v=kVa8_
 
 <div class="reading">
 
-Reading from Renown, defined  *[[47:10](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=2830s)]*
+Reading from Renown, defined  *[[47:41](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=2861s)]*
 
 > Renown: widespread fame, respect, and acclaim earned through great achievements or character.
 
@@ -308,7 +308,7 @@ Reading from Renown, defined  *[[47:10](https://www.youtube.com/watch?v=kVa8_cJO
 
 <div class="reading">
 
-Reading from Ten qualities of a good leader  *[[50:31](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=3031s)]*
+Reading from Ten qualities of a good leader  *[[50:35](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=3035s)]*
 
 > Ten qualities of a good leader. 1. Physical features. 2. Knowledge. 3. Integrity. 4. Vision. 5. Initiative. 6. Motivation skills. 7. Self-confidence. 8. Social skills. 9. Communication skills. 10. Decisiveness.
 
@@ -325,7 +325,7 @@ Reading from Ten qualities of a good leader  *[[50:31](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from Integrity, defined  *[[53:07](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=3187s)]*
+Reading from Integrity, defined  *[[53:24](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=3204s)]*
 
 > Integrity: the quality of being honest and having strong moral principles that you refuse to change even when no one is watching.
 
@@ -352,7 +352,7 @@ Reading from Integrity, defined  *[[53:07](https://www.youtube.com/watch?v=kVa8_
 
 <div class="reading">
 
-Reading from Initiative, defined  *[[56:20](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=3380s)]*
+Reading from Initiative, defined  *[[56:25](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=3385s)]*
 
 > Initiative: a new plan or strategy to solve a problem, or the personal ability to act and make decisions independently without being told what to do.
 
@@ -377,9 +377,9 @@ Reading from Initiative, defined  *[[56:20](https://www.youtube.com/watch?v=kVa8
 </div>
 
 
-*[[1:03:58](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=3838s)]* **In The News: A video on the real job of a leader: not being in charge, but taking care of those in your charge** — When you become a leader, you're no longer just doing the work. Now, let's say I'm an officer of ten. I have ten men under me. Those ten men come to me, and I'm supposed to be able to guide those ten men in their affairs. I'm supposed to help them in those affairs, those issues they bring to me. I'm supposed to be able to help them fix it. You understand? And take care of them. Now this brother can concentrate and the body can get the most out of him. Now he could concentrate solely on the work of the Lord. For a leader to get the most out of the people, what has to happen? Whatever issues he's dealing with, I have to be able to be a buffer for him to fix those issues so he can get the most quality work done.
+*[[1:03:53](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=3833s)]* **In The News: A video on the real job of a leader: not being in charge, but taking care of those in your charge** — When you become a leader, you're no longer just doing the work. Now, let's say I'm an officer of ten. I have ten men under me. Those ten men come to me, and I'm supposed to be able to guide those ten men in their affairs. I'm supposed to help them in those affairs, those issues they bring to me. I'm supposed to be able to help them fix it. You understand? And take care of them. Now this brother can concentrate and the body can get the most out of him. Now he could concentrate solely on the work of the Lord. For a leader to get the most out of the people, what has to happen? Whatever issues he's dealing with, I have to be able to be a buffer for him to fix those issues so he can get the most quality work done.
 
-*[[1:07:58](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=4078s)]* **Captain Kevin:** **Captain Kevin:** Just real quick, just imagine on what Cap's point is. Imagine if you do that ten times. So now the production multiplies ten times. So now he's not just being in charge. Now he understands who he has charge of. So now it produce more fruit. So the twelve had to make decisions when it came to specific offices. So a part of a leader is being able to know when to give responsibilities to men.
+*[[1:07:55](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=4075s)]* **Captain Kevin:** **Captain Kevin:** Just real quick, just imagine on what Cap's point is. Imagine if you do that ten times. So now the production multiplies ten times. So now he's not just being in charge. Now he understands who he has charge of. So now it produce more fruit. So the twelve had to make decisions when it came to specific offices. So a part of a leader is being able to know when to give responsibilities to men.
 
 **[Acts 6:2-3](/bible/acts/6#v2)**  *[[1:08:50](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=4130s)]*
 
@@ -592,7 +592,7 @@ Reading from Circumspect, defined  *[[1:35:45](https://www.youtube.com/watch?v=k
 - having men's persons in admiration because of advantage: Meaning you have an affinity towards me. Me and you are cool even though I ain't right. I could take advantage of you now. I could manipulate you.
 
 
-**[Sirach 10:21](/bible/sirach/10#v21)**  *[[1:49:02](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=6542s)]*
+**[Sirach 10:21](/bible/sirach/10#v21)**  *[[1:49:04](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=6544s)]*
 
 - Some leaders get brought up. And what happens? Some leaders get what? Brought down, right? So, and that is a part of the journey. That is a part of being a leader, you know?
 
@@ -720,7 +720,7 @@ Reading from Circumspect, defined  *[[1:35:45](https://www.youtube.com/watch?v=k
 - if he repent, forgive him: And if he repent, if they ask for your forgiveness, if they repent, forgive him. No. Hold a grudge. Forgive him. No. Be bitter. Forgive him. No. Tell them it's going to take time. Forgive him. The Bible says forgive them. If you ain't doing that, stay your ass home. If you can't forgive, stay your black behind, black or Hispanic behind, home. We don't want you around. Straight up, till you fix that spirit.
 
 
-**[Hebrews 12:15-17](/bible/hebrews/12#v15)**  *[[2:08:53](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=7733s)]*
+**[Hebrews 12:15-17](/bible/hebrews/12#v15)**  *[[2:08:48](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=7728s)]*
 
 > <sup>[15](/bible/hebrews/12#v15)</sup> Looking diligently lest any man fail of the grace of God; lest any root of bitterness springing up trouble you, and thereby many be defiled;
 
@@ -807,7 +807,7 @@ Reading from Circumspect, defined  *[[1:35:45](https://www.youtube.com/watch?v=k
 - Now, when you entertain that spirit, guess what can happen? They can put the footage up and shame the body. Y'all understand that?
 
 
-**[2 Timothy 2:23-26](/bible/2-timothy/2#v23)**  *[[2:22:14](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=8534s)]*
+**[2 Timothy 2:23-26](/bible/2-timothy/2#v23)**  *[[2:22:18](https://www.youtube.com/watch?v=kVa8_cJOSDw&t=8538s)]*
 
 > <sup>[23](/bible/2-timothy/2#v23)</sup> But foolish and unlearned questions avoid, knowing that they do gender strifes.
 >

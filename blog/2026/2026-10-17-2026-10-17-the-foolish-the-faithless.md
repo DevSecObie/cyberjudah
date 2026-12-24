@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "passover-feasts"]
 
 ## Introduction
 
-*[[7:00](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=420s)]* Coming off the Day of Atonement and the Feast of Tabernacles, the class is a warning to those in the truth who take the high holy days and the whole walk as a game: the foolish who never trim their lamps and the faithless who will not seek the Lord with necessary patience. It walks the parable of the ten virgins and the proverbs of the fool, and closes on the clean slate the day of atonement gives Israel.
+*[[7:47](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=467s)]* Coming off the Day of Atonement and the Feast of Tabernacles, the class is a warning to those in the truth who take the high holy days and the whole walk as a game: the foolish who never trim their lamps and the faithless who will not seek the Lord with necessary patience. It walks the parable of the ten virgins and the proverbs of the fool, and closes on the clean slate the day of atonement gives Israel.
 
 ## Scriptures Opened
 
 *[[7:47](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=467s)]* **In The News: The thumbnail video: a brother at the feast who cannot put up his tent, helped by a sister** — Things that actually took place after the day of atonement: brothers at the tabernacle who never trimmed their lamps, sneaking and creeping.
 
-**[Leviticus 23:26-28](/bible/leviticus/23#v26)**  *[[10:53](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=653s)]*
+**[Leviticus 23:26-28](/bible/leviticus/23#v26)**  *[[11:53](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=713s)]*
 
 - On the tenth day of the seventh month there shall be a day of atonement.
 
@@ -92,7 +92,7 @@ Reading from a dictionary, on the word atonement  *[[13:21](https://www.youtube.
 
 <div class="reading">
 
-Reading from a dictionary, on the word convocation  *[[23:08](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=1388s)]*
+Reading from a dictionary, on the word convocation  *[[23:07](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=1387s)]*
 
 > Convocation: an assembly of persons
 
@@ -112,7 +112,7 @@ Reading from a dictionary, on the word convocation  *[[23:08](https://www.youtub
 
 </div>
 
-**[Matthew 25:1-13](/bible/matthew/25#v1)**  *[[29:42](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=1782s)]*
+**[Matthew 25:1-13](/bible/matthew/25#v1)**  *[[30:34](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=1834s)]*
 
 - The class is the foolish and the faithless because a lot of y'all some damn fools, and a lot of y'all faithless: been here ten, fifteen, twenty years and still not sincere, still take this walk as a game.
 
@@ -211,7 +211,7 @@ Reading from a dictionary, on the word convocation  *[[23:08](https://www.youtub
 > <sup>[13](/bible/matthew/25#v13)</sup> Watch therefore, for ye know neither the day nor the hour wherein the Son of man cometh.
 
 
-**[Matthew 7:21-23](/bible/matthew/7#v21)**  *[[1:02:29](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=3749s)]*
+**[Matthew 7:21-23](/bible/matthew/7#v21)**  *[[1:02:48](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=3768s)]*
 
 > <sup>[21](/bible/matthew/7#v21)</sup> Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that doeth the will of my Father which is in heaven.
 >
@@ -234,7 +234,7 @@ Reading from a dictionary, on the word convocation  *[[23:08](https://www.youtub
     The will of the Father is to keep his laws: thy law is within my heart, my mind, consistently meditated upon according to Joshua 1:8.
 
 
-**[Sirach 20:32](/bible/sirach/20#v32)**  *[[1:07:16](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=4036s)]*
+**[Sirach 20:32](/bible/sirach/20#v32)**  *[[1:08:25](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=4105s)]*
 
 > <sup>[32](/bible/sirach/20#v32)</sup> Necessary patience in seeking the Lord is better than he that leadeth his life without a guide.
 
@@ -261,7 +261,7 @@ Reading from a dictionary, on the word convocation  *[[23:08](https://www.youtub
     The patience of the saints, they that keep the commandments of God and the faith of Jesus: we are the saints, and even those that wear the purple IUIC shirt have no understanding of what is printed on the back of it. You may fall in this truth, but get back up; we have an advocate with the Father.
 
 
-**[2 Thessalonians 3:1-5](/bible/2-thessalonians/3#v1)**  *[[1:16:29](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=4589s)]*
+**[2 Thessalonians 3:1-5](/bible/2-thessalonians/3#v1)**  *[[1:16:46](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=4606s)]*
 
 > <sup>[1](/bible/2-thessalonians/3#v1)</sup> Finally, brethren, pray for us, that the word of the Lord may have free course, and be glorified, even as it is with you:
 
@@ -292,7 +292,7 @@ Reading from a dictionary, on the word convocation  *[[23:08](https://www.youtub
 
 *[[1:21:53](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=4913s)]* **In The News: An image of Brandon Tatum** — For all men have not faith: men that hope for our downfall; anybody against this truth does not hate us, he hates Christ.
 
-**[Psalms 73:1-9,22-24,26](/bible/psalms/73#v1)**  *[[1:25:07](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=5107s)]*
+**[Psalms 73:1-9,22-24,26](/bible/psalms/73#v1)**  *[[1:25:53](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=5153s)]*
 
 > <sup>[1](/bible/psalms/73#v1)</sup> Truly God is good to Israel, even to such as are of a clean heart.
 >
@@ -333,7 +333,7 @@ Reading from a dictionary, on the word convocation  *[[23:08](https://www.youtub
 - God is the strength of my heart and my portion forever: not the Maserati, the Gucci and the Fendi. This is the creatine and the muscle milk of the Lord, what you feed the spiritual man daily.
 
 
-**[Psalms 32:7-11](/bible/psalms/32#v7)**  *[[1:33:47](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=5627s)]*
+**[Psalms 32:7-11](/bible/psalms/32#v7)**  *[[1:35:02](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=5702s)]*
 
 > <sup>[7](/bible/psalms/32#v7)</sup> Thou art my hiding place; thou shalt preserve me from trouble; thou shalt compass me about with songs of deliverance. Selah.
 >
@@ -356,7 +356,7 @@ Reading from a dictionary, on the word convocation  *[[23:08](https://www.youtub
 - Shout for joy, all ye upright in heart: those with a clean conscience. We are going to fall, but get up and keep fighting until Christ cracks the sky or this shell is in the dirt. Never give up, never give in.
 
 
-**[Psalms 5:5-6](/bible/psalms/5#v5)**  *[[1:39:36](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=5976s)]*
+**[Psalms 5:5-6](/bible/psalms/5#v5)**  *[[1:41:07](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=6067s)]*
 
 > <sup>[5](/bible/psalms/5#v5)</sup> The foolish shall not stand in thy sight: thou hatest all workers of iniquity.
 
@@ -387,7 +387,7 @@ Reading from *Merriam-Webster's* dictionary, on the word leasing  *[[1:43:43](ht
 
 </div>
 
-**[Matthew 16:21-27](/bible/matthew/16#v21)**  *[[1:46:22](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=6382s)]*
+**[Matthew 16:21-27](/bible/matthew/16#v21)**  *[[1:46:57](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=6417s)]*
 
 - Christ was already preparing the disciples that he must go to Jerusalem, suffer and be killed. At his first Passover, with Captain Amaziah, Captain Shamaya and the deacons, he was told: Christ came to show you how to sacrifice yourselves. We are all walking sacrifices.
 
@@ -424,7 +424,7 @@ Reading from *Merriam-Webster's* dictionary, on the word leasing  *[[1:43:43](ht
 > <sup>[27](/bible/matthew/16#v27)</sup> For the Son of man shall come in the glory of his Father with his angels; and then he shall reward every man according to his works.
 
 
-**[Sirach 21:13-20](/bible/sirach/21#v13)**  *[[2:02:18](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=7338s)]*
+**[Sirach 21:13-20](/bible/sirach/21#v13)**  *[[2:02:42](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=7362s)]*
 
 > <sup>[13](/bible/sirach/21#v13)</sup> The knowledge of a wise man shall abound like a flood: and his counsel is like a pure fountain of life.
 
@@ -455,7 +455,7 @@ Reading from *Merriam-Webster's* dictionary, on the word leasing  *[[1:43:43](ht
 > <sup>[20](/bible/sirach/21#v20)</sup> A fool lifteth up his voice with laughter; but a wise man doth scarce smile a little.
 
 
-**[Luke 7:29-34](/bible/luke/7#v29)**  *[[2:09:34](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=7774s)]*
+**[Luke 7:29-34](/bible/luke/7#v29)**  *[[2:10:06](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=7806s)]*
 
 > <sup>[29](/bible/luke/7#v29)</sup> And all the people that heard him, and the publicans, justified God, being baptized with the baptism of John.
 >
@@ -480,7 +480,7 @@ Reading from *Merriam-Webster's* dictionary, on the word leasing  *[[1:43:43](ht
 - The scribes and Pharisees are back on the face of the planet today, some even sitting among us. That is why you have to prove a friend and understand who is in your circle.
 
 
-**[Proverbs 22:15](/bible/proverbs/22#v15)**  *[[2:14:16](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=8056s)]*
+**[Proverbs 22:15](/bible/proverbs/22#v15)**  *[[2:14:43](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=8083s)]*
 
 > <sup>[15](/bible/proverbs/22#v15)</sup> Foolishness is bound in the heart of a child; but the rod of correction shall drive it far from him.
 
@@ -505,7 +505,7 @@ Reading from a dictionary, on the word malevolent  *[[2:16:34](https://www.youtu
 
 </div>
 
-**[Proverbs 6:32-33](/bible/proverbs/6#v32)**  *[[2:20:22](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=8422s)]*
+**[Proverbs 6:32-33](/bible/proverbs/6#v32)**  *[[2:20:58](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=8458s)]*
 
 - Whoso committeth adultery lacketh understanding: men going to massage parlors, then telling their wives they did it and do not want this truth anymore.
 
@@ -520,7 +520,7 @@ Reading from a dictionary, on the word malevolent  *[[2:16:34](https://www.youtu
 - The Lord is the king of terrors: he may not come for you, but he will hurt something dear to you, even a child.
 
 
-**[Sirach 15:17-20](/bible/sirach/15#v17)**  *[[2:23:26](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=8606s)]*
+**[Sirach 15:17-20](/bible/sirach/15#v17)**  *[[2:23:49](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=8629s)]*
 
 > <sup>[17](/bible/sirach/15#v17)</sup> Before man is life and death; and whether him liketh shall be given him.
 
@@ -547,7 +547,7 @@ Reading from a dictionary, on the word malevolent  *[[2:16:34](https://www.youtu
 > <sup>[20](/bible/sirach/15#v20)</sup> He hath commanded no man to do wickedly, neither hath he given any man licence to sin.
 
 
-**[Sirach 21:2](/bible/sirach/21#v2)**  *[[2:25:56](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=8756s)]*
+**[Sirach 21:2](/bible/sirach/21#v2)**  *[[2:26:21](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=8781s)]*
 
 > <sup>[2](/bible/sirach/21#v2)</sup> Flee from sin as from the face of a serpent: for if thou comest too near it, it will bite thee: the teeth thereof are as the teeth of a lion, slaying the souls of men.
 
@@ -585,7 +585,7 @@ Reading from a dictionary, on the word malevolent  *[[2:16:34](https://www.youtu
 
 <div class="reading">
 
-Reading from an article on the blood knife trap  *[[2:30:57](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=9057s)]*
+Reading from an article on the blood knife trap  *[[2:31:01](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=9061s)]*
 
 > The blood knife trap. The allegory. In the traditional narrative, the trap is described through the following steps.
 
@@ -639,7 +639,7 @@ Reading from an article on the blood knife trap  *[[2:30:57](https://www.youtube
 
 </div>
 
-**[Sirach 17:25-26](/bible/sirach/17#v25)**  *[[2:33:09](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=9189s)]*
+**[Sirach 17:25-26](/bible/sirach/17#v25)**  *[[2:33:41](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=9221s)]*
 
 > <sup>[25](/bible/sirach/17#v25)</sup> Return unto the Lord, and forsake thy sins, make thy prayer before his face, and offend less.
 
@@ -665,7 +665,7 @@ Reading from an article on the blood knife trap  *[[2:30:57](https://www.youtube
 
 ## In Closing
 
-*[[2:33:09](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=9189s)]* Return unto the Lord and forsake and make atonement of thy sins. Make thy prayer before his face and offend less. We all have a clean slate, Israel. Turn again to the most High and turn away from iniquity. Enjoy the clean slate, Israel.
+*[[2:33:41](https://www.youtube.com/watch?v=lGxKGhQoyAo&t=9221s)]* Return unto the Lord and forsake and make atonement of thy sins. Make thy prayer before his face and offend less. We all have a clean slate, Israel. Turn again to the most High and turn away from iniquity. Enjoy the clean slate, Israel.
 
 ## Announcements & References
 

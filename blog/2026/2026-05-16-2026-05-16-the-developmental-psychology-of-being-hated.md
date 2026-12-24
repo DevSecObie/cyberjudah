@@ -23,7 +23,7 @@ Some subjects get much attention, and there are other subjects that do not get q
 
 ## Scriptures Opened
 
-**[Isaiah 34:16](/bible/isaiah/34#v16)**  *[[15:31](https://www.youtube.com/watch?v=jsT6wS00jmw&t=931s)]*
+**[Isaiah 34:16](/bible/isaiah/34#v16)**  *[[15:44](https://www.youtube.com/watch?v=jsT6wS00jmw&t=944s)]*
 
 > <sup>[16](/bible/isaiah/34#v16)</sup> Seek ye out of the book of the Lord, and read: no one of these shall fail, none shall want her mate: for my mouth it hath commanded, and his spirit it hath gathered them.
 
@@ -31,14 +31,14 @@ Some subjects get much attention, and there are other subjects that do not get q
 - Seek ye out of the book of the Lord, and read: you must open the book. A lot of people buy books and never read them.
 - No one of these shall fail: nothing that is written in the scriptures is going to fail. A lot of times we parallel that with prophecy, but that is also true of the healing elements the scriptures offer. All those scriptures that deal with mental health, they are true, and they are not going to fail when you properly apply them.
 
-**[2 Peter 3:9](/bible/2-peter/3#v9)**  *[[16:55](https://www.youtube.com/watch?v=jsT6wS00jmw&t=1015s)]*
+**[2 Peter 3:9](/bible/2-peter/3#v9)**  *[[17:03](https://www.youtube.com/watch?v=jsT6wS00jmw&t=1023s)]*
 
 > <sup>[9](/bible/2-peter/3#v9)</sup> The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance.
 
 - Each one of you brothers and sisters that come inside this truth, you are special to the Most High. The Most High did not waste his time calling you if he did not mean for you to make it.
 - The Lord is not slack concerning his promise, but is longsuffering to us-ward, not willing that any should perish. Any one of us that comes into this truth, the desire is for you to make it, so we need to try to help you get there.
 
-**[2 Peter 1:10](/bible/2-peter/1#v10)**  *[[17:43](https://www.youtube.com/watch?v=jsT6wS00jmw&t=1063s)]*
+**[2 Peter 1:10](/bible/2-peter/1#v10)**  *[[17:51](https://www.youtube.com/watch?v=jsT6wS00jmw&t=1071s)]*
 
 > <sup>[10](/bible/2-peter/1#v10)</sup> Wherefore the rather, brethren, give diligence to make your calling and election sure: for if ye do these things, ye shall never fall:
 
@@ -53,7 +53,7 @@ Some subjects get much attention, and there are other subjects that do not get q
 
     My son, if thou come to serve the Lord, prepare thy soul for temptation. As you are preparing your soul, that is the Lord trying you to make sure you are worthy of that calling. It was already discussed in the heavens to bring you in; it is up to us to stay diligent and steadfast, and not get pulled off by sin, because we are a chosen vessel. You have to see yourselves that way.
 
-**[Hebrews 11:1](/bible/hebrews/11#v1)**  *[[29:23](https://www.youtube.com/watch?v=jsT6wS00jmw&t=1763s)]*
+**[Hebrews 11:1](/bible/hebrews/11#v1)**  *[[29:46](https://www.youtube.com/watch?v=jsT6wS00jmw&t=1786s)]*
 
 > <sup>[1](/bible/hebrews/11#v1)</sup> Now faith is the substance of things hoped for, the evidence of things not seen.
 
@@ -62,7 +62,7 @@ Some subjects get much attention, and there are other subjects that do not get q
 - Now faith is the substance of things hoped for: our people in slavery were hoping for freedom, and faith helped them persevere through tunnels of darkness where they saw no light in sight. Faith is also the evidence of things not seen: what they hoped for was not even in their reachable grasp, but it pulled them through, like Joseph in captivity. Joseph did not know that after nearly fourteen years he would be brought out, but he knew that there is a God, and said I will stay here until he decides when to deal with me.
 - They persevered not knowing when the deliverance was going to come. But here we are. We get a little bit of trouble here and there and all of a sudden we cannot cope; we need alcohol, we need drugs, we need illicit things to take our mind off our problems. Our brothers and sisters could not do that. This is how we have to start putting ourselves in discipline. That is the word: discipline.
 
-**[Deuteronomy 28:65-67](/bible/deuteronomy/28#v65)**  *[[33:25](https://www.youtube.com/watch?v=jsT6wS00jmw&t=2005s)]*
+**[Deuteronomy 28:65-67](/bible/deuteronomy/28#v65)**  *[[33:29](https://www.youtube.com/watch?v=jsT6wS00jmw&t=2009s)]*
 
 > <sup>[65](/bible/deuteronomy/28#v65)</sup> And among these nations shalt thou find no ease, neither shall the sole of thy foot have rest: but the Lord shall give thee there a trembling heart, and failing of eyes, and sorrow of mind:
 
@@ -182,7 +182,7 @@ Video played in class: Malcolm X speaking in 1962 after the Los Angeles police a
 
 News story shown in class: the case of Rashawn Carter, a young brother found dead months after going missing, his last trail camera image showing him fleeing in fear; the teaching point is that his mother has to endure every day with no justice and no answers, the way our mothers in slavery endured, and we have no excuse to drown ourselves while our people go through this. Locals were angry at the man who turned in the photo evidence. You owe five dollars to the IRS, they will find you, but they cannot find who did this. Because we know this, we need to stop the cop out business. We have to be our brother's keeper: if you see a brother struggling with that thing, you jump on it. Others knew and said nothing; that is not love, that is the kisses of an enemy. And it is not just alcohol: pornography, adultery, and fornication destroy whole households the same way.
 
-**[Proverbs 13:12](/bible/proverbs/13#v12)**  *[[1:31:11](https://www.youtube.com/watch?v=jsT6wS00jmw&t=5471s)]*
+**[Proverbs 13:12](/bible/proverbs/13#v12)**  *[[1:32:23](https://www.youtube.com/watch?v=jsT6wS00jmw&t=5543s)]*
 
 > <sup>[12](/bible/proverbs/13#v12)</sup> Hope deferred maketh the heart sick: but when the desire cometh, it is a tree of life.
 
@@ -207,7 +207,7 @@ Reading from an on-screen definition of a deposition  *[[1:43:00](https://www.yo
 
 King gave the mountaintop speech the night before he was assassinated, saying I may not get there with you, but we as a people will get to the promised land, and I am not fearing any man. He knew death was imminent, yet he still went forward with the weight of all the people on his shoulders. Same with Malcolm, and with sisters that were just as rough when it came to liberation, and they were not even in the truth like we are. So I do not want to hear anybody say anything negative about these brothers, especially not with a bottle in your hand talking about you cannot take it anymore.
 
-**[Psalms 83:2-8](/bible/psalms/83#v2)**  *[[1:46:43](https://www.youtube.com/watch?v=jsT6wS00jmw&t=6403s)]*
+**[Psalms 83:2-8](/bible/psalms/83#v2)**  *[[1:46:46](https://www.youtube.com/watch?v=jsT6wS00jmw&t=6406s)]*
 
 - They that hate thee have lifted up their head: our enemies hate God and hate the Israelites, because our Father chose us to be a special people unto himself above all people on the planet earth. What are you doing with your head in the bottle with that kind of love coming from the Father?
 
@@ -239,14 +239,14 @@ King gave the mountaintop speech the night before he was assassinated, saying I 
 >
 > <sup>[8](/bible/psalms/83#v8)</sup> Assur also is joined with them: they have holpen the children of Lot. Selah.
 
-**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[2:05:10](https://www.youtube.com/watch?v=jsT6wS00jmw&t=7510s)]*
+**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[2:05:14](https://www.youtube.com/watch?v=jsT6wS00jmw&t=7514s)]*
 
 > <sup>[5](/bible/ezekiel/35#v5)</sup> Because thou hast had a perpetual hatred, and hast shed the blood of the children of Israel by the force of the sword in the time of their calamity, in the time that their iniquity had an end:
 
 - This chapter is literally speaking about Esau himself. Thou hast had a perpetual hatred, and hast shed the blood of the children of Israel: perpetual meaning never ending. It was created that way from the womb, Esau and Jacob. That spirit was put in them.
 - We need to understand that we are a hated people. It is not for us to loathe ourselves and start wallowing because of the hatred; we need to operate in spite of it. Esau's hatred is rooted deep in their spirit from the womb, Genesis 25:23. The current administration is in our faces as a reminding wake up call from God, to agitate us through oppression.
 
-**[Isaiah 51:20](/bible/isaiah/51#v20)**  *[[2:07:06](https://www.youtube.com/watch?v=jsT6wS00jmw&t=7626s)]*
+**[Isaiah 51:20](/bible/isaiah/51#v20)**  *[[2:07:09](https://www.youtube.com/watch?v=jsT6wS00jmw&t=7629s)]*
 
 > <sup>[20](/bible/isaiah/51#v20)</sup> Thy sons have fainted, they lie at the head of all the streets, as a wild bull in a net: they are full of the fury of the Lord, the rebuke of thy God.
 
@@ -254,7 +254,7 @@ King gave the mountaintop speech the night before he was assassinated, saying I 
 - As a wild bull in a net: that is our young sons in the streets. They are full of the fury of the Lord and the rebuke of thy God, because we broke God's commandments. That is judgment.
 - What is the rebuke supposed to do? It is not for our destruction; it is to agitate us to organize, to agitate us into keeping God's commandments and coming together like the Bible says: gather together, O nation not desired.
 
-**[Romans 13:3-4](/bible/romans/13#v3)**  *[[2:09:24](https://www.youtube.com/watch?v=jsT6wS00jmw&t=7764s)]*
+**[Romans 13:3-4](/bible/romans/13#v3)**  *[[2:09:53](https://www.youtube.com/watch?v=jsT6wS00jmw&t=7793s)]*
 
 - The Most High put this power over us because we refused to keep his commandments. The rebuke is being sent on us by God through Esau, because we refuse to return. Why would the Lord put his own people in a climate of hate? To agitate us, to cause us to ask God what we did wrong. And once you recognize it, he says, now you have it; let me show you the blueprint on how to get out.
 
@@ -273,7 +273,7 @@ King gave the mountaintop speech the night before he was assassinated, saying I 
 - I will not make a full end of the righteous: some of our people are going to be destroyed, because they are going to choose the bottle, fornication, and debauchery over the Lord. But the ones that stay in righteousness will inherit the kingdom forever. If our brothers and sisters could endure slavery, we can endure this. And do not say, Lord, will I make it to the kingdom, that is up to you; that is a cop out. The Bible says give diligence to make your calling and election sure. That is on you.
 - But I will correct thee in measure: he is going to cause us to pass under the rod and teach us his commandments properly. We have some good days coming if we are steadfast. The way this system is set up is to make you believe you cannot escape it, to drive you into drugs, alcoholism, and evil; and if you succumb to that, you will be destroyed by it. The Lord said, fear not thou, O Jacob, for the Lord is our redeemer. We need to remember that.
 
-**[Matthew 5:16](/bible/matthew/5#v16)**  *[[2:19:08](https://www.youtube.com/watch?v=jsT6wS00jmw&t=8348s)]*
+**[Matthew 5:16](/bible/matthew/5#v16)**  *[[2:19:11](https://www.youtube.com/watch?v=jsT6wS00jmw&t=8351s)]*
 
 > <sup>[16](/bible/matthew/5#v16)</sup> Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.
 
@@ -314,7 +314,7 @@ Reading from an online description of diapers for gamers  *[[2:33:04](https://ww
 - Everything you see in IUIC, the departments, the missions overseas, the outreach, none of it existed at the beginning. There had to be vision where it was not seen. That means we had to think like men and think ahead, preparing for the bad times and the famines. All of us have the capacity to think; why is it a surprise when we do it? We used the medicine that is in the Bible, applied it, and got things done.
 - Video played in class of a man arguing with an artificial girlfriend about cooking: envy thou not the oppressor, and choose none of his ways. That thing is designed to take the place of dealing with a real woman. Getting yourself together so you can properly acquire a wife and cultivate her takes work, time, and dedication, and some men would rather cheat and go around the bend. We have been warned.
 
-**[Wisdom of Solomon 17:12](/bible/wisdom-of-solomon/17#v12)**  *[[2:45:46](https://www.youtube.com/watch?v=jsT6wS00jmw&t=9946s)]*
+**[Wisdom of Solomon 17:12](/bible/wisdom-of-solomon/17#v12)**  *[[2:46:15](https://www.youtube.com/watch?v=jsT6wS00jmw&t=9975s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/17#v12)</sup> For fear is nothing else but a betraying of the succours which reason offereth.
 
@@ -415,7 +415,7 @@ Reading from a letter from King Leopold II of Belgium to colonial missionaries, 
 
 <div class="reading">
 
-Reading from the same AI-generated explanation of Wisdom of Solomon 17:12  *[[3:01:53](https://www.youtube.com/watch?v=jsT6wS00jmw&t=10913s)]*
+Reading from the same AI-generated explanation of Wisdom of Solomon 17:12  *[[3:02:12](https://www.youtube.com/watch?v=jsT6wS00jmw&t=10932s)]*
 
 > Abandoning it for emotional comfort, ignoring the problem, giving in to despair is a betrayal of our inner strength.
 
@@ -548,7 +548,7 @@ Reading from the Bishop's own written notes, on why we resort to the bottle  *[[
 
 </div>
 
-**[Habakkuk 2:15-18](/bible/habakkuk/2#v15)**  *[[3:37:37](https://www.youtube.com/watch?v=jsT6wS00jmw&t=13057s)]*
+**[Habakkuk 2:15-18](/bible/habakkuk/2#v15)**  *[[3:37:40](https://www.youtube.com/watch?v=jsT6wS00jmw&t=13060s)]*
 
 > <sup>[15](/bible/habakkuk/2#v15)</sup> Woe unto him that giveth his neighbour drink, that puttest thy bottle to him, and makest him drunken also, that thou mayest look on their nakedness!
 >
@@ -593,7 +593,7 @@ Reading from an on-screen figure on what excessive alcohol use costs the US econ
 
 <div class="reading">
 
-Reading from an on-screen text on why people abuse alcohol  *[[4:02:34](https://www.youtube.com/watch?v=jsT6wS00jmw&t=14554s)]*
+Reading from an on-screen text on why people abuse alcohol  *[[4:02:38](https://www.youtube.com/watch?v=jsT6wS00jmw&t=14558s)]*
 
 > Why do people abuse alcohol?
 >
@@ -645,7 +645,7 @@ Reading from an on-screen text on why people abuse alcohol  *[[4:02:34](https://
 
 <div class="reading">
 
-Reading from a message a brother sent in, shown in class  *[[4:10:58](https://www.youtube.com/watch?v=jsT6wS00jmw&t=15058s)]*
+Reading from a message a brother sent in, shown in class  *[[4:10:48](https://www.youtube.com/watch?v=jsT6wS00jmw&t=15048s)]*
 
 > Shalom. Most High Christ blessed.
 >
@@ -667,7 +667,7 @@ Reading from a message a brother sent in, shown in class  *[[4:10:58](https://ww
 
 </div>
 
-**[Ecclesiasticus 36:22-23](/bible/sirach/36#v22)**  *[[4:18:24](https://www.youtube.com/watch?v=jsT6wS00jmw&t=15504s)]*
+**[Ecclesiasticus 36:22-23](/bible/sirach/36#v22)**  *[[4:18:33](https://www.youtube.com/watch?v=jsT6wS00jmw&t=15513s)]*
 
 > <sup>[22](/bible/sirach/36#v22)</sup> The beauty of a woman cheereth the countenance, and a man loveth nothing better.
 >

@@ -17,17 +17,17 @@ tags: ["IUIC in the ClassRoom", "money", "repentance", "substance-abuse", "war"]
 
 ## Introduction
 
-*[[17:28](https://www.youtube.com/watch?v=hGuiflP0yaw&t=1048s)]* War and the pain of repentance. With Iranian rockets hitting Dubai, Qatar, and the Fifth Fleet headquarters in Bahrain, Bishop Nathanyel opens in Jeremiah 51 and Habakkuk 2 on the Medes raised against Babylon and the caterpillars, the sleeper cells, that rise up within her, then turns to the pain of repentance for our people: the covetous who sell their souls for a piece of the American pie, the celebrities on Epstein's list, the brothers who leave the truth when affliction comes, and the unjust judgments and hangings returning to the land. The long walk through Isaiah 26 shows the righteous nation that keeps the truth entering the gates, the wicked who will not learn righteousness in the land of uprightness, the other lords that had dominion over us, the woman in travail, the dead rising, and the Lord coming out of his place to punish the inhabitants of the earth, with only Israel written in the book of life.
+*[[18:45](https://www.youtube.com/watch?v=hGuiflP0yaw&t=1125s)]* War and the pain of repentance. With Iranian rockets hitting Dubai, Qatar, and the Fifth Fleet headquarters in Bahrain, Bishop Nathanyel opens in Jeremiah 51 and Habakkuk 2 on the Medes raised against Babylon and the caterpillars, the sleeper cells, that rise up within her, then turns to the pain of repentance for our people: the covetous who sell their souls for a piece of the American pie, the celebrities on Epstein's list, the brothers who leave the truth when affliction comes, and the unjust judgments and hangings returning to the land. The long walk through Isaiah 26 shows the righteous nation that keeps the truth entering the gates, the wicked who will not learn righteousness in the land of uprightness, the other lords that had dominion over us, the woman in travail, the dead rising, and the Lord coming out of his place to punish the inhabitants of the earth, with only Israel written in the book of life.
 
 ## Scriptures Opened
 
-*[[18:54](https://www.youtube.com/watch?v=hGuiflP0yaw&t=1134s)]* **In The News: The class thumbnail animation: the ledger of the wicked, from the IMF's ivory towers to Leopold's rubber forests, the predators in high places casting nets over the children of Israel, and the king standing at the gates of Zion.** — You cannot walk into the kingdom with the stench of the world still on your skin. Wash you, make you clean, put away the evil of your doings. Shout out to the art department.
+*[[19:13](https://www.youtube.com/watch?v=hGuiflP0yaw&t=1153s)]* **In The News: The class thumbnail animation: the ledger of the wicked, from the IMF's ivory towers to Leopold's rubber forests, the predators in high places casting nets over the children of Israel, and the king standing at the gates of Zion.** — You cannot walk into the kingdom with the stench of the world still on your skin. Wash you, make you clean, put away the evil of your doings. Shout out to the art department.
 
 *[[21:52](https://www.youtube.com/watch?v=hGuiflP0yaw&t=1312s)]* **In The News: Footage from this morning: fires in Dubai from Iranian rockets and the airports shut down.** — You know how many black women are trying to get over there. Iran may not reach the US yet, but it is hitting every neighbor friendly to America.
 
-*[[22:33](https://www.youtube.com/watch?v=hGuiflP0yaw&t=1353s)]* **In The News: The US Fifth Fleet headquarters in Manama struck, and a blast in Qatar sending residents running.** — This comes as the US and Israel launched Operation Epic Fury on Iran. A lot is going on while we play in our sins.
+*[[22:50](https://www.youtube.com/watch?v=hGuiflP0yaw&t=1370s)]* **In The News: The US Fifth Fleet headquarters in Manama struck, and a blast in Qatar sending residents running.** — This comes as the US and Israel launched Operation Epic Fury on Iran. A lot is going on while we play in our sins.
 
-**[Jeremiah 51:11-14,45-46](/bible/jeremiah/51#v11)**  *[[24:32](https://www.youtube.com/watch?v=hGuiflP0yaw&t=1472s)]*
+**[Jeremiah 51:11-14,45-46](/bible/jeremiah/51#v11)**  *[[25:18](https://www.youtube.com/watch?v=hGuiflP0yaw&t=1518s)]*
 
 > <sup>[11](/bible/jeremiah/51#v11)</sup> Make bright the arrows; gather the shields: the Lord hath raised up the spirit of the kings of the Medes: for his device is against Babylon, to destroy it; because it is the vengeance of the Lord, the vengeance of his temple.
 >
@@ -52,7 +52,7 @@ tags: ["IUIC in the ClassRoom", "money", "repentance", "substance-abuse", "war"]
 
 *[[29:29](https://www.youtube.com/watch?v=hGuiflP0yaw&t=1769s)]* **In The News: A map of Iran's retaliation against long-term US bases, and Times of Israel headlines: Trump says evil Khamenei is dead and strikes will continue until peace is secure; Rubio cancels this week's trip to Israel.** — The Ayatollah is revered and loved throughout the Muslim world, Shiite and Sunni, including real Muslims in this country. Do not think it ends with his death.
 
-**[Habakkuk 2:1-8](/bible/habakkuk/2#v1)**  *[[31:22](https://www.youtube.com/watch?v=hGuiflP0yaw&t=1882s)]*
+**[Habakkuk 2:1-8](/bible/habakkuk/2#v1)**  *[[31:39](https://www.youtube.com/watch?v=hGuiflP0yaw&t=1899s)]*
 
 - Habakkuk complained about the nations ruling over us, and the Lord answered: write the vision and make it plain upon tables, that he may run that readeth it. Isaiah 30:8, write it in a table and note it in a book for the time to come. Amos 8:11-12: a famine of hearing the words of the Lord, and they shall run to and fro to seek the word and not find it, running to Catholics and Baptists instead of the Israelites. They read it but do not understand it.
 
@@ -93,9 +93,9 @@ tags: ["IUIC in the ClassRoom", "money", "repentance", "substance-abuse", "war"]
 > <sup>[8](/bible/habakkuk/2#v8)</sup> Because thou hast spoiled many nations, all the remnant of the people shall spoil thee; because of men’s blood, and for the violence of the land, of the city, and of all that dwell therein.
 
 
-*[[36:52](https://www.youtube.com/watch?v=hGuiflP0yaw&t=2212s)]* **In The News: Petra, the clefts of the rock of Obadiah's day.** — Edom's architecture looks like Rome and Washington, D.C. Today their habitation on high is the skyscraper.
+*[[36:47](https://www.youtube.com/watch?v=hGuiflP0yaw&t=2207s)]* **In The News: Petra, the clefts of the rock of Obadiah's day.** — Edom's architecture looks like Rome and Washington, D.C. Today their habitation on high is the skyscraper.
 
-**[Lamentations 4:17-19](/bible/lamentations/4#v17)**  *[[44:35](https://www.youtube.com/watch?v=hGuiflP0yaw&t=2675s)]*
+**[Lamentations 4:17-19](/bible/lamentations/4#v17)**  *[[45:20](https://www.youtube.com/watch?v=hGuiflP0yaw&t=2720s)]*
 
 > <sup>[17](/bible/lamentations/4#v17)</sup> As for us, our eyes as yet failed for our vain help: in our watching we have watched for a nation that could not save us.
 >
@@ -108,11 +108,11 @@ tags: ["IUIC in the ClassRoom", "money", "repentance", "substance-abuse", "war"]
 
 *[[46:08](https://www.youtube.com/watch?v=hGuiflP0yaw&t=2768s)]* **In The News: An Instagram breakdown of a 2016 Epstein email to Ariane de Rothschild about a thrilling hunt: snipe hunt is over, moon crickets in field bag.** — Maria Farmer said this group was incredibly elitist and incredibly racist. Were they hunting people? Remember Oprah's South African students who disappeared, and that Oprah was very good friends with Epstein.
 
-*[[49:35](https://www.youtube.com/watch?v=hGuiflP0yaw&t=2975s)]* **In The News: The trailer for Surviving the Game, Ice-T taken into the wilderness as a hunting guide and hunted as the prey.** — We took that as entertainment. There is always some truth behind these movies.
+*[[49:28](https://www.youtube.com/watch?v=hGuiflP0yaw&t=2968s)]* **In The News: The trailer for Surviving the Game, Ice-T taken into the wilderness as a hunting guide and hunted as the prey.** — We took that as entertainment. There is always some truth behind these movies.
 
 *[[51:40](https://www.youtube.com/watch?v=hGuiflP0yaw&t=3100s)]* **In The News: An article on Peter Spencer, the Jamaican immigrant shot nine times on a hunting trip with white men in Rockland Township, Pennsylvania, with no charges filed.** — Six bullets in the chest, two in the buttocks, one through the mouth, and the suspect claimed self-defense. He was taken hunting and he was the prey. Rasheem Carter was hunted through the woods in Mississippi and found with his skull cut in half; they said an animal did it.
 
-**[Ezekiel 28:1-7](/bible/ezekiel/28#v1)**  *[[55:04](https://www.youtube.com/watch?v=hGuiflP0yaw&t=3304s)]*
+**[Ezekiel 28:1-7](/bible/ezekiel/28#v1)**  *[[55:51](https://www.youtube.com/watch?v=hGuiflP0yaw&t=3351s)]*
 
 > <sup>[1](/bible/ezekiel/28#v1)</sup> The word of the Lord came again unto me, saying,
 >
@@ -151,13 +151,13 @@ tags: ["IUIC in the ClassRoom", "money", "repentance", "substance-abuse", "war"]
 
 *[[56:51](https://www.youtube.com/watch?v=hGuiflP0yaw&t=3411s)]* **In The News: The Renaissance image of Christ and Leonardo's sketches of Cesare Borgia as the bust of the Savior found in the church of San Salvatore.** — That is not Christ. It is Cesare Borgia, the son of Pope Alexander, a pedophile, a murderer who slept with his sister Lucrezia. That is who you have been praying to.
 
-*[[1:02:54](https://www.youtube.com/watch?v=hGuiflP0yaw&t=3774s)]* **In The News: The IMF and World Bank, across the street from each other in Washington, D.C.** — They make the international economic plans and hand out foreign aid you cannot pay back. Kwame Nkrumah called it neo-colonialism, a financial trap. Captain Ibrahim Traoré paid his debts with his gold and told them to get out; he is one of the few.
+*[[1:03:01](https://www.youtube.com/watch?v=hGuiflP0yaw&t=3781s)]* **In The News: The IMF and World Bank, across the street from each other in Washington, D.C.** — They make the international economic plans and hand out foreign aid you cannot pay back. Kwame Nkrumah called it neo-colonialism, a financial trap. Captain Ibrahim Traoré paid his debts with his gold and told them to get out; he is one of the few.
 
-*[[1:08:46](https://www.youtube.com/watch?v=hGuiflP0yaw&t=4126s)]* **In The News: A pair of balances, and shipping containers on the sea.** — The scale the rider of the black horse holds, and the merchandise of Revelation 18 arriving by ship.
+*[[1:06:33](https://www.youtube.com/watch?v=hGuiflP0yaw&t=3993s)]* **In The News: A pair of balances, and shipping containers on the sea.** — The scale the rider of the black horse holds, and the merchandise of Revelation 18 arriving by ship.
 
 *[[1:10:29](https://www.youtube.com/watch?v=hGuiflP0yaw&t=4229s)]* **In The News: A short on why there are so many Chinese restaurants in black neighborhoods: the 1882 Chinese Exclusion Act's merchant loophole, a 1915 ruling that a restaurant counted as a business, and 1960s banks lending to Asian Americans in black communities while denying black people loans in their own.** — They get grants to learn the local language and need no credit; credit is just for us. A Chinese lady on Eastern Parkway in 1988 asked me, what you want, baby, you want some collard greens.
 
-**[Revelation 18:11-13](/bible/revelation/18#v11)**  *[[1:13:28](https://www.youtube.com/watch?v=hGuiflP0yaw&t=4408s)]*
+**[Revelation 18:11-13](/bible/revelation/18#v11)**  *[[1:13:30](https://www.youtube.com/watch?v=hGuiflP0yaw&t=4410s)]*
 
 > <sup>[11](/bible/revelation/18#v11)</sup> And the merchants of the earth shall weep and mourn over her; for no man buyeth their merchandise any more:
 >
@@ -178,7 +178,7 @@ tags: ["IUIC in the ClassRoom", "money", "repentance", "substance-abuse", "war"]
 
 *[[1:16:01](https://www.youtube.com/watch?v=hGuiflP0yaw&t=4561s)]* **In The News: Taye Diggs.** — You can tell he wants a piece of the pie. Michael Jai White can act but will not do certain things, so he does not get the contracts.
 
-**[1 Timothy 6:9-12](/bible/1-timothy/6#v9)**  *[[1:16:01](https://www.youtube.com/watch?v=hGuiflP0yaw&t=4561s)]*
+**[1 Timothy 6:9-12](/bible/1-timothy/6#v9)**  *[[1:16:39](https://www.youtube.com/watch?v=hGuiflP0yaw&t=4599s)]*
 
 > <sup>[9](/bible/1-timothy/6#v9)</sup> But they that will be rich fall into temptation and a snare, and into many foolish and hurtful lusts, which drown men in destruction and perdition.
 >
@@ -207,7 +207,7 @@ tags: ["IUIC in the ClassRoom", "money", "repentance", "substance-abuse", "war"]
 
 *[[1:28:16](https://www.youtube.com/watch?v=hGuiflP0yaw&t=5296s)]* **In The News: Sukihana crying, without makeup, saying she signed her soul to the devil and does not own herself anymore.** — She did not know the business, signed a contract with the label's attorney, lost her passion, and does not know if God can hear her. Then she got the phone call and went right back into the music business.
 
-**[2 Timothy 1:6-18](/bible/2-timothy/1#v6)**  *[[1:32:10](https://www.youtube.com/watch?v=hGuiflP0yaw&t=5530s)]*
+**[2 Timothy 1:6-18](/bible/2-timothy/1#v6)**  *[[1:32:16](https://www.youtube.com/watch?v=hGuiflP0yaw&t=5536s)]*
 
 > <sup>[6](/bible/2-timothy/1#v6)</sup> Wherefore I put thee in remembrance that thou stir up the gift of God, which is in thee by the putting on of my hands.
 
@@ -260,7 +260,7 @@ tags: ["IUIC in the ClassRoom", "money", "repentance", "substance-abuse", "war"]
 > <sup>[18](/bible/2-timothy/1#v18)</sup> The Lord grant unto him that he may find mercy of the Lord in that day: and in how many things he ministered unto me at Ephesus, thou knowest very well.
 
 
-**[2 Timothy 4:10,14-16](/bible/2-timothy/4#v10)**  *[[1:49:30](https://www.youtube.com/watch?v=hGuiflP0yaw&t=6570s)]*
+**[2 Timothy 4:10,14-16](/bible/2-timothy/4#v10)**  *[[1:49:46](https://www.youtube.com/watch?v=hGuiflP0yaw&t=6586s)]*
 
 > <sup>[10](/bible/2-timothy/4#v10)</sup> For Demas hath forsaken me, having loved this present world, and is departed unto Thessalonica; Crescens to Galatia, Titus unto Dalmatia.
 
@@ -289,7 +289,7 @@ tags: ["IUIC in the ClassRoom", "money", "repentance", "substance-abuse", "war"]
 > <sup>[16](/bible/2-timothy/4#v16)</sup> At my first answer no man stood with me, but all men forsook me: I pray God that it may not be laid to their charge.
 
 
-**[Isaiah 26:1-4](/bible/isaiah/26#v1)**  *[[2:01:18](https://www.youtube.com/watch?v=hGuiflP0yaw&t=7278s)]*
+**[Isaiah 26:1-4](/bible/isaiah/26#v1)**  *[[2:01:23](https://www.youtube.com/watch?v=hGuiflP0yaw&t=7283s)]*
 
 > <sup>[1](/bible/isaiah/26#v1)</sup> In that day shall this song be sung in the land of Judah; We have a strong city; salvation will God appoint for walls and bulwarks.
 
@@ -312,7 +312,7 @@ tags: ["IUIC in the ClassRoom", "money", "repentance", "substance-abuse", "war"]
 > <sup>[4](/bible/isaiah/26#v4)</sup> Trust ye in the Lord for ever: for in the Lord Jehovah is everlasting strength:
 
 
-**[Isaiah 26:5-9](/bible/isaiah/26#v5)**  *[[2:10:45](https://www.youtube.com/watch?v=hGuiflP0yaw&t=7845s)]*
+**[Isaiah 26:5-9](/bible/isaiah/26#v5)**  *[[2:11:07](https://www.youtube.com/watch?v=hGuiflP0yaw&t=7867s)]*
 
 > <sup>[5](/bible/isaiah/26#v5)</sup> For he bringeth down them that dwell on high; the lofty city, he layeth it low; he layeth it low, even to the ground; he bringeth it even to the dust.
 >
@@ -335,9 +335,9 @@ tags: ["IUIC in the ClassRoom", "money", "repentance", "substance-abuse", "war"]
 
 *[[2:19:41](https://www.youtube.com/watch?v=hGuiflP0yaw&t=8381s)]* **In The News: An Instagram clip on East Ramapo, where Orthodox Jews block-voted to control the school board, gutted hundreds of public school positions for 9,000 black and brown students, and sold a closed elementary school to a yeshiva for pennies on the dollar.** — You do not like it, find yourself another place to live. What they do to the Palestinians in Gaza is happening to us over here, and they get the poor of our people to help.
 
-*[[2:22:47](https://www.youtube.com/watch?v=hGuiflP0yaw&t=8567s)]* **In The News: A clip on how much of Gaza Israel has destroyed: damage to more than 190,000 buildings, 70 percent of pre-war structures, 53 million tons of rubble, entire neighborhoods flattened by demolition for a buffer zone, and 43 percent of residents willing to emigrate.** — In the land of uprightness will he deal unjustly. Ethnic cleansing, and Netanyahu's powerful allies do not hide it.
+*[[2:23:11](https://www.youtube.com/watch?v=hGuiflP0yaw&t=8591s)]* **In The News: A clip on how much of Gaza Israel has destroyed: damage to more than 190,000 buildings, 70 percent of pre-war structures, 53 million tons of rubble, entire neighborhoods flattened by demolition for a buffer zone, and 43 percent of residents willing to emigrate.** — In the land of uprightness will he deal unjustly. Ethnic cleansing, and Netanyahu's powerful allies do not hide it.
 
-**[Isaiah 26:10-13](/bible/isaiah/26#v10)**  *[[2:27:27](https://www.youtube.com/watch?v=hGuiflP0yaw&t=8847s)]*
+**[Isaiah 26:10-13](/bible/isaiah/26#v10)**  *[[2:28:41](https://www.youtube.com/watch?v=hGuiflP0yaw&t=8921s)]*
 
 > <sup>[10](/bible/isaiah/26#v10)</sup> Let favour be shewed to the wicked, yet will he not learn righteousness: in the land of uprightness will he deal unjustly, and will not behold the majesty of the Lord.
 >
@@ -364,9 +364,9 @@ tags: ["IUIC in the ClassRoom", "money", "repentance", "substance-abuse", "war"]
 
 *[[2:45:32](https://www.youtube.com/watch?v=hGuiflP0yaw&t=9932s)]* **In The News: A clip on the slave trade assigning the tribe of Judah to America, the Levites to Saint-Domingue, and Benjamin to the West Indies; then Congo under King Leopold, a child's hand and foot cut off over the rubber quota, and hand-shaped chocolate sold in Belgium.** — Other lords besides thee have had dominion over us. Never forget and never trust your enemy no matter how nice he pretends to be.
 
-*[[2:47:24](https://www.youtube.com/watch?v=hGuiflP0yaw&t=10044s)]* **In The News: The slave market of Mecca, Zanzibar, a castrated brother made to guard harems in Tunisia, and Naima Jamal, an Ethiopian woman held at auction as a slave in Libya.** — That is what Ishmael did and does. Esau and Ishmael both had dominion over us.
+*[[2:47:18](https://www.youtube.com/watch?v=hGuiflP0yaw&t=10038s)]* **In The News: The slave market of Mecca, Zanzibar, a castrated brother made to guard harems in Tunisia, and Naima Jamal, an Ethiopian woman held at auction as a slave in Libya.** — That is what Ishmael did and does. Esau and Ishmael both had dominion over us.
 
-**[Isaiah 26:14-16](/bible/isaiah/26#v14)**  *[[2:48:15](https://www.youtube.com/watch?v=hGuiflP0yaw&t=10095s)]*
+**[Isaiah 26:14-16](/bible/isaiah/26#v14)**  *[[2:48:33](https://www.youtube.com/watch?v=hGuiflP0yaw&t=10113s)]*
 
 > <sup>[14](/bible/isaiah/26#v14)</sup> They are dead, they shall not live; they are deceased, they shall not rise: therefore hast thou visited and destroyed them, and made all their memory to perish.
 >
@@ -403,7 +403,7 @@ tags: ["IUIC in the ClassRoom", "money", "repentance", "substance-abuse", "war"]
 
 *[[3:00:00](https://www.youtube.com/watch?v=hGuiflP0yaw&t=10800s)]* **In The News: A sixteen-year-old in Houston, Jordan Mitchell, shot on the porch while holding up a found wallet to the doorbell camera; the homeowner released without charges and the family ordered to pay legal fees.** — Judgment is turned away backward and justice standeth afar off, Isaiah 59:14. Esau gave us sixty years of a little liberty and we dropped the ball; now they are undoing it and no longer pretending.
 
-**[Isaiah 26:17-19](/bible/isaiah/26#v17)**  *[[3:04:00](https://www.youtube.com/watch?v=hGuiflP0yaw&t=11040s)]*
+**[Isaiah 26:17-19](/bible/isaiah/26#v17)**  *[[3:04:06](https://www.youtube.com/watch?v=hGuiflP0yaw&t=11046s)]*
 
 - Like as a woman with child that draweth near the time of her delivery is in pain and crieth out in her pangs, so have we been in thy sight, O Lord. 2 Esdras 16:38-39: in the ninth month, within two or three hours of her birth, great pains compass her womb and slack not a moment, and even so shall not the plagues be slack to come upon the earth; those hours may be two or three months or years depending on how fast the prophecies come. Isaiah 63:9: in all their affliction he was afflicted, and the angel of his presence saved them.
 
@@ -473,7 +473,7 @@ tags: ["IUIC in the ClassRoom", "money", "repentance", "substance-abuse", "war"]
 
 ## In Closing
 
-*[[3:18:27](https://www.youtube.com/watch?v=hGuiflP0yaw&t=11907s)]* Let us see who is in the book of life, whether the Chinese, the white man, or the Arabs. Daniel 12:1: at that time thy people shall be delivered, every one that shall be found written in the book. Israel, Daniel's people, not everybody. Fear thou not, O Jacob my servant, for I will make a full end of all the nations whither I have driven thee, but I will not make a full end of thee; I will correct thee in measure, yet not leave thee wholly unpunished. Let the multitude perish which was born in vain, and let my grape be kept, for with great labour have I made it perfect. Death and hell were cast into the lake of fire, and whosoever was not found written in the book of life was cast in with them, all the nations. Twelve tribes.
+*[[3:18:23](https://www.youtube.com/watch?v=hGuiflP0yaw&t=11903s)]* Let us see who is in the book of life, whether the Chinese, the white man, or the Arabs. Daniel 12:1: at that time thy people shall be delivered, every one that shall be found written in the book. Israel, Daniel's people, not everybody. Fear thou not, O Jacob my servant, for I will make a full end of all the nations whither I have driven thee, but I will not make a full end of thee; I will correct thee in measure, yet not leave thee wholly unpunished. Let the multitude perish which was born in vain, and let my grape be kept, for with great labour have I made it perfect. Death and hell were cast into the lake of fire, and whosoever was not found written in the book of life was cast in with them, all the nations. Twelve tribes.
 
 ## Announcements & References
 

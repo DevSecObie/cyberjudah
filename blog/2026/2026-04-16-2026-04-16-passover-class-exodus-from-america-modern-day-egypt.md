@@ -25,7 +25,7 @@ Happy Passover. This Passover is in remembrance of us being delivered out of Egy
 
 ## Scriptures Opened
 
-**[Genesis 15:11-14](/bible/genesis/15#v11)**  *[[12:38](https://www.youtube.com/watch?v=VyDEbsxgcas&t=758s)]*
+**[Genesis 15:11-14](/bible/genesis/15#v11)**  *[[12:47](https://www.youtube.com/watch?v=VyDEbsxgcas&t=767s)]*
 
 > <sup>[11](/bible/genesis/15#v11)</sup> And when the fowls came down upon the carcases, Abram drove them away.
 >
@@ -38,7 +38,7 @@ Happy Passover. This Passover is in remembrance of us being delivered out of Egy
 - An horror of great darkness fell upon Abram. What is that great horror? Abraham saw his descendants in ancient Egypt as slaves, being oppressed. Know of a surety that thy seed shall be a stranger in a land that is not theirs, and shall serve them; and they shall afflict them four hundred years. Before it happened, Abraham saw it.
 - And also that nation, whom they shall serve, will I judge: that nation lets you know this is talking about back then, the nation we served in ancient Egypt. And afterward shall they come out with great substance: that is literally what happened; we came out of ancient Egypt with great substance.
 
-**[Exodus 1:1-12](/bible/exodus/1#v1)**  *[[14:45](https://www.youtube.com/watch?v=VyDEbsxgcas&t=885s)]*
+**[Exodus 1:1-12](/bible/exodus/1#v1)**  *[[14:48](https://www.youtube.com/watch?v=VyDEbsxgcas&t=888s)]*
 
 > <sup>[1](/bible/exodus/1#v1)</sup> Now these are the names of the children of Israel, which came into Egypt; every man and his household came with Jacob.
 >
@@ -92,7 +92,7 @@ Happy Passover. This Passover is in remembrance of us being delivered out of Egy
 - I have surely seen the affliction of my people which are in Egypt, and have heard their cry by reason of their taskmasters; for I know their sorrows; and I am come down to deliver them out of the hand of the Egyptians. Do not think the Lord does not see when our people are being oppressed, and do not think God does not hear the cries.
 - Come now therefore, and I will send thee unto Pharaoh, that thou mayest bring forth my people the children of Israel out of Egypt. God rose up a prophet: Moses is the prophet God raised up to deliver us out of ancient Egypt.
 
-**[Exodus 4:22-23](/bible/exodus/4#v22)**  *[[21:48](https://www.youtube.com/watch?v=VyDEbsxgcas&t=1308s)]*
+**[Exodus 4:22-23](/bible/exodus/4#v22)**  *[[21:51](https://www.youtube.com/watch?v=VyDEbsxgcas&t=1311s)]*
 
 > <sup>[22](/bible/exodus/4#v22)</sup> And thou shalt say unto Pharaoh, Thus saith the Lord, Israel is my son, even my firstborn:
 >
@@ -161,7 +161,7 @@ Happy Passover. This Passover is in remembrance of us being delivered out of Egy
 
 - The Lord brought us forth out of Egypt with a mighty hand, and with an outstretched arm, and with great terribleness, and with signs, and with wonders. Understand that great terribleness: he drowned the Egyptians in the sea, he killed all the firstborn, he brought darkness on the land, he brought plague after plague on the Egyptians to make them let us go from slavery.
 
-**[Matthew 26:17-21](/bible/matthew/26#v17)**  *[[35:46](https://www.youtube.com/watch?v=VyDEbsxgcas&t=2146s)]*
+**[Matthew 26:17-21](/bible/matthew/26#v17)**  *[[35:51](https://www.youtube.com/watch?v=VyDEbsxgcas&t=2151s)]*
 
 > <sup>[17](/bible/matthew/26#v17)</sup> Now the first day of the feast of unleavened bread the disciples came to Jesus, saying unto him, Where wilt thou that we prepare for thee to eat the passover?
 >
@@ -199,13 +199,13 @@ Happy Passover. This Passover is in remembrance of us being delivered out of Egy
 
     For even Christ our passover is sacrificed for us. He died for our sins, so you do not have to kill a lamb and put blood over the doorpost so you do not die. You believe in Christ, you keep the commandments, we come together, we break bread and drink wine: you are under the new covenant.
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[42:26](https://www.youtube.com/watch?v=VyDEbsxgcas&t=2546s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[42:30](https://www.youtube.com/watch?v=VyDEbsxgcas&t=2550s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
 - When we came out of ancient Egypt, we went into a covenant with the Lord, and he gave us commandments to keep. If thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes, all these curses shall come upon thee, and overtake thee. If you do not keep my commandments, curses will come upon you, and those curses will destroy you.
 
-**[Deuteronomy 31:26-29](/bible/deuteronomy/31#v26)**  *[[43:26](https://www.youtube.com/watch?v=VyDEbsxgcas&t=2606s)]*
+**[Deuteronomy 31:26-29](/bible/deuteronomy/31#v26)**  *[[43:28](https://www.youtube.com/watch?v=VyDEbsxgcas&t=2608s)]*
 
 > <sup>[26](/bible/deuteronomy/31#v26)</sup> Take this book of the law, and put it in the side of the ark of the covenant of the Lord your God, that it may be there for a witness against thee.
 >
@@ -226,7 +226,7 @@ Happy Passover. This Passover is in remembrance of us being delivered out of Egy
 
     Ye shall soon utterly perish from off the land; and the Lord shall scatter you among the nations, and ye shall be left few in number among the heathen. Moses saw the Israelites scattered throughout the four corners of the earth.
 
-**[2 Esdras 14:3-5](/bible/2-esdras/14#v3)**  *[[48:06](https://www.youtube.com/watch?v=VyDEbsxgcas&t=2886s)]*
+**[2 Esdras 14:3-5](/bible/2-esdras/14#v3)**  *[[48:09](https://www.youtube.com/watch?v=VyDEbsxgcas&t=2889s)]*
 
 > <sup>[3](/bible/2-esdras/14#v3)</sup> Then said he unto me, In the bush I did manifestly reveal myself unto Moses, and talked with him, when my people served in Egypt:
 
@@ -238,7 +238,7 @@ Happy Passover. This Passover is in remembrance of us being delivered out of Egy
 >
 > <sup>[5](/bible/2-esdras/14#v5)</sup> And told him many wondrous things, and shewed him the secrets of the times, and the end; and commanded him, saying,
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[50:22](https://www.youtube.com/watch?v=VyDEbsxgcas&t=3022s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[50:25](https://www.youtube.com/watch?v=VyDEbsxgcas&t=3025s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -254,7 +254,7 @@ Happy Passover. This Passover is in remembrance of us being delivered out of Egy
 
 <div class="reading">
 
-Reading from a definition of Egypt  *[[54:52](https://www.youtube.com/watch?v=VyDEbsxgcas&t=3292s)]*
+Reading from a definition of Egypt  *[[54:55](https://www.youtube.com/watch?v=VyDEbsxgcas&t=3295s)]*
 
 > Egypt: Coptic land, from the Hebrew name Mizraim,
 
@@ -270,7 +270,7 @@ Reading from a definition of Egypt  *[[54:52](https://www.youtube.com/watch?v=Vy
 
 </div>
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[56:35](https://www.youtube.com/watch?v=VyDEbsxgcas&t=3395s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[56:34](https://www.youtube.com/watch?v=VyDEbsxgcas&t=3394s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -308,7 +308,7 @@ Reading from a definition of Egypt  *[[54:52](https://www.youtube.com/watch?v=Vy
 
     Moreover he will bring upon thee all the diseases of Egypt, which thou wast afraid of; and they shall cleave unto thee. The diseases of Egypt themselves are named among the curses.
 
-**[Exodus 1:9-14](/bible/exodus/1#v9)**  *[[1:10:22](https://www.youtube.com/watch?v=VyDEbsxgcas&t=4222s)]*
+**[Exodus 1:9-14](/bible/exodus/1#v9)**  *[[1:10:30](https://www.youtube.com/watch?v=VyDEbsxgcas&t=4230s)]*
 
 > <sup>[9](/bible/exodus/1#v9)</sup> And he said unto his people, Behold, the people of the children of Israel are more and mightier than we:
 >
@@ -356,7 +356,7 @@ Reading from a definition of Egypt  *[[54:52](https://www.youtube.com/watch?v=Vy
 
     I will set my face against you, and ye shall be slain before your enemies: they that hate you shall reign over you. That is what grieved means: the ones that hate us have reigned over us, in Egypt and in America.
 
-**[Exodus 1:15-16](/bible/exodus/1#v15)**  *[[1:35:10](https://www.youtube.com/watch?v=VyDEbsxgcas&t=5710s)]*
+**[Exodus 1:15-16](/bible/exodus/1#v15)**  *[[1:35:08](https://www.youtube.com/watch?v=VyDEbsxgcas&t=5708s)]*
 
 > <sup>[15](/bible/exodus/1#v15)</sup> And the king of Egypt spake to the Hebrew midwives, of which the name of the one was Shiphrah, and the name of the other Puah:
 >
@@ -371,7 +371,7 @@ Reading from a definition of Egypt  *[[54:52](https://www.youtube.com/watch?v=Vy
 
     Cursed shall be the fruit of thy body. The fruit of our body is our children. In ancient Egypt the midwives were commanded to kill the male babies; today the fruit of the body is cursed through abortion and through the systems set up against our sons.
 
-**[Exodus 2:11-14](/bible/exodus/2#v11)**  *[[1:39:50](https://www.youtube.com/watch?v=VyDEbsxgcas&t=5990s)]*
+**[Exodus 2:11-14](/bible/exodus/2#v11)**  *[[1:39:54](https://www.youtube.com/watch?v=VyDEbsxgcas&t=5994s)]*
 
 > <sup>[11](/bible/exodus/2#v11)</sup> And it came to pass in those days, when Moses was grown, that he went out unto his brethren, and looked on their burdens: and he spied an Egyptian smiting an Hebrew, one of his brethren.
 >
@@ -384,7 +384,7 @@ Reading from a definition of Egypt  *[[54:52](https://www.youtube.com/watch?v=Vy
 - Moses went out unto his brethren, and looked on their burdens: and he spied an Egyptian smiting an Hebrew, one of his brethren; and he slew the Egyptian. Some of you might say Moses was a murderer; he did not kill out of hatred. What Moses did is the spirit the brothers had in the time of the Black Panthers, when racist police were killing our people; there are men locked up right now as prisoners of war from that era. We do not do that today, but that is the spirit Moses was moving in.
 - The second day two men of the Hebrews strove together, and the one doing wrong said, Who made thee a prince and a judge over us? intendest thou to kill me, as thou killedst the Egyptian? So Moses was out; he had to flee. You try to help … and they will turn on you just that quick.
 
-**[Deuteronomy 28:65-67](/bible/deuteronomy/28#v65)**  *[[1:42:26](https://www.youtube.com/watch?v=VyDEbsxgcas&t=6146s)]*
+**[Deuteronomy 28:65-67](/bible/deuteronomy/28#v65)**  *[[1:42:29](https://www.youtube.com/watch?v=VyDEbsxgcas&t=6149s)]*
 
 > <sup>[65](/bible/deuteronomy/28#v65)</sup> And among these nations shalt thou find no ease, neither shall the sole of thy foot have rest: but the Lord shall give thee there a trembling heart, and failing of eyes, and sorrow of mind:
 >
@@ -395,14 +395,14 @@ Reading from a definition of Egypt  *[[54:52](https://www.youtube.com/watch?v=Vy
 - Among these nations shalt thou find no ease; the Lord shall give thee there a trembling heart, and failing of eyes, and sorrow of mind. A trembling heart because we are scared for our lives: same thing in ancient Egypt, same thing in this Egypt.
 - And thy life shall hang in doubt before thee; and thou shalt fear day and night, and shalt have none assurance of thy life. You do not know if you will live today or die tomorrow. That is the power the white man had over our life, and that is the power the ancient Egyptians had over our life. That is how heavy the oppression was.
 
-**[Genesis 43:32](/bible/genesis/43#v32)**  *[[1:43:50](https://www.youtube.com/watch?v=VyDEbsxgcas&t=6230s)]*
+**[Genesis 43:32](/bible/genesis/43#v32)**  *[[1:44:06](https://www.youtube.com/watch?v=VyDEbsxgcas&t=6246s)]*
 
 > <sup>[32](/bible/genesis/43#v32)</sup> And they set on for him by himself, and for them by themselves, and for the Egyptians, which did eat with him, by themselves: because the Egyptians might not eat bread with the Hebrews; for that is an abomination unto the Egyptians.
 
 - They set on for him by himself, and for them by themselves, and for the Egyptians which did eat with him, by themselves: because the Egyptians might not eat bread with the Hebrews; for that is an abomination unto the Egyptians. There was segregation in ancient Egypt.
 - The same way in America the white man did not want you eating in his restaurants; you ordered your food from the back. The same spirit that was in ancient Egypt. And we lived apart in Goshen; we did not live amongst the Egyptians; we went and worked and served them.
 
-**[Numbers 11:4-6](/bible/numbers/11#v4)**  *[[1:46:48](https://www.youtube.com/watch?v=VyDEbsxgcas&t=6408s)]*
+**[Numbers 11:4-6](/bible/numbers/11#v4)**  *[[1:46:53](https://www.youtube.com/watch?v=VyDEbsxgcas&t=6413s)]*
 
 > <sup>[4](/bible/numbers/11#v4)</sup> And the mixt multitude that was among them fell a lusting: and the children of Israel also wept again, and said, Who shall give us flesh to eat?
 >
@@ -423,7 +423,7 @@ Reading from a definition of Egypt  *[[54:52](https://www.youtube.com/watch?v=Vy
 
     After the doings of the land of Egypt, wherein ye dwelt, shall ye not do. Why did God say that? Because we learned the Egyptian customs while we were there. The same way here in America you learned the names of the week, named after their gods; that is idolatry. Everything you learned in Egypt, forget it. It is going to be the same when we are delivered up out of here.
 
-**[Hebrews 11:24-25](/bible/hebrews/11#v24)**  *[[1:50:28](https://www.youtube.com/watch?v=VyDEbsxgcas&t=6628s)]*
+**[Hebrews 11:24-25](/bible/hebrews/11#v24)**  *[[1:50:32](https://www.youtube.com/watch?v=VyDEbsxgcas&t=6632s)]*
 
 > <sup>[24](/bible/hebrews/11#v24)</sup> By faith Moses, when he was come to years, refused to be called the son of Pharaoh’s daughter;
 >
@@ -438,7 +438,7 @@ Reading from a definition of Egypt  *[[54:52](https://www.youtube.com/watch?v=Vy
 
     The officers of the children of Israel, which Pharaoh's taskmasters had set over them, were beaten. The taskmasters set officers of our own people over us. In America those are called house negroes; in ancient Egypt they were called officers. Some of them had a good living, until the beatings came to them too.
 
-**[Jeremiah 23:7-8](/bible/jeremiah/23#v7)**  *[[1:55:15](https://www.youtube.com/watch?v=VyDEbsxgcas&t=6915s)]*
+**[Jeremiah 23:7-8](/bible/jeremiah/23#v7)**  *[[1:56:05](https://www.youtube.com/watch?v=VyDEbsxgcas&t=6965s)]*
 
 > <sup>[7](/bible/jeremiah/23#v7)</sup> Therefore, behold, the days come, saith the Lord, that they shall no more say, The Lord liveth, which brought up the children of Israel out of the land of Egypt;
 >
@@ -460,7 +460,7 @@ Reading from a definition of Egypt  *[[54:52](https://www.youtube.com/watch?v=Vy
 - Ye have seen all that the Lord did before your eyes in the land of Egypt unto Pharaoh, and unto all his servants, and unto all his land; the great temptations, the signs, and those great miracles. You saw the sea open up; yet the Lord hath not given you an heart to perceive, and eyes to see, and ears to hear, unto this day. And they still did not want to repent.
 - I have led you forty years in the wilderness: your clothes are not waxen old upon you, and thy shoe is not waxen old upon thy foot. Imagine wearing the same clothes forty years and they never got old. That is something spiritual right there.
 
-**[Deuteronomy 29:10-15](/bible/deuteronomy/29#v10)**  *[[2:01:23](https://www.youtube.com/watch?v=VyDEbsxgcas&t=7283s)]*
+**[Deuteronomy 29:10-15](/bible/deuteronomy/29#v10)**  *[[2:01:25](https://www.youtube.com/watch?v=VyDEbsxgcas&t=7285s)]*
 
 > <sup>[10](/bible/deuteronomy/29#v10)</sup> Ye stand this day all of you before the Lord your God; your captains of your tribes, your elders, and your officers, with all the men of Israel,
 
@@ -545,7 +545,7 @@ Reading from a definition of Egypt  *[[54:52](https://www.youtube.com/watch?v=Vy
 
     Many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to shame and everlasting contempt. When you die you go to sleep, yes; but Christ has the power to wake you up: some to everlasting life, and some to shame.
 
-**[Revelation 18:1-2](/bible/revelation/18#v1)**  *[[2:20:50](https://www.youtube.com/watch?v=VyDEbsxgcas&t=8450s)]*
+**[Revelation 18:1-2](/bible/revelation/18#v1)**  *[[2:20:49](https://www.youtube.com/watch?v=VyDEbsxgcas&t=8449s)]*
 
 > <sup>[1](/bible/revelation/18#v1)</sup> And after these things I saw another angel come down from heaven, having great power; and the earth was lightened with his glory.
 >
@@ -560,7 +560,7 @@ Reading from a definition of Egypt  *[[54:52](https://www.youtube.com/watch?v=Vy
 
     For fire shall come upon her from the Everlasting, long to endure; and she shall be inhabited of devils for a great time. The she that is inhabited by devils is America. That great time goes into the thousand years; Revelation 20 goes into when hell gives up the dead and everything is destroyed.
 
-**[2 Esdras 9:11-12](/bible/2-esdras/9#v11)**  *[[2:23:34](https://www.youtube.com/watch?v=VyDEbsxgcas&t=8614s)]*
+**[2 Esdras 9:11-12](/bible/2-esdras/9#v11)**  *[[2:23:45](https://www.youtube.com/watch?v=VyDEbsxgcas&t=8625s)]*
 
 > <sup>[11](/bible/2-esdras/9#v11)</sup> And they that have loathed my law, while they had yet liberty, and, when as yet place of repentance was open unto them, understood not, but despised it;
 >
@@ -569,7 +569,7 @@ Reading from a definition of Egypt  *[[54:52](https://www.youtube.com/watch?v=Vy
 - They that have loathed my law, while they had yet liberty, and, when as yet place of repentance was open unto them, understood not, but despised it: you hated God's laws while the place of repentance was open. That place of repentance is open today.
 - The same must know it after death by pain. After you die, you are going to understand God's laws by pain. That shows Christ has power over your spirit after you die. He said do not fear him that can only destroy the flesh; fear him that has power over the soul. If our people do not repent, they will feel pain after death.
 
-**[Deuteronomy 30:1-7](/bible/deuteronomy/30#v1)**  *[[2:25:37](https://www.youtube.com/watch?v=VyDEbsxgcas&t=8737s)]*
+**[Deuteronomy 30:1-7](/bible/deuteronomy/30#v1)**  *[[2:26:49](https://www.youtube.com/watch?v=VyDEbsxgcas&t=8809s)]*
 
 > <sup>[1](/bible/deuteronomy/30#v1)</sup> And it shall come to pass, when all these things are come upon thee, the blessing and the curse, which I have set before thee, and thou shalt call them to mind among all the nations, whither the Lord thy God hath driven thee,
 >
@@ -591,7 +591,7 @@ Reading from a definition of Egypt  *[[54:52](https://www.youtube.com/watch?v=Vy
 - And the Lord thy God will circumcise thine heart, and the heart of thy seed, to love the Lord thy God with all thine heart. He is going to take away that stony heart, that wicked mind; we are going to really love the Lord and never rebel against him again.
 - And the Lord thy God will put all these curses upon thine enemies, and on them that hate thee. All the curses that we went through are going on our enemies: the yokes of iron on their necks, them at the bottom and us at the top.
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[2:31:24](https://www.youtube.com/watch?v=VyDEbsxgcas&t=9084s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[2:31:35](https://www.youtube.com/watch?v=VyDEbsxgcas&t=9095s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
@@ -604,7 +604,7 @@ Reading from a definition of Egypt  *[[54:52](https://www.youtube.com/watch?v=Vy
 
 - The burden of Egypt. Behold, the Lord rideth upon a swift cloud, and shall come into Egypt. Why is the Lord coming into Egypt? The new Passover: the same way he came into Egypt the first time to deliver us, he is coming into Egypt again. This is not ancient Egypt; this is the spiritual Egypt we are in right now, mystery Babylon the great. And the idols of Egypt shall be moved at his presence: all the idols they have over here will be destroyed.
 
-**[Isaiah 19:18-22](/bible/isaiah/19#v18)**  *[[2:34:08](https://www.youtube.com/watch?v=VyDEbsxgcas&t=9248s)]*
+**[Isaiah 19:18-22](/bible/isaiah/19#v18)**  *[[2:34:07](https://www.youtube.com/watch?v=VyDEbsxgcas&t=9247s)]*
 
 > <sup>[18](/bible/isaiah/19#v18)</sup> In that day shall five cities in the land of Egypt speak the language of Canaan, and swear to the Lord of hosts; one shall be called, The city of destruction.
 
@@ -626,7 +626,7 @@ Reading from a definition of Egypt  *[[54:52](https://www.youtube.com/watch?v=Vy
 
 - And the Lord shall smite Egypt: he shall smite and heal it. The smiting goes into the affliction; the healing is because we are going to change. As God brings the plagues on Babylon, a lot of our people will change.
 
-**[2 Esdras 15:5-12](/bible/2-esdras/15#v5)**  *[[2:38:26](https://www.youtube.com/watch?v=VyDEbsxgcas&t=9506s)]*
+**[2 Esdras 15:5-12](/bible/2-esdras/15#v5)**  *[[2:40:25](https://www.youtube.com/watch?v=VyDEbsxgcas&t=9625s)]*
 
 - Behold, saith the Lord, I will bring plagues upon the world; the sword, famine, death, and destruction. For wickedness hath exceedingly polluted the whole earth, and their hurtful works are fulfilled. All the hurtful works are fulfilled; therefore the Lord says, I will hold my tongue no more.
 
@@ -694,7 +694,7 @@ Reading from a definition of Egypt  *[[54:52](https://www.youtube.com/watch?v=Vy
 
 - O Jerusalem, look about thee toward the east, and behold the joy that cometh unto thee from God. Lo, thy sons come, whom thou sentest away: they come gathered together from the east to the west, rejoicing in the glory of God.
 
-**[Romans 10:14-15](/bible/romans/10#v14)**  *[[3:04:20](https://www.youtube.com/watch?v=VyDEbsxgcas&t=11060s)]*
+**[Romans 10:14-15](/bible/romans/10#v14)**  *[[3:04:22](https://www.youtube.com/watch?v=VyDEbsxgcas&t=11062s)]*
 
 > <sup>[14](/bible/romans/10#v14)</sup> How then shall they call on him in whom they have not believed? and how shall they believe in him of whom they have not heard? and how shall they hear without a preacher?
 >

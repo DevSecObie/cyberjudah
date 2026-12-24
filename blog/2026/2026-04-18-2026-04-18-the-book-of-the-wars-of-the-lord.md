@@ -25,7 +25,7 @@ Video played to open the class: an economist with a PhD in mathematics, one of t
 
 ## Scriptures Opened
 
-**[Isaiah 34:16](/bible/isaiah/34#v16)**  *[[20:08](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=1208s)]*
+**[Isaiah 34:16](/bible/isaiah/34#v16)**  *[[20:15](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=1215s)]*
 
 > <sup>[16](/bible/isaiah/34#v16)</sup> Seek ye out of the book of the Lord, and read: no one of these shall fail, none shall want her mate: for my mouth it hath commanded, and his spirit it hath gathered them.
 
@@ -44,7 +44,7 @@ Video played to open the class: an economist with a PhD in mathematics, one of t
 
     Had ye believed Moses, ye would have believed me: for he wrote of me. When Moses wrote in Genesis, Exodus, Numbers, and Deuteronomy about the Lord, that person Moses was talking about was always Christ.
 
-**[Numbers 21:14-16](/bible/numbers/21#v14)**  *[[24:20](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=1460s)]*
+**[Numbers 21:14-16](/bible/numbers/21#v14)**  *[[24:31](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=1471s)]*
 
 > <sup>[14](/bible/numbers/21#v14)</sup> Wherefore it is said in the book of the wars of the Lord, What he did in the Red sea, and in the brooks of Arnon,
 >
@@ -86,7 +86,7 @@ Reading from an on-screen search result on how many books are in the Bible inclu
 
 </div>
 
-**[2 Esdras 14:1-5, 19-48](/bible/2-esdras/14#v1)**  *[[32:26](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=1946s)]*
+**[2 Esdras 14:1-5, 19-48](/bible/2-esdras/14#v1)**  *[[32:33](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=1953s)]*
 
 > <sup>[1](/bible/2-esdras/14#v1)</sup> And it came to pass upon the third day, I sat under an oak, and, behold, there came a voice out of a bush over against me, and said, Esdras, Esdras.
 >
@@ -167,7 +167,7 @@ Reading from an on-screen search result on how many books are in the Bible inclu
 - The first that thou hast written, publish openly, that the worthy and unworthy may read it: that is the law; everybody has to learn the law. But keep the seventy last, that thou mayest deliver them only to such as be wise among the people: for in them is the spring of understanding. There were 70 books with some heavy stuff in them that only wise men could read.
 - Those 70 books, the Most High made it where we do not have them today, because some things in them we are not supposed to know; it would mess with some of our minds. What we do have is enough to get the kingdom: all the laws are there, and the prophecies of what is going to take place. And in the teacher's opinion, some of those books the leadership of Rome has in the Vatican, deep down in the archives.
 
-**[Joshua 10:13](/bible/joshua/10#v13)**  *[[49:18](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=2958s)]*
+**[Joshua 10:13](/bible/joshua/10#v13)**  *[[49:38](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=2978s)]*
 
 > <sup>[13](/bible/joshua/10#v13)</sup> And the sun stood still, and the moon stayed, until the people had avenged themselves upon their enemies. Is not this written in the book of Jasher? So the sun stood still in the midst of heaven, and hasted not to go down about a whole day.
 
@@ -204,7 +204,7 @@ Reading from an on-screen search result on how many books are in the Bible inclu
 
     His prayer also, and how God was intreated of him, behold, they are written among the sayings of the seers. There is a book called the sayings of the seers that we do not have today. The Lord took those books away because some things in them we are not to understand today; he wants us to just trust in him.
 
-**[Revelation 2:25-26](/bible/revelation/2#v25)**  *[[1:03:10](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=3790s)]*
+**[Revelation 2:25-26](/bible/revelation/2#v25)**  *[[1:03:12](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=3792s)]*
 
 > <sup>[25](/bible/revelation/2#v25)</sup> But that which ye have already hold fast till I come.
 >
@@ -213,14 +213,14 @@ Reading from an on-screen search result on how many books are in the Bible inclu
 - When Christ went up to the heavens, he told John the revelator: that which ye have already, hold fast till I come. What do we have today? Only 80 books. Do not go looking for other books; do not try to incorporate what Esau made up out there with the scriptures.
 - He that overcometh, and keepeth my works unto the end, to him will I give power over the nations. If you overcome your lusts, the temptations, and the lies, and hold on to that little faith and understanding you have from these 80 books, the Lord is going to give you power over the nations. You have enough to get the kingdom.
 
-**[1 Corinthians 13:12](/bible/1-corinthians/13#v12)**  *[[1:06:46](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=4006s)]*
+**[1 Corinthians 13:12](/bible/1-corinthians/13#v12)**  *[[1:06:48](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=4008s)]*
 
 > <sup>[12](/bible/1-corinthians/13#v12)</sup> For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known.
 
 - For now we see through a glass, darkly. Why do we see in the glass darkly? Remember what God told Moses: some things I want you to hide. We get bits and pieces; one of the apostles explains it here and there, and we start putting the full picture together, but we are still seeing in parts.
 - Now I know in part; but then shall I know even as also I am known. When Christ returns, he is going to teach us face to face, everything in those other 70 books and everything we are confused about right now. That is why you will never hear us say we have 100 percent truth: the scripture says we know in part. The part we have is these 80 books, and even with them we are missing the other books. The Most High has it that way because our flesh cannot contain some of these things.
 
-**[Zechariah 14:1-3](/bible/zechariah/14#v1)**  *[[1:11:23](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=4283s)]*
+**[Zechariah 14:1-3](/bible/zechariah/14#v1)**  *[[1:11:25](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=4285s)]*
 
 > <sup>[1](/bible/zechariah/14#v1)</sup> Behold, the day of the Lord cometh, and thy spoil shall be divided in the midst of thee.
 
@@ -232,7 +232,7 @@ Reading from an on-screen search result on how many books are in the Bible inclu
 >
 > <sup>[3](/bible/zechariah/14#v3)</sup> Then shall the Lord go forth, and fight against those nations, as when he fought in the day of battle.
 
-**[Exodus 15:3-6](/bible/exodus/15#v3)**  *[[1:16:10](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=4570s)]*
+**[Exodus 15:3-6](/bible/exodus/15#v3)**  *[[1:16:13](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=4573s)]*
 
 > <sup>[3](/bible/exodus/15#v3)</sup> The Lord is a man of war: the Lord is his name.
 
@@ -350,7 +350,7 @@ Reading from an on-screen search result on how many books are in the Bible inclu
 >
 > <sup>[31](/bible/exodus/14#v31)</sup> And Israel saw that great work which the Lord did upon the Egyptians: and the people feared the Lord, and believed the Lord, and his servant Moses.
 
-**[Deuteronomy 4:33-37](/bible/deuteronomy/4#v33)**  *[[1:38:17](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=5897s)]*
+**[Deuteronomy 4:33-37](/bible/deuteronomy/4#v33)**  *[[1:38:25](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=5905s)]*
 
 - Hath God assayed to go and take him a nation from the midst of another nation? The same thing is happening today: we are becoming a nation in the midst of a nation, in spiritual Egypt, like Daniel 2 says, in the days of these kings shall the God of heaven set up a kingdom which shall never be destroyed. And the same way Egypt saw us multiplying and started oppressing us, it is going to be the same thing again in the future.
 
@@ -387,7 +387,7 @@ Reading from an on-screen search result on how many books are in the Bible inclu
 
 > <sup>[37](/bible/deuteronomy/4#v37)</sup> And because he loved thy fathers, therefore he chose their seed after them, and brought thee out in his sight with his mighty power out of Egypt;
 
-**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[1:50:07](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=6607s)]*
+**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[1:50:09](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=6609s)]*
 
 > <sup>[7](/bible/wisdom-of-solomon/18#v7)</sup> So of thy people was accepted both the salvation of the righteous, and destruction of the enemies.
 
@@ -419,7 +419,7 @@ Reading from an on-screen search result on how many books are in the Bible inclu
 
     For in all things, O Lord, thou didst magnify thy people, and glorify them, neither didst thou lightly regard them: but didst assist them in every time and place. Wherever we were, the Lord was always there fighting for us. Even in these last days, the Lord will help us.
 
-**[2 Chronicles 20:15](/bible/2-chronicles/20#v15)**  *[[1:58:56](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=7136s)]*
+**[2 Chronicles 20:15](/bible/2-chronicles/20#v15)**  *[[1:59:07](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=7147s)]*
 
 > <sup>[15](/bible/2-chronicles/20#v15)</sup> And he said, Hearken ye, all Judah, and ye inhabitants of Jerusalem, and thou king Jehoshaphat, Thus saith the Lord unto you, Be not afraid nor dismayed by reason of this great multitude; for the battle is not yours, but God’s.
 
@@ -441,7 +441,7 @@ Reading from an on-screen search result on how many books are in the Bible inclu
 
     Forasmuch then as Christ hath suffered for us in the flesh, arm yourselves likewise with the same mind. If your mind is not prepared to suffer the same way Christ suffered, you are not a soldier in Christ. The Bible is telling you what is going to happen; do not live in la la land. For he that hath suffered in the flesh hath ceased from sin: that is how you become perfect. Those of you that want a comfortable life, this truth is not for you.
 
-**[Joshua 10:7-42](/bible/joshua/10#v7)**  *[[2:07:56](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=7676s)]*
+**[Joshua 10:7-42](/bible/joshua/10#v7)**  *[[2:07:59](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=7679s)]*
 
 > <sup>[7](/bible/joshua/10#v7)</sup> So Joshua ascended from Gilgal, he, and all the people of war with him, and all the mighty men of valour.
 >
@@ -492,7 +492,7 @@ Reading from an on-screen search result on how many books are in the Bible inclu
 - The five kings fled and hid themselves in a cave at Makkedah, and Joshua said, Roll great stones upon the mouth of the cave; stay ye not, but pursue after your enemies. When they brought out those five kings, Joshua called for all the men of Israel and said unto the captains of the men of war, Come near, put your feet upon the necks of these kings. And Joshua said unto them, Fear not, nor be dismayed, be strong and of good courage: for thus shall the Lord do to all your enemies against whom ye fight. This was Israel conquering the land of Canaan, and it is going to happen again in the future.
 - And all these kings and their land did Joshua take at one time, because the Lord God of Israel fought for Israel.
 
-**[Joshua 11:10-23](/bible/joshua/11#v10)**  *[[2:20:46](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=8446s)]*
+**[Joshua 11:10-23](/bible/joshua/11#v10)**  *[[2:21:28](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=8488s)]*
 
 > <sup>[10](/bible/joshua/11#v10)</sup> And Joshua at that time turned back, and took Hazor, and smote the king thereof with the sword: for Hazor beforetime was the head of all those kingdoms.
 >
@@ -544,7 +544,7 @@ Reading from an on-screen search result on how many books are in the Bible inclu
 
     We see Jesus, who was made a little lower than the angels for the suffering of death. Before that, in Exodus, he did not come a little lower than the angels. It became him to make the captain of their salvation perfect through sufferings: the captain of our salvation is the captain of the Lord's host that we read about with Joshua.
 
-**[1 Samuel 17:45-47](/bible/1-samuel/17#v45)**  *[[2:28:28](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=8908s)]*
+**[1 Samuel 17:45-47](/bible/1-samuel/17#v45)**  *[[2:28:31](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=8911s)]*
 
 > <sup>[45](/bible/1-samuel/17#v45)</sup> Then said David to the Philistine, Thou comest to me with a sword, and with a spear, and with a shield: but I come to thee in the name of the Lord of hosts, the God of the armies of Israel, whom thou hast defied.
 
@@ -571,7 +571,7 @@ Reading from an on-screen search result on how many books are in the Bible inclu
 >
 > <sup>[47](/bible/1-samuel/17#v47)</sup> And all this assembly shall know that the Lord saveth not with sword and spear: for the battle is the Lord’s, and he will give you into our hands.
 
-**[Revelation 19:9-21](/bible/revelation/19#v9)**  *[[2:43:10](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=9790s)]*
+**[Revelation 19:9-21](/bible/revelation/19#v9)**  *[[2:43:11](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=9791s)]*
 
 > <sup>[9](/bible/revelation/19#v9)</sup> And he saith unto me, Write, Blessed are they which are called unto the marriage supper of the Lamb. And he saith unto me, These are the true sayings of God.
 >
@@ -648,7 +648,7 @@ Reading from an on-screen search result on how many books are in the Bible inclu
 - Multitudes, multitudes in the valley of decision: for the day of the Lord is near. The sun and the moon shall be darkened. The Lord also shall roar out of Zion, and utter his voice from Jerusalem, because that is where he is coming back: Acts 1 tells you he returns to the mount of Olives the same way he ascended. And the heavens and the earth shall shake: but the Lord will be the hope of his people, and the strength of the children of Israel.
 - Then shall Jerusalem be holy, and there shall no strangers pass through her any more. Egypt shall be a desolation: the Egypt there is spiritual Egypt, and Edom shall be a desolate wilderness, for the violence against the children of Judah, because they have shed innocent blood in their land. We are not doing anything to these people but teaching the word of God, and for that they will persecute. But Judah shall dwell for ever, and Jerusalem from generation to generation, for the Lord dwelleth in Zion.
 
-**[Isaiah 13:4-9](/bible/isaiah/13#v4)**  *[[3:03:23](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=11003s)]*
+**[Isaiah 13:4-9](/bible/isaiah/13#v4)**  *[[3:03:25](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=11005s)]*
 
 > <sup>[4](/bible/isaiah/13#v4)</sup> The noise of a multitude in the mountains, like as of a great people; a tumultuous noise of the kingdoms of nations gathered together: the Lord of hosts mustereth the host of the battle.
 
@@ -668,7 +668,7 @@ Reading from an on-screen search result on how many books are in the Bible inclu
 >
 > <sup>[9](/bible/isaiah/13#v9)</sup> Behold, the day of the Lord cometh, cruel both with wrath and fierce anger, to lay the land desolate: and he shall destroy the sinners thereof out of it.
 
-**[2 Esdras 13:1-11, 25-39](/bible/2-esdras/13#v1)**  *[[3:06:17](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=11177s)]*
+**[2 Esdras 13:1-11, 25-39](/bible/2-esdras/13#v1)**  *[[3:06:36](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=11196s)]*
 
 > <sup>[1](/bible/2-esdras/13#v1)</sup> And it came to pass after seven days, I dreamed a dream by night:
 >
@@ -729,7 +729,7 @@ Reading from an on-screen search result on how many books are in the Bible inclu
 - When all the people hear his voice, every man shall leave the battle they have against one another, and an innumerable multitude shall be gathered together willing to come and overcome him by fighting. But he shall stand upon the top of the mount Sion, and Sion shall come and be shewed to all men, prepared and builded, like as the hill graven without hands.
 - And this my Son shall rebuke the wicked inventions of those nations: their missiles, their weapons; the Lord is going to rebuke all of it. Which for their wicked life are fallen into the tempest, and he shall destroy them without labour by the law which is like unto fire. He is going to be speaking the law of God, and that is what will be destroying them; and that fire is not regular fire; that is when the torment begins.
 
-**[Isaiah 42:13-16](/bible/isaiah/42#v13)**  *[[3:17:04](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=11824s)]*
+**[Isaiah 42:13-16](/bible/isaiah/42#v13)**  *[[3:17:08](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=11828s)]*
 
 > <sup>[13](/bible/isaiah/42#v13)</sup> The Lord shall go forth as a mighty man, he shall stir up jealousy like a man of war: he shall cry, yea, roar; he shall prevail against his enemies.
 
@@ -745,7 +745,7 @@ Reading from an on-screen search result on how many books are in the Bible inclu
 
 - And I will bring the blind by a way that they knew not; I will lead them in paths that they have not known: I will make darkness light before them, and crooked things straight. These things will I do unto them, and not forsake them: that is what the Lord will do for us.
 
-**[Isaiah 43:2-6](/bible/isaiah/43#v2)**  *[[3:20:23](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=12023s)]*
+**[Isaiah 43:2-6](/bible/isaiah/43#v2)**  *[[3:20:27](https://www.youtube.com/watch?v=6qcYL9qpE7o&t=12027s)]*
 
 - When thou passest through the waters, I will be with thee; when thou walkest through the fire, thou shalt not be burned. All of this we are learning is for us to have faith, brothers and sisters, for when the time comes: all this rich history of God fighting for us as a people is for us to have faith and hope.
 

@@ -32,7 +32,7 @@ Well, today is definitely a demonic day out here. It is a reminder that this day
 - I said, I would scatter them into corners, I would make the remembrance of them to cease from among men. That scripture is perfect for what was just said: it is not only written in prophecy, it is a way on how this is done. Your story does not get told in schools or on television; they do not want you to have anything to tell the world what you are experiencing. Even the term for our exhaustion gets turned around into "stop complaining," a total dismissal of your pain and anguish.
 - So they would rather hide us, abuse us, and then give us just enough dope to rejoice and say that we are okay. The celebrating of the so-called 4th of July, the 4th of You Lied, is basically a covering for a sick mind. How many more Sandra Blands, how many more Rasheem Carters, are we going to have with all this celebration? And it does not have to be all Esau: the mindset we have against each other came from them. We are basically men with black bodies and the oppressor's mind, and we do it to each other.
 
-**[Revelation 12:3](/bible/revelation/12#v3)**  *[[23:34](https://www.youtube.com/watch?v=4fML805MO8A&t=1414s)]*
+**[Revelation 12:3](/bible/revelation/12#v3)**  *[[23:35](https://www.youtube.com/watch?v=4fML805MO8A&t=1415s)]*
 
 > <sup>[3](/bible/revelation/12#v3)</sup> And there appeared another wonder in heaven; and behold a great red dragon, having seven heads and ten horns, and seven crowns upon his heads.
 
@@ -78,7 +78,7 @@ Well, today is definitely a demonic day out here. It is a reminder that this day
 
 > <sup>[14](/bible/isaiah/14#v14)</sup> I will ascend above the heights of the clouds; I will be like the most High.
 
-**[Jeremiah 16:14-15](/bible/jeremiah/16#v14)**  *[[37:44](https://www.youtube.com/watch?v=4fML805MO8A&t=2264s)]*
+**[Jeremiah 16:14-15](/bible/jeremiah/16#v14)**  *[[37:57](https://www.youtube.com/watch?v=4fML805MO8A&t=2277s)]*
 
 > <sup>[14](/bible/jeremiah/16#v14)</sup> Therefore, behold, the days come, saith the Lord, that it shall no more be said, The Lord liveth, that brought up the children of Israel out of the land of Egypt;
 
@@ -88,7 +88,7 @@ Well, today is definitely a demonic day out here. It is a reminder that this day
 
 - But, The Lord liveth, that brought up the children of Israel from the land of the north: something so spectacular, so magnificent, and so marvelous has to happen that it makes us stop talking about ancient Egypt, the Red Sea, and the ten plagues. That is going to be when he delivers us from here, from the land of the north: the same place where we are being oppressed.
 
-**[Wisdom of Solomon 5:1-2](/bible/wisdom-of-solomon/5#v1)**  *[[40:34](https://www.youtube.com/watch?v=4fML805MO8A&t=2434s)]*
+**[Wisdom of Solomon 5:1-2](/bible/wisdom-of-solomon/5#v1)**  *[[40:37](https://www.youtube.com/watch?v=4fML805MO8A&t=2437s)]*
 
 - Then shall the righteous man stand in great boldness before the face of such as have afflicted him. In the middle of the psychological tyranny and the physical tyranny that we face, the Most High says we are still going to stand in great boldness before the face of those that afflicted us. In their mind, there is no way we are supposed to be standing up: we afflicted them, and we mean to keep them hidden in the corners.
 
@@ -108,7 +108,7 @@ Well, today is definitely a demonic day out here. It is a reminder that this day
 
 - Drapetomania was brought up: the invented diagnosis that said a slave who seeks freedom from his master is mentally sick. He calls it sickness when you try to get away from him. That is the arrogance we are dealing with, and their mentality has not changed.
 
-**[Ezekiel 1:12](/bible/ezekiel/1#v12)**  *[[51:31](https://www.youtube.com/watch?v=4fML805MO8A&t=3091s)]*
+**[Ezekiel 1:12](/bible/ezekiel/1#v12)**  *[[52:16](https://www.youtube.com/watch?v=4fML805MO8A&t=3136s)]*
 
 > <sup>[12](/bible/ezekiel/1#v12)</sup> And they went every one straight forward: whither the spirit was to go, they went; and they turned not when they went.
 
@@ -141,7 +141,7 @@ Well, today is definitely a demonic day out here. It is a reminder that this day
 
 - The same prophecy again, and this one uses the word country: which brought up, and which led the seed of the house of Israel out of the north country. The Most High is coming back to take us home from the north country.
 
-**[Isaiah 14:15-17](/bible/isaiah/14#v15)**  *[[1:03:20](https://www.youtube.com/watch?v=4fML805MO8A&t=3800s)]*
+**[Isaiah 14:15-17](/bible/isaiah/14#v15)**  *[[1:03:27](https://www.youtube.com/watch?v=4fML805MO8A&t=3807s)]*
 
 > <sup>[15](/bible/isaiah/14#v15)</sup> Yet thou shalt be brought down to hell, to the sides of the pit.
 
@@ -157,7 +157,7 @@ Well, today is definitely a demonic day out here. It is a reminder that this day
 
 - That made the world as a wilderness, and destroyed the cities thereof: destroyed the air, the water, and the people's minds. Folly is set in great dignity: when the wicked bear rule, the people mourn.
 
-**[2 Thessalonians 2:3-8](/bible/2-thessalonians/2#v3)**  *[[1:10:28](https://www.youtube.com/watch?v=4fML805MO8A&t=4228s)]*
+**[2 Thessalonians 2:3-8](/bible/2-thessalonians/2#v3)**  *[[1:10:30](https://www.youtube.com/watch?v=4fML805MO8A&t=4230s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -213,7 +213,7 @@ Well, today is definitely a demonic day out here. It is a reminder that this day
 
 - And the beast that was, and is not, even he is the eighth, and is of the seven: America is of Great Britain and the rest of the seven heads. And goeth into perdition: this kingdom is going to be destroyed. That is the history of it, and there is no getting out of it.
 
-**[Revelation 12:10](/bible/revelation/12#v10)**  *[[1:34:15](https://www.youtube.com/watch?v=4fML805MO8A&t=5655s)]*
+**[Revelation 12:10](/bible/revelation/12#v10)**  *[[1:34:20](https://www.youtube.com/watch?v=4fML805MO8A&t=5660s)]*
 
 > <sup>[10](/bible/revelation/12#v10)</sup> And I heard a loud voice saying in heaven, Now is come salvation, and strength, and the kingdom of our God, and the power of his Christ: for the accuser of our brethren is cast down, which accused them before our God day and night.
 
@@ -224,7 +224,7 @@ Well, today is definitely a demonic day out here. It is a reminder that this day
 
 <div class="reading">
 
-Reading from a book of Flavius Josephus, on Demetrius Phalereus and the king's library  *[[1:51:46](https://www.youtube.com/watch?v=4fML805MO8A&t=6706s)]*
+Reading from a book of Flavius Josephus, on Demetrius Phalereus and the king's library  *[[1:51:47](https://www.youtube.com/watch?v=4fML805MO8A&t=6707s)]*
 
 > He procured the law to be interpreted, and set free those that were come from Jerusalem into Egypt, and were in slavery there, who were 120,000.
 >
@@ -274,7 +274,7 @@ Reading from a book of Flavius Josephus, on Demetrius Phalereus and the king's l
 
 </div>
 
-**[Judith 5:3-4, 17-21](/bible/judith/5#v3)**  *[[2:01:40](https://www.youtube.com/watch?v=4fML805MO8A&t=7300s)]*
+**[Judith 5:3-4, 17-21](/bible/judith/5#v3)**  *[[2:02:27](https://www.youtube.com/watch?v=4fML805MO8A&t=7347s)]*
 
 > <sup>[3](/bible/judith/5#v3)</sup> And he said unto them, Tell me now, ye sons of Chanaan, who this people is, that dwelleth in the hill country, and what are the cities that they inhabit, and what is the multitude of their army, and wherein is their power and strength, and what king is set over them, or captain of their army;
 >

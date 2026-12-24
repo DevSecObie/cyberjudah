@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 
 ## Introduction
 
-*[[8:35](https://www.youtube.com/watch?v=5tWDINEq3UI&t=515s)]* The mercy and humility of King Manasseh: the son of righteous Hezekiah who rebuilt the high places, burned his children to Baal in the valley of Hinnom and made Judah do worse than the heathen, then was carried in fetters to Babylon, humbled himself, and was heard. The class walks his prayer line by line to show that repentance is appointed to sinners and not to the just, that the Lord breaks the haughty before he honours them, that sin left alone weighs a man down until no one can help him, and that Manasseh stands for the nation and for every one of us who came into this truth with a past.
+*[[0:00](https://www.youtube.com/watch?v=5tWDINEq3UI&t=0s)]* The mercy and humility of King Manasseh: the son of righteous Hezekiah who rebuilt the high places, burned his children to Baal in the valley of Hinnom and made Judah do worse than the heathen, then was carried in fetters to Babylon, humbled himself, and was heard. The class walks his prayer line by line to show that repentance is appointed to sinners and not to the just, that the Lord breaks the haughty before he honours them, that sin left alone weighs a man down until no one can help him, and that Manasseh stands for the nation and for every one of us who came into this truth with a past.
 
 ## Scriptures Opened
 
-**[Sirach 36:1-5](/bible/sirach/36#v1)**  *[[5:08](https://www.youtube.com/watch?v=5tWDINEq3UI&t=308s)]*
+**[Sirach 36:1-5](/bible/sirach/36#v1)**  *[[5:32](https://www.youtube.com/watch?v=5tWDINEq3UI&t=332s)]*
 
 > <sup>[1](/bible/sirach/36#v1)</sup> Have mercy upon us, O Lord God of all, and behold us:
 >
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 - The opening prayer: have mercy upon us, send thy fear upon the nations that seek not after thee, and let them know thee as we have known thee.
 
 
-**[2 Kings 20:21](/bible/2-kings/20#v21)**  *[[9:48](https://www.youtube.com/watch?v=5tWDINEq3UI&t=588s)]*
+**[2 Kings 20:21](/bible/2-kings/20#v21)**  *[[10:28](https://www.youtube.com/watch?v=5tWDINEq3UI&t=628s)]*
 
 > <sup>[21](/bible/2-kings/20#v21)</sup> And Hezekiah slept with his fathers: and Manasseh his son reigned in his stead.
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 - Kings gives more detail on the northern kingdom and Chronicles on the southern, so the class reads both accounts of Manasseh.
 
 
-**[2 Kings 21:1-17](/bible/2-kings/21#v1)**  *[[10:48](https://www.youtube.com/watch?v=5tWDINEq3UI&t=648s)]*
+**[2 Kings 21:1-17](/bible/2-kings/21#v1)**  *[[10:52](https://www.youtube.com/watch?v=5tWDINEq3UI&t=652s)]*
 
 > <sup>[1](/bible/2-kings/21#v1)</sup> Manasseh was twelve years old when he began to reign, and reigned fifty and five years in Jerusalem. And his mother’s name was Hephzi–bah.
 >
@@ -92,14 +92,14 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 - Wiping Jerusalem as a man wipes a dish and turns it upside down is deportation out of the land. The innocent blood from one end of Jerusalem to the other was the children sacrificed under his edict, the ancient abortions.
 
 
-**[2 Chronicles 32:33](/bible/2-chronicles/32#v33)**  *[[16:37](https://www.youtube.com/watch?v=5tWDINEq3UI&t=997s)]*
+**[2 Chronicles 32:33](/bible/2-chronicles/32#v33)**  *[[17:17](https://www.youtube.com/watch?v=5tWDINEq3UI&t=1037s)]*
 
 > <sup>[33](/bible/2-chronicles/32#v33)</sup> And Hezekiah slept with his fathers, and they buried him in the chiefest of the sepulchres of the sons of David: and all Judah and the inhabitants of Jerusalem did him honour at his death. And Manasseh his son reigned in his stead.
 
 - All Judah honoured Hezekiah at his death and buried him in the chiefest of the sepulchres of the sons of David, and Manasseh reigned in his stead.
 
 
-**[2 Chronicles 33:1-9](/bible/2-chronicles/33#v1)**  *[[17:22](https://www.youtube.com/watch?v=5tWDINEq3UI&t=1042s)]*
+**[2 Chronicles 33:1-9](/bible/2-chronicles/33#v1)**  *[[17:35](https://www.youtube.com/watch?v=5tWDINEq3UI&t=1055s)]*
 
 > <sup>[1](/bible/2-chronicles/33#v1)</sup> Manasseh was twelve years old when he began to reign, and he reigned fifty and five years in Jerusalem:
 >
@@ -148,11 +148,11 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
     The old inhabitants of the holy land were hated for odious works of witchcraft, wicked sacrifices, merciless murders of children, devouring of man's flesh and feasts of blood, and Manasseh did worse than they.
 
 
-*[[19:26](https://www.youtube.com/watch?v=5tWDINEq3UI&t=1166s)]* **In The News: A description of the valley of the son of Hinnom, Gehenna, read from the screen** — A deep valley south of the old city, known for child sacrifice and later as a burning refuse dump, which is why it became the biblical picture of hell, fire and judgment.
+*[[19:55](https://www.youtube.com/watch?v=5tWDINEq3UI&t=1195s)]* **In The News: A description of the valley of the son of Hinnom, Gehenna, read from the screen** — A deep valley south of the old city, known for child sacrifice and later as a burning refuse dump, which is why it became the biblical picture of hell, fire and judgment.
 
 *[[20:57](https://www.youtube.com/watch?v=5tWDINEq3UI&t=1257s)]* **In The News: Images of Ashtoreth with her eggs and breasts, and of the brass bull of Baal with its plates and the fire beneath** — The spring orgies in honour of the fertility goddess brought winter births, and the babies were laid on the heated plates until they wiggled into the flame while drums drowned the screams. That is what Manasseh had Judah doing by the thousands.
 
-**[2 Chronicles 33:10-13](/bible/2-chronicles/33#v10)**  *[[31:33](https://www.youtube.com/watch?v=5tWDINEq3UI&t=1893s)]*
+**[2 Chronicles 33:10-13](/bible/2-chronicles/33#v10)**  *[[31:34](https://www.youtube.com/watch?v=5tWDINEq3UI&t=1894s)]*
 
 > <sup>[10](/bible/2-chronicles/33#v10)</sup> And the Lord spake to Manasseh, and to his people: but they would not hearken.
 >
@@ -169,7 +169,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 - In his affliction, locked up, he besought the Lord and humbled himself greatly, and the Lord was entreated of him and brought him again to Jerusalem. Then Manasseh knew that the Lord he was God.
 
 
-**[Prayer of Manasseh 1:1-6](/bible/prayer-of-manasseh/1#v1)**  *[[33:34](https://www.youtube.com/watch?v=5tWDINEq3UI&t=2014s)]*
+**[Prayer of Manasseh 1:1-6](/bible/prayer-of-manasseh/1#v1)**  *[[34:16](https://www.youtube.com/watch?v=5tWDINEq3UI&t=2056s)]*
 
 > <sup>[1](/bible/prayer-of-manasseh/1#v1)</sup> O Lord, Almighty God of our fathers, Abraham, Isaac, and Jacob, and of their righteous seed;
 >
@@ -190,7 +190,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 - He is long-suffering and repents of the evils of men because he knows what is in man, and of his infinite mercies has appointed repentance unto sinners that they may be saved. Manasseh says repentance over and over.
 
 
-**[Prayer of Manasseh 1:7](/bible/prayer-of-manasseh/1#v7)**  *[[36:02](https://www.youtube.com/watch?v=5tWDINEq3UI&t=2162s)]*
+**[Prayer of Manasseh 1:7](/bible/prayer-of-manasseh/1#v7)**  *[[36:24](https://www.youtube.com/watch?v=5tWDINEq3UI&t=2184s)]*
 
 > <sup>[7](/bible/prayer-of-manasseh/1#v7)</sup> Thou therefore, O Lord, that art the God of the just, hast not appointed repentance to the just, as to Abraham, and Isaac, and Jacob, which have not sinned against thee; but thou hast appointed repentance unto me that am a sinner:
 
@@ -217,7 +217,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
     The law is not made for a righteous man but for the lawless and disobedient, and it accords with the glorious gospel.
 
 
-**[Proverbs 18:10-12](/bible/proverbs/18#v10)**  *[[44:20](https://www.youtube.com/watch?v=5tWDINEq3UI&t=2660s)]*
+**[Proverbs 18:10-12](/bible/proverbs/18#v10)**  *[[44:45](https://www.youtube.com/watch?v=5tWDINEq3UI&t=2685s)]*
 
 > <sup>[10](/bible/proverbs/18#v10)</sup> The name of the Lord is a strong tower: the righteous runneth into it, and is safe.
 >
@@ -234,7 +234,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 - Manasseh is the embodiment of us as a nation: what he did as one man we did as a people and still do, and that is why his history is written.
 
 
-**[Exodus 33:19](/bible/exodus/33#v19)**  *[[50:15](https://www.youtube.com/watch?v=5tWDINEq3UI&t=3015s)]*
+**[Exodus 33:19](/bible/exodus/33#v19)**  *[[50:30](https://www.youtube.com/watch?v=5tWDINEq3UI&t=3030s)]*
 
 > <sup>[19](/bible/exodus/33#v19)</sup> And he said, I will make all my goodness pass before thee, and I will proclaim the name of the Lord before thee; and will be gracious to whom I will be gracious, and will shew mercy on whom I will shew mercy.
 
@@ -243,7 +243,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 - The law says kill him for these acts, and the Lord said, not Manasseh; I will have mercy on him.
 
 
-**[Psalms 34:18](/bible/psalms/34#v18)**  *[[51:48](https://www.youtube.com/watch?v=5tWDINEq3UI&t=3108s)]*
+**[Psalms 34:18](/bible/psalms/34#v18)**  *[[51:46](https://www.youtube.com/watch?v=5tWDINEq3UI&t=3106s)]*
 
 > <sup>[18](/bible/psalms/34#v18)</sup> The Lord is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.
 
@@ -256,7 +256,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
     The sacrifices of God are a broken spirit and a broken and contrite heart, not so much an animal.
 
 
-**[Isaiah 57:15](/bible/isaiah/57#v15)**  *[[52:24](https://www.youtube.com/watch?v=5tWDINEq3UI&t=3144s)]*
+**[Isaiah 57:15](/bible/isaiah/57#v15)**  *[[53:10](https://www.youtube.com/watch?v=5tWDINEq3UI&t=3190s)]*
 
 > <sup>[15](/bible/isaiah/57#v15)</sup> For thus saith the high and lofty One that inhabiteth eternity, whose name is Holy; I dwell in the high and holy place, with him also that is of a contrite and humble spirit, to revive the spirit of the humble, and to revive the heart of the contrite ones.
 
@@ -290,7 +290,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 > <sup>[78](/bible/2-esdras/16#v78)</sup> It is left undressed, and is cast into the fire to be consumed therewith.
 
 
-**[Sirach 17:25](/bible/sirach/17#v25)**  *[[1:04:46](https://www.youtube.com/watch?v=5tWDINEq3UI&t=3886s)]*
+**[Sirach 17:25](/bible/sirach/17#v25)**  *[[1:05:47](https://www.youtube.com/watch?v=5tWDINEq3UI&t=3947s)]*
 
 > <sup>[25](/bible/sirach/17#v25)</sup> Return unto the Lord, and forsake thy sins, make thy prayer before his face, and offend less.
 
@@ -305,7 +305,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 - Eating, drinking, sleeping around, anger, drugs, and for sisters attention and social media are outlets for unresolved things. Scrolling shorts shortens your attention and your intellect until you cannot read a book; learn to fight these off.
 
 
-**[Prayer of Manasseh 1:8](/bible/prayer-of-manasseh/1#v8)**  *[[1:12:31](https://www.youtube.com/watch?v=5tWDINEq3UI&t=4351s)]*
+**[Prayer of Manasseh 1:8](/bible/prayer-of-manasseh/1#v8)**  *[[1:13:01](https://www.youtube.com/watch?v=5tWDINEq3UI&t=4381s)]*
 
 > <sup>[8](/bible/prayer-of-manasseh/1#v8)</sup> for I have sinned above the number of the sands of the sea. My transgressions, O Lord, are multiplied: my transgressions are multiplied, and I am not worthy to behold and see the height of heaven for the multitude of mine iniquities.
 
@@ -314,7 +314,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 
 *[[1:14:40](https://www.youtube.com/watch?v=5tWDINEq3UI&t=4480s)]* **In The News: The definition of a potter's field read from the screen** — A public burial ground for the unclaimed and the poor, with its root in the story of Judas. Many of us come from homes like that, and the class is not to make anyone feel the worst sinner alive but to get us fixed before the Lord returns.
 
-**[Luke 13:1-5](/bible/luke/13#v1)**  *[[1:16:49](https://www.youtube.com/watch?v=5tWDINEq3UI&t=4609s)]*
+**[Luke 13:1-5](/bible/luke/13#v1)**  *[[1:16:55](https://www.youtube.com/watch?v=5tWDINEq3UI&t=4615s)]*
 
 > <sup>[1](/bible/luke/13#v1)</sup> There were present at that season some that told him of the Galileans, whose blood Pilate had mingled with their sacrifices.
 >
@@ -361,7 +361,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
     The shame of the long hair in Greece was the effeminate way it was worn, and effeminacy is the step before abusers of themselves with mankind; Samson, Samuel and John the Baptist had long hair without that nature.
 
 
-**[Luke 13:6-9](/bible/luke/13#v6)**  *[[1:25:31](https://www.youtube.com/watch?v=5tWDINEq3UI&t=5131s)]*
+**[Luke 13:6-9](/bible/luke/13#v6)**  *[[1:26:21](https://www.youtube.com/watch?v=5tWDINEq3UI&t=5181s)]*
 
 > <sup>[6](/bible/luke/13#v6)</sup> He spake also this parable; A certain man had a fig tree planted in his vineyard; and he came and sought fruit thereon, and found none.
 >
@@ -386,7 +386,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
     Three years the fruit of a planted tree is uncircumcised and not eaten, the fourth year it is holy to praise the Lord, and the fifth year you eat it: growth is a process, and that is where Christ pulled the parable from.
 
 
-**[2 Esdras 8:6](/bible/2-esdras/8#v6)**  *[[1:31:27](https://www.youtube.com/watch?v=5tWDINEq3UI&t=5487s)]*
+**[2 Esdras 8:6](/bible/2-esdras/8#v6)**  *[[1:32:14](https://www.youtube.com/watch?v=5tWDINEq3UI&t=5534s)]*
 
 > <sup>[6](/bible/2-esdras/8#v6)</sup> O Lord, if thou suffer not thy servant, that we may pray before thee, and thou give us seed unto our heart, and culture to our understanding, that there may come fruit of it; how shall each man live that is corrupt, who beareth the place of a man?
 
@@ -395,7 +395,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 - We are all plants: we come from the ground, we need water and sun, chlorophyll is the plant's melanin, and Eve was a cutting taken from Adam. The plant that refuses the fertilizer gets uprooted and thrown into the fire to keep the righteous warm.
 
 
-**[Jeremiah 24:1-10](/bible/jeremiah/24#v1)**  *[[1:34:43](https://www.youtube.com/watch?v=5tWDINEq3UI&t=5683s)]*
+**[Jeremiah 24:1-10](/bible/jeremiah/24#v1)**  *[[1:35:02](https://www.youtube.com/watch?v=5tWDINEq3UI&t=5702s)]*
 
 > <sup>[1](/bible/jeremiah/24#v1)</sup> The Lord shewed me, and, behold, two baskets of figs were set before the temple of the Lord, after that Nebuchadrezzar king of Babylon had carried away captive Jeconiah the son of Jehoiakim king of Judah, and the princes of Judah, with the carpenters and smiths, from Jerusalem, and had brought them to Babylon.
 >
@@ -457,7 +457,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
     I delight to do thy will, yea thy law is within my heart: God's will is his laws.
 
 
-**[Prayer of Manasseh 1:10-11](/bible/prayer-of-manasseh/1#v10)**  *[[1:42:26](https://www.youtube.com/watch?v=5tWDINEq3UI&t=6146s)]*
+**[Prayer of Manasseh 1:10-11](/bible/prayer-of-manasseh/1#v10)**  *[[1:42:45](https://www.youtube.com/watch?v=5tWDINEq3UI&t=6165s)]*
 
 > <sup>[10](/bible/prayer-of-manasseh/1#v10)</sup> Now therefore I bow the knee of mine heart, beseeching thee of grace.
 >
@@ -468,14 +468,14 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 - Satan's biggest trick is not convincing the world he does not exist; it is convincing you that you are the smartest person in the room, wise in your own conceit, as David was with Bathsheba and Manasseh on his throne. The slick questions on the comment board are the same thing.
 
 
-**[Psalms 32:5](/bible/psalms/32#v5)**  *[[1:44:06](https://www.youtube.com/watch?v=5tWDINEq3UI&t=6246s)]*
+**[Psalms 32:5](/bible/psalms/32#v5)**  *[[1:44:41](https://www.youtube.com/watch?v=5tWDINEq3UI&t=6281s)]*
 
 > <sup>[5](/bible/psalms/32#v5)</sup> I acknowledged my sin unto thee, and mine iniquity have I not hid. I said, I will confess my transgressions unto the Lord; and thou forgavest the iniquity of my sin. Selah.
 
 - I acknowledged my sin unto thee and mine iniquity have I not hid; I said I will confess my transgressions unto the Lord, and thou forgavest. David held himself accountable, and so must you.
 
 
-**[Psalms 51:1-19](/bible/psalms/51#v1)**  *[[1:44:57](https://www.youtube.com/watch?v=5tWDINEq3UI&t=6297s)]*
+**[Psalms 51:1-19](/bible/psalms/51#v1)**  *[[1:45:18](https://www.youtube.com/watch?v=5tWDINEq3UI&t=6318s)]*
 
 - Written when Nathan came to him after Bathsheba: David saw her from his roof, took her, sent Uriah home to cover the pregnancy, and when the loyal man would not go in, put him in the hottest battle to be killed. The Lord said, you killed him, and evil never left David's house.
 
@@ -538,14 +538,14 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 > <sup>[19](/bible/psalms/51#v19)</sup> Then shalt thou be pleased with the sacrifices of righteousness, with burnt offering and whole burnt offering: then shall they offer bullocks upon thine altar.
 
 
-**[Jeremiah 14:20](/bible/jeremiah/14#v20)**  *[[1:53:49](https://www.youtube.com/watch?v=5tWDINEq3UI&t=6829s)]*
+**[Jeremiah 14:20](/bible/jeremiah/14#v20)**  *[[1:53:40](https://www.youtube.com/watch?v=5tWDINEq3UI&t=6820s)]*
 
 > <sup>[20](/bible/jeremiah/14#v20)</sup> We acknowledge, O Lord, our wickedness, and the iniquity of our fathers: for we have sinned against thee.
 
 - We acknowledge, O Lord, our wickedness and the iniquity of our fathers, for we have sinned against thee. Accountability is what Christianity does not teach; its doctrine is excuses, fall and stay down because Christ died for you. The Bible says you fall and get back up.
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:54:35](https://www.youtube.com/watch?v=5tWDINEq3UI&t=6875s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:54:31](https://www.youtube.com/watch?v=5tWDINEq3UI&t=6871s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
@@ -554,7 +554,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 - Manasseh, like Job and Adam, is the living embodiment of the nation in its fall and in the mercy the Lord has for it. The time you are going through hell is the time you seek God the most.
 
 
-**[Prayer of Manasseh 1:12](/bible/prayer-of-manasseh/1#v12)**  *[[1:55:22](https://www.youtube.com/watch?v=5tWDINEq3UI&t=6922s)]*
+**[Prayer of Manasseh 1:12](/bible/prayer-of-manasseh/1#v12)**  *[[1:55:51](https://www.youtube.com/watch?v=5tWDINEq3UI&t=6951s)]*
 
 > <sup>[12](/bible/prayer-of-manasseh/1#v12)</sup> wherefore, I humbly beseech thee, forgive me, O Lord, forgive me, and destroy me not with mine iniquites. Be not angry with me for ever, by reserving evil for me; neither condemn me to the lower parts of the earth. For thou art the God, even the God of them that repent;
 
@@ -656,14 +656,14 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
     The verse Christ told the Pharisees to go and learn: he desires mercy and not sacrifice.
 
 
-**[Mark 1:4](/bible/mark/1#v4)**  *[[2:04:13](https://www.youtube.com/watch?v=5tWDINEq3UI&t=7453s)]*
+**[Mark 1:4](/bible/mark/1#v4)**  *[[2:04:38](https://www.youtube.com/watch?v=5tWDINEq3UI&t=7478s)]*
 
 > <sup>[4](/bible/mark/1#v4)</sup> John did baptize in the wilderness, and preach the baptism of repentance for the remission of sins.
 
 - John preached the baptism of repentance for the remission of sins.
 
 
-**[Acts 3:19](/bible/acts/3#v19)**  *[[2:04:13](https://www.youtube.com/watch?v=5tWDINEq3UI&t=7453s)]*
+**[Acts 3:19](/bible/acts/3#v19)**  *[[2:05:04](https://www.youtube.com/watch?v=5tWDINEq3UI&t=7504s)]*
 
 > <sup>[19](/bible/acts/3#v19)</sup> Repent ye therefore, and be converted, that your sins may be blotted out, when the times of refreshing shall come from the presence of the Lord;
 
@@ -678,14 +678,14 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
     The law of the Lord is perfect, converting the soul: the laws are what convert a man.
 
 
-**[Ezekiel 18:30](/bible/ezekiel/18#v30)**  *[[2:05:57](https://www.youtube.com/watch?v=5tWDINEq3UI&t=7557s)]*
+**[Ezekiel 18:30](/bible/ezekiel/18#v30)**  *[[2:06:19](https://www.youtube.com/watch?v=5tWDINEq3UI&t=7579s)]*
 
 > <sup>[30](/bible/ezekiel/18#v30)</sup> Therefore I will judge you, O house of Israel, every one according to his ways, saith the Lord God. Repent, and turn yourselves from all your transgressions; so iniquity shall not be your ruin.
 
 - The Old Testament definition of repentance: I will judge you, O house of Israel, every one according to his ways; repent and turn yourselves from all your transgressions. To repent is to turn away from your transgressions.
 
 
-**[2 Esdras 14:13-15](/bible/2-esdras/14#v13)**  *[[2:06:47](https://www.youtube.com/watch?v=5tWDINEq3UI&t=7607s)]*
+**[2 Esdras 14:13-15](/bible/2-esdras/14#v13)**  *[[2:07:16](https://www.youtube.com/watch?v=5tWDINEq3UI&t=7636s)]*
 
 > <sup>[13](/bible/2-esdras/14#v13)</sup> Now therefore set thine house in order, and reprove thy people, comfort such of them as be in trouble, and now renounce corruption,
 >
@@ -704,7 +704,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 - Those who hurt you will be gone when this place is gone; you will not stand in the kingdom with a new body crying about an uncle. Some of you have talents this truth could use that your hang-ups have never let out. Haste thee to flee from these times: we want to go home.
 
 
-**[Revelation 2:4-5](/bible/revelation/2#v4)**  *[[2:13:32](https://www.youtube.com/watch?v=5tWDINEq3UI&t=8012s)]*
+**[Revelation 2:4-5](/bible/revelation/2#v4)**  *[[2:14:33](https://www.youtube.com/watch?v=5tWDINEq3UI&t=8073s)]*
 
 > <sup>[4](/bible/revelation/2#v4)</sup> Nevertheless I have somewhat against thee, because thou hast left thy first love.
 
@@ -715,7 +715,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 > <sup>[5](/bible/revelation/2#v5)</sup> Remember therefore from whence thou art fallen, and repent, and do the first works; or else I will come unto thee quickly, and will remove thy candlestick out of his place, except thou repent.
 
 
-**[Revelation 3:17-19](/bible/revelation/3#v17)**  *[[2:15:43](https://www.youtube.com/watch?v=5tWDINEq3UI&t=8143s)]*
+**[Revelation 3:17-19](/bible/revelation/3#v17)**  *[[2:16:07](https://www.youtube.com/watch?v=5tWDINEq3UI&t=8167s)]*
 
 > <sup>[17](/bible/revelation/3#v17)</sup> Because thou sayest, I am rich, and increased with goods, and have need of nothing; and knowest not that thou art wretched, and miserable, and poor, and blind, and naked:
 >
@@ -730,14 +730,14 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 - As many as I love I rebuke and chasten; be zealous therefore and repent.
 
 
-**[Proverbs 24:16](/bible/proverbs/24#v16)**  *[[2:17:12](https://www.youtube.com/watch?v=5tWDINEq3UI&t=8232s)]*
+**[Proverbs 24:16](/bible/proverbs/24#v16)**  *[[2:17:50](https://www.youtube.com/watch?v=5tWDINEq3UI&t=8270s)]*
 
 > <sup>[16](/bible/proverbs/24#v16)</sup> For a just man falleth seven times, and riseth up again: but the wicked shall fall into mischief.
 
 - A just man falls seven times and rises up again; the wicked fall into mischief and stay down. You will make mistakes; the difference is getting back up.
 
 
-**[Prayer of Manasseh 1:13-14](/bible/prayer-of-manasseh/1#v13)**  *[[2:17:53](https://www.youtube.com/watch?v=5tWDINEq3UI&t=8273s)]*
+**[Prayer of Manasseh 1:13-14](/bible/prayer-of-manasseh/1#v13)**  *[[2:18:39](https://www.youtube.com/watch?v=5tWDINEq3UI&t=8319s)]*
 
 > <sup>[13](/bible/prayer-of-manasseh/1#v13)</sup> and in me thou wilt shew all thy goodness: for thou wilt save me, that am unworthy, according to thy great mercy.
 >
@@ -746,7 +746,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 - In me thou wilt show all thy goodness: in Manasseh's case the Lord shows how merciful and compassionate he is, saving one that is unworthy according to his great mercy, and Manasseh praises him all the days of his life.
 
 
-**[2 Chronicles 33:12-19](/bible/2-chronicles/33#v12)**  *[[2:18:42](https://www.youtube.com/watch?v=5tWDINEq3UI&t=8322s)]*
+**[2 Chronicles 33:12-19](/bible/2-chronicles/33#v12)**  *[[2:19:37](https://www.youtube.com/watch?v=5tWDINEq3UI&t=8377s)]*
 
 > <sup>[12](/bible/2-chronicles/33#v12)</sup> And when he was in affliction, he besought the Lord his God, and humbled himself greatly before the God of his fathers,
 >
@@ -771,7 +771,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 - His prayer, how God was entreated of him, and all his sin before he was humbled are written among the sayings of the seers, which is where the Apocrypha keeps it.
 
 
-**[2 Chronicles 33:21-23](/bible/2-chronicles/33#v21)**  *[[2:21:41](https://www.youtube.com/watch?v=5tWDINEq3UI&t=8501s)]*
+**[2 Chronicles 33:21-23](/bible/2-chronicles/33#v21)**  *[[2:21:48](https://www.youtube.com/watch?v=5tWDINEq3UI&t=8508s)]*
 
 > <sup>[21](/bible/2-chronicles/33#v21)</sup> Amon was two and twenty years old when he began to reign, and reigned two years in Jerusalem.
 >
@@ -782,14 +782,14 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 - Amon reigned two years and did evil as his father had done, sacrificed to the carved images Manasseh had made, and humbled not himself as Manasseh had humbled himself, but trespassed more and more. Hezekiah was righteous, Manasseh wicked and then humbled, and Amon followed the bad example.
 
 
-**[Job 22:29](/bible/job/22#v29)**  *[[2:22:21](https://www.youtube.com/watch?v=5tWDINEq3UI&t=8541s)]*
+**[Job 22:29](/bible/job/22#v29)**  *[[2:22:31](https://www.youtube.com/watch?v=5tWDINEq3UI&t=8551s)]*
 
 > <sup>[29](/bible/job/22#v29)</sup> When men are cast down, then thou shalt say, There is lifting up; and he shall save the humble person.
 
 - When men are cast down, as Manasseh, David and Job were, then thou shalt say there is lifting up, and he shall save the humble person.
 
 
-**[Proverbs 29:23](/bible/proverbs/29#v23)**  *[[2:23:09](https://www.youtube.com/watch?v=5tWDINEq3UI&t=8589s)]*
+**[Proverbs 29:23](/bible/proverbs/29#v23)**  *[[2:23:19](https://www.youtube.com/watch?v=5tWDINEq3UI&t=8599s)]*
 
 > <sup>[23](/bible/proverbs/29#v23)</sup> A man’s pride shall bring him low: but honour shall uphold the humble in spirit.
 
@@ -805,7 +805,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "pride", "purpose", "repentan
 
 ## In Closing
 
-*[[2:23:09](https://www.youtube.com/watch?v=5tWDINEq3UI&t=8589s)]* A man's pride shall bring him low, but honour shall uphold the humble in spirit. Hope you got something out of the lesson today. All praise to the Most High.
+*[[2:23:19](https://www.youtube.com/watch?v=5tWDINEq3UI&t=8599s)]* A man's pride shall bring him low, but honour shall uphold the humble in spirit. Hope you got something out of the lesson today. All praise to the Most High.
 
 ---
 

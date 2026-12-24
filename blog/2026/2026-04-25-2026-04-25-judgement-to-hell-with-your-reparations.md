@@ -35,7 +35,7 @@ Video played in class: the United Nations has officially declared that the trans
 
 ## Scriptures Opened
 
-**[Genesis 49:1](/bible/genesis/49#v1)**  *[[8:33](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=513s)]*
+**[Genesis 49:1](/bible/genesis/49#v1)**  *[[8:42](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=522s)]*
 
 > <sup>[1](/bible/genesis/49#v1)</sup> And Jacob called unto his sons, and said, Gather yourselves together, that I may tell you that which shall befall you in the last days.
 
@@ -77,7 +77,7 @@ Video played in class: the United Nations has officially declared that the trans
 
 - Gad, a troop shall overcome him: Gad is the so-called North American Indians. Which troop overcame him? The US cavalry, led by Andrew Jackson.
 
-**[Genesis 49:22-24](/bible/genesis/49#v22)**  *[[16:13](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=973s)]*
+**[Genesis 49:22-24](/bible/genesis/49#v22)**  *[[16:14](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=974s)]*
 
 - Joseph is a fruitful bough by a well: Joseph, the so-called Puerto Ricans, dwelling on an island. When the Spaniards came they called it the port of riches, because there was gold all over the place. And fruitful, because the people there multiply.
 
@@ -91,13 +91,13 @@ Video played in class: the United Nations has officially declared that the trans
 
 > <sup>[24](/bible/genesis/49#v24)</sup> But his bow abode in strength, and the arms of his hands were made strong by the hands of the mighty God of Jacob; (from thence is the shepherd, the stone of Israel:)
 
-**[Isaiah 14:13](/bible/isaiah/14#v13)**  *[[18:28](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=1108s)]*
+**[Isaiah 14:13](/bible/isaiah/14#v13)**  *[[18:32](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=1112s)]*
 
 > <sup>[13](/bible/isaiah/14#v13)</sup> For thou hast said in thine heart, I will ascend into heaven, I will exalt my throne above the stars of God: I will sit also upon the mount of the congregation, in the sides of the north:
 
 - The king of Babylon, America, said in his heart, I will exalt my throne above the stars of God: I will sit also upon the mount of the congregation, in the sides of the north. The mount of the congregation is the twelve tribes of Israel, and he sits upon us in the sides of the north.
 
-**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)**  *[[20:25](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=1225s)]*
+**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)**  *[[20:23](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=1223s)]*
 
 > <sup>[7](/bible/deuteronomy/33#v7)</sup> And this is the blessing of Judah: and he said, Hear, Lord, the voice of Judah, and bring him unto his people: let his hands be sufficient for him; and be thou an help to him from his enemies.
 
@@ -112,7 +112,7 @@ Video played in class: the United Nations has officially declared that the trans
 
     The Lord also shall save the tents of Judah first: God is going to raise up the tribe of Judah first, Judah in America, and then Judah will know where God's people is and go find them.
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[36:28](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=2188s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[36:40](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=2200s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
@@ -133,7 +133,7 @@ Video played in class: the United Nations has officially declared that the trans
 
     Woman, believe me, the hour cometh, when ye shall neither in this mountain, nor yet at Jerusalem, worship the Father. Christ told the Samaritan woman the Israelites would not be worshipping in Jerusalem and not in Samaria: he's saying what we read in Luke 21, that we would be carried away as slaves into all nations.
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[45:50](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=2750s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[45:52](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=2752s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
@@ -186,14 +186,14 @@ Video played in class: the United Nations has officially declared that the trans
 - Thy sons and thy daughters shall be given unto another people: when King Leopold came, record read in class of the forced rubber quotas in the Congo and the mutilation of those who fell short; the curses followed our sons and daughters into colonization, and there was no might in thine hand to get them back.
 - The same sons and daughters left in Africa were colonized, taught Christianity, enslaved. Why do you think everybody in Africa worships white Jesus? You think one day they got up and chose that? The same thing they did to us on this side of the world in slavery, they did to our people in Africa. They always want to say black people sold black people into slavery: don't let them fool you. Slavery was big business; the white man caused division amongst the tribes, armed them against each other, and took the prisoners of war. And who colonized Africa?
 
-**[Deuteronomy 28:36](/bible/deuteronomy/28#v36)**  *[[1:15:40](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=4540s)]*
+**[Deuteronomy 28:36](/bible/deuteronomy/28#v36)**  *[[1:15:42](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=4542s)]*
 
 > <sup>[36](/bible/deuteronomy/28#v36)</sup> The Lord shall bring thee, and thy king which thou shalt set over thee, unto a nation which neither thou nor thy fathers have known; and there shalt thou serve other gods, wood and stone.
 
 - The Lord shall bring thee, and thy king which thou shalt set over thee, unto a nation which neither thou nor thy fathers have known. The king whom the Lord chose was David and David's seed; after Babylon, no king from David's lineage was ever raised up again. So when did we set kings over us? In Africa, and on this side of the world: the chiefs of North America, the kings of Puerto Rico and Guatemala, the kings of Africa. Image shown in class: the king Atahualpa, whom the colonizers killed while forcing Christianity, one of the bloodiest religions, on our people.
 - And there shalt thou serve other gods, wood and stone: that's where Christianity and Islam come in; the Lord saw us following the religions forced on us.
 
-**[Hosea 3:4](/bible/hosea/3#v4)**  *[[1:19:16](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=4756s)]*
+**[Hosea 3:4](/bible/hosea/3#v4)**  *[[1:19:19](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=4759s)]*
 
 > <sup>[4](/bible/hosea/3#v4)</sup> For the children of Israel shall abide many days without a king, and without a prince, and without a sacrifice, and without an image, and without an ephod, and without teraphim:
 
@@ -216,7 +216,7 @@ Video played in class: the United Nations has officially declared that the trans
 
 - Video played in class: a history of British rule in Kenya and the Mau Mau uprising of 1952, one line for the record: the detention camps, the torture of detainees, the burned files rediscovered in 2011, and Britain's 2013 admission, paying 20 million pounds to 5,228 survivors, less than 4,000 pounds each, with not a single officer ever charged. That's why I tell y'all I don't want no damn reparations. You can do things like that to my people and then talk about you're holding this money right here?
 
-**[Isaiah 11:11](/bible/isaiah/11#v11)**  *[[1:35:27](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=5727s)]*
+**[Isaiah 11:11](/bible/isaiah/11#v11)**  *[[1:35:31](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=5731s)]*
 
 > <sup>[11](/bible/isaiah/11#v11)</sup> And it shall come to pass in that day, that the Lord shall set his hand again the second time to recover the remnant of his people, which shall be left, from Assyria, and from Egypt, and from Pathros, and from Cush, and from Elam, and from Shinar, and from Hamath, and from the islands of the sea.
 
@@ -230,7 +230,7 @@ Video played in class: the United Nations has officially declared that the trans
 
 - How shall they believe in him of whom they have not heard? And how shall they hear without a preacher? And how shall they preach, except they be sent? The only way the brothers and sisters in all these places are going to come is if they are taught. You got to be sent; that's the mission. We're not going to reach every place on this earth, and the Lord will have mercy on some, but our job is to find the elect and teach them and show them how to change their life. Even where we have a small congregation, like in India, we still have to go there like Paul visited congregations, and build the brothers up.
 
-**[Matthew 12:25](/bible/matthew/12#v25)**  *[[1:39:42](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=5982s)]*
+**[Matthew 12:25](/bible/matthew/12#v25)**  *[[1:39:47](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=5987s)]*
 
 > <sup>[25](/bible/matthew/12#v25)</sup> And Jesus knew their thoughts, and said unto them, Every kingdom divided against itself is brought to desolation; and every city or house divided against itself shall not stand:
 
@@ -241,7 +241,7 @@ Video played in class: the United Nations has officially declared that the trans
 - Video played in class: Ghana's kingdoms almost ended Dutch slavery in 1760, when Ashanti warriors, Fante chiefs, and coastal leaders launched a coordinated attack on every Dutch fort from Elmina to Anomabu; the Dutch feared their enslaved Ghanaians in Suriname would rise next. So don't let people fool you that black people simply sold black people: when they found out what the white man was doing, they fought. But remember, God said the holy people were to be taken.
 - Video played in class: after World War II, exploitation of African minerals was actually a bigger funder of the European Recovery Plan, the Marshall Plan, than America's $13 billion. If Africa contributed that much to Europe's recovery, why wasn't Africa equally developed? Africa does not need aid; it needs those exploiting it to stop. The reason why is Deuteronomy 28: a lot of our people are in Africa, so the curses follow them.
 
-**[Isaiah 3:5](/bible/isaiah/3#v5)**  *[[2:07:32](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=7652s)]*
+**[Isaiah 3:5](/bible/isaiah/3#v5)**  *[[2:07:35](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=7655s)]*
 
 > <sup>[5](/bible/isaiah/3#v5)</sup> And the people shall be oppressed, every one by another, and every one by his neighbour: the child shall behave himself proudly against the ancient, and the base against the honourable.
 
@@ -251,7 +251,7 @@ Video played in class: the United Nations has officially declared that the trans
 - Video played in class on what colonialism does to a colonized people: it doesn't just steal their land; it robs them of self-confidence, until they internalize the colonizer's view that they're worth nothing and their history is minor. South Africa came out of apartheid barely a generation ago; to see them treat their fellow people like that is self-hatred, and it stems from colonialism. It's no different from black on black crime: brothers that will hurt a man for stepping on their shoes but never say a word to the oppressor.
 - News played in class: a South African court sentenced an outspoken opposition leader to five years in prison, on charges brought by AfriForum, an organization of Afrikaners, descendants of the Dutch, French, and German colonizers, that presents itself as a civil rights organization while existing to protect the economic inequality apartheid formalized. When the people of South Africa rise up angry about jobs and money, they're directing it at the wrong people.
 
-**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[2:08:05](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=7685s)]*
+**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[2:08:08](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=7688s)]*
 
 > <sup>[7](/bible/ecclesiastes/7#v7)</sup> Surely oppression maketh a wise man mad; and a gift destroyeth the heart.
 
@@ -263,7 +263,7 @@ Video played in class: the United Nations has officially declared that the trans
 
 - This is a people robbed and spoiled; they are all of them snared in holes, and they are hid in prison houses: they are for a prey, and none delivereth; for a spoil, and none saith, Restore. What does reparation mean? To restore. No one says: restore these people their land, their resources, the culture that you stole. What is our true culture? We are the children of Israel. They stole our culture, and nobody says restore.
 
-**[Deuteronomy 28:31](/bible/deuteronomy/28#v31)**  *[[2:32:19](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=9139s)]*
+**[Deuteronomy 28:31](/bible/deuteronomy/28#v31)**  *[[2:32:18](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=9138s)]*
 
 > <sup>[31](/bible/deuteronomy/28#v31)</sup> Thine ox shall be slain before thine eyes, and thou shalt not eat thereof: thine ass shall be violently taken away from before thy face, and shall not be restored to thee: thy sheep shall be given unto thine enemies, and thou shalt have none to rescue them.
 
@@ -276,7 +276,7 @@ Video played in class: the United Nations has officially declared that the trans
 
 - If a man shall steal an ox, or a sheep, and kill it, or sell it; he shall restore five oxen for an ox: according to the law, if you steal, you restore five times what it's worth. That's the law.
 
-**[Lamentations 2:13](/bible/lamentations/2#v13)**  *[[2:35:36](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=9336s)]*
+**[Lamentations 2:13](/bible/lamentations/2#v13)**  *[[2:35:40](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=9340s)]*
 
 > <sup>[13](/bible/lamentations/2#v13)</sup> What thing shall I take to witness for thee? what thing shall I liken to thee, O daughter of Jerusalem? what shall I equal to thee, that I may comfort thee, O virgin daughter of Zion? for thy breach is great like the sea: who can heal thee?
 
@@ -294,7 +294,7 @@ Video played in class: the United Nations has officially declared that the trans
 
 - All that found them have devoured them: and their adversaries said, We offend not. All nations have devoured us, and they say: we did nothing wrong, that was in the past. Because they have sinned against the Lord: they excuse it because we sinned against the Lord.
 
-**[Isaiah 9:7](/bible/isaiah/9#v7)**  *[[2:38:08](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=9488s)]*
+**[Isaiah 9:7](/bible/isaiah/9#v7)**  *[[2:38:10](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=9490s)]*
 
 > <sup>[7](/bible/isaiah/9#v7)</sup> Of the increase of his government and peace there shall be no end, upon the throne of David, and upon his kingdom, to order it, and to establish it with judgment and with justice from henceforth even for ever. The zeal of the Lord of hosts will perform this.
 
@@ -310,25 +310,25 @@ Video played in class: the United Nations has officially declared that the trans
 
 > <sup>[6](/bible/jeremiah/23#v6)</sup> In his days Judah shall be saved, and Israel shall dwell safely: and this is his name whereby he shall be called, THE LORD OUR RIGHTEOUSNESS.
 
-**[Exodus 21:16](/bible/exodus/21#v16)**  *[[2:41:37](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=9697s)]*
+**[Exodus 21:16](/bible/exodus/21#v16)**  *[[2:41:40](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=9700s)]*
 
 > <sup>[16](/bible/exodus/21#v16)</sup> And he that stealeth a man, and selleth him, or if he be found in his hand, he shall surely be put to death.
 
 - He that stealeth a man, and selleth him, or if he be found in his hand, he shall surely be put to death. That's judgment and justice. Weren't we stolen from Africa and brought to America, the Caribbean islands, and Britain? Are we still in these lands? Then what is the judgment for that?
 
-**[Zechariah 5:4](/bible/zechariah/5#v4)**  *[[2:42:29](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=9749s)]*
+**[Zechariah 5:4](/bible/zechariah/5#v4)**  *[[2:42:31](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=9751s)]*
 
 > <sup>[4](/bible/zechariah/5#v4)</sup> I will bring it forth, saith the Lord of hosts, and it shall enter into the house of the thief, and into the house of him that sweareth falsely by my name: and it shall remain in the midst of his house, and shall consume it with the timber thereof and the stones thereof.
 
 - I will bring it forth, saith the Lord of hosts, and it shall enter into the house of the thief: the house of the thief is those that stole us and brought us here as slaves, those that steal lands and countries. It's talking about America; it's talking about Edom. The Lord's chariots, what you all call UFOs seen in these lands, are a curse: it shall remain in the midst of his house, and shall consume it.
 
-**[Obadiah 1:15](/bible/obadiah/1#v15)**  *[[2:43:34](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=9814s)]*
+**[Obadiah 1:15](/bible/obadiah/1#v15)**  *[[2:43:37](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=9817s)]*
 
 > <sup>[15](/bible/obadiah/1#v15)</sup> For the day of the Lord is near upon all the heathen: as thou hast done, it shall be done unto thee: thy reward shall return upon thine own head.
 
 - For the day of the Lord is near upon all the heathen: as thou hast done, it shall be done unto thee; thy reward shall return upon thine own head. That's justice; that's judgment. As the nations did to us, God says it shall be done unto them. What is their reward? What they did to us.
 
-**[Psalms 58:10-11](/bible/psalms/58#v10)**  *[[2:44:39](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=9879s)]*
+**[Psalms 58:10-11](/bible/psalms/58#v10)**  *[[2:44:41](https://www.youtube.com/watch?v=vJ3j9kchmtI&t=9881s)]*
 
 > <sup>[10](/bible/psalms/58#v10)</sup> The righteous shall rejoice when he seeth the vengeance: he shall wash his feet in the blood of the wicked.
 

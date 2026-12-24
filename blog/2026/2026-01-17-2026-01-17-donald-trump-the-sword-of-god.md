@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
 
 ## Introduction
 
-*[[7:28](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=448s)]* This class reads Donald Trump as the sword of God: a king whose heart the Lord turns wherever he wills to judge the nations. The truth that makes Israel free says a day is coming that burns as an oven, and it will not come until the man of sin, America, is revealed. America threatens Iran, seizes Venezuela, eyes Greenland and bombs nations across the earth, and the class matches this with Psalm 10, Isaiah 14 and Isaiah 47. The Lord's long-suffering is the only reason Israel has not been swallowed by the nations, and he calls every Israelite to repent and gather. The sword then turns on Amalek, the Philistines, Moab, Ammon and finally Babylon, and the apostles and prophets rejoice when God avenges them.
+*[[8:29](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=509s)]* This class reads Donald Trump as the sword of God: a king whose heart the Lord turns wherever he wills to judge the nations. The truth that makes Israel free says a day is coming that burns as an oven, and it will not come until the man of sin, America, is revealed. America threatens Iran, seizes Venezuela, eyes Greenland and bombs nations across the earth, and the class matches this with Psalm 10, Isaiah 14 and Isaiah 47. The Lord's long-suffering is the only reason Israel has not been swallowed by the nations, and he calls every Israelite to repent and gather. The sword then turns on Amalek, the Philistines, Moab, Ammon and finally Babylon, and the apostles and prophets rejoice when God avenges them.
 
 ## Scriptures Opened
 
-**[John 8:32](/bible/john/8#v32)**  *[[8:39](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=519s)]*
+**[John 8:32](/bible/john/8#v32)**  *[[9:13](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=553s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
     The day cometh that shall burn as an oven, and shall leave them neither root nor branch.
 
 
-**[Psalms 21:9](/bible/psalms/21#v9)**  *[[11:39](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=699s)]*
+**[Psalms 21:9](/bible/psalms/21#v9)**  *[[12:06](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=726s)]*
 
 > <sup>[9](/bible/psalms/21#v9)</sup> Thou shalt make them as a fiery oven in the time of thine anger: the Lord shall swallow them up in his wrath, and the fire shall devour them.
 
@@ -55,7 +55,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
     Prepare slaughter for his children for the iniquity of their fathers.
 
 
-**[Job 5:12](/bible/job/5#v12)**  *[[15:05](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=905s)]*
+**[Job 5:12](/bible/job/5#v12)**  *[[15:30](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=930s)]*
 
 > <sup>[12](/bible/job/5#v12)</sup> He disappointeth the devices of the crafty, so that their hands cannot perform their enterprise.
 
@@ -70,7 +70,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
     The Lord hath founded Zion, and the poor of his people shall trust in it.
 
 
-**[2 Thessalonians 1:3](/bible/2-thessalonians/1#v3)**  *[[19:43](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=1183s)]*
+**[2 Thessalonians 1:3](/bible/2-thessalonians/1#v3)**  *[[20:22](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=1222s)]*
 
 > <sup>[3](/bible/2-thessalonians/1#v3)</sup> We are bound to thank God always for you, brethren, as it is meet, because that your faith groweth exceedingly, and the charity of every one of you all toward each other aboundeth;
 
@@ -85,7 +85,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
     Your God will come with vengeance; he will come and save you.
 
 
-**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[26:17](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=1577s)]*
+**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[26:07](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=1567s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -106,7 +106,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
 
 *[[33:46](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=2026s)]* **In The News: A map lists every country the United States has bombed, and another video lists the leaders it removed: Maduro, Gaddafi, Saddam Hussein, Diem, Mossadegh, Árbenz and others.** — America is the most powerful villain on earth, the nation that made the earth to tremble.
 
-**[Isaiah 14:16](/bible/isaiah/14#v16)**  *[[37:26](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=2246s)]*
+**[Isaiah 14:16](/bible/isaiah/14#v16)**  *[[38:13](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=2293s)]*
 
 > <sup>[16](/bible/isaiah/14#v16)</sup> They that see thee shall narrowly look upon thee, and consider thee, saying, Is this the man that made the earth to tremble, that did shake kingdoms;
 
@@ -117,7 +117,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
 
 *[[41:50](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=2510s)]* **In The News: A map of US bases and the scale of the Venezuela raid, with 150 aircraft sent to seize Maduro in a few hours.** — The wicked says in his heart, I shall not be moved. No nation can stand against Babylon; only the Lord will bring it down.
 
-**[Psalms 10:2](/bible/psalms/10#v2)**  *[[43:50](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=2630s)]*
+**[Psalms 10:2](/bible/psalms/10#v2)**  *[[43:57](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=2637s)]*
 
 > <sup>[2](/bible/psalms/10#v2)</sup> The wicked in his pride doth persecute the poor: let them be taken in the devices that they have imagined.
 
@@ -128,7 +128,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
 
 *[[48:04](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=2884s)]* **In The News: Trump says the United States will take Greenland 'the easy way or the hard way,' and Greenlanders describe nightmares of ships arriving.** — He boasts of his heart's desire and blesses the covetous, as Psalm 10 says.
 
-**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[50:07](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=3007s)]*
+**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[50:10](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=3010s)]*
 
 > <sup>[1](/bible/ecclesiastes/4#v1)</sup> So I returned, and considered all the oppressions that are done under the sun: and behold the tears of such as were oppressed, and they had no comforter; and on the side of their oppressors there was power; but they had no comforter.
 
@@ -147,7 +147,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
     Why died I not from the womb?
 
 
-**[Psalms 124:1](/bible/psalms/124#v1)**  *[[55:21](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=3321s)]*
+**[Psalms 124:1](/bible/psalms/124#v1)**  *[[55:32](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=3332s)]*
 
 > <sup>[1](/bible/psalms/124#v1)</sup> If it had not been the Lord who was on our side, now may Israel say;
 
@@ -174,7 +174,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
     The waters where the whore sitteth are peoples, and multitudes, and nations.
 
 
-**[2 Peter 3:9](/bible/2-peter/3#v9)**  *[[1:06:56](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=4016s)]*
+**[2 Peter 3:9](/bible/2-peter/3#v9)**  *[[1:07:03](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=4023s)]*
 
 > <sup>[9](/bible/2-peter/3#v9)</sup> The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance.
 
@@ -195,7 +195,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
 
 *[[1:11:02](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=4262s)]* **In The News: A comedian's sketch mocking Christian apologists goes viral, and a TikTok comment attacks the brethren.** — The scoffers of the last days are here. Keep posting; the brethren watching will be reached.
 
-**[Acts 17:29](/bible/acts/17#v29)**  *[[1:14:33](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=4473s)]*
+**[Acts 17:29](/bible/acts/17#v29)**  *[[1:15:10](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=4510s)]*
 
 > <sup>[29](/bible/acts/17#v29)</sup> Forasmuch then as we are the offspring of God, we ought not to think that the Godhead is like unto gold, or silver, or stone, graven by art and man’s device.
 
@@ -210,7 +210,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
     Gather yourselves together; seek the Lord, all ye meek of the earth; it may be ye shall be hid in the day of the Lord's anger.
 
 
-**[Isaiah 19:18](/bible/isaiah/19#v18)**  *[[1:21:18](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=4878s)]*
+**[Isaiah 19:18](/bible/isaiah/19#v18)**  *[[1:21:13](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=4873s)]*
 
 > <sup>[18](/bible/isaiah/19#v18)</sup> In that day shall five cities in the land of Egypt speak the language of Canaan, and swear to the Lord of hosts; one shall be called, The city of destruction.
 
@@ -219,9 +219,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
 - They shall cry unto the Lord because of the oppressors, and he shall send them a saviour and a great one.
 
 
-*[[1:23:48](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=5028s)]* **In The News: Economist Jeffrey Sachs calls the United States the most lawless and dangerous country in the world, a report says Western envoys were shown evidence of Israeli agents inside Iran's protests, and a former congresswoman explains why Gaddafi was removed.** — America is the treacherous dealer of Isaiah 21, dealing through sanctions, the CIA, the Mossad and mercenaries.
+*[[1:21:13](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=4873s)]* **In The News: Economist Jeffrey Sachs calls the United States the most lawless and dangerous country in the world, a report says Western envoys were shown evidence of Israeli agents inside Iran's protests, and a former congresswoman explains why Gaddafi was removed.** — America is the treacherous dealer of Isaiah 21, dealing through sanctions, the CIA, the Mossad and mercenaries.
 
-**[Isaiah 21:2](/bible/isaiah/21#v2)**  *[[1:23:48](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=5028s)]*
+**[Isaiah 21:2](/bible/isaiah/21#v2)**  *[[1:23:20](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=5000s)]*
 
 > <sup>[2](/bible/isaiah/21#v2)</sup> A grievous vision is declared unto me; the treacherous dealer dealeth treacherously, and the spoiler spoileth. Go up, O Elam: besiege, O Media; all the sighing thereof have I made to cease.
 
@@ -238,7 +238,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
     The same counsel is taken against Babylon.
 
 
-**[Proverbs 21:1](/bible/proverbs/21#v1)**  *[[1:36:37](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=5797s)]*
+**[Proverbs 21:1](/bible/proverbs/21#v1)**  *[[1:37:04](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=5824s)]*
 
 > <sup>[1](/bible/proverbs/21#v1)</sup> The king’s heart is in the hand of the Lord, as the rivers of water: he turneth it whithersoever he will.
 
@@ -253,7 +253,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
     The most High ruleth in the kingdom of men, and giveth it to whomsoever he will.
 
 
-**[Isaiah 47:1](/bible/isaiah/47#v1)**  *[[1:39:16](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=5956s)]*
+**[Isaiah 47:1](/bible/isaiah/47#v1)**  *[[1:39:29](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=5969s)]*
 
 > <sup>[1](/bible/isaiah/47#v1)</sup> Come down, and sit in the dust, O virgin daughter of Babylon, sit on the ground: there is no throne, O daughter of the Chaldeans: for thou shalt no more be called tender and delicate.
 
@@ -272,7 +272,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
     The Lord shall punish the host of the high ones and the kings of the earth upon the earth.
 
 
-**[Jeremiah 47:1](/bible/jeremiah/47#v1)**  *[[1:49:55](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=6595s)]*
+**[Jeremiah 47:1](/bible/jeremiah/47#v1)**  *[[1:49:43](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=6583s)]*
 
 > <sup>[1](/bible/jeremiah/47#v1)</sup> The word of the Lord that came to Jeremiah the prophet against the Philistines, before that Pharaoh smote Gaza.
 
@@ -291,7 +291,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
     Woe unto the inhabitants of the sea coast; the word of the Lord is against you, O Canaan.
 
 
-**[Jeremiah 47:6](/bible/jeremiah/47#v6)**  *[[1:54:38](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=6878s)]*
+**[Jeremiah 47:6](/bible/jeremiah/47#v6)**  *[[1:55:00](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=6900s)]*
 
 > <sup>[6](/bible/jeremiah/47#v6)</sup> O thou sword of the Lord, how long will it be ere thou be quiet? put up thyself into thy scabbard, rest, and be still.
 
@@ -306,7 +306,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
     Deliver my soul from the wicked, which is thy sword.
 
 
-**[Jeremiah 50:1](/bible/jeremiah/50#v1)**  *[[1:58:49](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=7129s)]*
+**[Jeremiah 50:1](/bible/jeremiah/50#v1)**  *[[1:59:01](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=7141s)]*
 
 > <sup>[1](/bible/jeremiah/50#v1)</sup> The word that the Lord spake against Babylon and against the land of the Chaldeans by Jeremiah the prophet.
 
@@ -319,7 +319,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "repentance"]
     Proclaim ye this among the Gentiles; prepare war, wake up the mighty men; multitudes in the valley of decision.
 
 
-**[Revelation 18:4](/bible/revelation/18#v4)**  *[[2:02:38](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=7358s)]*
+**[Revelation 18:4](/bible/revelation/18#v4)**  *[[2:03:09](https://www.youtube.com/watch?v=sgeJEYu1ZEg&t=7389s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 

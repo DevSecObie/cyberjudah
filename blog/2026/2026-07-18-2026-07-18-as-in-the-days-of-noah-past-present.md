@@ -25,7 +25,7 @@ Happy Sabbath, y'all. Shout outs to the friends and shout outs to our frenemies 
 
 ## Scriptures Opened
 
-**[Ecclesiastes 1:4-11](/bible/ecclesiastes/1#v4)**  *[[9:10](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=550s)]*
+**[Ecclesiastes 1:4-11](/bible/ecclesiastes/1#v4)**  *[[9:40](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=580s)]*
 
 > <sup>[4](/bible/ecclesiastes/1#v4)</sup> One generation passeth away, and another generation cometh: but the earth abideth for ever.
 >
@@ -62,7 +62,7 @@ Happy Sabbath, y'all. Shout outs to the friends and shout outs to our frenemies 
 - Just like the wind, the sun, the moon, rivers have a flow, likewise man: we come and we go. Meaning you and I have been here before. Different cycles of life. That's why you call it deja vu: I remember this. Definition read in class: deja vu is the psychological sensation of having already experienced a current situation even though you know it's happening for the first time; the term translates literally from French as already seen.
 - Already seen, meaning you see it because you're already meant to be there. When you examine the prophecies, the prophets saw things that came to pass. When the prophets saw us going on slave ships, we had to live out what they saw. So when John saw America in flames, we have to live out what John already saw. We're catching up to the prophecies. That's why we have deja vu: because the things that's leading up to what John saw is already set in motion. You can't change it.
 
-**[2 Esdras 5:42](/bible/2-esdras/5#v42)**  *[[17:25](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=1045s)]*
+**[2 Esdras 5:42](/bible/2-esdras/5#v42)**  *[[17:11](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=1031s)]*
 
 > <sup>[42](/bible/2-esdras/5#v42)</sup> And he said unto me, I will liken my judgment unto a ring: like as there is no slackness of the last, even so there is no swiftness of the first.
 
@@ -70,7 +70,7 @@ Happy Sabbath, y'all. Shout outs to the friends and shout outs to our frenemies 
 - I'm just going to say it: America is a compilation of every captivity we've been in, from Egypt all the way to Rome. That's why America is the worst and the last, because America is an amalgamation of every captivity we've served from the beginning of our time as a nation until Rome, even until Spain, Portugal. America took all those ancient civilizations and merged them into itself.
 - America is young; America is 250 years old this year. That's very young. Persia goes back thousands of years. But America acquired a lot of power in very little time because America learned from the mistakes of all the other ancient fallen civilizations before it.
 
-**[Genesis 2:7, 21-24](/bible/genesis/2#v7)**  *[[17:25](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=1045s)]*
+**[Genesis 2:7, 21-24](/bible/genesis/2#v7)**  *[[19:43](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=1183s)]*
 
 > <sup>[7](/bible/genesis/2#v7)</sup> And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 >
@@ -173,7 +173,7 @@ AI research read in class (you got to use AI to fact check AI; you can't rely on
 - So what did Nimrod do? Nimrod built on top of the ruins of Cain's city. That was the older belief of the scholars of Assyria back then. Today that area where Nimrod built is called Warka, Iraq, southeast of Baghdad, not too far from Ur where Abraham was from.
 - When it says consensus view, that means modern scholarship. Real scholars will tell you the best books to have are the oldest ones, because they go back closer to that time. Modern scholars, a lot of them are secular or atheists, and they'll come behind those old scholars and go, they were wrong; that was their opinion; to remove any Bible validation whatsoever. But it is true: Cain did build in that area, and Nimrod built on top of that. That's where the evil was. That's why the Lord told Abraham to move from there, to leave there, cuz it was so evil.
 
-**[Matthew 19:27-28](/bible/matthew/19#v27)**  *[[38:07](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=2287s)]*  (Captain's addition)
+**[Matthew 19:27-28](/bible/matthew/19#v27)**  *[[39:19](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=2359s)]*  (Captain's addition)
 
 > <sup>[27](/bible/matthew/19#v27)</sup> Then answered Peter and said unto him, Behold, we have forsaken all, and followed thee; what shall we have therefore?
 >
@@ -182,7 +182,7 @@ AI research read in class (you got to use AI to fact check AI; you can't rely on
 - What the Deacon is going over is very heavy. It's also called a regeneration; meaning our spirit has been here before.
 - The Son of man is not sitting on his throne right now. He says, in the regeneration, when I come back and I'm on my throne on the earth, ye also shall sit upon twelve thrones, judging the twelve tribes of Israel. That right there is proving the disciples are not sitting on the throne right now; we are not judging the 12 tribes of Israel yet.
 
-**[John 8:44](/bible/john/8#v44)**  *[[50:31](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=3031s)]*
+**[John 8:44](/bible/john/8#v44)**  *[[50:59](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=3059s)]*
 
 > <sup>[44](/bible/john/8#v44)</sup> Ye are of your father the devil, and the lusts of your father ye will do. He was a murderer from the beginning, and abode not in the truth, because there is no truth in him. When he speaketh a lie, he speaketh of his own: for he is a liar, and the father of it.
 
@@ -197,7 +197,7 @@ AI research read in class (you got to use AI to fact check AI; you can't rely on
 
     Not as Cain, who was of that wicked one: Cain was Satan's baby, spiritually obviously. John is saying what Christ said in John 8:44. And wherefore slew he him? Because his own works were evil, and his brother's righteous. And he killed Abel savagely, by the way. It wasn't like he just cut his throat. It was very bad. I'mma show you how.
 
-**[Genesis 4:9 revisited: no accountability](/bible/genesis/4#v9)**  *[[54:37](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=3277s)]*
+**[Genesis 4:9 revisited: no accountability](/bible/genesis/4#v9)**  *[[55:26](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=3326s)]*
 
 > <sup>[9](/bible/genesis/4#v9)</sup> And the Lord said unto Cain, Where is Abel thy brother? And he said, I know not: Am I my brother’s keeper?
 
@@ -302,7 +302,7 @@ AI research read in class (you got to use AI to fact check AI; you can't rely on
 
 > <sup>[27](/bible/genesis/25#v27)</sup> And the boys grew: and Esau was a cunning hunter, a man of the field; and Jacob was a plain man, dwelling in tents.
 
-**[Genesis 27:39-45](/bible/genesis/27#v40)**  *[[1:20:15](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=4815s)]*
+**[Genesis 27:39-45](/bible/genesis/27#v40)**  *[[1:21:13](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=4873s)]*
 
 > <sup>[40](/bible/genesis/27#v40)</sup> And by thy sword shalt thou live, and shalt serve thy brother; and it shall come to pass when thou shalt have the dominion, that thou shalt break his yoke from off thy neck.
 >
@@ -351,7 +351,7 @@ AI research read in class (you got to use AI to fact check AI; you can't rely on
 >
 > <sup>[4](/bible/psalms/140#v4)</sup> Keep me, O Lord, from the hands of the wicked; preserve me from the violent man; who have purposed to overthrow my goings.
 
-**[Genesis 30:36-43](/bible/genesis/30#v36)**  *[[1:28:26](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=5306s)]*
+**[Genesis 30:36-43](/bible/genesis/30#v36)**  *[[1:30:48](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=5448s)]*
 
 > <sup>[36](/bible/genesis/30#v36)</sup> And he set three days’ journey betwixt himself and Jacob: and Jacob fed the rest of Laban’s flocks.
 >
@@ -385,7 +385,7 @@ AI research read in class (you got to use AI to fact check AI; you can't rely on
 
     This is Jacob talking: twenty years have I been with thee; that which was torn of beasts I brought not unto thee; I bare the loss of it. In the day the drought consumed me, and the frost by night. I served thee fourteen years for thy two daughters, and six years for thy cattle: and thou hast changed my wages ten times. Laban was a grimy dude, man. He did Jacob dirty: yo, man, you changed my wages, my paycheck is all low, I'm taking care of your cattle, you're doing me wrong over here.
 
-**[Genesis 5:3-32](/bible/genesis/5#v3)**  *[[1:32:28](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=5548s)]*
+**[Genesis 5:3-32](/bible/genesis/5#v3)**  *[[1:34:22](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=5662s)]*
 
 > <sup>[3](/bible/genesis/5#v3)</sup> And Adam lived an hundred and thirty years, and begat a son in his own likeness, after his image; and called his name Seth:
 >
@@ -468,7 +468,7 @@ AI research read in class (you got to use AI to fact check AI; you can't rely on
 
     This is Cain's kids: unto Enoch was born Irad, and Mehujael begat Methusael, and Methusael begat Lamech. So Cain had a son named Enoch, one named Methusael, and one named Lamech. Two is always: the left hand side of wickedness and the righteous side. Cain had his Lamech and his Enoch; Seth's line had its Lamech and its Enoch. Righteous Enoch, evil Enoch.
 
-**[Genesis 7:1-16](/bible/genesis/7#v1)**  *[[1:41:15](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=6075s)]*
+**[Genesis 7:1-16](/bible/genesis/7#v1)**  *[[1:41:58](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=6118s)]*
 
 > <sup>[1](/bible/genesis/7#v1)</sup> And the Lord said unto Noah, Come thou and all thy house into the ark; for thee have I seen righteous before me in this generation.
 
@@ -569,7 +569,7 @@ AI research read in class (you got to use AI to fact check AI; you can't rely on
 - Beware of all whoredom, my son, and chiefly take a wife of the seed of thy fathers: take a wife of your own kind. Do not marry outside your nation. And take not a strange woman to wife: don't marry a heathen woman, Tobias.
 - For we are the children of the prophets: Noah, Abraham, Isaac, and Jacob. Remember, my son, that our fathers from the beginning, even that they all married wives of their own kindred, including Noah. Noah didn't marry daughters of men; he married his own kind, a daughter of God, and his sons' wives are their own kind. Noah did not step outside of that. He did not do what the sons of God were doing, go out and mess with Cain's daughters. He was like, nah, I'mma keep the laws of God and marry my own.
 
-**[2 Esdras 3:5-11](/bible/2-esdras/3#v5)**  *[[1:58:43](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=7123s)]*
+**[2 Esdras 3:5-11](/bible/2-esdras/3#v5)**  *[[1:59:46](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=7186s)]*
 
 > <sup>[5](/bible/2-esdras/3#v5)</sup> And gavest a body unto Adam without soul, which was the workmanship of thine hands, and didst breathe into him the breath of life, and he was made living before thee.
 >
@@ -619,7 +619,7 @@ AI research read in class (you got to use AI to fact check AI; you can't rely on
 
 - Noah was found perfect and righteous; in the time of wrath he was taken in exchange for the world: therefore was he left as a remnant unto the earth, when the flood came. The Lord said, I'm going to destroy all the earth and just keep Noah alive and start all over again with him. Damn.
 
-**[Isaiah 54:8-10](/bible/isaiah/54#v8)**  *[[2:07:25](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=7645s)]*
+**[Isaiah 54:8-10](/bible/isaiah/54#v8)**  *[[2:09:41](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=7781s)]*
 
 - What does the flood of Noah represent? In a little wrath I hid my face from thee for a moment: the thee is Israel. I have wrath upon you, put you in captivity; even now we're in captivity. But with everlasting kindness will I have mercy on thee.
 
@@ -678,7 +678,7 @@ AI research read in class (you got to use AI to fact check AI; you can't rely on
 - The dream the Lord showed King Nebuchadnezzar regarding the empires to follow. Thou art this head of gold: that's Babylon. After thee shall arise another kingdom inferior to thee: the Medes joined with the Persians. And another third kingdom of brass: Greece. And the fourth kingdom shall be strong as iron: Rome. And whereas thou sawest the feet and toes, part of potters' clay, and part of iron, the kingdom shall be divided: that's America. But there shall be in it of the strength of the iron: Rome's power, military might.
 - Iron: remember what Cain specialized in? Brass and iron, weapons, war. Same thing. Nothing new under the sun.
 
-**[Revelation 13:1-14](/bible/revelation/13#v1)**  *[[2:15:45](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=8145s)]*
+**[Revelation 13:1-14](/bible/revelation/13#v1)**  *[[2:16:45](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=8205s)]*
 
 - This beast rising up out of the sea is the fourth beast; rather than ten toes, this beast has ten horns. It's the same exact beast, just given a different attribute. On the statue it's toes of feet; in Daniel 7 it's the fourth beast; in Esdras it's an eagle; in Revelation it's a dragon.
 
@@ -729,7 +729,7 @@ AI research read in class (you got to use AI to fact check AI; you can't rely on
 
 > <sup>[14](/bible/revelation/13#v14)</sup> And deceiveth them that dwell on the earth by the means of those miracles which he had power to do in the sight of the beast; saying to them that dwell on the earth, that they should make an image to the beast, which had the wound by a sword, and did live.
 
-**[2 Peter 3:1-7](/bible/2-peter/3#v1)**  *[[2:19:58](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=8398s)]*
+**[2 Peter 3:1-7](/bible/2-peter/3#v1)**  *[[2:22:24](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=8544s)]*
 
 > <sup>[1](/bible/2-peter/3#v1)</sup> This second epistle, beloved, I now write unto you; in both which I stir up your pure minds by way of remembrance:
 >
@@ -774,7 +774,7 @@ AI research read in class (you got to use AI to fact check AI; you can't rely on
 
     Come out of her, my people: out of Babylon. That ye be not partakers of her sins: whose sins do we not partake in? Edom's sins. The same way the sons of God should not partake in the daughters of men's sins back then that Noah was preaching to. It's the exact same thing all over again. And that ye receive not of her plagues: her plagues back then was water; her plagues now going to be fire. For her sins have reached unto heaven, and God hath remembered her iniquities: the Lord remembered Cain's too.
 
-**[2 Peter 3:8-14](/bible/2-peter/3#v8)**  *[[2:28:31](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=8911s)]*
+**[2 Peter 3:8-14](/bible/2-peter/3#v8)**  *[[2:29:25](https://www.youtube.com/watch?v=nwLjEGhd2oA&t=8965s)]*
 
 > <sup>[8](/bible/2-peter/3#v8)</sup> But, beloved, be not ignorant of this one thing, that one day is with the Lord as a thousand years, and a thousand years as one day.
 >

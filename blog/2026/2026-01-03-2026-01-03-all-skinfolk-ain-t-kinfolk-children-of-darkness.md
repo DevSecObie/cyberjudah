@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "betrayal"]
 
 ## Scriptures Opened
 
-**[Romans 9:3](/bible/romans/9#v3)**  *[[10:24](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=624s)]*
+**[Romans 9:3](/bible/romans/9#v3)**  *[[11:23](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=683s)]*
 
 > <sup>[3](/bible/romans/9#v3)</sup> For I could wish that myself were accursed from Christ for my brethren, my kinsmen according to the flesh:
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "betrayal"]
 - All skinfolk are not kinfolk. Many Israelites are heathen in spirit and will not make it.
 
 
-**[Ezra 4:1](/bible/ezra/4#v1)**  *[[12:40](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=760s)]*
+**[Ezra 4:1](/bible/ezra/4#v1)**  *[[12:54](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=774s)]*
 
 > <sup>[1](/bible/ezra/4#v1)</sup> Now when the adversaries of Judah and Benjamin heard that the children of the captivity builded the temple unto the Lord God of Israel;
 
@@ -47,7 +47,7 @@ tags: ["IUIC in the ClassRoom", "betrayal"]
 
 *[[22:11](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=1331s)]* **In The News: A film scene in which a Black businessman who wants to build his own community is told by the Italian families that they will take half.** — Whenever Israel tries to build for itself, Esau demands a share or destroys it, as with Seneca Village and Black Bottom.
 
-**[Nehemiah 2:10](/bible/nehemiah/2#v10)**  *[[32:34](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=1954s)]*
+**[Nehemiah 2:10](/bible/nehemiah/2#v10)**  *[[32:56](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=1976s)]*
 
 > <sup>[10](/bible/nehemiah/2#v10)</sup> When Sanballat the Horonite, and Tobiah the servant, the Ammonite, heard of it, it grieved them exceedingly that there was come a man to seek the welfare of the children of Israel.
 
@@ -56,9 +56,9 @@ tags: ["IUIC in the ClassRoom", "betrayal"]
 - Informants within have always destroyed movements, as when the Black Panthers let others in.
 
 
-*[[35:31](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=2131s)]* **In The News: A scene from Judas and the Black Messiah in which the FBI tells its informant that killing Fred Hampton works better than jailing him.** — The FBI neutralized movements through informants inside. The same spirit mocks Israel today.
+*[[35:25](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=2125s)]* **In The News: A scene from Judas and the Black Messiah in which the FBI tells its informant that killing Fred Hampton works better than jailing him.** — The FBI neutralized movements through informants inside. The same spirit mocks Israel today.
 
-**[Nehemiah 9:30](/bible/nehemiah/9#v30)**  *[[37:04](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=2224s)]*
+**[Nehemiah 9:30](/bible/nehemiah/9#v30)**  *[[37:17](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=2237s)]*
 
 > <sup>[30](/bible/nehemiah/9#v30)</sup> Yet many years didst thou forbear them, and testifiedst against them by thy spirit in thy prophets: yet would they not give ear: therefore gavest thou them into the hand of the people of the lands.
 
@@ -67,7 +67,7 @@ tags: ["IUIC in the ClassRoom", "betrayal"]
 - They have dominion over our bodies and cattle at their pleasure. Israel is the cause of its own condition.
 
 
-**[1 Maccabees 3:43](/bible/1-maccabees/3#v43)**  *[[44:23](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=2663s)]*
+**[1 Maccabees 3:43](/bible/1-maccabees/3#v43)**  *[[45:16](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=2716s)]*
 
 > <sup>[43](/bible/1-maccabees/3#v43)</sup> They said one to another, Let us restore the decayed fortune of our people, and let us fight for our people and the sanctuary.
 
@@ -82,21 +82,21 @@ tags: ["IUIC in the ClassRoom", "betrayal"]
 
 *[[48:52](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=2932s)]* **In The News: A film scene in which a house servant boasts that he eats the master's food and calls the field workers victims, and another in which white men say they must raise the smart Black man among them to neutralize his racial anger.** — Creature comforts turn Israelites into the enemy's tools. Except for his colour, he has become one of them.
 
-**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[48:52](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=2932s)]*
+**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[49:07](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=2947s)]*
 
 > <sup>[7](/bible/ecclesiastes/7#v7)</sup> Surely oppression maketh a wise man mad; and a gift destroyeth the heart.
 
 - Surely oppression maketh a wise man mad. The house servant is not mad, because he loves his comforts.
 
 
-**[Isaiah 28:15](/bible/isaiah/28#v15)**  *[[59:05](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=3545s)]*
+**[Isaiah 28:15](/bible/isaiah/28#v15)**  *[[59:37](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=3577s)]*
 
 > <sup>[15](/bible/isaiah/28#v15)</sup> Because ye have said, We have made a covenant with death, and with hell are we at agreement; when the overflowing scourge shall pass through, it shall not come unto us: for we have made lies our refuge, and under falsehood have we hid ourselves:
 
 - We have made a covenant with death, and with hell are we at agreement; when the overflowing scourge shall pass through, it shall not come unto us. They think their comforts will save them.
 
 
-**[Hosea 4:1](/bible/hosea/4#v1)**  *[[1:06:17](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=3977s)]*
+**[Hosea 4:1](/bible/hosea/4#v1)**  *[[1:06:47](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=4007s)]*
 
 > <sup>[1](/bible/hosea/4#v1)</sup> Hear the word of the Lord, ye children of Israel: for the Lord hath a controversy with the inhabitants of the land, because there is no truth, nor mercy, nor knowledge of God in the land.
 
@@ -113,14 +113,14 @@ tags: ["IUIC in the ClassRoom", "betrayal"]
     I will give it into the hands of the strangers for a prey, and to the wicked of the earth.
 
 
-**[Micah 2:8](/bible/micah/2#v8)**  *[[1:12:10](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=4330s)]*
+**[Micah 2:8](/bible/micah/2#v8)**  *[[1:12:40](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=4360s)]*
 
 > <sup>[8](/bible/micah/2#v8)</sup> Even of late my people is risen up as an enemy: ye pull off the robe with the garment from them that pass by securely as men averse from war.
 
 - Even of late my people is risen up as an enemy: ye pull off the robe with the garment from them that pass by securely. Israel robs Israel today as then.
 
 
-**[Nehemiah 6:10](/bible/nehemiah/6#v10)**  *[[1:13:06](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=4386s)]*
+**[Nehemiah 6:10](/bible/nehemiah/6#v10)**  *[[1:13:56](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=4436s)]*
 
 > <sup>[10](/bible/nehemiah/6#v10)</sup> Afterward I came unto the house of Shemaiah the son of Delaiah the son of Mehetabeel, who was shut up; and he said, Let us meet together in the house of God, within the temple, and let us shut the doors of the temple: for they will come to slay thee; yea, in the night will they come to slay thee.
 
@@ -129,7 +129,7 @@ tags: ["IUIC in the ClassRoom", "betrayal"]
 - Should such a man as I flee? Leaders will be targeted by brethren paid to defame them.
 
 
-**[Nehemiah 13:23](/bible/nehemiah/13#v23)**  *[[1:15:41](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=4541s)]*
+**[Nehemiah 13:23](/bible/nehemiah/13#v23)**  *[[1:16:06](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=4566s)]*
 
 > <sup>[23](/bible/nehemiah/13#v23)</sup> In those days also saw I Jews that had married wives of Ashdod, of Ammon, and of Moab:
 
@@ -138,7 +138,7 @@ tags: ["IUIC in the ClassRoom", "betrayal"]
 - Nehemiah contended with them and cleansed the priesthood from all strangers.
 
 
-**[2 Maccabees 4:1](/bible/2-maccabees/4#v1)**  *[[1:21:51](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=4911s)]*
+**[2 Maccabees 4:1](/bible/2-maccabees/4#v1)**  *[[1:22:33](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=4953s)]*
 
 > <sup>[1](/bible/2-maccabees/4#v1)</sup> This Simon now, of whom we spake afore, having been a betrayer of the money, and of his country, slandered Onias, as if he had terrified Heliodorus, and been the worker of these evils.
 
@@ -153,7 +153,7 @@ tags: ["IUIC in the ClassRoom", "betrayal"]
     Those with Simon were persuaded for money to let the enemy go, and Judas slew the traitors.
 
 
-**[John 8:31](/bible/john/8#v31)**  *[[1:32:12](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=5532s)]*
+**[John 8:31](/bible/john/8#v31)**  *[[1:31:55](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=5515s)]*
 
 > <sup>[31](/bible/john/8#v31)</sup> Then said Jesus to those Jews which believed on him, If ye continue in my word, then are ye my disciples indeed;
 
@@ -170,9 +170,9 @@ tags: ["IUIC in the ClassRoom", "betrayal"]
     We have no king but Caesar.
 
 
-*[[1:36:48](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=5808s)]* **In The News: A scene from 12 Years a Slave in which a captive who wanted to fight is killed while the others keep silent.** — The apologetics who defend the master are the same spirit today.
+*[[1:36:13](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=5773s)]* **In The News: A scene from 12 Years a Slave in which a captive who wanted to fight is killed while the others keep silent.** — The apologetics who defend the master are the same spirit today.
 
-**[Mark 3:6](/bible/mark/3#v6)**  *[[1:40:09](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=6009s)]*
+**[Mark 3:6](/bible/mark/3#v6)**  *[[1:40:14](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=6014s)]*
 
 > <sup>[6](/bible/mark/3#v6)</sup> And the Pharisees went forth, and straightway took counsel with the Herodians against him, how they might destroy him.
 
@@ -191,7 +191,7 @@ tags: ["IUIC in the ClassRoom", "betrayal"]
 
 *[[1:40:59](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=6059s)]* **In The News: An explainer on the Herodians, Jews who supported Herod and Roman rule for political stability.** — Today's Herodians are athletes, entertainers and content creators who side with the oppressor for money and mock Israel.
 
-**[Isaiah 29:9](/bible/isaiah/29#v9)**  *[[1:52:40](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=6760s)]*
+**[Isaiah 29:9](/bible/isaiah/29#v9)**  *[[1:52:58](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=6778s)]*
 
 > <sup>[9](/bible/isaiah/29#v9)</sup> Stay yourselves, and wonder; cry ye out, and cry: they are drunken, but not with wine; they stagger, but not with strong drink.
 
@@ -212,7 +212,7 @@ tags: ["IUIC in the ClassRoom", "betrayal"]
     They mocked the messengers of God and misused his prophets, till there was no remedy.
 
 
-**[Acts 7:51](/bible/acts/7#v51)**  *[[1:56:52](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=7012s)]*
+**[Acts 7:51](/bible/acts/7#v51)**  *[[1:56:56](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=7016s)]*
 
 > <sup>[51](/bible/acts/7#v51)</sup> Ye stiffnecked and uncircumcised in heart and ears, ye do always resist the Holy Ghost: as your fathers did, so do ye.
 
@@ -236,7 +236,7 @@ tags: ["IUIC in the ClassRoom", "betrayal"]
     God spared not the angels that sinned, but cast them down and delivered them into chains of darkness.
 
 
-**[Luke 16:14](/bible/luke/16#v14)**  *[[2:02:49](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=7369s)]*
+**[Luke 16:14](/bible/luke/16#v14)**  *[[2:02:48](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=7368s)]*
 
 > <sup>[14](/bible/luke/16#v14)</sup> And the Pharisees also, who were covetous, heard all these things: and they derided him.
 
@@ -249,7 +249,7 @@ tags: ["IUIC in the ClassRoom", "betrayal"]
     Bring my sons from far, and my daughters from the ends of the earth.
 
 
-**[Luke 20:9](/bible/luke/20#v9)**  *[[2:05:43](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=7543s)]*
+**[Luke 20:9](/bible/luke/20#v9)**  *[[2:06:38](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=7598s)]*
 
 > <sup>[9](/bible/luke/20#v9)</sup> Then began he to speak to the people this parable; A certain man planted a vineyard, and let it forth to husbandmen, and went into a far country for a long time.
 
@@ -281,7 +281,7 @@ tags: ["IUIC in the ClassRoom", "betrayal"]
 
 ## In Closing
 
-*[[2:18:07](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=8287s)]* Many of our people are called, but few will be chosen. Do not be a Herodian or a house servant; build with your own and be found in a wedding garment.
+*[[2:18:15](https://www.youtube.com/watch?v=v7JMsDMvuXw&t=8295s)]* Many of our people are called, but few will be chosen. Do not be a Herodian or a house servant; build with your own and be found in a wedding garment.
 
 ---
 

@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "pride", "repentance", "t
 
 ## Introduction
 
-*[[7:13](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=433s)]* A New Moon night class from a deacon on the seed, the tree and the fruit. Starting from the law against sowing a vineyard with divers seeds, the deacon uses Malcolm X's own explanation of why a movement grows only when the season of oppression makes minds fertile, then shows the same principle in Isaiah 30: affliction is the season in which God sends teachers and rain. The word of God is the seed, the teachers water it, God gives the increase, and every tree that grows from it is expected to bear the fruits of the Spirit. A fig tree with leaves and no fruit gets cut down.
+*[[0:00](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=0s)]* A New Moon night class from a deacon on the seed, the tree and the fruit. Starting from the law against sowing a vineyard with divers seeds, the deacon uses Malcolm X's own explanation of why a movement grows only when the season of oppression makes minds fertile, then shows the same principle in Isaiah 30: affliction is the season in which God sends teachers and rain. The word of God is the seed, the teachers water it, God gives the increase, and every tree that grows from it is expected to bear the fruits of the Spirit. A fig tree with leaves and no fruit gets cut down.
 
 ## Scriptures Opened
 
-**[2 Thessalonians 2:13](/bible/2-thessalonians/2#v13)**  *[[0:48](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=48s)]*
+**[2 Thessalonians 2:13](/bible/2-thessalonians/2#v13)**  *[[0:52](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=52s)]*
 
 > <sup>[13](/bible/2-thessalonians/2#v13)</sup> But we are bound to give thanks alway to God for you, brethren beloved of the Lord, because God hath from the beginning chosen you to salvation through sanctification of the Spirit and belief of the truth:
 
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "pride", "repentance", "t
     They went out from us, but they were not of us; for if they had been of us, they would no doubt have continued with us. This is a hospital; those who leave over an offence were never of us.
 
 
-**[Deuteronomy 22:9](/bible/deuteronomy/22#v9)**  *[[7:13](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=433s)]*
+**[Deuteronomy 22:9](/bible/deuteronomy/22#v9)**  *[[7:54](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=474s)]*
 
 > <sup>[9](/bible/deuteronomy/22#v9)</sup> Thou shalt not sow thy vineyard with divers seeds: lest the fruit of thy seed which thou hast sown, and the fruit of thy vineyard, be defiled.
 
@@ -55,9 +55,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "pride", "repentance", "t
     My son, keep the flower of thine age sound, and give not thy strength to strangers. When thou hast gotten a fruitful possession, sow it with thine own seed, trusting in the goodness of thy stock; so thy race shall be magnified, having the confidence of their good descent. A brother who gets money and marries a heathen gives his strength to strangers; sow among your own people and your race is magnified.
 
 
-*[[14:48](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=888s)]* **In The News: Malcolm X, asked why the Nation of Islam grew so fast after thirty-three years on Harlem street corners with nobody listening, answers that a seed stays beneath the soil until the season changes, and that political, social and economic conditions had made Black minds fertile for the seed that had been planted for decades.** — The Nation of Islam is idolatry, but the analogy holds: the seed only springs up in its season, and that season is oppression. The camp has taught in the street for years without yet seeing the abundance, and now Trump's America, the marching Nazis and the detentions are making our people's minds receptive.
+*[[14:56](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=896s)]* **In The News: Malcolm X, asked why the Nation of Islam grew so fast after thirty-three years on Harlem street corners with nobody listening, answers that a seed stays beneath the soil until the season changes, and that political, social and economic conditions had made Black minds fertile for the seed that had been planted for decades.** — The Nation of Islam is idolatry, but the analogy holds: the seed only springs up in its season, and that season is oppression. The camp has taught in the street for years without yet seeing the abundance, and now Trump's America, the marching Nazis and the detentions are making our people's minds receptive.
 
-**[1 Corinthians 4:9](/bible/1-corinthians/4#v9)**  *[[21:14](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=1274s)]*
+**[1 Corinthians 4:9](/bible/1-corinthians/4#v9)**  *[[22:31](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=1351s)]*
 
 > <sup>[9](/bible/1-corinthians/4#v9)</sup> For I think that God hath set forth us the apostles last, as it were appointed to death: for we are made a spectacle unto the world, and to angels, and to men.
 
@@ -66,7 +66,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "pride", "repentance", "t
 - Appointed to death: the apostles are here in the last days and will die doing this work, as Garvey and Malcolm X were killed.
 
 
-**[Isaiah 30:20-24](/bible/isaiah/30#v20)**  *[[25:00](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=1500s)]*
+**[Isaiah 30:20-24](/bible/isaiah/30#v20)**  *[[25:15](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=1515s)]*
 
 - Though the Lord give you the bread of adversity and the water of affliction, yet shall not thy teachers be removed into a corner any more. Everything Malcolm said is here: affliction is the season to plant, and God sends teachers during the affliction to explain why it is happening and to sow his word. Now, with rioting on every screen and children put in detention centers, is the best time to farm.
 
@@ -85,7 +85,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "pride", "repentance", "t
 > <sup>[24](/bible/isaiah/30#v24)</sup> The oxen likewise and the young asses that ear the ground shall eat clean provender, which hath been winnowed with the shovel and with the fan.
 
 
-**[Isaiah 55:10-13](/bible/isaiah/55#v10)**  *[[30:17](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=1817s)]*
+**[Isaiah 55:10-13](/bible/isaiah/55#v10)**  *[[31:13](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=1873s)]*
 
 > <sup>[10](/bible/isaiah/55#v10)</sup> For as the rain cometh down, and the snow from heaven, and returneth not thither, but watereth the earth, and maketh it bring forth and bud, that it may give seed to the sower, and bread to the eater:
 >
@@ -100,7 +100,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "pride", "repentance", "t
 - Ye shall go out with joy, and all the trees of the field shall clap their hands. The seed that was the word has become a tree, and that is us. Instead of the thorn, wicked brothers and sisters, shall come up the fir tree, and instead of the brier the myrtle, for an everlasting sign that shall not be cut off.
 
 
-**[Jeremiah 17:7-8](/bible/jeremiah/17#v7)**  *[[35:55](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=2155s)]*
+**[Jeremiah 17:7-8](/bible/jeremiah/17#v7)**  *[[35:58](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=2158s)]*
 
 > <sup>[7](/bible/jeremiah/17#v7)</sup> Blessed is the man that trusteth in the Lord, and whose hope the Lord is.
 >
@@ -111,7 +111,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "pride", "repentance", "t
 - She shall not see when heat cometh, but her leaf shall be green, and shall not cease from yielding fruit. Dry, withered leaves are the brothers and sisters who do not study and fall off. The fruit we yield is the fruit of the Spirit: love, joy, peace, brotherly kindness, patience.
 
 
-**[2 Esdras 8:41-44](/bible/2-esdras/8#v41)**  *[[37:46](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=2266s)]*
+**[2 Esdras 8:41-44](/bible/2-esdras/8#v41)**  *[[38:52](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=2332s)]*
 
 - As the husbandman soweth much seed upon the ground and planteth many trees, yet the thing that is sown good in his season cometh not up, neither doth all that is planted take root. The husbandman is the Most High and the seed is us. Every seed has its season, and some seeds only grow in harsh conditions, in affliction. Anyone who has planted knows some seeds take root and some do not.
 
@@ -138,7 +138,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "pride", "repentance", "t
 > <sup>[44](/bible/2-esdras/8#v44)</sup> Even so perisheth man also, which is formed with thy hands, and is called thine own image, because thou art like unto him, for whose sake thou hast made all things, and likened him unto the husbandman’s seed.
 
 
-**[Joel 2:23-29](/bible/joel/2#v23)**  *[[50:10](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=3010s)]*
+**[Joel 2:23-29](/bible/joel/2#v23)**  *[[50:48](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=3048s)]*
 
 > <sup>[23](/bible/joel/2#v23)</sup> Be glad then, ye children of Zion, and rejoice in the Lord your God: for he hath given you the former rain moderately, and he will cause to come down for you the rain, the former rain, and the latter rain in the first month.
 >
@@ -161,7 +161,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "pride", "repentance", "t
 - And it shall come to pass afterward that I will pour out my spirit upon all flesh, and your sons and daughters shall prophesy. That is what the rain is: the spirit of Christ poured on us, which Acts 2 records.
 
 
-**[Luke 8:4-8](/bible/luke/8#v4)**  *[[55:22](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=3322s)]*
+**[Luke 8:4-8](/bible/luke/8#v4)**  *[[56:06](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=3366s)]*
 
 > <sup>[4](/bible/luke/8#v4)</sup> And when much people were gathered together, and were come to him out of every city, he spake by a parable:
 >
@@ -182,7 +182,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "pride", "repentance", "t
 - Other fell on good ground and bare fruit an hundredfold: the fruits of the Spirit.
 
 
-**[1 Corinthians 3:5-8](/bible/1-corinthians/3#v5)**  *[[1:01:03](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=3663s)]*
+**[1 Corinthians 3:5-8](/bible/1-corinthians/3#v5)**  *[[1:01:42](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=3702s)]*
 
 > <sup>[5](/bible/1-corinthians/3#v5)</sup> Who then is Paul, and who is Apollos, but ministers by whom ye believed, even as the Lord gave to every man?
 >
@@ -199,7 +199,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "pride", "repentance", "t
 - God gives the increase, the fruit, but it is on you to study at home, cut out the thorns, and take root by believing this truth for yourself and not because of a friend. Neither is he that planteth any thing, neither he that watereth: the Most High can replace the teacher or the brother who woke you up, so nobody can be high-minded. He that planteth and he that watereth are one, and every man shall receive his own reward.
 
 
-**[Matthew 21:18-19](/bible/matthew/21#v18)**  *[[1:09:38](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=4178s)]*
+**[Matthew 21:18-19](/bible/matthew/21#v18)**  *[[1:10:10](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=4210s)]*
 
 > <sup>[18](/bible/matthew/21#v18)</sup> Now in the morning as he returned into the city, he hungered.
 >
@@ -208,7 +208,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "pride", "repentance", "t
 - Christ hungered, came to a fig tree in the way, found nothing on it but leaves, and said, Let no fruit grow on thee henceforward for ever; and presently the fig tree withered away. The tree is each of us. What sense is an olive tree bearing no olives? A tree with no fruit is good for nothing.
 
 
-**[Luke 13:6-9](/bible/luke/13#v6)**  *[[1:12:10](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=4330s)]*
+**[Luke 13:6-9](/bible/luke/13#v6)**  *[[1:12:39](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=4359s)]*
 
 > <sup>[6](/bible/luke/13#v6)</sup> He spake also this parable; A certain man had a fig tree planted in his vineyard; and he came and sought fruit thereon, and found none.
 >
@@ -225,7 +225,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "pride", "repentance", "t
 - If it bear fruit, well; and if not, then after that thou shalt cut it down. You do not know how long the Lord will be patient. He may be saying right now, next year I am getting rid of this brother, next month this sister.
 
 
-**[Galatians 5:22-23](/bible/galatians/5#v22)**  *[[1:17:46](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=4666s)]*
+**[Galatians 5:22-23](/bible/galatians/5#v22)**  *[[1:18:20](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=4700s)]*
 
 > <sup>[22](/bible/galatians/5#v22)</sup> But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith,
 >
@@ -250,7 +250,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "pride", "repentance", "t
     Add to your faith virtue, knowledge, temperance, patience, godliness, brotherly kindness, charity. Knowledge means learning to break the scriptures down, because the camp will not be on social media forever, and a brother who will not come around the deacons and bishops to learn will not last. If these things be in you and abound, ye shall be neither barren nor unfruitful; abound means they stay, because a brother of seven years with green leaves can be offended and stop bearing fruit. He that lacketh these things is blind and hath forgotten that he was purged from his old sins.
 
 
-**[Matthew 7:13-21](/bible/matthew/7#v13)**  *[[1:25:46](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=5146s)]*
+**[Matthew 7:13-21](/bible/matthew/7#v13)**  *[[1:26:11](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=5171s)]*
 
 > <sup>[13](/bible/matthew/7#v13)</sup> Enter ye in at the strait gate: for wide is the gate, and broad is the way, that leadeth to destruction, and many there be which go in thereat:
 >
@@ -277,7 +277,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "prayer", "pride", "repentance", "t
 - Every good tree bringeth forth good fruit, but a corrupt tree bringeth forth evil fruit; a brother who keeps doing evil and does not repent is a corrupt tree. Every tree that bringeth not forth good fruit is hewn down and cast into the fire, which is damnation. Examine yourself, and understand why the deacon keeps his distance from some who bring forth evil fruit unrepented. Not every one that saith Lord, Lord shall enter the kingdom.
 
 
-**[John 15:1-8](/bible/john/15#v1)**  *[[1:30:57](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=5457s)]*
+**[John 15:1-8](/bible/john/15#v1)**  *[[1:31:26](https://www.youtube.com/watch?v=6Pzne8A1Nww&t=5486s)]*
 
 > <sup>[1](/bible/john/15#v1)</sup> I am the true vine, and my Father is the husbandman.
 >

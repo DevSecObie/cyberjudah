@@ -23,7 +23,7 @@ Bishop set up the lesson: I was going through Acts 10 recently and there is some
 
 ## Scriptures Opened
 
-**[John 10:14-16](/bible/john/10#v14)**  *[[9:56](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=596s)]*
+**[John 10:14-16](/bible/john/10#v14)**  *[[10:01](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=601s)]*
 
 > <sup>[14](/bible/john/10#v14)</sup> I am the good shepherd, and know my sheep, and am known of mine.
 >
@@ -122,7 +122,7 @@ Bishop set up the lesson: I was going through Acts 10 recently and there is some
 
     Paul taught all the Jews which are among the Gentiles. We know from the text that the Jews were going to be dispersed among the Gentiles and live like Gentiles. The New Testament shows Paul going out to find the Jews scattered among the other nations, living like strangers and heathens, and bringing them back to God. The job was to raise up the twelve tribes of Israel again.
 
-**[Matthew 4:15](/bible/matthew/4#v15)**  *[[27:52](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=1672s)]*
+**[Matthew 4:15](/bible/matthew/4#v15)**  *[[27:56](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=1676s)]*
 
 > <sup>[15](/bible/matthew/4#v15)</sup> The land of Zabulon, and the land of Nephthalim, by the way of the sea, beyond Jordan, Galilee of the Gentiles;
 
@@ -134,7 +134,7 @@ Bishop set up the lesson: I was going through Acts 10 recently and there is some
 
     Galilee of the nations: so the nations also means the Gentiles. What we read in Matthew 4:15 was already recorded in the Old Testament. When the prophets spoke, they substantiated their points from this text.
 
-**[John 4:1-14](/bible/john/4#v1)**  *[[30:03](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=1803s)]*
+**[John 4:1-14](/bible/john/4#v1)**  *[[30:06](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=1806s)]*
 
 > <sup>[1](/bible/john/4#v1)</sup> When therefore the Lord knew how the Pharisees had heard that Jesus made and baptized more disciples than John,
 >
@@ -247,7 +247,7 @@ Bishop set up the lesson: I was going through Acts 10 recently and there is some
 
 > <sup>[23](/bible/john/4#v23)</sup> But the hour cometh, and now is, when the true worshippers shall worship the Father in spirit and in truth: for the Father seeketh such to worship him.
 
-**[Acts 11:1-19](/bible/acts/11#v1)**  *[[51:02](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=3062s)]*
+**[Acts 11:1-19](/bible/acts/11#v1)**  *[[51:07](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=3067s)]*
 
 - The apostles and brethren in Judea heard that the Gentiles, which were the Israelites that were scattered, had also received the word of God. When Peter came up to Jerusalem, they of the circumcision, the Jews of Judah, Benjamin, and Levi, contended with him: thou wentest in to men uncircumcised, and didst eat with them. You went and dealt with the heathen Gentiles, Israelites that were cut off. Peter, do you not remember Hosea 1? These are no longer God's people.
 
@@ -295,7 +295,7 @@ Bishop set up the lesson: I was going through Acts 10 recently and there is some
 >
 > <sup>[19](/bible/acts/11#v19)</sup> Now they which were scattered abroad upon the persecution that arose about Stephen travelled as far as Phenice, and Cyprus, and Antioch, preaching the word to none but unto the Jews only.
 
-**[Acts 10:1-8](/bible/acts/10#v1)**  *[[57:03](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=3423s)]*
+**[Acts 10:1-8](/bible/acts/10#v1)**  *[[57:06](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=3426s)]*
 
 > <sup>[1](/bible/acts/10#v1)</sup> There was a certain man in Cesarea called Cornelius, a centurion of the band called the Italian band,
 >
@@ -330,7 +330,7 @@ Bishop set up the lesson: I was going through Acts 10 recently and there is some
 
     Prayer is good with fasting and alms and righteousness. When you pray to God, if you combine it with alms and fasting, the prayers are heard before the Most High. That is exactly what we read of Cornelius in Acts 10:2 and 10:4.
 
-**[Acts 10:9-19](/bible/acts/10#v9)**  *[[1:01:42](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=3702s)]*
+**[Acts 10:9-19](/bible/acts/10#v9)**  *[[1:01:38](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=3698s)]*
 
 > <sup>[9](/bible/acts/10#v9)</sup> On the morrow, as they went on their journey, and drew nigh unto the city, Peter went up upon the housetop to pray about the sixth hour:
 >
@@ -363,7 +363,7 @@ Bishop set up the lesson: I was going through Acts 10 recently and there is some
 
     I have multiplied visions, and used similitudes, by the ministry of the prophets. A similitude shows you one thing, but it is really something else he is trying to explain. That is what Peter was pondering.
 
-**[Acts 10:21-28](/bible/acts/10#v21)**  *[[1:05:00](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=3900s)]*
+**[Acts 10:21-28](/bible/acts/10#v21)**  *[[1:05:03](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=3903s)]*
 
 > <sup>[21](/bible/acts/10#v21)</sup> Then Peter went down to the men which were sent unto him from Cornelius; and said, Behold, I am he whom ye seek: what is the cause wherefore ye are come?
 >
@@ -409,7 +409,7 @@ Bishop set up the lesson: I was going through Acts 10 recently and there is some
 
     There were dwelling at Jerusalem Jews, devout men, out of every nation under heaven, come together for the feast of Pentecost: devout Jews, devout like Cornelius, out of every nation. God is no respecter of persons; those that keep the commandments have a place of repentance.
 
-**[Acts 10:11-12, the vessel decoded](/bible/acts/10#v11)**  *[[1:09:10](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=4150s)]*
+**[Acts 10:11-12, the vessel decoded](/bible/acts/10#v11)**  *[[1:09:13](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=4153s)]*
 
 > <sup>[11](/bible/acts/10#v11)</sup> And saw heaven opened, and a certain vessel descending unto him, as it had been a great sheet knit at the four corners, and let down to the earth:
 >
@@ -481,7 +481,7 @@ Bishop set up the lesson: I was going through Acts 10 recently and there is some
 
     The same pattern: take the little book and eat it up; and thou must prophesy again before many peoples, and nations, and tongues, and kings. You have to eat, learn, and then you must go out and prophesy.
 
-**[Acts 10:14-15, common and unclean](/bible/acts/10#v14)**  *[[1:25:09](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=5109s)]*
+**[Acts 10:14-15, common and unclean](/bible/acts/10#v14)**  *[[1:25:13](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=5113s)]*
 
 > <sup>[14](/bible/acts/10#v14)</sup> But Peter said, Not so, Lord; for I have never eaten any thing that is common or unclean.
 >
@@ -500,7 +500,7 @@ Bishop set up the lesson: I was going through Acts 10 recently and there is some
 
     They will give thereof to the common harlots: common used again for evil. So when Peter said, I have never eaten anything common or unclean, he was saying, I have never dealt with sinners.
 
-**[Ezekiel 37:16-23](/bible/ezekiel/37#v16)**  *[[1:27:52](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=5272s)]*
+**[Ezekiel 37:16-23](/bible/ezekiel/37#v16)**  *[[1:29:23](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=5363s)]*
 
 > <sup>[16](/bible/ezekiel/37#v16)</sup> Moreover, thou son of man, take thee one stick, and write upon it, For Judah, and for the children of Israel his companions: then take another stick, and write upon it, For Joseph, the stick of Ephraim, and for all the house of Israel his companions:
 >
@@ -547,7 +547,7 @@ Bishop set up the lesson: I was going through Acts 10 recently and there is some
 
     Seeing ye have purified your souls in obeying the truth through the Spirit unto unfeigned love of the brethren, see that ye love one another with a pure heart fervently. Peter came back and taught it after he learned: we cannot have fake love for the brethren, because God already showed me; and when I was put to the test, I was influenced not to accept them. So now the message is: do not have feigned love for the brethren.
 
-**[Acts 2:1-17](/bible/acts/2#v1)**  *[[1:42:26](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=6146s)]*
+**[Acts 2:1-17](/bible/acts/2#v1)**  *[[1:42:36](https://www.youtube.com/watch?v=QjcvHQtrDrw&t=6156s)]*
 
 - When the day of Pentecost was fully come, they were all with one accord in one place. Suddenly there came a sound from heaven as of a rushing mighty wind, and they were all filled with the Holy Ghost, and began to speak with other tongues, other languages.
 

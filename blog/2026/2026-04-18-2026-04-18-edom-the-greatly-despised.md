@@ -25,7 +25,7 @@ This class is the companion to Captain Zephaniah's class Puerto Rico: The Flame 
 
 ## Scriptures Opened
 
-**[Genesis 25:19-26](/bible/genesis/25#v19)**  *[[9:27](https://www.youtube.com/watch?v=IyYFXp99olM&t=567s)]*
+**[Genesis 25:19-26](/bible/genesis/25#v19)**  *[[9:36](https://www.youtube.com/watch?v=IyYFXp99olM&t=576s)]*
 
 - Isaac entreated the Lord for his wife because she was barren, as all husbands should do: pray for your wives. The Lord was entreated of him, and Rebekah conceived.
 
@@ -51,7 +51,7 @@ This class is the companion to Captain Zephaniah's class Puerto Rico: The Flame 
 >
 > <sup>[26](/bible/genesis/25#v26)</sup> And after that came his brother out, and his hand took hold on Esau’s heel; and his name was called Jacob: and Isaac was threescore years old when she bare them.
 
-**[2 Esdras 6:7-10](/bible/2-esdras/6#v7)**  *[[13:10](https://www.youtube.com/watch?v=IyYFXp99olM&t=790s)]*
+**[2 Esdras 6:7-10](/bible/2-esdras/6#v7)**  *[[13:28](https://www.youtube.com/watch?v=IyYFXp99olM&t=808s)]*
 
 > <sup>[7](/bible/2-esdras/6#v7)</sup> Then answered I and said, What shall be the parting asunder of the times? or when shall be the end of the first, and the beginning of it that followeth?
 >
@@ -131,7 +131,7 @@ Reading from *Modern Judaism*, 1830  *[[19:20](https://www.youtube.com/watch?v=I
 
 - Esau said, behold, I am at the point to die: and what profit shall this birthright do to me? He swore and sold his birthright unto Jacob for bread and pottage of lentils. Thus Esau despised his birthright. It was not taken; he sold it.
 
-**[Genesis 27:1-29](/bible/genesis/27#v1)**  *[[23:51](https://www.youtube.com/watch?v=IyYFXp99olM&t=1431s)]*
+**[Genesis 27:1-29](/bible/genesis/27#v1)**  *[[23:54](https://www.youtube.com/watch?v=IyYFXp99olM&t=1434s)]*
 
 > <sup>[1](/bible/genesis/27#v1)</sup> And it came to pass, that when Isaac was old, and his eyes were dim, so that he could not see, he called Esau his eldest son, and said unto him, My son: and he said unto him, Behold, here am I.
 >
@@ -198,7 +198,7 @@ Reading from *Modern Judaism*, 1830  *[[19:20](https://www.youtube.com/watch?v=I
 - Here the prophecy goes according to what God wanted. How is the elder going to serve the younger if the elder gets all of the blessings? The Lord let Isaac's eyes go dim so he could not discern, and Rebekah put the younger in to receive the elder's blessing: God give thee of the dew of heaven, and the fatness of the earth, and plenty of corn and wine. Let people serve thee, and nations bow down to thee. Be lord over thy brethren. Cursed be every one that curseth thee, and blessed be he that blesseth thee.
 - All of us have this blessing, but our blessing does not come into fruition until the appointed time.
 
-**[Genesis 27:30-41](/bible/genesis/27#v30)**  *[[33:42](https://www.youtube.com/watch?v=IyYFXp99olM&t=2022s)]*
+**[Genesis 27:30-41](/bible/genesis/27#v30)**  *[[33:40](https://www.youtube.com/watch?v=IyYFXp99olM&t=2020s)]*
 
 - Esau came in from his hunting, and Isaac trembled very exceedingly: who? Where is he that hath taken venison? I have eaten of all before thou camest, and have blessed him; yea, and he shall be blessed. Whatever I told that man, he is going to get blessed.
 
@@ -236,7 +236,7 @@ Reading from *Modern Judaism*, 1830  *[[19:20](https://www.youtube.com/watch?v=I
 >
 > <sup>[41](/bible/genesis/27#v41)</sup> And Esau hated Jacob because of the blessing wherewith his father blessed him: and Esau said in his heart, The days of mourning for my father are at hand; then will I slay my brother Jacob.
 
-**[Hebrews 12:15-17](/bible/hebrews/12#v15)**  *[[37:42](https://www.youtube.com/watch?v=IyYFXp99olM&t=2262s)]*
+**[Hebrews 12:15-17](/bible/hebrews/12#v15)**  *[[38:00](https://www.youtube.com/watch?v=IyYFXp99olM&t=2280s)]*
 
 - How can a man fail of the grace of God? When God says something and you refuse to do it. Esau despised his birthright; that is when you fall from the grace of God.
 
@@ -250,7 +250,7 @@ Reading from *Modern Judaism*, 1830  *[[19:20](https://www.youtube.com/watch?v=I
 >
 > <sup>[17](/bible/hebrews/12#v17)</sup> For ye know how that afterward, when he would have inherited the blessing, he was rejected: for he found no place of repentance, though he sought it carefully with tears.
 
-**[Genesis 36:1](/bible/genesis/36#v1)**  *[[44:36](https://www.youtube.com/watch?v=IyYFXp99olM&t=2676s)]*
+**[Genesis 36:1](/bible/genesis/36#v1)**  *[[44:43](https://www.youtube.com/watch?v=IyYFXp99olM&t=2683s)]*
 
 > <sup>[1](/bible/genesis/36#v1)</sup> Now these are the generations of Esau, who is Edom.
 
@@ -258,7 +258,7 @@ Reading from *Modern Judaism*, 1830  *[[19:20](https://www.youtube.com/watch?v=I
 
 <div class="reading">
 
-Reading from a web page on Edom  *[[44:54](https://www.youtube.com/watch?v=IyYFXp99olM&t=2694s)]*
+Reading from a web page on Edom  *[[45:02](https://www.youtube.com/watch?v=IyYFXp99olM&t=2702s)]*
 
 > Edom was an ancient kingdom that stretched across the area in the south of present-day Israel, Jordan, and Palestine.
 
@@ -272,7 +272,7 @@ Reading from a web page on Edom  *[[44:54](https://www.youtube.com/watch?v=IyYFX
 
 </div>
 
-**[2 Esdras 3:12-16](/bible/2-esdras/3#v12)**  *[[46:33](https://www.youtube.com/watch?v=IyYFXp99olM&t=2793s)]*
+**[2 Esdras 3:12-16](/bible/2-esdras/3#v12)**  *[[46:39](https://www.youtube.com/watch?v=IyYFXp99olM&t=2799s)]*
 
 > <sup>[12](/bible/2-esdras/3#v12)</sup> And it happened, that when they that dwelt upon the earth began to multiply, and had gotten them many children, and were a great people, they began again to be more ungodly than the first.
 >
@@ -288,7 +288,7 @@ Reading from a web page on Edom  *[[44:54](https://www.youtube.com/watch?v=IyYFX
 - Thou didst choose thee a man from among them, whose name was Abraham; him thou lovedst, and unto him only thou showedst thy will, and madest an everlasting covenant with him, promising that thou wouldest never forsake his seed. He was a friend of God.
 - And unto him thou gavest Isaac, and unto Isaac also thou gavest Jacob and Esau. As for Jacob, thou didst choose him to thee, and put by Esau: and so Jacob became a great multitude. That is us. God chose Jacob; the younger one is the stronger one, and the elder shall serve him. It was all prophesied.
 
-**[Romans 9:9-13](/bible/romans/9#v9)**  *[[48:47](https://www.youtube.com/watch?v=IyYFXp99olM&t=2927s)]*
+**[Romans 9:9-13](/bible/romans/9#v9)**  *[[48:50](https://www.youtube.com/watch?v=IyYFXp99olM&t=2930s)]*
 
 > <sup>[9](/bible/romans/9#v9)</sup> For this is the word of promise, At this time will I come, and Sara shall have a son.
 >
@@ -308,7 +308,7 @@ Reading from a web page on Edom  *[[44:54](https://www.youtube.com/watch?v=IyYFX
 
 > <sup>[13](/bible/romans/9#v13)</sup> As it is written, Jacob have I loved, but Esau have I hated.
 
-**[Malachi 1:2-4](/bible/malachi/1#v2)**  *[[51:19](https://www.youtube.com/watch?v=IyYFXp99olM&t=3079s)]*
+**[Malachi 1:2-4](/bible/malachi/1#v2)**  *[[51:22](https://www.youtube.com/watch?v=IyYFXp99olM&t=3082s)]*
 
 - I have loved you, saith the Lord. Yet ye say, wherein hast thou loved us? That is us right now: police brutality, ICE, what is going on in Sudan, the Jones Act in Puerto Rico and the massacres in Ponce and Utuado, the atrocities in the Congo under Belgium, Shark Island in Namibia, and now the trafficking scandals of our day. How does God love us with all this garbage happening around us?
 
@@ -326,7 +326,7 @@ Reading from a web page on Edom  *[[44:54](https://www.youtube.com/watch?v=IyYFX
 
 - They shall build, but I will throw down; and they shall call them the border of wickedness, and the people against whom the Lord hath indignation for ever.
 
-**[Obadiah 1:1-2](/bible/obadiah/1#v1)**  *[[57:20](https://www.youtube.com/watch?v=IyYFXp99olM&t=3440s)]*
+**[Obadiah 1:1-2](/bible/obadiah/1#v1)**  *[[57:33](https://www.youtube.com/watch?v=IyYFXp99olM&t=3453s)]*
 
 > <sup>[1](/bible/obadiah/1#v1)</sup> The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.
 
@@ -370,7 +370,7 @@ Reading from Afro Legends, on *Dum Diversas* of the Vatican and the organization
 
 - The bull Romanus Pontifex came right after Dum Diversas and amplified it: the same language, to reduce their persons to perpetual slavery.
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:05:56](https://www.youtube.com/watch?v=IyYFXp99olM&t=3956s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:06:01](https://www.youtube.com/watch?v=IyYFXp99olM&t=3961s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -440,7 +440,7 @@ Reading from Russian propaganda posters, with their Google translations  *[[1:14
 
 </div>
 
-**[Obadiah 1:3](/bible/obadiah/1#v3)**  *[[1:23:55](https://www.youtube.com/watch?v=IyYFXp99olM&t=5035s)]*
+**[Obadiah 1:3](/bible/obadiah/1#v3)**  *[[1:23:57](https://www.youtube.com/watch?v=IyYFXp99olM&t=5037s)]*
 
 > <sup>[3](/bible/obadiah/1#v3)</sup> The pride of thine heart hath deceived thee, thou that dwellest in the clefts of the rock, whose habitation is high; that saith in his heart, Who shall bring me down to the ground?
 
@@ -549,7 +549,7 @@ Reading from an image on J. Edgar Hoover and black unity  *[[1:45:29](https://ww
 
 </div>
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:46:26](https://www.youtube.com/watch?v=IyYFXp99olM&t=6386s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:46:31](https://www.youtube.com/watch?v=IyYFXp99olM&t=6391s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -576,7 +576,7 @@ Reading from an *Atlanta Black Star* article on the Greensboro Four  *[[1:48:26]
 
 <div class="reading">
 
-Reading from Huey Newton, on black and Latino unity  *[[1:52:20](https://www.youtube.com/watch?v=IyYFXp99olM&t=6740s)]*
+Reading from Huey Newton, on black and Latino unity  *[[1:52:24](https://www.youtube.com/watch?v=IyYFXp99olM&t=6744s)]*
 
 > The oppressor must be harassed until his doom. He must have no peace by day or by night. The enslaved have always outnumbered the enslavers. The power of the oppressor rests upon the submission of the people.
 
@@ -584,7 +584,7 @@ Reading from Huey Newton, on black and Latino unity  *[[1:52:20](https://www.you
 
 </div>
 
-**[Obadiah 1:4-6](/bible/obadiah/1#v4)**  *[[1:53:21](https://www.youtube.com/watch?v=IyYFXp99olM&t=6801s)]*
+**[Obadiah 1:4-6](/bible/obadiah/1#v4)**  *[[1:53:22](https://www.youtube.com/watch?v=IyYFXp99olM&t=6802s)]*
 
 > <sup>[4](/bible/obadiah/1#v4)</sup> Though thou exalt thyself as the eagle, and though thou set thy nest among the stars, thence will I bring thee down, saith the Lord.
 >
@@ -597,7 +597,7 @@ Reading from Huey Newton, on black and Latino unity  *[[1:52:20](https://www.you
 - If thieves came to thee, would they not have stolen till they had enough? People who steal, steal until they have enough. Esau is greatly despised because they continue to steal and steal and steal. If the grapegatherers came, would they not leave some grapes? The law says leave grapes at the edges of the field for the poor.
 - How are the things of Esau searched out! How are his hidden things sought up! We are going to find out; the class goes back through the decades.
 
-**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:56:45](https://www.youtube.com/watch?v=IyYFXp99olM&t=7005s)]*
+**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:56:47](https://www.youtube.com/watch?v=IyYFXp99olM&t=7007s)]*
 
 > <sup>[48](/bible/1-maccabees/3#v48)</sup> And laid open the book of the law, wherein the heathen had sought to paint the likeness of their images.
 
@@ -643,7 +643,7 @@ Reading from a web page on Friar Alonso de Ojeda and the Inquisition in Seville 
 
 - The early church was of the Israelites; when Rome, Edom, came into power, they took it over, ran the Renaissance, and changed the Sabbath to Sunday.
 
-**[Daniel 7:25](/bible/daniel/7#v25)**  *[[2:05:28](https://www.youtube.com/watch?v=IyYFXp99olM&t=7528s)]*
+**[Daniel 7:25](/bible/daniel/7#v25)**  *[[2:05:32](https://www.youtube.com/watch?v=IyYFXp99olM&t=7532s)]*
 
 > <sup>[25](/bible/daniel/7#v25)</sup> And he shall speak great words against the most High, and shall wear out the saints of the most High, and think to change times and laws: and they shall be given into his hand until a time and times and the dividing of time.
 
@@ -653,13 +653,13 @@ Reading from a web page on Friar Alonso de Ojeda and the Inquisition in Seville 
 - And they shall be given into his hand until a time and times and the dividing of time: that is what Esau has been given, and his time is coming to an end. At the end of that is the heel and the hand, the beginning of the kingdom.
 - The film's own line: centuries of persecution and torture, the abuses of the Inquisition, all started by the friar and done in the name of God, by the devil. They put the truth in a horror movie so you would disavow it, but we pause and look it up: Dum Diversas, Romanus Pontifex, the slavery they did. Hollywood knows the truth.
 
-**[Psalms 64:8](/bible/psalms/64#v8)**  *[[2:11:21](https://www.youtube.com/watch?v=IyYFXp99olM&t=7881s)]*
+**[Psalms 64:8](/bible/psalms/64#v8)**  *[[2:11:24](https://www.youtube.com/watch?v=IyYFXp99olM&t=7884s)]*
 
 > <sup>[8](/bible/psalms/64#v8)</sup> So they shall make their own tongue to fall upon themselves: all that see them shall flee away.
 
 - So they shall make their own tongue to fall upon themselves: all that see them shall flee away. They wrote everything down with the expectation that we would never learn to read. Now we know how to read.
 
-**[Isaiah 23:1-8](/bible/isaiah/23#v1)**  *[[2:11:55](https://www.youtube.com/watch?v=IyYFXp99olM&t=7915s)]*
+**[Isaiah 23:1-8](/bible/isaiah/23#v1)**  *[[2:11:57](https://www.youtube.com/watch?v=IyYFXp99olM&t=7917s)]*
 
 > <sup>[1](/bible/isaiah/23#v1)</sup> The burden of Tyre. Howl, ye ships of Tarshish; for it is laid waste, so that there is no house, no entering in: from the land of Chittim it is revealed to them.
 
@@ -683,7 +683,7 @@ Reading from a web page on Friar Alonso de Ojeda and the Inquisition in Seville 
 
 - Video played from a mission field report: sitting on the ruins of a synagogue built in 1685, the first completed synagogue built in the Americas, beside a coffee plantation where our northern and southern kingdom brothers were enslaved, and a cemetery where our people were buried after being worked to death. The traffickers were counted the honorable of the earth.
 
-**[Ezekiel 28:1-5](/bible/ezekiel/28#v1)**  *[[2:15:08](https://www.youtube.com/watch?v=IyYFXp99olM&t=8108s)]*
+**[Ezekiel 28:1-5](/bible/ezekiel/28#v1)**  *[[2:15:10](https://www.youtube.com/watch?v=IyYFXp99olM&t=8110s)]*
 
 > <sup>[1](/bible/ezekiel/28#v1)</sup> The word of the Lord came again unto me, saying,
 >
@@ -751,7 +751,7 @@ Reading from the SPLC mission statement  *[[2:28:36](https://www.youtube.com/wat
 
 - News video played in class: a grand jury in the Middle District of Alabama returned an eleven count indictment charging the Southern Poverty Law Center with wire fraud, bank fraud, and conspiracy to commit money laundering, alleging that between 2014 and 2023 it paid at least three million dollars to individuals affiliated with Klan and other hate organizations, not dismantling those groups but manufacturing the extremism it purports to oppose by paying sources to stoke racial hatred. Whatever was done against us, the Lord flipped the script.
 
-**[Obadiah 1:19-21](/bible/obadiah/1#v19)**  *[[2:31:16](https://www.youtube.com/watch?v=IyYFXp99olM&t=9076s)]*
+**[Obadiah 1:19-21](/bible/obadiah/1#v19)**  *[[2:31:23](https://www.youtube.com/watch?v=IyYFXp99olM&t=9083s)]*
 
 > <sup>[19](/bible/obadiah/1#v19)</sup> And they of the south shall possess the mount of Esau; and they of the plain the Philistines: and they shall possess the fields of Ephraim, and the fields of Samaria: and Benjamin shall possess Gilead.
 >

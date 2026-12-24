@@ -31,7 +31,7 @@ We're just going to open one book. Shout out to Captain Lemuel who showed me thi
 
 <div class="reading">
 
-Reading from *The Jewish Mystique* by Ernest van den Haag · read by Officer Nick  *[[17:18](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=1038s)]*
+Reading from *The Jewish Mystique* by Ernest van den Haag · read by Officer Nick  *[[17:37](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=1057s)]*
 
 > Negroes lacked all of these intangible but immensely important advantages. They did not share a common language, religion, history, or culture. They had no literature, no record of their own past,
 
@@ -71,7 +71,7 @@ Reading from *The Jewish Mystique* by Ernest van den Haag · read by Officer Nic
 
 </div>
 
-**[Job 20:12-13](/bible/job/20#v12)**  *[[21:17](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=1277s)]*
+**[Job 20:12-13](/bible/job/20#v12)**  *[[22:15](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=1335s)]*
 
 > <sup>[12](/bible/job/20#v12)</sup> Though wickedness be sweet in his mouth, though he hide it under his tongue;
 >
@@ -152,7 +152,7 @@ Reading from an on-screen definition of replacement theology  *[[41:58](https://
 
 </div>
 
-**[2 Peter 3:15-16](/bible/2-peter/3#v15)**  *[[43:14](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=2594s)]*
+**[2 Peter 3:15-16](/bible/2-peter/3#v15)**  *[[43:30](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=2610s)]*
 
 > <sup>[15](/bible/2-peter/3#v15)</sup> And account that the longsuffering of our Lord is salvation; even as our beloved brother Paul also according to the wisdom given unto him hath written unto you;
 >
@@ -161,7 +161,7 @@ Reading from an on-screen definition of replacement theology  *[[41:58](https://
 - Peter is addressing Paul's writings; Peter had to read all the letters that Paul wrote. Some things hard to be understood: the Most High had him write it difficult for a reason. Which they that are unlearned and unstable wrest: meaning you struggle, you wrestle with the writings, as they do also the other scriptures, the Old Testament scriptures, unto their own destruction.
 - This is why it made it easier today: they said all the prophecies in the Old Testament about Israel, that's really about the Christian church today. And you have black people and Latino people that will believe that BS, those lies.
 
-**[Jeremiah 31:31-37](/bible/jeremiah/31#v31)**  *[[44:18](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=2658s)]*
+**[Jeremiah 31:31-37](/bible/jeremiah/31#v31)**  *[[44:43](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=2683s)]*
 
 - Behold, the days come that I will make a new covenant with the house of Israel and with the house of Judah: cuz there was a split; that's why he separates us like that. Not according to the covenant that I made with their fathers: that was the old covenant, animal sacrifice. Because the 12 tribes, we're the bride; God is the husband.
 
@@ -284,7 +284,7 @@ Reading from an on-screen definition of replacement theology  *[[41:58](https://
 >
 > <sup>[7](/bible/ephesians/1#v7)</sup> In whom we have redemption through his blood, the forgiveness of sins, according to the riches of his grace;
 
-**[Romans 11:1-6, 26](/bible/romans/11#v1)**  *[[1:02:44](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=3764s)]*
+**[Romans 11:1-6, 26](/bible/romans/11#v1)**  *[[1:04:50](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=3890s)]*
 
 > <sup>[1](/bible/romans/11#v1)</sup> I say then, Hath God cast away his people? God forbid. For I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin.
 >
@@ -405,7 +405,7 @@ Reading from an on-screen definition of replacement theology  *[[41:58](https://
 >
 > <sup>[10](/bible/amos/8#v10)</sup> And I will turn your feasts into mourning, and all your songs into lamentation; and I will bring up sackcloth upon all loins, and baldness upon every head; and I will make it as the mourning of an only son, and the end thereof as a bitter day.
 
-**[Amos 9:8-11](/bible/amos/9#v8)**  *[[1:19:09](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=4749s)]*
+**[Amos 9:8-11](/bible/amos/9#v8)**  *[[1:20:43](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=4843s)]*
 
 - Now he calls us the sinful kingdom. I know brothers be bringing this out for America; let's talk about wicked Israel. Saving that I will not utterly destroy the house of Jacob: although I'm going to wipe y'all out, I'm not going to destroy all the Israelites. The northern kingdom would be taken out the land; the southern kingdom would be taken out the land.
 
@@ -427,7 +427,7 @@ Reading from an on-screen definition of replacement theology  *[[41:58](https://
 >
 > <sup>[11](/bible/amos/9#v11)</sup> In that day will I raise up the tabernacle of David that is fallen, and close up the breaches thereof; and I will raise up his ruins, and I will build it as in the days of old:
 
-**[1 Kings 11:9-13, 27-31](/bible/1-kings/11#v9)**  *[[1:23:25](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=5005s)]*
+**[1 Kings 11:9-13, 27-31](/bible/1-kings/11#v9)**  *[[1:25:23](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=5123s)]*
 
 > <sup>[9](/bible/1-kings/11#v9)</sup> And the Lord was angry with Solomon, because his heart was turned from the Lord God of Israel, which had appeared unto him twice,
 >
@@ -649,7 +649,7 @@ Reading from an on-screen definition of replacement theology  *[[41:58](https://
 
 <div class="reading">
 
-Reading from an on-screen entry on Arzareth by Morris Jastrow Jr. and Kaufmann Kohler  *[[2:04:57](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=7497s)]*
+Reading from an on-screen entry on Arzareth by Morris Jastrow Jr. and Kaufmann Kohler  *[[2:05:00](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=7500s)]*
 
 > The name of the land beyond the great river, far away from the habitation of man, in which the ten tribes of Israel will dwell, observing the laws of Moses until the time of restoration, according to 2 Esdras 13:45. Columbus identified America with this land.
 >
@@ -696,7 +696,7 @@ Reading from an on-screen entry on Arzareth by Morris Jastrow Jr. and Kaufmann K
 
     Here's a prophecy: the Lord also shall save the tents of Judah first. So when Christ came, he wasn't going, hey, I'm just gathering all Israel. He said, no, I got to start with Judah, and then the rest of them come later on.
 
-**[John 4:1-26, 39-42](/bible/john/4#v1)**  *[[2:09:39](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=7779s)]*
+**[John 4:1-26, 39-42](/bible/john/4#v1)**  *[[2:12:00](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=7920s)]*
 
 > <sup>[9](/bible/john/4#v9)</sup> Then saith the woman of Samaria unto him, How is it that thou, being a Jew, askest drink of me, which am a woman of Samaria? for the Jews have no dealings with the Samaritans.
 >
@@ -839,7 +839,7 @@ Reading from an on-screen entry on Arzareth by Morris Jastrow Jr. and Kaufmann K
 >
 > <sup>[36](/bible/acts/10#v36)</sup> The word which God sent unto the children of Israel, preaching peace by Jesus Christ: (he is Lord of all:)
 
-**[Acts 13:45-47](/bible/acts/13#v45)**  *[[2:34:29](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=9269s)]*
+**[Acts 13:45-47](/bible/acts/13#v45)**  *[[2:34:58](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=9298s)]*
 
 > <sup>[45](/bible/acts/13#v45)</sup> But when the Jews saw the multitudes, they were filled with envy, and spake against those things which were spoken by Paul, contradicting and blaspheming.
 >
@@ -867,7 +867,7 @@ Reading from an on-screen entry on Arzareth by Morris Jastrow Jr. and Kaufmann K
 
 <div class="reading">
 
-Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew History* by Allen H. Godbey, PhD (1930, Duke University)  *[[2:42:29](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=9749s)]*
+Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew History* by Allen H. Godbey, PhD (1930, Duke University)  *[[2:42:50](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=9770s)]*
 
 > These facts have a peculiar significance when the presence of Judaism among American negroes is to be considered. Hundreds of thousands of slaves were brought to America from this western Africa during the days of the traffic beginning nearly 400 years ago. How much more of Judaism survived amongst West African Negroes in that earlier time? As persecuted communities, they were rather more in danger than other negroes of being raided by war parties and sold as slaves. It may be considered certain that many partially Judaized Negroes were among the slaves brought to America.
 
@@ -894,7 +894,7 @@ Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew Histo
 - That they do not magnify themselves against Judah: I'm going to tell you. Y'all probably remember the brother that was here, Archangel: Ephraim. He gathered all the Ephraimites that was here in the school and started his own little camp. Where they at today? And now you got Cornelius in LA: we going to have an all Mexican camp. It's like, what the hell? And what's crazy: when Archangel gathered them, he started speaking evil against us, who helped his wife, helped his family when he was down and out.
 - That's why the scripture says the envy of Judah and Ephraim, it's going to depart. You got northern kingdom that hate Judah's guts, so they'll sit amongst us and they'll learn, and they'll praise the leaders, and then when they bide their time and they see northern coming in, they be like, come with us, come with us. Is that not what happened with the split? The northern kingdom said the same thing: we ain't listening to them. Same spirit.
 
-**[Romans 11:17-21](/bible/romans/11#v17)**  *[[2:47:16](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=10036s)]*
+**[Romans 11:17-21](/bible/romans/11#v17)**  *[[2:49:37](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=10177s)]*
 
 > <sup>[17](/bible/romans/11#v17)</sup> And if some of the branches be broken off, and thou, being a wild olive tree, wert graffed in among them, and with them partakest of the root and fatness of the olive tree;
 
@@ -924,7 +924,7 @@ Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew Histo
 
 > <sup>[21](/bible/romans/11#v21)</sup> For if God spared not the natural branches, take heed lest he also spare not thee.
 
-**[Revelation 7:1-8](/bible/revelation/7#v1)**  *[[2:51:23](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=10283s)]*
+**[Revelation 7:1-8](/bible/revelation/7#v1)**  *[[2:53:32](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=10412s)]*
 
 > <sup>[1](/bible/revelation/7#v1)</sup> And after these things I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, nor on the sea, nor on any tree.
 >
@@ -956,7 +956,7 @@ Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew Histo
 >
 > <sup>[8](/bible/revelation/7#v8)</sup> Of the tribe of Zabulon were sealed twelve thousand. Of the tribe of Joseph were sealed twelve thousand. Of the tribe of Benjamin were sealed twelve thousand.
 
-**[Psalms 122:1-6](/bible/psalms/122#v1)**  *[[2:55:28](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=10528s)]*
+**[Psalms 122:1-6](/bible/psalms/122#v1)**  *[[2:57:33](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=10653s)]*
 
 > <sup>[1](/bible/psalms/122#v1)</sup> I was glad when they said unto me, Let us go into the house of the Lord.
 >
@@ -1031,7 +1031,7 @@ Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew Histo
 
     Give ear, O Shepherd of Israel, thou that leadest Joseph like a flock: this is Christ. Before Ephraim and Benjamin and Manasseh stir up thy strength, and come and save us. Turn us again: turn us again to your laws, turn us again to our identity, our nationality, and we shall be saved.
 
-**[Acts 15:15-17](/bible/acts/15#v15)**  *[[3:03:52](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=11032s)]*
+**[Acts 15:15-17](/bible/acts/15#v15)**  *[[3:06:03](https://www.youtube.com/watch?v=o5Xl6CIPOgk&t=11163s)]*
 
 > <sup>[15](/bible/acts/15#v15)</sup> And to this agree the words of the prophets; as it is written,
 >

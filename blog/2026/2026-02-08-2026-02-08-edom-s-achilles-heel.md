@@ -116,7 +116,7 @@ Reading from the definition of *profane*, then its meaning in the Bible, pulled 
 
 *[[32:27](https://www.youtube.com/watch?v=QNTH14obhzs&t=1947s)]* **In The News: A Black megachurch service that looks like a rap concert, followed by a white commentator saying ninety to ninety-five percent of the Black church in America is heretical and should be split up so its members can find a God-fearing white church with biblically qualified men.** — That is the white man's solution, and the Black apologetics online agree with him without a single video against it. If the Black church stood for truth and justice, the FBI, the ADL and the SPLC would have been on it like every other Black group that stood up.
 
-**[Acts 7:37-38](/bible/acts/7#v37)**  *[[34:48](https://www.youtube.com/watch?v=QNTH14obhzs&t=2088s)]*
+**[Acts 7:37-38](/bible/acts/7#v37)**  *[[35:06](https://www.youtube.com/watch?v=QNTH14obhzs&t=2106s)]*
 
 > <sup>[37](/bible/acts/7#v37)</sup> This is that Moses, which said unto the children of Israel, A prophet shall the Lord your God raise up unto you of your brethren, like unto me; him shall ye hear.
 >
@@ -127,7 +127,7 @@ Reading from the definition of *profane*, then its meaning in the Bible, pulled 
 - Had the Black church stood for righteousness and organized for justice, the arm of white supremacy would have harassed and slandered it out of existence. It stands for nothing except 'feed me.'
 
 
-**[Psalms 73:1-20](/bible/psalms/73#v1)**  *[[36:29](https://www.youtube.com/watch?v=QNTH14obhzs&t=2189s)]*
+**[Psalms 73:1-20](/bible/psalms/73#v1)**  *[[37:02](https://www.youtube.com/watch?v=QNTH14obhzs&t=2222s)]*
 
 > <sup>[1](/bible/psalms/73#v1)</sup> Truly God is good to Israel, even to such as are of a clean heart.
 >
@@ -218,7 +218,7 @@ Reading from the definition of *profane*, then its meaning in the Bible, pulled 
 
 <div class="reading">
 
-Reading from the 50 Cent *Get Rich or Die Trying* cover  *[[42:08](https://www.youtube.com/watch?v=QNTH14obhzs&t=2528s)]*
+Reading from the 50 Cent *Get Rich or Die Trying* cover  *[[42:13](https://www.youtube.com/watch?v=QNTH14obhzs&t=2533s)]*
 
 > … Music from and inspired by Get Rich or Die Trying, the motion picture.
 
@@ -228,7 +228,7 @@ Reading from the 50 Cent *Get Rich or Die Trying* cover  *[[42:08](https://www.y
 
 <div class="reading">
 
-Reading from an on-screen list of the ten richest men in the world · read by Captain Uri  *[[42:46](https://www.youtube.com/watch?v=QNTH14obhzs&t=2566s)]*
+Reading from an on-screen list of the ten richest men in the world · read by Captain Uri  *[[42:48](https://www.youtube.com/watch?v=QNTH14obhzs&t=2568s)]*
 
 > SpaceX, Elon Musk, $25.4 billion. Amazon, Jeff Bezos, $23.2 billion. LVMH, Bernard Arnault and family, $200 billion. Meta, Mark Zuckerberg, 176.5 billion. Oracle, Larry Ellison, 153.7 billion. Google, Larry Page, 145.1 billion. Google, Sergey Brin, 139 billion. Berkshire Hathaway Incorporated, Warren Buffett, 134 billion. Microsoft, Bill Gates, 131 billion. Microsoft, Steve Ballmer, 126.5 billion.
 
@@ -240,7 +240,7 @@ Reading from an on-screen list of the ten richest men in the world · read by Ca
 
 <div class="reading">
 
-Reading from an on-screen headline on Maduro  *[[48:10](https://www.youtube.com/watch?v=QNTH14obhzs&t=2890s)]*
+Reading from an on-screen headline on Maduro  *[[48:21](https://www.youtube.com/watch?v=QNTH14obhzs&t=2901s)]*
 
 > Maduro says he was kidnapped, calls himself prisoner of war, pleading not guilty in NYC court.
 
@@ -250,7 +250,7 @@ Reading from an on-screen headline on Maduro  *[[48:10](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from an on-screen report, "The US bombed seven countries in 2025" · read by Captain Uri  *[[48:58](https://www.youtube.com/watch?v=QNTH14obhzs&t=2938s)]*
+Reading from an on-screen report, "The US bombed seven countries in 2025" · read by Captain Uri  *[[49:01](https://www.youtube.com/watch?v=QNTH14obhzs&t=2941s)]*
 
 > United States: the US bombed seven countries in 2025. At the start of his second term in January 2025, Trump pledged to restore peace by ending global conflict.
 
@@ -266,7 +266,7 @@ Reading from an on-screen report, "The US bombed seven countries in 2025" · rea
 
 <div class="reading">
 
-Reading from an on-screen report on US bombing in 2016  *[[50:10](https://www.youtube.com/watch?v=QNTH14obhzs&t=3010s)]*
+Reading from an on-screen report on US bombing in 2016  *[[50:12](https://www.youtube.com/watch?v=QNTH14obhzs&t=3012s)]*
 
 > US bombed Iraq, Syria, Pakistan, Afghanistan, Libya, Yemen, Somalia in 2016.
 
@@ -282,7 +282,7 @@ Reading from an on-screen report on US bombing in 2016  *[[50:10](https://www.yo
 
 *[[53:41](https://www.youtube.com/watch?v=QNTH14obhzs&t=3221s)]* **In The News: A monologue on how Europeans traumatized every continent, enslaving cosmologies as well as bodies, breaking treaties by lunch and displaying the pieces in museums, and building institutions so the trauma reproduces across generations.** — The trauma this white man caused has multiplied from way back until now. It is why America does not speak against Israel's genocide: go forth and conquer, my brother.
 
-**[Revelation 13:14-15](/bible/revelation/13#v14)**  *[[1:02:56](https://www.youtube.com/watch?v=QNTH14obhzs&t=3776s)]*
+**[Revelation 13:14-15](/bible/revelation/13#v14)**  *[[1:03:22](https://www.youtube.com/watch?v=QNTH14obhzs&t=3802s)]*
 
 > <sup>[14](/bible/revelation/13#v14)</sup> And deceiveth them that dwell on the earth by the means of those miracles which he had power to do in the sight of the beast; saying to them that dwell on the earth, that they should make an image to the beast, which had the wound by a sword, and did live.
 >
@@ -297,7 +297,7 @@ Reading from an on-screen report on US bombing in 2016  *[[50:10](https://www.yo
 
 <div class="reading">
 
-Reading from *In the Pillory: The Tale of the Borgia Pope* by John Bond  *[[1:05:58](https://www.youtube.com/watch?v=QNTH14obhzs&t=3958s)]*
+Reading from *In the Pillory: The Tale of the Borgia Pope* by John Bond  *[[1:06:21](https://www.youtube.com/watch?v=QNTH14obhzs&t=3981s)]*
 
 > The original of this bust was found in the church of San Salvatore in …, now destroyed. It is an open secret that Cesare Borgia, the son of Pope Alexander, had posed for it.
 
@@ -317,7 +317,7 @@ Reading from *In the Pillory: The Tale of the Borgia Pope* by John Bond  *[[1:05
 
 <div class="reading">
 
-Reading from a definition of Achilles, looked up in class  *[[1:12:57](https://www.youtube.com/watch?v=QNTH14obhzs&t=4377s)]*
+Reading from a definition of Achilles, looked up in class  *[[1:13:03](https://www.youtube.com/watch?v=QNTH14obhzs&t=4383s)]*
 
 > Achilles was the greatest Greek warrior of the Trojan War, known for his strength, courage, and a single vulnerability: his heel,
 
@@ -335,7 +335,7 @@ Reading from a definition of Achilles, looked up in class  *[[1:12:57](https://w
 
 </div>
 
-**[Genesis 25:21-30](/bible/genesis/25#v21)**  *[[1:15:24](https://www.youtube.com/watch?v=QNTH14obhzs&t=4524s)]*
+**[Genesis 25:21-30](/bible/genesis/25#v21)**  *[[1:15:22](https://www.youtube.com/watch?v=QNTH14obhzs&t=4522s)]*
 
 > <sup>[21](/bible/genesis/25#v21)</sup> And Isaac intreated the Lord for his wife, because she was barren: and the Lord was intreated of him, and Rebekah his wife conceived.
 >
@@ -368,7 +368,7 @@ Reading from a definition of Achilles, looked up in class  *[[1:12:57](https://w
 
 <div class="reading">
 
-Reading from a book entry on Idumea  *[[1:20:11](https://www.youtube.com/watch?v=QNTH14obhzs&t=4811s)]*
+Reading from a book entry on Idumea  *[[1:20:24](https://www.youtube.com/watch?v=QNTH14obhzs&t=4824s)]*
 
 > Idumea: pertaining to Edom. Greek and Roman name for Edom.
 
@@ -376,7 +376,7 @@ Reading from a book entry on Idumea  *[[1:20:11](https://www.youtube.com/watch?v
 
 </div>
 
-**[Genesis 3:15](/bible/genesis/3#v15)**  *[[1:20:57](https://www.youtube.com/watch?v=QNTH14obhzs&t=4857s)]*
+**[Genesis 3:15](/bible/genesis/3#v15)**  *[[1:20:54](https://www.youtube.com/watch?v=QNTH14obhzs&t=4854s)]*
 
 > <sup>[15](/bible/genesis/3#v15)</sup> And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel.
 
@@ -411,7 +411,7 @@ Reading from a book entry on Idumea  *[[1:20:11](https://www.youtube.com/watch?v
     Even him, whose coming is after the working of Satan. Satan is his father.
 
 
-**[Daniel 2:31-45](/bible/daniel/2#v31)**  *[[1:27:56](https://www.youtube.com/watch?v=QNTH14obhzs&t=5276s)]*
+**[Daniel 2:31-45](/bible/daniel/2#v31)**  *[[1:28:06](https://www.youtube.com/watch?v=QNTH14obhzs&t=5286s)]*
 
 > <sup>[31](/bible/daniel/2#v31)</sup> Thou, O king, sawest, and behold a great image. This great image, whose brightness was excellent, stood before thee; and the form thereof was terrible.
 >
@@ -484,7 +484,7 @@ Reading from a book entry on Idumea  *[[1:20:11](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from *The Chronology of Ancient Nations*, written in 1879 · read by Captain Uri  *[[1:34:49](https://www.youtube.com/watch?v=QNTH14obhzs&t=5689s)]*
+Reading from *The Chronology of Ancient Nations*, written in 1879 · read by Captain Uri  *[[1:35:00](https://www.youtube.com/watch?v=QNTH14obhzs&t=5700s)]*
 
 > That Alexander was the son of Philip is a fact too evident to be concealed. His pedigree is stated by the most celebrated genealogist in this way:
 
@@ -498,7 +498,7 @@ Reading from *The Chronology of Ancient Nations*, written in 1879 · read by Cap
 
 <div class="reading">
 
-Reading from *The Rise of Christendom*, written in 1890  *[[1:35:49](https://www.youtube.com/watch?v=QNTH14obhzs&t=5749s)]*
+Reading from *The Rise of Christendom*, written in 1890  *[[1:35:59](https://www.youtube.com/watch?v=QNTH14obhzs&t=5759s)]*
 
 > In the land of Rome and of the … was a great empire, that of the Ionians or Greeks. King Philip was a descendant of Esau, son of Isaac.
 
@@ -508,7 +508,7 @@ Reading from *The Rise of Christendom*, written in 1890  *[[1:35:49](https://www
 
 <div class="reading">
 
-Reading from *Modern Judaism, or a Brief Account of the Opinions, Traditions, Rites, and Ceremonies of the Jews in Modern Times* by John Allen, written in 1830, page 231 · read by Captain Uri  *[[1:45:51](https://www.youtube.com/watch?v=QNTH14obhzs&t=6351s)]*
+Reading from *Modern Judaism, or a Brief Account of the Opinions, Traditions, Rites, and Ceremonies of the Jews in Modern Times* by John Allen, written in 1830, page 231 · read by Captain Uri  *[[1:46:04](https://www.youtube.com/watch?v=QNTH14obhzs&t=6364s)]*
 
 > Esau's descendants are the subjects of extensive traditions, in which the rabbis, with an effrontery at which we should wonder in any other men, have set at defiance all authentic history and accurate chronology.
 
@@ -550,7 +550,7 @@ Reading from *Modern Judaism, or a Brief Account of the Opinions, Traditions, Ri
 
 <div class="reading">
 
-Reading from Dr. William Smith's *Dictionary of the Bible*, published 1890  *[[1:49:14](https://www.youtube.com/watch?v=QNTH14obhzs&t=6554s)]*
+Reading from Dr. William Smith's *Dictionary of the Bible*, published 1890  *[[1:49:25](https://www.youtube.com/watch?v=QNTH14obhzs&t=6565s)]*
 
 > The book of Obadiah is a favorite study of the modern Jews. It is here especially that they read the future fate of their own nation and of the Christians.
 
@@ -602,7 +602,7 @@ Reading from *Modern Judaism* by John Allen, continued · read by Captain Uri  *
 
 </div>
 
-**[2 Esdras 6:7-10](/bible/2-esdras/6#v7)**  *[[1:52:56](https://www.youtube.com/watch?v=QNTH14obhzs&t=6776s)]*
+**[2 Esdras 6:7-10](/bible/2-esdras/6#v7)**  *[[1:53:36](https://www.youtube.com/watch?v=QNTH14obhzs&t=6816s)]*
 
 > <sup>[7](/bible/2-esdras/6#v7)</sup> Then answered I and said, What shall be the parting asunder of the times? or when shall be the end of the first, and the beginning of it that followeth?
 >
@@ -617,7 +617,7 @@ Reading from *Modern Judaism* by John Allen, continued · read by Captain Uri  *
 - For Esau is the end of the world, and Jacob is the beginning of it that followeth. The Israelites who say Japheth rules the end are wrong; the Bible says Esau. The hand of man is betwixt the heel and the hand: all the other nations, Chinese, Indians, Arabs, are extras in the movie, with Jacob the star and Esau the co-star.
 
 
-**[Daniel 7:1-8](/bible/daniel/7#v1)**  *[[1:54:37](https://www.youtube.com/watch?v=QNTH14obhzs&t=6877s)]*
+**[Daniel 7:1-8](/bible/daniel/7#v1)**  *[[1:55:28](https://www.youtube.com/watch?v=QNTH14obhzs&t=6928s)]*
 
 > <sup>[1](/bible/daniel/7#v1)</sup> In the first year of Belshazzar king of Babylon Daniel had a dream and visions of his head upon his bed: then he wrote the dream, and told the sum of the matters.
 >
@@ -662,7 +662,7 @@ Reading from *Modern Judaism* by John Allen, continued · read by Captain Uri  *
 
 *[[2:02:44](https://www.youtube.com/watch?v=QNTH14obhzs&t=7364s)]* **In The News: A church chart of Daniel's four beasts that gets the lion, bear and leopard right and invents a monster for the fourth.** — Esau knows the fourth beast is the eagle from 2 Esdras 12, but he knows Black Christians do not read, so he drew a made-up creature to throw them off.
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[2:06:21](https://www.youtube.com/watch?v=QNTH14obhzs&t=7581s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[2:06:48](https://www.youtube.com/watch?v=QNTH14obhzs&t=7608s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 
@@ -673,7 +673,7 @@ Reading from *Modern Judaism* by John Allen, continued · read by Captain Uri  *
 
 <div class="reading">
 
-Reading from definitions of *deep state* and *shadow government*, pulled up in class · read by Captain Uri  *[[2:08:05](https://www.youtube.com/watch?v=QNTH14obhzs&t=7685s)]*
+Reading from definitions of *deep state* and *shadow government*, pulled up in class · read by Captain Uri  *[[2:08:12](https://www.youtube.com/watch?v=QNTH14obhzs&t=7692s)]*
 
 > While the terms deep state and shadow government are often used interchangeably in political discourse to describe unauthorized, unelected networks operating within a government, they possess slightly different connotations and origins.
 
@@ -709,7 +709,7 @@ Reading from definitions of *deep state* and *shadow government*, pulled up in c
 
 </div>
 
-**[Daniel 8:19-25](/bible/daniel/8#v19)**  *[[2:14:56](https://www.youtube.com/watch?v=QNTH14obhzs&t=8096s)]*
+**[Daniel 8:19-25](/bible/daniel/8#v19)**  *[[2:14:41](https://www.youtube.com/watch?v=QNTH14obhzs&t=8081s)]*
 
 > <sup>[19](/bible/daniel/8#v19)</sup> And he said, Behold, I will make thee know what shall be in the last end of the indignation: for at the time appointed the end shall be.
 >
@@ -752,7 +752,7 @@ Reading from definitions of *deep state* and *shadow government*, pulled up in c
 
 <div class="reading">
 
-Reading from an article, "US plans inaugural meeting of Trump's Board of Peace as questions remain over group's mandate" · read by Captain Uri  *[[2:23:02](https://www.youtube.com/watch?v=QNTH14obhzs&t=8582s)]*
+Reading from an article, "US plans inaugural meeting of Trump's Board of Peace as questions remain over group's mandate" · read by Captain Uri  *[[2:23:01](https://www.youtube.com/watch?v=QNTH14obhzs&t=8581s)]*
 
 > US plans inaugural meeting of Trump's Board of Peace as questions remain over group's mandate.
 >
@@ -772,7 +772,7 @@ Reading from an article, "US plans inaugural meeting of Trump's Board of Peace a
 
 <div class="reading">
 
-Reading from an on-screen summary of the Board of Peace  *[[2:27:15](https://www.youtube.com/watch?v=QNTH14obhzs&t=8835s)]*
+Reading from an on-screen summary of the Board of Peace  *[[2:27:21](https://www.youtube.com/watch?v=QNTH14obhzs&t=8841s)]*
 
 > In January 2026, the Trump administration proposed a Board of Peace to oversee global conflicts and Gaza reconstruction, requiring nations to pay a $1 billion fee for a permanent invited seat.
 
@@ -790,7 +790,7 @@ Reading from an on-screen summary of the Board of Peace  *[[2:27:15](https://www
 
 </div>
 
-**[Psalms 19:1-11](/bible/psalms/19#v1)**  *[[2:30:57](https://www.youtube.com/watch?v=QNTH14obhzs&t=9057s)]*
+**[Psalms 19:1-11](/bible/psalms/19#v1)**  *[[2:31:11](https://www.youtube.com/watch?v=QNTH14obhzs&t=9071s)]*
 
 > <sup>[1](/bible/psalms/19#v1)</sup> The heavens declare the glory of God; and the firmament sheweth his handywork.
 >
@@ -839,7 +839,7 @@ Reading from an on-screen summary of the Board of Peace  *[[2:27:15](https://www
 > <sup>[11](/bible/psalms/19#v11)</sup> Moreover by them is thy servant warned: and in keeping of them there is great reward.
 
 
-**[Job 5:11-27](/bible/job/5#v11)**  *[[2:40:03](https://www.youtube.com/watch?v=QNTH14obhzs&t=9603s)]*
+**[Job 5:11-27](/bible/job/5#v11)**  *[[2:40:15](https://www.youtube.com/watch?v=QNTH14obhzs&t=9615s)]*
 
 > <sup>[11](/bible/job/5#v11)</sup> To set up on high those that be low; that those which mourn may be exalted to safety.
 
@@ -938,9 +938,9 @@ Reading from an on-screen summary of the Board of Peace  *[[2:27:15](https://www
 > <sup>[27](/bible/job/5#v27)</sup> Lo this, we have searched it, so it is; hear it, and know thou it for thy good.
 
 
-*[[2:43:26](https://www.youtube.com/watch?v=QNTH14obhzs&t=9806s)]* **In The News: The back of the dollar bill: the unfinished pyramid with the eye, 'Annuit Coeptis' meaning our enterprise succeeds, and 'Novus Ordo Seclorum,' new order of the ages.** — The pyramid is not complete. They have not finished what they set out to do, which is wipe us out, and God disappoints the devices of the crafty so their hands cannot perform their enterprise.
+*[[2:43:35](https://www.youtube.com/watch?v=QNTH14obhzs&t=9815s)]* **In The News: The back of the dollar bill: the unfinished pyramid with the eye, 'Annuit Coeptis' meaning our enterprise succeeds, and 'Novus Ordo Seclorum,' new order of the ages.** — The pyramid is not complete. They have not finished what they set out to do, which is wipe us out, and God disappoints the devices of the crafty so their hands cannot perform their enterprise.
 
-**[Psalms 91:1-16](/bible/psalms/91#v1)**  *[[2:51:20](https://www.youtube.com/watch?v=QNTH14obhzs&t=10280s)]*
+**[Psalms 91:1-16](/bible/psalms/91#v1)**  *[[2:51:34](https://www.youtube.com/watch?v=QNTH14obhzs&t=10294s)]*
 
 > <sup>[1](/bible/psalms/91#v1)</sup> He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.
 >
@@ -995,7 +995,7 @@ Reading from an on-screen summary of the Board of Peace  *[[2:27:15](https://www
     They shall see the Son of man coming in the clouds with power and great glory, and he shall send his angels with a great sound of a trumpet to gather his elect from the four winds.
 
 
-**[Isaiah 17:12-14](/bible/isaiah/17#v12)**  *[[2:58:55](https://www.youtube.com/watch?v=QNTH14obhzs&t=10735s)]*
+**[Isaiah 17:12-14](/bible/isaiah/17#v12)**  *[[2:59:12](https://www.youtube.com/watch?v=QNTH14obhzs&t=10752s)]*
 
 > <sup>[12](/bible/isaiah/17#v12)</sup> Woe to the multitude of many people, which make a noise like the noise of the seas; and to the rushing of nations, that make a rushing like the rushing of mighty waters!
 >
@@ -1088,7 +1088,7 @@ Reading from an on-screen summary of the Board of Peace  *[[2:27:15](https://www
 
 ## In Closing
 
-*[[3:11:23](https://www.youtube.com/watch?v=QNTH14obhzs&t=11483s)]* The heaven shall reveal his iniquity and the earth shall rise up against him; his goods shall flow away in the day of God's wrath. This is the portion of a wicked man from God, the heritage appointed him. The Most High caused Esau to build the iron weapon that ends it all, and he holds the whole scene, so twelve tribes: the party is not over for Edom, but the stone is coming for the heel.
+*[[3:11:32](https://www.youtube.com/watch?v=QNTH14obhzs&t=11492s)]* The heaven shall reveal his iniquity and the earth shall rise up against him; his goods shall flow away in the day of God's wrath. This is the portion of a wicked man from God, the heritage appointed him. The Most High caused Esau to build the iron weapon that ends it all, and he holds the whole scene, so twelve tribes: the party is not over for Edom, but the stone is coming for the heel.
 
 ## Announcements & References
 

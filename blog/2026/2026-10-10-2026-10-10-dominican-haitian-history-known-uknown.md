@@ -23,9 +23,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "edom-esau", "nations", "prophecy",
 
 *[[5:24](https://www.youtube.com/watch?v=oEsR_0bKJww&t=324s)]* **In The News: Mission 168, the border mission: the Dominican-Haitian border crossing, and a crowd with brand new Dominican flags turning against the brothers after an officer cursed the flag** — Everywhere on the island the people said there is no conflict between them; the division is pushed by the government and the media. And use wisdom when teaching: never curse a people's flag on their own soil.
 
-*[[12:20](https://www.youtube.com/watch?v=oEsR_0bKJww&t=740s)]* **In The News: Mission 237 in the Dominican Republic, and the radio show Fuego in the morning, where the host had the white Jesus on the wall** — The island is full of idolatry planted by the conquistadors; the show ended in under ten minutes once the image was called the image of the beast.
+*[[13:04](https://www.youtube.com/watch?v=oEsR_0bKJww&t=784s)]* **In The News: Mission 237 in the Dominican Republic, and the radio show Fuego in the morning, where the host had the white Jesus on the wall** — The island is full of idolatry planted by the conquistadors; the show ended in under ten minutes once the image was called the image of the beast.
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[16:16](https://www.youtube.com/watch?v=oEsR_0bKJww&t=976s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[16:20](https://www.youtube.com/watch?v=oEsR_0bKJww&t=980s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -65,7 +65,7 @@ Reading from *In the Pillory: Tale of the Borgia Pope* by John Bond  *[[18:03](h
 - Covering the faces of the judges is exactly what that image does; the Jesuit iconography of naked men and little boys is demonic, not righteous.
 
 
-**[Genesis 49:1](/bible/genesis/49#v1)**  *[[22:18](https://www.youtube.com/watch?v=oEsR_0bKJww&t=1338s)]*
+**[Genesis 49:1](/bible/genesis/49#v1)**  *[[22:22](https://www.youtube.com/watch?v=oEsR_0bKJww&t=1342s)]*
 
 > <sup>[1](/bible/genesis/49#v1)</sup> And Jacob called unto his sons, and said, Gather yourselves together, that I may tell you that which shall befall you in the last days.
 
@@ -74,7 +74,7 @@ Reading from *In the Pillory: Tale of the Borgia Pope* by John Bond  *[[18:03](h
 - Jacob, up in age, gathered his twelve sons to tell them what would come upon the twelve tribes of Israel in the last days.
 
 
-**[Genesis 49:5-7](/bible/genesis/49#v5)**  *[[23:01](https://www.youtube.com/watch?v=oEsR_0bKJww&t=1381s)]*
+**[Genesis 49:5-7](/bible/genesis/49#v5)**  *[[23:42](https://www.youtube.com/watch?v=oEsR_0bKJww&t=1422s)]*
 
 > <sup>[5](/bible/genesis/49#v5)</sup> Simeon and Levi are brethren; instruments of cruelty are in their habitations.
 >
@@ -137,7 +137,7 @@ Reading from *In the Pillory: Tale of the Borgia Pope* by John Bond  *[[18:03](h
 
 <div class="reading">
 
-Reading from a book on the Inquisition  *[[40:35](https://www.youtube.com/watch?v=oEsR_0bKJww&t=2435s)]*
+Reading from a book on the Inquisition  *[[41:09](https://www.youtube.com/watch?v=oEsR_0bKJww&t=2469s)]*
 
 > For three years, the work of the Inquisition went forward,
 
@@ -219,7 +219,7 @@ Reading from a definition of carnival  *[[57:46](https://www.youtube.com/watch?v
 
 </div>
 
-**[2 Maccabees 6:6-9](/bible/2-maccabees/6#v6)**  *[[1:02:28](https://www.youtube.com/watch?v=oEsR_0bKJww&t=3748s)]*
+**[2 Maccabees 6:6-9](/bible/2-maccabees/6#v6)**  *[[1:02:31](https://www.youtube.com/watch?v=oEsR_0bKJww&t=3751s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient fasts, or to profess himself at all to be a Jew.
 >
@@ -292,7 +292,7 @@ Reading from an article, *Carnival in the Dominican Republic*  *[[1:09:35](https
 
 </div>
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[1:16:57](https://www.youtube.com/watch?v=oEsR_0bKJww&t=4617s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[1:17:00](https://www.youtube.com/watch?v=oEsR_0bKJww&t=4620s)]*
 
 > <sup>[4](/bible/jeremiah/17#v4)</sup> And thou, even thyself, shalt discontinue from thine heritage that I gave thee; and I will cause thee to serve thine enemies in the land which thou knowest not: for ye have kindled a fire in mine anger, which shall burn for ever.
 
@@ -301,7 +301,7 @@ Reading from an article, *Carnival in the Dominican Republic*  *[[1:09:35](https
 
 <div class="reading">
 
-Reading from *Travels in North Africa* by Nahum Slouschz (Philadelphia: The Jewish Publication Society of America, 1927)  *[[1:17:45](https://www.youtube.com/watch?v=oEsR_0bKJww&t=4665s)]*
+Reading from *Travels in North Africa* by Nahum Slouschz (Philadelphia: The Jewish Publication Society of America, 1927)  *[[1:18:10](https://www.youtube.com/watch?v=oEsR_0bKJww&t=4690s)]*
 
 > In 711 the conquest of Spain was again undertaken, this time by the Musulmans,
 
@@ -361,7 +361,7 @@ Reading from *A Treatise on Physical Geography*, 1850  *[[1:20:38](https://www.y
 
 </div>
 
-**[Deuteronomy 33:1-11](/bible/deuteronomy/33#v1)**  *[[1:24:44](https://www.youtube.com/watch?v=oEsR_0bKJww&t=5084s)]*
+**[Deuteronomy 33:1-11](/bible/deuteronomy/33#v1)**  *[[1:24:46](https://www.youtube.com/watch?v=oEsR_0bKJww&t=5086s)]*
 
 > <sup>[1](/bible/deuteronomy/33#v1)</sup> And this is the blessing, wherewith Moses the man of God blessed the children of Israel before his death.
 >
@@ -402,7 +402,7 @@ Reading from *A Treatise on Physical Geography*, 1850  *[[1:20:38](https://www.y
 
 <div class="reading">
 
-Reading from the subtitles of the *Toussaint Louverture* miniseries  *[[1:33:52](https://www.youtube.com/watch?v=oEsR_0bKJww&t=5632s)]*
+Reading from the subtitles of the *Toussaint Louverture* miniseries  *[[1:33:54](https://www.youtube.com/watch?v=oEsR_0bKJww&t=5634s)]*
 
 > Haven't spoken in almost a month, sir.
 >
@@ -474,7 +474,7 @@ Reading from Toussaint Louverture's proclamation of 1801  *[[1:39:32](https://ww
 
 </div>
 
-**[Sirach 12:10](/bible/sirach/12#v10)**  *[[1:40:34](https://www.youtube.com/watch?v=oEsR_0bKJww&t=6034s)]*
+**[Sirach 12:10](/bible/sirach/12#v10)**  *[[1:40:44](https://www.youtube.com/watch?v=oEsR_0bKJww&t=6044s)]*
 
 > <sup>[10](/bible/sirach/12#v10)</sup> Never trust thine enemy: for like as iron rusteth, so is his wickedness.
 
@@ -489,7 +489,7 @@ Reading from Toussaint Louverture's proclamation of 1801  *[[1:39:32](https://ww
 
 <div class="reading">
 
-Reading from Toussaint Louverture's proclamation of 1801  *[[1:41:47](https://www.youtube.com/watch?v=oEsR_0bKJww&t=6107s)]*
+Reading from Toussaint Louverture's proclamation of 1801  *[[1:41:51](https://www.youtube.com/watch?v=oEsR_0bKJww&t=6111s)]*
 
 > I have never strayed from the rules of justice with my enemies. As much as was in my power, I sought to soften the horrors of war, to spare the blood of men. Often after victory, I received as brothers those who the day before were under enemy flags, through the overlooking of errors and faults. I wanted to make even its most ardent enemies love the legitimate and sacred cause of liberty.
 
@@ -614,7 +614,7 @@ Reading from Toussaint Louverture's proclamation of 1801  *[[1:53:13](https://ww
 
 </div>
 
-**[1 Maccabees 3:43](/bible/1-maccabees/3#v43)**  *[[1:58:40](https://www.youtube.com/watch?v=oEsR_0bKJww&t=7120s)]*
+**[1 Maccabees 3:43](/bible/1-maccabees/3#v43)**  *[[1:58:44](https://www.youtube.com/watch?v=oEsR_0bKJww&t=7124s)]*
 
 > <sup>[43](/bible/1-maccabees/3#v43)</sup> They said one to another, Let us restore the decayed fortune of our people, and let us fight for our people and the sanctuary.
 
@@ -625,7 +625,7 @@ Reading from Toussaint Louverture's proclamation of 1801  *[[1:53:13](https://ww
 
 <div class="reading">
 
-Reading from an article on Gregorio Luperón  *[[2:00:19](https://www.youtube.com/watch?v=oEsR_0bKJww&t=7219s)]*
+Reading from an article on Gregorio Luperón  *[[2:00:22](https://www.youtube.com/watch?v=oEsR_0bKJww&t=7222s)]*
 
 > Gregorio Luperón was a Dominican revolutionary, military general, businessman, liberal politician, Freemason and statesman who was one of the leaders in the Dominican Restoration War.
 
@@ -689,7 +689,7 @@ Reading from an article on Ulises Heureaux  *[[2:03:19](https://www.youtube.com/
 
 </div>
 
-**[Jeremiah 50:33](/bible/jeremiah/50#v33)**  *[[2:06:26](https://www.youtube.com/watch?v=oEsR_0bKJww&t=7586s)]*
+**[Jeremiah 50:33](/bible/jeremiah/50#v33)**  *[[2:06:29](https://www.youtube.com/watch?v=oEsR_0bKJww&t=7589s)]*
 
 > <sup>[33](/bible/jeremiah/50#v33)</sup> Thus saith the Lord of hosts; The children of Israel and the children of Judah were oppressed together: and all that took them captives held them fast; they refused to let them go.
 
@@ -756,7 +756,7 @@ Reading from a text on how Haiti helped abolish slavery  *[[2:08:39](https://www
 
 <div class="reading">
 
-Reading from *Defectors: The Rise of the Latino Far Right and What It Means for America* by Paola Ramos  *[[2:17:36](https://www.youtube.com/watch?v=oEsR_0bKJww&t=8256s)]*
+Reading from *Defectors: The Rise of the Latino Far Right and What It Means for America* by Paola Ramos  *[[2:18:00](https://www.youtube.com/watch?v=oEsR_0bKJww&t=8280s)]*
 
 > In 1502, the Caribbean island of Hispaniola, modern-day Dominican Republic and Haiti, became home to the first enslaved Africans in the Western Hemisphere.
 
@@ -820,7 +820,7 @@ Reading from an article on Haiti and Santo Domingo  *[[2:20:40](https://www.yout
 
 <div class="reading">
 
-Reading from *Black Indians: A Hidden Heritage* by William Loren Katz  *[[2:25:04](https://www.youtube.com/watch?v=oEsR_0bKJww&t=8704s)]*
+Reading from *Black Indians: A Hidden Heritage* by William Loren Katz  *[[2:25:12](https://www.youtube.com/watch?v=oEsR_0bKJww&t=8712s)]*
 
 > In 1522, Europeans in the Americas first learned that slavery did not easily lead to enormous wealth. On Christmas Day, African and Indian slaves on a plantation
 
@@ -906,7 +906,7 @@ Reading from an answer from artificial intelligence on what unifies a people  *[
 
 </div>
 
-**[Job 36:15](/bible/job/36#v15)**  *[[2:36:31](https://www.youtube.com/watch?v=oEsR_0bKJww&t=9391s)]*
+**[Job 36:15](/bible/job/36#v15)**  *[[2:36:34](https://www.youtube.com/watch?v=oEsR_0bKJww&t=9394s)]*
 
 > <sup>[15](/bible/job/36#v15)</sup> He delivereth the poor in his affliction, and openeth their ears in oppression.
 
@@ -938,7 +938,7 @@ Reading from an answer from artificial intelligence on what unifies a people  *[
 
 ## In Closing
 
-*[[2:37:48](https://www.youtube.com/watch?v=oEsR_0bKJww&t=9468s)]* Repent as Israelites and come together as the tribe of Simeon and the tribe of Levi, so that we grow as the nation of Israel, keeping God's commandments with honour, respect and dignity. That is our obligation and our duty.
+*[[2:38:10](https://www.youtube.com/watch?v=oEsR_0bKJww&t=9490s)]* Repent as Israelites and come together as the tribe of Simeon and the tribe of Levi, so that we grow as the nation of Israel, keeping God's commandments with honour, respect and dignity. That is our obligation and our duty.
 
 ## Announcements & References
 

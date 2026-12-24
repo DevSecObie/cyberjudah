@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
 
 ## Scriptures Opened
 
-**[Luke 12:47-48](/bible/luke/12#v47)**  *[[15:37](https://www.youtube.com/watch?v=1qC2mwBgisM&t=937s)]*
+**[Luke 12:47-48](/bible/luke/12#v47)**  *[[16:18](https://www.youtube.com/watch?v=1qC2mwBgisM&t=978s)]*
 
 > <sup>[47](/bible/luke/12#v47)</sup> And that servant, which knew his lord’s will, and prepared not himself, neither did according to his will, shall be beaten with many stripes.
 >
@@ -44,7 +44,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
     I delight to do thy will; thy law is within my heart. God defines his will as his law, which is what the servant in Luke 12:47 knew and did not do.
 
 
-**[Luke 12:1-3](/bible/luke/12#v1)**  *[[23:39](https://www.youtube.com/watch?v=1qC2mwBgisM&t=1419s)]*
+**[Luke 12:1-3](/bible/luke/12#v1)**  *[[24:20](https://www.youtube.com/watch?v=1qC2mwBgisM&t=1460s)]*
 
 > <sup>[1](/bible/luke/12#v1)</sup> In the mean time, when there were gathered together an innumerable multitude of people, insomuch that they trode one upon another, he began to say unto his disciples first of all, Beware ye of the leaven of the Pharisees, which is hypocrisy.
 >
@@ -59,7 +59,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
 - Nothing covered shall not be revealed. Whatever you speak in darkness will be heard in the light and proclaimed on the housetops. You will not get away with it in this life or the one to come.
 
 
-**[Luke 12:15](/bible/luke/12#v15)**  *[[27:45](https://www.youtube.com/watch?v=1qC2mwBgisM&t=1665s)]*
+**[Luke 12:15](/bible/luke/12#v15)**  *[[28:16](https://www.youtube.com/watch?v=1qC2mwBgisM&t=1696s)]*
 
 > <sup>[15](/bible/luke/12#v15)</sup> And he said unto them, Take heed, and beware of covetousness: for a man’s life consisteth not in the abundance of the things which he possesseth.
 
@@ -70,7 +70,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
 - A captain adds that the people have had enough of pastors taking their tithes and flying jets. When they come here and see men professing to be men of God, they must see the change. The teacher agrees: we build schools all over the world and every man here holds a job. That is not the machine we are running.
 
 
-**[Luke 12:23-24](/bible/luke/12#v23)**  *[[29:17](https://www.youtube.com/watch?v=1qC2mwBgisM&t=1757s)]*
+**[Luke 12:23-24](/bible/luke/12#v23)**  *[[30:09](https://www.youtube.com/watch?v=1qC2mwBgisM&t=1809s)]*
 
 > <sup>[23](/bible/luke/12#v23)</sup> The life is more than meat, and the body is more than raiment.
 >
@@ -81,7 +81,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
 - Christ kept pressing the same point to the twelve because he knew what was about to come in. Do not get distracted chasing riches, because it will lead you away from him.
 
 
-**[Luke 12:31-34](/bible/luke/12#v31)**  *[[31:57](https://www.youtube.com/watch?v=1qC2mwBgisM&t=1917s)]*
+**[Luke 12:31-34](/bible/luke/12#v31)**  *[[31:25](https://www.youtube.com/watch?v=1qC2mwBgisM&t=1885s)]*
 
 > <sup>[31](/bible/luke/12#v31)</sup> But rather seek ye the kingdom of God; and all these things shall be added unto you.
 >
@@ -102,7 +102,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
 - If God wants to give us the kingdom and not them, then we are special to him. He gives wisdom and requires something back, which is fair.
 
 
-**[2 Esdras 1:17-25](/bible/2-esdras/1#v17)**  *[[37:18](https://www.youtube.com/watch?v=1qC2mwBgisM&t=2238s)]*
+**[2 Esdras 1:17-25](/bible/2-esdras/1#v17)**  *[[37:33](https://www.youtube.com/watch?v=1qC2mwBgisM&t=2253s)]*
 
 > <sup>[17](/bible/2-esdras/1#v17)</sup> Where are the benefits that I have done for you? when ye were hungry and thirsty in the wilderness, did ye not cry unto me,
 >
@@ -131,7 +131,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
 - The teacher plays a clip of another camp's street preacher to make the point that those men are not the example, though they are still our brothers and we pray for their repentance. We want a different program here, and when we are in error we correct it among ourselves.
 
 
-**[Proverbs 8:12-19](/bible/proverbs/8#v12)**  *[[42:20](https://www.youtube.com/watch?v=1qC2mwBgisM&t=2540s)]*
+**[Proverbs 8:12-19](/bible/proverbs/8#v12)**  *[[42:39](https://www.youtube.com/watch?v=1qC2mwBgisM&t=2559s)]*
 
 > <sup>[12](/bible/proverbs/8#v12)</sup> I wisdom dwell with prudence, and find out knowledge of witty inventions.
 >
@@ -166,7 +166,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
     Let the word of Christ dwell in you richly in all wisdom, teaching and admonishing one another in psalms and hymns and spiritual songs. Those are the durable riches Proverbs 8 speaks of.
 
 
-**[Deuteronomy 7:6-10](/bible/deuteronomy/7#v6)**  *[[48:02](https://www.youtube.com/watch?v=1qC2mwBgisM&t=2882s)]*
+**[Deuteronomy 7:6-10](/bible/deuteronomy/7#v6)**  *[[48:05](https://www.youtube.com/watch?v=1qC2mwBgisM&t=2885s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 >
@@ -209,7 +209,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
     A captain's precept. There is one that is wise and teacheth many, and yet is unprofitable to himself. Leaders in the other camps know the laws but their god is money or power over the people, so they are unprofitable to themselves, and nothing will stay hid.
 
 
-**[1 Corinthians 14:33-35](/bible/1-corinthians/14#v33)**  *[[1:02:32](https://www.youtube.com/watch?v=1qC2mwBgisM&t=3752s)]*
+**[1 Corinthians 14:33-35](/bible/1-corinthians/14#v33)**  *[[1:02:59](https://www.youtube.com/watch?v=1qC2mwBgisM&t=3779s)]*
 
 > <sup>[33](/bible/1-corinthians/14#v33)</sup> For God is not the author of confusion, but of peace, as in all churches of the saints.
 >
@@ -226,7 +226,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
 - A captain adds that sisters from other camps say the leaders there immediately try to get their number, and here we roll different. We have processes in place because everyone coming in is still battling their own lust. A man will cleave to his like, so examine which example you are cleaving to.
 
 
-**[Genesis 1:26-28](/bible/genesis/1#v26)**  *[[1:05:14](https://www.youtube.com/watch?v=1qC2mwBgisM&t=3914s)]*
+**[Genesis 1:26-28](/bible/genesis/1#v26)**  *[[1:05:43](https://www.youtube.com/watch?v=1qC2mwBgisM&t=3943s)]*
 
 > <sup>[26](/bible/genesis/1#v26)</sup> And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.
 >
@@ -245,7 +245,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
     The Lord God breathed into his nostrils the breath of life and man became a living soul. The breath of life is wisdom; it is what activated us and set us apart from every other nation.
 
 
-**[Wisdom of Solomon 7:22-27](/bible/wisdom-of-solomon/7#v22)**  *[[1:10:54](https://www.youtube.com/watch?v=1qC2mwBgisM&t=4254s)]*
+**[Wisdom of Solomon 7:22-27](/bible/wisdom-of-solomon/7#v22)**  *[[1:11:04](https://www.youtube.com/watch?v=1qC2mwBgisM&t=4264s)]*
 
 > <sup>[22](/bible/wisdom-of-solomon/7#v22)</sup> For wisdom, which is the worker of all things, taught me: for in her is an understanding spirit holy, one only, manifold, subtil, lively, clear, undefiled, plain, not subject to hurt, loving the thing that is good quick, which cannot be letted, ready to do good,
 >
@@ -320,7 +320,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
     A captain's precept. Be as a father to the fatherless and instead of an husband unto thy mother, so shalt thou be as the son of the Most High. The whoremonger asks what he can do to this sister; the son of the Most High asks how to build up the young man.
 
 
-**[Matthew 9:14-17](/bible/matthew/9#v14)**  *[[1:33:41](https://www.youtube.com/watch?v=1qC2mwBgisM&t=5621s)]*
+**[Matthew 9:14-17](/bible/matthew/9#v14)**  *[[1:34:31](https://www.youtube.com/watch?v=1qC2mwBgisM&t=5671s)]*
 
 > <sup>[14](/bible/matthew/9#v14)</sup> Then came to him the disciples of John, saying, Why do we and the Pharisees fast oft, but thy disciples fast not?
 >
@@ -356,7 +356,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
 - If any man be in Christ he is a new creature; old things are passed away, all things are become new. That is what cleansing yourself from filthiness produces.
 
 
-**[2 Corinthians 6:1-18](/bible/2-corinthians/6#v1)**  *[[1:42:19](https://www.youtube.com/watch?v=1qC2mwBgisM&t=6139s)]*
+**[2 Corinthians 6:1-18](/bible/2-corinthians/6#v1)**  *[[1:42:16](https://www.youtube.com/watch?v=1qC2mwBgisM&t=6136s)]*
 
 > <sup>[1](/bible/2-corinthians/6#v1)</sup> We then, as workers together with him, beseech you also that ye receive not the grace of God in vain.
 >
@@ -429,7 +429,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
     Knowing the terror of the Lord, we persuade men. The love of Christ constrains us so that we do not live unto ourselves. If we tell the people to come out of the world and do not live it ourselves, we were profitable to many but not to ourselves, and the punishment fits what we knew.
 
 
-**[Sirach 44:1-15](/bible/sirach/44#v1)**  *[[1:48:37](https://www.youtube.com/watch?v=1qC2mwBgisM&t=6517s)]*
+**[Sirach 44:1-15](/bible/sirach/44#v1)**  *[[1:48:33](https://www.youtube.com/watch?v=1qC2mwBgisM&t=6513s)]*
 
 > <sup>[1](/bible/sirach/44#v1)</sup> Let us now praise famous men, and our fathers that begat us.
 
@@ -474,7 +474,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
 > <sup>[15](/bible/sirach/44#v15)</sup> The people will tell of their wisdom, and the congregation will shew forth their praise.
 
 
-**[Sirach 44:16-23](/bible/sirach/44#v16)**  *[[1:53:21](https://www.youtube.com/watch?v=1qC2mwBgisM&t=6801s)]*
+**[Sirach 44:16-23](/bible/sirach/44#v16)**  *[[1:53:46](https://www.youtube.com/watch?v=1qC2mwBgisM&t=6826s)]*
 
 > <sup>[16](/bible/sirach/44#v16)</sup> Enoch pleased the Lord, and was translated, being an example of repentance to all generations.
 >
@@ -495,7 +495,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
 - Enoch pleased the Lord and was an example of repentance to all generations. Noah was found perfect and righteous. Abraham was a great father of many people. The covenant was established with Isaac and made to rest on the head of Jacob.
 
 
-**[Sirach 45:1-26](/bible/sirach/45#v1)**  *[[1:54:04](https://www.youtube.com/watch?v=1qC2mwBgisM&t=6844s)]*
+**[Sirach 45:1-26](/bible/sirach/45#v1)**  *[[1:54:28](https://www.youtube.com/watch?v=1qC2mwBgisM&t=6868s)]*
 
 > <sup>[1](/bible/sirach/45#v1)</sup> And he brought out of him a merciful man, which found favour in the sight of all flesh, even Moses, beloved of God and men, whose memorial is blessed.
 >
@@ -558,7 +558,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
 - God give you wisdom in your heart to judge his people in righteousness, that their good things be not abolished and their glory endure forever. You can do this twenty or thirty years and then go off, and you become the example of what not to do.
 
 
-**[Sirach 46:1-10](/bible/sirach/46#v1)**  *[[1:58:14](https://www.youtube.com/watch?v=1qC2mwBgisM&t=7094s)]*
+**[Sirach 46:1-10](/bible/sirach/46#v1)**  *[[1:58:31](https://www.youtube.com/watch?v=1qC2mwBgisM&t=7111s)]*
 
 > <sup>[1](/bible/sirach/46#v1)</sup> Jesus the son a Nave was valiant in the wars, and was the successor of Moses in prophecies, who according to his name was made great for the saving of the elect of God, and taking vengeance of the enemies that rose up against them, that he might set Israel in their inheritance.
 >
@@ -589,7 +589,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
 - That all the children of Israel might see that it is good to follow the Lord. Caleb is the example that it is good to follow the Lord, and we want to be that example to the people.
 
 
-**[Sirach 47:1-22](/bible/sirach/47#v1)**  *[[2:01:12](https://www.youtube.com/watch?v=1qC2mwBgisM&t=7272s)]*
+**[Sirach 47:1-22](/bible/sirach/47#v1)**  *[[2:01:32](https://www.youtube.com/watch?v=1qC2mwBgisM&t=7292s)]*
 
 > <sup>[1](/bible/sirach/47#v1)</sup> And after him rose up Nathan to prophesy in the time of David.
 >
@@ -668,7 +668,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
     David's repentance: I acknowledge my transgressions; against thee only have I sinned; purge me with hyssop and I shall be clean. Then will I teach transgressors thy ways. Get yourself right, then go teach the people that it is good to follow the Lord.
 
 
-**[Sirach 48:1-16](/bible/sirach/48#v1)**  *[[2:04:32](https://www.youtube.com/watch?v=1qC2mwBgisM&t=7472s)]*
+**[Sirach 48:1-16](/bible/sirach/48#v1)**  *[[2:05:10](https://www.youtube.com/watch?v=1qC2mwBgisM&t=7510s)]*
 
 > <sup>[1](/bible/sirach/48#v1)</sup> Then stood up Elias the prophet as fire, and his word burned like a lamp.
 >
@@ -719,7 +719,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
     This is the book of the commandments of God and the law that endureth forever; all they that keep it shall come to life. O Israel, happy are we, for things that are pleasing to God are made known unto us.
 
 
-**[Sirach 49:1-15](/bible/sirach/49#v1)**  *[[2:07:04](https://www.youtube.com/watch?v=1qC2mwBgisM&t=7624s)]*
+**[Sirach 49:1-15](/bible/sirach/49#v1)**  *[[2:07:09](https://www.youtube.com/watch?v=1qC2mwBgisM&t=7629s)]*
 
 > <sup>[1](/bible/sirach/49#v1)</sup> The remembrance of Josias is like the composition of the perfume that is made by the art of the apothecary: it is sweet as honey in all mouths, and as musick at a banquet of wine.
 >
@@ -768,7 +768,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
     Simon the high priest, son of Onias, repaired the house again and fortified the temple. These renowned men earned their names by building back and walking in integrity. Go through Sirach 44 to 50 again on your own; the class only jumped through them.
 
 
-**[1 Corinthians 4:1-2](/bible/1-corinthians/4#v1)**  *[[2:12:25](https://www.youtube.com/watch?v=1qC2mwBgisM&t=7945s)]*
+**[1 Corinthians 4:1-2](/bible/1-corinthians/4#v1)**  *[[2:12:52](https://www.youtube.com/watch?v=1qC2mwBgisM&t=7972s)]*
 
 > <sup>[1](/bible/1-corinthians/4#v1)</sup> Let a man so account of us, as of the ministers of Christ, and stewards of the mysteries of God.
 >
@@ -787,7 +787,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
     God hath set forth us the apostles last, as it were appointed to death, a spectacle unto the world. That is the cost. Do you want to die as an apostle found faithful, or run the whole race and hear him say I never knew you?
 
 
-**[Isaiah 61:1-6](/bible/isaiah/61#v1)**  *[[2:20:05](https://www.youtube.com/watch?v=1qC2mwBgisM&t=8405s)]*
+**[Isaiah 61:1-6](/bible/isaiah/61#v1)**  *[[2:20:39](https://www.youtube.com/watch?v=1qC2mwBgisM&t=8439s)]*
 
 > <sup>[1](/bible/isaiah/61#v1)</sup> The Spirit of the Lord God is upon me; because the Lord hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound;
 >
@@ -834,7 +834,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
     Called from the womb, my mouth made like a sharp sword, a polished shaft in his quiver. I have labored in vain, yet my judgment is with the Lord. It is a light thing to raise up the tribes of Jacob; I will also give thee for a light to the Gentiles. In an acceptable time have I heard thee and in a day of salvation have I helped thee. We go to stiff-necked people who refuse to hear, but we still proclaim it.
 
 
-**[Isaiah 42:1-4](/bible/isaiah/42#v1)**  *[[2:28:47](https://www.youtube.com/watch?v=1qC2mwBgisM&t=8927s)]*
+**[Isaiah 42:1-4](/bible/isaiah/42#v1)**  *[[2:28:38](https://www.youtube.com/watch?v=1qC2mwBgisM&t=8918s)]*
 
 > <sup>[1](/bible/isaiah/42#v1)</sup> Behold my servant, whom I uphold; mine elect, in whom my soul delighteth; I have put my spirit upon him: he shall bring forth judgment to the Gentiles.
 >
@@ -866,7 +866,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "the-law", "the-word", "w
 
 ## In Closing
 
-*[[2:31:47](https://www.youtube.com/watch?v=1qC2mwBgisM&t=9107s)]* The Lord is letting us know that the gift he imparted to us, he is going to want more from. The more understanding you have, the more he requires, and the more severe the punishment for not doing it. Who then is that faithful and wise steward whom his lord shall make ruler over his household? Blessed is that servant whom his lord, when he cometh, shall find so doing. Be found doing it.
+*[[2:32:00](https://www.youtube.com/watch?v=1qC2mwBgisM&t=9120s)]* The Lord is letting us know that the gift he imparted to us, he is going to want more from. The more understanding you have, the more he requires, and the more severe the punishment for not doing it. Who then is that faithful and wise steward whom his lord shall make ruler over his household? Blessed is that servant whom his lord, when he cometh, shall find so doing. Be found doing it.
 
 ## Announcements & References
 

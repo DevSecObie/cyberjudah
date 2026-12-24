@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "leadership", "natio
 
 ## Scriptures Opened
 
-**[Sirach 20:24-26](/bible/sirach/20#v24)**  *[[10:54](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=654s)]*
+**[Sirach 20:24-26](/bible/sirach/20#v24)**  *[[11:18](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=678s)]*
 
 > <sup>[24](/bible/sirach/20#v24)</sup> A lie is a foul blot in a man, yet it is continually in the mouth of the untaught.
 >
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "leadership", "natio
 
 *[[31:20](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=1880s)]* **In The News: The campaign quotes: Trump equals peace, a vote for Trump is a vote to end wars, Vance and Hegseth against regime-change wars** — Every one of them was a lie, and here we are on the edge of a world war.
 
-**[Daniel 4:17](/bible/daniel/4#v17)**  *[[34:01](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=2041s)]*
+**[Daniel 4:17](/bible/daniel/4#v17)**  *[[34:21](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=2061s)]*
 
 > <sup>[17](/bible/daniel/4#v17)</sup> This matter is by the decree of the watchers, and the demand by the word of the holy ones: to the intent that the living may know that the most High ruleth in the kingdom of men, and giveth it to whomsoever he will, and setteth up over it the basest of men.
 
@@ -62,21 +62,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "leadership", "natio
 - He gives it to whomsoever he will: Babylon, then Persia, the same Iran, then Greece, then Rome, of which America and Europe are the extension. He sets up over it the basest of men: kings walking as servants and servants on horses, and the Epstein class of pedophiles ruling.
 
 
-**[Proverbs 21:1](/bible/proverbs/21#v1)**  *[[37:42](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=2262s)]*
+**[Proverbs 21:1](/bible/proverbs/21#v1)**  *[[37:48](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=2268s)]*
 
 > <sup>[1](/bible/proverbs/21#v1)</sup> The king’s heart is in the hand of the Lord, as the rivers of water: he turneth it whithersoever he will.
 
 - The king's heart, his mind, is in the hand of the Lord, and he turns it as rivers of water wherever he will: peace treaty or nuclear bomb. That is what happened to Trump; do not be mad when you see it, God is behind it.
 
 
-**[Proverbs 20:24](/bible/proverbs/20#v24)**  *[[39:33](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=2373s)]*
+**[Proverbs 20:24](/bible/proverbs/20#v24)**  *[[39:40](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=2380s)]*
 
 > <sup>[24](/bible/proverbs/20#v24)</sup> Man’s goings are of the Lord; how can a man then understand his own way?
 
 - Man's goings are of the Lord, so how can a man understand his own way? Pharaoh let Israel go and then chased them because the Lord hardened and softened his heart to make him an example. Everything Trump does is of the Lord.
 
 
-**[Daniel 10:19-21](/bible/daniel/10#v19)**  *[[41:16](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=2476s)]*
+**[Daniel 10:19-21](/bible/daniel/10#v19)**  *[[41:41](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=2501s)]*
 
 > <sup>[19](/bible/daniel/10#v19)</sup> And said, O man greatly beloved, fear not: peace be unto thee, be strong, yea, be strong. And when he had spoken unto me, I was strengthened, and said, Let my lord speak; for thou hast strengthened me.
 >
@@ -91,14 +91,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "leadership", "natio
 
 *[[46:35](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=2795s)]* **In The News: The definition of a fatwa and Khamenei's fatwa against nuclear weapons, from the mid 1990s and declared at the IAEA in 2005** — The Ayatollah was the one man in Iran against nuclear weapons and was about to hand over the enriched uranium; the Lord had Trump kill him because prophecy says Iran will acquire it, and the hardliners who rise want revenge.
 
-**[Isaiah 46:10](/bible/isaiah/46#v10)**  *[[51:41](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=3101s)]*
+**[Isaiah 46:10](/bible/isaiah/46#v10)**  *[[52:24](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=3144s)]*
 
 > <sup>[10](/bible/isaiah/46#v10)</sup> Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure:
 
 - Declaring the end from the beginning: the prophets prophesied what Iran will do to the Israelis and that Iran will acquire nuclear capability no matter what America does. My counsel shall stand; not the Ayatollah nor Trump can stop it.
 
 
-**[Jeremiah 28:8-9](/bible/jeremiah/28#v8)**  *[[53:43](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=3223s)]*
+**[Jeremiah 28:8-9](/bible/jeremiah/28#v8)**  *[[53:45](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=3225s)]*
 
 > <sup>[8](/bible/jeremiah/28#v8)</sup> The prophets that have been before me and before thee of old prophesied both against many countries, and against great kingdoms, of war, and of evil, and of pestilence.
 >
@@ -109,7 +109,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "leadership", "natio
 - The prophet of peace is known only when his word comes to pass, and there will be no peace in the Middle East and no two-state solution; the Palestinians will never have their own land.
 
 
-**[Jeremiah 25:9](/bible/jeremiah/25#v9)**  *[[55:42](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=3342s)]*
+**[Jeremiah 25:9](/bible/jeremiah/25#v9)**  *[[56:07](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=3367s)]*
 
 > <sup>[9](/bible/jeremiah/25#v9)</sup> Behold, I will send and take all the families of the north, saith the Lord, and Nebuchadrezzar the king of Babylon, my servant, and will bring them against this land, and against the inhabitants thereof, and against all these nations round about, and will utterly destroy them, and make them an astonishment, and an hissing, and perpetual desolations.
 
@@ -165,7 +165,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "leadership", "natio
 
 *[[1:03:50](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=3830s)]* **In The News: Iran's AI videos trolling Trump and Netanyahu, and Trump saying the war is finished three times** — The Iranians are not backward; their women are professors and physicists building the weapons. But do not make the man who rules the nations in anger angry, or he blows up a nuclear power plant.
 
-**[Matthew 24:3-8](/bible/matthew/24#v3)**  *[[1:17:02](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=4622s)]*
+**[Matthew 24:3-8](/bible/matthew/24#v3)**  *[[1:17:20](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=4640s)]*
 
 > <sup>[3](/bible/matthew/24#v3)</sup> And as he sat upon the mount of Olives, the disciples came unto him privately, saying, Tell us, when shall these things be? and what shall be the sign of thy coming, and of the end of the world?
 
@@ -184,7 +184,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "leadership", "natio
 > <sup>[8](/bible/matthew/24#v8)</sup> All these are the beginning of sorrows.
 
 
-**[Jeremiah 51:49](/bible/jeremiah/51#v49)**  *[[1:20:26](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=4826s)]*
+**[Jeremiah 51:49](/bible/jeremiah/51#v49)**  *[[1:20:51](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=4851s)]*
 
 > <sup>[49](/bible/jeremiah/51#v49)</sup> As Babylon hath caused the slain of Israel to fall, so at Babylon shall fall the slain of all the earth.
 
@@ -203,7 +203,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "leadership", "natio
     With violence shall that great city Babylon be thrown down, and in her was found the blood of prophets, of saints and of all that were slain upon the earth: the prophets and saints will be killed in America, and she is the cause of all the earth's slain, as angels worked with Nebuchadnezzar's army in Ezekiel 9.
 
 
-**[Revelation 6:7-8](/bible/revelation/6#v7)**  *[[1:25:05](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=5105s)]*
+**[Revelation 6:7-8](/bible/revelation/6#v7)**  *[[1:25:25](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=5125s)]*
 
 > <sup>[7](/bible/revelation/6#v7)</sup> And when he had opened the fourth seal, I heard the voice of the fourth beast say, Come and see.
 
@@ -228,7 +228,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "leadership", "natio
 
 *[[1:34:50](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=5690s)]* **In The News: The Fourth Part of the World by Toby Lester: global discovery, imperial ambition and the birth of America** — America is the fourth part of the earth of Revelation 6, and Trump's Monroe Doctrine tells China and Russia the Western Hemisphere is his.
 
-**[2 Esdras 16:19-22](/bible/2-esdras/16#v19)**  *[[1:37:37](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=5857s)]*
+**[2 Esdras 16:19-22](/bible/2-esdras/16#v19)**  *[[1:37:45](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=5865s)]*
 
 > <sup>[19](/bible/2-esdras/16#v19)</sup> Behold, famine and plague, tribulation and anguish, are sent as scourges for amendment.
 >
@@ -253,7 +253,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "leadership", "natio
 
 *[[1:52:00](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=6720s)]* **In The News: Fuel panic in the Philippines, Thailand, India, Vietnam and Australia, and the Philippine state of national energy emergency** — One move by Iran and the whole world is walking to work; that is the famine the pale horse brings.
 
-**[Ecclesiastes 5:8-10](/bible/ecclesiastes/5#v8)**  *[[1:58:45](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=7125s)]*
+**[Ecclesiastes 5:8-10](/bible/ecclesiastes/5#v8)**  *[[1:59:16](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=7156s)]*
 
 > <sup>[8](/bible/ecclesiastes/5#v8)</sup> If thou seest the oppression of the poor, and violent perverting of judgment and justice in a province, marvel not at the matter: for he that is higher than the highest regardeth; and there be higher than they.
 >
@@ -272,7 +272,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "leadership", "natio
 
 *[[2:06:17](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=7577s)]* **In The News: The fertilizer shock: a third of the world's urea and a quarter of its ammonia pass through the strait, prices up thirty-seven per cent in a week, at the start of spring sowing** — Fertilizer is made from gas, half the world's food depends on it, and smaller harvests mean the famine that scripture promised.
 
-**[2 Esdras 15:1-8](/bible/2-esdras/15#v1)**  *[[2:12:19](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=7939s)]*
+**[2 Esdras 15:1-8](/bible/2-esdras/15#v1)**  *[[2:12:53](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=7973s)]*
 
 > <sup>[1](/bible/2-esdras/15#v1)</sup> Behold, speak thou in the ears of my people the words of prophecy, which I will put in thy mouth, saith the Lord:
 >
@@ -362,7 +362,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "leadership", "natio
 > <sup>[17](/bible/2-esdras/16#v17)</sup> Woe is me! woe is me! who will deliver me in those days?
 
 
-**[2 Esdras 16:39-41](/bible/2-esdras/16#v39)**  *[[2:35:05](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=9305s)]*
+**[2 Esdras 16:39-41](/bible/2-esdras/16#v39)**  *[[2:35:55](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=9355s)]*
 
 - The plagues shall not be slack to come upon the earth, the world shall mourn and sorrows come on every side; eighty per cent of the Caribbean's food comes from abroad, and if America falls everybody falls.
 
@@ -386,7 +386,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "leadership", "natio
 
 ## In Closing
 
-*[[2:37:53](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=9473s)]* O my people, hear my word: make you ready to the battle, and in those evils be even as pilgrims upon the earth. Be willing to leave it all when things get crazy. A lot of suffering is about to take place. With that, brothers and sisters, I say shalom.
+*[[2:37:29](https://www.youtube.com/watch?v=tbNxY_tnFF4&t=9449s)]* O my people, hear my word: make you ready to the battle, and in those evils be even as pilgrims upon the earth. Be willing to leave it all when things get crazy. A lot of suffering is about to take place. With that, brothers and sisters, I say shalom.
 
 ## Announcements & References
 
