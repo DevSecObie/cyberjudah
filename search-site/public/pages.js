@@ -402,7 +402,7 @@ const HUB = [
   ["/history", "Our Hidden History", "Every episode, newest first."],
   ["/study", "4 Chapters a Day", "Study notes on each chapter, by book."],
   ["/books", "Books", "Books to read here, and the books the classes read from."],
-  ["/doctrine", "Doctrine", "What is commonly taught, answered from the scriptures."],
+  ["/doctrine", "False Doctrines", "What is commonly taught, answered from the scriptures."],
   ["/topics", "Topics", "Classes and cases gathered by subject."],
   ["/glossary", "Glossary", "The words the classes use."],
   ["/encyclopedia", "Encyclopedia", "Longer articles on the main subjects."],
@@ -420,8 +420,8 @@ async function libraryHub(el) {
 
 async function doctrines(el) {
   const idx = await get("/api/doctrine/index.json");
-  document.title = "Doctrine · CyberJudah";
-  el.innerHTML = `<article class="pg">${head("Answered from the scriptures", "Doctrine", "What is commonly taught, and what the scriptures and the classes say.")}${list(idx.map((d) => link(`/doctrine/${d.slug}`, d.name, esc(d.claim))))}</article>`;
+  document.title = "False Doctrines · CyberJudah";
+  el.innerHTML = `<article class="pg">${head("Answered from the scriptures", "False Doctrines", "What is commonly taught, and what the scriptures and the classes say.")}${list(idx.map((d) => link(`/doctrine/${d.slug}`, d.name, esc(d.claim))))}</article>`;
 }
 
 async function doctrine(el, path, params, [slug]) {
@@ -429,7 +429,7 @@ async function doctrine(el, path, params, [slug]) {
   document.title = `${d.name} · CyberJudah`;
   const said = (xs = []) => (xs.length ? momentsHtml(xs.slice().sort(byRank((x) => x.teacher)).map((x) => ({ ...x, said: x.text })), urls) : "");
   const rel = d.related || {};
-  el.innerHTML = `<article class="pg bk">${head("Doctrine", d.name)}
+  el.innerHTML = `<article class="pg bk">${head("False doctrine", d.name)}
     <div class="dc-claim"><span>The claim</span><p>${esc(d.claim)}</p></div>
     ${section("Answered from the scriptures", (d.answers || []).map((a) => `<div class="dc-answer">${(a.refs || []).map(refCard).join("")}${said(a.sense)}</div>`).join(""))}
     ${section("More scriptures", (d.scriptures || []).map((s) => `<div class="dc-answer">${refCard(s)}${said(s.points)}</div>`).join(""))}

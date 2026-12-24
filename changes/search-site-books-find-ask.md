@@ -1,2 +1,3 @@
 - Notes pages: Find on this page marks every match and steps through them; Ask AI about this class answers from that class's own notes and links each source to its moment.
-- Books: a Books section with the library's books to read in full by chapter, and every book and Wikipedia page read in the classes with the moments it was read, each playing on the page.
+- Books: the library as covers by shelf, with a row of them on the home page. A book we hold opens to read by chapter; every book and Wikipedia page read in the classes shows the moments it was read, each playing in place, with Ask about this book.
+- New pages: False Doctrines, Glossary, Topics, and lists of every class, short teaching, Our Hidden History episode, study note and encyclopedia article, all reachable from a More page.
