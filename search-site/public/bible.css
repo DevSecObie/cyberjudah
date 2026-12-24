@@ -360,3 +360,17 @@ html.bb-th-dark .tg.site .bb, html.bb-th-black .tg.site .bb { --bb-redc: #ff6b6b
 @media (prefers-color-scheme: dark) { html:not(.bb-th-light):not(.bb-th-sepia) .tg.site .bb { --bb-redc: #ff6b6b; } }
 .tg.site .bb:not(.bb-nored) .bb-red { color: var(--bb-redc); }
 @media print { .tg.site .bb .bb-red { color: #a00 !important; } }
+
+/* The player bar while a chapter recording plays */
+.tg.site .bb-player[hidden] { display: none; }
+.tg.site .bb-player { position: fixed; top: auto; height: auto; aspect-ratio: auto; left: 50%; translate: -50% 0; bottom: calc(28px + env(safe-area-inset-bottom)); z-index: 21; display: flex; align-items: center; gap: 2px; padding: 5px; border-radius: 999px; background: color-mix(in srgb, var(--hig-cell) 90%, transparent); border: 0.5px solid var(--hig-sep); -webkit-backdrop-filter: blur(18px) saturate(1.8); backdrop-filter: blur(18px) saturate(1.8); box-shadow: 0 8px 26px -10px rgba(0, 0, 0, 0.45); }
+.tg.site .bb-player button { display: grid; place-items: center; min-width: 42px; height: 40px; padding: 0 4px; border: 0; border-radius: 999px; background: none; color: var(--hig-label); font: 600 14px/1 var(--hig-font, system-ui); cursor: pointer; }
+.tg.site .bb-player button:hover { background: color-mix(in srgb, var(--hig-label) 8%, transparent); }
+.tg.site .bb-player .bb-player-main { background: var(--hig-blue); color: #fff; }
+.tg.site .bb-player [aria-pressed="true"] { color: var(--hig-blue); }
+.tg.site .bb-picking .bb-player { display: none; }
+@media (max-width: 1023px) {
+  .tg.site .bb-player { bottom: calc(84px + env(safe-area-inset-bottom)); max-width: calc(100vw - 16px); }
+  .tg.site .bb-playing .bb-float { display: none; }
+}
+@media print { .tg.site .bb-player { display: none; } }

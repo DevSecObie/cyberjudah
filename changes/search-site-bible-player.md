@@ -1,0 +1,1 @@
+- Search site: while a chapter is read aloud the Bible reader shows a player bar with back and forward ten seconds, pause, speed, repeat, a sleep timer and stop; a class video on the page pauses when the reading starts.
