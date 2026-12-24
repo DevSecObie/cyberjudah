@@ -583,14 +583,13 @@ function playMoments(el) {
   });
 }
 // The top of a book's page: its cover beside its name, and a question to the AI about it.
-const bookTop = (b, where, extra = "") => `<div class="bk-top">${coverOf(b)}<div class="bk-top-in"><h1>${esc(b.title)}</h1>${b.subtitle ? `<p>${esc(b.subtitle)}</p>` : ""}<small>${esc([b.author, b.year].filter(Boolean).join(" · "))}</small><small class="bk-where${where === "Read here" ? " here" : ""}">${esc(where)}</small>${extra}</div></div>
-  <button type="button" class="bk-ask" data-ask="${esc(`What did the classes teach from ${b.title}${b.author ? ` by ${b.author}` : ""}?`)}"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7Z"/></svg>Ask about this book</button>`;
+const bookTop = (b, where, extra = "", start = "") => `<div class="bk-top">${coverOf(b)}<div class="bk-top-in"><h1>${esc(b.title)}</h1>${b.subtitle ? `<p>${esc(b.subtitle)}</p>` : ""}<small>${esc([b.author, b.year].filter(Boolean).join(" · "))}</small><small class="bk-where${where === "Read here" ? " here" : ""}">${esc(where)}</small>${extra}<div class="bk-acts">${start}<button type="button" class="bk-ask" data-ask="${esc(`What did the classes teach from ${b.title}${b.author ? ` by ${b.author}` : ""}?`)}"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7Z"/></svg>Ask about this book</button></div></div></div>`;
 
 async function classBook(el, path, params, [slug]) {
   const [all, urls] = await Promise.all([classBooks(), notesByVideo()]);
   const b = all.find((x) => slugOf(x.title) === slug); if (!b) throw new Error("404");
   document.title = `${b.title} · CyberJudah`;
-  el.innerHTML = `<article class="pg bk">${bookTop(b, "In the classes")}
+  el.innerHTML = `<article class="pg bk bk-only">${bookTop(b, "In the classes")}
     ${section("In the classes", momentsHtml((b.moments || []).slice().sort(byRank((m) => m.teacher)), urls))}</article>`;
   playMoments(el);
 }
@@ -599,7 +598,7 @@ async function wikiPage(el, path, params, [name]) {
   const [all, urls] = await Promise.all([wikiPages(), notesByVideo()]);
   const w = all.find((x) => x.wiki === decodeURIComponent(name)); if (!w) throw new Error("404");
   document.title = `${w.title} · CyberJudah`;
-  el.innerHTML = `<article class="pg bk">${head("Wikipedia page read on screen", w.title)}${section("In the classes", momentsHtml((w.moments || []).slice().sort(byRank((m) => m.teacher)), urls))}</article>`;
+  el.innerHTML = `<article class="pg bk bk-only">${head("Wikipedia page read on screen", w.title)}${section("In the classes", momentsHtml((w.moments || []).slice().sort(byRank((m) => m.teacher)), urls))}</article>`;
   playMoments(el);
 }
 
@@ -612,22 +611,85 @@ async function libraryBook(el, path, params, [slug]) {
   const lastCh = last != null && b.chapters.find((c) => String(c.k) === last);
   const reads = (b.reads || []).slice().sort(byRank((r) => r.teacher));
   const start = `<a class="bk-start" href="/books/${esc(slug)}/${lastCh ? lastCh.k : b.chapters[0]?.k ?? 0}">${lastCh ? `Continue: ${esc(lastCh.title || `Part ${lastCh.k + 1}`)}` : "Start reading"}</a>`;
-  el.innerHTML = `<article class="pg bk">${bookTop(b, "Read here", `${b.publisher ? `<small>${esc(b.publisher)}</small>` : ""}${b.license ? `<small>${esc(b.license)}</small>` : ""}${start}`)}
-    ${reads.length ? section("Read in the classes", momentsHtml(reads, urls)) : ""}${section("Contents", chapters)}</article>`;
+  el.innerHTML = `<article class="pg bk">${bookTop(b, "Read here", `${b.publisher ? `<small>${esc(b.publisher)}</small>` : ""}${b.license ? `<small>${esc(b.license)}</small>` : ""}`, start)}
+    <div class="bk-cols"><div class="bk-main">${section("Contents", chapters)}</div>${reads.length ? `<aside class="bk-aside">${section("Read in the classes", momentsHtml(reads, urls))}</aside>` : ""}</div></article>`;
   playMoments(el);
 }
 
-async function bookChapter(el, path, params, [slug, k]) {
+// A chapter opens as the book's own pages (the scans), turned one or two at a time; the words
+// alone are a tap away for searching and small screens.
+const scanOf = (b, c, pg) => (b.scan && pg.img != null && pg.img !== "None" ? b.scan.replace("{id}", encodeURIComponent(c.item || b.items?.[0]?.id || "")).replace("{img}", encodeURIComponent(pg.img)) : "");
+async function bookChapter(el, path, params, [slug, k], hash = "") {
   const [b, c] = await Promise.all([get(`/api/library/${slug}/book.json`), get(`/api/library/${slug}/chapter/${k}.json`)]);
   const i = b.chapters.findIndex((x) => String(x.k) === String(k)), prev = b.chapters[i - 1], next = b.chapters[i + 1];
-  const title = [c.n, c.title].filter(Boolean).join(". ") || `Part ${Number(k) + 1}`;
+  const name = (x) => [x.n, x.title].filter(Boolean).join(". ") || `Part ${Number(x.k) + 1}`;
+  const title = name(c), pages = c.pages || [];
   document.title = `${title} · ${b.title} · CyberJudah`;
   try { localStorage.setItem(`cj-book:${slug}`, String(k)); } catch { /* nothing kept */ }
-  const para = (t) => String(t || "").split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean).map((x) => `<p>${esc(x)}</p>`).join("");
-  const nav = `<nav class="bk-nav" aria-label="Chapters">${prev ? `<a href="/books/${esc(slug)}/${prev.k}" rel="prev">‹ ${esc(prev.title || "Previous")}</a>` : "<span></span>"}${next ? `<a href="/books/${esc(slug)}/${next.k}" rel="next">${esc(next.title || "Next")} ›</a>` : "<span></span>"}</nav>`;
-  el.innerHTML = `<article class="pg bk pg-note">${head("", title, `<a href="/books/${esc(slug)}">${esc(b.title)}</a>`)}
-    <div class="pg-cols one"><div class="pg-body pg-main bk-text">${(c.pages || []).map((pg) => `<section class="bk-page" id="p${esc(pg.page)}"><span class="bk-pn" aria-label="Page ${esc(pg.page)}">${esc(pg.page)}</span>${para(pg.text)}</section>`).join("")}${nav}</div></div></article>`;
-  readingAids(el.querySelector(".pg-note"), path.replace(/\/$/, ""), { resume: !location.hash && history.state?.y == null });
+  const scans = pages.length > 0 && pages.every((pg) => scanOf(b, c, pg));
+  let view = "pages"; try { view = localStorage.getItem("cj-book-view") || "pages"; } catch { /* default */ }
+  if (!scans) view = "text";
+  const seg = scans ? `<div class="bkr-seg" role="group" aria-label="How to read">${[["pages", "Pages"], ["text", "Text"]].map(([v, l]) => `<button type="button" data-view="${v}"${v === view ? ' aria-pressed="true"' : ' aria-pressed="false"'}>${l}</button>`).join("")}</div>` : "";
+  const pick = `<label class="bkr-ch"><span class="tg-sr">Chapter</span><select aria-label="Chapter">${b.chapters.map((x) => `<option value="${esc(x.k)}"${String(x.k) === String(k) ? " selected" : ""}>${esc(name(x))}</option>`).join("")}</select></label>`;
+  const chapNav = `<nav class="bk-nav" aria-label="Chapters">${prev ? `<a href="/books/${esc(slug)}/${prev.k}" rel="prev">‹ ${esc(prev.title || "Previous")}</a>` : "<span></span>"}${next ? `<a href="/books/${esc(slug)}/${next.k}" rel="next">${esc(next.title || "Next")} ›</a>` : "<span></span>"}</nav>`;
+  const go = (url) => { const a = document.createElement("a"); a.href = url; el.append(a); a.click(); a.remove(); };
+  const wire = () => {
+    el.querySelector(".bkr-ch select")?.addEventListener("change", (e) => go(`/books/${slug}/${e.target.value}`));
+    el.querySelector(".bkr-seg")?.addEventListener("click", (e) => { const v = e.target.closest("button[data-view]")?.dataset.view; if (!v || v === view) return; try { localStorage.setItem("cj-book-view", v); } catch { /* not kept */ } bookChapter(el, path, params, [slug, k], location.hash); });
+  };
+  if (view === "text") {
+    const para = (t) => String(t || "").split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean).map((x) => `<p>${esc(x)}</p>`).join("");
+    el.innerHTML = `<article class="pg bk pg-note">${head("", title, `<a href="/books/${esc(slug)}">${esc(b.title)}</a>`)}<div class="bkr-bar bkr-bar-text">${pick}${seg}</div>
+      <div class="pg-cols one"><div class="pg-body pg-main bk-text">${pages.map((pg) => `<section class="bk-page" id="p${esc(pg.page)}"><span class="bk-pn" aria-label="Page ${esc(pg.page)}">${esc(pg.page)}</span>${para(pg.text)}</section>`).join("")}${chapNav}</div></div></article>`;
+    wire();
+    readingAids(el.querySelector(".pg-note"), path.replace(/\/$/, ""), { resume: !location.hash && history.state?.y == null });
+    return;
+  }
+  const ic = (d) => `<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
+  const small = (u) => u.replace("_w1200.", "_w120.");
+  el.innerHTML = `<article class="pg bk bkr"><header class="bkr-bar">
+      <button type="button" class="bkr-btn bkr-rail-btn" aria-pressed="true" aria-label="Show or hide the page list">${ic("M4 5h16v14H4zM9 5v14")}</button>
+      <a class="bkr-book" href="/books/${esc(slug)}">${esc(b.title)}</a>${pick}
+      <div class="bkr-turn"><button type="button" class="bkr-btn" data-turn="-1" aria-label="Previous page">${ic("m15 6-6 6 6 6")}</button>
+        <label class="bkr-at">Page <input type="text" inputmode="numeric" autocomplete="off" aria-label="Go to page" size="4"><span>${b.pages ? `of ${esc(b.pages)}` : ""}</span></label>
+        <button type="button" class="bkr-btn" data-turn="1" aria-label="Next page">${ic("m9 6 6 6-6 6")}</button></div>
+      <div class="bkr-turn"><button type="button" class="bkr-btn" data-zoom="-1" aria-label="Smaller">${ic("M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm9 3-4.35-4.35M8 11h6")}</button><span class="bkr-z" role="status">Fit</span><button type="button" class="bkr-btn" data-zoom="1" aria-label="Larger">${ic("M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm9 3-4.35-4.35M8 11h6M11 8v6")}</button>
+        <button type="button" class="bkr-btn bkr-full" aria-label="Full screen">${ic("M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5")}</button></div>${seg}</header>
+    <div class="bkr-body"><nav class="bkr-rail" aria-label="Pages in this chapter">${pages.map((pg, n) => `<button type="button" data-n="${n}" aria-label="Page ${esc(pg.page)}"><img src="${esc(small(scanOf(b, c, pg)))}" alt="" loading="lazy" decoding="async"><span>${esc(pg.page)}</span></button>`).join("")}</nav>
+    <div class="bkr-strip" tabindex="0" aria-label="${esc(title)}, pages">${pages.map((pg, n) => `<figure class="bkr-pg" id="p${esc(pg.page)}" data-page="${esc(pg.page)}"><img src="${esc(scanOf(b, c, pg))}" alt="Page ${esc(pg.page)} of ${esc(b.title)}"${n < 2 ? "" : ' loading="lazy"'} decoding="async"></figure>`).join("")}</div></div>${chapNav}</article>`;
+  wire();
+  const art = el.querySelector(".bkr"), strip = art.querySelector(".bkr-strip"), rail = art.querySelector(".bkr-rail"), input = art.querySelector(".bkr-at input"), zl = art.querySelector(".bkr-z"), figs = [...strip.children];
+  const key = `cj-book-pg:${slug}:${k}`, ZOOMS = [0, 75, 100, 125, 150, 200];
+  let z = 0;
+  const cur = () => { if (z) { const top = strip.getBoundingClientRect().top + strip.clientHeight / 3; return Math.max(0, figs.findIndex((f) => f.getBoundingClientRect().bottom > top)); } return Math.round(strip.scrollLeft / (figs[0]?.offsetWidth || 1)); };
+  const label = () => {
+    const n = Math.min(figs.length - 1, Math.max(0, cur()));
+    if (document.activeElement !== input) input.value = figs[n]?.dataset.page ?? "";
+    for (const t of rail.children) t.toggleAttribute("aria-current", Number(t.dataset.n) === n);
+    const on = rail.querySelector("[aria-current]"); if (on && rail.clientHeight) { const top = on.offsetTop - rail.offsetTop; if (top < rail.scrollTop || top + on.offsetHeight > rail.scrollTop + rail.clientHeight) rail.scrollTop = top - 10; }
+    try { localStorage.setItem(key, String(n)); } catch { /* not kept */ }
+  };
+  const to = (n, smooth = true) => { const f = figs[Math.min(figs.length - 1, Math.max(0, n))]; if (!f) return; const how = smooth && !matchMedia("(prefers-reduced-motion: reduce)").matches ? "smooth" : "auto"; if (z) strip.scrollTo({ top: f.offsetTop - strip.offsetTop, behavior: how }); else strip.scrollTo({ left: f.offsetLeft - strip.offsetLeft, behavior: how }); };
+  const step = () => (z ? 1 : Math.max(1, Math.round(strip.clientWidth / (figs[0]?.offsetWidth || 1))));
+  const turn = (d) => { const n = cur() + d * step(); if (n < 0 && prev) return go(`/books/${slug}/${prev.k}`); if (n > figs.length - 1 && next) return go(`/books/${slug}/${next.k}`); to(n); };
+  const zoom = (i) => { const n = cur(); z = Math.min(ZOOMS.length - 1, Math.max(0, i)); art.classList.toggle("zoom", z > 0); strip.style.setProperty("--bkr-z", String((ZOOMS[z] || 100) / 100)); zl.textContent = z ? `${ZOOMS[z]}%` : "Fit"; requestAnimationFrame(() => { to(n, false); label(); }); };
+  art.querySelector(".bkr-bar").addEventListener("click", (e) => {
+    const t = e.target.closest("[data-turn]"), zz = e.target.closest("[data-zoom]");
+    if (t) turn(Number(t.dataset.turn));
+    else if (zz) zoom(z + Number(zz.dataset.zoom));
+    else if (e.target.closest(".bkr-rail-btn")) { const b2 = e.target.closest(".bkr-rail-btn"), on = art.classList.toggle("no-rail"); b2.setAttribute("aria-pressed", String(!on)); requestAnimationFrame(() => to(cur(), false)); }
+    else if (e.target.closest(".bkr-full")) { if (document.fullscreenElement) document.exitFullscreen(); else art.requestFullscreen?.().catch(() => {}); }
+  });
+  rail.addEventListener("click", (e) => { const t = e.target.closest("button[data-n]"); if (t) to(Number(t.dataset.n)); });
+  input.addEventListener("focus", () => input.select());
+  input.addEventListener("keydown", (e) => { if (e.key !== "Enter") return; e.preventDefault(); const n = figs.findIndex((f) => f.dataset.page === input.value.trim()); if (n >= 0) { to(n); input.blur(); return; }
+    const want = Number(input.value), ch = Number.isFinite(want) && b.chapters.find((x) => Number(x.page) <= want && want <= Number(x.end ?? x.page)); if (ch) go(`/books/${slug}/${ch.k}#p${want}`); else { input.blur(); label(); } });
+  input.addEventListener("blur", label);
+  art.addEventListener("keydown", (e) => { if (e.target === input || e.target.tagName === "SELECT") return; if (e.key === "ArrowRight" || e.key === "PageDown") { e.preventDefault(); turn(1); } else if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); turn(-1); } });
+  let tick; strip.addEventListener("scroll", () => { clearTimeout(tick); tick = setTimeout(label, 80); }, { passive: true });
+  const want = hash ? figs.findIndex((f) => f.id === decodeURIComponent(hash.slice(1))) : -1;
+  let kept = 0; try { kept = Number(localStorage.getItem(key)) || 0; } catch { /* none */ }
+  requestAnimationFrame(() => { to(want >= 0 ? want : kept, false); label(); });
 }
 
 // ---------- catalogs: the Law, Precepts, Cases ----------
