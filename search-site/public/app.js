@@ -1,5 +1,5 @@
 import { liquidGlass } from "./liquid-glass.js";
-import { isPage, drawPage, panelFor, nameSuggestions, warmNames } from "./pages.js";
+import { isPage, drawPage, panelFor, nameSuggestions, warmNames, homeShelf, homeExample } from "./pages.js";
 // The search page. Asks /api/search (Meilisearch); when that answers 503 or fails, searches
 // the Pagefind index that data.cyberjudah.io publishes, in the browser.
 const DATA = "https://data.cyberjudah.io";
@@ -150,7 +150,9 @@ function rail(groups, kind, teachers) {
 
 // The AI chat box: answers on the page from the library (POST /api/ask), in the mini app's own
 // question and answer look. The conversation stays while the results change around it.
-const chat = { turns: [], busy: false };
+// One conversation for the whole library, and one for each class asked about on its page.
+const library = { turns: [], busy: false };
+let chat = library;
 const b64url = (t) => btoa(String.fromCharCode(...new TextEncoder().encode(t))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 const askLink = (question) => `${ASK_APP}?startapp=${b64url(question.slice(0, 300))}`;
 
@@ -195,11 +197,12 @@ function turnHtml(t, i) {
 }
 
 function chatBox(q) {
-  const ideas = chat.turns.length ? [] : q ? [`What did the classes teach about ${q}?`, `Where is ${q} in Scripture?`] : [];
+  const ideas = chat.turns.length ? [] : chat.about ? ["Summarize this class", "Which scriptures were opened, and why?", "What are the main points to remember?"]
+    : q ? [`What did the classes teach about ${q}?`, `Where is ${q} in Scripture?`] : [];
   return `<section class="sr-chat" aria-label="CyberJudah AI">
     <div class="tg-a-head"><img src="/lion.webp" alt=""><b>CyberJudah AI</b><span>from the classes</span></div>
-    ${chat.turns.length ? `<div class="sr-chat-log" aria-live="polite">${chat.turns.map(turnHtml).join("")}</div>` : `<p class="sr-chat-hint">Ask a question in your own words. The answer quotes the classes, with a link to each source.</p>`}
-    ${ideas.length ? `<div class="sr-chat-ideas">${ideas.map((t) => `<button type="button" data-ask="${esc(t)}">${esc(t)}</button>`).join("")}</div>` : ""}
+    ${chat.turns.length ? `<div class="sr-chat-log" aria-live="polite">${chat.turns.map(turnHtml).join("")}</div>` : `<p class="sr-chat-hint">${chat.about ? "Ask anything about this class. The answer comes from its notes, with a link to each moment." : "Ask a question in your own words. The answer quotes the classes, with a link to each source."}</p>`}
+    ${ideas.length ? `<div class="sr-chat-ideas">${ideas.map((t) => `<button type="button" data-ask="${esc(t)}"${chat.about ? ' data-send="1"' : ""}>${esc(t)}</button>`).join("")}</div>` : ""}
     <form class="pb sr-chat-input${chat.busy ? " busy" : ""}"><textarea aria-label="CyberJudah AI" rows="1" placeholder="${chat.turns.length ? "Type a follow-up…" : "Type a question…"}" maxlength="300"></textarea>
       <div class="pb-actions"><span class="pb-tip"><kbd>Enter</kbd> to ask <span class="pb-bar" aria-hidden="true"></span> <kbd>Shift</kbd> + <kbd>Enter</kbd> new line</span>
       <button type="submit" class="pb-send" aria-label="${chat.busy ? "Answering" : "Ask"}"${chat.busy ? " disabled" : ""}>${chat.busy ? `<span class="pb-stop" aria-hidden="true"></span>` : icon("arrowUp", 16)}</button></div></form>
@@ -213,7 +216,7 @@ function drawChat() {
     // A new question shows at the bottom; a finished answer stays where it is being read.
     const log = el.querySelector(".sr-chat-log"); if (log) log.scrollTop = chat.busy || was === undefined ? log.scrollHeight : was;
   }
-  $("app").classList.toggle("at-asked", chat.turns.length > 0);
+  $("app").classList.toggle("at-asked", library.turns.length > 0);
 }
 
 // While an answer streams, only its text changes: the box, the field and the list keep their place,
@@ -234,10 +237,10 @@ async function sendAsk(question) {
   const q = question.trim().slice(0, 300);
   if (!q || chat.busy) return;
   const history = chat.turns.filter((t) => t.done && !t.error).map((t) => ({ q: t.q, a: splitFollowups(t.a).answer }));
-  const turn = { q, a: "", sources: [], done: false };
+  const turn = { q, a: "", sources: [], done: false }, mine = chat;
   chat.turns.push(turn); chat.busy = true; drawChat();
   try {
-    const res = await fetch("/api/ask", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ q, history }) });
+    const res = await fetch("/api/ask", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ q, history, ...(mine.about ? { about: mine.about.path } : {}) }) });
     if (!res.ok) { turn.error = (await res.json().catch(() => ({}))).error || "default"; return; }
     const reader = res.body.getReader(), dec = new TextDecoder(); let buf = "", last = 0;
     for (;;) {
@@ -245,11 +248,11 @@ async function sendAsk(question) {
       buf += dec.decode(value, { stream: true });
       const lines = buf.split("\n"); buf = lines.pop();
       for (const l of lines) { if (!l) continue; const m = JSON.parse(l); if (m.sources) turn.sources = m.sources; if (m.t) turn.a += m.t; }
-      if (Date.now() - last > 120) { last = Date.now(); drawAnswer(); }
+      if (Date.now() - last > 120 && mine === chat) { last = Date.now(); drawAnswer(); }
     }
     if (!turn.a.trim()) turn.error = "default";
   } catch { turn.error = "default"; }
-  finally { turn.done = true; chat.busy = false; drawChat(); }
+  finally { turn.done = true; mine.busy = false; if (mine === chat) drawChat(); }
 }
 
 // A result in the style of a web search: where it lives, the title as the link, then a line or two.
@@ -560,7 +563,8 @@ $("results").addEventListener("click", (e) => {
 fetch(`${DATA}/api/stats.json`).then((r) => r.json()).then((s) => {
   $("latest").innerHTML = (s.recent || []).filter((n) => n.kind === "class").slice(0, 4).map((n) =>
     `<a class="tg-hit class" href="${esc(href(n.url))}">${n.thumb ? `<span class="thumb"><img src="${esc(DATA + n.thumb)}" alt="" loading="lazy"></span>` : `<span class="thumb none">${icon("book", 18)}</span>`}<span class="lines"><b>${esc(n.title)}</b><small>${esc([n.teacher, day(n.date)].filter(Boolean).join(" · "))}</small></span></a>`).join("");
-}).catch(() => { $("latest").parentElement.hidden = true; });
+  $("latest-box").hidden = !$("latest").children.length;
+}).catch(() => { $("latest-box").hidden = true; });
 
 // A missing thumbnail is dropped (CSP allows no inline handlers).
 // A picture that fails is taken away; a class picture first tries YouTube's own copy of it.
@@ -569,6 +573,30 @@ document.addEventListener("error", (e) => {
   if (img.dataset.yt && !img.dataset.tried) { img.dataset.tried = "1"; img.src = `https://i.ytimg.com/vi/${encodeURIComponent(img.dataset.yt)}/mqdefault.jpg`; return; }
   img.remove();
 }, true);
+
+// CyberJudah AI asked about one class, in a sheet over its page. Each class keeps its own conversation.
+const classChats = new Map();
+let aiSheet = null;
+addEventListener("cj-ask", (e) => { const q = String(e.detail?.q || "").trim(); setMode("ask"); if (q) sendAsk(q); });
+addEventListener("cj-ask-about", (e) => {
+  const { path, title } = e.detail;
+  if (!classChats.has(path)) classChats.set(path, { turns: [], busy: false, about: { path, title } });
+  chat = classChats.get(path);
+  if (!aiSheet) {
+    aiSheet = document.createElement("dialog"); aiSheet.className = "pg-sheet ra-ai"; aiSheet.setAttribute("aria-labelledby", "ra-ai-title");
+    aiSheet.addEventListener("close", () => { chat = library; drawChat(); });
+    aiSheet.addEventListener("click", (ev) => {
+      if (ev.target === aiSheet || ev.target.closest("[data-close]")) { aiSheet.close(); return; }
+      // A source opens its moment of the class on the page underneath.
+      if (ev.target.closest(".sr-srcs a, .prose a")) aiSheet.close();
+    });
+    $("app").append(aiSheet);
+  }
+  aiSheet.innerHTML = `<div class="pg-sheet-in"><header class="pg-sheet-head"><span class="pg-sheet-grab" aria-hidden="true"></span><h2 id="ra-ai-title">CyberJudah AI</h2><button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button></header><p class="ra-ai-of">About this class: ${esc(title)}</p><div data-chat></div></div>`;
+  drawChat();
+  aiSheet.showModal();
+  aiSheet.querySelector("textarea")?.focus({ preventScroll: true });
+});
 
 // Back to results finds them as they were: the same query, filter, page and scroll position.
 let kept = null;
@@ -627,3 +655,5 @@ document.addEventListener("click", (e) => {
 addEventListener("popstate", route);
 route();
 liquidGlass();
+homeShelf($("shelf"));
+homeExample($("example"));

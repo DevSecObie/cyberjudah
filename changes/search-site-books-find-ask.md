@@ -1,0 +1,5 @@
+- Notes pages: Find on this page marks every match and steps through them; Ask AI about this class answers from that class's own notes and links each source to its moment.
+- Books: the library as covers by shelf, with a row of them on the home page. A book we hold opens to read by chapter; every book and Wikipedia page read in the classes shows the moments it was read, each playing in place, with Ask about this book.
+- New pages: False Doctrines, Glossary, Topics, and lists of every class, short teaching, Our Hidden History episode, study note and encyclopedia article, all reachable from a More page.
+- Home page: the section links show once (the tiles), Latest classes stays hidden until it has classes, and a line under the search field says when to search and when to ask.
+- Home page: one real example under the search (a verse, a Bishop's words on it, and the moment in the class), a kind on each starter search, and a / key hint on desktop.

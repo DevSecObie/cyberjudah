@@ -38,12 +38,12 @@
     position: fixed; top: 14px; right: 24px; z-index: 12; display: flex; gap: 4px; align-items: center;
   }
   .tg.site .sr-nav a {
-    padding: 7px 12px; border-radius: 999px; color: var(--hig-label); text-decoration: none;
+    padding: 7px 10px; border-radius: 999px; color: var(--hig-label); text-decoration: none;
     font: 500 14px/18px var(--hig-font); opacity: 0.8;
   }
   .tg.site .sr-nav a:hover { opacity: 1; background: var(--hig-fill); }
   .tg.site .sr-nav a[aria-current] { opacity: 1; color: var(--hig-blue); background: color-mix(in srgb, var(--hig-blue) 12%, transparent); }
-  .tg.site:not(.at-home) .tg-composer, .tg.site.at-ask .tg-composer { width: min(600px, 100vw - var(--gs-x) - 560px) !important; }
+  .tg.site:not(.at-home) .tg-composer, .tg.site.at-ask .tg-composer { width: min(600px, 100vw - var(--gs-x) - 600px) !important; }
   .tg.site.at-home:not(.at-ask) .sr-brand { display: flex; }
 }
 
@@ -76,7 +76,8 @@
 /* Phone: a glass strip behind Back, so a page's text never runs under it (the reader has its own bar) */
 @media (max-width: 1023px) {
   .tg.site.at-page:not(.at-bible):not(.at-ask)::before {
-    content: ""; position: fixed; z-index: 29; top: 0; left: 0; right: 0; height: calc(env(safe-area-inset-top) + 56px);
+    content: ""; display: block; position: fixed; z-index: 29; inset: 0 0 auto 0; height: calc(env(safe-area-inset-top) + 56px);
+    -webkit-mask-image: none; mask-image: none;
     background: color-mix(in srgb, var(--hig-bg) 84%, transparent); border-bottom: 0.5px solid var(--hig-sep);
     -webkit-backdrop-filter: blur(18px) saturate(1.8); backdrop-filter: blur(18px) saturate(1.8); pointer-events: none;
   }

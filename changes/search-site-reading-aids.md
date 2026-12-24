@@ -1,0 +1,1 @@
+- Notes pages: a list of the note's sections (beside the notes on a computer, a Contents sheet on a phone), a reading line, Back to top after two screens, one tap back to where you were after any jump, and Continue where you left off on the next visit (kept on the device).
