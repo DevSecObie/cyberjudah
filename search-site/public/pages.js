@@ -41,6 +41,12 @@ const ROUTES = [
   [/^\/precepts\/([\w-]+)\/?$/, precept],
   [/^\/cases\/(?:[\w-]+\/)?([\w-]+)\/?$/, kase],
   [/^\/topics\/([\w-]+)\/?$/, topic],
+  [/^\/library\/?$/, libraryHub],
+  [/^\/doctrine\/?$/, doctrines],
+  [/^\/doctrine\/([\w-]+)\/?$/, doctrine],
+  [/^\/glossary\/?$/, glossary],
+  [/^\/topics\/?$/, topics],
+  [/^\/(classes|captains|history|study|encyclopedia)\/?$/, (el, path) => notesList(el, path.split("/")[1])],
   [/^\/books\/?$/, bookShelves],
   [/^\/books\/read\/([\w-]+)\/?$/, classBook],
   [/^\/books\/wikipedia\/([^/]+)\/?$/, wikiPage],
@@ -388,6 +394,110 @@ async function bible(el) {
   const groups = [...new Set(bs.map((b) => b.testament))];
   el.innerHTML = `<article class="pg">${head("King James Version, with the Apocrypha", "The Bible")}${groups.map((g) => section(g, `<div class="pg-books">${bs.filter((b) => b.testament === g).map((b) => `<a href="/bible/${esc(b.slug)}">${esc(b.book)}</a>`).join("")}</div>`)).join("")}</article>`;
 }
+// ---------- the rest of the library: doctrine, the glossary, topics, and every note by its kind ----------
+
+const HUB = [
+  ["/classes", "Classes", "Every class with notes, by teacher."],
+  ["/captains", "15 Min w/ The Captains", "The short teachings, by teacher."],
+  ["/history", "Our Hidden History", "Every episode, newest first."],
+  ["/study", "4 Chapters a Day", "Study notes on each chapter, by book."],
+  ["/books", "Books", "Books to read here, and the books the classes read from."],
+  ["/doctrine", "Doctrine", "What is commonly taught, answered from the scriptures."],
+  ["/topics", "Topics", "Classes and cases gathered by subject."],
+  ["/glossary", "Glossary", "The words the classes use."],
+  ["/encyclopedia", "Encyclopedia", "Longer articles on the main subjects."],
+  ["/people", "People", "The people of the Bible."],
+  ["/places", "Places", "The places of the Bible, on the map."],
+  ["/law", "The Law", "The laws, statutes and judgments, with their scriptures."],
+  ["/precepts", "Precepts", "Scriptures gathered by precept."],
+  ["/cases", "Cases", "Judgments and blessings recorded in the Bible."],
+  ["/bible", "The Bible", "King James Version, with the Apocrypha."],
+];
+async function libraryHub(el) {
+  document.title = "The library · CyberJudah";
+  el.innerHTML = `<article class="pg">${head("Browse", "The library", "Everything on the site, by section.")}${list(HUB.map(([url, title, sub]) => link(url, title, esc(sub))))}</article>`;
+}
+
+async function doctrines(el) {
+  const idx = await get("/api/doctrine/index.json");
+  document.title = "Doctrine · CyberJudah";
+  el.innerHTML = `<article class="pg">${head("Answered from the scriptures", "Doctrine", "What is commonly taught, and what the scriptures and the classes say.")}${list(idx.map((d) => link(`/doctrine/${d.slug}`, d.name, esc(d.claim))))}</article>`;
+}
+
+async function doctrine(el, path, params, [slug]) {
+  const [d, urls] = await Promise.all([get(`/api/doctrine/${slug}.json`), notesByVideo()]);
+  document.title = `${d.name} · CyberJudah`;
+  const said = (xs = []) => (xs.length ? momentsHtml(xs.slice().sort(byRank((x) => x.teacher)).map((x) => ({ ...x, said: x.text })), urls) : "");
+  const rel = d.related || {};
+  el.innerHTML = `<article class="pg bk">${head("Doctrine", d.name)}
+    <div class="dc-claim"><span>The claim</span><p>${esc(d.claim)}</p></div>
+    ${section("Answered from the scriptures", (d.answers || []).map((a) => `<div class="dc-answer">${(a.refs || []).map(refCard).join("")}${said(a.sense)}</div>`).join(""))}
+    ${section("More scriptures", (d.scriptures || []).map((s) => `<div class="dc-answer">${refCard(s)}${said(s.points)}</div>`).join(""))}
+    ${section("Books", (d.books || []).map((b) => `${list([link(b.url, b.title, esc([b.author, b.year].filter(Boolean).join(" · ")))])}${(b.pages || []).map((pg) => `${(pg.quotes || []).map((q) => `<blockquote class="dc-quote">${esc(q.text)}<cite>Page ${esc(pg.page)}</cite></blockquote>`).join("")}${said(pg.reads)}`).join("")}`).join(""))}
+    ${section("Precepts", list((rel.precepts || []).map((x) => link(x.url, x.title))))}
+    ${section("Cases", list((rel.cases || []).map((x) => link(x.url, x.name || x.title))))}
+    ${section("Topics", list((rel.topics || []).map((x) => link(x.url, x.label || x.title))))}</article>`;
+  playMoments(el);
+}
+
+async function glossary(el) {
+  const g = await get("/api/glossary/index.json");
+  document.title = "Glossary · CyberJudah";
+  const rows = g.entries.slice().sort((a, b) => a.term.localeCompare(b.term));
+  const letters = [...new Set(rows.map((r) => r.term.charAt(0).toUpperCase()))];
+  catalog(el, {
+    eyebrow: "The words the classes use", title: "Glossary", place: "Find a word", jump: "Letters", sub: esc(g.about || ""),
+    groups: letters.map((L) => ({ id: `l-${L}`, label: L, note: " ",
+      rows: rows.filter((r) => r.term.charAt(0).toUpperCase() === L).map((r) => ({ find: `${r.term} ${(r.aliases || []).join(" ")}`,
+        html: `<div class="gl-entry" id="${esc(r.slug)}"><h3>${esc(r.term)}</h3>${r.aliases?.length ? `<small>Also: ${esc(r.aliases.join(", "))}</small>` : ""}<p>${esc(r.definition)}</p>
+          <p class="gl-links">${[...(r.scripture || []).map((s) => `<a href="${esc(s.url)}">${esc(s.label)}</a>`), ...(r.see || []).map((s) => `<a href="${esc(s.url)}">${esc(s.title)}</a>`)].join("")}</p>
+          ${(r.taught || []).map((t) => `<button type="button" class="bk-link gl-taught" data-video="${esc(t.video)}" data-t="${Number(t.seconds) || 0}" data-title="${esc(t.title)}">Taught in: ${esc(t.title)}</button>`).join("")}</div>` })) })),
+  });
+  el.querySelector(".ct").classList.add("ct-gloss", "ct-quiet");
+  playMoments(el);
+  if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ block: "start" });
+}
+
+async function topics(el) {
+  const idx = await get("/api/topics/index.json");
+  document.title = "Topics · CyberJudah";
+  const rows = idx.slice().sort((a, b) => a.label.localeCompare(b.label));
+  el.innerHTML = `<article class="pg">${head("By subject", "Topics", "Classes and cases gathered by subject.")}<div class="pg-books">${rows.map((t) => `<a href="${esc(t.url)}">${esc(t.label)}</a>`).join("")}</div></article>`;
+}
+
+// Every note of one kind. Classes and the Captains go by teacher, in the classes' order;
+// history by year; the study notes by book, in the Bible's order.
+const LISTS = {
+  classes: { kind: "class", title: "Classes", eyebrow: "Notes on the classes", sub: "Every class with notes. The Bishops come first.", place: "Find a class or a teacher", by: "teacher" },
+  captains: { kind: "captains", title: "15 Min w/ The Captains", eyebrow: "Short teachings", sub: "Every short teaching with notes.", place: "Find a teaching or a teacher", by: "teacher" },
+  history: { kind: "history", title: "Our Hidden History", eyebrow: "Radio show", sub: "Every episode with notes, newest first.", place: "Find an episode", by: "year" },
+  study: { kind: "study", title: "4 Chapters a Day", eyebrow: "Study notes", sub: "Notes on each chapter, in the Bible's order.", place: "Find a book or a chapter", by: "book" },
+  encyclopedia: { kind: "encyclopedia", title: "Encyclopedia", eyebrow: "Articles", sub: "Longer articles on the main subjects.", place: "Find an article", by: "none" },
+};
+async function notesList(el, name) {
+  const L = LISTS[name];
+  const [all, bs] = await Promise.all([get("/api/notes/index.json"), L.by === "book" ? allBooks() : []]);
+  document.title = `${L.title} · CyberJudah`;
+  const notes = all.filter((n) => n.kind === L.kind);
+  const newest = (a, b) => String(b.date || "").localeCompare(String(a.date || ""));
+  const row = (n, sub) => ({ find: `${n.title} ${n.teacher || ""} ${n.year || ""} ${n.range || ""}`, html: `<a class="ct-row" href="${esc(n.url)}"><span class="ct-main"><b>${esc(n.title)}</b>${sub ? `<small>${esc(sub)}</small>` : ""}</span></a>` });
+  let groups;
+  if (L.by === "teacher") {
+    const names = [...new Set(notes.map((n) => n.teacher || ""))].sort((a, b) => rank(a || "~") - rank(b || "~") || a.localeCompare(b));
+    const named = names.filter(Boolean), order = [...named.filter((t) => !/zakai/i.test(t)), ...(names.includes("") ? [""] : []), ...named.filter((t) => /zakai/i.test(t))];
+    groups = order.map((t, i) => ({ id: `t-${i}`, label: t || "Teacher not named", short: t ? t.replace(/^(Bishop|Deacon|Captain|Officer|Elder)\s+/, "") : "Not named", note: " ", rows: notes.filter((n) => (n.teacher || "") === t).sort(newest).map((n) => row(n, day(n.date))) }));
+  } else if (L.by === "year") {
+    const years = [...new Set(notes.map((n) => n.year))].sort().reverse();
+    groups = years.map((y) => ({ id: `y-${y}`, label: String(y), note: " ", rows: notes.filter((n) => n.year === y).sort(newest).map((n) => row(n, meta(n.teacher, day(n.date)))) }));
+  } else if (L.by === "book") {
+    groups = bs.map((b) => ({ id: `b-${b.slug}`, label: b.book, note: " ", grid: true, rows: notes.filter((n) => n.book === b.book).sort((x, y) => (x.chapters?.[0] || 0) - (y.chapters?.[0] || 0)).map((n) => row(n)) })).filter((g) => g.rows.length);
+  } else {
+    groups = [{ id: "all", label: "Articles", note: " ", rows: notes.slice().sort((a, b) => a.title.localeCompare(b.title)).map((n) => row(n, n.summary)) }];
+  }
+  catalog(el, { eyebrow: L.eyebrow, title: L.title, sub: esc(L.sub), place: L.place, jump: L.by === "teacher" ? "Teachers" : L.by === "year" ? "Years" : "Books", groups });
+  el.querySelector(".ct").classList.add("ct-quiet");
+}
+
 // ---------- books: the library's own books, and the books and pages read in the classes ----------
 
 const slugOf = (t) => String(t || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
@@ -398,49 +508,74 @@ let noteByVideo;
 const notesByVideo = () => (noteByVideo ||= get("/api/notes/index.json").then((ns) => new Map(ns.filter((n) => n.videoId).map((n) => [n.videoId, n.url]))).catch(() => new Map()));
 const SHELVES = ["Writings outside the 80 books", "Historians and writers of antiquity", "History and scholarship", "Dictionaries, encyclopedias, concordances and commentaries", "Other Bibles and manuscripts", "Papal bulls, laws, treaties and reports", "Other religions' scriptures and writings", "Psychology and the family"];
 
+// A cover: the library's own, or the title set as one.
+const coverOf = (b) => `<span class="bk-cv">${b.cover ? `<img src="${esc(DATA + b.cover)}" alt="" loading="lazy">` : `<span class="bk-cv-plain"><b>${esc(b.title)}</b><small>${esc(b.author || "")}</small></span>`}</span>`;
+const tile = (b, url, where) => `<a class="bk-card" href="${esc(url)}">${coverOf(b)}<b>${esc(b.title)}</b><small>${esc(where)}</small></a>`;
+const byTitle = (a, b) => a.title.replace(/^(the|a|an)\s+/i, "").localeCompare(b.title.replace(/^(the|a|an)\s+/i, ""));
+
 async function bookShelves(el) {
   const [lib, read, wiki] = await Promise.all([get("/api/library/index.json"), classBooks(), wikiPages()]);
   document.title = "Books · CyberJudah";
-  const inLib = new Set(lib.map((b) => b.slug));
-  const byTitle = (a, b) => a.title.replace(/^(the|a|an)\s+/i, "").localeCompare(b.title.replace(/^(the|a|an)\s+/i, ""));
+  const mine = new Map(lib.map((b) => [b.slug, b]));
+  const held = (b) => mine.get(b.slug) || lib.find((x) => slugOf(x.title) === slugOf(b.title));
   const shelves = [...SHELVES, ...new Set(read.map((b) => b.shelf).filter((s) => !SHELVES.includes(s)))].filter((s) => read.some((b) => b.shelf === s));
-  const row = (b) => { const url = b.slug && inLib.has(b.slug) ? `/books/${b.slug}` : `/books/read/${slugOf(b.title)}`; return { find: `${b.title} ${b.author || ""} ${b.shelf}`, html: `<a class="ct-row" href="${esc(url)}"><span class="ct-main"><b>${esc(b.title)}</b>${b.author ? `<small>${esc(b.author)}</small>` : ""}</span>${b.slug && inLib.has(b.slug) ? `<span class="ct-side">Read here</span>` : ""}</a>` }; };
+  const row = (b) => { const own = held(b); return { find: `${b.title} ${b.author || ""} ${b.shelf}`, html: own ? tile(own, `/books/${own.slug}`, "Read here") : tile(b, `/books/read/${slugOf(b.title)}`, "In the classes") }; };
   catalog(el, {
-    eyebrow: "Library", title: "Books", place: "Find a book or an author", jump: "Shelves",
+    eyebrow: "Books", title: "The library", place: "Search by title or author", jump: "Shelves",
     sub: "Books to read here in full, and every book and page the classes read from, with the moments they were read.",
     groups: [
-      { id: "here", short: "Read here", label: "Read here in full", note: " ", cards: true,
-        rows: lib.slice().sort(byTitle).map((b) => ({ find: `${b.title} ${b.author || ""}`, html: `<a class="bk-card" href="/books/${esc(b.slug)}">${b.cover ? `<img src="${esc(DATA + b.cover)}" alt="" loading="lazy">` : `<span class="bk-nocover" aria-hidden="true"></span>`}<span class="ct-main"><b>${esc(b.title)}</b><small>${esc([b.author, b.year].filter(Boolean).join(" · "))}</small></span></a>` })) },
+      { id: "here", short: "Read here", label: "Read here in full", note: " ", rows: lib.slice().sort(byTitle).map((b) => ({ find: `${b.title} ${b.author || ""}`, html: tile(b, `/books/${b.slug}`, [b.author, b.year].filter(Boolean).join(" · ")) })) },
       ...shelves.map((s, i) => ({ id: `shelf-${i}`, short: s.split(/[,:]| and /)[0], label: s, note: " ", rows: read.filter((b) => b.shelf === s).sort(byTitle).map(row) })),
       { id: "wikipedia", short: "Wikipedia", label: "Wikipedia pages read on screen", note: " ", grid: true,
         rows: wiki.slice().sort(byTitle).map((w) => ({ find: w.title, html: `<a class="ct-row" href="/books/wikipedia/${encodeURIComponent(w.wiki)}"><span class="ct-main"><b>${esc(w.title)}</b></span></a>` })) },
     ],
   });
-  el.querySelector("#ct-here .ct-card")?.classList.add("bk-shelf");
+  for (const c of el.querySelectorAll(".ct-group:not(#ct-wikipedia) .ct-card")) c.classList.add("bk-shelf");
+  el.querySelector(".ct").classList.add("ct-quiet");
 }
 
-// The moments a book or page was read: each plays the class here, at that moment.
+// The library on the home page: a row of covers, and all of them a tap away.
+export async function homeShelf(el) {
+  if (!el) return;
+  try {
+    const lib = await get("/api/library/index.json");
+    el.innerHTML = `<div class="hm-head"><h2 id="hm-shelf-h">The library</h2><a href="/books">All books</a></div><div class="bk-row">${lib.slice().sort(byTitle).map((b) => tile(b, `/books/${b.slug}`, "Read here")).join("")}</div>`;
+    el.hidden = false;
+  } catch { el.hidden = true; }
+}
+
+// The moments a book or page was read: swipe through them, each playing here at that moment.
 function momentsHtml(moments, urls) {
-  return `<div class="bk-moments">${moments.map((m) => `<article class="bk-moment"><button type="button" class="bk-play" data-video="${esc(m.video)}" data-t="${Number(m.t) || 0}" data-title="${esc(m.title)}" aria-label="Play this moment of ${esc(m.title)}"><span class="bk-thumb">${thumbImg(m.video)}</span></button><div class="bk-moment-in"><b>${esc(m.title)}</b><small>${esc([m.teacher, day(m.date), m.ts || (m.t ? clockOf(m.t) : "")].filter(Boolean).join(" · "))}</small>${m.said ? `<p>${esc(m.said)}</p>` : ""}${m.page ? `<p class="bk-at">Read from page ${esc(m.page)}</p>` : ""}<span class="bk-acts"><button type="button" class="bk-link" data-video="${esc(m.video)}" data-t="${Number(m.t) || 0}" data-title="${esc(m.title)}">Play this moment</button>${urls.get(m.video) ? `<a class="bk-link" href="${esc(`${urls.get(m.video)}?t=${Number(m.t) || 0}`)}">Open the class</a>` : ""}</span></div></article>`).join("")}</div>`;
+  return `<div class="bk-moments${moments.length === 1 ? " one" : ""}">${moments.map((m) => `<article class="bk-moment"><button type="button" class="bk-play" data-video="${esc(m.video)}" data-t="${Number(m.t) || 0}" data-title="${esc(m.title)}" aria-label="Play this moment of ${esc(m.title)}"><span class="bk-thumb">${thumbImg(m.video)}<span class="bk-go" aria-hidden="true"></span></span></button><div class="bk-moment-in"><b>${esc(m.title)}</b><small>${esc([m.teacher, day(m.date), m.ts || (m.t ? clockOf(m.t) : "")].filter(Boolean).join(" · "))}</small>${m.said ? `<blockquote>${esc(m.said)}</blockquote>` : ""}${m.page ? `<p class="bk-at">Read from page ${esc(m.page)}</p>` : ""}${urls.get(m.video) ? `<a class="bk-link" href="${esc(`${urls.get(m.video)}?t=${Number(m.t) || 0}`)}">Read the class notes</a>` : ""}</div></article>`).join("")}</div>`;
 }
 const clockOf = (t) => { const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = t % 60; return `${h ? `${h}:${String(m).padStart(2, "0")}` : m}:${String(s).padStart(2, "0")}`; };
 function playMoments(el) {
   el.addEventListener("click", (e) => {
+    const ask = e.target.closest("button[data-ask]");
+    if (ask) { dispatchEvent(new CustomEvent("cj-ask", { detail: { q: ask.dataset.ask } })); return; }
     const b = e.target.closest("button[data-video]"); if (!b) return;
+    // A moment's card plays in place; one recording at a time.
+    if (b.classList.contains("bk-play")) {
+      for (const v of el.querySelectorAll(".bk-moment .pg-video")) v.replaceWith(v.bkWas);
+      const box = document.createElement("div"); box.innerHTML = video(b.dataset.video, Number(b.dataset.t), true);
+      const v = box.firstElementChild; v.bkWas = b; b.replaceWith(v); return;
+    }
     let sheet = document.querySelector("dialog.bk-player");
     if (!sheet) { sheet = document.createElement("dialog"); sheet.className = "pg-sheet bk-player"; sheet.addEventListener("click", (ev) => { if (ev.target === sheet || ev.target.closest("[data-close]")) sheet.close(); }); sheet.addEventListener("close", () => { sheet.innerHTML = ""; }); document.getElementById("app").append(sheet); }
     sheet.innerHTML = `<div class="pg-sheet-in"><header class="pg-sheet-head"><span class="pg-sheet-grab" aria-hidden="true"></span><h2>${esc(b.dataset.title)}</h2><button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button></header><div class="bk-player-in">${video(b.dataset.video, Number(b.dataset.t), true)}</div></div>`;
     sheet.showModal();
   });
 }
+// The top of a book's page: its cover beside its name, and a question to the AI about it.
+const bookTop = (b, where, extra = "") => `<div class="bk-top">${coverOf(b)}<div class="bk-top-in"><h1>${esc(b.title)}</h1>${b.subtitle ? `<p>${esc(b.subtitle)}</p>` : ""}<small>${esc([b.author, b.year].filter(Boolean).join(" · "))}</small><small class="bk-where${where === "Read here" ? " here" : ""}">${esc(where)}</small>${extra}</div></div>
+  <button type="button" class="bk-ask" data-ask="${esc(`What did the classes teach from ${b.title}${b.author ? ` by ${b.author}` : ""}?`)}"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7Z"/></svg>Ask about this book</button>`;
 
 async function classBook(el, path, params, [slug]) {
   const [all, urls] = await Promise.all([classBooks(), notesByVideo()]);
   const b = all.find((x) => slugOf(x.title) === slug); if (!b) throw new Error("404");
   document.title = `${b.title} · CyberJudah`;
-  el.innerHTML = `<article class="pg bk">${head(b.shelf, b.title, esc(b.author || ""))}
-    <p class="bk-note">This book is not on the site to read. These are moments it was read from in the classes.</p>
-    ${section("Read in the classes", momentsHtml(b.moments || [], urls))}</article>`;
+  el.innerHTML = `<article class="pg bk">${bookTop(b, "In the classes")}
+    ${section("In the classes", momentsHtml((b.moments || []).slice().sort(byRank((m) => m.teacher)), urls))}</article>`;
   playMoments(el);
 }
 
@@ -448,7 +583,7 @@ async function wikiPage(el, path, params, [name]) {
   const [all, urls] = await Promise.all([wikiPages(), notesByVideo()]);
   const w = all.find((x) => x.wiki === decodeURIComponent(name)); if (!w) throw new Error("404");
   document.title = `${w.title} · CyberJudah`;
-  el.innerHTML = `<article class="pg bk">${head("Wikipedia page read on screen", w.title)}${section("Read in the classes", momentsHtml(w.moments || [], urls))}</article>`;
+  el.innerHTML = `<article class="pg bk">${head("Wikipedia page read on screen", w.title)}${section("In the classes", momentsHtml((w.moments || []).slice().sort(byRank((m) => m.teacher)), urls))}</article>`;
   playMoments(el);
 }
 
@@ -460,10 +595,9 @@ async function libraryBook(el, path, params, [slug]) {
   const last = localStorage.getItem(`cj-book:${slug}`);
   const lastCh = last != null && b.chapters.find((c) => String(c.k) === last);
   const reads = (b.reads || []).slice().sort(byRank((r) => r.teacher));
-  el.innerHTML = `<article class="pg bk">${head("Book", b.title, esc([b.author, b.year].filter(Boolean).join(" · ")))}
-    <div class="pg-cols pg-cols-l"><aside class="pg-side">${b.cover ? `<img class="bk-cover" src="${esc(DATA + b.cover)}" alt="Cover of ${esc(b.title)}">` : ""}${b.subtitle ? `<p class="bk-sub">${esc(b.subtitle)}</p>` : ""}${b.publisher ? `<p class="bk-pub">${esc(b.publisher)}</p>` : ""}${b.license ? `<p class="bk-pub">${esc(b.license)}</p>` : ""}
-      <a class="bk-start" href="/books/${esc(slug)}/${lastCh ? lastCh.k : b.chapters[0]?.k ?? 0}">${lastCh ? `Continue: ${esc(lastCh.title || `Part ${lastCh.k + 1}`)}` : "Start reading"}</a></aside>
-    <div class="pg-main">${section("Contents", chapters)}${reads.length ? section("Read in the classes", momentsHtml(reads, urls)) : ""}</div></div></article>`;
+  const start = `<a class="bk-start" href="/books/${esc(slug)}/${lastCh ? lastCh.k : b.chapters[0]?.k ?? 0}">${lastCh ? `Continue: ${esc(lastCh.title || `Part ${lastCh.k + 1}`)}` : "Start reading"}</a>`;
+  el.innerHTML = `<article class="pg bk">${bookTop(b, "Read here", `${b.publisher ? `<small>${esc(b.publisher)}</small>` : ""}${b.license ? `<small>${esc(b.license)}</small>` : ""}${start}`)}
+    ${reads.length ? section("Read in the classes", momentsHtml(reads, urls)) : ""}${section("Contents", chapters)}</article>`;
   playMoments(el);
 }
 

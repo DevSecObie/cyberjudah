@@ -1,5 +1,5 @@
 import { liquidGlass } from "./liquid-glass.js";
-import { isPage, drawPage, panelFor, nameSuggestions, warmNames } from "./pages.js";
+import { isPage, drawPage, panelFor, nameSuggestions, warmNames, homeShelf } from "./pages.js";
 // The search page. Asks /api/search (Meilisearch); when that answers 503 or fails, searches
 // the Pagefind index that data.cyberjudah.io publishes, in the browser.
 const DATA = "https://data.cyberjudah.io";
@@ -576,6 +576,7 @@ document.addEventListener("error", (e) => {
 // CyberJudah AI asked about one class, in a sheet over its page. Each class keeps its own conversation.
 const classChats = new Map();
 let aiSheet = null;
+addEventListener("cj-ask", (e) => { const q = String(e.detail?.q || "").trim(); setMode("ask"); if (q) sendAsk(q); });
 addEventListener("cj-ask-about", (e) => {
   const { path, title } = e.detail;
   if (!classChats.has(path)) classChats.set(path, { turns: [], busy: false, about: { path, title } });
@@ -653,3 +654,4 @@ document.addEventListener("click", (e) => {
 addEventListener("popstate", route);
 route();
 liquidGlass();
+homeShelf($("shelf"));

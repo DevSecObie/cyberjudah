@@ -38,12 +38,12 @@
     position: fixed; top: 14px; right: 24px; z-index: 12; display: flex; gap: 4px; align-items: center;
   }
   .tg.site .sr-nav a {
-    padding: 7px 12px; border-radius: 999px; color: var(--hig-label); text-decoration: none;
+    padding: 7px 10px; border-radius: 999px; color: var(--hig-label); text-decoration: none;
     font: 500 14px/18px var(--hig-font); opacity: 0.8;
   }
   .tg.site .sr-nav a:hover { opacity: 1; background: var(--hig-fill); }
   .tg.site .sr-nav a[aria-current] { opacity: 1; color: var(--hig-blue); background: color-mix(in srgb, var(--hig-blue) 12%, transparent); }
-  .tg.site:not(.at-home) .tg-composer, .tg.site.at-ask .tg-composer { width: min(600px, 100vw - var(--gs-x) - 560px) !important; }
+  .tg.site:not(.at-home) .tg-composer, .tg.site.at-ask .tg-composer { width: min(600px, 100vw - var(--gs-x) - 600px) !important; }
   .tg.site.at-home:not(.at-ask) .sr-brand { display: flex; }
 }
 
