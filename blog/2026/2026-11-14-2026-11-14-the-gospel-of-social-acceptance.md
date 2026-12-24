@@ -17,17 +17,17 @@ tags: ["IUIC in the ClassRoom", "false-religion", "greece", "money"]
 
 ## Introduction
 
-*[[17:00](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1020s)]* Men Israel, sons of God, patient saints, sons of God, and salute. To the honorable daughters of Sarah, we say shalom. Thank you. All praise to the Lord. Sisters, how are y'all doing this Sabbath day? Brothers, how are y'all doing? All praises. All praises. Today's lesson is entitled the gospel of social acceptance. The gospel of social acceptance. We're going to get into it today.
+*[[17:34](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1054s)]* Men Israel, sons of God, patient saints, sons of God, and salute. To the honorable daughters of Sarah, we say shalom. Thank you. All praise to the Lord. Sisters, how are y'all doing this Sabbath day? Brothers, how are y'all doing? All praises. All praises. Today's lesson is entitled the gospel of social acceptance. The gospel of social acceptance. We're going to get into it today.
 
 ## Scriptures Opened
 
-*[[19:04](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1144s)]* **In The News: The class thumbnail video, "The gospel of social acceptance": "The Bible says we will be hated of all men for his name's sake. Not loved. So who brought you the gospel of social acceptance?"** — So, I can't speak on it cuz I wasn't there.
+*[[19:07](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1147s)]* **In The News: The class thumbnail video, "The gospel of social acceptance": "The Bible says we will be hated of all men for his name's sake. Not loved. So who brought you the gospel of social acceptance?"** — So, I can't speak on it cuz I wasn't there.
 
-*[[20:25](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1225s)]* I'm open up with what happened in Liberia. It was mission 238. We went back to Liberia to water the seed. Now, many of these things I'm showing y'all is on Instagram.
+*[[21:25](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1285s)]* I'm open up with what happened in Liberia. It was mission 238. We went back to Liberia to water the seed. Now, many of these things I'm showing y'all is on Instagram.
 
 <div class="reading">
 
-Reading from On-screen post: KMTV Liberia · read by Captain Uri  *[[21:32](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1292s)]*
+Reading from On-screen post: KMTV Liberia · read by Captain Uri  *[[21:53](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1313s)]*
 
 > IUIC leader, Bishop Nathanyel Ben Israel tells Liberians in Monrovia to abandon Western religion.
 
@@ -40,7 +40,7 @@ Reading from On-screen post: KMTV Liberia · read by Captain Uri  *[[21:32](http
 
 <div class="reading">
 
-Reading from On-screen comment · read by Captain Uri  *[[22:22](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1342s)]*
+Reading from On-screen comment · read by Captain Uri  *[[22:50](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1370s)]*
 
 > Liberia, we must tell the truth. And I agree with the bishop completely.
 
@@ -49,11 +49,11 @@ Reading from On-screen comment · read by Captain Uri  *[[22:22](https://www.you
 </div>
 
 
-*[[23:10](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1390s)]* So, one of the things that occurred was we visited Firestone. We visited the plantation out there where they got like a hundred black people slaving for them. And I'm using the word right. Slaving. They make $80 US to gather one ton of rubber. And that rubber is shipped over here to make the tires that are used in America and various other countries like Europe, France, things like that. But imagine you have to gather a ton of rubber. You're a slave for $80 US. You can't buy one tire for $80. One tire. I'm talking about car tires.
+*[[23:35](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1415s)]* So, one of the things that occurred was we visited Firestone. We visited the plantation out there where they got like a hundred black people slaving for them. And I'm using the word right. Slaving. They make $80 US to gather one ton of rubber. And that rubber is shipped over here to make the tires that are used in America and various other countries like Europe, France, things like that. But imagine you have to gather a ton of rubber. You're a slave for $80 US. You can't buy one tire for $80. One tire. I'm talking about car tires.
 
 <div class="reading">
 
-Reading from On-screen article: "Bishop accuses Firestone of exploitation" · read by Captain Uri  *[[24:10](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1450s)]*
+Reading from On-screen article: "Bishop accuses Firestone of exploitation" · read by Captain Uri  *[[24:41](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1481s)]*
 
 > Bishop accuses Firestone of exploitation, blast Liberian government.
 >
@@ -68,7 +68,7 @@ Reading from On-screen article: "Bishop accuses Firestone of exploitation" · re
 
 <div class="reading">
 
-Reading from On-screen post: US Embassy Monrovia · read by Captain Uri  *[[25:57](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1557s)]*
+Reading from On-screen post: US Embassy Monrovia · read by Captain Uri  *[[26:23](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1583s)]*
 
 > This is the US Embassy Monrovia, Liberia. One day ago.
 >
@@ -83,11 +83,11 @@ Reading from On-screen post: US Embassy Monrovia · read by Captain Uri  *[[25:5
 </div>
 
 
-*[[29:07](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1747s)]* So, we were at the hotel and we did an interview with a news agency in regards to Firestone. And there was like, I'd say there was 30 empty chairs on the other side of where we're at talking during this interview. Esau decides to sit right next to us, and look in his ear. There was 30 empty seats. He comes right near us just to listen. They cannot leave us alone. They must be near. They must hear what's being said, what's going on.
+*[[29:15](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1755s)]* So, we were at the hotel and we did an interview with a news agency in regards to Firestone. And there was like, I'd say there was 30 empty chairs on the other side of where we're at talking during this interview. Esau decides to sit right next to us, and look in his ear. There was 30 empty seats. He comes right near us just to listen. They cannot leave us alone. They must be near. They must hear what's being said, what's going on.
 
 <div class="reading">
 
-Reading from On-screen text: "A gospel of social acceptance" · read by Captain Uri  *[[30:02](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1802s)]*
+Reading from On-screen text: "A gospel of social acceptance" · read by Captain Uri  *[[30:21](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=1821s)]*
 
 > A gospel of social acceptance is a religious message that places approval from powerful people above truth, justice, and the dignity of the people it claims to serve. It teaches black believers to measure their spiritual success by acceptance within institutions that may still devalue them.
 
@@ -134,7 +134,7 @@ Reading from On-screen text: "A gospel of social acceptance" · read by Captain 
 </div>
 
 
-**[Ezra 4:1-5](/bible/ezra/4#v1)**  *[[33:37](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2017s)]*
+**[Ezra 4:1-5](/bible/ezra/4#v1)**  *[[34:10](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2050s)]*
 
 > <sup>[1](/bible/ezra/4#v1)</sup> Now when the adversaries of Judah and Benjamin heard that the children of the captivity builded the temple unto the Lord God of Israel;
 
@@ -165,7 +165,7 @@ Reading from On-screen text: "A gospel of social acceptance" · read by Captain 
 - even until the reign of Darius king of Persia: So Cyrus gave the decree. He allowed Israel to be free and to go back and rebuild the temple. And whoever did not come up, he said, "Help them with silver and gold such as you have." But during that time, the adversaries of our people came against us.
 
 
-**[1 Esdras 5:70-73](/bible/1-esdras/5#v70)**  *[[36:03](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2163s)]*
+**[1 Esdras 5:70-73](/bible/1-esdras/5#v70)**  *[[36:45](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2205s)]*
 
 - It's saying the same history, but it uses some extra words that I like.
 
@@ -192,7 +192,7 @@ Reading from On-screen text: "A gospel of social acceptance" · read by Captain 
 
 <div class="reading">
 
-Reading from On-screen article: a delegation of Israeli evangelists in Liberia · read by Captain Uri  *[[37:39](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2259s)]*
+Reading from On-screen article: a delegation of Israeli evangelists in Liberia · read by Captain Uri  *[[38:15](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2295s)]*
 
 > A delegation of Israeli evangelists arrived in Liberia at Roberts International Airport on Thursday, November 5th, 2026, marking the start of a month-long gospel mission.
 
@@ -215,7 +215,7 @@ Reading from On-screen article: a delegation of Israeli evangelists in Liberia �
 </div>
 
 
-**[1 Maccabees 1:41-45](/bible/1-maccabees/1#v41)**  *[[40:05](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2405s)]*
+**[1 Maccabees 1:41-45](/bible/1-maccabees/1#v41)**  *[[40:22](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2422s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 
@@ -240,7 +240,7 @@ Reading from On-screen article: a delegation of Israeli evangelists in Liberia �
 
 *[[41:44](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2504s)]* **In The News: A clip of Pastor Philip Anthony Mitchell ("Pastor Pam") on the Sabbath: "You are majoring on minors and ignoring the more important things."** — You might think that doesn't pertain to today.
 
-**[Isaiah 56:1-2](/bible/isaiah/56#v1)**  *[[44:13](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2653s)]*
+**[Isaiah 56:1-2](/bible/isaiah/56#v1)**  *[[44:25](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2665s)]*
 
 > <sup>[1](/bible/isaiah/56#v1)</sup> Thus saith the Lord, Keep ye judgment, and do justice: for my salvation is near to come, and my righteousness to be revealed.
 >
@@ -249,14 +249,14 @@ Reading from On-screen article: a delegation of Israeli evangelists in Liberia �
 - that keepeth the sabbath from polluting it, and keepeth his hand from doing any evil: Y'all see that? Blessed is the man that keeps the Sabbath from polluting it, and keepeth his hand from doing any evil.
 
 
-**[Matthew 12:8](/bible/matthew/12#v8)**  *[[44:13](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2653s)]*
+**[Matthew 12:8](/bible/matthew/12#v8)**  *[[45:05](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2705s)]*
 
 > <sup>[8](/bible/matthew/12#v8)</sup> For the Son of man is Lord even of the sabbath day.
 
 - For the Son of man is Lord even of the sabbath day: Christ is Lord of the Sabbath day.
 
 
-**[Hebrews 4:4-6](/bible/hebrews/4#v4)**  *[[45:12](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2712s)]*
+**[Hebrews 4:4-6](/bible/hebrews/4#v4)**  *[[45:21](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2721s)]*
 
 > <sup>[4](/bible/hebrews/4#v4)</sup> For he spake in a certain place of the seventh day on this wise, And God did rest the seventh day from all his works.
 
@@ -271,7 +271,7 @@ Reading from On-screen article: a delegation of Israeli evangelists in Liberia �
 - entered not in because of unbelief: Why? Because of unbelief. That's what you got. Pastor Pam pushing that spirit of unbelief saying Sunday, Sunday, Sunday.
 
 
-**[1 Maccabees 1:46-47](/bible/1-maccabees/1#v46)**  *[[46:05](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2765s)]*
+**[1 Maccabees 1:46-47](/bible/1-maccabees/1#v46)**  *[[46:08](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2768s)]*
 
 > <sup>[46](/bible/1-maccabees/1#v46)</sup> And pollute the sanctuary and holy people:
 
@@ -282,13 +282,13 @@ Reading from On-screen article: a delegation of Israeli evangelists in Liberia �
 - Set up altars, and groves, and chapels of idols: These are churches.
 
 
-*[[46:05](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2765s)]* So now I want you to listen to the next clip where Pastor Pam, Philip Anthony Mitchell, calls anybody that does not celebrate Christmas pagan. Let's look that up first. He is in line with what we're reading in the book of Maccabees. He is Jason, that ungodly wretch.
+*[[46:30](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2790s)]* So now I want you to listen to the next clip where Pastor Pam, Philip Anthony Mitchell, calls anybody that does not celebrate Christmas pagan. Let's look that up first. He is in line with what we're reading in the book of Maccabees. He is Jason, that ungodly wretch.
 
 *[[46:57](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2817s)]* **In The News: Pastor Philip Anthony Mitchell, in the clip: "Now, if you're in the pagan camp and you don't want to put up a tree and you don't want to celebrate Christmas,"** — Wait, did y'all hear what he said? You're a pagan if you don't want to put up a tree.
 
 <div class="reading">
 
-Reading from On-screen definition: pagan · read by Captain Uri  *[[46:57](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2817s)]*
+Reading from On-screen definition: pagan · read by Captain Uri  *[[47:00](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=2820s)]*
 
 > Pagan is broadly defined as a person who practices a polytheistic religion worshiping multiple gods,
 
@@ -303,7 +303,7 @@ Reading from On-screen definition: pagan · read by Captain Uri  *[[46:57](https
 
 *[[51:05](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3065s)]* **In The News: Pastor Philip Anthony Mitchell, in the clip: "Do we know the day that Christ was born? No. ... But this week will be a week of joy for me."** — Black devil. I can't stand that negro. Lord have mercy.
 
-**[Luke 2:40-42](/bible/luke/2#v40)**  *[[51:55](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3115s)]*
+**[Luke 2:40-42](/bible/luke/2#v40)**  *[[52:12](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3132s)]*
 
 - The Bible tells you when Christ was born.
 
@@ -318,7 +318,7 @@ Reading from On-screen definition: pagan · read by Captain Uri  *[[46:57](https
 - they went up to Jerusalem after the custom of the feast: It's telling you, and when he was 12, at his 12th birthday, that he took him to celebrate Passover. So it's telling you right then the month was the first spring month, end of March, beginning of April. Tells you right there.
 
 
-**[1 Corinthians 5:7](/bible/1-corinthians/5#v7)**  *[[52:45](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3165s)]*
+**[1 Corinthians 5:7](/bible/1-corinthians/5#v7)**  *[[53:15](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3195s)]*
 
 - Christ is our Passover crucified first.
 
@@ -327,7 +327,7 @@ Reading from On-screen definition: pagan · read by Captain Uri  *[[46:57](https
 - For even Christ our passover is sacrificed for us: Christ our Passover is sacrificed for us. Now he tried to compare not celebrating Christmas with celebrating birthdays. Well, what does the Bible say about birthdays?
 
 
-**[Genesis 40:20-23](/bible/genesis/40#v20)**  *[[53:37](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3217s)]*
+**[Genesis 40:20-23](/bible/genesis/40#v20)**  *[[53:47](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3227s)]*
 
 - Write this down. Birthdays in the Bible.
 
@@ -348,7 +348,7 @@ Reading from On-screen definition: pagan · read by Captain Uri  *[[46:57](https
 - Yet did not the chief butler remember Joseph, but forgat him: So Pharaoh celebrated his birthday. When you celebrate your birthday, you're giving honor to yourself that you are in creation. You are supreme. You are a god. The leaders did this. The leaders, the kings, the rulers all did this because they perceived they were some type of deity.
 
 
-**[2 Maccabees 6:7](/bible/2-maccabees/6#v7)**  *[[54:27](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3267s)]*
+**[2 Maccabees 6:7](/bible/2-maccabees/6#v7)**  *[[54:55](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3295s)]*
 
 > <sup>[7](/bible/2-maccabees/6#v7)</sup> And in the day of the king’s birth every month they were brought by bitter constraint to eat of the sacrifices; and when the feast of Bacchus was kept, the Jews were compelled to go in procession to Bacchus, carrying ivy.
 
@@ -361,7 +361,7 @@ Reading from On-screen definition: pagan · read by Captain Uri  *[[46:57](https
 - the Jews were compelled to go in procession to Bacchus, carrying ivy: The Jews were forced. Our ancestors were forced. Carrying ivy. So here in the king's birthday, the Greeks, they forced us to eat swine's flesh and to carry ivy, which was like herbs and things.
 
 
-**[Matthew 14:6-10](/bible/matthew/14#v6)**  *[[55:19](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3319s)]*
+**[Matthew 14:6-10](/bible/matthew/14#v6)**  *[[55:57](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3357s)]*
 
 - Here's another birthday in the Bible.
 
@@ -386,7 +386,7 @@ Reading from On-screen definition: pagan · read by Captain Uri  *[[46:57](https
 - And he sent, and beheaded John in the prison: So we were murdered. John the Baptist was murdered on Herod's birthday.
 
 
-**[Job 1:4-5](/bible/job/1#v4)**  *[[56:15](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3375s)]*
+**[Job 1:4-5](/bible/job/1#v4)**  *[[57:09](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3429s)]*
 
 - Talking about birthdays. What did the Bible say about that thing?
 
@@ -399,7 +399,7 @@ Reading from On-screen definition: pagan · read by Captain Uri  *[[46:57](https
 - It may be that my sons have sinned: See, Job said, "It may be that my sons have sinned." Job's friends knew his kids were sinning.
 
 
-**[Job 8:4](/bible/job/8#v4)**  *[[57:12](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3432s)]*
+**[Job 8:4](/bible/job/8#v4)**  *[[58:02](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3482s)]*
 
 - This is what Job's friends say to him.
 
@@ -410,7 +410,7 @@ Reading from On-screen definition: pagan · read by Captain Uri  *[[46:57](https
 - and he have cast them away for their transgression: They were celebrating birthdays. Cuz people, why did God kill all their kids? All Job's kids. They were celebrating themselves, honoring themselves as deities. That's what your birthday is about.
 
 
-**[Job 3:3](/bible/job/3#v3)**  *[[58:05](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3485s)]*
+**[Job 3:3](/bible/job/3#v3)**  *[[58:29](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3509s)]*
 
 - This is why Job said this.
 
@@ -419,7 +419,7 @@ Reading from On-screen definition: pagan · read by Captain Uri  *[[46:57](https
 - Let the day perish wherein I was born: Let the day perish wherein I was born. To hell with my birthday.
 
 
-**[Ecclesiastes 7:1](/bible/ecclesiastes/7#v1)**  *[[58:05](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3485s)]*
+**[Ecclesiastes 7:1](/bible/ecclesiastes/7#v1)**  *[[58:56](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3536s)]*
 
 - Birthdays. Are y'all kidding me? Once we learn better, we got to do better.
 
@@ -430,7 +430,7 @@ Reading from On-screen definition: pagan · read by Captain Uri  *[[46:57](https
 - and the day of death than the day of one's birth: The day of your death is better than the day of your birth. Why? Because when you're born, that's when all your troubles begin. But when you die, you're released from all troubles, trials, tribulations.
 
 
-**[Jeremiah 20:14](/bible/jeremiah/20#v14)**  *[[58:55](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3535s)]*
+**[Jeremiah 20:14](/bible/jeremiah/20#v14)**  *[[59:48](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3588s)]*
 
 - It's for the children. Your children are put to death. Job's kids got put to death for that.
 
@@ -443,7 +443,7 @@ Reading from On-screen definition: pagan · read by Captain Uri  *[[46:57](https
 
 <div class="reading">
 
-Reading from On-screen text: the satanic religion on birthdays  *[[59:41](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3581s)]*
+Reading from On-screen text: the satanic religion on birthdays  *[[1:00:16](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3616s)]*
 
 > Religious holidays. The highest of all holidays in the satanic religion is the date of one's own birth. This is in direct contradiction to the holy of holy days of other religions. The Satanist feels why not really be honest? And if you are going to create a god in your image, why not create that god as yourself?
 
@@ -458,7 +458,7 @@ Reading from On-screen text: the satanic religion on birthdays  *[[59:41](https:
 
 <div class="reading">
 
-Reading from On-screen definition: Walpurgis Night  *[[1:01:21](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3681s)]*
+Reading from On-screen definition: Walpurgis Night  *[[1:01:44](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3704s)]*
 
 > Walpurgis Night is a traditional European festival celebrated on the night of April 30th to May 1st. Pagan connections. It overlaps with ancient pre-Christian spring and fertility celebrations like Beltane, which marked the transition from winter to summer and a time when spirit worlds aligned. Witch lore. During the 16th century witch trials in Germany, folklore claimed that witches gathered with the devil on the Brocken, the highest peak of the Harz Mountains, also called Blocksberg, for a witch's Sabbath. This imagery was famously depicted in Goethe's Faust.
 
@@ -467,7 +467,7 @@ Reading from On-screen definition: Walpurgis Night  *[[1:01:21](https://www.yout
 </div>
 
 
-**[Jeremiah 10:1-8](/bible/jeremiah/10#v1)**  *[[1:02:10](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3730s)]*
+**[Jeremiah 10:1-8](/bible/jeremiah/10#v1)**  *[[1:02:45](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=3765s)]*
 
 - Give me Jeremiah 10, please, about Christmas. He had the audacity, Pastor Pam, I'm talking about Blackula, to compare celebrating Christmas and your birthday. Both of them are wrong, Pastor Pam. Both of them.
 
@@ -524,7 +524,7 @@ Reading from On-screen definition: Walpurgis Night  *[[1:01:21](https://www.yout
 - He sees you when you're sleeping. But that all comes from Nimrod. That's what it all comes from.
 
 
-**[Revelation 11:10](/bible/revelation/11#v10)**  *[[1:06:42](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4002s)]*
+**[Revelation 11:10](/bible/revelation/11#v10)**  *[[1:07:22](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4042s)]*
 
 > <sup>[10](/bible/revelation/11#v10)</sup> And they that dwell upon the earth shall rejoice over them, and make merry, and shall send gifts one to another; because these two prophets tormented them that dwelt on the earth.
 
@@ -541,13 +541,13 @@ Reading from On-screen definition: Walpurgis Night  *[[1:01:21](https://www.yout
 - because these two prophets tormented them that dwelt on the earth: These two prophets means these two kingdoms, the southern kingdom and the northern kingdom. Meaning we ruled them. We ruled and reigned over them. They didn't like that.
 
 
-*[[1:08:29](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4109s)]* When y'all go home, we have many classes on this. You can Google it on your own and research it. Fact check us. We don't mind. In Netherlands, Amsterdam, Belgium, they celebrate Christmas with Santa Claus and Zwarte Piet. Santa Claus on the left, which is Saint Nick, Pope Nicholas the 5th. There were two popes that chose the name Nicholas. You had Pope Nicholas in Russia, and he was black, by the way, and then you had Pope Nicholas I in Rome, and they conquered the Moors. So Christmas was in honor of Esau, St. Nick, Pope Nicholas I, conquering the black Moors. The Moors were Israelites, by the way, that ruled Spain, Portugal, that ruled Belgium, Amsterdam, the Netherlands, all Europe. They conquered us, enslaved us, destroyed us.
+*[[1:09:02](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4142s)]* When y'all go home, we have many classes on this. You can Google it on your own and research it. Fact check us. We don't mind. In Netherlands, Amsterdam, Belgium, they celebrate Christmas with Santa Claus and Zwarte Piet. Santa Claus on the left, which is Saint Nick, Pope Nicholas the 5th. There were two popes that chose the name Nicholas. You had Pope Nicholas in Russia, and he was black, by the way, and then you had Pope Nicholas I in Rome, and they conquered the Moors. So Christmas was in honor of Esau, St. Nick, Pope Nicholas I, conquering the black Moors. The Moors were Israelites, by the way, that ruled Spain, Portugal, that ruled Belgium, Amsterdam, the Netherlands, all Europe. They conquered us, enslaved us, destroyed us.
 
-*[[1:09:17](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4157s)]* I want y'all to see what the slave Zwarte Piet means: black Peter. Zwart means black. Piet is short for Peter. Notice what he's doing to the bad children. Putting them in a bag. He sees when you were sleeping. He knows when you've been bad or good. So be good for goodness sake. If you were bad, they said Black Pete's going to get you. Black Pete's gonna take you away, make you a slave. So all the little kids would be fearful of Zwarte Piet. See the little boy screaming, he doesn't want to go with Zwarte Piet, and they put the other one in the bag there. That's what they did. That's their custom to this day, brothers and sisters. To this day. St. Nick, Pope Nicholas V, and Zwarte Piet, Black Peter. This is the origin of Christmas.
+*[[1:10:19](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4219s)]* I want y'all to see what the slave Zwarte Piet means: black Peter. Zwart means black. Piet is short for Peter. Notice what he's doing to the bad children. Putting them in a bag. He sees when you were sleeping. He knows when you've been bad or good. So be good for goodness sake. If you were bad, they said Black Pete's going to get you. Black Pete's gonna take you away, make you a slave. So all the little kids would be fearful of Zwarte Piet. See the little boy screaming, he doesn't want to go with Zwarte Piet, and they put the other one in the bag there. That's what they did. That's their custom to this day, brothers and sisters. To this day. St. Nick, Pope Nicholas V, and Zwarte Piet, Black Peter. This is the origin of Christmas.
 
-*[[1:11:15](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4275s)]* If you were good, they will put a gift down your chimney. Now, y'all know you ain't got no chimneys in the ghetto. But you got you teaching that lie to your children. A white man going to give you a present on Christmas day. Christmas day was in celebration of our destruction.
+*[[1:11:19](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4279s)]* If you were good, they will put a gift down your chimney. Now, y'all know you ain't got no chimneys in the ghetto. But you got you teaching that lie to your children. A white man going to give you a present on Christmas day. Christmas day was in celebration of our destruction.
 
-**[Revelation 11:10](/bible/revelation/11#v10)**  *[[1:11:15](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4275s)]*
+**[Revelation 11:10](/bible/revelation/11#v10)**  *[[1:11:44](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4304s)]*
 
 > <sup>[10](/bible/revelation/11#v10)</sup> And they that dwell upon the earth shall rejoice over them, and make merry, and shall send gifts one to another; because these two prophets tormented them that dwelt on the earth.
 
@@ -556,7 +556,7 @@ Reading from On-screen definition: Walpurgis Night  *[[1:01:21](https://www.yout
 
 <div class="reading">
 
-Reading from *The Image of the Black in Western Art*, edited by David Bindman and Henry Louis Gates Jr. · read by Captain Uri  *[[1:12:04](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4324s)]*
+Reading from *The Image of the Black in Western Art*, edited by David Bindman and Henry Louis Gates Jr. · read by Captain Uri  *[[1:12:05](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4325s)]*
 
 > The Image of the Black in Western Art, edited by David Bindman and Henry Louis Gates Jr.
 
@@ -571,7 +571,7 @@ Reading from *The Image of the Black in Western Art*, edited by David Bindman an
 </div>
 
 
-**[2 Timothy 3:7-9](/bible/2-timothy/3#v7)**  *[[1:13:45](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4425s)]*
+**[2 Timothy 3:7-9](/bible/2-timothy/3#v7)**  *[[1:14:03](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4443s)]*
 
 - Christmas spirit is a demonic spirit. That's right. The Christmas spirit is a demonic spirit.
 
@@ -606,7 +606,7 @@ Reading from *The Image of the Black in Western Art*, edited by David Bindman an
 
 <div class="reading">
 
-Reading from On-screen post: Tyler Perry · read by Captain Uri  *[[1:17:20](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4640s)]*
+Reading from On-screen post: Tyler Perry · read by Captain Uri  *[[1:17:24](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4644s)]*
 
 > Tyler Perry was captured getting a kiss from his new boyfriend during a yacht trip, but he immediately stopped when he noticed someone taking pictures of
 
@@ -621,7 +621,7 @@ Reading from On-screen post: Tyler Perry · read by Captain Uri  *[[1:17:20](htt
 
 <div class="reading">
 
-Reading from On-screen headline: The Gospel of Christmas · read by Captain Uri  *[[1:18:15](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4695s)]*
+Reading from On-screen headline: The Gospel of Christmas · read by Captain Uri  *[[1:18:41](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4721s)]*
 
 > Tyler Perry assembles gospel and music powerhouses for holiday drama, The Gospel of Christmas.
 
@@ -634,7 +634,7 @@ Reading from On-screen headline: The Gospel of Christmas · read by Captain Uri 
 </div>
 
 
-**[Amos 5:18-23](/bible/amos/5#v18)**  *[[1:20:37](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4837s)]*
+**[Amos 5:18-23](/bible/amos/5#v18)**  *[[1:21:28](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=4888s)]*
 
 - Now y'all know Southern Kingdom can throw down when it come to singing. When they start singing, it will lure you in, and if you're not careful, you're going to get caught.
 
@@ -673,7 +673,7 @@ Reading from On-screen headline: The Gospel of Christmas · read by Captain Uri 
 - for I will not hear the melody of thy viols: God said, "I'm not hearing the melody of your viols, your church organs, all that crap you got going."
 
 
-**[Amos 6:3-7](/bible/amos/6#v3)**  *[[1:24:31](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5071s)]*
+**[Amos 6:3-7](/bible/amos/6#v3)**  *[[1:25:12](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5112s)]*
 
 > <sup>[3](/bible/amos/6#v3)</sup> Ye that put far away the evil day, and cause the seat of violence to come near;
 
@@ -712,7 +712,7 @@ Reading from On-screen headline: The Gospel of Christmas · read by Captain Uri 
 
 *[[1:27:40](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5260s)]* **In The News: The Gospel of Christmas, in the clip: "Seeking whom you may devour. Remember, your time is just about out."** — Now, when I first saw, I said, "Yo, Tyler Perry had black angels." So, I click on Netflix. The whole thing, I'm telling you, the music, don't let your kids watch it. I ain't let my kids watch it. It will lure you in. It's all about celebrating Christmas with black face. That they got black angels all in there doing supernatural things. I'm telling you, powerful imagery.
 
-**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[1:28:55](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5335s)]*
+**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[1:29:43](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5383s)]*
 
 - Same doctrine, but put a black face on it. And guess what? Nobody got mad when Tyler Perry showed black angels. When we say the angels are black, they curse us out.
 
@@ -733,7 +733,7 @@ Reading from On-screen headline: The Gospel of Christmas · read by Captain Uri 
 
 <div class="reading">
 
-Reading from On-screen headline: John Gray · read by Captain Uri  *[[1:30:26](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5426s)]*
+Reading from On-screen headline: John Gray · read by Captain Uri  *[[1:30:56](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5456s)]*
 
 > Megachurch pastor John Gray publicly apologizes to his wife Aventer and his followers for inappropriate relationships
 
@@ -746,16 +746,16 @@ Reading from On-screen headline: John Gray · read by Captain Uri  *[[1:30:26](h
 </div>
 
 
-*[[1:30:26](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5426s)]* Y'all see this? What the new spin now with Christianity is? Okay, admit Jesus is black. But behind the scenes, he's really a white man. All nations can be saved. God loves everybody. It don't matter if you're black or white. It don't matter if you are LGBT. God loves you and accepts you as you are. That's what they do. So, regardless of the black imagery in Tyler Perry's new movie, what's behind the mask is white supremacy. What's behind the mask is LGBT. What's behind the mask is oppression, is lies. That's behind the mask of blackface, white supremacy.
+*[[1:31:16](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5476s)]* Y'all see this? What the new spin now with Christianity is? Okay, admit Jesus is black. But behind the scenes, he's really a white man. All nations can be saved. God loves everybody. It don't matter if you're black or white. It don't matter if you are LGBT. God loves you and accepts you as you are. That's what they do. So, regardless of the black imagery in Tyler Perry's new movie, what's behind the mask is white supremacy. What's behind the mask is LGBT. What's behind the mask is oppression, is lies. That's behind the mask of blackface, white supremacy.
 
-**[Galatians 1:6](/bible/galatians/1#v6)**  *[[1:31:21](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5481s)]*
+**[Galatians 1:6](/bible/galatians/1#v6)**  *[[1:32:24](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5544s)]*
 
 > <sup>[6](/bible/galatians/1#v6)</sup> I marvel that ye are so soon removed from him that called you into the grace of Christ unto another gospel:
 
 - unto another gospel: So this goes with 2 Corinthians 11:4. Once you receive another Jesus, you receive another spirit and another gospel.
 
 
-**[Titus 2:11-14](/bible/titus/2#v11)**  *[[1:32:29](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5549s)]*
+**[Titus 2:11-14](/bible/titus/2#v11)**  *[[1:33:15](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5595s)]*
 
 - What is grace? What is grace? There's a misunderstanding in the black community and Latino community about what grace is.
 
@@ -792,11 +792,11 @@ Reading from On-screen headline: John Gray · read by Captain Uri  *[[1:30:26](h
 - hath appeared to all men: So the all men is the peculiar people in verse 14. Does everybody understand that? We're reading in context. We are the peculiar people. We are the all men it's talking about.
 
 
-*[[1:35:14](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5714s)]* So grace, you go to a bank, you take out a loan, you can't pay back the loan at the appointed time. The bank gives you a grace period of, let's say, 6 months to a year. Does that mean you don't got to pay it back? No, you have to pay it back. Likewise, the grace of Christ. Here we are, wicked drug users, ex-drug users, homosexuals, liars, thieves. Christ dies on the cross for us now. We got to get our life right. "I ain't got it right yet, Lord." "I'm going to give you grace. Get your life right before I come back." We are under grace. Get your life right.
+*[[1:35:52](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5752s)]* So grace, you go to a bank, you take out a loan, you can't pay back the loan at the appointed time. The bank gives you a grace period of, let's say, 6 months to a year. Does that mean you don't got to pay it back? No, you have to pay it back. Likewise, the grace of Christ. Here we are, wicked drug users, ex-drug users, homosexuals, liars, thieves. Christ dies on the cross for us now. We got to get our life right. "I ain't got it right yet, Lord." "I'm going to give you grace. Get your life right before I come back." We are under grace. Get your life right.
 
 <div class="reading">
 
-Reading from On-screen definition: grace period · read by Captain Uri  *[[1:36:12](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5772s)]*
+Reading from On-screen definition: grace period · read by Captain Uri  *[[1:36:50](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5810s)]*
 
 > Grace period. A grace period is an extra amount of time after a regular deadline during which you can make a payment, fulfill a requirement, or renew a policy without facing penalties.
 
@@ -811,7 +811,7 @@ Reading from On-screen definition: grace period · read by Captain Uri  *[[1:36:
 </div>
 
 
-**[Romans 6:1-2](/bible/romans/6#v1)**  *[[1:37:07](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5827s)]*
+**[Romans 6:1-2](/bible/romans/6#v1)**  *[[1:37:33](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5853s)]*
 
 > <sup>[1](/bible/romans/6#v1)</sup> What shall we say then? Shall we continue in sin, that grace may abound?
 
@@ -822,7 +822,7 @@ Reading from On-screen definition: grace period · read by Captain Uri  *[[1:36:
 - God forbid: Paul said, "God forbid." No.
 
 
-**[Romans 6:14](/bible/romans/6#v14)**  *[[1:37:07](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5827s)]*
+**[Romans 6:14](/bible/romans/6#v14)**  *[[1:37:52](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5872s)]*
 
 > <sup>[14](/bible/romans/6#v14)</sup> For sin shall not have dominion over you: for ye are not under the law, but under grace.
 
@@ -831,7 +831,7 @@ Reading from On-screen definition: grace period · read by Captain Uri  *[[1:36:
 - but under grace: Under the grace of Christ. Get your life right according to the commandments. Does everybody understand that?
 
 
-**[Revelation 2:6](/bible/revelation/2#v6)**  *[[1:37:55](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5875s)]*
+**[Revelation 2:6](/bible/revelation/2#v6)**  *[[1:38:34](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5914s)]*
 
 - Something that pops into my mind. I want the doctrine of the Nicolaitans.
 
@@ -842,7 +842,7 @@ Reading from On-screen definition: grace period · read by Captain Uri  *[[1:36:
 
 <div class="reading">
 
-Reading from On-screen text: the Nicolaitans · read by Captain Uri  *[[1:38:56](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5936s)]*
+Reading from On-screen text: the Nicolaitans · read by Captain Uri  *[[1:38:34](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5914s)]*
 
 > The Nicolaitans or Nicolaites were an early Christian group or sect mentioned in the book of Revelation.
 >
@@ -882,7 +882,7 @@ Strong's Greek dictionary
 </div>
 
 
-**[Revelation 2:6](/bible/revelation/2#v6)**  *[[1:40:40](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=6040s)]*
+**[Revelation 2:6](/bible/revelation/2#v6)**  *[[1:38:34](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=5914s)]*
 
 - So now you understand what the Galatians taught. Grace free from moral law. You don't got to keep it. That's your modern day Christians today.
 
@@ -891,14 +891,14 @@ Strong's Greek dictionary
 - which I also hate: Christ said he hated that doctrine.
 
 
-**[Revelation 2:15](/bible/revelation/2#v15)**  *[[1:40:40](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=6040s)]*
+**[Revelation 2:15](/bible/revelation/2#v15)**  *[[1:41:13](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=6073s)]*
 
 > <sup>[15](/bible/revelation/2#v15)</sup> So hast thou also them that hold the doctrine of the Nicolaitans, which thing I hate.
 
 - which thing I hate: Christ said I hate them. Why would you be involved in something Christ said he hates? That's Christianity today. Modern day Christianity.
 
 
-**[Galatians 1:6-10](/bible/galatians/1#v6)**  *[[1:41:30](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=6090s)]*
+**[Galatians 1:6-10](/bible/galatians/1#v6)**  *[[1:41:44](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=6104s)]*
 
 > <sup>[6](/bible/galatians/1#v6)</sup> I marvel that ye are so soon removed from him that called you into the grace of Christ unto another gospel:
 
@@ -927,7 +927,7 @@ Strong's Greek dictionary
 - I should not be the servant of Christ: Christianity. Christians are not the servants of Christ. They're about pleasing men. They want you to feel good in your sin. They will never say, "Stop doing that. Don't do that. That's wrong. You're breaking God's moral laws." They say, "We listen. We do not judge." No. We listen and then we judge.
 
 
-**[1 Maccabees 1:48-54](/bible/1-maccabees/1#v48)**  *[[1:44:48](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=6288s)]*
+**[1 Maccabees 1:48-54](/bible/1-maccabees/1#v48)**  *[[1:45:20](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=6320s)]*
 
 > <sup>[48](/bible/1-maccabees/1#v48)</sup> That they should also leave their children uncircumcised, and make their souls abominable with all manner of uncleanness and profanation:
 
@@ -964,7 +964,7 @@ Strong's Greek dictionary
 - they set up the abomination of desolation upon the altar: They put an idol of Zeus in there, or Jupiter, and they put swine's flesh. The white man set up the abomination of desolation upon the altar. That's what the Greeks did.
 
 
-**[Daniel 11:30-35](/bible/daniel/11#v30)**  *[[1:47:19](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=6439s)]*
+**[Daniel 11:30-35](/bible/daniel/11#v30)**  *[[1:47:54](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=6474s)]*
 
 > <sup>[30](/bible/daniel/11#v30)</sup> For the ships of Chittim shall come against him: therefore he shall be grieved, and return, and have indignation against the holy covenant: so shall he do; he shall even return, and have intelligence with them that forsake the holy covenant.
 
@@ -1015,7 +1015,7 @@ Strong's Greek dictionary
 
 *[[1:52:01](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=6721s)]* **In The News: A preacher in the clip: "You can be saved and sin and still go to heaven. Sin does not mess with your salvation. Sin messes with your fellowship."** — Take that off the screen. The hell is this?
 
-**[Matthew 24:15](/bible/matthew/24#v15)**  *[[1:53:31](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=6811s)]*
+**[Matthew 24:15](/bible/matthew/24#v15)**  *[[1:54:27](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=6867s)]*
 
 > <sup>[15](/bible/matthew/24#v15)</sup> When ye therefore shall see the abomination of desolation, spoken of by Daniel the prophet, stand in the holy place, (whoso readeth, let him understand:)
 
@@ -1026,7 +1026,7 @@ Strong's Greek dictionary
 - whoso readeth, let him understand: Meaning, I'm not talking about the Greeks. That happened already. I'm talking about time to come.
 
 
-**[Daniel 9:26-27](/bible/daniel/9#v26)**  *[[1:55:19](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=6919s)]*
+**[Daniel 9:26-27](/bible/daniel/9#v26)**  *[[1:55:37](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=6937s)]*
 
 > <sup>[26](/bible/daniel/9#v26)</sup> And after threescore and two weeks shall Messiah be cut off, but not for himself: and the people of the prince that shall come shall destroy the city and the sanctuary; and the end thereof shall be with a flood, and unto the end of the war desolations are determined.
 
@@ -1045,7 +1045,7 @@ Strong's Greek dictionary
 - and for the overspreading of abominations he shall make it desolate: He shall make it desolate. That's 70 AD, the destruction of Jerusalem.
 
 
-**[Matthew 24:15](/bible/matthew/24#v15)**  *[[1:57:04](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=7024s)]*
+**[Matthew 24:15](/bible/matthew/24#v15)**  *[[1:57:09](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=7029s)]*
 
 > <sup>[15](/bible/matthew/24#v15)</sup> When ye therefore shall see the abomination of desolation, spoken of by Daniel the prophet, stand in the holy place, (whoso readeth, let him understand:)
 
@@ -1054,7 +1054,7 @@ Strong's Greek dictionary
 
 <div class="reading">
 
-Reading from *The Critical Review, or Annals of Literature*, by a Society of Gentlemen, 1783, p. 140  *[[1:57:55](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=7075s)]*
+Reading from *The Critical Review, or Annals of Literature*, by a Society of Gentlemen, 1783, p. 140  *[[1:58:14](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=7094s)]*
 
 > Pope Nicholas V, in that famous bull by which he granted the unknown world to the Portuguese and Spaniards, expressly permitted and ordered the Christians to reduce all infidels into slavery, an order zealously executed by both these nations.
 
@@ -1087,7 +1087,7 @@ Reading from *The Critical Review, or Annals of Literature*, by a Society of Gen
 
 <div class="reading">
 
-Reading from *The Tale of the Borgia Pope in Nine Crowded Chapters* by John Bond (as stated on air)  *[[2:01:29](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=7289s)]*
+Reading from *The Tale of the Borgia Pope in Nine Crowded Chapters* by John Bond (as stated on air)  *[[2:01:55](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=7315s)]*
 
 > The original of this bust was found in the church of San Salvatore, now destroyed.
 
@@ -1108,7 +1108,7 @@ Reading from *The Tale of the Borgia Pope in Nine Crowded Chapters* by John Bond
 </div>
 
 
-**[Revelation 13:6-10](/bible/revelation/13#v6)**  *[[2:03:12](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=7392s)]*
+**[Revelation 13:6-10](/bible/revelation/13#v6)**  *[[2:03:23](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=7403s)]*
 
 - Now, you might be saying to yourself, "But that's not in the Bible." It is in the Bible.
 
@@ -1155,7 +1155,7 @@ Reading from *The Tale of the Borgia Pope in Nine Crowded Chapters* by John Bond
 
 *[[2:06:15](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=7575s)]* **In The News: A news clip: "The Archdiocese of New York will pay that $800 million to 1300 people who've alleged they were abused by priests or lay leaders."** — The Catholic Church is the cult. I got advice. Hey, if you're from Haiti and you a Catholic, you got molested. If you are Northern Kingdom and you're a Catholic, you got molested. You want some of that money? You better get on that lawsuit.
 
-**[Isaiah 8:19](/bible/isaiah/8#v19)**  *[[2:10:50](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=7850s)]*
+**[Isaiah 8:19](/bible/isaiah/8#v19)**  *[[2:10:57](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=7857s)]*
 
 > <sup>[19](/bible/isaiah/8#v19)</sup> And when they shall say unto you, Seek unto them that have familiar spirits, and unto wizards that peep, and that mutter: should not a people seek unto their God? for the living to the dead?
 
@@ -1168,7 +1168,7 @@ Reading from *The Tale of the Borgia Pope in Nine Crowded Chapters* by John Bond
 - for the living to the dead: Should living people seek to the dead? Was the question asked. The Christian church deals with familiar spirits. That's the dead.
 
 
-**[1 Timothy 4:1-5](/bible/1-timothy/4#v1)**  *[[2:11:36](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=7896s)]*
+**[1 Timothy 4:1-5](/bible/1-timothy/4#v1)**  *[[2:12:02](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=7922s)]*
 
 > <sup>[1](/bible/1-timothy/4#v1)</sup> Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;
 
@@ -1201,7 +1201,7 @@ Reading from *The Tale of the Borgia Pope in Nine Crowded Chapters* by John Bond
 - For it is sanctified by the word of God and prayer: Now you got to ask yourself, where are the food sanctified?
 
 
-**[Leviticus 11:44-47](/bible/leviticus/11#v44)**  *[[2:14:10](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8050s)]*
+**[Leviticus 11:44-47](/bible/leviticus/11#v44)**  *[[2:14:20](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8060s)]*
 
 > <sup>[44](/bible/leviticus/11#v44)</sup> For I am the Lord your God: ye shall therefore sanctify yourselves, and ye shall be holy; for I am holy: neither shall ye defile yourselves with any manner of creeping thing that creepeth upon the earth.
 
@@ -1226,7 +1226,7 @@ Reading from *The Tale of the Borgia Pope in Nine Crowded Chapters* by John Bond
 - the beast that may not be eaten: So 1 Timothy 4 is based upon that.
 
 
-**[1 Timothy 4:5-6](/bible/1-timothy/4#v5)**  *[[2:15:02](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8102s)]*
+**[1 Timothy 4:5-6](/bible/1-timothy/4#v5)**  *[[2:15:34](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8134s)]*
 
 > <sup>[5](/bible/1-timothy/4#v5)</sup> For it is sanctified by the word of God and prayer.
 >
@@ -1237,7 +1237,7 @@ Reading from *The Tale of the Borgia Pope in Nine Crowded Chapters* by John Bond
 
 *[[2:15:55](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8155s)]* **In The News: A clip on the Protestant church: "This is the Protestant church. ... I am very fearful and I do not want to be associated with these people when it happens because it will happen."** — So, these evangelicals are Protestants. There's no difference between a Catholic and a Protestant. The Protestants came from the Catholics. They're one and the same.
 
-**[Matthew 6:24](/bible/matthew/6#v24)**  *[[2:17:28](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8248s)]*
+**[Matthew 6:24](/bible/matthew/6#v24)**  *[[2:17:51](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8271s)]*
 
 > <sup>[24](/bible/matthew/6#v24)</sup> No man can serve two masters: for either he will hate the one, and love the other; or else he will hold to the one, and despise the other. Ye cannot serve God and mammon.
 
@@ -1246,7 +1246,7 @@ Reading from *The Tale of the Borgia Pope in Nine Crowded Chapters* by John Bond
 - Ye cannot serve God and mammon: You cannot serve God and money. You cannot serve God and money. So when you see our people with this gospel of social acceptance, this grace doctrine, it doesn't matter what you do for money.
 
 
-**[James 2:1-9](/bible/james/2#v1)**  *[[2:18:22](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8302s)]*
+**[James 2:1-9](/bible/james/2#v1)**  *[[2:18:40](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8320s)]*
 
 > <sup>[1](/bible/james/2#v1)</sup> My brethren, have not the faith of our Lord Jesus Christ, the Lord of glory, with respect of persons.
 
@@ -1309,11 +1309,11 @@ Reading from *The Tale of the Borgia Pope in Nine Crowded Chapters* by John Bond
 - are convinced of the law as transgressors: You're a transgressor of the law.
 
 
-*[[2:21:37](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8497s)]* **In The News: A street interview: "How did you get rich?" Pastor Philip Anthony Mitchell: "I'm a pastor, bro."** — Y'all know this set up. This whole thing was a setup. They did this.
+*[[2:22:19](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8539s)]* **In The News: A street interview: "How did you get rich?" Pastor Philip Anthony Mitchell: "I'm a pastor, bro."** — Y'all know this set up. This whole thing was a setup. They did this.
 
 <div class="reading">
 
-Reading from On-screen post on Pastor Philip Anthony Mitchell · read by Captain Uri  *[[2:23:55](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8635s)]*
+Reading from On-screen post on Pastor Philip Anthony Mitchell · read by Captain Uri  *[[2:24:09](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8649s)]*
 
 > When asked how he became rich, he said he's the pastor of one of the largest churches in America.
 
@@ -1342,7 +1342,7 @@ Reading from On-screen post on Pastor Philip Anthony Mitchell · read by Captain
 
 *[[2:26:08](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8768s)]* **In The News: A pastor's wife, in the clip: "My husband, our prophet, he has a second wife."** — Those are two lesbians right there. They were together already and they had to bring it out to the church. So they chose this route to do it, saying that that's his second wife. Listen, them two women was together. They groomed that girl right there. And there's a lot of videos on, I ain't just talking just to talk. There's videos on them two dealing together.
 
-**[1 Corinthians 7:2](/bible/1-corinthians/7#v2)**  *[[2:26:08](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8768s)]*
+**[1 Corinthians 7:2](/bible/1-corinthians/7#v2)**  *[[2:26:37](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8797s)]*
 
 - Now, what else is being socially accepted?
 
@@ -1355,16 +1355,16 @@ Reading from On-screen post on Pastor Philip Anthony Mitchell · read by Captain
 
 *[[2:27:49](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8869s)]* **In The News: The second wife, in the clip: "So yes, I'm still Minister Shaquaya."** — You can't make this stuff up. Hey, hold on a minute. You see this right here? Some of you might look at this like small. This is not small. This right here, they just open the door wide open to Satan. Watch. Mark my word. Remember who's in the black church? Mostly the single black woman. A lot of them is saying they cannot find no man. This right here is a door that just open where the pastor is going to say it's okay for one man to deal with all these sisters in these churches, multiple women in the churches. Watch what's about to happen.
 
-**[Leviticus 18:18](/bible/leviticus/18#v18)**  *[[2:29:30](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8970s)]*
+**[Leviticus 18:18](/bible/leviticus/18#v18)**  *[[2:29:51](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8991s)]*
 
 > <sup>[18](/bible/leviticus/18#v18)</sup> Neither shalt thou take a wife to her sister, to vex her, to uncover her nakedness, beside the other in her life time.
 
 - beside the other in her life time: The key you want out of, beside the other. That's two women together in the bed together. It leads to lesbianism. That's what happens.
 
 
-*[[2:29:30](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=8970s)]* Oh, there's a video I couldn't find where the black woman convinced her husband to bring another man into the relationship. In the video, she says the three of them was having sex in the bed. The two of them ignored her. She said she just crawled out the bed and went downstairs. And the two dudes kept banging each other. So now she wants a divorce from her husband. I had to laugh. If somebody got the video, please send it in. I didn't make it up.
+*[[2:30:09](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=9009s)]* Oh, there's a video I couldn't find where the black woman convinced her husband to bring another man into the relationship. In the video, she says the three of them was having sex in the bed. The two of them ignored her. She said she just crawled out the bed and went downstairs. And the two dudes kept banging each other. So now she wants a divorce from her husband. I had to laugh. If somebody got the video, please send it in. I didn't make it up.
 
-**[Romans 1:25-27](/bible/romans/1#v25)**  *[[2:31:13](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=9073s)]*
+**[Romans 1:25-27](/bible/romans/1#v25)**  *[[2:31:39](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=9099s)]*
 
 > <sup>[25](/bible/romans/1#v25)</sup> Who changed the truth of God into a lie, and worshipped and served the creature more than the Creator, who is blessed for ever. Amen.
 
@@ -1393,7 +1393,7 @@ Reading from On-screen post on Pastor Philip Anthony Mitchell · read by Captain
 
 *[[2:34:34](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=9274s)]* **In The News: A preacher in the clip: "You can be what it is that you are assigned to be. If you going to be anything, be what God called you to be."** — God assigned this fat man to be a woman. He makes no sense.
 
-*[[2:35:57](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=9357s)]* **In The News: White supremacy in church, a woman in the clip: "If your pastor sounds more like a politician than a prophet, you're not in a church baby. You are in a plantation chapel with a praise team."** — Now, the only inclusion there is going to be is when they in slavery. That's the inclusion. Strangers shall be joined unto them in chains. That's it. But I like what the sister said, majority. Not everything she said about inclusion and voting, but the rest she was correct 100%.
+*[[2:36:17](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=9377s)]* **In The News: White supremacy in church, a woman in the clip: "If your pastor sounds more like a politician than a prophet, you're not in a church baby. You are in a plantation chapel with a praise team."** — Now, the only inclusion there is going to be is when they in slavery. That's the inclusion. Strangers shall be joined unto them in chains. That's it. But I like what the sister said, majority. Not everything she said about inclusion and voting, but the rest she was correct 100%.
 
 **[1 Maccabees 1:11](/bible/1-maccabees/1#v11)**  *[[2:39:03](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=9543s)]*
 
@@ -1402,7 +1402,7 @@ Reading from On-screen post on Pastor Philip Anthony Mitchell · read by Captain
 - Let us go and make a covenant with the heathen that are round about us: So they made a covenant with the white man, the Greeks.
 
 
-**[1 Maccabees 11:21](/bible/1-maccabees/11#v21)**  *[[2:39:03](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=9543s)]*
+**[1 Maccabees 11:21](/bible/1-maccabees/11#v21)**  *[[2:39:40](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=9580s)]*
 
 - So you've always had these coons, these sambos, these Uncle Toms, whoever they called today. Jigaboos.
 
@@ -1411,7 +1411,7 @@ Reading from On-screen post on Pastor Philip Anthony Mitchell · read by Captain
 - Then certain ungodly persons, who hated their own people: Ungodly persons. That's the key right there. Who hated their own people.
 
 
-**[Isaiah 28:14-19](/bible/isaiah/28#v14)**  *[[2:39:54](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=9594s)]*
+**[Isaiah 28:14-19](/bible/isaiah/28#v14)**  *[[2:40:20](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=9620s)]*
 
 - Because Isaiah predated the book of Maccabees and he prophesied what would happen. Not just during the time of the Greeks, but during the time of Rome, during the time of Spain and Portugal, even today on the good old US of A.
 
@@ -1462,7 +1462,7 @@ Reading from On-screen post on Pastor Philip Anthony Mitchell · read by Captain
 - it shall be a vexation only to understand the report: It shall be a vexation only to understand the truth of what the Bible's actually saying. But when we teach the Bible, these Christians hear it. They go back to what their pastor said. That is what it's saying. White man gonna be destroyed. He going into slavery. All nations going to serve the King of Kings, Lord of Lords, under the Israelites. That's what it's saying. It's a vexation to understand that for them.
 
 
-**[Sirach 36:1-11](/bible/sirach/36#v1)**  *[[2:43:55](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=9835s)]*
+**[Sirach 36:1-11](/bible/sirach/36#v1)**  *[[2:44:35](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=9875s)]*
 
 > <sup>[1](/bible/sirach/36#v1)</sup> Have mercy upon us, O Lord God of all, and behold us:
 >
@@ -1517,7 +1517,7 @@ Reading from On-screen post on Pastor Philip Anthony Mitchell · read by Captain
 - Gather all the tribes of Jacob together: The 12 tribes.
 
 
-**[2 Maccabees 10:20-22](/bible/2-maccabees/10#v20)**  *[[2:46:13](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=9973s)]*
+**[2 Maccabees 10:20-22](/bible/2-maccabees/10#v20)**  *[[2:47:01](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=10021s)]*
 
 - This is traitors.
 
@@ -1542,7 +1542,7 @@ Reading from On-screen post on Pastor Philip Anthony Mitchell · read by Captain
 - and immediately took the two castles: Now, we can't do that today, but we must patiently wait for the Lord. Oh, he's going to do it.
 
 
-**[2 Maccabees 4:13-16](/bible/2-maccabees/4#v13)**  *[[2:47:53](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=10073s)]*
+**[2 Maccabees 4:13-16](/bible/2-maccabees/4#v13)**  *[[2:48:26](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=10106s)]*
 
 > <sup>[13](/bible/2-maccabees/4#v13)</sup> Now such was the height of Greek fashions, and increase of heathenish manners, through the exceeding profaneness of Jason, that ungodly wretch, and no high priest;
 
@@ -1571,7 +1571,7 @@ Reading from On-screen post on Pastor Philip Anthony Mitchell · read by Captain
 - unto whom they desired to be like in all things: Our people, a remnant of our people, desired to be like the white man. And how many things, brothers? All things.
 
 
-**[John 11:47-48](/bible/john/11#v47)**  *[[2:50:18](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=10218s)]*
+**[John 11:47-48](/bible/john/11#v47)**  *[[2:50:44](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=10244s)]*
 
 - Christ had the same problem with the Pharisees and Sadducees.
 
@@ -1582,7 +1582,7 @@ Reading from On-screen post on Pastor Philip Anthony Mitchell · read by Captain
 - the Romans shall come and take away both our place and nation: They feared Rome. Rome gave them their positions of authority. They did not want Rome to take their positions of authority, their lucrative increase of finances away from them, their properties, their homes. But guess what? At the end, Rome destroyed all of them. Every last one. The same is going to happen today. All these traitors amongst our people that think the white man loved him so much. When tribulation comes, you going to see what's going to happen to these traitors of our race.
 
 
-**[John 8:37-44](/bible/john/8#v37)**  *[[2:51:10](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=10270s)]*
+**[John 8:37-44](/bible/john/8#v37)**  *[[2:51:52](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=10312s)]*
 
 - The white man knows you can never trust a traitor. If you betray your own race, what makes the white man think you won't betray him one time? Somebody might come by with a little more money than him and you betray him. That's why you'll never be trusted.
 
@@ -1629,7 +1629,7 @@ Reading from On-screen post on Pastor Philip Anthony Mitchell · read by Captain
 - for he is a liar, and the father of it: And he's the father of lies. That's the white man right there.
 
 
-**[Psalms 112:1-8](/bible/psalms/112#v1)**  *[[2:54:07](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=10447s)]*
+**[Psalms 112:1-8](/bible/psalms/112#v1)**  *[[2:54:39](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=10479s)]*
 
 - We almost done right now. We closing out.
 
@@ -1678,7 +1678,7 @@ Reading from On-screen post on Pastor Philip Anthony Mitchell · read by Captain
 > <sup>[8](/bible/psalms/112#v8)</sup> His heart is established, he shall not be afraid, until he see his desire upon his enemies.
 
 
-**[Jeremiah 30:16](/bible/jeremiah/30#v16)**  *[[2:57:58](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=10678s)]*
+**[Jeremiah 30:16](/bible/jeremiah/30#v16)**  *[[2:58:21](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=10701s)]*
 
 > <sup>[16](/bible/jeremiah/30#v16)</sup> Therefore all they that devour thee shall be devoured; and all thine adversaries, every one of them, shall go into captivity; and they that spoil thee shall be a spoil, and all that prey upon thee will I give for a prey.
 
@@ -1689,7 +1689,7 @@ Reading from On-screen post on Pastor Philip Anthony Mitchell · read by Captain
 - all that prey upon thee will I give for a prey: And all that prey upon us, P-R-E-Y. They going to be our prey.
 
 
-**[Psalms 149:5-9](/bible/psalms/149#v5)**  *[[2:58:49](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=10729s)]*
+**[Psalms 149:5-9](/bible/psalms/149#v5)**  *[[2:59:09](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=10749s)]*
 
 > <sup>[5](/bible/psalms/149#v5)</sup> Let the saints be joyful in glory: let them sing aloud upon their beds.
 
@@ -1722,7 +1722,7 @@ Reading from On-screen post on Pastor Philip Anthony Mitchell · read by Captain
 > <sup>[9](/bible/psalms/149#v9)</sup> To execute upon them the judgment written: this honour have all his saints. Praise ye the Lord.
 
 
-**[Psalms 112:8-10](/bible/psalms/112#v8)**  *[[3:00:26](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=10826s)]*
+**[Psalms 112:8-10](/bible/psalms/112#v8)**  *[[3:00:49](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=10849s)]*
 
 > <sup>[8](/bible/psalms/112#v8)</sup> His heart is established, he shall not be afraid, until he see his desire upon his enemies.
 
@@ -1747,7 +1747,7 @@ Reading from On-screen post on Pastor Philip Anthony Mitchell · read by Captain
 
 ## In Closing
 
-*[[3:01:07](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=10867s)]* And with that, brothers, 12 tribes. 12 tribes. 12 tribes. And with that, we say shalom.
+*[[3:01:33](https://www.youtube.com/watch?v=xrc2lO8Ttnk&t=10893s)]* And with that, brothers, 12 tribes. 12 tribes. 12 tribes. And with that, we say shalom.
 
 ---
 

@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "betrayal", "deceit", "false-religion", "idolatr
 
 ## Introduction
 
-*[[4:09](https://www.youtube.com/watch?v=7J9-BMS310s&t=249s)]* Shalom Israel. Most high Christ, bless. Happy Sabbath. We back here. All praises to the most high God. I pray everybody's having a good Sabbath morning. Also, happy feast of dedication. That's right. We're in a feast of dedication. So, we going to get right into it. Today's topic is provisions for the flesh. How you make provisions for the flesh. How a lot of times our mind we trick ourselves into thinking we doing right, but really we leaving that doorway open for Satan.
+*[[4:28](https://www.youtube.com/watch?v=7J9-BMS310s&t=268s)]* Shalom Israel. Most high Christ, bless. Happy Sabbath. We back here. All praises to the most high God. I pray everybody's having a good Sabbath morning. Also, happy feast of dedication. That's right. We're in a feast of dedication. So, we going to get right into it. Today's topic is provisions for the flesh. How you make provisions for the flesh. How a lot of times our mind we trick ourselves into thinking we doing right, but really we leaving that doorway open for Satan.
 
 ## Scriptures Opened
 
-*[[4:51](https://www.youtube.com/watch?v=7J9-BMS310s&t=291s)]* For all you dumb Christians out there that still believe in Christianity and for all you dummies that still want to celebrate Christmas, we going to continue to put the foot on your neck when it come to that.
+*[[5:30](https://www.youtube.com/watch?v=7J9-BMS310s&t=330s)]* For all you dumb Christians out there that still believe in Christianity and for all you dummies that still want to celebrate Christmas, we going to continue to put the foot on your neck when it come to that.
 
 <div class="reading">
 
-Reading from *A History of the Jewish People* by Max L. Margolis and Alexander Marx  *[[5:32](https://www.youtube.com/watch?v=7J9-BMS310s&t=332s)]*
+Reading from *A History of the Jewish People* by Max L. Margolis and Alexander Marx  *[[5:53](https://www.youtube.com/watch?v=7J9-BMS310s&t=353s)]*
 
 > They named the place of detention mystically the gates of Rome.
 >
@@ -40,7 +40,7 @@ Reading from *A History of the Jewish People* by Max L. Margolis and Alexander M
 </div>
 
 
-**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[6:16](https://www.youtube.com/watch?v=7J9-BMS310s&t=376s)]*
+**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[6:50](https://www.youtube.com/watch?v=7J9-BMS310s&t=410s)]*
 
 > <sup>[13](/bible/isaiah/29#v13)</sup> Wherefore the Lord said, Forasmuch as this people draw near me with their mouth, and with their lips do honour me, but have removed their heart far from me, and their fear toward me is taught by the precept of men:
 
@@ -51,11 +51,11 @@ Reading from *A History of the Jewish People* by Max L. Margolis and Alexander M
 - their fear toward me is taught by the precept of men: Talk about the precept of Esau. Precept of the white man. The scholars understand the same thing that the Bible's already been telling you that the religion of Christianity is your oppressor's religion. It's the Edom religion. That's why everything coming from it is lies.
 
 
-*[[8:41](https://www.youtube.com/watch?v=7J9-BMS310s&t=521s)]* Because when you ask a Christian the base of their foundation and where they get their understanding from, where do they go? Paul's writings. They go straight to try to justify every evil, wicked thing they want to do with Paul's writings.
+*[[8:51](https://www.youtube.com/watch?v=7J9-BMS310s&t=531s)]* Because when you ask a Christian the base of their foundation and where they get their understanding from, where do they go? Paul's writings. They go straight to try to justify every evil, wicked thing they want to do with Paul's writings.
 
 <div class="reading">
 
-Reading from *A History of the Jews from the Babylonian Exile to the Present* by Solomon Grayzel  *[[8:41](https://www.youtube.com/watch?v=7J9-BMS310s&t=521s)]*
+Reading from *A History of the Jews from the Babylonian Exile to the Present* by Solomon Grayzel  *[[9:10](https://www.youtube.com/watch?v=7J9-BMS310s&t=550s)]*
 
 > It is not what happened to Paul personally that is important, but rather what happened to Paul's teaching. Even while he lived, ample evidence proves that the people to whom he preached had misunderstood him.
 >
@@ -72,14 +72,14 @@ Reading from *A History of the Jews from the Babylonian Exile to the Present* by
 </div>
 
 
-**[Acts 21:24](/bible/acts/21#v24)**  *[[12:28](https://www.youtube.com/watch?v=7J9-BMS310s&t=748s)]*
+**[Acts 21:24](/bible/acts/21#v24)**  *[[12:47](https://www.youtube.com/watch?v=7J9-BMS310s&t=767s)]*
 
 > <sup>[24](/bible/acts/21#v24)</sup> Them take, and purify thyself with them, and be at charges with them, that they may shave their heads: and all may know that those things, whereof they were informed concerning thee, are nothing; but that thou thyself also walkest orderly, and keepest the law.
 
 - thou thyself also walkest orderly, and keepest the law: Paul kept the commandments. Paul walked orderly. He kept the commandments.
 
 
-**[Acts 28:23](/bible/acts/28#v23)**  *[[13:56](https://www.youtube.com/watch?v=7J9-BMS310s&t=836s)]*
+**[Acts 28:23](/bible/acts/28#v23)**  *[[14:19](https://www.youtube.com/watch?v=7J9-BMS310s&t=859s)]*
 
 > <sup>[23](/bible/acts/28#v23)</sup> And when they had appointed him a day, there came many to him into his lodging; to whom he expounded and testified the kingdom of God, persuading them concerning Jesus, both out of the law of Moses, and out of the prophets, from morning till evening.
 
@@ -88,7 +88,7 @@ Reading from *A History of the Jews from the Babylonian Exile to the Present* by
 
 <div class="reading">
 
-Reading from *The Religious Instruction of the Negroes in the United States*  *[[15:27](https://www.youtube.com/watch?v=7J9-BMS310s&t=927s)]*
+Reading from *The Religious Instruction of the Negroes in the United States*  *[[15:42](https://www.youtube.com/watch?v=7J9-BMS310s&t=942s)]*
 
 > A glance at the civil condition and connection of this people with us will demonstrate the point. They are in the eye of the law property.
 
@@ -107,7 +107,7 @@ Reading from *The Religious Instruction of the Negroes in the United States*  *[
 
 <div class="reading">
 
-Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *[[20:14](https://www.youtube.com/watch?v=7J9-BMS310s&t=1214s)]*
+Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *[[21:22](https://www.youtube.com/watch?v=7J9-BMS310s&t=1282s)]*
 
 > It was deemed a disgrace not to get drunk at Christmas
 
@@ -120,7 +120,7 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 </div>
 
 
-**[Psalms 64:4-5](/bible/psalms/64#v4)**  *[[23:20](https://www.youtube.com/watch?v=7J9-BMS310s&t=1400s)]*
+**[Psalms 64:4-5](/bible/psalms/64#v4)**  *[[24:33](https://www.youtube.com/watch?v=7J9-BMS310s&t=1473s)]*
 
 > <sup>[4](/bible/psalms/64#v4)</sup> That they may shoot in secret at the perfect: suddenly do they shoot at him, and fear not.
 >
@@ -135,11 +135,11 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - That they may shoot in secret at the perfect: It's to keep you from insurrection. It's to keep you from rising up. It's to keep you from rebelling. It's to keep you docile and a good old That's what it's meant to do.
 
 
-*[[25:40](https://www.youtube.com/watch?v=7J9-BMS310s&t=1540s)]* **In The News: The video: "So I tried to explain Jeremiah 10 isn't about a tree."** — That's what they're trying to say now. It's not about a tree. Negro. You're dumb. They run to other translations into other languages to try to justify and prove they point. And it's going to, like I said, it's going to tie into the class because I know some of y'all probably online right now still battling that spirit and you leaving the door open, that provision for that flesh.
+*[[26:13](https://www.youtube.com/watch?v=7J9-BMS310s&t=1573s)]* **In The News: The video: "So I tried to explain Jeremiah 10 isn't about a tree."** — That's what they're trying to say now. It's not about a tree. Negro. You're dumb. They run to other translations into other languages to try to justify and prove they point. And it's going to, like I said, it's going to tie into the class because I know some of y'all probably online right now still battling that spirit and you leaving the door open, that provision for that flesh.
 
-*[[28:32](https://www.youtube.com/watch?v=7J9-BMS310s&t=1712s)]* **In The News: The video: "CSB and every other translation make it crystal clear like scarecrows in a cucumber patch, their idols cannot speak."** — So that's supposed to make it crystal clear that it's not talking about a tree. Remember we read earlier, Esau uses our people to deceive, to keep you Christianized, and they will use any means and tactics. They will completely rule out all logic, understanding to try to prove a point that is and dumb.
+*[[28:39](https://www.youtube.com/watch?v=7J9-BMS310s&t=1719s)]* **In The News: The video: "CSB and every other translation make it crystal clear like scarecrows in a cucumber patch, their idols cannot speak."** — So that's supposed to make it crystal clear that it's not talking about a tree. Remember we read earlier, Esau uses our people to deceive, to keep you Christianized, and they will use any means and tactics. They will completely rule out all logic, understanding to try to prove a point that is and dumb.
 
-**[Jeremiah 10:2-5](/bible/jeremiah/10#v2)**  *[[29:21](https://www.youtube.com/watch?v=7J9-BMS310s&t=1761s)]*
+**[Jeremiah 10:2-5](/bible/jeremiah/10#v2)**  *[[29:41](https://www.youtube.com/watch?v=7J9-BMS310s&t=1781s)]*
 
 > <sup>[2](/bible/jeremiah/10#v2)</sup> Thus saith the Lord, Learn not the way of the heathen, and be not dismayed at the signs of heaven; for the heathen are dismayed at them.
 
@@ -160,30 +160,30 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - They are upright as the palm tree: Right here it used palm tree. Why they use palm tree? Cuz that's what they were using during that time. But it was a tree.
 
 
-**[Jeremiah 10:8](/bible/jeremiah/10#v8)**  *[[31:25](https://www.youtube.com/watch?v=7J9-BMS310s&t=1885s)]*
+**[Jeremiah 10:8](/bible/jeremiah/10#v8)**  *[[31:27](https://www.youtube.com/watch?v=7J9-BMS310s&t=1887s)]*
 
 > <sup>[8](/bible/jeremiah/10#v8)</sup> But they are altogether brutish and foolish: the stock is a doctrine of vanities.
 
 - the stock is a doctrine of vanities: What is a stock is a tree. It's talking about a tree.
 
 
-**[Epistle of Jeremiah 1:70](/bible/epistle-of-jeremiah/1#v70)**  *[[32:49](https://www.youtube.com/watch?v=7J9-BMS310s&t=1969s)]*
+**[Epistle of Jeremiah 1:70](/bible/epistle-of-jeremiah/1#v70)**  *[[33:07](https://www.youtube.com/watch?v=7J9-BMS310s&t=1987s)]*
 
 > <sup>[70](/bible/epistle-of-jeremiah/1#v70)</sup> For as a scarecrow in a garden of cucumbers keepeth nothing: so are their gods of wood, and laid over with silver and gold.
 
 - For as a scarecrow in a garden of cucumbers: So right here they put as a scarecrow in a garden of cucumbers. So they was confused in Jeremiah. But now when you get to Baruch now all of a sudden they got the right translation. Make it make sense. They knew the difference cuz here they put as a scarecrow in the garden of cucumbers cuz they understood.
 
 
-*[[34:14](https://www.youtube.com/watch?v=7J9-BMS310s&t=2054s)]* And this is where Christianity is willfully stupid. They believe that spirits when you left this world you would go and some of would go into a tree as here in ancient Egypt you have illustrated on the hieroglyph walls of Egypt the tree of life in ancient Egypt tradition the sacred sycamore and you see that they are worshiping, talking to it cuz they believed it was a spirit in the tree. So when Jeremiah 10 says what it says, fear them not. They can do no good, no evil. That's because people thought spirits was in trees.
+*[[34:19](https://www.youtube.com/watch?v=7J9-BMS310s&t=2059s)]* And this is where Christianity is willfully stupid. They believe that spirits when you left this world you would go and some of would go into a tree as here in ancient Egypt you have illustrated on the hieroglyph walls of Egypt the tree of life in ancient Egypt tradition the sacred sycamore and you see that they are worshiping, talking to it cuz they believed it was a spirit in the tree. So when Jeremiah 10 says what it says, fear them not. They can do no good, no evil. That's because people thought spirits was in trees.
 
-**[Epistle of Jeremiah 1:71](/bible/epistle-of-jeremiah/1#v71)**  *[[35:07](https://www.youtube.com/watch?v=7J9-BMS310s&t=2107s)]*
+**[Epistle of Jeremiah 1:71](/bible/epistle-of-jeremiah/1#v71)**  *[[35:46](https://www.youtube.com/watch?v=7J9-BMS310s&t=2146s)]*
 
 > <sup>[71](/bible/epistle-of-jeremiah/1#v71)</sup> And likewise their gods of wood, and laid over with silver and gold, are like to a whitethorn in an orchard, that every bird sitteth upon; as also to a dead body, that is cast into the dark.
 
 - that every bird sitteth upon: How does a bird sit on a tree? Because they like to say, "Oh, it was a carved intricate." No, it was a tree. The same tree you seen during all the way back in Egypt, Assyria, Babylon. And guess what? Esau adopted the same tree. They just made it an evergreen tree. They use that same pagan holiday to keep you a slave, to keep you from rising up, to keep insurrection down.
 
 
-**[2 Timothy 4:3-4](/bible/2-timothy/4#v3)**  *[[36:42](https://www.youtube.com/watch?v=7J9-BMS310s&t=2202s)]*
+**[2 Timothy 4:3-4](/bible/2-timothy/4#v3)**  *[[37:23](https://www.youtube.com/watch?v=7J9-BMS310s&t=2243s)]*
 
 > <sup>[3](/bible/2-timothy/4#v3)</sup> For the time will come when they will not endure sound doctrine; but after their own lusts shall they heap to themselves teachers, having itching ears;
 
@@ -198,7 +198,7 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 
 *[[38:16](https://www.youtube.com/watch?v=7J9-BMS310s&t=2296s)]* **In The News: A video of a skull put in an idol** — This is the same Christianity that y'all try to say got the truth. And you don't hear no outcries for stuff like this. This how you know the stuff is made up. It's a fable.
 
-**[Isaiah 19:14](/bible/isaiah/19#v14)**  *[[39:13](https://www.youtube.com/watch?v=7J9-BMS310s&t=2353s)]*
+**[Isaiah 19:14](/bible/isaiah/19#v14)**  *[[39:14](https://www.youtube.com/watch?v=7J9-BMS310s&t=2354s)]*
 
 > <sup>[14](/bible/isaiah/19#v14)</sup> The Lord hath mingled a perverse spirit in the midst thereof: and they have caused Egypt to err in every work thereof, as a drunken man staggereth in his vomit.
 
@@ -209,7 +209,7 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 
 *[[40:02](https://www.youtube.com/watch?v=7J9-BMS310s&t=2402s)]* But what happens is many of us, especially during this time of the year, we come out of these things. We understand these things. But what do we do? We still leave a little door open. We leave a little door cracked for Satan to still come in and tap and gnaw at us and not closing that door shut. You got your family pressing on you. You got all these people and you still leaving those provisions for the flesh open when you know they wrong.
 
-**[Matthew 12:43-44](/bible/matthew/12#v43)**  *[[40:42](https://www.youtube.com/watch?v=7J9-BMS310s&t=2442s)]*
+**[Matthew 12:43-44](/bible/matthew/12#v43)**  *[[40:55](https://www.youtube.com/watch?v=7J9-BMS310s&t=2455s)]*
 
 > <sup>[43](/bible/matthew/12#v43)</sup> When the unclean spirit is gone out of a man, he walketh through dry places, seeking rest, and findeth none.
 
@@ -228,14 +228,14 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - I will return into my house from whence I came out: He said, you know what? I'mma go back where I came from. Yeah, I know you used to celebrate Christmas and you won't do that no more and you left the world behind, but I'mma go back and check and see and find out.
 
 
-**[Job 1:6](/bible/job/1#v6)**  *[[42:10](https://www.youtube.com/watch?v=7J9-BMS310s&t=2530s)]*
+**[Job 1:6](/bible/job/1#v6)**  *[[42:40](https://www.youtube.com/watch?v=7J9-BMS310s&t=2560s)]*
 
 > <sup>[6](/bible/job/1#v6)</sup> Now there was a day when the sons of God came to present themselves before the Lord, and Satan came also among them.
 
 - and Satan came also among them: This is what happens when that spirit decides to come back. And this has happened to every single one of us. Satan was having a conversation with God. Well, I thought Satan was kicked out of heaven. That right there let you know Christianity don't know what they talking about.
 
 
-**[Job 1:11](/bible/job/1#v11)**  *[[43:33](https://www.youtube.com/watch?v=7J9-BMS310s&t=2613s)]*
+**[Job 1:11](/bible/job/1#v11)**  *[[44:00](https://www.youtube.com/watch?v=7J9-BMS310s&t=2640s)]*
 
 > <sup>[11](/bible/job/1#v11)</sup> But put forth thine hand now, and touch all that he hath, and he will curse thee to thy face.
 
@@ -248,7 +248,7 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
     And that goes for all of us just like Christ went through the same thing goes for us being tempted of the devil.
 
 
-**[Matthew 12:44](/bible/matthew/12#v44)**  *[[45:00](https://www.youtube.com/watch?v=7J9-BMS310s&t=2700s)]*
+**[Matthew 12:44](/bible/matthew/12#v44)**  *[[45:03](https://www.youtube.com/watch?v=7J9-BMS310s&t=2703s)]*
 
 > <sup>[44](/bible/matthew/12#v44)</sup> Then he saith, I will return into my house from whence I came out; and when he is come, he findeth it empty, swept, and garnished.
 
@@ -261,7 +261,7 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
     That's what's supposed to be in you. Christ is supposed to be there.
 
 
-**[2 Timothy 3:16-17](/bible/2-timothy/3#v16)**  *[[45:47](https://www.youtube.com/watch?v=7J9-BMS310s&t=2747s)]*
+**[2 Timothy 3:16-17](/bible/2-timothy/3#v16)**  *[[46:31](https://www.youtube.com/watch?v=7J9-BMS310s&t=2791s)]*
 
 > <sup>[16](/bible/2-timothy/3#v16)</sup> All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:
 >
@@ -270,16 +270,16 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - throughly furnished unto all good works: So when he come back, Satan, that demon is supposed to find Christ and the laws of God furnished in you, dwelling in your mind. But what happens? He finds it swept and garnished. Why is that? Because a lot of times you leave that provision for the flesh. You leave that door open. You don't let Christ come in and shut the door. You leave it cracked. And what do you do? You begin to trick yourself into thinking and believing, nah, no, I'm good. I can be around my family members.
 
 
-*[[47:22](https://www.youtube.com/watch?v=7J9-BMS310s&t=2842s)]* But I want to touch on two. That's family as well as sexual lust. You will trick your mind into thinking you're okay. You can deal with it. You can be around it. But really, you just leaving that provision for the flesh.
+*[[47:40](https://www.youtube.com/watch?v=7J9-BMS310s&t=2860s)]* But I want to touch on two. That's family as well as sexual lust. You will trick your mind into thinking you're okay. You can deal with it. You can be around it. But really, you just leaving that provision for the flesh.
 
-**[Romans 13:14](/bible/romans/13#v14)**  *[[48:02](https://www.youtube.com/watch?v=7J9-BMS310s&t=2882s)]*
+**[Romans 13:14](/bible/romans/13#v14)**  *[[48:15](https://www.youtube.com/watch?v=7J9-BMS310s&t=2895s)]*
 
 > <sup>[14](/bible/romans/13#v14)</sup> But put ye on the Lord Jesus Christ, and make not provision for the flesh, to fulfil the lusts thereof.
 
 - and make not provision for the flesh: But what happens is we make provisions for the flesh. We trick ourselves and lie to ourselves into thinking we got it all right and we okay we can handle certain things. Especially around this time of the year, especially a lot of new people come in, you've been here one year, two year, some three, four, a lot of it you think you got it, you think I can be around them, not realizing no, you fooling yourself and all you doing is slowly, slowly letting Satan creep back in.
 
 
-**[Jeremiah 2:33](/bible/jeremiah/2#v33)**  *[[48:46](https://www.youtube.com/watch?v=7J9-BMS310s&t=2926s)]*
+**[Jeremiah 2:33](/bible/jeremiah/2#v33)**  *[[49:12](https://www.youtube.com/watch?v=7J9-BMS310s&t=2952s)]*
 
 > <sup>[33](/bible/jeremiah/2#v33)</sup> Why trimmest thou thy way to seek love? therefore hast thou also taught the wicked ones thy ways.
 
@@ -290,28 +290,28 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - therefore hast thou also taught the wicked ones thy ways: Cuz you teach the wicked ones your ways. They don't take you seriously. Ah, you ain't really about that Israelite stuff cuz they know damn well, yeah, you trimming your ways.
 
 
-**[Ephesians 5:11](/bible/ephesians/5#v11)**  *[[50:54](https://www.youtube.com/watch?v=7J9-BMS310s&t=3054s)]*
+**[Ephesians 5:11](/bible/ephesians/5#v11)**  *[[51:14](https://www.youtube.com/watch?v=7J9-BMS310s&t=3074s)]*
 
 > <sup>[11](/bible/ephesians/5#v11)</sup> And have no fellowship with the unfruitful works of darkness, but rather reprove them.
 
 - but rather reprove them: If your family members cause you to sin or they're going to cause you to go off, you're supposed to cut them off. But when you know that and you're still around them, guess what you're doing? You're leaving that provision for the flesh.
 
 
-**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[51:38](https://www.youtube.com/watch?v=7J9-BMS310s&t=3098s)]*
+**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[52:10](https://www.youtube.com/watch?v=7J9-BMS310s&t=3130s)]*
 
 > <sup>[26](/bible/proverbs/12#v26)</sup> The righteous is more excellent than his neighbour: but the way of the wicked seduceth them.
 
 - but the way of the wicked seduceth them: The ways of the wicked will seduce you. We've seen it time and time again. It don't say if you're strong, oh if I'm strong enough, it won't happen. It will happen. So that's where you got to know yourself.
 
 
-**[Mark 9:43](/bible/mark/9#v43)**  *[[52:21](https://www.youtube.com/watch?v=7J9-BMS310s&t=3141s)]*
+**[Mark 9:43](/bible/mark/9#v43)**  *[[52:58](https://www.youtube.com/watch?v=7J9-BMS310s&t=3178s)]*
 
 > <sup>[43](/bible/mark/9#v43)</sup> And if thy hand offend thee, cut it off: it is better for thee to enter into life maimed, than having two hands to go into hell, into the fire that never shall be quenched:
 
 - And if thy hand offend thee, cut it off: He's talking about them wicked family member that's causing you to sin or that relationship you had, that dude in the world or whoever it may be that you was click tight with, that's causing you to trim your ways. Christ said cut it off. Because he's just going back to the laws of Moses.
 
 
-**[Deuteronomy 13:6](/bible/deuteronomy/13#v6)**  *[[53:07](https://www.youtube.com/watch?v=7J9-BMS310s&t=3187s)]*
+**[Deuteronomy 13:6](/bible/deuteronomy/13#v6)**  *[[53:47](https://www.youtube.com/watch?v=7J9-BMS310s&t=3227s)]*
 
 > <sup>[6](/bible/deuteronomy/13#v6)</sup> If thy brother, the son of thy mother, or thy son, or thy daughter, or the wife of thy bosom, or thy friend, which is as thine own soul, entice thee secretly, saying, Let us go and serve other gods, which thou hast not known, thou, nor thy fathers;
 
@@ -320,7 +320,7 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - Let us go and serve other gods: Guess what those other gods are? Christmas. The Christmas tree. That idol. That false image.
 
 
-**[Deuteronomy 13:8-9](/bible/deuteronomy/13#v8)**  *[[54:33](https://www.youtube.com/watch?v=7J9-BMS310s&t=3273s)]*
+**[Deuteronomy 13:8-9](/bible/deuteronomy/13#v8)**  *[[54:53](https://www.youtube.com/watch?v=7J9-BMS310s&t=3293s)]*
 
 > <sup>[8](/bible/deuteronomy/13#v8)</sup> Thou shalt not consent unto him, nor hearken unto him; neither shall thine eye pity him, neither shalt thou spare, neither shalt thou conceal him:
 
@@ -331,14 +331,14 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - But thou shalt surely kill him: Now to Moses, it says, "Thou shalt surely kill him." But what did Christ say? Cut him off. That's the same thing. And guess what? We going to get back to this law right here, though. Right now Christ said just cut them off. Don't deal with them.
 
 
-**[Zechariah 13:2](/bible/zechariah/13#v2)**  *[[57:19](https://www.youtube.com/watch?v=7J9-BMS310s&t=3439s)]*
+**[Zechariah 13:2](/bible/zechariah/13#v2)**  *[[57:40](https://www.youtube.com/watch?v=7J9-BMS310s&t=3460s)]*
 
 > <sup>[2](/bible/zechariah/13#v2)</sup> And it shall come to pass in that day, saith the Lord of hosts, that I will cut off the names of the idols out of the land, and they shall no more be remembered: and also I will cause the prophets and the unclean spirit to pass out of the land.
 
 - I will cut off the names of the idols out of the land: Talking about when Christ return, these idols going to be cut off. Ain't going to be no more Christmas. Ain't going to be no more Christmas tree, no Easter, no Thanksgiving, none of that. No birthdays, none of that.
 
 
-**[Mark 9:43](/bible/mark/9#v43)**  *[[58:33](https://www.youtube.com/watch?v=7J9-BMS310s&t=3513s)]*
+**[Mark 9:43](/bible/mark/9#v43)**  *[[58:50](https://www.youtube.com/watch?v=7J9-BMS310s&t=3530s)]*
 
 > <sup>[43](/bible/mark/9#v43)</sup> And if thy hand offend thee, cut it off: it is better for thee to enter into life maimed, than having two hands to go into hell, into the fire that never shall be quenched:
 
@@ -347,7 +347,7 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - into the fire that never shall be quenched: Cuz I'm telling you, Christianity has confused our people into thinking Christ came to bring roses and love and everybody come together. No, no, no, no. If you know your family is causing you to sin, what Christ say? Cut them off. Get away from them. You're actively leaving provisions for the flesh cuz you know that's you. You know that's wrong. They got a term for that. It's called cognitive dissonance. Where you know you're doing something wrong. You know it ain't right, but you continue to do it.
 
 
-**[Matthew 10:34-35](/bible/matthew/10#v34)**  *[[1:00:06](https://www.youtube.com/watch?v=7J9-BMS310s&t=3606s)]*
+**[Matthew 10:34-35](/bible/matthew/10#v34)**  *[[1:00:35](https://www.youtube.com/watch?v=7J9-BMS310s&t=3635s)]*
 
 > <sup>[34](/bible/matthew/10#v34)</sup> Think not that I am come to send peace on earth: I came not to send peace, but a sword.
 
@@ -358,7 +358,7 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - For I am come to set a man at variance against his father: Why would he send a man at variance with his father? Because you trying to keep God's commandments and your father's like, "Hell no, we celebrating Christmas."
 
 
-**[Matthew 10:37](/bible/matthew/10#v37)**  *[[1:01:27](https://www.youtube.com/watch?v=7J9-BMS310s&t=3687s)]*
+**[Matthew 10:37](/bible/matthew/10#v37)**  *[[1:01:40](https://www.youtube.com/watch?v=7J9-BMS310s&t=3700s)]*
 
 > <sup>[37](/bible/matthew/10#v37)</sup> He that loveth father or mother more than me is not worthy of me: and he that loveth son or daughter more than me is not worthy of me.
 
@@ -367,14 +367,14 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - and he that loveth son or daughter more than me is not worthy of me: It may be something as simple as it's a Sabbath and your mama call you and say, yeah, I can't make it to the store right now. And you know, I really need you to go to the store and get some groceries for me. It's a Sabbath. I don't know what to tell you. You shouldn't have called me.
 
 
-**[Matthew 10:39](/bible/matthew/10#v39)**  *[[1:04:13](https://www.youtube.com/watch?v=7J9-BMS310s&t=3853s)]*
+**[Matthew 10:39](/bible/matthew/10#v39)**  *[[1:04:46](https://www.youtube.com/watch?v=7J9-BMS310s&t=3886s)]*
 
 > <sup>[39](/bible/matthew/10#v39)</sup> He that findeth his life shall lose it: and he that loseth his life for my sake shall find it.
 
 - He that findeth his life shall lose it: That type of spirit that you'll compromise yourself for something as simple as that and you'll trim your ways and seek love. Guess what? When it's time for you to actually stand still for the word of God, guess what you going to do? You going to save your life. That's why we can't leave those provisions for the flesh. That's why Christ said, "Cut it off."
 
 
-**[Matthew 5:27-28](/bible/matthew/5#v27)**  *[[1:06:28](https://www.youtube.com/watch?v=7J9-BMS310s&t=3988s)]*
+**[Matthew 5:27-28](/bible/matthew/5#v27)**  *[[1:06:40](https://www.youtube.com/watch?v=7J9-BMS310s&t=4000s)]*
 
 > <sup>[27](/bible/matthew/5#v27)</sup> Ye have heard that it was said by them of old time, Thou shalt not commit adultery:
 >
@@ -383,7 +383,7 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - whosoever looketh on a woman to lust after her: Christ taking a step up. Some people would deceive their self in their minds like nah, you know, I ain't actually doing the actual act. I just look. You've deceived yourself. But what has happened is you've left that provision for the flesh and you deceive yourself. You supposed to run. You supposed to flee.
 
 
-**[Sirach 21:1-2](/bible/sirach/21#v1)**  *[[1:07:53](https://www.youtube.com/watch?v=7J9-BMS310s&t=4073s)]*
+**[Sirach 21:1-2](/bible/sirach/21#v1)**  *[[1:08:27](https://www.youtube.com/watch?v=7J9-BMS310s&t=4107s)]*
 
 > <sup>[1](/bible/sirach/21#v1)</sup> My son, hast thou sinned? do so no more, but ask pardon for thy former sins.
 >
@@ -394,7 +394,7 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - for if thou comest too near it, it will bite thee: If you see a snake and you come near a snake and you playing with the snake and you got yourself thinking, "Yeah, I'm good. I can be around it." And it bites you. What did you thought was going to happen?
 
 
-**[Sirach 12:13-14](/bible/sirach/12#v13)**  *[[1:09:20](https://www.youtube.com/watch?v=7J9-BMS310s&t=4160s)]*
+**[Sirach 12:13-14](/bible/sirach/12#v13)**  *[[1:09:54](https://www.youtube.com/watch?v=7J9-BMS310s&t=4194s)]*
 
 > <sup>[13](/bible/sirach/12#v13)</sup> Who will pity a charmer that is bitten with a serpent, or any such as come nigh wild beasts?
 
@@ -403,7 +403,7 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 > <sup>[14](/bible/sirach/12#v14)</sup> So one that goeth to a sinner, and is defiled with him in his sins, who will pity?
 
 
-**[Romans 7:7-8](/bible/romans/7#v7)**  *[[1:11:34](https://www.youtube.com/watch?v=7J9-BMS310s&t=4294s)]*
+**[Romans 7:7-8](/bible/romans/7#v7)**  *[[1:12:16](https://www.youtube.com/watch?v=7J9-BMS310s&t=4336s)]*
 
 > <sup>[7](/bible/romans/7#v7)</sup> What shall we say then? Is the law sin? God forbid. Nay, I had not known sin, but by the law: for I had not known lust, except the law had said, Thou shalt not covet.
 
@@ -423,21 +423,21 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 > <sup>[19](/bible/romans/7#v19)</sup> For the good that I would I do not: but the evil which I would not, that I do.
 
 
-**[Romans 7:22](/bible/romans/7#v22)**  *[[1:14:37](https://www.youtube.com/watch?v=7J9-BMS310s&t=4477s)]*
+**[Romans 7:22](/bible/romans/7#v22)**  *[[1:14:56](https://www.youtube.com/watch?v=7J9-BMS310s&t=4496s)]*
 
 > <sup>[22](/bible/romans/7#v22)</sup> For I delight in the law of God after the inward man:
 
 - For I delight in the law of God after the inward man: He's showing you how to war and how to battle. The commandments of God is how you war and how you battle. Meditating on those laws is how you shut that door and don't let that evil spirit come back in you and find you swept and garnished.
 
 
-**[Romans 8:13](/bible/romans/8#v13)**  *[[1:15:59](https://www.youtube.com/watch?v=7J9-BMS310s&t=4559s)]*
+**[Romans 8:13](/bible/romans/8#v13)**  *[[1:16:12](https://www.youtube.com/watch?v=7J9-BMS310s&t=4572s)]*
 
 > <sup>[13](/bible/romans/8#v13)</sup> For if ye live after the flesh, ye shall die: but if ye through the Spirit do mortify the deeds of the body, ye shall live.
 
 - For if ye live after the flesh, ye shall die: Paul's letting you know, he didn't live after the flesh, but that war was still there. But he didn't give into it. Nor did he trick and confuse himself or make himself believe that, "Oh, no. I didn't battle with that. I'm good."
 
 
-**[Colossians 3:5-6](/bible/colossians/3#v5)**  *[[1:17:20](https://www.youtube.com/watch?v=7J9-BMS310s&t=4640s)]*
+**[Colossians 3:5-6](/bible/colossians/3#v5)**  *[[1:17:32](https://www.youtube.com/watch?v=7J9-BMS310s&t=4652s)]*
 
 > <sup>[5](/bible/colossians/3#v5)</sup> Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry:
 
@@ -448,9 +448,9 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 > <sup>[6](/bible/colossians/3#v6)</sup> For which things’ sake the wrath of God cometh on the children of disobedience:
 
 
-*[[1:20:06](https://www.youtube.com/watch?v=7J9-BMS310s&t=4806s)]* Hey, but it ain't just Christmas. Like for example, alcoholic, right? You know dang well you shouldn't be drinking liquor. You shouldn't be around liquor and things of that nature, but your mind will tell you, "Nah, you good. You good." Satan will tell you, "Yeah, you good. You can have one. It ain't going to cause you to go off the deep end." When you know dang well that's making provision for the flesh. Is having one drink a sin? No. But you know I battle with alcoholism. So if I have that taste, it might take me off the deep end. Same thing with lust. That's where you got to know yourself.
+*[[1:20:14](https://www.youtube.com/watch?v=7J9-BMS310s&t=4814s)]* Hey, but it ain't just Christmas. Like for example, alcoholic, right? You know dang well you shouldn't be drinking liquor. You shouldn't be around liquor and things of that nature, but your mind will tell you, "Nah, you good. You good." Satan will tell you, "Yeah, you good. You can have one. It ain't going to cause you to go off the deep end." When you know dang well that's making provision for the flesh. Is having one drink a sin? No. But you know I battle with alcoholism. So if I have that taste, it might take me off the deep end. Same thing with lust. That's where you got to know yourself.
 
-**[Jeremiah 17:9-10](/bible/jeremiah/17#v9)**  *[[1:21:35](https://www.youtube.com/watch?v=7J9-BMS310s&t=4895s)]*
+**[Jeremiah 17:9-10](/bible/jeremiah/17#v9)**  *[[1:22:04](https://www.youtube.com/watch?v=7J9-BMS310s&t=4924s)]*
 
 > <sup>[9](/bible/jeremiah/17#v9)</sup> The heart is deceitful above all things, and desperately wicked: who can know it?
 
@@ -461,28 +461,28 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - according to the fruit of his doings: You know, and God know. It's easy to hide. You can hide, but you can't hide from God. That's why the Lord says, "Confess your faults" because you'll be going through these things, but you've deceived yourself into thinking, "No, I'm good. I got it. I can handle this." Cuz you'll tell yourself, "I'm okay." Knowing damn well, no, you're not. And you need help.
 
 
-**[James 5:16](/bible/james/5#v16)**  *[[1:23:38](https://www.youtube.com/watch?v=7J9-BMS310s&t=5018s)]*
+**[James 5:16](/bible/james/5#v16)**  *[[1:23:58](https://www.youtube.com/watch?v=7J9-BMS310s&t=5038s)]*
 
 > <sup>[16](/bible/james/5#v16)</sup> Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.
 
 - The effectual fervent prayer of a righteous man availeth much: You don't say nothing. And all you've done is deceived yourself and left that provision for the flesh, left that door open for Satan's like, "Yep, I got him."
 
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[1:25:17](https://www.youtube.com/watch?v=7J9-BMS310s&t=5117s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[1:25:48](https://www.youtube.com/watch?v=7J9-BMS310s&t=5148s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
 - For whatsoever things were written aforetime were written for our learning: I want to get an example of how you can make a provision for the flesh and trick yourself. The things that are written before time are written for us to learn from whether it's good or bad. It's for us to learn what to do, what not to do.
 
 
-**[Matthew 10:4](/bible/matthew/10#v4)**  *[[1:26:44](https://www.youtube.com/watch?v=7J9-BMS310s&t=5204s)]*
+**[Matthew 10:4](/bible/matthew/10#v4)**  *[[1:27:24](https://www.youtube.com/watch?v=7J9-BMS310s&t=5244s)]*
 
 > <sup>[4](/bible/matthew/10#v4)</sup> Simon the Canaanite, and Judas Iscariot, who also betrayed him.
 
 - and Judas Iscariot, who also betrayed him: And Judas Iscariot was a part of that 12 that had power. It don't matter what position you is. This could happen. Cuz Judas was rolling with power. He was healing the sick. He was casting out unclean spirits and was healing all manner of diseases.
 
 
-**[John 12:5-6](/bible/john/12#v5)**  *[[1:28:57](https://www.youtube.com/watch?v=7J9-BMS310s&t=5337s)]*
+**[John 12:5-6](/bible/john/12#v5)**  *[[1:29:12](https://www.youtube.com/watch?v=7J9-BMS310s&t=5352s)]*
 
 > <sup>[5](/bible/john/12#v5)</sup> Why was not this ointment sold for three hundred pence, and given to the poor?
 
@@ -495,23 +495,23 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - and had the bag: He had the money. So he knew, "Yeah, we sell that for 300. That's going to go right in the bag. I'm good." Not to give it to the poor.
 
 
-**[John 13:2](/bible/john/13#v2)**  *[[1:31:06](https://www.youtube.com/watch?v=7J9-BMS310s&t=5466s)]*
+**[John 13:2](/bible/john/13#v2)**  *[[1:31:17](https://www.youtube.com/watch?v=7J9-BMS310s&t=5477s)]*
 
 > <sup>[2](/bible/john/13#v2)</sup> And supper being ended, the devil having now put into the heart of Judas Iscariot, Simon’s son, to betray him;
 
 - the devil having now put into the heart of Judas Iscariot: Cuz Judas never checked that demon like you read in Matthews 12. It came back and found him swept and garnished. So what happened? That demon inhabited him.
 
 
-**[Matthew 26:15](/bible/matthew/26#v15)**  *[[1:31:54](https://www.youtube.com/watch?v=7J9-BMS310s&t=5514s)]*
+**[Matthew 26:15](/bible/matthew/26#v15)**  *[[1:31:49](https://www.youtube.com/watch?v=7J9-BMS310s&t=5509s)]*
 
 > <sup>[15](/bible/matthew/26#v15)</sup> And said unto them, What will ye give me, and I will deliver him unto you? And they covenanted with him for thirty pieces of silver.
 
 - And they covenanted with him for thirty pieces of silver: Cuz he was a thief. He was covetous. And he never got rid of that spirit. He left that provision for the flesh open and that was his hangup. When you leave those provisions for the flesh, when you don't check that spirit, you try to justify in your mind and you tell yourself, "No, I'm good. I'm all right." You going to end up like Judas.
 
 
-*[[1:32:36](https://www.youtube.com/watch?v=7J9-BMS310s&t=5556s)]* On the flip side, cuz you see on that side, Judas wanted to try to justify robbing the people. I'm going to give it to the poor. Now, let's see the flip side. This is some good history right here. And Maccabees, especially during this time, feast of dedication. This is the history we really should be meditating on especially for in that day on how to endure unto death like our forefathers and foremothers did.
+*[[1:32:38](https://www.youtube.com/watch?v=7J9-BMS310s&t=5558s)]* On the flip side, cuz you see on that side, Judas wanted to try to justify robbing the people. I'm going to give it to the poor. Now, let's see the flip side. This is some good history right here. And Maccabees, especially during this time, feast of dedication. This is the history we really should be meditating on especially for in that day on how to endure unto death like our forefathers and foremothers did.
 
-**[2 Maccabees 6:18-19](/bible/2-maccabees/6#v18)**  *[[1:32:36](https://www.youtube.com/watch?v=7J9-BMS310s&t=5556s)]*
+**[2 Maccabees 6:18-19](/bible/2-maccabees/6#v18)**  *[[1:33:10](https://www.youtube.com/watch?v=7J9-BMS310s&t=5590s)]*
 
 > <sup>[18](/bible/2-maccabees/6#v18)</sup> Eleazar, one of the principal scribes, an aged man, and of a well favoured countenance, was constrained to open his mouth, and to eat swine’s flesh.
 
@@ -522,7 +522,7 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - came of his own accord to the torment: He said, "Nah, I ain't eating swine's flesh. I'mma die gloriously."
 
 
-**[2 Maccabees 6:21-22](/bible/2-maccabees/6#v21)**  *[[1:34:09](https://www.youtube.com/watch?v=7J9-BMS310s&t=5649s)]*
+**[2 Maccabees 6:21-22](/bible/2-maccabees/6#v21)**  *[[1:34:21](https://www.youtube.com/watch?v=7J9-BMS310s&t=5661s)]*
 
 > <sup>[21](/bible/2-maccabees/6#v21)</sup> But they that had the charge of that wicked feast, for the old acquaintance they had with the man, taking him aside, besought him to bring flesh of his own provision, such as was lawful for him to use, and make as if he did eat of the flesh taken from the sacrifice commanded by the king;
 
@@ -539,7 +539,7 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - and for the old friendship with them find favour: They thought that they could pull those heartstrings, push those buttons because they had a friendship.
 
 
-**[2 Maccabees 6:23-24](/bible/2-maccabees/6#v23)**  *[[1:35:34](https://www.youtube.com/watch?v=7J9-BMS310s&t=5734s)]*
+**[2 Maccabees 6:23-24](/bible/2-maccabees/6#v23)**  *[[1:36:02](https://www.youtube.com/watch?v=7J9-BMS310s&t=5762s)]*
 
 > <sup>[23](/bible/2-maccabees/6#v23)</sup> But he began to consider discreetly, and as became his age, and the excellency of his ancient years, and the honour of his gray head, whereunto he was come, and his most honest education from a child, or rather the holy law made and given by God: therefore he answered accordingly, and willed them straightways to send him to the grave.
 
@@ -550,14 +550,14 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - were now gone to a strange religion: Cuz he understood that even though it may have been beef or something lawful, he understood that everybody looking will think I done bugged the hell out. I done went to a strange religion.
 
 
-**[2 Maccabees 6:26](/bible/2-maccabees/6#v26)**  *[[1:37:46](https://www.youtube.com/watch?v=7J9-BMS310s&t=5866s)]*
+**[2 Maccabees 6:26](/bible/2-maccabees/6#v26)**  *[[1:38:22](https://www.youtube.com/watch?v=7J9-BMS310s&t=5902s)]*
 
 > <sup>[26](/bible/2-maccabees/6#v26)</sup> For though for the present time I should be delivered from the punishment of men: yet should I not escape the hand of the Almighty, neither alive, nor dead.
 
 - yet should I not escape the hand of the Almighty, neither alive, nor dead: Cuz he understood that ultimately you're not escaping the hand of the Almighty. Neither alive or dead. That's some healthy fear right there. That's what keeps you on the straight and narrow.
 
 
-**[Matthew 10:28](/bible/matthew/10#v28)**  *[[1:38:29](https://www.youtube.com/watch?v=7J9-BMS310s&t=5909s)]*
+**[Matthew 10:28](/bible/matthew/10#v28)**  *[[1:39:04](https://www.youtube.com/watch?v=7J9-BMS310s&t=5944s)]*
 
 > <sup>[28](/bible/matthew/10#v28)</sup> And fear not them which kill the body, but are not able to kill the soul: but rather fear him which is able to destroy both soul and body in hell.
 
@@ -566,7 +566,7 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - but rather fear him which is able to destroy both soul and body in hell: Like I ain't escaping the Lord whether alive or dead cuz the Lord going to get you either way. That's why Hebrews 10 said it's a fearful thing to fall in the hands of the living God.
 
 
-**[Sirach 6:27](/bible/sirach/6#v27)**  *[[1:39:52](https://www.youtube.com/watch?v=7J9-BMS310s&t=5992s)]*
+**[Sirach 6:27](/bible/sirach/6#v27)**  *[[1:40:17](https://www.youtube.com/watch?v=7J9-BMS310s&t=6017s)]*
 
 > <sup>[27](/bible/sirach/6#v27)</sup> Search, and seek, and she shall be made known unto thee: and when thou hast got hold of her, let her not go.
 
@@ -575,7 +575,7 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - let her not go: Don't let go of wisdom. That's what happens. We begin to let go of wisdom. And that's how we make those provisions for the flesh. How you don't let go of them is you study. You meditate, study, pray, apply. Bishop say it all the time. Study, pray, apply. Four chapters a day. When you get wisdom, you hold on to it.
 
 
-**[Sirach 6:32-34](/bible/sirach/6#v32)**  *[[1:42:01](https://www.youtube.com/watch?v=7J9-BMS310s&t=6121s)]*
+**[Sirach 6:32-34](/bible/sirach/6#v32)**  *[[1:42:05](https://www.youtube.com/watch?v=7J9-BMS310s&t=6125s)]*
 
 > <sup>[32](/bible/sirach/6#v32)</sup> My son, if thou wilt, thou shalt be taught: and if thou wilt apply thy mind, thou shalt be prudent.
 
@@ -588,14 +588,14 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - Stand in the multitude of the elders: A lot of brothers don't like to stand in the multitude of the elders cuz they know they jacked up. They know they got issues and problems, and they know they going to be called out on their issues and problems. Never see him in the circles. Guess what? You've deceived yourself. You've left a provision for the flesh. But I understand it's for my betterment. I understand it's to help me grow and become that man of God that the Lord has called me to be. But when you don't want to stand in the multitude of the elders, guess what? It's because you want to hold on to that sin.
 
 
-**[Wisdom of Solomon 1:1](/bible/wisdom-of-solomon/1#v1)**  *[[1:44:53](https://www.youtube.com/watch?v=7J9-BMS310s&t=6293s)]*
+**[Wisdom of Solomon 1:1](/bible/wisdom-of-solomon/1#v1)**  *[[1:45:33](https://www.youtube.com/watch?v=7J9-BMS310s&t=6333s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/1#v1)</sup> Love righteousness, ye that be judges of the earth: think of the Lord with a good (heart,) and in simplicity of heart seek him.
 
 - Love righteousness, ye that be judges of the earth: Somebody tell a dumb Christian that yes, we are judges and we judge matters. They mistake us warning you, us calling out your faults, telling your faults for casting judgment. No, but we are judges of the earth.
 
 
-**[Wisdom of Solomon 1:3-4](/bible/wisdom-of-solomon/1#v3)**  *[[1:46:19](https://www.youtube.com/watch?v=7J9-BMS310s&t=6379s)]*
+**[Wisdom of Solomon 1:3-4](/bible/wisdom-of-solomon/1#v3)**  *[[1:46:44](https://www.youtube.com/watch?v=7J9-BMS310s&t=6404s)]*
 
 > <sup>[3](/bible/wisdom-of-solomon/1#v3)</sup> For froward thoughts separate from God: and his power, when it is tried, reproveth the unwise.
 
@@ -606,21 +606,21 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - nor dwell in the body that is subject unto sin: So don't deceive yourself into thinking, "Oh, his graces suffice." You don't know how long the Lord's grace is going to be upon you. It might be that one last time and the Lord decides, yeah, okay, yeah, that's it for him. That's why you don't play with it.
 
 
-**[Sirach 6:37](/bible/sirach/6#v37)**  *[[1:48:36](https://www.youtube.com/watch?v=7J9-BMS310s&t=6516s)]*
+**[Sirach 6:37](/bible/sirach/6#v37)**  *[[1:48:42](https://www.youtube.com/watch?v=7J9-BMS310s&t=6522s)]*
 
 > <sup>[37](/bible/sirach/6#v37)</sup> Let thy mind be upon the ordinances of the Lord, and meditate continually in his commandments: he shall establish thine heart, and give thee wisdom at thine own desire.
 
 - he shall establish thine heart: Your mind will be established when you meditate on the commandments of God. Meditate on the things that you battle with in your mind cuz brothers will be dealing with adultery and we'll read for God so loved the world. Yeah. I read my three chapters. I read John 3:16. No, negro. You need to read Matthew 5. You need to read Exodus 20, Job 31. That's how the Lord establishes your mind. You meditate on those things that's gonna cut that spirit, that's gonna cause that demon to flee.
 
 
-**[Hebrews 12:1](/bible/hebrews/12#v1)**  *[[1:51:27](https://www.youtube.com/watch?v=7J9-BMS310s&t=6687s)]*
+**[Hebrews 12:1](/bible/hebrews/12#v1)**  *[[1:51:39](https://www.youtube.com/watch?v=7J9-BMS310s&t=6699s)]*
 
 > <sup>[1](/bible/hebrews/12#v1)</sup> Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us,
 
 - let us lay aside every weight, and the sin which doth so easily beset us: And how you do that is by meditating on the commandments of God. Cuz the reason why sin will easily beset you is because you've left that provision. You've left that opening, that doorway, that gate.
 
 
-**[2 Esdras 16:67](/bible/2-esdras/16#v67)**  *[[1:52:12](https://www.youtube.com/watch?v=7J9-BMS310s&t=6732s)]*
+**[2 Esdras 16:67](/bible/2-esdras/16#v67)**  *[[1:52:26](https://www.youtube.com/watch?v=7J9-BMS310s&t=6746s)]*
 
 > <sup>[67](/bible/2-esdras/16#v67)</sup> Behold, God himself is the judge, fear him: leave off from your sins, and forget your iniquities, to meddle no more with them for ever: so shall God lead you forth, and deliver you from all trouble.
 
@@ -636,21 +636,21 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - Woe be unto them that are bound with their sins: That's what causes you to be bound cuz you continue to meddle. You don't forget. You don't move on, press towards a mark. You keep doing the same thing that got you into sin. That's called insanity. Doing the same thing expecting a different result.
 
 
-**[Psalms 19:13](/bible/psalms/19#v13)**  *[[1:55:09](https://www.youtube.com/watch?v=7J9-BMS310s&t=6909s)]*
+**[Psalms 19:13](/bible/psalms/19#v13)**  *[[1:55:20](https://www.youtube.com/watch?v=7J9-BMS310s&t=6920s)]*
 
 > <sup>[13](/bible/psalms/19#v13)</sup> Keep back thy servant also from presumptuous sins; let them not have dominion over me: then shall I be upright, and I shall be innocent from the great transgression.
 
 - let them not have dominion over me: And how you do that? Study and praying, applying, meditating in the laws of God, being around the elders, being around men of understanding.
 
 
-**[Romans 6:12](/bible/romans/6#v12)**  *[[1:55:54](https://www.youtube.com/watch?v=7J9-BMS310s&t=6954s)]*
+**[Romans 6:12](/bible/romans/6#v12)**  *[[1:56:14](https://www.youtube.com/watch?v=7J9-BMS310s&t=6974s)]*
 
 > <sup>[12](/bible/romans/6#v12)</sup> Let not sin therefore reign in your mortal body, that ye should obey it in the lusts thereof.
 
 - Let not sin therefore reign in your mortal body: You see the Bible is very redundant. Say the same thing over and over and over. Let not sin reign in your mortal body. Let it not have dominion over you.
 
 
-**[2 Peter 2:20](/bible/2-peter/2#v20)**  *[[1:56:44](https://www.youtube.com/watch?v=7J9-BMS310s&t=7004s)]*
+**[2 Peter 2:20](/bible/2-peter/2#v20)**  *[[1:57:15](https://www.youtube.com/watch?v=7J9-BMS310s&t=7035s)]*
 
 > <sup>[20](/bible/2-peter/2#v20)</sup> For if after they have escaped the pollutions of the world through the knowledge of the Lord and Saviour Jesus Christ, they are again entangled therein, and overcome, the latter end is worse with them than the beginning.
 
@@ -659,7 +659,7 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 - the latter end is worse with them than the beginning: The latter end is worse. You're worse than when you started. Just like we read in Matthew 12, them seven demons come upon you and now you more wicked than you were before.
 
 
-**[Hebrews 2:1](/bible/hebrews/2#v1)**  *[[2:01:07](https://www.youtube.com/watch?v=7J9-BMS310s&t=7267s)]*
+**[Hebrews 2:1](/bible/hebrews/2#v1)**  *[[2:01:29](https://www.youtube.com/watch?v=7J9-BMS310s&t=7289s)]*
 
 > <sup>[1](/bible/hebrews/2#v1)</sup> Therefore we ought to give the more earnest heed to the things which we have heard, lest at any time we should let them slip.
 
@@ -668,7 +668,7 @@ Reading from *Narrative of the Life of Frederick Douglass, an American Slave*  *
 
 ## In Closing
 
-*[[2:01:07](https://www.youtube.com/watch?v=7J9-BMS310s&t=7267s)]* So all praises be to the most high God. I pray y'all got some understanding out of today's class. Hey, the noon Sabbath class up next. Shalom.
+*[[2:01:50](https://www.youtube.com/watch?v=7J9-BMS310s&t=7310s)]* So all praises be to the most high God. I pray y'all got some understanding out of today's class. Hey, the noon Sabbath class up next. Shalom.
 
 ---
 

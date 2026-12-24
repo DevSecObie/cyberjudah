@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 
 ## Introduction
 
-*[[7:11](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=431s)]* Hey, shalom Israel. Happy Sabbath. Most High in Christ bless checking in. It's an honor to cover the 11:30 Eastern class. So today's class is called the prudent. The prudent mean that's a noun. The prudent plan for trouble. Build, grow, and learn the land. So today is going to be a class dealing with what we have to do to prepare ourselves when times really get tough. So prudent means we use wisdom in action.
+*[[8:27](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=507s)]* Hey, shalom Israel. Happy Sabbath. Most High in Christ bless checking in. It's an honor to cover the 11:30 Eastern class. So today's class is called the prudent. The prudent mean that's a noun. The prudent plan for trouble. Build, grow, and learn the land. So today is going to be a class dealing with what we have to do to prepare ourselves when times really get tough. So prudent means we use wisdom in action.
 
 ## Scriptures Opened
 
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - and hideth himself: So, is that literally saying when a prudent man sees evil coming, he goes under a table or he digs a hole in the ground like Rambo in John Rambo First Blood part one and he hides himself in a little ditch and never comes out? No. You hide yourself. Being hidden is protection. Why do you hide? You hide from danger. How do we protect ourselves? We plan for trouble. We build, we grow, and we learn the land.
 
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[12:54](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=774s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[13:45](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=825s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -58,7 +58,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - but I will deliver you from the same: So when we keep the commandments of the Lord, we're going to be delivered.
 
 
-**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[16:55](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=1015s)]*
+**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[18:39](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=1119s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - Before the decree bring forth: Judgment day is coming. And Deacon Asaph wrote a song like 12 years ago, Christ is coming. Christ is coming. He coming back. We got to get our minds right.
 
 
-**[2 Esdras 16:75-76](/bible/2-esdras/16#v75)**  *[[19:07](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=1147s)]*
+**[2 Esdras 16:75-76](/bible/2-esdras/16#v75)**  *[[20:01](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=1201s)]*
 
 > <sup>[75](/bible/2-esdras/16#v75)</sup> Be ye not afraid, neither doubt; for God is your guide,
 
@@ -105,7 +105,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 
 <div class="reading">
 
-Reading from Definition of "plumb" (on screen)  *[[29:03](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=1743s)]*
+Reading from Definition of "plumb" (on screen)  *[[29:31](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=1771s)]*
 
 > Plumb most commonly means exactly vertical or to measure depth or explore thoroughly.
 
@@ -114,21 +114,21 @@ Reading from Definition of "plumb" (on screen)  *[[29:03](https://www.youtube.co
 </div>
 
 
-*[[29:57](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=1797s)]* **In The News: A short video, "How to find level and plumb": "Plumb means vertical. Gravity gives you both for free."** — Imagine 25% of the men, we lose our jobs. We're going to have to build communities. We're going to have to learn how to use a level, a plumb, a saw. And by the way, shout out to Captain Barnabas. Where he's from, he didn't have power tools and that man could build a doggone house.
+*[[29:42](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=1782s)]* **In The News: A short video, "How to find level and plumb": "Plumb means vertical. Gravity gives you both for free."** — Imagine 25% of the men, we lose our jobs. We're going to have to build communities. We're going to have to learn how to use a level, a plumb, a saw. And by the way, shout out to Captain Barnabas. Where he's from, he didn't have power tools and that man could build a doggone house.
 
-*[[30:39](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=1839s)]* Look at this: in the middle where you see gravity, that's called a plumb bob. A plumb bob is a weight. The bob is the weight and it hangs from a string. When you hang it, it finds the perfect vertical level. They used water levels thousands of years ago. And the buildings, some of them stand today. All of you men, I'm telling you right now, I don't give a damn what nobody tells you. You have to learn how to build. Start with a shed.
+*[[30:51](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=1851s)]* Look at this: in the middle where you see gravity, that's called a plumb bob. A plumb bob is a weight. The bob is the weight and it hangs from a string. When you hang it, it finds the perfect vertical level. They used water levels thousands of years ago. And the buildings, some of them stand today. All of you men, I'm telling you right now, I don't give a damn what nobody tells you. You have to learn how to build. Start with a shed.
 
 *[[32:13](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=1933s)]* We need to get out of these stupid dumb mortgages. We're paying $120,000 house, you end up paying $260,000 if you go 30 years. It's got to stop. You want to do the work at a maximum level? Let's get all of our men out of a mortgage. And the other thing, you women, a lot of women, you want the creature comforts of this world. There's going to come a time you're not going to be able to have that. You live in 1,800 foot, you might have to downsize and move into something that's 800 square feet. But it was built by brother's hands.
 
-*[[32:55](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=1975s)]* **In The News: The video on the spirit level: "The spirit level has a small glass tube called a vial. It is slightly curved and filled with alcohol with one bubble of air. The bubble always rises to the highest point. Between the two lines means level."** — So the point is this: the basics of building is mathematics and it's level, plumb and squaring something off. If you can do that we can do anything, and our forefathers did that and we're going to read about it.
+*[[32:58](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=1978s)]* **In The News: The video on the spirit level: "The spirit level has a small glass tube called a vial. It is slightly curved and filled with alcohol with one bubble of air. The bubble always rises to the highest point. Between the two lines means level."** — So the point is this: the basics of building is mathematics and it's level, plumb and squaring something off. If you can do that we can do anything, and our forefathers did that and we're going to read about it.
 
 *[[33:48](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=2028s)]* **In The News: A video on using a plumb bob: "Plumb simply means vertical, straight up and down. It comes from the Latin word plumbum, which means lead."** — A lot of you men, y'all don't know what's coming, man. We got to get out of these mortgages. We got to get out of these stupid dumb car payments and we got to get debt free, so that if you got to take a job that makes less money, no problem. I know that in every congregation, if we get men that learn how to build, I know we can build communities. And if I can do it, anybody can do it.
 
-*[[35:47](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=2147s)]* **In The News: The plumb bob video: "Let's say I need to run this vent straight up through the roof."** — So say you got to run something that is a 30 foot drop. Well, you don't have a 30-foot level. This is what our forefathers used when they settled in the Iberian Peninsula in Spain and Portugal. The Israelites built structures there. The Israelites, we were builders, man. We're trying to keep up with the Joneses. We can't do that.
+*[[35:55](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=2155s)]* **In The News: The plumb bob video: "Let's say I need to run this vent straight up through the roof."** — So say you got to run something that is a 30 foot drop. Well, you don't have a 30-foot level. This is what our forefathers used when they settled in the Iberian Peninsula in Spain and Portugal. The Israelites built structures there. The Israelites, we were builders, man. We're trying to keep up with the Joneses. We can't do that.
 
-*[[37:01](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=2221s)]* **In The News: An old commercial: "Mr. Jones and Mr. Krempler were neighbors. They each had $3,000. With his money, Mr. Jones bought himself a $3,000 car. With his money, Mr. Krempler bought himself a new refrigerator, a new range, a new washer, a new dryer, a record player, two new television sets, and a brand new Volkswagen."** — The point is there's wisdom in that. Why do you have to have the nicest car? I'm talking about men, you got a car payment and you can't afford it.
+*[[37:36](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=2256s)]* **In The News: An old commercial: "Mr. Jones and Mr. Krempler were neighbors. They each had $3,000. With his money, Mr. Jones bought himself a $3,000 car. With his money, Mr. Krempler bought himself a new refrigerator, a new range, a new washer, a new dryer, a record player, two new television sets, and a brand new Volkswagen."** — The point is there's wisdom in that. Why do you have to have the nicest car? I'm talking about men, you got a car payment and you can't afford it.
 
-**[Titus 3:1](/bible/titus/3#v1)**  *[[39:33](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=2373s)]*
+**[Titus 3:1](/bible/titus/3#v1)**  *[[40:13](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=2413s)]*
 
 > <sup>[1](/bible/titus/3#v1)</sup> Put them in mind to be subject to principalities and powers, to obey magistrates, to be ready to every good work,
 
@@ -139,7 +139,7 @@ Reading from Definition of "plumb" (on screen)  *[[29:03](https://www.youtube.co
 - to obey magistrates: So, you got to follow the land, obey magistrates. That means your building codes and things like that. But when you learn it and you can master that, then you could help somebody else that live in your town or city.
 
 
-**[Deuteronomy 22:8](/bible/deuteronomy/22#v8)**  *[[40:53](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=2453s)]*
+**[Deuteronomy 22:8](/bible/deuteronomy/22#v8)**  *[[40:56](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=2456s)]*
 
 > <sup>[8](/bible/deuteronomy/22#v8)</sup> When thou buildest a new house, then thou shalt make a battlement for thy roof, that thou bring not blood upon thine house, if any man fall from thence.
 
@@ -150,7 +150,7 @@ Reading from Definition of "plumb" (on screen)  *[[29:03](https://www.youtube.co
 
 <div class="reading">
 
-Reading from Definition of "battlement" (on screen)  *[[41:47](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=2507s)]*
+Reading from Definition of "battlement" (on screen)  *[[41:52](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=2512s)]*
 
 > The ancient Israelites built battlements, low walls or parapets,
 
@@ -169,7 +169,7 @@ Reading from Definition of "battlement" (on screen)  *[[41:47](https://www.youtu
 
 *[[43:32](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=2612s)]* **In The News: A video of a modern house with a parapet on its flat roof: "Most of our parapets, you got to cap them."** — This is an example of a parapet, aka a battlement. And that knee wall is built as a battlement. We built that back in the day. Now it's even easier to build nowadays. We can do this.
 
-**[Nehemiah 8:15-16](/bible/nehemiah/8#v15)**  *[[45:14](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=2714s)]*
+**[Nehemiah 8:15-16](/bible/nehemiah/8#v15)**  *[[46:09](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=2769s)]*
 
 > <sup>[15](/bible/nehemiah/8#v15)</sup> And that they should publish and proclaim in all their cities, and in Jerusalem, saying, Go forth unto the mount, and fetch olive branches, and pine branches, and myrtle branches, and palm branches, and branches of thick trees, to make booths, as it is written.
 
@@ -190,9 +190,9 @@ Reading from Definition of "battlement" (on screen)  *[[41:47](https://www.youtu
 - and in the street of the water gate: So we built gates, a big huge wall. We had gates, the fish gate, the water gate. We had builders and we built walls out of masonry blocks in ancient time, different stones and things of that nature. The point is that we can do this. Precept upon precept.
 
 
-*[[47:20](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=2840s)]* That's a medieval version of a battlement. They actually would use that as war tactics, to hide behind and jump out in the cracks and shoot arrows and stuff like that.
+*[[47:30](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=2850s)]* That's a medieval version of a battlement. They actually would use that as war tactics, to hide behind and jump out in the cracks and shoot arrows and stuff like that.
 
-**[2 Chronicles 26:1-2](/bible/2-chronicles/26#v1)**  *[[50:16](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=3016s)]*
+**[2 Chronicles 26:1-2](/bible/2-chronicles/26#v1)**  *[[51:06](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=3066s)]*
 
 > <sup>[1](/bible/2-chronicles/26#v1)</sup> Then all the people of Judah took Uzziah, who was sixteen years old, and made him king in the room of his father Amaziah.
 
@@ -207,7 +207,7 @@ Reading from Definition of "battlement" (on screen)  *[[41:47](https://www.youtu
 - and restored it to Judah: Imagine this. Brothers in the congregation, they don't got mortgages. We have enough power amongst us to do what the Amish do and more. How do I find the square of a building? 3-4-5, Pythagorean theorem, diagonal to diagonal. It's not hard. You can do it.
 
 
-**[Leviticus 25:35-36](/bible/leviticus/25#v35)**  *[[54:16](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=3256s)]*
+**[Leviticus 25:35-36](/bible/leviticus/25#v35)**  *[[54:48](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=3288s)]*
 
 > <sup>[35](/bible/leviticus/25#v35)</sup> And if thy brother be waxen poor, and fallen in decay with thee; then thou shalt relieve him: yea, though he be a stranger, or a sojourner; that he may live with thee.
 
@@ -224,16 +224,16 @@ Reading from Definition of "battlement" (on screen)  *[[41:47](https://www.youtu
 - Take thou no usury of him: So that means when you let a brother borrow money, you're not allowed by law to charge him interest. How powerful would that be? It says the borrower is slave to the lender. It's in Proverbs. Let's get debt free. Let's get our brothers out of mortgages and we could go do the work at a greater level.
 
 
-*[[57:12](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=3432s)]* **Let go from the job** — Let's go through how it will go down. You're in your office: Mr. Israel, the manager would like to talk to you in his office. So one brother got a $1,575 mortgage, two car payments. That walk to the office is going to be a lot harder. That conversation is a lot harder when you got bills stacked up. He got a house that's paid off. He got a car, but it's paid off. He got some emergency funds in the bank. That is not going to affect that man like a lot of us who put ourselves in a horrible situation.
+*[[57:43](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=3463s)]* **Let go from the job** — Let's go through how it will go down. You're in your office: Mr. Israel, the manager would like to talk to you in his office. So one brother got a $1,575 mortgage, two car payments. That walk to the office is going to be a lot harder. That conversation is a lot harder when you got bills stacked up. He got a house that's paid off. He got a car, but it's paid off. He got some emergency funds in the bank. That is not going to affect that man like a lot of us who put ourselves in a horrible situation.
 
-**[Proverbs 22:7](/bible/proverbs/22#v7)**  *[[59:35](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=3575s)]*
+**[Proverbs 22:7](/bible/proverbs/22#v7)**  *[[59:38](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=3578s)]*
 
 > <sup>[7](/bible/proverbs/22#v7)</sup> The rich ruleth over the poor, and the borrower is servant to the lender.
 
 - and the borrower is servant to the lender: We serve the lenders. How incredible will it be, Lord's will, if we can get out of these mortgages, any stupid car. Those are the two biggest bills. Your car payments and your mortgages.
 
 
-**[2 Chronicles 26:3-4](/bible/2-chronicles/26#v3)**  *[[59:35](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=3575s)]*
+**[2 Chronicles 26:3-4](/bible/2-chronicles/26#v3)**  *[[1:00:58](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=3658s)]*
 
 > <sup>[3](/bible/2-chronicles/26#v3)</sup> Sixteen years old was Uzziah when he began to reign, and he reigned fifty and two years in Jerusalem. His mother’s name also was Jecoliah of Jerusalem.
 
@@ -248,7 +248,7 @@ Reading from Definition of "battlement" (on screen)  *[[41:47](https://www.youtu
 - according to all that his father Amaziah did: His father taught him the ways of righteousness.
 
 
-**[2 Chronicles 26:9-10](/bible/2-chronicles/26#v9)**  *[[1:01:17](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=3677s)]*
+**[2 Chronicles 26:9-10](/bible/2-chronicles/26#v9)**  *[[1:01:46](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=3706s)]*
 
 > <sup>[9](/bible/2-chronicles/26#v9)</sup> Moreover Uzziah built towers in Jerusalem at the corner gate, and at the valley gate, and at the turning of the wall, and fortified them.
 
@@ -267,7 +267,7 @@ Reading from Definition of "battlement" (on screen)  *[[41:47](https://www.youtu
 - and digged many wells: I was talking to Soldier Isaac. He said, I want to build me a well. And the first thing I said in my mind, being black, was, man ain't going to build no well. I said, why the hell couldn't he build a well? I know I can, too.
 
 
-*[[1:04:52](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=3892s)]* You trying to tell me Christ never learned some sort of carpentry from being around Joseph? He's the seed of a carpenter. A carpenter produced through seed the most powerful black man that ever lived. We got to get back in these trades, man.
+*[[1:05:21](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=3921s)]* You trying to tell me Christ never learned some sort of carpentry from being around Joseph? He's the seed of a carpenter. A carpenter produced through seed the most powerful black man that ever lived. We got to get back in these trades, man.
 
 *[[1:05:50](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=3950s)]* **In The News: A video on driving a shallow well: "You're going to want to buy a pitcher pump. You're going to want to buy inch and a quarter well casing."** — There are shallow wells. However, many wells are under 100 feet before you get water. And what people don't tell you is you can dig hand wells.
 
@@ -282,7 +282,7 @@ Reading from Definition of "battlement" (on screen)  *[[41:47](https://www.youtu
 
 *[[1:07:22](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=4042s)]* Look at that. That's during the time of Jim Crow, brothers down there digging a well by hand. Shotgun house. It look like the South, doesn't it?
 
-*[[1:08:59](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=4139s)]* **In The News: The well video: "The well point is $50. You can get a drive cap for about eight bucks and beat it with a hammer."** — The point is, you can do it. Yes, you can pay somebody 10 grand or whatever to drill. But we should look to buy property where we can do shallow wells and do it ourselves.
+*[[1:09:06](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=4146s)]* **In The News: The well video: "The well point is $50. You can get a drive cap for about eight bucks and beat it with a hammer."** — The point is, you can do it. Yes, you can pay somebody 10 grand or whatever to drill. But we should look to buy property where we can do shallow wells and do it ourselves.
 
 *[[1:09:39](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=4179s)]* **In The News: A second well video, a well driven by hand in drier ground** — And Esau is hand digging it, using muscle. The point is that the mind has to be there. We can do it.
 
@@ -297,7 +297,7 @@ Reading from Definition of "battlement" (on screen)  *[[41:47](https://www.youtu
 
 *[[1:12:17](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=4337s)]* **In The News: The well dedicated in Africa, with the prayer over it: "Bless the pump. Oh Father, that water can bless the hungry and thirsty souls."** — And here's the thing: us in Babylon, we have a greater responsibility to help our brothers and sisters in the third world countries. If we can learn to do wells here, you don't think we could go over there and magnify that? We got to start here. We have too much power here.
 
-**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[1:13:42](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=4422s)]*
+**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[1:14:26](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=4466s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
@@ -306,19 +306,19 @@ Reading from Definition of "battlement" (on screen)  *[[41:47](https://www.youtu
 - above all people: We are above all people. Meaning, yes, superior. So you're trying to tell me that we as the Israelites, who are better than everybody, we can't come together in all these schools and start building houses together? Something is wrong with our minds.
 
 
-*[[1:15:31](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=4531s)]* **In The News: Kyle's cabin: "A complete tour of our off-grid cabin and the property... We built this cabin ourselves. Built it for, it was livable for, about $10,000."** — So this guy lives in Minnesota, this Edomite, and his wife. He built a 20 by 32 cabin, which is 640 square ft on the first floor, and he has a loft that can be two bedrooms. So if Esau knows to do that, why aren't we doing that?
+*[[1:16:49](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=4609s)]* **In The News: Kyle's cabin: "A complete tour of our off-grid cabin and the property... We built this cabin ourselves. Built it for, it was livable for, about $10,000."** — So this guy lives in Minnesota, this Edomite, and his wife. He built a 20 by 32 cabin, which is 640 square ft on the first floor, and he has a loft that can be two bedrooms. So if Esau knows to do that, why aren't we doing that?
 
-*[[1:17:11](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=4631s)]* **In The News: Kyle's cabin: "This probably isn't everybody's idea and what they want"** — We got to stop thinking that way. You need to be debt free. You may be those people in Acts two into Acts four. In that day, you may have to sell the extra that you have to help the other ones that really is the poor among you.
+*[[1:17:27](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=4647s)]* **In The News: Kyle's cabin: "This probably isn't everybody's idea and what they want"** — We got to stop thinking that way. You need to be debt free. You may be those people in Acts two into Acts four. In that day, you may have to sell the extra that you have to help the other ones that really is the poor among you.
 
-*[[1:18:35](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=4715s)]* **In The News: Kyle's cabin: "100% livable for $10,000, actually less than that. And that was during the insane lumber prices."** — You brothers that see the vision: 640 ft is the footprint of this cabin. He built that for 10 grand. So imagine for $40,000 we can get families in these houses. The law says no usury. Before you know it, that man's debt free. But you want to live like the doggone Joneses, man. Your face is not on the money.
+*[[1:19:42](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=4782s)]* **In The News: Kyle's cabin: "100% livable for $10,000, actually less than that. And that was during the insane lumber prices."** — You brothers that see the vision: 640 ft is the footprint of this cabin. He built that for 10 grand. So imagine for $40,000 we can get families in these houses. The law says no usury. Before you know it, that man's debt free. But you want to live like the doggone Joneses, man. Your face is not on the money.
 
-*[[1:21:03](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=4863s)]* **In The News: Kyle's cabin: "The main thing was we didn't want to have a mortgage on our house."** — I tell brothers, get these older Toyotas, the older Hondas, these older trucks that are easy to work on. So if you have no mortgage, you got no car payment, we can help each other with our cars, and you supplement some of your food, life becomes a lot easier if they chop you at the job. Bishop: Hey, I need four, five men to go to Africa for a month. Send me, Lord. I got money in the bank because I don't have any major bills.
+*[[1:21:10](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=4870s)]* **In The News: Kyle's cabin: "The main thing was we didn't want to have a mortgage on our house."** — I tell brothers, get these older Toyotas, the older Hondas, these older trucks that are easy to work on. So if you have no mortgage, you got no car payment, we can help each other with our cars, and you supplement some of your food, life becomes a lot easier if they chop you at the job. Bishop: Hey, I need four, five men to go to Africa for a month. Send me, Lord. I got money in the bank because I don't have any major bills.
 
 *[[1:22:20](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=4940s)]* **In The News: Kyle's cabin, the bathroom: "This is our toilet... a sawdust compost toilet... There's no odors whatsoever."** — Right now, you black women, all you simple ass sisters at home, and not all of them, cause I think there's a decent percentage of sisters who would not be repulsed by this, cause I think this is brilliant right here. But our women got to start thinking like this. There's no odors because wood is a natural absorber of odors.
 
-*[[1:23:49](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5029s)]* **In The News: Kyle's cabin: "Here's our solar battery system... These two batteries are what runs the entire cabin."** — Now, this is an extreme example, but my thing was focused on: imagine we can build a house for $20,000, another 20 to furnish it. We got a bunch of brothers that come together like the Amish do. Six and a half years, a dude is debt free. You stuck your money out for your brother and we kept the law. No usury. We the Jews, man. We are the Jews. We supposed to think smart.
+*[[1:23:54](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5034s)]* **In The News: Kyle's cabin: "Here's our solar battery system... These two batteries are what runs the entire cabin."** — Now, this is an extreme example, but my thing was focused on: imagine we can build a house for $20,000, another 20 to furnish it. We got a bunch of brothers that come together like the Amish do. Six and a half years, a dude is debt free. You stuck your money out for your brother and we kept the law. No usury. We the Jews, man. We are the Jews. We supposed to think smart.
 
-**[Genesis 21:5-7](/bible/genesis/21#v5)**  *[[1:25:13](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5113s)]*
+**[Genesis 21:5-7](/bible/genesis/21#v5)**  *[[1:26:20](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5180s)]*
 
 > <sup>[5](/bible/genesis/21#v5)</sup> And Abraham was an hundred years old, when his son Isaac was born unto him.
 
@@ -331,28 +331,28 @@ Reading from Definition of "battlement" (on screen)  *[[41:47](https://www.youtu
 - And she said, Who would have said unto Abraham: He had flocks, lambs. He took seven of the ewe lambs. He was able to go to his flocks and take them out. So that's also livestock.
 
 
-**[Genesis 21:30](/bible/genesis/21#v30)**  *[[1:26:52](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5212s)]*
+**[Genesis 21:30](/bible/genesis/21#v30)**  *[[1:27:17](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5237s)]*
 
 > <sup>[30](/bible/genesis/21#v30)</sup> And he said, For these seven ewe lambs shalt thou take of my hand, that they may be a witness unto me, that I have digged this well.
 
 - that I have digged this well: Our forefathers knew the land. They dug wells. They mastered the land. We're going to have to do these things.
 
 
-*[[1:27:44](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5264s)]* When you buy land and you plant fruit trees, you're not doing it just for yourself. You're doing it for your grandchildren's grandchildren. This is the Edomite 100 years ago planted fruit trees.
+*[[1:28:14](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5294s)]* When you buy land and you plant fruit trees, you're not doing it just for yourself. You're doing it for your grandchildren's grandchildren. This is the Edomite 100 years ago planted fruit trees.
 
-*[[1:28:31](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5311s)]* **In The News: A video of the John Hershey food forest: "100-year-old food forest where practically endless amounts of free food just falls to the ground and almost no one even notices."** — These are fruit trees that have lived for 100 years. So when we plant fruit trees, it's not just for you in the next five or seven years. It's for us and our children and our children's children.
+*[[1:28:39](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5319s)]* **In The News: A video of the John Hershey food forest: "100-year-old food forest where practically endless amounts of free food just falls to the ground and almost no one even notices."** — These are fruit trees that have lived for 100 years. So when we plant fruit trees, it's not just for you in the next five or seven years. It's for us and our children and our children's children.
 
 *[[1:29:27](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5367s)]* **In The News: The food forest video: "You've got this cool walnut that actually has three different varieties grafted onto it."** — 100 years ago he was thinking of his children. He grafted a walnut tree. And I'm not glorifying Esau. The point is, if he can do it, I know we can do it.
 
-*[[1:30:12](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5412s)]* **In The News: The food forest video: "No irrigation, no fertilizing. These trees have their roots deep down in the soil. This is the future."** — And the Israelites, we better get with the program. So when we get these lands, even before you start to build your house, even if you get a piece of land and you decide you're going to wait four years to build, plant the fruit trees. Those are 100-year-old fruit trees, and where Esau go to war, a lot of they cut down. They cut all that down on purpose so they control farming. They want to control food. We need land where we can plant things on.
+*[[1:30:07](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5407s)]* **In The News: The food forest video: "No irrigation, no fertilizing. These trees have their roots deep down in the soil. This is the future."** — And the Israelites, we better get with the program. So when we get these lands, even before you start to build your house, even if you get a piece of land and you decide you're going to wait four years to build, plant the fruit trees. Those are 100-year-old fruit trees, and where Esau go to war, a lot of they cut down. They cut all that down on purpose so they control farming. They want to control food. We need land where we can plant things on.
 
-*[[1:31:40](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5500s)]* **In The News: "Starter House Cabin, Low Startup Cost": "I'm going to give you an overall walk around of this cabin... and towards the tail end of the video, I'm actually going to break down this cost of material down to the penny."** — Right now, here the black woman: I'm not living that. I got to walk up that hill to get to that thing. But look, a husband and wife with one child, you can live in that.
+*[[1:31:49](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5509s)]* **In The News: "Starter House Cabin, Low Startup Cost": "I'm going to give you an overall walk around of this cabin... and towards the tail end of the video, I'm actually going to break down this cost of material down to the penny."** — Right now, here the black woman: I'm not living that. I got to walk up that hill to get to that thing. But look, a husband and wife with one child, you can live in that.
 
-*[[1:34:31](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5671s)]* **In The News: The starter cabin: "Here on the floor, we're looking at about 380 ft down here and then about another 150ish up."** — The point is, our mindset is we want to live like our oppressors. We're the Israelites, and it's better to live in something smaller and be debt free so that you can get the things that you need, save up emergency funds, so if things happen that cause you to lose your job, you may have to pivot and get a job that makes $10 an hour less, but you're not worried because you got no bills. It's nation time.
+*[[1:34:49](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5689s)]* **In The News: The starter cabin: "Here on the floor, we're looking at about 380 ft down here and then about another 150ish up."** — The point is, our mindset is we want to live like our oppressors. We're the Israelites, and it's better to live in something smaller and be debt free so that you can get the things that you need, save up emergency funds, so if things happen that cause you to lose your job, you may have to pivot and get a job that makes $10 an hour less, but you're not worried because you got no bills. It's nation time.
 
-*[[1:36:05](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5765s)]* **In The News: The starter cabin: "I feel like it is a viable option for somebody just getting started."** — But Esau knows enough to do this, and we should get out of debt like a lot of these folks is out of debt. The point is this: the builders need to stand up. And those of us who are not builders, we all need to learn how to build, so that we can position men that want to do this to get into these places, to get debt free.
+*[[1:36:19](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5779s)]* **In The News: The starter cabin: "I feel like it is a viable option for somebody just getting started."** — But Esau knows enough to do this, and we should get out of debt like a lot of these folks is out of debt. The point is this: the builders need to stand up. And those of us who are not builders, we all need to learn how to build, so that we can position men that want to do this to get into these places, to get debt free.
 
-*[[1:37:39](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5859s)]* **In The News: The starter cabin: "We all know that labor rates can vary all across the country."** — If we love each other and we're a nation, what are you talking about labor rates? The Amish: Hey, Chuck and Nancy are getting married. We'll be there tomorrow. Take us three days. And they put the whole house up. No mortgage. And we're the Israelites. We should not charge.
+*[[1:37:44](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5864s)]* **In The News: The starter cabin: "We all know that labor rates can vary all across the country."** — If we love each other and we're a nation, what are you talking about labor rates? The Amish: Hey, Chuck and Nancy are getting married. We'll be there tomorrow. Take us three days. And they put the whole house up. No mortgage. And we're the Israelites. We should not charge.
 
 **[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[1:38:22](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5902s)]*
 
@@ -365,11 +365,11 @@ Reading from Definition of "battlement" (on screen)  *[[41:47](https://www.youtu
 - before the fierce anger of the Lord come upon you: Hey man, it's nation time. It's nation time.
 
 
-*[[1:39:51](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=5991s)]* **In The News: The starter cabin: "One to two people should probably be able to have this done in about 14 days."** — He said one to two people could build in 14 days. Let's say it takes four of us 28 days to do that. When he says the price, you're going to find that you could damn near do it for one year of paying on the mortgage or one year of rent. But it takes men who are not selfish.
+*[[1:40:19](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=6019s)]* **In The News: The starter cabin: "One to two people should probably be able to have this done in about 14 days."** — He said one to two people could build in 14 days. Let's say it takes four of us 28 days to do that. When he says the price, you're going to find that you could damn near do it for one year of paying on the mortgage or one year of rent. But it takes men who are not selfish.
 
 *[[1:41:29](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=6089s)]* **In The News: The starter cabin's cost of materials, about $12,000** — So, the dude Cal built a 20 by 32, even bigger, for 10 G's. This has got a nice porch and he's got cedar siding. He's got a metal roof. That's $12,000. Divide that by 12, it's $1,000. Many of you pay $1,000 a month for a mortgage, and at least 90% of it, possibly more, goes directly to your enemy's pockets. Tell me I'm lying. It's the truth. So we can get brothers out of debt and in a house.
 
-**[Jeremiah 29:4-5](/bible/jeremiah/29#v4)**  *[[1:45:54](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=6354s)]*
+**[Jeremiah 29:4-5](/bible/jeremiah/29#v4)**  *[[1:47:27](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=6447s)]*
 
 > <sup>[4](/bible/jeremiah/29#v4)</sup> Thus saith the Lord of hosts, the God of Israel, unto all that are carried away captives, whom I have caused to be carried away from Jerusalem unto Babylon;
 
@@ -390,13 +390,13 @@ Reading from Definition of "battlement" (on screen)  *[[41:47](https://www.youtu
 
 *[[1:49:46](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=6586s)]* **In The News: A video on survival crops: "Five crops that could keep you alive if hits the fan."** — These are crops that can keep you alive if ish hits the fan. These are survival crops.
 
-*[[1:50:36](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=6636s)]* **In The News: The survival crops video: "First, these ones, potatoes."** — We all need to start growing potatoes. We need to do this at a high level, because I never met a black person that don't like potatoes.
+*[[1:51:03](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=6663s)]* **In The News: The survival crops video: "First, these ones, potatoes."** — We all need to start growing potatoes. We need to do this at a high level, because I never met a black person that don't like potatoes.
 
-*[[1:51:32](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=6692s)]* **In The News: The survival crops video: "Second, beans. Because calories alone won't keep you going. This is your protein." "Third would be pumpkins and squash."** — Get the house paid off, mortgage free, you're growing food, you have cars that you can work on, the bills are minimum, the work can go on. You have to position yourself in this truth. A prudent man will hide himself. Evil's coming.
+*[[1:51:40](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=6700s)]* **In The News: The survival crops video: "Second, beans. Because calories alone won't keep you going. This is your protein." "Third would be pumpkins and squash."** — Get the house paid off, mortgage free, you're growing food, you have cars that you can work on, the bills are minimum, the work can go on. You have to position yourself in this truth. A prudent man will hide himself. Evil's coming.
 
 *[[1:54:30](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=6870s)]* **In The News: A video on the best crops for calories: beans, then sweet potatoes** — Sweet potatoes is such an important crop. You can make yams, all type of mashed sweet potatoes, but they store very well. And they are survival food. These are things we need, and they can stay in cellars.
 
-**[Proverbs 12:27](/bible/proverbs/12#v27)**  *[[1:56:01](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=6961s)]*
+**[Proverbs 12:27](/bible/proverbs/12#v27)**  *[[1:57:25](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=7045s)]*
 
 > <sup>[27](/bible/proverbs/12#v27)</sup> The slothful man roasteth not that which he took in hunting: but the substance of a diligent man is precious.
 
@@ -409,7 +409,7 @@ Reading from Definition of "battlement" (on screen)  *[[41:47](https://www.youtu
 - but the substance of a diligent man is precious: What substance is he talking about? Well, the subject is about meat from hunting. A diligent man is a prudent man. A diligent man says, you know what? I need to learn how to hunt. How many of us can say we can skin and quarter a deer? But we can do that, because the Israelites, when you killed something, you were responsible.
 
 
-**[Leviticus 17:13](/bible/leviticus/17#v13)**  *[[1:59:07](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=7147s)]*
+**[Leviticus 17:13](/bible/leviticus/17#v13)**  *[[1:59:34](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=7174s)]*
 
 > <sup>[13](/bible/leviticus/17#v13)</sup> And whatsoever man there be of the children of Israel, or of the strangers that sojourn among you, which hunteth and catcheth any beast or fowl that may be eaten; he shall even pour out the blood thereof, and cover it with dust.
 
@@ -420,9 +420,9 @@ Reading from Definition of "battlement" (on screen)  *[[41:47](https://www.youtu
 
 *[[2:00:37](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=7237s)]* **In The News: A video on butchering a first deer: "Number one, have a plan to cool down the meat before the deer hits the ground."** — We got to have a plan ahead of time. Do we have coolers? Where are we going to dress the deer at? You have got to get that meat processed before the temperature starts to play.
 
-*[[2:01:21](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=7281s)]* **In The News: The deer video: "Number two, focus on what you actually like to eat."** — So the extra stuff that you don't like, you can make ground venison, and we could put tallow or beef fat and cut it with our venison. We're going to need to know how to hunt. We're going to need to fish.
+*[[2:01:19](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=7279s)]* **In The News: The deer video: "Number two, focus on what you actually like to eat."** — So the extra stuff that you don't like, you can make ground venison, and we could put tallow or beef fat and cut it with our venison. We're going to need to know how to hunt. We're going to need to fish.
 
-**[Leviticus 25:11](/bible/leviticus/25#v11)**  *[[2:01:21](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=7281s)]*
+**[Leviticus 25:11](/bible/leviticus/25#v11)**  *[[2:02:24](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=7344s)]*
 
 > <sup>[11](/bible/leviticus/25#v11)</sup> A jubile shall that fiftieth year be unto you: ye shall not sow, neither reap that which groweth of itself in it, nor gather the grapes in it of thy vine undressed.
 
@@ -433,7 +433,7 @@ Reading from Definition of "battlement" (on screen)  *[[41:47](https://www.youtu
 - nor gather the grapes in it of thy vine undressed: So undressed is meaning that it's growing out of control. When you dress something, it's like you're pruning the vine. We had the understanding how to prune things to get the plants to grow better.
 
 
-**[Ecclesiastes 2:4-6](/bible/ecclesiastes/2#v4)**  *[[2:03:02](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=7382s)]*
+**[Ecclesiastes 2:4-6](/bible/ecclesiastes/2#v4)**  *[[2:03:40](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=7420s)]*
 
 > <sup>[4](/bible/ecclesiastes/2#v4)</sup> I made me great works; I builded me houses; I planted me vineyards:
 
@@ -454,11 +454,11 @@ Reading from Definition of "battlement" (on screen)  *[[41:47](https://www.youtu
 - I made me pools of water: That's talking about irrigation. Solomon understood the system of irrigation, using conduits and different pools of water, using gravity, releasing water at certain times to water fields and to water fruit trees. He had all of that understanding.
 
 
-*[[2:05:43](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=7543s)]* **In The News: A video on pruning: "The first type of pruning cut you need to know is called a thinning cut... The second cut you need to know about is called a heading cut."** — I put a screenshot in the notes. It says Leviticus 25:11, thy vine undressed. I want you to see what undressed means.
+*[[2:06:02](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=7562s)]* **In The News: A video on pruning: "The first type of pruning cut you need to know is called a thinning cut... The second cut you need to know about is called a heading cut."** — I put a screenshot in the notes. It says Leviticus 25:11, thy vine undressed. I want you to see what undressed means.
 
 <div class="reading">
 
-Reading from Search result on "thy vine undressed" (Leviticus 25:11), from Google  *[[2:07:28](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=7648s)]*
+Reading from Search result on "thy vine undressed" (Leviticus 25:11), from Google  *[[2:07:33](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=7653s)]*
 
 > Thy vine undressed refers to grape vines that have been left unpruned and untended to during the year of rest.
 
@@ -476,7 +476,7 @@ Reading from Search result on "thy vine undressed" (Leviticus 25:11), from Googl
 
 ## In Closing
 
-*[[2:07:28](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=7648s)]* We run up on our time, brothers and sisters. Pay attention, y'all. The prudent, what we going to do? We're going to plan for trouble. We need to learn to become builders. We need to grow and we need to learn the land. Includes digging wells and other things. So with that, happy Sabbath, Israel. Up next, we have a mighty deacon coming up. Most High and Christ bless. Shalom.
+*[[2:07:44](https://www.youtube.com/watch?v=eKJ2v-teuRE&t=7664s)]* We run up on our time, brothers and sisters. Pay attention, y'all. The prudent, what we going to do? We're going to plan for trouble. We need to learn to become builders. We need to grow and we need to learn the land. Includes digging wells and other things. So with that, happy Sabbath, Israel. Up next, we have a mighty deacon coming up. Most High and Christ bless. Shalom.
 
 ---
 

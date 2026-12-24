@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 
 ## Introduction
 
-*[[1:57](https://www.youtube.com/watch?v=wssXoYTt5lo&t=117s)]* Men of Israel, sons of God, patient saints, sons of God. Salute. Salute down. To the honorable daughters of Sarah, we say shalom. Let's jump into it. Let's jump into our praises. Today's class is entitled the gates or the elements of God. This class is inspired by the Levite arts on IG.
+*[[2:14](https://www.youtube.com/watch?v=wssXoYTt5lo&t=134s)]* Men of Israel, sons of God, patient saints, sons of God. Salute. Salute down. To the honorable daughters of Sarah, we say shalom. Let's jump into it. Let's jump into our praises. Today's class is entitled the gates or the elements of God. This class is inspired by the Levite arts on IG.
 
 ## Scriptures Opened
 
-*[[3:06](https://www.youtube.com/watch?v=wssXoYTt5lo&t=186s)]* **In The News: The class thumbnail video, "The gates or the elements of God": "Four elements, one sovereign authority. ... The elements do not rule the world. They answer to their maker, the gates or the elements of God."** — Nice, nice, nice. All praises. Good stuff.
+*[[3:02](https://www.youtube.com/watch?v=wssXoYTt5lo&t=182s)]* **In The News: The class thumbnail video, "The gates or the elements of God": "Four elements, one sovereign authority. ... The elements do not rule the world. They answer to their maker, the gates or the elements of God."** — Nice, nice, nice. All praises. Good stuff.
 
-*[[5:56](https://www.youtube.com/watch?v=wssXoYTt5lo&t=356s)]* So, this class is basically inspired by that. That AI artist is crazy. I love it a lot. I enjoy it. But it was inspired by a show called Avatar. Some of y'all may know about it, may not know about it. It's about a young boy that controls the elements. But that's also in the Bible, in the scriptures too. The avatar stuff goes into like a lot of Hinduism, but among the nations they have in their culture some bits and elements of truth within it. So I'm going to touch on that part, but for the most part it goes into Hinduism. So I'm not pushing Hinduism, but the elements part I enjoy the most.
+*[[5:54](https://www.youtube.com/watch?v=wssXoYTt5lo&t=354s)]* So, this class is basically inspired by that. That AI artist is crazy. I love it a lot. I enjoy it. But it was inspired by a show called Avatar. Some of y'all may know about it, may not know about it. It's about a young boy that controls the elements. But that's also in the Bible, in the scriptures too. The avatar stuff goes into like a lot of Hinduism, but among the nations they have in their culture some bits and elements of truth within it. So I'm going to touch on that part, but for the most part it goes into Hinduism. So I'm not pushing Hinduism, but the elements part I enjoy the most.
 
-**[2 Esdras 3:17-19](/bible/2-esdras/3#v17)**  *[[6:42](https://www.youtube.com/watch?v=wssXoYTt5lo&t=402s)]*
+**[2 Esdras 3:17-19](/bible/2-esdras/3#v17)**  *[[7:00](https://www.youtube.com/watch?v=wssXoYTt5lo&t=420s)]*
 
 > <sup>[17](/bible/2-esdras/3#v17)</sup> And it came to pass, that when thou leddest his seed out of Egypt, thou broughtest them up to the mount Sinai.
 >
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - that thou mightest give the law unto the seed of Jacob, and diligence unto the generation of Israel: So the gates goes back into elements. It goes into elements. So the Lord dealt with us through elements as well. The four gates. It's called gates or elements. It's the same thing.
 
 
-**[Exodus 19:1-2](/bible/exodus/19#v1)**  *[[7:36](https://www.youtube.com/watch?v=wssXoYTt5lo&t=456s)]*
+**[Exodus 19:1-2](/bible/exodus/19#v1)**  *[[8:13](https://www.youtube.com/watch?v=wssXoYTt5lo&t=493s)]*
 
 > <sup>[1](/bible/exodus/19#v1)</sup> In the third month, when the children of Israel were gone forth out of the land of Egypt, the same day came they into the wilderness of Sinai.
 >
@@ -47,7 +47,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - and there Israel camped before the mount: Mount Sinai.
 
 
-**[Exodus 19:9-20](/bible/exodus/19#v9)**  *[[8:22](https://www.youtube.com/watch?v=wssXoYTt5lo&t=502s)]*
+**[Exodus 19:9-20](/bible/exodus/19#v9)**  *[[8:34](https://www.youtube.com/watch?v=wssXoYTt5lo&t=514s)]*
 
 > <sup>[9](/bible/exodus/19#v9)</sup> And the Lord said unto Moses, Lo, I come unto thee in a thick cloud, that the people may hear when I speak with thee, and believe thee for ever. And Moses told the words of the people unto the Lord.
 
@@ -96,7 +96,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 > <sup>[20](/bible/exodus/19#v20)</sup> And the Lord came down upon mount Sinai, on the top of the mount: and the Lord called Moses up to the top of the mount; and Moses went up.
 
 
-**[Exodus 20:18-22](/bible/exodus/20#v18)**  *[[11:40](https://www.youtube.com/watch?v=wssXoYTt5lo&t=700s)]*
+**[Exodus 20:18-22](/bible/exodus/20#v18)**  *[[11:54](https://www.youtube.com/watch?v=wssXoYTt5lo&t=714s)]*
 
 > <sup>[18](/bible/exodus/20#v18)</sup> And all the people saw the thunderings, and the lightnings, and the noise of the trumpet, and the mountain smoking: and when the people saw it, they removed, and stood afar off.
 >
@@ -113,14 +113,14 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - Ye have seen that I have talked with you from heaven: So I spoke, now you know I've spoken to you. Now you can't say I don't exist, I'm not real. You heard my voice talk to you out of heaven.
 
 
-**[Exodus 20:24](/bible/exodus/20#v24)**  *[[13:03](https://www.youtube.com/watch?v=wssXoYTt5lo&t=783s)]*
+**[Exodus 20:24](/bible/exodus/20#v24)**  *[[13:11](https://www.youtube.com/watch?v=wssXoYTt5lo&t=791s)]*
 
 > <sup>[24](/bible/exodus/20#v24)</sup> An altar of earth thou shalt make unto me, and shalt sacrifice thereon thy burnt offerings, and thy peace offerings, thy sheep, and thine oxen: in all places where I record my name I will come unto thee, and I will bless thee.
 
 - An altar of earth thou shalt make unto me: When the Most High spoke out the mountain, he spoke ten commandments. The ten commandments are the spoken commandments. So when the Most High was speaking to Moses, he was saying the ten commandments. That's what he was saying to them. They said, "Okay, that's enough. Ten commandments is enough. That's it. Moses will just listen to you." Because they were terrified hearing that alone.
 
 
-**[Exodus 24:1-18](/bible/exodus/24#v1)**  *[[13:45](https://www.youtube.com/watch?v=wssXoYTt5lo&t=825s)]*
+**[Exodus 24:1-18](/bible/exodus/24#v1)**  *[[13:58](https://www.youtube.com/watch?v=wssXoYTt5lo&t=838s)]*
 
 > <sup>[1](/bible/exodus/24#v1)</sup> And he said unto Moses, Come up unto the Lord, thou, and Aaron, Nadab, and Abihu, and seventy of the elders of Israel; and worship ye afar off.
 
@@ -173,7 +173,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - and Moses was in the mount forty days and forty nights: And that cloud is a chariot that sat upon the top of the mountain.
 
 
-**[Deuteronomy 4:10-16](/bible/deuteronomy/4#v10)**  *[[18:14](https://www.youtube.com/watch?v=wssXoYTt5lo&t=1094s)]*
+**[Deuteronomy 4:10-16](/bible/deuteronomy/4#v10)**  *[[18:33](https://www.youtube.com/watch?v=wssXoYTt5lo&t=1113s)]*
 
 > <sup>[10](/bible/deuteronomy/4#v10)</sup> Specially the day that thou stoodest before the Lord thy God in Horeb, when the Lord said unto me, Gather me the people together, and I will make them hear my words, that they may learn to fear me all the days that they shall live upon the earth, and that they may teach their children.
 >
@@ -200,14 +200,14 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - Lest ye corrupt yourselves, and make you a graven image: So he said, "I'm not going to show you how I look cuz you guys are stupid. So I'll show you fire. You can't mess around and make an idol of fire. So I appear to you as fire." But Moses, the 70, and the nobles, they saw me. They saw a figure, a similitude. They saw Christ. That's Christ there. They did not see the father. No one has. Only Christ has seen the father. That's who spoke to us in the mountains.
 
 
-**[Deuteronomy 4:24](/bible/deuteronomy/4#v24)**  *[[21:18](https://www.youtube.com/watch?v=wssXoYTt5lo&t=1278s)]*
+**[Deuteronomy 4:24](/bible/deuteronomy/4#v24)**  *[[21:25](https://www.youtube.com/watch?v=wssXoYTt5lo&t=1285s)]*
 
 > <sup>[24](/bible/deuteronomy/4#v24)</sup> For the Lord thy God is a consuming fire, even a jealous God.
 
 - For the Lord thy God is a consuming fire, even a jealous God: Lord our God is a consuming fire.
 
 
-**[Deuteronomy 4:33-34](/bible/deuteronomy/4#v33)**  *[[21:18](https://www.youtube.com/watch?v=wssXoYTt5lo&t=1278s)]*
+**[Deuteronomy 4:33-34](/bible/deuteronomy/4#v33)**  *[[21:36](https://www.youtube.com/watch?v=wssXoYTt5lo&t=1296s)]*
 
 > <sup>[33](/bible/deuteronomy/4#v33)</sup> Did ever people hear the voice of God speaking out of the midst of the fire, as thou hast heard, and live?
 
@@ -218,14 +218,14 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - to go and take him a nation from the midst of another nation: So he took a nation, Israelites, out of the midst of another nation, which is the Egyptians. That they're two distinct nations. Despite being black, they're two different people.
 
 
-**[Deuteronomy 4:36](/bible/deuteronomy/4#v36)**  *[[22:03](https://www.youtube.com/watch?v=wssXoYTt5lo&t=1323s)]*
+**[Deuteronomy 4:36](/bible/deuteronomy/4#v36)**  *[[22:20](https://www.youtube.com/watch?v=wssXoYTt5lo&t=1340s)]*
 
 > <sup>[36](/bible/deuteronomy/4#v36)</sup> Out of heaven he made thee to hear his voice, that he might instruct thee: and upon earth he shewed thee his great fire; and thou heardest his words out of the midst of the fire.
 
 - and upon earth he shewed thee his great fire: Great fire.
 
 
-**[Numbers 9:15](/bible/numbers/9#v15)**  *[[22:03](https://www.youtube.com/watch?v=wssXoYTt5lo&t=1323s)]*
+**[Numbers 9:15](/bible/numbers/9#v15)**  *[[22:41](https://www.youtube.com/watch?v=wssXoYTt5lo&t=1361s)]*
 
 > <sup>[15](/bible/numbers/9#v15)</sup> And on the day that the tabernacle was reared up the cloud covered the tabernacle, namely, the tent of the testimony: and at even there was upon the tabernacle as it were the appearance of fire, until the morning.
 
@@ -234,7 +234,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - there was upon the tabernacle as it were the appearance of fire, until the morning: So it was always the cloud covered by day and the appearance of fire by night. That's fire again.
 
 
-**[1 Kings 19:1-14](/bible/1-kings/19#v1)**  *[[22:58](https://www.youtube.com/watch?v=wssXoYTt5lo&t=1378s)]*
+**[1 Kings 19:1-14](/bible/1-kings/19#v1)**  *[[23:31](https://www.youtube.com/watch?v=wssXoYTt5lo&t=1411s)]*
 
 > <sup>[1](/bible/1-kings/19#v1)</sup> And Ahab told Jezebel all that Elijah had done, and withal how he had slain all the prophets with the sword.
 >
@@ -287,7 +287,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 > <sup>[14](/bible/1-kings/19#v14)</sup> And he said, I have been very jealous for the Lord God of hosts: because the children of Israel have forsaken thy covenant, thrown down thine altars, and slain thy prophets with the sword; and I, even I only, am left; and they seek my life, to take it away.
 
 
-**[2 Kings 1:6-15](/bible/2-kings/1#v6)**  *[[27:15](https://www.youtube.com/watch?v=wssXoYTt5lo&t=1635s)]*
+**[2 Kings 1:6-15](/bible/2-kings/1#v6)**  *[[28:03](https://www.youtube.com/watch?v=wssXoYTt5lo&t=1683s)]*
 
 - that thou sendest to enquire of Baalzebub the god of Ekron: Right? That was the king that was worshiping Satan rather than our God.
 
@@ -328,7 +328,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - be not afraid of him: It's safe. He can go with him. So Elijah was able to control fire.
 
 
-**[Revelation 11:3-6](/bible/revelation/11#v3)**  *[[31:42](https://www.youtube.com/watch?v=wssXoYTt5lo&t=1902s)]*
+**[Revelation 11:3-6](/bible/revelation/11#v3)**  *[[32:08](https://www.youtube.com/watch?v=wssXoYTt5lo&t=1928s)]*
 
 > <sup>[3](/bible/revelation/11#v3)</sup> And I will give power unto my two witnesses, and they shall prophesy a thousand two hundred and threescore days, clothed in sackcloth.
 
@@ -349,7 +349,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - and have power over waters to turn them to blood: Who did that? That was Moses. He had power over the elements. God gave our forefathers power over the elements because God created elements. We are made up of elements. If our father can do it, his children surely can do it as well. So I'm just giving y'all an abbreviation of instances where we can control elements.
 
 
-**[2 Maccabees 2:8-12](/bible/2-maccabees/2#v8)**  *[[33:53](https://www.youtube.com/watch?v=wssXoYTt5lo&t=2033s)]*
+**[2 Maccabees 2:8-12](/bible/2-maccabees/2#v8)**  *[[34:11](https://www.youtube.com/watch?v=wssXoYTt5lo&t=2051s)]*
 
 > <sup>[8](/bible/2-maccabees/2#v8)</sup> Then shall the Lord shew them these things, and the glory of the Lord shall appear, and the cloud also, as it was shewed under Moses, and as when Solomon desired that the place might be honourably sanctified.
 
@@ -370,7 +370,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - So Solomon kept those eight days: So the feast of dedication is not new. Solomon kept the feast of dedication eight days and the temple was built. And our forefathers, the Hasmonean family, Judas Maccabeus and them, they rededicated the temple when they cleansed it and made it a feast in the winter. But dedicating the temple was nothing new. So our forefathers, the prophets, and the kings as well had power over the elements, over fire in particular. This is chapter one, regarding fire.
 
 
-**[Revelation 13:12-14](/bible/revelation/13#v12)**  *[[35:21](https://www.youtube.com/watch?v=wssXoYTt5lo&t=2121s)]*
+**[Revelation 13:12-14](/bible/revelation/13#v12)**  *[[36:15](https://www.youtube.com/watch?v=wssXoYTt5lo&t=2175s)]*
 
 > <sup>[12](/bible/revelation/13#v12)</sup> And he exerciseth all the power of the first beast before him, and causeth the earth and them which dwell therein to worship the first beast, whose deadly wound was healed.
 
@@ -399,7 +399,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - that they should make an image to the beast, which had the wound by a sword, and did live: So that image they made of the beast was the image of the Vatican Jesus, modeled after Cesare Borgia, the son of Pope Alexander VI of Rome. He is a Vatican depiction of Jesus representing Rome, and that image was made popular after World War II.
 
 
-**[Jeremiah 5:14](/bible/jeremiah/5#v14)**  *[[43:50](https://www.youtube.com/watch?v=wssXoYTt5lo&t=2630s)]*
+**[Jeremiah 5:14](/bible/jeremiah/5#v14)**  *[[44:45](https://www.youtube.com/watch?v=wssXoYTt5lo&t=2685s)]*
 
 > <sup>[14](/bible/jeremiah/5#v14)</sup> Wherefore thus saith the Lord God of hosts, Because ye speak this word, behold, I will make my words in thy mouth fire, and this people wood, and it shall devour them.
 
@@ -408,7 +408,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - and this people wood, and it shall devour them: That's spiritual. They get mad. They get furious. It infuriates them hearing God's laws. That's why they rather argue about Christ's divinity than argue his laws. You can keep the laws if you want to. You don't have to. But you must know that Christ is three in one. That's important. His divinity. God's laws are optional, but we must know his divinity. But knowing that Christ is the father now, that's essential. That's why the word of God is fire. It burns them.
 
 
-**[Jeremiah 23:29](/bible/jeremiah/23#v29)**  *[[46:17](https://www.youtube.com/watch?v=wssXoYTt5lo&t=2777s)]*
+**[Jeremiah 23:29](/bible/jeremiah/23#v29)**  *[[46:52](https://www.youtube.com/watch?v=wssXoYTt5lo&t=2812s)]*
 
 > <sup>[29](/bible/jeremiah/23#v29)</sup> Is not my word like as a fire? saith the Lord; and like a hammer that breaketh the rock in pieces?
 
@@ -417,7 +417,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - like a hammer that breaketh the rock in pieces: That's why they killed the prophets in Elijah's time. They killed the prophets for that reason, because their words like fire to the people, like a hammer that break them in pieces. They'll argue his divinity. But his laws, nah, I don't want to hear that.
 
 
-**[Obadiah 1:18](/bible/obadiah/1#v18)**  *[[47:59](https://www.youtube.com/watch?v=wssXoYTt5lo&t=2879s)]*
+**[Obadiah 1:18](/bible/obadiah/1#v18)**  *[[48:49](https://www.youtube.com/watch?v=wssXoYTt5lo&t=2929s)]*
 
 > <sup>[18](/bible/obadiah/1#v18)</sup> And the house of Jacob shall be a fire, and the house of Joseph a flame, and the house of Esau for stubble, and they shall kindle in them, and devour them; and there shall not be any remaining of the house of Esau; for the Lord hath spoken it.
 
@@ -430,7 +430,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - and there shall not be any remaining of the house of Esau: If it becomes literal at this point, it'll be destroyed. The Lord has said it.
 
 
-**[Luke 24:27-32](/bible/luke/24#v27)**  *[[49:06](https://www.youtube.com/watch?v=wssXoYTt5lo&t=2946s)]*
+**[Luke 24:27-32](/bible/luke/24#v27)**  *[[49:36](https://www.youtube.com/watch?v=wssXoYTt5lo&t=2976s)]*
 
 > <sup>[27](/bible/luke/24#v27)</sup> And beginning at Moses and all the prophets, he expounded unto them in all the scriptures the things concerning himself.
 
@@ -453,7 +453,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - and while he opened to us the scriptures: While he explained to us the scriptures. So the word of God is a fire, man. It motivates you. It inspires you. It makes you fervent. But if you're wicked as hell, it's going to burn you and break you to pieces. It's the opposite effect.
 
 
-**[Acts 2:1-5](/bible/acts/2#v1)**  *[[51:17](https://www.youtube.com/watch?v=wssXoYTt5lo&t=3077s)]*
+**[Acts 2:1-5](/bible/acts/2#v1)**  *[[51:27](https://www.youtube.com/watch?v=wssXoYTt5lo&t=3087s)]*
 
 > <sup>[1](/bible/acts/2#v1)</sup> And when the day of Pentecost was fully come, they were all with one accord in one place.
 >
@@ -478,16 +478,16 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - Jews, devout men, out of every nation under heaven: That was the audience they were speaking to. Not a bunch of nations or heathens. Jews from every nation under heaven.
 
 
-*[[53:30](https://www.youtube.com/watch?v=wssXoYTt5lo&t=3210s)]* **In The News: The fire bending video: "Run along now and go tell Gog we the gods are coming."** — That's some good stuff right there. That's fire bending. So, our forefathers were able to fire bend, too.
+*[[53:46](https://www.youtube.com/watch?v=wssXoYTt5lo&t=3226s)]* **In The News: The fire bending video: "Run along now and go tell Gog we the gods are coming."** — That's some good stuff right there. That's fire bending. So, our forefathers were able to fire bend, too.
 
-**[Genesis 2:7](/bible/genesis/2#v7)**  *[[54:23](https://www.youtube.com/watch?v=wssXoYTt5lo&t=3263s)]*
+**[Genesis 2:7](/bible/genesis/2#v7)**  *[[54:44](https://www.youtube.com/watch?v=wssXoYTt5lo&t=3284s)]*
 
 > <sup>[7](/bible/genesis/2#v7)</sup> And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 
 - And the Lord God formed man of the dust of the ground: Remember the Most High made Adam out of the earth. So he formed a man from the dust. That's earthbending.
 
 
-**[Deuteronomy 32:31](/bible/deuteronomy/32#v31)**  *[[54:23](https://www.youtube.com/watch?v=wssXoYTt5lo&t=3263s)]*
+**[Deuteronomy 32:31](/bible/deuteronomy/32#v31)**  *[[55:10](https://www.youtube.com/watch?v=wssXoYTt5lo&t=3310s)]*
 
 > <sup>[31](/bible/deuteronomy/32#v31)</sup> For their rock is not as our Rock, even our enemies themselves being judges.
 
@@ -496,7 +496,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - even our enemies themselves being judges: Even though our enemies are now lords over us now, their god is not our God. They have no real god. We do, despite them ruling over us. That's what's being said here prophetically by Moses in that verse.
 
 
-**[Numbers 16:1-35](/bible/numbers/16#v1)**  *[[55:15](https://www.youtube.com/watch?v=wssXoYTt5lo&t=3315s)]*
+**[Numbers 16:1-35](/bible/numbers/16#v1)**  *[[55:48](https://www.youtube.com/watch?v=wssXoYTt5lo&t=3348s)]*
 
 > <sup>[1](/bible/numbers/16#v1)</sup> Now Korah, the son of Izhar, the son of Kohath, the son of Levi, and Dathan and Abiram, the sons of Eliab, and On, the son of Peleth, sons of Reuben, took men:
 >
@@ -603,21 +603,21 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - And there came out a fire from the Lord, and consumed the two hundred and fifty men: Earthquake, now a fire comes after the earthquake, like Elijah in the cave. Killed 250 more men. These all elements killing them for being rebellious against Moses and them. They died a crazy death.
 
 
-**[Psalms 12:6](/bible/psalms/12#v6)**  *[[1:03:38](https://www.youtube.com/watch?v=wssXoYTt5lo&t=3818s)]*
+**[Psalms 12:6](/bible/psalms/12#v6)**  *[[1:03:59](https://www.youtube.com/watch?v=wssXoYTt5lo&t=3839s)]*
 
 > <sup>[6](/bible/psalms/12#v6)</sup> The words of the Lord are pure words: as silver tried in a furnace of earth, purified seven times.
 
 - as silver tried in a furnace of earth, purified seven times: Because there's metal in the earth. Silver is found in the earth. And oftentimes you must melt the metal. So metal is found in rock. You can control both. If you can control earth, you can control the metal within the earth as well. Now it's metal bending, because remember earth bending, you evolve, it becomes metal bending.
 
 
-**[Psalms 16:3](/bible/psalms/16#v3)**  *[[1:05:13](https://www.youtube.com/watch?v=wssXoYTt5lo&t=3913s)]*
+**[Psalms 16:3](/bible/psalms/16#v3)**  *[[1:05:16](https://www.youtube.com/watch?v=wssXoYTt5lo&t=3916s)]*
 
 > <sup>[3](/bible/psalms/16#v3)</sup> But to the saints that are in the earth, and to the excellent, in whom is all my delight.
 
 - But to the saints that are in the earth, and to the excellent, in whom is all my delight: So the pure words of God are like silver in the earth. And he goes to my saints that are in the earth, because the saints bring out the word of God in the earth, which we are made from.
 
 
-**[Psalms 19:1-4](/bible/psalms/19#v1)**  *[[1:05:13](https://www.youtube.com/watch?v=wssXoYTt5lo&t=3913s)]*
+**[Psalms 19:1-4](/bible/psalms/19#v1)**  *[[1:05:38](https://www.youtube.com/watch?v=wssXoYTt5lo&t=3938s)]*
 
 > <sup>[1](/bible/psalms/19#v1)</sup> The heavens declare the glory of God; and the firmament sheweth his handywork.
 >
@@ -640,7 +640,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - In them hath he set a tabernacle for the sun: Representing light or wisdom.
 
 
-**[Psalms 85:11](/bible/psalms/85#v11)**  *[[1:06:38](https://www.youtube.com/watch?v=wssXoYTt5lo&t=3998s)]*
+**[Psalms 85:11](/bible/psalms/85#v11)**  *[[1:07:09](https://www.youtube.com/watch?v=wssXoYTt5lo&t=4029s)]*
 
 > <sup>[11](/bible/psalms/85#v11)</sup> Truth shall spring out of the earth; and righteousness shall look down from heaven.
 
@@ -649,7 +649,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - and righteousness shall look down from heaven: From God. God himself.
 
 
-**[Psalms 104:28-30](/bible/psalms/104#v28)**  *[[1:06:38](https://www.youtube.com/watch?v=wssXoYTt5lo&t=3998s)]*
+**[Psalms 104:28-30](/bible/psalms/104#v28)**  *[[1:07:29](https://www.youtube.com/watch?v=wssXoYTt5lo&t=4049s)]*
 
 > <sup>[28](/bible/psalms/104#v28)</sup> That thou givest them they gather: thou openest thine hand, they are filled with good.
 >
@@ -699,7 +699,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - which in continuance were fashioned: So and so Taekcoin and Rashida will be in the hood, in the ghetto. Crazy predestination, that's called. If you're fashioned in the book, that means you're who you look like. You look like your father or your mom. Some of us are children of providence and some of us are children of providence through circumstance. That's why he needs these particular forms of earth to come together to make you male or female to do his bidding. That's your purpose. But circumstance. God said, "Yeah, but in my book, that's how you get here." You have no control over those things.
 
 
-**[Job 19:23-24](/bible/job/19#v23)**  *[[1:12:53](https://www.youtube.com/watch?v=wssXoYTt5lo&t=4373s)]*
+**[Job 19:23-24](/bible/job/19#v23)**  *[[1:13:30](https://www.youtube.com/watch?v=wssXoYTt5lo&t=4410s)]*
 
 > <sup>[23](/bible/job/19#v23)</sup> Oh that my words were now written! oh that they were printed in a book!
 
@@ -710,7 +710,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - That they were graven with an iron pen and lead in the rock for ever: They can last forever is what he's saying, that they were engraved in the rock. And that happened with Moses, the tables of stone. That's what he's talking about. They went from being written on paper, cuz Moses wrote them down first. Then they were put in stone, then on paper again.
 
 
-**[Matthew 17:19-20](/bible/matthew/17#v19)**  *[[1:13:43](https://www.youtube.com/watch?v=wssXoYTt5lo&t=4423s)]*
+**[Matthew 17:19-20](/bible/matthew/17#v19)**  *[[1:14:15](https://www.youtube.com/watch?v=wssXoYTt5lo&t=4455s)]*
 
 > <sup>[19](/bible/matthew/17#v19)</sup> Then came the disciples to Jesus apart, and said, Why could not we cast him out?
 
@@ -727,7 +727,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - and nothing shall be impossible unto you: What does that mean? That means if you literally tell a mountain to move, it'll move. That's earth bending once again. That's why them videos I showed you earlier is crazy, because we watch it. Not far-fetched.
 
 
-**[Matthew 21:18-22](/bible/matthew/21#v18)**  *[[1:15:57](https://www.youtube.com/watch?v=wssXoYTt5lo&t=4557s)]*
+**[Matthew 21:18-22](/bible/matthew/21#v18)**  *[[1:16:07](https://www.youtube.com/watch?v=wssXoYTt5lo&t=4567s)]*
 
 > <sup>[18](/bible/matthew/21#v18)</sup> Now in the morning as he returned into the city, he hungered.
 >
@@ -758,13 +758,13 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 
 *[[1:18:44](https://www.youtube.com/watch?v=wssXoYTt5lo&t=4724s)]* **In The News: The earth bending video: "Pay attention to my movements and I will show you how to truly tap into the Earth's potential. Metal is only earth that has learned to hide."** — Earlier, that silver. Good stuff, man. You got earlier that silver is found in the earth. So, if you could control the earth, you can control the metal within it, too. It goes both ways.
 
-*[[1:18:44](https://www.youtube.com/watch?v=wssXoYTt5lo&t=4724s)]* That's why when it says no weapon formed against you shall prosper, that scripture goes into layers. They try to shoot bullets at you. You're like, what's this? What's this bullet you just shot at me? He shot me. This guy shot me. He didn't do nothing.
+*[[1:18:58](https://www.youtube.com/watch?v=wssXoYTt5lo&t=4738s)]* That's why when it says no weapon formed against you shall prosper, that scripture goes into layers. They try to shoot bullets at you. You're like, what's this? What's this bullet you just shot at me? He shot me. This guy shot me. He didn't do nothing.
 
 *[[1:20:18](https://www.youtube.com/watch?v=wssXoYTt5lo&t=4818s)]* **In The News: The opening of Avatar: The Last Airbender (the Nickelodeon show): "Water. Earth. Fire."** — This is the actual show that I watch. Not Avatar the blue people. It's called Avatar the Last Airbender. It was a Nickelodeon show that was really well made and well written. Now, first of all, the water tribe was Gad. Fire is Edom. That's fire now.
 
-*[[1:21:14](https://www.youtube.com/watch?v=wssXoYTt5lo&t=4874s)]* **The four nations** — That's us, too. Water and wind is us. We're actually all four. Spiritually, we're all four. But the nations-wise, wind will be us. That's spirit. And water be us. That's us, Gad. And then the fire will be Edom. But we could have power of all four. Our nation has power of all four.
+*[[1:21:22](https://www.youtube.com/watch?v=wssXoYTt5lo&t=4882s)]* **The four nations** — That's us, too. Water and wind is us. We're actually all four. Spiritually, we're all four. But the nations-wise, wind will be us. That's spirit. And water be us. That's us, Gad. And then the fire will be Edom. But we could have power of all four. Our nation has power of all four.
 
-**[Mark 4:39](/bible/mark/4#v39)**  *[[1:21:14](https://www.youtube.com/watch?v=wssXoYTt5lo&t=4874s)]*
+**[Mark 4:39](/bible/mark/4#v39)**  *[[1:21:56](https://www.youtube.com/watch?v=wssXoYTt5lo&t=4916s)]*
 
 > <sup>[39](/bible/mark/4#v39)</sup> And he arose, and rebuked the wind, and said unto the sea, Peace, be still. And the wind ceased, and there was a great calm.
 
@@ -773,7 +773,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - and said unto the sea, Peace, be still. And the wind ceased, and there was a great calm: He told the wind and the water, "Relax." And they both stopped. They both relaxed, cuz there's spirits in both. That's why he's able to do it. That's wind bending. He told the wind, "Calm, yo, relax." Remember what Christ told the disciples: if you have faith and don't doubt, you can do the same things I do.
 
 
-**[Proverbs 30:4](/bible/proverbs/30#v4)**  *[[1:22:04](https://www.youtube.com/watch?v=wssXoYTt5lo&t=4924s)]*
+**[Proverbs 30:4](/bible/proverbs/30#v4)**  *[[1:22:54](https://www.youtube.com/watch?v=wssXoYTt5lo&t=4974s)]*
 
 > <sup>[4](/bible/proverbs/30#v4)</sup> Who hath ascended up into heaven, or descended? who hath gathered the wind in his fists? who hath bound the waters in a garment? who hath established all the ends of the earth? what is his name, and what is his son’s name, if thou canst tell?
 
@@ -788,7 +788,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - what is his name, and what is his son's name, if thou canst tell: The father and his son. Now, they can control the wind and the water, like Christ did earlier in Mark 4.
 
 
-**[2 Esdras 8:21-22](/bible/2-esdras/8#v21)**  *[[1:23:36](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5016s)]*
+**[2 Esdras 8:21-22](/bible/2-esdras/8#v21)**  *[[1:24:21](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5061s)]*
 
 > <sup>[21](/bible/2-esdras/8#v21)</sup> Whose throne is inestimable; whose glory may not be comprehended; before whom the hosts of angels stand with trembling,
 
@@ -803,7 +803,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - Whose commandment is strong, and ordinance fearful: Ordinance is fearful.
 
 
-**[Song of the Three Children 1:38-53](/bible/song-of-the-three-children/1#v38)**  *[[1:25:18](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5118s)]*
+**[Song of the Three Children 1:38-53](/bible/song-of-the-three-children/1#v38)**  *[[1:27:08](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5228s)]*
 
 > <sup>[38](/bible/song-of-the-three-children/1#v38)</sup> O all ye waters that be above the heaven, bless ye the Lord: praise and exalt him above all for ever.
 >
@@ -856,7 +856,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - O ye mountains and little hills, bless ye the Lord: How can it do that? How can a mountain do that? Cuz there's spirits, and that's why the Lord said to us earlier, if you have faith and tell the mountain to move, what will it do? Get up and move. There's spirits in all of it, at your command.
 
 
-**[Ezekiel 37:1-10](/bible/ezekiel/37#v1)**  *[[1:28:28](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5308s)]*
+**[Ezekiel 37:1-10](/bible/ezekiel/37#v1)**  *[[1:29:07](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5347s)]*
 
 > <sup>[1](/bible/ezekiel/37#v1)</sup> The hand of the Lord was upon me, and carried me out in the spirit of the Lord, and set me down in the midst of the valley which was full of bones,
 >
@@ -905,7 +905,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - and stood up upon their feet, an exceeding great army: So what is that wind or that breath that entered into them?
 
 
-**[Revelation 11:11-12](/bible/revelation/11#v11)**  *[[1:31:37](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5497s)]*
+**[Revelation 11:11-12](/bible/revelation/11#v11)**  *[[1:31:54](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5514s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -918,7 +918,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 - Come up hither: So before that can happen, the breath must enter into us first, and we must return to our identity. So the breath of wind entering into them was the spirit of life. The spirit of God, the wind.
 
 
-**[John 3:8](/bible/john/3#v8)**  *[[1:32:20](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5540s)]*
+**[John 3:8](/bible/john/3#v8)**  *[[1:32:39](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5559s)]*
 
 > <sup>[8](/bible/john/3#v8)</sup> The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh, and whither it goeth: so is every one that is born of the Spirit.
 
@@ -933,7 +933,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "the-word"]
 
 <div class="reading">
 
-Reading from On-screen notes: the Avatar State in Avatar: The Last Airbender  *[[1:33:01](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5581s)]*
+Reading from On-screen notes: the Avatar State in Avatar: The Last Airbender  *[[1:34:02](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5642s)]*
 
 > The Avatar state is a defense mechanism in the Avatar the Last Airbender universe that grants the Avatar the combined cosmic energy
 
@@ -960,11 +960,11 @@ Reading from On-screen notes: the Avatar State in Avatar: The Last Airbender  *[
 </div>
 
 
-*[[1:36:13](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5773s)]* So now the next one, they had Legend of Korra. The first one, he dies and he comes back as a girl. They have reincarnation, is madness. But he comes back as a girl named Korra. So it's called Legend of Korra. And Korra is part of the water tribe. In the water tribe, they're Gadites. They're brown. They live in the cold, they got the moccasins on. They're brown. They're Gadites.
+*[[1:36:32](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5792s)]* So now the next one, they had Legend of Korra. The first one, he dies and he comes back as a girl. They have reincarnation, is madness. But he comes back as a girl named Korra. So it's called Legend of Korra. And Korra is part of the water tribe. In the water tribe, they're Gadites. They're brown. They live in the cold, they got the moccasins on. They're brown. They're Gadites.
 
 <div class="reading">
 
-Reading from On-screen notes: the name Korra in Hebrew  *[[1:36:57](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5817s)]*
+Reading from On-screen notes: the name Korra in Hebrew  *[[1:36:59](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5819s)]*
 
 > In Hebrew, Kora, typically spelled K O R A, or Korach, most commonly means baldness or frost, ice.
 
@@ -990,14 +990,14 @@ Strong's Hebrew dictionary
 </div>
 
 
-**[Proverbs 25:13](/bible/proverbs/25#v13)**  *[[1:38:29](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5909s)]*
+**[Proverbs 25:13](/bible/proverbs/25#v13)**  *[[1:38:56](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5936s)]*
 
 > <sup>[13](/bible/proverbs/25#v13)</sup> As the cold of snow in the time of harvest, so is a faithful messenger to them that send him: for he refresheth the soul of his masters.
 
 - As the cold of snow in the time of harvest, so is a faithful messenger to them that send him: So the cold of snow represents a faithful messenger of God's word. The cold of snow. It refreshes the masters.
 
 
-**[Proverbs 25:25](/bible/proverbs/25#v25)**  *[[1:39:23](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5963s)]*
+**[Proverbs 25:25](/bible/proverbs/25#v25)**  *[[1:39:35](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5975s)]*
 
 > <sup>[25](/bible/proverbs/25#v25)</sup> As cold waters to a thirsty soul, so is good news from a far country.
 
@@ -1006,7 +1006,7 @@ Strong's Hebrew dictionary
 - so is good news from a far country: So is the gospel from a far country. Good news. So the word of God represents the cold of snow or cold waters, which is melted snow. It's the same thing.
 
 
-**[Matthew 10:42](/bible/matthew/10#v42)**  *[[1:39:23](https://www.youtube.com/watch?v=wssXoYTt5lo&t=5963s)]*
+**[Matthew 10:42](/bible/matthew/10#v42)**  *[[1:40:04](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6004s)]*
 
 > <sup>[42](/bible/matthew/10#v42)</sup> And whosoever shall give to drink unto one of these little ones a cup of cold water only in the name of a disciple, verily I say unto you, he shall in no wise lose his reward.
 
@@ -1015,7 +1015,7 @@ Strong's Hebrew dictionary
 - he shall in no wise lose his reward: So that cold water goes back to the word of God.
 
 
-**[Jeremiah 18:13-15](/bible/jeremiah/18#v13)**  *[[1:40:12](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6012s)]*
+**[Jeremiah 18:13-15](/bible/jeremiah/18#v13)**  *[[1:41:02](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6062s)]*
 
 > <sup>[13](/bible/jeremiah/18#v13)</sup> Therefore thus saith the Lord; Ask ye now among the heathen, who hath heard such things: the virgin of Israel hath done a very horrible thing.
 >
@@ -1034,7 +1034,7 @@ Strong's Hebrew dictionary
 
 *[[1:41:49](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6109s)]* **In The News: The Avatar State scene from Avatar: The Last Airbender, Fire Lord Ozai against Aang** — So this supposed to be Edom throwing fire at us. This is Aang protecting himself. Aang is scared. He's hiding in the rock. Then he activates it. Remember he's in defense mode. Those are all his forefathers. He has access again to his past lives. Eyes all white. So now he got all that knowledge again from all his past lives. He's in that state. Avatar state. That wind knocks him back out the way. Fire come out of his mouth, like us. Then you're gonna see him pull the earth. And here come the water coming over. He controls all four. Now you got earth, fire, wind, water. Control them at one time. That's avatar state.
 
-**[Psalms 1:1-3](/bible/psalms/1#v1)**  *[[1:45:04](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6304s)]*
+**[Psalms 1:1-3](/bible/psalms/1#v1)**  *[[1:45:28](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6328s)]*
 
 > <sup>[1](/bible/psalms/1#v1)</sup> Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful.
 >
@@ -1047,35 +1047,35 @@ Strong's Hebrew dictionary
 - And he shall be like a tree planted by the rivers of water: Understanding.
 
 
-**[Proverbs 18:4](/bible/proverbs/18#v4)**  *[[1:46:01](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6361s)]*
+**[Proverbs 18:4](/bible/proverbs/18#v4)**  *[[1:46:12](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6372s)]*
 
 > <sup>[4](/bible/proverbs/18#v4)</sup> The words of a man’s mouth are as deep waters, and the wellspring of wisdom as a flowing brook.
 
 - and the wellspring of wisdom as a flowing brook: Wellspring of wisdom as a flowing brook.
 
 
-**[Jeremiah 2:13](/bible/jeremiah/2#v13)**  *[[1:46:01](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6361s)]*
+**[Jeremiah 2:13](/bible/jeremiah/2#v13)**  *[[1:46:39](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6399s)]*
 
 > <sup>[13](/bible/jeremiah/2#v13)</sup> For my people have committed two evils; they have forsaken me the fountain of living waters, and hewed them out cisterns, broken cisterns, that can hold no water.
 
 - they have forsaken me the fountain of living waters: What is the Lord? The fountain of living waters. He told that woman that in John 4, the well, living waters.
 
 
-**[Sirach 15:3](/bible/sirach/15#v3)**  *[[1:46:52](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6412s)]*
+**[Sirach 15:3](/bible/sirach/15#v3)**  *[[1:47:05](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6425s)]*
 
 > <sup>[3](/bible/sirach/15#v3)</sup> With the bread of understanding shall she feed him, and give him the water of wisdom to drink.
 
 - and give him the water of wisdom to drink: The water of wisdom to drink.
 
 
-**[Ephesians 5:26](/bible/ephesians/5#v26)**  *[[1:46:52](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6412s)]*
+**[Ephesians 5:26](/bible/ephesians/5#v26)**  *[[1:47:29](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6449s)]*
 
 > <sup>[26](/bible/ephesians/5#v26)</sup> That he might sanctify and cleanse it with the washing of water by the word,
 
 - with the washing of water by the word: Washing of water by the word. The word of God is the water.
 
 
-**[Matthew 14:28-31](/bible/matthew/14#v28)**  *[[1:46:52](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6412s)]*
+**[Matthew 14:28-31](/bible/matthew/14#v28)**  *[[1:47:42](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6462s)]*
 
 > <sup>[28](/bible/matthew/14#v28)</sup> And Peter answered him and said, Lord, if it be thou, bid me come unto thee on the water.
 
@@ -1098,7 +1098,7 @@ Strong's Hebrew dictionary
 - wherefore didst thou doubt: Why'd you doubt, man? You could have just walked out here with me. Because you doubted, you fell. You sunk. But if Peter didn't doubt, what would we be able to do? Walk on the water. Water bend. Walk on the water.
 
 
-**[Wisdom of Solomon 7:16-17](/bible/wisdom-of-solomon/7#v16)**  *[[1:49:06](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6546s)]*
+**[Wisdom of Solomon 7:16-17](/bible/wisdom-of-solomon/7#v16)**  *[[1:49:12](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6552s)]*
 
 > <sup>[16](/bible/wisdom-of-solomon/7#v16)</sup> For in his hand are both we and our words; all wisdom also, and knowledge of workmanship.
 >
@@ -1107,7 +1107,7 @@ Strong's Hebrew dictionary
 - and the operation of the elements: Solomon understood the operation of the elements. He understood it.
 
 
-**[Wisdom of Solomon 19:18-21](/bible/wisdom-of-solomon/19#v18)**  *[[1:49:06](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6546s)]*
+**[Wisdom of Solomon 19:18-21](/bible/wisdom-of-solomon/19#v18)**  *[[1:49:44](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6584s)]*
 
 > <sup>[18](/bible/wisdom-of-solomon/19#v18)</sup> For the elements were changed in themselves by a kind of harmony, like as in a psaltery notes change the name of the tune, and yet are always sounds; which may well be perceived by the sight of the things that have been done.
 
@@ -1134,21 +1134,21 @@ Strong's Hebrew dictionary
 - neither melted they the icy kind of heavenly meat, that was of nature apt to melt: So the point I want out of that was that God controlled the elements in the time of the 10 plagues of Egypt.
 
 
-**[Psalms 148:8](/bible/psalms/148#v8)**  *[[1:51:23](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6683s)]*
+**[Psalms 148:8](/bible/psalms/148#v8)**  *[[1:51:56](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6716s)]*
 
 > <sup>[8](/bible/psalms/148#v8)</sup> Fire, and hail; snow, and vapour; stormy wind fulfilling his word:
 
 - Fire, and hail; snow, and vapour; stormy wind fulfilling his word: Because there's spirits in those things. There's spirits in hail, snow, vapor. That's why the Lord said they forgot their virtue. They were told not to operate the way they normally do. God said, water, don't put the fire out. Water said, "Yes, Lord." The Lord said, fire, don't burn. There's spirits in the elements. That's why in the book of the three children it said fire and so forth praise the Lord.
 
 
-**[Isaiah 29:6](/bible/isaiah/29#v6)**  *[[1:52:51](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6771s)]*
+**[Isaiah 29:6](/bible/isaiah/29#v6)**  *[[1:52:54](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6774s)]*
 
 > <sup>[6](/bible/isaiah/29#v6)</sup> Thou shalt be visited of the Lord of hosts with thunder, and with earthquake, and great noise, with storm and tempest, and the flame of devouring fire.
 
 - Thou shalt be visited of the Lord of hosts with thunder, and with earthquake, and great noise, with storm and tempest, and the flame of devouring fire: With thunder. Earthquake. Wind. Elements. The Lord will visit the earth with the elements.
 
 
-**[Isaiah 30:27-31](/bible/isaiah/30#v27)**  *[[1:52:51](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6771s)]*
+**[Isaiah 30:27-31](/bible/isaiah/30#v27)**  *[[1:53:19](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6799s)]*
 
 > <sup>[27](/bible/isaiah/30#v27)</sup> Behold, the name of the Lord cometh from far, burning with his anger, and the burden thereof is heavy: his lips are full of indignation, and his tongue as a devouring fire:
 
@@ -1175,7 +1175,7 @@ Strong's Hebrew dictionary
 - For through the voice of the Lord shall the Assyrian be beaten down: That's America.
 
 
-**[Zechariah 14:3-5](/bible/zechariah/14#v3)**  *[[1:54:26](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6866s)]*
+**[Zechariah 14:3-5](/bible/zechariah/14#v3)**  *[[1:55:13](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6913s)]*
 
 > <sup>[3](/bible/zechariah/14#v3)</sup> Then shall the Lord go forth, and fight against those nations, as when he fought in the day of battle.
 >
@@ -1194,7 +1194,7 @@ Strong's Hebrew dictionary
 - and the Lord my God shall come, and all the saints with thee: The angels shall come with him. Appear, his army.
 
 
-**[2 Esdras 13:8-11](/bible/2-esdras/13#v8)**  *[[1:56:33](https://www.youtube.com/watch?v=wssXoYTt5lo&t=6993s)]*
+**[2 Esdras 13:8-11](/bible/2-esdras/13#v8)**  *[[1:57:06](https://www.youtube.com/watch?v=wssXoYTt5lo&t=7026s)]*
 
 > <sup>[8](/bible/2-esdras/13#v8)</sup> And after this I beheld, and, lo, all they which were gathered together to subdue him were sore afraid, and yet durst fight.
 
@@ -1217,7 +1217,7 @@ Strong's Hebrew dictionary
 - nothing was to be perceived, but only dust and smell of smoke: Ezra was right there in the vision. He's seeing it. He burned them all to nothing.
 
 
-**[2 Esdras 13:25-32](/bible/2-esdras/13#v25)**  *[[1:58:50](https://www.youtube.com/watch?v=wssXoYTt5lo&t=7130s)]*
+**[2 Esdras 13:25-32](/bible/2-esdras/13#v25)**  *[[1:59:01](https://www.youtube.com/watch?v=wssXoYTt5lo&t=7141s)]*
 
 > <sup>[25](/bible/2-esdras/13#v25)</sup> This is the meaning of the vision: Whereas thou sawest a man coming up from the midst of the sea:
 
@@ -1258,14 +1258,14 @@ Strong's Hebrew dictionary
 - and then shall my Son be declared, whom thou sawest as a man ascending: Remember he didn't lift up neither sword nor instrument of war. None of that.
 
 
-**[Daniel 2:34](/bible/daniel/2#v34)**  *[[2:01:01](https://www.youtube.com/watch?v=wssXoYTt5lo&t=7261s)]*
+**[Daniel 2:34](/bible/daniel/2#v34)**  *[[2:01:22](https://www.youtube.com/watch?v=wssXoYTt5lo&t=7282s)]*
 
 > <sup>[34](/bible/daniel/2#v34)</sup> Thou sawest till that a stone was cut out without hands, which smote the image upon his feet that were of iron and clay, and brake them to pieces.
 
 - a stone was cut out without hands, which smote the image upon his feet: So the stone cut without hands.
 
 
-**[Daniel 8:25](/bible/daniel/8#v25)**  *[[2:01:01](https://www.youtube.com/watch?v=wssXoYTt5lo&t=7261s)]*
+**[Daniel 8:25](/bible/daniel/8#v25)**  *[[2:01:48](https://www.youtube.com/watch?v=wssXoYTt5lo&t=7308s)]*
 
 > <sup>[25](/bible/daniel/8#v25)</sup> And through his policy also he shall cause craft to prosper in his hand; and he shall magnify himself in his heart, and by peace shall destroy many: he shall also stand up against the Prince of princes; but he shall be broken without hand.
 
@@ -1278,9 +1278,9 @@ Strong's Hebrew dictionary
 - but he shall be broken without hand: He ain't got to have no weapons. He's going to use the fire and wind and destroy them all without hand.
 
 
-*[[2:02:04](https://www.youtube.com/watch?v=wssXoYTt5lo&t=7324s)]* So with that, all praise to the Most High. Enjoy the lesson. Shalom. Oh, no, no, no. I'm done. Wait, wait, wait. Before I end it, one more. That's Christ's power, right? I mentioned us, too. Almost forgot us.
+*[[2:02:22](https://www.youtube.com/watch?v=wssXoYTt5lo&t=7342s)]* So with that, all praise to the Most High. Enjoy the lesson. Shalom. Oh, no, no, no. I'm done. Wait, wait, wait. Before I end it, one more. That's Christ's power, right? I mentioned us, too. Almost forgot us.
 
-**[1 John 3:1-2](/bible/1-john/3#v1)**  *[[2:02:04](https://www.youtube.com/watch?v=wssXoYTt5lo&t=7324s)]*
+**[1 John 3:1-2](/bible/1-john/3#v1)**  *[[2:02:47](https://www.youtube.com/watch?v=wssXoYTt5lo&t=7367s)]*
 
 > <sup>[1](/bible/1-john/3#v1)</sup> Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: therefore the world knoweth us not, because it knew him not.
 

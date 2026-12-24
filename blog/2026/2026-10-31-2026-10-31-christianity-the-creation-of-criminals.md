@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "false-relig
 
 ## Introduction
 
-*[[5:32](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=332s)]* Men of Israel, sons of God. Patient saints, sons of God. To the honorable daughters of Sarah, we say shalom. All praises to the Most High, brothers and sisters, happy Sabbath. This is the 9:00 a.m. class.
+*[[5:47](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=347s)]* Men of Israel, sons of God. Patient saints, sons of God. To the honorable daughters of Sarah, we say shalom. All praises to the Most High, brothers and sisters, happy Sabbath. This is the 9:00 a.m. class.
 
 ## Scriptures Opened
 
-**[Malachi 3:16](/bible/malachi/3#v16)**  *[[8:06](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=486s)]*
+**[Malachi 3:16](/bible/malachi/3#v16)**  *[[8:27](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=507s)]*
 
 - In this truth, it's always something. Whether at the job, whether dealing with people in the street, it's always a tribulation. That's why the scripture says this.
 
@@ -38,15 +38,15 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "false-relig
 - When brothers come into the sanctuary they should not feel like they in New York. It's daughters of Sarah up in here. New York is not known for charity; outside of New York, people are nice, cordial, respectful.
 
 
-*[[10:28](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=628s)]* **In The News: Clip: saying good morning to a New Yorker** — This is New York. You can't even say good morning.
+*[[11:14](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=674s)]* **In The News: Clip: saying good morning to a New Yorker** — This is New York. You can't even say good morning.
 
-*[[11:59](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=719s)]* **In The News: Clip: "No one knows what they are doing"** — Don't stress at work. We in captivity; we need the job to pay the bills. Have your mind on the Lord.
+*[[12:29](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=749s)]* **In The News: Clip: "No one knows what they are doing"** — Don't stress at work. We in captivity; we need the job to pay the bills. Have your mind on the Lord.
 
-*[[13:28](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=808s)]* **The topic** — The topic is Christianity and the creation of criminals. It's similar to the topic that was done at Tabernacles. What we're going to talk about is the Christian church pushing Cesare Borgia on us. The Christian church telling us you don't got to keep the law. The Christian church telling us God accepts you no matter what lifestyle you live in. The point is that this white supremacy religion, because of the lies that they teach, it breeds our people into criminals. We're going to show how slave masters taught slaves how they wanted the Bible taught. And when we were released, and now in modern times, that same spirit is here: our people teach the Bible the way the white man taught them. So it's our job to teach the Bible the way the Lord wants us to teach, not the way Esau taught our people. When I first came into this truth, Bishop Nathanyel would always say: how do you have so many Christian churches but yet crime is so high? The Bible is supposed to clean up our people, but that's only if the rightful teacher is teaching it. All these churches in Brooklyn, crime is high. All these churches in the Bronx, crime is high. So we're going to literally show you how Christianity destroys our people: where you find a lot of churches in black and Latino neighborhoods, you will find high crime.
+*[[13:54](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=834s)]* **The topic** — The topic is Christianity and the creation of criminals. It's similar to the topic that was done at Tabernacles. What we're going to talk about is the Christian church pushing Cesare Borgia on us. The Christian church telling us you don't got to keep the law. The Christian church telling us God accepts you no matter what lifestyle you live in. The point is that this white supremacy religion, because of the lies that they teach, it breeds our people into criminals. We're going to show how slave masters taught slaves how they wanted the Bible taught. And when we were released, and now in modern times, that same spirit is here: our people teach the Bible the way the white man taught them. So it's our job to teach the Bible the way the Lord wants us to teach, not the way Esau taught our people. When I first came into this truth, Bishop Nathanyel would always say: how do you have so many Christian churches but yet crime is so high? The Bible is supposed to clean up our people, but that's only if the rightful teacher is teaching it. All these churches in Brooklyn, crime is high. All these churches in the Bronx, crime is high. So we're going to literally show you how Christianity destroys our people: where you find a lot of churches in black and Latino neighborhoods, you will find high crime.
 
 *[[15:32](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=932s)]* **In The News: The class's intro video: the ships, captivity, the slave Bible and the Willie Lynch letter** — The history of our people, before the class.
 
-**[Psalms 19:1-5](/bible/psalms/19#v1)**  *[[19:39](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=1179s)]*
+**[Psalms 19:1-5](/bible/psalms/19#v1)**  *[[20:50](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=1250s)]*
 
 > <sup>[1](/bible/psalms/19#v1)</sup> The heavens declare the glory of God; and the firmament sheweth his handywork.
 
@@ -105,21 +105,21 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "false-relig
 
 *[[33:13](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=1993s)]* **In The News: The brothers running at Captain Shem's commanding training** — We did almost 3 miles, over 21,000 steps, and it felt joyful when we completed the race.
 
-**[James 4:9](/bible/james/4#v9)**  *[[33:13](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=1993s)]*
+**[James 4:9](/bible/james/4#v9)**  *[[34:57](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2097s)]*
 
 > <sup>[9](/bible/james/4#v9)</sup> Be afflicted, and mourn, and weep: let your laughter be turned to mourning, and your joy to heaviness.
 
 - Let your laughter be turned to mourning, and your joy to heaviness: What makes us heavy? He said be afflicted, mourn and weep.
 
 
-**[Jeremiah 6:16](/bible/jeremiah/6#v16)**  *[[34:57](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2097s)]*
+**[Jeremiah 6:16](/bible/jeremiah/6#v16)**  *[[35:33](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2133s)]*
 
 > <sup>[16](/bible/jeremiah/6#v16)</sup> Thus saith the Lord, Stand ye in the ways, and see, and ask for the old paths, where is the good way, and walk therein, and ye shall find rest for your souls. But they said, We will not walk therein.
 
 - And see, and ask for the old paths: We got to delve into the past, into some history. We must ask for the old paths.
 
 
-**[Job 8:8-9](/bible/job/8#v8)**  *[[35:43](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2143s)]*
+**[Job 8:8-9](/bible/job/8#v8)**  *[[36:32](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2192s)]*
 
 > <sup>[8](/bible/job/8#v8)</sup> For enquire, I pray thee, of the former age, and prepare thyself to the search of their fathers:
 
@@ -130,7 +130,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "false-relig
 - For we are but of yesterday, and know nothing: because our days upon earth are a shadow: We don't live a long time. Yesterday you was 13. Now you 48.
 
 
-**[Micah 2:1-2](/bible/micah/2#v1)**  *[[36:32](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2192s)]*
+**[Micah 2:1-2](/bible/micah/2#v1)**  *[[37:58](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2278s)]*
 
 - When we read the Bible, they wrote it in metaphors, allegories and similitudes. Micah is speaking of what he saw in his day, but the scriptures have double meanings: he is also speaking of what will happen in the future.
 
@@ -145,7 +145,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "false-relig
 - So they oppress a man and his house, even a man and his heritage: What did they take? Our land, our language, our culture, to the point where they say they are the Jews of the Bible. When you think of Jews, you don't even think of Negroes. You think of Netanyahu. How would they be able to do this? It would be in the power of their hands.
 
 
-**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[39:16](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2356s)]*
+**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[40:22](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2422s)]*
 
 > <sup>[1](/bible/ecclesiastes/4#v1)</sup> So I returned, and considered all the oppressions that are done under the sun: and behold the tears of such as were oppressed, and they had no comforter; and on the side of their oppressors there was power; but they had no comforter.
 
@@ -154,7 +154,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "false-relig
 - Look what just happened on the GW Bridge. The Edomite killed a black man, left the scene, went to work the next day, and turned himself in 2 days later. Normally you see the pictures all over the internet. Why couldn't we find pictures of this Edomite? Cuz he used to be with the NYPD, and he showed up before the judge in a suit. Do black people or Latinos have the chance to do any of that? No. It's not what you know, it's who you know. Solomon is trying to show us this. That's power.
 
 
-**[Ecclesiastes 5:8](/bible/ecclesiastes/5#v8)**  *[[41:43](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2503s)]*
+**[Ecclesiastes 5:8](/bible/ecclesiastes/5#v8)**  *[[42:12](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2532s)]*
 
 > <sup>[8](/bible/ecclesiastes/5#v8)</sup> If thou seest the oppression of the poor, and violent perverting of judgment and justice in a province, marvel not at the matter: for he that is higher than the highest regardeth; and there be higher than they.
 
@@ -163,7 +163,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "false-relig
 - Marvel not at the matter: Solomon said, don't be shocked when you see this.
 
 
-**[Psalms 50:16-17](/bible/psalms/50#v16)**  *[[42:32](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2552s)]*
+**[Psalms 50:16-17](/bible/psalms/50#v16)**  *[[43:49](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2629s)]*
 
 - In history not only did Esau oppress us and steal the land, they re-educated us. They taught us how to hate one another. We cannot rely on the white man to teach our children. If it is possible, home school your kids; LGBT has taken over the school system.
 
@@ -178,7 +178,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "edom-esau", "false-relig
 
 <div class="reading">
 
-Reading from The Willie Lynch slave letter (shown on screen)  *[[44:15](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2655s)]*
+Reading from The Willie Lynch slave letter (shown on screen)  *[[45:03](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2703s)]*
 
 
 
@@ -193,7 +193,7 @@ Reading from The Willie Lynch slave letter (shown on screen)  *[[44:15](https://
 </div>
 
 
-**[Psalms 64:4-6](/bible/psalms/64#v4)**  *[[45:09](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2709s)]*
+**[Psalms 64:4-6](/bible/psalms/64#v4)**  *[[45:36](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2736s)]*
 
 > <sup>[4](/bible/psalms/64#v4)</sup> That they may shoot in secret at the perfect: suddenly do they shoot at him, and fear not.
 >
@@ -208,7 +208,7 @@ Reading from The Willie Lynch slave letter (shown on screen)  *[[44:15](https://
 
 <div class="reading">
 
-Reading from The Willie Lynch slave letter (shown on screen)  *[[46:01](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2761s)]*
+Reading from The Willie Lynch slave letter (shown on screen)  *[[46:23](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=2783s)]*
 
 > Sir, the breaking process of the African woman. Then take the female and run a series of test on her to see if she will submit to your desire willingly. Test her in every way because she is the most important factor for good economics.
 >
@@ -255,7 +255,7 @@ Reading from The Willie Lynch slave letter (shown on screen)  *[[46:01](https://
 </div>
 
 
-**[Galatians 3:28](/bible/galatians/3#v28)**  *[[51:58](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=3118s)]*
+**[Galatians 3:28](/bible/galatians/3#v28)**  *[[53:10](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=3190s)]*
 
 - This is further what they did in practicing the evil: the Negro Bible. When you read Galatians in the Negro Bible, you don't read this verse.
 
@@ -266,7 +266,7 @@ Reading from The Willie Lynch slave letter (shown on screen)  *[[46:01](https://
 - In the Negro Bible, after Job, what book is next? Esau got rid of the entire book of Psalms. They didn't put not one chapter of Psalms. Why? To prevent slave revolts. This is what it means when it says he would practice the evil.
 
 
-**[Daniel 11:39](/bible/daniel/11#v39)**  *[[54:34](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=3274s)]*
+**[Daniel 11:39](/bible/daniel/11#v39)**  *[[55:30](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=3330s)]*
 
 > <sup>[39](/bible/daniel/11#v39)</sup> Thus shall he do in the most strong holds with a strange god, whom he shall acknowledge and increase with glory: and he shall cause them to rule over many, and shall divide the land for gain.
 
@@ -275,7 +275,7 @@ Reading from The Willie Lynch slave letter (shown on screen)  *[[46:01](https://
 - And shall divide the land for gain: And shall divide Africa, for gain. The Bible prophesied what the white man would do.
 
 
-**[Psalms 44:20-21](/bible/psalms/44#v20)**  *[[55:46](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=3346s)]*
+**[Psalms 44:20-21](/bible/psalms/44#v20)**  *[[56:35](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=3395s)]*
 
 > <sup>[20](/bible/psalms/44#v20)</sup> If we have forgotten the name of our God, or stretched out our hands to a strange god;
 
@@ -286,7 +286,7 @@ Reading from The Willie Lynch slave letter (shown on screen)  *[[46:01](https://
 > <sup>[21](/bible/psalms/44#v21)</sup> Shall not God search this out? for he knoweth the secrets of the heart.
 
 
-**[Wisdom of Solomon 14:15-17](/bible/wisdom-of-solomon/14#v15)**  *[[56:44](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=3404s)]*
+**[Wisdom of Solomon 14:15-17](/bible/wisdom-of-solomon/14#v15)**  *[[57:34](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=3454s)]*
 
 - This is the origin of Cesare Borgia, the origin of white Jesus.
 
@@ -309,7 +309,7 @@ Reading from The Willie Lynch slave letter (shown on screen)  *[[46:01](https://
 
 <div class="reading">
 
-Reading from A Barrel Full of Laughs, A Life of Sorrow (shown on screen)  *[[59:17](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=3557s)]*
+Reading from A Barrel Full of Laughs, A Life of Sorrow (shown on screen)  *[[59:49](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=3589s)]*
 
 > A barrel full of laughs. A life of sorrow.
 >
@@ -330,7 +330,7 @@ Reading from A Barrel Full of Laughs, A Life of Sorrow (shown on screen)  *[[59:
 </div>
 
 
-**[Genesis 49:8-9](/bible/genesis/49#v8)**  *[[1:04:20](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=3860s)]*
+**[Genesis 49:8-9](/bible/genesis/49#v8)**  *[[1:05:27](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=3927s)]*
 
 - Benjamin and Levi, when y'all came to this country, y'all gave Judah hell: "The American black, he lazy." Now y'all coming to the truth, y'all got to learn that Judah is the leader. And American blacks, why y'all be looking depressed? You're Judah. Have some pride. This American black going to lead the charge.
 
@@ -375,7 +375,7 @@ Reading from A Barrel Full of Laughs, A Life of Sorrow (shown on screen)  *[[59:
 
 <div class="reading">
 
-Reading from The Moynihan Report, chapter three, "The Roots of the Problem: Slavery" (shown on screen)  *[[1:12:01](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=4321s)]*
+Reading from The Moynihan Report, chapter three, "The Roots of the Problem: Slavery" (shown on screen)  *[[1:13:59](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=4439s)]*
 
 
 
@@ -396,14 +396,14 @@ Reading from The Moynihan Report, chapter three, "The Roots of the Problem: Slav
 </div>
 
 
-**[Lamentations 2:1](/bible/lamentations/2#v1)**  *[[1:15:16](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=4516s)]*
+**[Lamentations 2:1](/bible/lamentations/2#v1)**  *[[1:15:50](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=4550s)]*
 
 > <sup>[1](/bible/lamentations/2#v1)</sup> How hath the Lord covered the daughter of Zion with a cloud in his anger, and cast down from heaven unto the earth the beauty of Israel, and remembered not his footstool in the day of his anger!
 
 - And cast down from heaven unto the earth the beauty of Israel: The beauty of Israel.
 
 
-**[Lamentations 2:13](/bible/lamentations/2#v13)**  *[[1:15:16](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=4516s)]*
+**[Lamentations 2:13](/bible/lamentations/2#v13)**  *[[1:16:06](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=4566s)]*
 
 > <sup>[13](/bible/lamentations/2#v13)</sup> What thing shall I take to witness for thee? what thing shall I liken to thee, O daughter of Jerusalem? what shall I equal to thee, that I may comfort thee, O virgin daughter of Zion? for thy breach is great like the sea: who can heal thee?
 
@@ -412,14 +412,14 @@ Reading from The Moynihan Report, chapter three, "The Roots of the Problem: Slav
 - For thy breach is great like the sea: Slavery was the worst. Not Amalek, not Esau, not Jewish people. The worst was our enslavement.
 
 
-**[Daniel 9:7](/bible/daniel/9#v7)**  *[[1:16:09](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=4569s)]*
+**[Daniel 9:7](/bible/daniel/9#v7)**  *[[1:16:56](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=4616s)]*
 
 > <sup>[7](/bible/daniel/9#v7)</sup> O Lord, righteousness belongeth unto thee, but unto us confusion of faces, as at this day; to the men of Judah, and to the inhabitants of Jerusalem, and unto all Israel, that are near, and that are far off, through all the countries whither thou hast driven them, because of their trespass that they have trespassed against thee.
 
 - Because of their trespass that they have trespassed against thee: Because of our sins, that's why we were oppressed.
 
 
-**[Daniel 9:11-12](/bible/daniel/9#v11)**  *[[1:16:58](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=4618s)]*
+**[Daniel 9:11-12](/bible/daniel/9#v11)**  *[[1:17:22](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=4642s)]*
 
 > <sup>[11](/bible/daniel/9#v11)</sup> Yea, all Israel have transgressed thy law, even by departing, that they might not obey thy voice; therefore the curse is poured upon us, and the oath that is written in the law of Moses the servant of God, because we have sinned against him.
 >
@@ -428,7 +428,7 @@ Reading from The Moynihan Report, chapter three, "The Roots of the Problem: Slav
 - For under the whole heaven hath not been done as hath been done upon Jerusalem: What Daniel is explaining is that in our enslavement, no other nation has went through what we went through.
 
 
-**[Isaiah 29:15-16](/bible/isaiah/29#v15)**  *[[1:18:36](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=4716s)]*
+**[Isaiah 29:15-16](/bible/isaiah/29#v15)**  *[[1:19:14](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=4754s)]*
 
 > <sup>[15](/bible/isaiah/29#v15)</sup> Woe unto them that seek deep to hide their counsel from the Lord, and their works are in the dark, and they say, Who seeth us? and who knoweth us?
 >
@@ -441,7 +441,7 @@ Reading from The Moynihan Report, chapter three, "The Roots of the Problem: Slav
 - For shall the work say of him that made it, He made me not?: That's what Esau says: God didn't create us.
 
 
-**[Revelation 12:14](/bible/revelation/12#v14)**  *[[1:19:28](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=4768s)]*
+**[Revelation 12:14](/bible/revelation/12#v14)**  *[[1:20:05](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=4805s)]*
 
 - We're about to transition out of slavery. Remember, we got released.
 
@@ -456,14 +456,14 @@ Reading from The Moynihan Report, chapter three, "The Roots of the Problem: Slav
 - Where she is nourished: Where we would be nourished, meaning fed. We know it's food, clothing. It's also teaching. It's also education.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:20:58](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=4858s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:21:25](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=4885s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
 - And in want of all things: You know what that goes into? Nourished. We would be nourished.
 
 
-**[Habakkuk 1:6-11](/bible/habakkuk/1#v6)**  *[[1:21:45](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=4905s)]*
+**[Habakkuk 1:6-11](/bible/habakkuk/1#v6)**  *[[1:22:12](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=4932s)]*
 
 > <sup>[6](/bible/habakkuk/1#v6)</sup> For, lo, I raise up the Chaldeans, that bitter and hasty nation, which shall march through the breadth of the land, to possess the dwellingplaces that are not theirs.
 
@@ -488,7 +488,7 @@ Reading from The Moynihan Report, chapter three, "The Roots of the Problem: Slav
 
 <div class="reading">
 
-Reading from *The Religious Instruction of the Negroes in the United States*, p. 158 (as read on air)  *[[1:24:05](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=5045s)]*
+Reading from *The Religious Instruction of the Negroes in the United States*, p. 158 (as read on air)  *[[1:24:44](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=5084s)]*
 
 > Nor have the Negroes any church organizations different from or independent of our own. Such independent organizations are indeed not on the whole advisable. But the fact binds them to us with still stronger independence.
 
@@ -505,7 +505,7 @@ Reading from *The Religious Instruction of the Negroes in the United States*, p.
 
 <div class="reading">
 
-Reading from *The Religious Instruction of the Negroes in the United States*, "The Field of Labor" (as read on air)  *[[1:25:50](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=5150s)]*
+Reading from *The Religious Instruction of the Negroes in the United States*, "The Field of Labor" (as read on air)  *[[1:26:23](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=5183s)]*
 
 > The field of labor among the Negroes in the South is one in many respects of no ordinary difficulty. And it is the dictate as well of benevolence as of prudence to inquire into the character and qualifications of those who enter it.
 
@@ -526,7 +526,7 @@ Reading from *The Religious Instruction of the Negroes in the United States*, "T
 
 <div class="reading">
 
-Reading from *The Negro Church* by E. Franklin Frazier, p. 63 (as stated on air)  *[[1:29:13](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=5353s)]*
+Reading from *The Negro Church* by E. Franklin Frazier, p. 63 (as stated on air)  *[[1:30:28](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=5428s)]*
 
 
 
@@ -549,7 +549,7 @@ Reading from *The Negro Church* by E. Franklin Frazier, p. 63 (as stated on air)
 </div>
 
 
-**[Isaiah 29:10-13](/bible/isaiah/29#v10)**  *[[1:31:46](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=5506s)]*
+**[Isaiah 29:10-13](/bible/isaiah/29#v10)**  *[[1:32:29](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=5549s)]*
 
 - Now, concerning the preachers, cuz all of us come out the church.
 
@@ -576,7 +576,7 @@ Reading from *The Negro Church* by E. Franklin Frazier, p. 63 (as stated on air)
 
 *[[1:35:55](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=5755s)]* **In The News: Preacher clips on Galatians 3:28, John 3:16 and confessing with the mouth to be saved** — All of these types of teachings, there's no reason for you to change. And this is why you have criminal activity in the Bronx and in Chicago: they're not teaching God's laws.
 
-**[Jeremiah 23:1-2](/bible/jeremiah/23#v1)**  *[[1:39:26](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=5966s)]*
+**[Jeremiah 23:1-2](/bible/jeremiah/23#v1)**  *[[1:39:43](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=5983s)]*
 
 > <sup>[1](/bible/jeremiah/23#v1)</sup> Woe be unto the pastors that destroy and scatter the sheep of my pasture! saith the Lord.
 
@@ -587,7 +587,7 @@ Reading from *The Negro Church* by E. Franklin Frazier, p. 63 (as stated on air)
 - Ye have scattered my flock: You've scattered the nation of Israel. Why? Through your teachings.
 
 
-**[Jeremiah 23:14-17](/bible/jeremiah/23#v14)**  *[[1:40:15](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=6015s)]*
+**[Jeremiah 23:14-17](/bible/jeremiah/23#v14)**  *[[1:40:28](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=6028s)]*
 
 > <sup>[14](/bible/jeremiah/23#v14)</sup> I have seen also in the prophets of Jerusalem an horrible thing: they commit adultery, and walk in lies: they strengthen also the hands of evildoers, that none doth return from his wickedness: they are all of them unto me as Sodom, and the inhabitants thereof as Gomorrah.
 
@@ -608,7 +608,7 @@ Reading from *The Negro Church* by E. Franklin Frazier, p. 63 (as stated on air)
 - No evil shall come upon you: The Christian pastors are saying no judgment is going to come upon you, just accept the Lord. We're in the streets saying God's judgment is coming upon you. That's what separates us.
 
 
-**[Ezekiel 34:1-4](/bible/ezekiel/34#v1)**  *[[1:41:49](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=6109s)]*
+**[Ezekiel 34:1-4](/bible/ezekiel/34#v1)**  *[[1:42:48](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=6168s)]*
 
 > <sup>[1](/bible/ezekiel/34#v1)</sup> And the word of the Lord came unto me, saying,
 >
@@ -635,7 +635,7 @@ Reading from *The Negro Church* by E. Franklin Frazier, p. 63 (as stated on air)
 - But with force and with cruelty have ye ruled them: Because what do these ministers desire? Money.
 
 
-**[Micah 3:11](/bible/micah/3#v11)**  *[[1:45:04](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=6304s)]*
+**[Micah 3:11](/bible/micah/3#v11)**  *[[1:45:37](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=6337s)]*
 
 > <sup>[11](/bible/micah/3#v11)</sup> The heads thereof judge for reward, and the priests thereof teach for hire, and the prophets thereof divine for money: yet will they lean upon the Lord, and say, Is not the Lord among us? none evil can come upon us.
 
@@ -648,13 +648,13 @@ Reading from *The Negro Church* by E. Franklin Frazier, p. 63 (as stated on air)
 
 *[[1:47:48](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=6468s)]* **In The News: News: a child raped in a stairwell in the Soundview projects, Bronx** — Our people are sick. And guess what they are? Christians.
 
-*[[1:48:37](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=6517s)]* **In The News: A rap video** — In the Christian church, did you learn to change? Was there enforcement of God's law? No. These are your Christians.
+*[[1:48:33](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=6513s)]* **In The News: A rap video** — In the Christian church, did you learn to change? Was there enforcement of God's law? No. These are your Christians.
 
-*[[1:50:27](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=6627s)]* **In The News: New York City's gang war mapped** — This is what I saw in high school; this is what your kids saw in high school. All of them will say they believe in Jesus. This is what we have to clean up.
+*[[1:50:32](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=6632s)]* **In The News: New York City's gang war mapped** — This is what I saw in high school; this is what your kids saw in high school. All of them will say they believe in Jesus. This is what we have to clean up.
 
 <div class="reading">
 
-Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime indicators"  *[[1:51:23](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=6683s)]*
+Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime indicators"  *[[1:52:32](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=6752s)]*
 
 > Five Bronx churches and nearby recent 2026 crime indicators.
 
@@ -667,7 +667,7 @@ Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime in
 </div>
 
 
-**[Leviticus 19:29](/bible/leviticus/19#v29)**  *[[1:54:12](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=6852s)]*
+**[Leviticus 19:29](/bible/leviticus/19#v29)**  *[[1:54:23](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=6863s)]*
 
 > <sup>[29](/bible/leviticus/19#v29)</sup> Do not prostitute thy daughter, to cause her to be a whore; lest the land fall to whoredom, and the land become full of wickedness.
 
@@ -678,7 +678,7 @@ Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime in
 - And that's just the Bronx. New Orleans, the seventh and eighth wards. Southside Jamaica, Queens. East New York. Chicago. The South Bronx. What do you see next to all these churches that's supposed to be teaching God's law? Crime. So now I'm going to show you why you need us.
 
 
-**[Micah 2:8-9](/bible/micah/2#v8)**  *[[1:55:59](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=6959s)]*
+**[Micah 2:8-9](/bible/micah/2#v8)**  *[[1:56:57](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7017s)]*
 
 > <sup>[8](/bible/micah/2#v8)</sup> Even of late my people is risen up as an enemy: ye pull off the robe with the garment from them that pass by securely as men averse from war.
 
@@ -687,7 +687,7 @@ Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime in
 > <sup>[9](/bible/micah/2#v9)</sup> The women of my people have ye cast out from their pleasant houses; from their children have ye taken away my glory for ever.
 
 
-**[Deuteronomy 21:18-19](/bible/deuteronomy/21#v18)**  *[[1:56:56](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7016s)]*
+**[Deuteronomy 21:18-19](/bible/deuteronomy/21#v18)**  *[[1:57:39](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7059s)]*
 
 > <sup>[18](/bible/deuteronomy/21#v18)</sup> If a man have a stubborn and rebellious son, which will not obey the voice of his father, or the voice of his mother, and that, when they have chastened him, will not hearken unto them:
 
@@ -696,7 +696,7 @@ Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime in
 > <sup>[19](/bible/deuteronomy/21#v19)</sup> Then shall his father and his mother lay hold on him, and bring him out unto the elders of his city, and unto the gate of his place;
 
 
-**[Isaiah 28:15](/bible/isaiah/28#v15)**  *[[1:57:44](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7064s)]*
+**[Isaiah 28:15](/bible/isaiah/28#v15)**  *[[1:58:31](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7111s)]*
 
 > <sup>[15](/bible/isaiah/28#v15)</sup> Because ye have said, We have made a covenant with death, and with hell are we at agreement; when the overflowing scourge shall pass through, it shall not come unto us: for we have made lies our refuge, and under falsehood have we hid ourselves:
 
@@ -705,7 +705,7 @@ Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime in
 - For we have made lies our refuge: Meaning believing in white Jesus. We've made lies our refuge.
 
 
-**[Ezekiel 18:5-10](/bible/ezekiel/18#v5)**  *[[1:58:28](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7108s)]*
+**[Ezekiel 18:5-10](/bible/ezekiel/18#v5)**  *[[1:59:38](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7178s)]*
 
 - Ezekiel chapter 18 talks about a father and a son, in three ways: a grandfather, a father, and a grandson.
 
@@ -728,7 +728,7 @@ Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime in
 - These wicked kids, we have to address this, because the Christian church cannot get the job done. This is where the Israelites come in. This is where we clean up the community.
 
 
-**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[2:01:25](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7285s)]*
+**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[2:02:18](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7338s)]*
 
 > <sup>[15](/bible/jeremiah/3#v15)</sup> And I will give you pastors according to mine heart, which shall feed you with knowledge and understanding.
 
@@ -741,7 +741,7 @@ Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime in
     These ministers today, the Lord said, "I did not send them." Yet they ran: they ran to go to school to become a minister. I have not spoken to them, yet they prophesied: yet they went out to go teach.
 
 
-**[Isaiah 58:12](/bible/isaiah/58#v12)**  *[[2:02:21](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7341s)]*
+**[Isaiah 58:12](/bible/isaiah/58#v12)**  *[[2:03:23](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7403s)]*
 
 - The Lord has spoken to us, to our brothers that believe they're Israelites.
 
@@ -754,7 +754,7 @@ Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime in
 - And thou shalt be called, The repairer of the breach: The breach is in our family, in the nation of Israel. How do we repair the breach? With the proper teachings of the Bible.
 
 
-**[Colossians 3:18-21](/bible/colossians/3#v18)**  *[[2:03:58](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7438s)]*
+**[Colossians 3:18-21](/bible/colossians/3#v18)**  *[[2:04:44](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7484s)]*
 
 > <sup>[18](/bible/colossians/3#v18)</sup> Wives, submit yourselves unto your own husbands, as it is fit in the Lord.
 
@@ -775,7 +775,7 @@ Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime in
 - Fathers, provoke not your children to anger: When you teach your children God's laws, you bring them up uprightly. But when you set a bad example, you're provoking your child to the anger of God's judgment.
 
 
-**[Ephesians 6:1-4](/bible/ephesians/6#v1)**  *[[2:08:01](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7681s)]*
+**[Ephesians 6:1-4](/bible/ephesians/6#v1)**  *[[2:09:12](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7752s)]*
 
 - Y'all brothers in the 9:00 a.m. class have the same calling that I have. Our job is to recruit. What can we do to bring our brothers in, to bring the Northern Kingdom in? Fixing our people is going to take a collective effort.
 
@@ -792,14 +792,14 @@ Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime in
 - But bring them up in the nurture and admonition of the Lord.
 
 
-**[Proverbs 8:4](/bible/proverbs/8#v4)**  *[[2:09:31](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7771s)]*
+**[Proverbs 8:4](/bible/proverbs/8#v4)**  *[[2:10:07](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7807s)]*
 
 > <sup>[4](/bible/proverbs/8#v4)</sup> Unto you, O men, I call; and my voice is to the sons of man.
 
 - Unto you, O men, I call; and my voice is to the sons of man: Who did the Lord call to hit the streets? He called the sons of men. He's not dealing with the woman to hit the streets. He's dealing with you.
 
 
-**[Ezekiel 22:30](/bible/ezekiel/22#v30)**  *[[2:10:21](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7821s)]*
+**[Ezekiel 22:30](/bible/ezekiel/22#v30)**  *[[2:10:59](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7859s)]*
 
 > <sup>[30](/bible/ezekiel/22#v30)</sup> And I sought for a man among them, that should make up the hedge, and stand in the gap before me for the land, that I should not destroy it: but I found none.
 
@@ -808,7 +808,7 @@ Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime in
 - That I should not destroy it, but I found none: In the time of Ezekiel the Lord sought for a man, but found none. Now the question is, do you believe you are that man? Do you truly believe the Lord called you to bring people in, to be an example? You got to make your calling and election sure.
 
 
-**[Luke 21:15](/bible/luke/21#v15)**  *[[2:11:06](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7866s)]*
+**[Luke 21:15](/bible/luke/21#v15)**  *[[2:12:03](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=7923s)]*
 
 > <sup>[15](/bible/luke/21#v15)</sup> For I will give you a mouth and wisdom, which all your adversaries shall not be able to gainsay nor resist.
 
@@ -817,7 +817,7 @@ Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime in
 - Which all your adversaries shall not be able to gainsay nor resist: That's what we see today. The marches, the blitzes. IUIC is officially global. We went from the Bishop's basement in Long Island, to upstate, to this building, to a school in Papua New Guinea, a school in Ecuador, a school in Tijuana. Our job now is to recruit globally.
 
 
-**[Galatians 4:1-2](/bible/galatians/4#v1)**  *[[2:13:50](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=8030s)]*
+**[Galatians 4:1-2](/bible/galatians/4#v1)**  *[[2:15:03](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=8103s)]*
 
 - If you truly want to grow in this truth, you need to be around the leaders. You need to be tutored.
 
@@ -828,7 +828,7 @@ Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime in
 - But is under tutors and governors until the time appointed of the father: King Josiah was 16 years old. Can a 16-year-old govern a nation? He needed tutors, governors. It's the same thing in this truth. Before you understand how to be a leader, how to teach on the street, you need to be tutored under leadership. You got to learn how to serve.
 
 
-**[1 Timothy 1:1-18](/bible/1-timothy/1#v1)**  *[[2:16:17](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=8177s)]*
+**[1 Timothy 1:1-18](/bible/1-timothy/1#v1)**  *[[2:16:29](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=8189s)]*
 
 > <sup>[1](/bible/1-timothy/1#v1)</sup> Paul, an apostle of Jesus Christ by the commandment of God our Saviour, and Lord Jesus Christ, which is our hope;
 
@@ -885,7 +885,7 @@ Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime in
 - This charge I commit unto thee, son Timothy: Paul said, I'm charging you, Timothy. That thou by them mightest war a good warfare: We are at war, the Bible says. Before the Lord takes us out, whether we're killed or put in prison, we want to go out saying, "I warred a good warfare." Don't use your age on me. The Lord called the young and he called the old. We were evil as hell in the world. Now it's time to die for this truth. We want the spirit to be martyrs. We don't got much time.
 
 
-**[Baruch 4:30-35](/bible/baruch/4#v30)**  *[[2:25:50](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=8750s)]*
+**[Baruch 4:30-35](/bible/baruch/4#v30)**  *[[2:26:36](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=8796s)]*
 
 - Before the persecution comes, we need to build our faith up now.
 
@@ -912,7 +912,7 @@ Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime in
 - For fire shall come upon her from the Everlasting: What shall come upon America? Fire. This place shall burn.
 
 
-**[Baruch 4:36-37](/bible/baruch/4#v36)**  *[[2:28:56](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=8936s)]*
+**[Baruch 4:36-37](/bible/baruch/4#v36)**  *[[2:29:36](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=8976s)]*
 
 > <sup>[36](/bible/baruch/4#v36)</sup> O Jerusalem, look about thee toward the east, and behold the joy that cometh unto thee from God.
 
@@ -923,7 +923,7 @@ Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime in
 > <sup>[37](/bible/baruch/4#v37)</sup> Lo, thy sons come, whom thou sentest away, they come gathered together from the east to the west by the word of the Holy One, rejoicing in the glory of God.
 
 
-**[2 Esdras 1:38-40](/bible/2-esdras/1#v38)**  *[[2:29:41](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=8981s)]*
+**[2 Esdras 1:38-40](/bible/2-esdras/1#v38)**  *[[2:30:36](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=9036s)]*
 
 > <sup>[38](/bible/2-esdras/1#v38)</sup> And now, brother, behold what glory; and see the people that cometh from the east:
 
@@ -940,7 +940,7 @@ Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime in
 - Abraham, Isaac, and Jacob, Oseas, Amos, and Micheas, Joel, Abdias, and Jonas, Nahum, and Abacuc, Sophonias, Aggeus, Zachary, and Malachy: Abraham is back. Isaac is back. Jacob is back. Hosea, Amos, Micah, Joel, Obadiah, Jonah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi: they're back. They're in Babylon now. They're in America now.
 
 
-**[Baruch 4:36-37](/bible/baruch/4#v36)**  *[[2:31:22](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=9082s)]*
+**[Baruch 4:36-37](/bible/baruch/4#v36)**  *[[2:31:56](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=9116s)]*
 
 > <sup>[36](/bible/baruch/4#v36)</sup> O Jerusalem, look about thee toward the east, and behold the joy that cometh unto thee from God.
 
@@ -955,7 +955,7 @@ Reading from On-screen map: "Five Bronx churches and nearby recent 2026 crime in
 
 ## In Closing
 
-*[[2:32:10](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=9130s)]* Men of Israel, 12 tribes. With that, we say shalom.
+*[[2:32:43](https://www.youtube.com/watch?v=4PNO1JAtOv4&t=9163s)]* Men of Israel, 12 tribes. With that, we say shalom.
 
 ---
 

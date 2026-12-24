@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "health"]
 
 ## Introduction
 
-*[[8:21](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=501s)]* Shalom, y'all. Most High in Christ, bless. I am Captain Noah and today's class is The World Has Lost Its Glory. And I want to start off with Isaiah 52 and 1. I want to start off there, and then I got a couple examples. Well, I got a lot of examples to show where people's mind is at. And it's really resemblance of Genesis, where we're at in time and how our people function. Everybody is pretty much the same. They look the same. They act the same. They dress the same and commit the same things and block out what's really real.
+*[[9:01](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=541s)]* Shalom, y'all. Most High in Christ, bless. I am Captain Noah and today's class is The World Has Lost Its Glory. And I want to start off with Isaiah 52 and 1. I want to start off there, and then I got a couple examples. Well, I got a lot of examples to show where people's mind is at. And it's really resemblance of Genesis, where we're at in time and how our people function. Everybody is pretty much the same. They look the same. They act the same. They dress the same and commit the same things and block out what's really real.
 
 ## Scriptures Opened
 
-**[Isaiah 52:1-4](/bible/isaiah/52#v1)**  *[[9:34](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=574s)]*
+**[Isaiah 52:1-4](/bible/isaiah/52#v1)**  *[[10:01](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=601s)]*
 
 - Awake, awake. Put on thy strength, oh Zion: That's what we're hoping for. That's what our prayer is for. That's what our works are for, is that Zion wakes up and that we keep the commandments so that we can't be oppressed by the nations or anybody else.
 
@@ -38,9 +38,9 @@ tags: ["IUIC in the ClassRoom", "health"]
 - The Assyrian oppressed them without cause: And that's where we're at right now. Still in captivity, being oppressed without cause.
 
 
-*[[11:20](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=680s)]* **In The News: Video: "Once you become conscious, life stops being fun and it becomes a curse."** — So once you wake up out of that sleep, you stop snoozing on the word, cuz that's what people do when they watch online, when they see us marching the street. That's that alarm clock of I see something real, I just can't grab it just yet. But you wake up and you start seeing the world differently and you can't unsee it. But the things that have you in the world, they keep pulling you.
+*[[11:35](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=695s)]* **In The News: Video: "Once you become conscious, life stops being fun and it becomes a curse."** — So once you wake up out of that sleep, you stop snoozing on the word, cuz that's what people do when they watch online, when they see us marching the street. That's that alarm clock of I see something real, I just can't grab it just yet. But you wake up and you start seeing the world differently and you can't unsee it. But the things that have you in the world, they keep pulling you.
 
-**[Genesis 6:5-7](/bible/genesis/6#v5)**  *[[12:07](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=727s)]*
+**[Genesis 6:5-7](/bible/genesis/6#v5)**  *[[13:08](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=788s)]*
 
 > <sup>[5](/bible/genesis/6#v5)</sup> And God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.
 
@@ -57,7 +57,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - I will destroy man whom I have created: The Lord is mad because all the evil, every man's thought is wicked. And now that we got AI, you can create whatever's in your head and put it out in so much that you can't tell a real video sometimes from a fake video. You can't tell real information from fake information. And then the news becomes so repetitive that you're numb.
 
 
-**[Ecclesiastes 1:1-18](/bible/ecclesiastes/1#v1)**  *[[14:59](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=899s)]*
+**[Ecclesiastes 1:1-18](/bible/ecclesiastes/1#v1)**  *[[15:24](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=924s)]*
 
 > <sup>[1](/bible/ecclesiastes/1#v1)</sup> The words of the Preacher, the son of David, king in Jerusalem.
 >
@@ -120,7 +120,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 - And he that increaseth knowledge increaseth sorrow: And that's what that first video was talking about. You start to see everything for what it is. You unplug from the matrix. You take your head out of the white man's behind and you see him for what he really is.
 
 
-**[Isaiah 51:17-23](/bible/isaiah/51#v17)**  *[[25:02](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=1502s)]*
+**[Isaiah 51:17-23](/bible/isaiah/51#v17)**  *[[25:35](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=1535s)]*
 
 > <sup>[17](/bible/isaiah/51#v17)</sup> Awake, awake, stand up, O Jerusalem, which hast drunk at the hand of the Lord the cup of his fury; thou hast drunken the dregs of the cup of trembling, and wrung them out.
 
@@ -153,7 +153,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 
 *[[27:55](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=1675s)]* **In The News: Video: "The easiest way to keep a prisoner from escaping is to make them believe they were never imprisoned to begin with."** — This is what that video is talking about. Until our minds have been destroyed. You don't have to keep a dog on a leash if it doesn't know that it's prisoner. You can let it roam free and it will never leave that yard.
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[28:58](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=1738s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[29:19](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=1759s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -166,7 +166,7 @@ tags: ["IUIC in the ClassRoom", "health"]
 
 <div class="reading">
 
-Reading from On-screen definition: "Psychological operation"  *[[29:50](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=1790s)]*
+Reading from On-screen definition: "Psychological operation"  *[[30:21](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=1821s)]*
 
 > Psychological operation is the planned use of information and communication to influence the emotions, motives, reasonings and behavior of a target audience.
 
@@ -191,11 +191,11 @@ Reading from On-screen definition: "Psychological operation"  *[[29:50](https://
 </div>
 
 
-*[[32:09](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=1929s)]* **In The News: Video: "How to destroy society. Make women masculine. Make men weak. Break up the family dynamic."** — So he's explaining the scop. Everything that this nation did to collapse itself.
+*[[32:57](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=1977s)]* **In The News: Video: "How to destroy society. Make women masculine. Make men weak. Break up the family dynamic."** — So he's explaining the scop. Everything that this nation did to collapse itself.
 
-*[[33:15](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=1995s)]* **In The News: Video on the Prussian education system: "School is just a factory to manufacture people for the workforce."** — That's the same thing that they were doing in the time of Daniel, right in Babylon, to where every time you heard the music, you had to praise this statue. You had to program the people so they serve another god and not their own intent. Program them so much. And this is where Caucasians like, well, this is everybody. In order for a lie to work, everybody has to believe it. It can't just be one group that's being targeted. You have to broadly spread this lie. It's a net.
+*[[33:41](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=2021s)]* **In The News: Video on the Prussian education system: "School is just a factory to manufacture people for the workforce."** — That's the same thing that they were doing in the time of Daniel, right in Babylon, to where every time you heard the music, you had to praise this statue. You had to program the people so they serve another god and not their own intent. Program them so much. And this is where Caucasians like, well, this is everybody. In order for a lie to work, everybody has to believe it. It can't just be one group that's being targeted. You have to broadly spread this lie. It's a net.
 
-**[Ezekiel 4:10-17](/bible/ezekiel/4#v10)**  *[[34:38](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=2078s)]*
+**[Ezekiel 4:10-17](/bible/ezekiel/4#v10)**  *[[35:28](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=2128s)]*
 
 > <sup>[10](/bible/ezekiel/4#v10)</sup> And thy meat which thou shalt eat shall be by weight, twenty shekels a day: from time to time shalt thou eat it.
 
@@ -222,25 +222,25 @@ Reading from On-screen definition: "Psychological operation"  *[[29:50](https://
 - And consume away for their iniquity: So it says that we will be consumed away, meaning we'll pine away. We'd get sick by how we eat, by how we live. And that's some of the things that I'mma show you throughout this.
 
 
-**[Sirach 5:15](/bible/sirach/5#v15)**  *[[38:39](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=2319s)]*
+**[Sirach 5:15](/bible/sirach/5#v15)**  *[[38:49](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=2329s)]*
 
 > <sup>[15](/bible/sirach/5#v15)</sup> Be not ignorant of any thing in a great matter or a small.
 
 - Be not ignorant of any thing in a great matter or a small: So we have to educate ourselves. I know I read with King Solomon that he said that it causes grief. But you want to be aware of the danger. You want to educate yourself so you know how to defend yourself against the evils to come or the evils that are already here. You want to educate yourself so you know how to navigate through life when things change. Popular word here has been be capable of pivoting. When this job market goes down, you know how to pivot. You not just stationed on being a truck driver or working in an office. You got to know that the times is evil. And I got to educate myself because the system is moving this way. And every time that system changes or crashes, we at the bottom. We at the end of the curve.
 
 
-*[[39:30](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=2370s)]* **In The News: Video: "I think voting has become the greatest psychological pacifier ever invented." (it cites Erich Fromm, Escape from Freedom)** — So stop right there. Go back to Sirach.
+*[[39:55](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=2395s)]* **In The News: Video: "I think voting has become the greatest psychological pacifier ever invented." (it cites Erich Fromm, Escape from Freedom)** — So stop right there. Go back to Sirach.
 
-**[Sirach 5:15](/bible/sirach/5#v15)**  *[[42:02](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=2522s)]*
+**[Sirach 5:15](/bible/sirach/5#v15)**  *[[42:12](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=2532s)]*
 
 > <sup>[15](/bible/sirach/5#v15)</sup> Be not ignorant of any thing in a great matter or a small.
 
 - Be not ignorant of any thing in a great matter or a small: Bring back critical thinking. Stop outsourcing all of your thought process and giving it to somebody else. And if you are going to use tools or chat, you have to use it to your advantage and not disadvantage. It can't learn for you, and you just getting a snippet of the information so you can use it for a time. You have to use all of this to your benefit. Either which way it's already set for the control, but the benefit should be there for you.
 
 
-*[[45:13](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=2713s)]* **In The News: Video: "People who can't communicate think everything is an argument, and people who lack accountability think everything is an attack."** — And that's true. That's what we see out in the streets when we go out and teach, when we're on Clubhouse and all these various different platforms, trying to explain to everybody that religion has put you in a box, in a religion, and what you don't read or never read or what you understood is completely wrong. Your thought process is programmed. So when we actually read it out of the scriptures, you can't comprehend it. And now because you don't want to take accountability for your sins, you argue. You fight back. Just say that you going to do whatever you want to do.
+*[[45:15](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=2715s)]* **In The News: Video: "People who can't communicate think everything is an argument, and people who lack accountability think everything is an attack."** — And that's true. That's what we see out in the streets when we go out and teach, when we're on Clubhouse and all these various different platforms, trying to explain to everybody that religion has put you in a box, in a religion, and what you don't read or never read or what you understood is completely wrong. Your thought process is programmed. So when we actually read it out of the scriptures, you can't comprehend it. And now because you don't want to take accountability for your sins, you argue. You fight back. Just say that you going to do whatever you want to do.
 
-**[Isaiah 30:1-13](/bible/isaiah/30#v1)**  *[[45:58](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=2758s)]*
+**[Isaiah 30:1-13](/bible/isaiah/30#v1)**  *[[46:42](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=2802s)]*
 
 > <sup>[1](/bible/isaiah/30#v1)</sup> Woe to the rebellious children, saith the Lord, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin:
 
@@ -285,15 +285,15 @@ Reading from On-screen definition: "Psychological operation"  *[[29:50](https://
 - Whose breaking cometh suddenly at an instant: So, with that being said, I'm going to show you the institutions that have been set up by your oppressors to keep you in this cycle. The people behind it. It was never meant for you to succeed over them. Sure, some of us make a little bit money. We're doing a little bit better in society. We're comfortably living in a bad place, but it was never meant for you to supersede the system. It's all working together.
 
 
-*[[50:31](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=3031s)]* **In The News: Video: "John D. Rockefeller funded the very system we use today." (the General Education Board, and the medical school reforms behind big pharma)** — You still trust America? You still think that you have the freedom of choice in this city of liberty with all the vices that you have and the devices that you have? You think that you still control the future under the hands of these people? Because what Ezekiel was told is true. They eat you to death. They give you food that kills you and then you go to the hospital to get well, and then they give you medicine to string you along long enough for them to make a profit, and then you die and then they profit again. It's just this continual cycle of control you to death.
+*[[50:40](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=3040s)]* **In The News: Video: "John D. Rockefeller funded the very system we use today." (the General Education Board, and the medical school reforms behind big pharma)** — You still trust America? You still think that you have the freedom of choice in this city of liberty with all the vices that you have and the devices that you have? You think that you still control the future under the hands of these people? Because what Ezekiel was told is true. They eat you to death. They give you food that kills you and then you go to the hospital to get well, and then they give you medicine to string you along long enough for them to make a profit, and then you die and then they profit again. It's just this continual cycle of control you to death.
 
 *[[52:41](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=3161s)]* **In The News: Video of a woman quoting Chris Hedges: "We now live in a nation where doctors destroy health, lawyers destroy justice, universities destroy knowledge."** — That's what happened. And you can't see it and you regurgitate this thing like it's real, like it's a reality, and it's not. They faked everything and now you believe it. And I've heard a lot of complaints about people that go to the hospital. They're telling them like, "What you're giving me doesn't make sense. How you're telling me you're going to prescribe me this doesn't make sense. And once you gave me the medicine, I feel sicker. I'm getting these conditions." And they'll just go ChatGPT and get you an answer and come back like that's what it is. Everything has turned into a business and a sales pitch, and the people buying it.
 
 *[[58:27](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=3507s)]* **In The News: Videos on the "two-party tyranny": "We have a two-party tyranny. The Republican and Democratic parties. They're two wings of the same bird."** — He's telling you that they will put an option of choice in front of you. So if you don't want to do Democrat, you can choose the other, the individuals. You can choose a liberal that don't say like he chooses the Republican side or the Democrat side. You can choose an individual that is off script, and once it gets to the deep state or the electoral college, they just take your vote right out. But you feel like you've been included because you got that sticker when you went to the church and you voted. You feel an emotion, or you've been scoped to feel some type of way so that your voice matters, that you were heard, but they putting your ballot to the back. Don't you think they don't do that by race and status as well? And I'm showing you this so you see the reality of what's going on, and it's being pushed to us when it's all fake. It's all fake. The decision is already been made for you which way you're going to go. They're just playing a game with you so you feel like you're on the board. But you're not even a piece. You're not even a pawn.
 
-*[[1:01:46](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=3706s)]* **In The News: The same video: "It is a criminal conspiracy the way we run the United States of America."** — We are being run by criminals that you perceive as god and grape. And the illusion is pitched to their people as if they're that too. So it causes that division. So the plan works perfectly. And the elites really can control everybody.
+*[[1:01:54](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=3714s)]* **In The News: The same video: "It is a criminal conspiracy the way we run the United States of America."** — We are being run by criminals that you perceive as god and grape. And the illusion is pitched to their people as if they're that too. So it causes that division. So the plan works perfectly. And the elites really can control everybody.
 
-**[Ezekiel 3:17-19](/bible/ezekiel/3#v17)**  *[[1:01:46](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=3706s)]*
+**[Ezekiel 3:17-19](/bible/ezekiel/3#v17)**  *[[1:02:30](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=3750s)]*
 
 > <sup>[17](/bible/ezekiel/3#v17)</sup> Son of man, I have made thee a watchman unto the house of Israel: therefore hear the word at my mouth, and give them warning from me.
 
@@ -312,15 +312,15 @@ Reading from On-screen definition: "Psychological operation"  *[[29:50](https://
 - But thou hast delivered thy soul: So that's what we're doing. We're delivering the souls that's going to hear it and turn from their wicked ways.
 
 
-*[[1:04:31](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=3871s)]* **In The News: Video: "Bill Gates now is the largest funder of the WHO."** — So I bring up Bill Gates all the time because he's a major player in bringing famine, death, sickness. He's over health. Bill Gates, the Microsoft guy, is over health. He's not a doctor. He's not educated in medicine, but he's treating you. And here you have the flu shot and hepatitis B. You can get those things for free. But what's it called for diabetics? Insulin. That's a lifelong subscription. Heart medication, lifelong subscription. But you can get a flu shot to keep you from getting sick that gets you sick for free.
+*[[1:04:41](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=3881s)]* **In The News: Video: "Bill Gates now is the largest funder of the WHO."** — So I bring up Bill Gates all the time because he's a major player in bringing famine, death, sickness. He's over health. Bill Gates, the Microsoft guy, is over health. He's not a doctor. He's not educated in medicine, but he's treating you. And here you have the flu shot and hepatitis B. You can get those things for free. But what's it called for diabetics? Insulin. That's a lifelong subscription. Heart medication, lifelong subscription. But you can get a flu shot to keep you from getting sick that gets you sick for free.
 
 *[[1:05:27](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=3927s)]* **In The News: Video: "How long has Pfizer been in business? 176 years. How many diseases has Pfizer cured? Zero."** — So they have treated nobody in the hundred something years that they've been a business. They're killing you. They're killing you.
 
-*[[1:06:20](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=3980s)]* **In The News: Video: "Fast food is getting worse." (one company supplies the same cheese, frozen food and fries to the chains)** — They feed you the food and then give you the medicine. They're the villain and the superhero. They're the villain first, and the superhero.
+*[[1:06:57](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=4017s)]* **In The News: Video: "Fast food is getting worse." (one company supplies the same cheese, frozen food and fries to the chains)** — They feed you the food and then give you the medicine. They're the villain and the superhero. They're the villain first, and the superhero.
 
-*[[1:11:20](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=4280s)]* **In The News: Video: "I'm going to make the food industry make sense to you." ("You're not lazy or weak. You're being farmed.")** — That's what's happened. We're seeing the reality of things. We're seeing how things are being played out. They're telling you what they're really doing and then feeding you all the fake stuff so they can continue the real project. This is what the Lord said for us to do.
+*[[1:11:35](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=4295s)]* **In The News: Video: "I'm going to make the food industry make sense to you." ("You're not lazy or weak. You're being farmed.")** — That's what's happened. We're seeing the reality of things. We're seeing how things are being played out. They're telling you what they're really doing and then feeding you all the fake stuff so they can continue the real project. This is what the Lord said for us to do.
 
-**[Ecclesiastes 12:1-13](/bible/ecclesiastes/12#v1)**  *[[1:12:54](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=4374s)]*
+**[Ecclesiastes 12:1-13](/bible/ecclesiastes/12#v1)**  *[[1:13:54](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=4434s)]*
 
 > <sup>[1](/bible/ecclesiastes/12#v1)</sup> Remember now thy Creator in the days of thy youth, while the evil days come not, nor the years draw nigh, when thou shalt say, I have no pleasure in them;
 
@@ -361,11 +361,11 @@ Reading from On-screen definition: "Psychological operation"  *[[29:50](https://
 
 *[[1:15:38](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=4538s)]* **In The News: Videos of flooding in different places, and a report on the Thanksgiving week storm: "You thought Thanksgiving was bad. Here's an update for you. The world is still ending."** — That's not all that's been happening in the world. The weather, the food, the confusion. It's more stuff happening in the earth right now.
 
-*[[1:20:59](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=4859s)]* **In The News: Video: "They're going to shut the banks down." ("Your jobs are going to go away. That's all planned.")** — That place that it said your jobs are going to go away. That's the grinding. That's the grinding season. That's the prophecies that we're talking about. You're living in those times now. It's just a little birthing pain, the scripture calls it. That's what's going on.
+*[[1:21:04](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=4864s)]* **In The News: Video: "They're going to shut the banks down." ("Your jobs are going to go away. That's all planned.")** — That place that it said your jobs are going to go away. That's the grinding. That's the grinding season. That's the prophecies that we're talking about. You're living in those times now. It's just a little birthing pain, the scripture calls it. That's what's going on.
 
-*[[1:21:39](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=4899s)]* **In The News: The same video: "One man, David Rockefeller, owns 4.5% of 90% of the world's corporations and he has voting control."** — They telling you Amalek has full control over the world. Period. And it's going all to their plan.
+*[[1:22:30](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=4950s)]* **In The News: The same video: "One man, David Rockefeller, owns 4.5% of 90% of the world's corporations and he has voting control."** — They telling you Amalek has full control over the world. Period. And it's going all to their plan.
 
-**[2 Esdras 9:1-6](/bible/2-esdras/9#v1)**  *[[1:22:24](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=4944s)]*
+**[2 Esdras 9:1-6](/bible/2-esdras/9#v1)**  *[[1:23:02](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=4982s)]*
 
 > <sup>[1](/bible/2-esdras/9#v1)</sup> He answered me then, and said, Measure thou the time diligently in itself: and when thou seest part of the signs past, which I have told thee before,
 
@@ -390,15 +390,15 @@ Reading from On-screen definition: "Psychological operation"  *[[29:50](https://
 - Even so the times also of the Highest have plain beginnings in wonders and powerful works, and endings in effects and signs: That's why we're showing you all these things and pulling the curtain, so you can see the real and what God really has planned. They're doing what they're supposed to do. It's us that's not doing what we're supposed to do for this salvation.
 
 
-*[[1:25:58](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=5158s)]* **In The News: Report: "Hackers breached the US Air Force's flagship cloud one computing platform."** — I know most of us don't watch the news. That's why it says be not ignorant in small or great matters. What they had is that Air Force system. It shows every bomb place, every place where bombs are, every detonate, those codes, all those secret information things, those black op things is exposed now. They're saying nothing was taken as far as they know. But why would you hack something and not take it? You got to hold that. They hold that information close for a time, because the Lord said it ain't time. It ain't time for these matters to go. But every piece is being set in place. And what they missing in that is the Treasury got hacked, too. The same day that the Pentagon, the FBI files got hacked, the Treasury got hacked, too. They don't put that in broad media.
+*[[1:26:59](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=5219s)]* **In The News: Report: "Hackers breached the US Air Force's flagship cloud one computing platform."** — I know most of us don't watch the news. That's why it says be not ignorant in small or great matters. What they had is that Air Force system. It shows every bomb place, every place where bombs are, every detonate, those codes, all those secret information things, those black op things is exposed now. They're saying nothing was taken as far as they know. But why would you hack something and not take it? You got to hold that. They hold that information close for a time, because the Lord said it ain't time. It ain't time for these matters to go. But every piece is being set in place. And what they missing in that is the Treasury got hacked, too. The same day that the Pentagon, the FBI files got hacked, the Treasury got hacked, too. They don't put that in broad media.
 
-*[[1:27:42](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=5262s)]* **In The News: Video: "Isn't it funny how your email can get hacked, your flight can get grounded, your bank can even go down, but somehow your bills and taxes will always go through."** — You still getting those robot calls telling you that we've been looking for you to give you this insurance claim. You still getting repoed. You still getting collections on your houses and liens. All that technology still works. It's all planned and plotted.
+*[[1:27:44](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=5264s)]* **In The News: Video: "Isn't it funny how your email can get hacked, your flight can get grounded, your bank can even go down, but somehow your bills and taxes will always go through."** — You still getting those robot calls telling you that we've been looking for you to give you this insurance claim. You still getting repoed. You still getting collections on your houses and liens. All that technology still works. It's all planned and plotted.
 
-*[[1:28:29](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=5309s)]* **In The News: Video on the "eight men who dress up as women holding elected office in this country"** — This is the world that we living in. And you can put all these fake womenish people up there and the results are still going to be the same. You didn't vote for the crashes. You didn't vote for the changes, but they're there. They're real.
+*[[1:29:01](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=5341s)]* **In The News: Video on the "eight men who dress up as women holding elected office in this country"** — This is the world that we living in. And you can put all these fake womenish people up there and the results are still going to be the same. You didn't vote for the crashes. You didn't vote for the changes, but they're there. They're real.
 
-*[[1:29:29](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=5369s)]* **In The News: Interview: "Gangs were invented to like disrupt the Black Panther movement... Raymond Washington, who made the Crips, was literally like a CIA asset."** — So he's telling you a CIA asset, just the same as within the crack epidemic. A CIA asset helped start the Crips. And we get the history of, oh, it started off as this, protect ourselves from the police. They were infiltrated, just the same way that they always infiltrate everything and cause chaos and disruption throughout the entire world.
+*[[1:30:11](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=5411s)]* **In The News: Interview: "Gangs were invented to like disrupt the Black Panther movement... Raymond Washington, who made the Crips, was literally like a CIA asset."** — So he's telling you a CIA asset, just the same as within the crack epidemic. A CIA asset helped start the Crips. And we get the history of, oh, it started off as this, protect ourselves from the police. They were infiltrated, just the same way that they always infiltrate everything and cause chaos and disruption throughout the entire world.
 
-**[2 Esdras 9:7-24](/bible/2-esdras/9#v7)**  *[[1:34:22](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=5662s)]*
+**[2 Esdras 9:7-24](/bible/2-esdras/9#v7)**  *[[1:35:04](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=5704s)]*
 
 > <sup>[7](/bible/2-esdras/9#v7)</sup> And every one that shall be saved, and shall be able to escape by his works, and by faith, whereby ye have believed,
 
@@ -461,9 +461,9 @@ Reading from On-screen definition: "Psychological operation"  *[[29:50](https://
 > <sup>[24](/bible/2-esdras/9#v24)</sup> But go into a field of flowers, where no house is builded, and eat only the flowers of the field; taste no flesh, drink no wine, but eat flowers only;)
 
 
-*[[1:39:50](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=5990s)]* **In The News: Video: "If you don't have a background in understanding how the CIA works and how the crack cocaine epidemic actually started..." (the prison labor pipeline and the music industry)** — They're telling you everything that they done to get us to this point. To cause us to die and to go off for their own profit. And he mentioned the women, too. So did the Bible.
+*[[1:40:11](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6011s)]* **In The News: Video: "If you don't have a background in understanding how the CIA works and how the crack cocaine epidemic actually started..." (the prison labor pipeline and the music industry)** — They're telling you everything that they done to get us to this point. To cause us to die and to go off for their own profit. And he mentioned the women, too. So did the Bible.
 
-**[Jeremiah 31:22](/bible/jeremiah/31#v22)**  *[[1:41:18](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6078s)]*
+**[Jeremiah 31:22](/bible/jeremiah/31#v22)**  *[[1:41:57](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6117s)]*
 
 > <sup>[22](/bible/jeremiah/31#v22)</sup> How long wilt thou go about, O thou backsliding daughter? for the Lord hath created a new thing in the earth, A woman shall compass a man.
 
@@ -472,7 +472,7 @@ Reading from On-screen definition: "Psychological operation"  *[[29:50](https://
 - A woman shall compass a man: A woman is going to be the ruler of the man. She's going to have the privilege of everything.
 
 
-**[Baruch 3:4-14](/bible/baruch/3#v4)**  *[[1:42:15](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6135s)]*
+**[Baruch 3:4-14](/bible/baruch/3#v4)**  *[[1:43:04](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6184s)]*
 
 > <sup>[4](/bible/baruch/3#v4)</sup> O Lord Almighty, thou God of Israel, hear now the prayers of the dead Israelites, and of their children, which have sinned before thee, and not hearkened unto the voice of thee their God: for the which cause these plagues cleave unto us.
 
@@ -513,30 +513,30 @@ Reading from On-screen definition: "Psychological operation"  *[[29:50](https://
 - Learn where is wisdom, where is strength, where is understanding: That's what we're trying to teach. In all the evil that's going on in the world, you have to study this Bible.
 
 
-*[[1:44:55](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6295s)]* **In The News: Video: "Black people, they make up 13% of the United States population, but for some reason they make up 40% of the prison population, yet at the same time they make up 60% of the DNA exonerations."** — What she's saying is that we are being told that we're the least in this country, but yet the most of our population is in prison. And at the same time, of that 40%, 60% of black people are exonerated, because the crimes that they say that we commit, we were proven that we didn't commit those crimes. You are being hunted.
+*[[1:45:33](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6333s)]* **In The News: Video: "Black people, they make up 13% of the United States population, but for some reason they make up 40% of the prison population, yet at the same time they make up 60% of the DNA exonerations."** — What she's saying is that we are being told that we're the least in this country, but yet the most of our population is in prison. And at the same time, of that 40%, 60% of black people are exonerated, because the crimes that they say that we commit, we were proven that we didn't commit those crimes. You are being hunted.
 
-*[[1:45:42](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6342s)]* **In The News: Video: "A lot of these aren't even really gangsters."** — Hey, listen. I'mma apologize in advance to my people in the West Coast. I said this before and I got to tell y'all as close to your face as possible. Most of y'all are Sim characters. I sat and watched the few times that I went out in California, and y'all have a script. You have the everyday citizen that knows nothing outside of being an everyday citizen. You got the hood dude that does two moves. He twist his feet up like this or like that when he mad and talk a certain way. And y'all are just programmed to do one thing in your own neighborhood. Y'all have no mental capacity to accept anything else. Y'all are dead sleep out there.
+*[[1:46:21](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6381s)]* **In The News: Video: "A lot of these aren't even really gangsters."** — Hey, listen. I'mma apologize in advance to my people in the West Coast. I said this before and I got to tell y'all as close to your face as possible. Most of y'all are Sim characters. I sat and watched the few times that I went out in California, and y'all have a script. You have the everyday citizen that knows nothing outside of being an everyday citizen. You got the hood dude that does two moves. He twist his feet up like this or like that when he mad and talk a certain way. And y'all are just programmed to do one thing in your own neighborhood. Y'all have no mental capacity to accept anything else. Y'all are dead sleep out there.
 
-*[[1:47:36](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6456s)]* **In The News: The same video: "Would a reasonable person want to kill somebody because he wears blue"** — Hey, listen. Y'all got to deprogram. Y'all were not meant to be the ignorant black folks that you've been created to be. This is what y'all produce with these dumb men. You dumb women create these dumb kids, and you try to educate them outside of the environment that they're in, and this is what they say.
+*[[1:47:46](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6466s)]* **In The News: The same video: "Would a reasonable person want to kill somebody because he wears blue"** — Hey, listen. Y'all got to deprogram. Y'all were not meant to be the ignorant black folks that you've been created to be. This is what y'all produce with these dumb men. You dumb women create these dumb kids, and you try to educate them outside of the environment that they're in, and this is what they say.
 
 *[[1:48:18](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6498s)]* **In The News: Video of a little girl told she is a princess: "I got no princess. I'm a real"** — Her mama told her that she's dressed pretty. She got her hair done. She playing dress up. And she got a tiara across her neck. She said I ain't no princess, I'm a real She don't want to be anything glorious or great. She wants to be what she's been programmed to be.
 
 *[[1:49:56](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6596s)]* **In The News: Video of a woman dressed as a stud who asks for the manager when a man approaches her with flowers** — You didn't want to be a girl. You wanted to be a real and then called a manager because a man stepped to you, because you felt womanly. That is the Sims characters that they've created. You see the politicians. They changed themselves to be women. And now you know what, the imagination, the thought is there, that you write: I can be anything that I want to be. Whatever my mind thinks of, I can become it. Until reality hits.
 
-**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[1:50:51](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6651s)]*
+**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[1:51:30](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6690s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/4#v12)</sup> For the bewitching of naughtiness doth obscure things that are honest; and the wandering of concupiscence doth undermine the simple mind.
 
 - For the bewitching of naughtiness doth obscure things that are honest; and the wandering of concupiscence doth undermine the simple mind: That's why old dude said, "Yo, your baby daddy ain't gangster. He retarded." You ain't no stud. You just you sick. You're not a homosexual. You're We have to stop being afraid of telling people their real reality. You are a girl.
 
 
-*[[1:51:48](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6708s)]* **In The News: Video of a mother: "My daughter says I ruined her life because I let her transition at 16."** — In that same token, kids will beg for everything in the store. They'll even fall out and cry. And you'll stand your ground on that. But a serious decision to change their sex, you don't take accountability, because they brains ain't really functioning to its full capacity until they're about 26. And now with the Food and Drug Administration, some of them don't start processing properly until they 40. And with the weed and all the different things, who's surviving?
+*[[1:52:07](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6727s)]* **In The News: Video of a mother: "My daughter says I ruined her life because I let her transition at 16."** — In that same token, kids will beg for everything in the store. They'll even fall out and cry. And you'll stand your ground on that. But a serious decision to change their sex, you don't take accountability, because they brains ain't really functioning to its full capacity until they're about 26. And now with the Food and Drug Administration, some of them don't start processing properly until they 40. And with the weed and all the different things, who's surviving?
 
-*[[1:52:45](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6765s)]* **In The News: The same video: "My daughter was adamant that this is who she was."** — Y'all get the point. She allowed her 16-year-old to emotionally manipulate her into changing into a boy.
+*[[1:53:15](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6795s)]* **In The News: The same video: "My daughter was adamant that this is who she was."** — Y'all get the point. She allowed her 16-year-old to emotionally manipulate her into changing into a boy.
 
 *[[1:53:40](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=6820s)]* **In The News: Video of a police officer: "These kids are different. ... These kids have come from good homes and they have money."** — Go back to the thug and what the cop had to say about our communities. The reality of it.
 
-**[Romans 13:1-4](/bible/romans/13#v1)**  *[[1:57:02](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=7022s)]*
+**[Romans 13:1-4](/bible/romans/13#v1)**  *[[1:57:56](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=7076s)]*
 
 > <sup>[1](/bible/romans/13#v1)</sup> Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God.
 
@@ -565,11 +565,11 @@ Reading from On-screen definition: "Psychological operation"  *[[29:50](https://
 
 *[[2:00:17](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=7217s)]* **In The News: The pastor who anointed Mike Todd: "to prove to you who the first person was that made it rain"** — This is why death and murder and all the things are not real to our people, because we let this so-called leader be a pastor, and y'all listen to him. The first person that made it rain killed an entire world. He ain't to be praised in this manner. Why would you profoundly say something like that?
 
-*[[2:01:34](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=7294s)]* **In The News: The same pastor: "We only reverence one stripper, and that's the one that took off glory to put on humanity."** — With how crazy the world is. People that don't understand, or didn't catch, cuz we watch things in small clips and things of that nature. That's not the full understanding of what he was saying. But a simple person will comprehend that is: I can be like Jesus if I'm a stripper or anything, cuz Jesus was a stripper. He made it rain too. I can still do all of these things and God will accept me. That's the message that I'm hearing from him. I can do all things through Christ. What the world strengthens me in, encourages me to do.
+*[[2:01:20](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=7280s)]* **In The News: The same pastor: "We only reverence one stripper, and that's the one that took off glory to put on humanity."** — With how crazy the world is. People that don't understand, or didn't catch, cuz we watch things in small clips and things of that nature. That's not the full understanding of what he was saying. But a simple person will comprehend that is: I can be like Jesus if I'm a stripper or anything, cuz Jesus was a stripper. He made it rain too. I can still do all of these things and God will accept me. That's the message that I'm hearing from him. I can do all things through Christ. What the world strengthens me in, encourages me to do.
 
 *[[2:02:30](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=7350s)]* **In The News: Video of a woman in church, marked "made with edits"** — So, even if that is a real thing, cuz I seen it changed into a different woman, and I can't even tell if it's real or not. But you can now create anything that you want and it's real. So a person will see that and think that it's real and be like, "Yeah, I can be in church like that. That's okay. I can praise God however I want to. I can look any way that I want to."
 
-**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[2:03:28](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=7408s)]*
+**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[2:03:56](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=7436s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/4#v12)</sup> For the bewitching of naughtiness doth obscure things that are honest; and the wandering of concupiscence doth undermine the simple mind.
 
@@ -578,7 +578,7 @@ Reading from On-screen definition: "Psychological operation"  *[[29:50](https://
 - And the wandering of concupiscence doth undermine the simple mind: The simple mind will get flooded with that. They will see that and be like, "It's okay for me to be like this. Jesus will accept me." Look at who anointed Mike Todd, and he's an apostle now.
 
 
-**[Wisdom of Solomon 14:22-27](/bible/wisdom-of-solomon/14#v22)**  *[[2:04:14](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=7454s)]*
+**[Wisdom of Solomon 14:22-27](/bible/wisdom-of-solomon/14#v22)**  *[[2:05:01](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=7501s)]*
 
 > <sup>[22](/bible/wisdom-of-solomon/14#v22)</sup> Moreover this was not enough for them, that they erred in the knowledge of God; but whereas they lived in the great war of ignorance, those so great plagues called they peace.
 
@@ -621,7 +621,7 @@ Reading from On-screen definition: "Psychological operation"  *[[29:50](https://
 
 *[[2:09:39](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=7779s)]* **In The News: The same video. The woman: "Everywhere you can open your eyes." The man: "So show me proof."** — This is what I'm saying. She said, "You can't see it. It's on TikTok. You ain't open up your eyes." People are asleep and they can't see further than they TV screen, they laptop, they cell phone, they devices, but yet it is happening outside and everybody is seeing it. They're doing it outside. It's happening. We didn't just become these victims. It's happening to us.
 
-**[Wisdom of Solomon 14:28-30](/bible/wisdom-of-solomon/14#v28)**  *[[2:10:37](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=7837s)]*
+**[Wisdom of Solomon 14:28-30](/bible/wisdom-of-solomon/14#v28)**  *[[2:10:47](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=7847s)]*
 
 > <sup>[28](/bible/wisdom-of-solomon/14#v28)</sup> For either they are mad when they be merry, or prophesy lies, or live unjustly, or else lightly forswear themselves.
 >
@@ -642,9 +642,9 @@ Reading from On-screen definition: "Psychological operation"  *[[29:50](https://
 
 *[[2:12:58](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=7978s)]* **In The News: Video of a Caucasian man on the homicide rate in the black community: "their homicide rate is less than a fifth of what it was when Michael Jackson was singing with his family on the radio."** — He's letting you know that they're giving you news that's fluffed. We are not the masses that's doing all the crime, but it's publicized more and geared to, it's rap music, it is their culture, when they're committing the most crimes. And we're not talking about war crimes. We're just talking about your local, national crimes. They actually lead in it all, but they get off. They're not put on paper or put in the system like we are.
 
-*[[2:14:28](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=8068s)]* **In The News: Video: "Anything that takes people into a fantasy world takes them to a place of danger."** — Teach them diligently. That's how we're going to keep them out of this false reality, the false narratives about them. This is how you're going to build our children's integrity about themselves.
+*[[2:15:08](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=8108s)]* **In The News: Video: "Anything that takes people into a fantasy world takes them to a place of danger."** — Teach them diligently. That's how we're going to keep them out of this false reality, the false narratives about them. This is how you're going to build our children's integrity about themselves.
 
-**[Deuteronomy 6:7-9](/bible/deuteronomy/6#v7)**  *[[2:16:16](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=8176s)]*
+**[Deuteronomy 6:7-9](/bible/deuteronomy/6#v7)**  *[[2:16:30](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=8190s)]*
 
 > <sup>[7](/bible/deuteronomy/6#v7)</sup> And thou shalt teach them diligently unto thy children, and shalt talk of them when thou sittest in thine house, and when thou walkest by the way, and when thou liest down, and when thou risest up.
 
@@ -667,9 +667,9 @@ Reading from On-screen definition: "Psychological operation"  *[[29:50](https://
 - And thou shalt write them upon the posts of thy house, and on thy gates: Everything should be a reminder that you are an Israelite and that you have to stay focused in this fight, because there's so many different mind frames out there to corrupt you.
 
 
-*[[2:21:09](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=8469s)]* **In The News: The class thumbnail video** — And I made the thumbnail like this as cliche to what's popular in media and the attention span and the level of knowledge that people have today. Not as so much as an insult to us that can comprehend, but to kind of dumb it down to the level of the people that don't. This is the world that we living in. The world has really turned into Grand Theft Auto. You go outside and it's exactly like that. People just looking for entertainment, something to get into, all different types of vices, and they're given liberty to do it.
+*[[2:21:21](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=8481s)]* **In The News: The class thumbnail video** — And I made the thumbnail like this as cliche to what's popular in media and the attention span and the level of knowledge that people have today. Not as so much as an insult to us that can comprehend, but to kind of dumb it down to the level of the people that don't. This is the world that we living in. The world has really turned into Grand Theft Auto. You go outside and it's exactly like that. People just looking for entertainment, something to get into, all different types of vices, and they're given liberty to do it.
 
-**[Ezekiel 37:1-6](/bible/ezekiel/37#v1)**  *[[2:23:20](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=8600s)]*
+**[Ezekiel 37:1-6](/bible/ezekiel/37#v1)**  *[[2:23:37](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=8617s)]*
 
 > <sup>[1](/bible/ezekiel/37#v1)</sup> The hand of the Lord was upon me, and carried me out in the spirit of the Lord, and set me down in the midst of the valley which was full of bones,
 
@@ -696,15 +696,15 @@ Reading from On-screen definition: "Psychological operation"  *[[29:50](https://
 - And ye shall know that I am the Lord: So, he commanded us to prophesy. So, as we're prophesying in the midst of Babylon the Great, this Liberty City, a Vice City, as the game calls it, there are people that won't wake up. The world will give them something else and they'll go back to sleep. They'll get distracted and go back to the valley.
 
 
-*[[2:25:55](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=8755s)]* **In The News: Video: "Elites have a word for games like GTA. They call them the pacifier."** — He said that these rewards that you get is to pacify you whenever they do something great in the earth, like, I don't know, start a war. When people are mad because they can't get a job, find a job. When inflation starts to go up, when the grinding starts to cease, we need something to make them forget what we're doing.
+*[[2:25:51](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=8751s)]* **In The News: Video: "Elites have a word for games like GTA. They call them the pacifier."** — He said that these rewards that you get is to pacify you whenever they do something great in the earth, like, I don't know, start a war. When people are mad because they can't get a job, find a job. When inflation starts to go up, when the grinding starts to cease, we need something to make them forget what we're doing.
 
-*[[2:26:58](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=8818s)]* **In The News: The same video: "That's not Rockstar's decision. That's the decision of the people who own the studios."** — So, Amalek again owns the company that owns Rockstar. You're being programmed so you stay sleep, so they can continue their plan of destruction.
+*[[2:27:07](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=8827s)]* **In The News: The same video: "That's not Rockstar's decision. That's the decision of the people who own the studios."** — So, Amalek again owns the company that owns Rockstar. You're being programmed so you stay sleep, so they can continue their plan of destruction.
 
-*[[2:27:38](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=8858s)]* **In The News: Video: "Did you see the new game hype? ... People are dying in Gaza, Sudan, and Libya. And Epstein's culprits are walking free, and you're hyped over a game."** — That's where we're at. While all these things are going on, this is where the community's minds is at.
+*[[2:27:30](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=8850s)]* **In The News: Video: "Did you see the new game hype? ... People are dying in Gaza, Sudan, and Libya. And Epstein's culprits are walking free, and you're hyped over a game."** — That's where we're at. While all these things are going on, this is where the community's minds is at.
 
-*[[2:28:17](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=8897s)]* **In The News: Video: "People are saying GTA 6 is messing with their heads."** — That's what we're fighting against. That's what we're prophesying against, because the real world seems fake and that fake world seems real. And this game is just a catalyst of what I'm using to describe your real work. Cuz you working that work cycle that you're on, that's just a reality that they've placed in front of you to keep you functioning while the real things is going on. Life is passing you by while you 8, 12 hours at work, and your family is saying we never see you. You're always at work. You're always gone. Because that's how they designed it. So nothing is real. So when real things is happening, you won't be able to decipher. That's just a community of people that they've got in a trap bubble. But you got gangster rap, you got food, you got religion, you got all of these things that they've placed in front of you according to your vice, to keep you distracted on what's going on in the real world.
+*[[2:28:56](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=8936s)]* **In The News: Video: "People are saying GTA 6 is messing with their heads."** — That's what we're fighting against. That's what we're prophesying against, because the real world seems fake and that fake world seems real. And this game is just a catalyst of what I'm using to describe your real work. Cuz you working that work cycle that you're on, that's just a reality that they've placed in front of you to keep you functioning while the real things is going on. Life is passing you by while you 8, 12 hours at work, and your family is saying we never see you. You're always at work. You're always gone. Because that's how they designed it. So nothing is real. So when real things is happening, you won't be able to decipher. That's just a community of people that they've got in a trap bubble. But you got gangster rap, you got food, you got religion, you got all of these things that they've placed in front of you according to your vice, to keep you distracted on what's going on in the real world.
 
-**[Isaiah 3:5-6](/bible/isaiah/3#v5)**  *[[2:30:48](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=9048s)]*
+**[Isaiah 3:5-6](/bible/isaiah/3#v5)**  *[[2:30:55](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=9055s)]*
 
 > <sup>[5](/bible/isaiah/3#v5)</sup> And the people shall be oppressed, every one by another, and every one by his neighbour: the child shall behave himself proudly against the ancient, and the base against the honourable.
 
@@ -713,7 +713,7 @@ Reading from On-screen definition: "Psychological operation"  *[[29:50](https://
 > <sup>[6](/bible/isaiah/3#v6)</sup> When a man shall take hold of his brother of the house of his father, saying, Thou hast clothing, be thou our ruler, and let this ruin be under thy hand:
 
 
-**[2 Esdras 14:10-13](/bible/2-esdras/14#v10)**  *[[2:31:39](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=9099s)]*
+**[2 Esdras 14:10-13](/bible/2-esdras/14#v10)**  *[[2:31:50](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=9110s)]*
 
 > <sup>[10](/bible/2-esdras/14#v10)</sup> For the world hath lost his youth, and the times begin to wax old.
 
@@ -728,14 +728,14 @@ Reading from On-screen definition: "Psychological operation"  *[[29:50](https://
 - Now therefore set thine house in order: So set your house in order. Get things in order now. Start preparing for the end.
 
 
-**[2 Esdras 14:17](/bible/2-esdras/14#v17)**  *[[2:32:33](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=9153s)]*
+**[2 Esdras 14:17](/bible/2-esdras/14#v17)**  *[[2:32:27](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=9147s)]*
 
 > <sup>[17](/bible/2-esdras/14#v17)</sup> For look how much the world shall be weaker through age, so much the more shall evils increase upon them that dwell therein.
 
 
 ## In Closing
 
-*[[2:32:33](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=9153s)]* All right. So with that, we going to cut it out. Lord's will that you glean something from this class. Escape from the false reality that you in. Shalom. Most High bless.
+*[[2:32:37](https://www.youtube.com/watch?v=Fep7sQWPQbk&t=9157s)]* All right. So with that, we going to cut it out. Lord's will that you glean something from this class. Escape from the false reality that you in. Shalom. Most High bless.
 
 ---
 

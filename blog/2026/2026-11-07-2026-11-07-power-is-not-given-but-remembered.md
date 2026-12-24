@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "unity", "women"]
 
 ## Introduction
 
-*[[11:52](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=712s)]* Men of Israel, sons of God. Patient saints, sons of God. Hand salute. Salute down. Face sisters. To the honorable daughters of Sarah, we say shalom. Shalom. Shalom Israel. Happy Sabbath. Happy Sabbath to all of y'all. So, the title of the class is Power Is Not Given, But Remembered. What do I mean by that? Power is not given. Nobody is going to give you power to overthrow them. I want to start by saying that first again. You know why I'm talking about this subject? Last Tuesday was the so-called election. We're going to talk about that today. I understand this class is going to offend some people. I don't give a damn. But I want our people to understand something about the power that be. No mistake about it. Nobody's going to give us, the Israelite, the so-called blacks, Hispanics, and Native American Indian to overthrow them. Some of you, I don't think you understand how power work. I don't think you understand how politic work. I don't think you understand how the Constitution of the United States work. I really don't. I truly believe 99% of the so-called in America do not understand how power work. We going to go by the scriptures today.
+*[[12:05](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=725s)]* Men of Israel, sons of God. Patient saints, sons of God. Hand salute. Salute down. Face sisters. To the honorable daughters of Sarah, we say shalom. Shalom. Shalom Israel. Happy Sabbath. Happy Sabbath to all of y'all. So, the title of the class is Power Is Not Given, But Remembered. What do I mean by that? Power is not given. Nobody is going to give you power to overthrow them. I want to start by saying that first again. You know why I'm talking about this subject? Last Tuesday was the so-called election. We're going to talk about that today. I understand this class is going to offend some people. I don't give a damn. But I want our people to understand something about the power that be. No mistake about it. Nobody's going to give us, the Israelite, the so-called blacks, Hispanics, and Native American Indian to overthrow them. Some of you, I don't think you understand how power work. I don't think you understand how politic work. I don't think you understand how the Constitution of the United States work. I really don't. I truly believe 99% of the so-called in America do not understand how power work. We going to go by the scriptures today.
 
 ## Scriptures Opened
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[14:12](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=852s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[14:56](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=896s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "unity", "women"]
 - through patience and comfort of the scriptures might have hope: So our patience, our comfort is come from the scriptures. Our hope is to get the kingdom. That's our hope.
 
 
-**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[15:18](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=918s)]*
+**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[15:59](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=959s)]*
 
 - This is what you negroes got to accept. This is what we all got to accept. Until you accept this, your enemies will never go down.
 
@@ -49,7 +49,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "unity", "women"]
 
 *[[21:21](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=1281s)]* **In The News: The sister, in the clip: "While all four states flipped their governors to Democrats, they did not flip their state legislation."** — Black women single-handedly change the government power. In other words, black women single-handedly handle Democrat power. Black women lose their mind. They had a black woman for the first time in history, a black woman governor in Georgia. She's just telling you it doesn't matter. You know what I found out this week? I did not know. I found out this week that the president of the United States is not the most powerful branch of the government. The president can sign a law. The branch of government, I think it's the Senate, they can actually stop that law. They can override the president. Now, before I get into this class, I want to make it clear. We Israelite, we don't believe in voting. And I'm going to show you why.
 
-**[Deuteronomy 17:15](/bible/deuteronomy/17#v15)**  *[[23:36](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=1416s)]*
+**[Deuteronomy 17:15](/bible/deuteronomy/17#v15)**  *[[24:06](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=1446s)]*
 
 - This is what God said. Because I know what some of you said. Oh, he loved Trump. Oh, he's a Republican. This is what God said.
 
@@ -68,7 +68,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "betrayal", "unity", "women"]
 
 <div class="reading">
 
-Reading from Search result: when a Democrat last won a Texas gubernatorial election  *[[32:42](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=1962s)]*
+Reading from Search result: when a Democrat last won a Texas gubernatorial election  *[[33:18](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=1998s)]*
 
 > When was the last time a Democrat won a Texas gubernatorial election? Incumbent Governor Greg Abbott conceded the race to Democrat challenger Gina Hinojosa Tuesday night. With 52.8% of the vote, Hinojosa became the first Democrat and woman to be elected governor in more than 30 years.
 
@@ -79,7 +79,7 @@ Reading from Search result: when a Democrat last won a Texas gubernatorial elect
 
 *[[33:51](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=2031s)]* **In The News: A sister's video (number three): "To the black people who voted blue, highly disappointed in you guys. You fell for the oldest trick in the book."** — There's something she said. We're going to go back to that later. She's talking about how there's a lot of Muslim in US politics right now.
 
-**[Daniel 4:17](/bible/daniel/4#v17)**  *[[36:23](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=2183s)]*
+**[Daniel 4:17](/bible/daniel/4#v17)**  *[[37:04](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=2224s)]*
 
 > <sup>[17](/bible/daniel/4#v17)</sup> This matter is by the decree of the watchers, and the demand by the word of the holy ones: to the intent that the living may know that the most High ruleth in the kingdom of men, and giveth it to whomsoever he will, and setteth up over it the basest of men.
 
@@ -90,21 +90,21 @@ Reading from Search result: when a Democrat last won a Texas gubernatorial elect
 - and setteth up over it the basest of men: So God set up the basest of men. What you looking at on your screen is the basest of men. The lowest. But God said they are the basest of men.
 
 
-**[Daniel 2:21](/bible/daniel/2#v21)**  *[[37:36](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=2256s)]*
+**[Daniel 2:21](/bible/daniel/2#v21)**  *[[38:13](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=2293s)]*
 
 > <sup>[21](/bible/daniel/2#v21)</sup> And he changeth the times and the seasons: he removeth kings, and setteth up kings: he giveth wisdom unto the wise, and knowledge to them that know understanding:
 
 - he removeth kings, and setteth up kings: So God removeth kings and setteth up kings. God is only got the power to remove kings and set up kings.
 
 
-**[Deuteronomy 17:15](/bible/deuteronomy/17#v15)**  *[[38:36](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=2316s)]*
+**[Deuteronomy 17:15](/bible/deuteronomy/17#v15)**  *[[38:50](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=2330s)]*
 
 > <sup>[15](/bible/deuteronomy/17#v15)</sup> Thou shalt in any wise set him king over thee, whom the Lord thy God shall choose: one from among thy brethren shalt thou set king over thee: thou mayest not set a stranger over thee, which is not thy brother.
 
 - one from among thy brethren: One from among thy brother.
 
 
-**[Romans 13:1](/bible/romans/13#v1)**  *[[38:36](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=2316s)]*
+**[Romans 13:1](/bible/romans/13#v1)**  *[[39:17](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=2357s)]*
 
 > <sup>[1](/bible/romans/13#v1)</sup> Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God.
 
@@ -127,7 +127,7 @@ Reading from Search result: when a Democrat last won a Texas gubernatorial elect
 
 <div class="reading">
 
-Reading from Search result: the president's salary  *[[48:18](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=2898s)]*
+Reading from Search result: the president's salary  *[[48:37](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=2917s)]*
 
 > The president of the United States earns a fixed annual salary of $400,000
 
@@ -142,7 +142,7 @@ Reading from Search result: the president's salary  *[[48:18](https://www.youtub
 
 <div class="reading">
 
-Reading from Search result: government lobbyists  *[[51:11](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=3071s)]*
+Reading from Search result: government lobbyists  *[[51:24](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=3084s)]*
 
 > Government lobbyists are professional advocates paid to influence public policy
 
@@ -159,7 +159,7 @@ Reading from Search result: government lobbyists  *[[51:11](https://www.youtube.
 
 <div class="reading">
 
-Reading from Search result: Purdue Pharma  *[[54:07](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=3247s)]*
+Reading from Search result: Purdue Pharma  *[[55:07](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=3307s)]*
 
 > Purdue Pharma was an American pharmaceutical company whose history spans over a century
 
@@ -191,7 +191,7 @@ Reading from Search result: Purdue Pharma  *[[54:07](https://www.youtube.com/wat
 
 *[[1:01:04](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=3664s)]* **In The News: The sister, in the clip (number ten, continued): "There's so many immigrants holding Democratic seats that their focus is going to be on immigration. It's going to be on open borders."** — She say the Democratic party, they want more immigrant. Remember what she said about the immigrant. We're going to see the Democratic Party, they're going to use the Democratic Party to bring terrorism in America. They're going to use the Democratic Party because they know there is a lot of dumb black people out here. They're going to use these dumb black people and with the Democrat party to bring terrorism here. We see what's going on in Europe right now. What's going on in France? Burning down. Make no mistake about it. They're going to use the Democrat party to start it here.
 
-**[Ezekiel 33:33](/bible/ezekiel/33#v33)**  *[[1:02:42](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=3762s)]*
+**[Ezekiel 33:33](/bible/ezekiel/33#v33)**  *[[1:04:14](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=3854s)]*
 
 - Listen, we the Israelite. You know what we are? We are Mike Tyson in our prime. That's us. Listen, the Bible is a true book.
 
@@ -227,15 +227,15 @@ Reading from Search result: Purdue Pharma  *[[54:07](https://www.youtube.com/wat
 - that could not save us: America. Listen, it doesn't matter if he's Republican or Democrat. America cannot save black people. Do not tell the black woman that. Because we fully believe in this system. You see, I had to let the black woman tell them this system is not for us. When this system was built, you negroes was in slavery. What makes you think they're going to give you power to override the system? That will never happen. You don't have the power to override the system. You don't have the power to overtake the system. The system was built against you. That's why I said you do not understand how power structure work. How white power structure work. You know what some of you are? Some of you are a chicken with no head. You don't understand structure. You don't understand laws. You don't understand that a damn thing. But hey, you know it all.
 
 
-*[[1:12:23](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=4343s)]* I can almost guarantee you all these black women are Christian. They all over these churches. These negroes, these black men who follow them, Christians worshiping white Jesus. I can almost guarantee you that they are Christians.
+*[[1:12:46](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=4366s)]* I can almost guarantee you all these black women are Christian. They all over these churches. These negroes, these black men who follow them, Christians worshiping white Jesus. I can almost guarantee you that they are Christians.
 
-*[[1:13:18](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=4398s)]* **In The News: Malcolm X: "The fact that you threw 80% of your votes behind the Democrats that put the Democrats in the White House."** — Malcolm X warned us years ago about these Democrats. And then we're going to read what God say about the Democrats. 80% of you vote go to Democrat. Didn't we just watch 92% of the black women vote for Democrat?
+*[[1:13:43](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=4423s)]* **In The News: Malcolm X: "The fact that you threw 80% of your votes behind the Democrats that put the Democrats in the White House."** — Malcolm X warned us years ago about these Democrats. And then we're going to read what God say about the Democrats. 80% of you vote go to Democrat. Didn't we just watch 92% of the black women vote for Democrat?
 
-*[[1:14:15](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=4455s)]* **In The News: Malcolm X: "You put them first and they put you last cuz you're a chump."** — You put them first, but they put you last. Malcolm X used the old word. Today I'm going to say because you're a punk. Malcolm X say because you're a chump.
+*[[1:14:55](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=4495s)]* **In The News: Malcolm X: "You put them first and they put you last cuz you're a chump."** — You put them first, but they put you last. Malcolm X used the old word. Today I'm going to say because you're a punk. Malcolm X say because you're a chump.
 
-*[[1:15:01](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=4501s)]* **In The News: Malcolm X: "You're dumb enough to walk around continuing to identify yourself with that party, you're not only a chump, but you're a traitor to your race."** — I didn't say it. That's why I'm going to let Malcolm X say it, cuz I know you cannot kill him again. I want Malcolm X to say it. You a traitor to your race. You dumb enough, 92% of you dumb enough to stand in line, put him in office. You see, with Israel, we going to start treating you like a traitor because that's what you are. You a traitor to your people because you know them well, they're not going to do nothing for you people, but you voted anyway. That mean you a traitor to your own people.
+*[[1:15:38](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=4538s)]* **In The News: Malcolm X: "You're dumb enough to walk around continuing to identify yourself with that party, you're not only a chump, but you're a traitor to your race."** — I didn't say it. That's why I'm going to let Malcolm X say it, cuz I know you cannot kill him again. I want Malcolm X to say it. You a traitor to your race. You dumb enough, 92% of you dumb enough to stand in line, put him in office. You see, with Israel, we going to start treating you like a traitor because that's what you are. You a traitor to your people because you know them well, they're not going to do nothing for you people, but you voted anyway. That mean you a traitor to your own people.
 
-**[Jeremiah 17:5-8](/bible/jeremiah/17#v5)**  *[[1:16:45](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=4605s)]*
+**[Jeremiah 17:5-8](/bible/jeremiah/17#v5)**  *[[1:17:24](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=4644s)]*
 
 > <sup>[5](/bible/jeremiah/17#v5)</sup> Thus saith the Lord; Cursed be the man that trusteth in man, and maketh flesh his arm, and whose heart departeth from the Lord.
 
@@ -260,18 +260,18 @@ Reading from Search result: Purdue Pharma  *[[54:07](https://www.youtube.com/wat
 - For he shall be as a tree planted by the waters: That's us. That's the Israelite. We are the tree that plant by the water.
 
 
-*[[1:20:00](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=4800s)]* **In The News: A video (number fourteen): "Terrence Williams, one of Trump's strongest supporters, instead of holding his head up, is crying like a little bee, just like Trump."** — A dumb negro.
+*[[1:20:10](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=4810s)]* **In The News: A video (number fourteen): "Terrence Williams, one of Trump's strongest supporters, instead of holding his head up, is crying like a little bee, just like Trump."** — A dumb negro.
 
-*[[1:21:24](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=4884s)]* **In The News: A video (number thirteen), "Alabama Trump supporters in tears as his policies hit home hard": "65% of the state of Alabama voted for Donald Trump. Alabama is in the top 10 poorest states in the United States related to federal poverty level."** — 65% of people in Alabama is below the poverty line. 65% of them vote for Donald Trump. You think they vote for Donald Trump to get their life better? No. They vote for Donald Trump because of racism. Because they hate your negro's guts. That's why they vote for Donald Trump. They still in poverty today. They still the white toilet trash today. And Donald Trump in office two years, Donald Trump make $1.2 billion. How much money you make? You white toilet trash. All these politician, that's all they do. He's fulfilled his pocket and his family's pocket. Donald Trump's one of his son, when Donald Trump took office, he worth $50 million. Now he worth $350 million in two years. Where the hell that money come from? Allegedly. I got to say this before they sue me.
+*[[1:20:40](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=4840s)]* **In The News: A video (number thirteen), "Alabama Trump supporters in tears as his policies hit home hard": "65% of the state of Alabama voted for Donald Trump. Alabama is in the top 10 poorest states in the United States related to federal poverty level."** — 65% of people in Alabama is below the poverty line. 65% of them vote for Donald Trump. You think they vote for Donald Trump to get their life better? No. They vote for Donald Trump because of racism. Because they hate your negro's guts. That's why they vote for Donald Trump. They still in poverty today. They still the white toilet trash today. And Donald Trump in office two years, Donald Trump make $1.2 billion. How much money you make? You white toilet trash. All these politician, that's all they do. He's fulfilled his pocket and his family's pocket. Donald Trump's one of his son, when Donald Trump took office, he worth $50 million. Now he worth $350 million in two years. Where the hell that money come from? Allegedly. I got to say this before they sue me.
 
-**[Acts 5:29](/bible/acts/5#v29)**  *[[1:22:10](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=4930s)]*
+**[Acts 5:29](/bible/acts/5#v29)**  *[[1:23:04](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=4984s)]*
 
 > <sup>[29](/bible/acts/5#v29)</sup> Then Peter and the other apostles answered and said, We ought to obey God rather than men.
 
 - We ought to obey God rather than men: We ought to obey God rather than men. That's why we the Israelites, we ought to obey God rather than men.
 
 
-**[Isaiah 30:1-2](/bible/isaiah/30#v1)**  *[[1:23:09](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=4989s)]*
+**[Isaiah 30:1-2](/bible/isaiah/30#v1)**  *[[1:23:32](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=5012s)]*
 
 > <sup>[1](/bible/isaiah/30#v1)</sup> Woe to the rebellious children, saith the Lord, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin:
 
@@ -288,7 +288,7 @@ Reading from Search result: Purdue Pharma  *[[54:07](https://www.youtube.com/wat
 - to strengthen themselves in the strength of Pharaoh: To strengthen themselves in the strength of Pharaoh in America. Trump is their new pharaoh. Our people been deceived, and we continue to get deceived unless we repent and come back to the law of God. This is who our young sisters follow.
 
 
-**[Ephesians 5:6](/bible/ephesians/5#v6)**  *[[1:25:47](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=5147s)]*
+**[Ephesians 5:6](/bible/ephesians/5#v6)**  *[[1:26:08](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=5168s)]*
 
 > <sup>[6](/bible/ephesians/5#v6)</sup> Let no man deceive you with vain words: for because of these things cometh the wrath of God upon the children of disobedience.
 
@@ -311,13 +311,13 @@ Reading from Search result: Purdue Pharma  *[[54:07](https://www.youtube.com/wat
 
 *[[1:37:28](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=5848s)]* **In The News: The woman, in the clip: "And the unity of the Islamic brotherhood is taking form."** — She said the unity of the Islamic brotherhood is taking form. You know what she's talking about? She's talking about the caterpillars.
 
-*[[1:39:57](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=5997s)]* **In The News: A video (number four): "Muslim politicians are making history across America. Seven Muslim Democrats won congressional seats. A new record. Before the election, CAIR counted 255 Muslim elected officials..."** — I want you to listen very carefully what this guy is saying. 255 Muslim officials. They are invading the government of the United States.
+*[[1:40:14](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6014s)]* **In The News: A video (number four): "Muslim politicians are making history across America. Seven Muslim Democrats won congressional seats. A new record. Before the election, CAIR counted 255 Muslim elected officials..."** — I want you to listen very carefully what this guy is saying. 255 Muslim officials. They are invading the government of the United States.
 
 *[[1:41:51](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6111s)]* **In The News: The video, in the clip: "More seats, more power."** — More seats, more power. I don't know about you, I'm excited. I'm excited.
 
 *[[1:41:51](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6111s)]* **In The News: A sister's video (number fifteen): "What if Iran already has the bomb? Not could build one. Not weeks away. Already has it right now today."** — She says something I want you guys to keep in mind. As I'm about to read this scripture, I know what you're going to say, Deacon. What does have to do with? Watch this. She's talking about nuclear weapon.
 
-**[Jeremiah 51:14](/bible/jeremiah/51#v14)**  *[[1:42:52](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6172s)]*
+**[Jeremiah 51:14](/bible/jeremiah/51#v14)**  *[[1:44:09](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6249s)]*
 
 - Listen. Black people, some of you are stupid and they know you stupid. You see, they study us. They've been fooling us. They've been lying to us for years and we believe it. Everything they say, we believe it. They're going to use us. That's what you see happen Tuesday night. You've been used. When I tell you Most High God is a genius.
 
@@ -330,7 +330,7 @@ Reading from Search result: Purdue Pharma  *[[54:07](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from Search result: caterpillar  *[[1:43:58](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6238s)]*
+Reading from Search result: caterpillar  *[[1:44:48](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6288s)]*
 
 > A caterpillar primarily refers to the elongated, wormlike larval stage of a butterfly or moth.
 
@@ -353,7 +353,7 @@ Reading from Search result: caterpillar  *[[1:43:58](https://www.youtube.com/wat
 </div>
 
 
-**[Jeremiah 51:27-28](/bible/jeremiah/51#v27)**  *[[1:47:49](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6469s)]*
+**[Jeremiah 51:27-28](/bible/jeremiah/51#v27)**  *[[1:48:57](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6537s)]*
 
 > <sup>[27](/bible/jeremiah/51#v27)</sup> Set ye up a standard in the land, blow the trumpet among the nations, prepare the nations against her, call together against her the kingdoms of Ararat, Minni, and Ashchenaz; appoint a captain against her; cause the horses to come up as the rough caterpillers.
 >
@@ -364,7 +364,7 @@ Reading from Search result: caterpillar  *[[1:43:58](https://www.youtube.com/wat
 - with the kings of the Medes: The kings of the Medes is Iran. You see what he said? Prepare the other nations. They're going to get together. Iran. They're preparing. Preparing what? For a major attack. They're going to come together. The precept for this is Second Ezra. That's what this is talking about.
 
 
-**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[1:49:44](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6584s)]*
+**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[1:50:46](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6646s)]*
 
 - So now this scriptures is for your brothers today. I'm about to talk to you brothers today.
 
@@ -373,7 +373,7 @@ Reading from Search result: caterpillar  *[[1:43:58](https://www.youtube.com/wat
 - and I ordained thee a prophet unto the nations: Brothers, we was ordained a prophet to the nation of Israel. We was ordained, brothers, to reveal the evilness of America. That's our job, to open the eyes of our people. All these sisters, all these brothers that's vote Tuesday night. Listen, we're not going to say, oh, don't vote for Democrat, for Republican. No. Our job is to open their eyes to really what's going to be on the scene. Our job is to use the scriptures to show them exactly what's going on. Our job is to show them the destruction that's coming in America. Our job is to show them America cannot save them. That's our job. That's what we were setting up for.
 
 
-**[Luke 1:52-53](/bible/luke/1#v52)**  *[[1:51:30](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6690s)]*
+**[Luke 1:52-53](/bible/luke/1#v52)**  *[[1:52:13](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6733s)]*
 
 > <sup>[52](/bible/luke/1#v52)</sup> He hath put down the mighty from their seats, and exalted them of low degree.
 
@@ -384,14 +384,14 @@ Reading from Search result: caterpillar  *[[1:43:58](https://www.youtube.com/wat
 > <sup>[53](/bible/luke/1#v53)</sup> He hath filled the hungry with good things; and the rich he hath sent empty away.
 
 
-**[Luke 14:11](/bible/luke/14#v11)**  *[[1:52:33](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6753s)]*
+**[Luke 14:11](/bible/luke/14#v11)**  *[[1:52:50](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6770s)]*
 
 > <sup>[11](/bible/luke/14#v11)</sup> For whosoever exalteth himself shall be abased; and he that humbleth himself shall be exalted.
 
 - he that humbleth himself shall be exalted: Those who humbled himself shall be exalted.
 
 
-**[1 Peter 5:6](/bible/1-peter/5#v6)**  *[[1:52:33](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6753s)]*
+**[1 Peter 5:6](/bible/1-peter/5#v6)**  *[[1:53:14](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6794s)]*
 
 > <sup>[6](/bible/1-peter/5#v6)</sup> Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time:
 
@@ -400,7 +400,7 @@ Reading from Search result: caterpillar  *[[1:43:58](https://www.youtube.com/wat
 - that he may exalt you in due time: That he may exalt us in due time. Our time is not yet, brothers. Don't worry. Our time is coming. Just wait for it.
 
 
-**[Psalms 113:7-8](/bible/psalms/113#v7)**  *[[1:53:41](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6821s)]*
+**[Psalms 113:7-8](/bible/psalms/113#v7)**  *[[1:53:52](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6832s)]*
 
 > <sup>[7](/bible/psalms/113#v7)</sup> He raiseth up the poor out of the dust, and lifteth the needy out of the dunghill;
 
@@ -411,7 +411,7 @@ Reading from Search result: caterpillar  *[[1:43:58](https://www.youtube.com/wat
 - That he may set him with princes: He may set up with what? With princes. We are prince and king. Priests and king, brothers.
 
 
-**[James 2:5](/bible/james/2#v5)**  *[[1:53:41](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6821s)]*
+**[James 2:5](/bible/james/2#v5)**  *[[1:54:30](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6870s)]*
 
 > <sup>[5](/bible/james/2#v5)</sup> Hearken, my beloved brethren, Hath not God chosen the poor of this world rich in faith, and heirs of the kingdom which he hath promised to them that love him?
 
@@ -424,7 +424,7 @@ Reading from Search result: caterpillar  *[[1:43:58](https://www.youtube.com/wat
 - which he hath promised to them that love him: You hear that, brothers? Which he had promised to them that love him. That's us.
 
 
-**[Isaiah 40:29-31](/bible/isaiah/40#v29)**  *[[1:55:27](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6927s)]*
+**[Isaiah 40:29-31](/bible/isaiah/40#v29)**  *[[1:56:03](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=6963s)]*
 
 > <sup>[29](/bible/isaiah/40#v29)</sup> He giveth power to the faint; and to them that have no might he increaseth strength.
 
@@ -449,7 +449,7 @@ Reading from Search result: caterpillar  *[[1:43:58](https://www.youtube.com/wat
 - and they shall walk, and not faint: And we're going to walk not fainted. It's called power.
 
 
-**[Revelation 2:26-27](/bible/revelation/2#v26)**  *[[1:57:12](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=7032s)]*
+**[Revelation 2:26-27](/bible/revelation/2#v26)**  *[[1:58:54](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=7134s)]*
 
 > <sup>[26](/bible/revelation/2#v26)</sup> And he that overcometh, and keepeth my works unto the end, to him will I give power over the nations:
 
@@ -470,7 +470,7 @@ Reading from Search result: caterpillar  *[[1:43:58](https://www.youtube.com/wat
 - even as I received of my Father: Same way I receive it of my Father.
 
 
-**[Romans 8:18](/bible/romans/8#v18)**  *[[1:59:39](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=7179s)]*
+**[Romans 8:18](/bible/romans/8#v18)**  *[[2:00:27](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=7227s)]*
 
 > <sup>[18](/bible/romans/8#v18)</sup> For I reckon that the sufferings of this present time are not worthy to be compared with the glory which shall be revealed in us.
 
@@ -483,7 +483,7 @@ Reading from Search result: caterpillar  *[[1:43:58](https://www.youtube.com/wat
 - Didn't Christ say the kingdom is within you? All you got to do is wait for it. You don't see what's going on? You don't see this is the end? Why you get caught up in foolishness, in thing that make no sense? Do you want power? Why you get caught up in foolishness, fornication, adultery, sleeping with prostitute? What is wrong with you? What God said, whatever you going through is little compared to what's about to reveal. You have no idea what's about to happen.
 
 
-**[2 Corinthians 4:17-18](/bible/2-corinthians/4#v17)**  *[[2:02:12](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=7332s)]*
+**[2 Corinthians 4:17-18](/bible/2-corinthians/4#v17)**  *[[2:02:39](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=7359s)]*
 
 > <sup>[17](/bible/2-corinthians/4#v17)</sup> For our light affliction, which is but for a moment, worketh for us a far more exceeding and eternal weight of glory;
 
@@ -500,7 +500,7 @@ Reading from Search result: caterpillar  *[[1:43:58](https://www.youtube.com/wat
 - but the things which are not seen are eternal: The thing you cannot see is eternal. You see, you cannot compare what you're going through right now to the other nations. The other nations, yes, they got all the wealth. The big house, the big car, but don't worry about that. You know the difference is they can die. Us, we cannot. Which one you want to have? You either have the joy right now, which is temporary, or you want eternal. We want eternal. That's what we fighting for, brothers. We want the eternal things.
 
 
-**[1 Corinthians 1:27-28](/bible/1-corinthians/1#v27)**  *[[2:03:47](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=7427s)]*
+**[1 Corinthians 1:27-28](/bible/1-corinthians/1#v27)**  *[[2:04:46](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=7486s)]*
 
 > <sup>[27](/bible/1-corinthians/1#v27)</sup> But God hath chosen the foolish things of the world to confound the wise; and God hath chosen the weak things of the world to confound the things which are mighty;
 
@@ -515,7 +515,7 @@ Reading from Search result: caterpillar  *[[1:43:58](https://www.youtube.com/wat
 - and things which are not, to bring to nought things that are: You hear that? Things which are not. He's talking about power. Power.
 
 
-**[Isaiah 32:5-7](/bible/isaiah/32#v5)**  *[[2:05:50](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=7550s)]*
+**[Isaiah 32:5-7](/bible/isaiah/32#v5)**  *[[2:06:21](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=7581s)]*
 
 - Oh, you know what I forgot to read? Give me that scripture about the Democrat right quick, in Isaiah.
 
@@ -540,7 +540,7 @@ Reading from Search result: caterpillar  *[[1:43:58](https://www.youtube.com/wat
 - he deviseth wicked devices to destroy the poor: The Democrat create device to destroy the poor secretly because they know the negro don't read. The negro don't know how government work. We just go, hey, go vote. Listen, we have not learned anything. Black people have not learned anything. They didn't learn under Obama. They didn't learn under Biden. They didn't learn under Clinton. We have not learn anything. Nothing. Not a damn thing.
 
 
-**[Isaiah 60:21-22](/bible/isaiah/60#v21)**  *[[2:08:46](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=7726s)]*
+**[Isaiah 60:21-22](/bible/isaiah/60#v21)**  *[[2:09:17](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=7757s)]*
 
 > <sup>[21](/bible/isaiah/60#v21)</sup> Thy people also shall be all righteous: they shall inherit the land for ever, the branch of my planting, the work of my hands, that I may be glorified.
 
@@ -559,7 +559,7 @@ Reading from Search result: caterpillar  *[[1:43:58](https://www.youtube.com/wat
 
 ## In Closing
 
-*[[2:09:46](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=7786s)]* With that, brothers, stay in the spirit. Happy Sabbath to all of y'all. We love y'all. 12 tribes. 12 tribes. 12 tribes. With that, we say shalom.
+*[[2:10:16](https://www.youtube.com/watch?v=qiVb9o6qFAQ&t=7816s)]* With that, brothers, stay in the spirit. Happy Sabbath to all of y'all. We love y'all. 12 tribes. 12 tribes. 12 tribes. With that, we say shalom.
 
 ---
 

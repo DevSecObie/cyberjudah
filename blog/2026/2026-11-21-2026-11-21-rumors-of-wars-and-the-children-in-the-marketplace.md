@@ -17,22 +17,22 @@ tags: ["IUIC in the ClassRoom", "war"]
 
 ## Introduction
 
-*[[10:04](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=604s)]* Before we go to the class, before we start, I'm going to show you why we cannot give up in this truth. This is the thing right here that's inspired me to keep growing, to continue, give me hope, to increase my faith, cuz you know we go through things. We all go through things. Sometime we feel like things is not happening, things is bad. We all going through things. This is why they inspire me.
+*[[11:01](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=661s)]* Before we go to the class, before we start, I'm going to show you why we cannot give up in this truth. This is the thing right here that's inspired me to keep growing, to continue, give me hope, to increase my faith, cuz you know we go through things. We all go through things. Sometime we feel like things is not happening, things is bad. We all going through things. This is why they inspire me.
 
 ## Scriptures Opened
 
-*[[11:24](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=684s)]* **In The News: Bishop Nathanyel's speech in New York yesterday, from "we give courtesy to the distinguished guest here" to "Who's the king? Christ."** — Ah this thing right here make my teeth white. I love this stuff. You see stuff like that, those are stuff like that inspire me to keep going in this truth. Sometime you go through things, you think time is tough. Sometime Satan try to tell you this truth is not worth it. Oh yes he's worth it. I just want to give all praise to Most High for using IUIC for his glory. All praise to Most High for using us to wake up the 12 tribes.
+*[[11:38](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=698s)]* **In The News: Bishop Nathanyel's speech in New York yesterday, from "we give courtesy to the distinguished guest here" to "Who's the king? Christ."** — Ah this thing right here make my teeth white. I love this stuff. You see stuff like that, those are stuff like that inspire me to keep going in this truth. Sometime you go through things, you think time is tough. Sometime Satan try to tell you this truth is not worth it. Oh yes he's worth it. I just want to give all praise to Most High for using IUIC for his glory. All praise to Most High for using us to wake up the 12 tribes.
 
 *[[20:47](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=1247s)]* **In The News: The class title video: "See ye not all these things? Verily I say unto you, there shall not be left here one stone upon another" (a global outage, grid failure, a video game launch, "If we enter this war, it becomes a world war")** — Oh, praise. Rumors of war. Rumors of war and the children in the marketplace.
 
-**[Exodus 15:3](/bible/exodus/15#v3)**  *[[24:15](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=1455s)]*
+**[Exodus 15:3](/bible/exodus/15#v3)**  *[[24:27](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=1467s)]*
 
 > <sup>[3](/bible/exodus/15#v3)</sup> The Lord is a man of war: the Lord is his name.
 
 - The Lord is a man of war: Hold that. Put your finger in this.
 
 
-**[Matthew 11:16-19](/bible/matthew/11#v16)**  *[[24:15](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=1455s)]*
+**[Matthew 11:16-19](/bible/matthew/11#v16)**  *[[24:52](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=1492s)]*
 
 > <sup>[16](/bible/matthew/11#v16)</sup> But whereunto shall I liken this generation? It is like unto children sitting in the markets, and calling unto their fellows,
 
@@ -49,7 +49,7 @@ tags: ["IUIC in the ClassRoom", "war"]
 > <sup>[19](/bible/matthew/11#v19)</sup> The Son of man came eating and drinking, and they say, Behold a man gluttonous, and a winebibber, a friend of publicans and sinners. But wisdom is justified of her children.
 
 
-**[Exodus 15:3](/bible/exodus/15#v3)**  *[[25:17](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=1517s)]*
+**[Exodus 15:3](/bible/exodus/15#v3)**  *[[25:54](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=1554s)]*
 
 > <sup>[3](/bible/exodus/15#v3)</sup> The Lord is a man of war: the Lord is his name.
 
@@ -64,7 +64,7 @@ tags: ["IUIC in the ClassRoom", "war"]
 
 *[[29:25](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=1765s)]* **In The News: Number 15: Burkina Faso pushing out the French mine owners, France's government "on the verge of collapse" and drowning in debt, and "the deeper cause of this crisis doesn't lie in Paris. It lies in Africa."** — This is what they not tell you. France welfare system was based on robbing the continent of Africa. That's the whole welfare system. For some of you don't know, France got free medical, and France basically was a welfare system. Everybody's on welfare. Guess what? All that money was coming from the continent of Africa. If you don't believe me, I want you to Google France took $500 billion dollars out of Africa every year. Their whole economy was based on robbing Africa. Hey, there is a God. Oh, there is a God. There is a God. Now Burkina Faso put them out. Nigeria put them out. Mali put them out. It's a matter of time before all, listen, black people is waking up. You see a lot of time you guys think your teaching is not affecting the world. What you teaching is affecting the whole world. Remember God say my word do not go out void.
 
-**[Isaiah 46:8-10](/bible/isaiah/46#v8)**  *[[33:14](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=1994s)]*
+**[Isaiah 46:8-10](/bible/isaiah/46#v8)**  *[[33:56](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=2036s)]*
 
 > <sup>[8](/bible/isaiah/46#v8)</sup> Remember this, and shew yourselves men: bring it again to mind, O ye transgressors.
 
@@ -81,15 +81,15 @@ tags: ["IUIC in the ClassRoom", "war"]
 - My counsel shall stand: What is God counsel? That's God counsel. God said my counsel shall stand. Whatever you read in this Bible is going to stand. Nothing can stop what's about to happen. Nothing can stop it. You can pray for France if you want to. You only going to be disappointed, my brother, because listen, judgment is coming. And me, I want them to suffer for the evil. They're turning them to hole country and then they say, look, look, they cannot do nothing for themselves. You go ahead feel sorry for them. Me, I'm looking for judgment and justice for all the evil they done to our people.
 
 
-*[[36:05](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=2165s)]* **In The News: A clip on France still taking $500 billion a year out of its 14 ex colonies, "because they made them sign the pact of the continuation of colonization back in the late 50s"** — Now I want you to imagine something. How many of you own home here? I want you to imagine you own the home, the stuff inside the home is not yours. You do not own the bed. You do not own the furniture. You do not own even the spoon. Nothing inside the home you own. You only own the four walls. How would you feel? That's what France is doing to these African countries. He said okay you free, but he also say, hey, you got to sign here, all your money got to come to my bank. Basically all you mine, everything. Whatever resource you got inside the country do not belong to you. That's what he's saying. But you free. And you actually think there is no God that's watching this? Oh no, no, no. There is a God in Israel. It's called the God of Abraham, Isaac, and Jacob. And he's going to bring justice and judgment.
+*[[36:40](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=2200s)]* **In The News: A clip on France still taking $500 billion a year out of its 14 ex colonies, "because they made them sign the pact of the continuation of colonization back in the late 50s"** — Now I want you to imagine something. How many of you own home here? I want you to imagine you own the home, the stuff inside the home is not yours. You do not own the bed. You do not own the furniture. You do not own even the spoon. Nothing inside the home you own. You only own the four walls. How would you feel? That's what France is doing to these African countries. He said okay you free, but he also say, hey, you got to sign here, all your money got to come to my bank. Basically all you mine, everything. Whatever resource you got inside the country do not belong to you. That's what he's saying. But you free. And you actually think there is no God that's watching this? Oh no, no, no. There is a God in Israel. It's called the God of Abraham, Isaac, and Jacob. And he's going to bring justice and judgment.
 
-*[[38:48](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=2328s)]* **In The News: The same clip: "France also forces them to spend up to give up to 85% of the GDP to France."** — Do you guys even understand what he just said? I want you guys to Google what GDP mean, because some of you don't know what GDP mean.
+*[[39:15](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=2355s)]* **In The News: The same clip: "France also forces them to spend up to give up to 85% of the GDP to France."** — Do you guys even understand what he just said? I want you guys to Google what GDP mean, because some of you don't know what GDP mean.
 
-*[[39:33](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=2373s)]* Put what is 85% GDP of Burkina Faso. 27.63 billion. Now I want you to think about this. Let's say the whole GDP was $20 billion. 27 billion go to France bank. Guess what? If Burkina Faso want that 27 billion back, they have to pay a percentage to France to get that money back. Think about it. You going to charge me of my own money? If you as a black man, as a black person, you don't see nothing wrong with that, you are evil. Brothers, listen, you can't be like those children who play in the marketplace. You people, they're destroying you people right in front of your eyes. You playing game. And by the way, this is one country. This is just one. That's why he said France take $500 billion dollars a year out of these countries. So you know what that's saying? The whole welfare system, the whole French economy was based on the continent of Africa.
+*[[40:00](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=2400s)]* Put what is 85% GDP of Burkina Faso. 27.63 billion. Now I want you to think about this. Let's say the whole GDP was $20 billion. 27 billion go to France bank. Guess what? If Burkina Faso want that 27 billion back, they have to pay a percentage to France to get that money back. Think about it. You going to charge me of my own money? If you as a black man, as a black person, you don't see nothing wrong with that, you are evil. Brothers, listen, you can't be like those children who play in the marketplace. You people, they're destroying you people right in front of your eyes. You playing game. And by the way, this is one country. This is just one. That's why he said France take $500 billion dollars a year out of these countries. So you know what that's saying? The whole welfare system, the whole French economy was based on the continent of Africa.
 
-*[[42:51](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=2571s)]* **In The News: The same clip: "They forced them to give them first right, French companies the first right of refusal for every public or private contract." "No economic sovereignty, no food sovereignty, no power sovereignty."** — So you're a child basically. You're a kid. France is your daddy. You're a kid.
+*[[42:57](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=2577s)]* **In The News: The same clip: "They forced them to give them first right, French companies the first right of refusal for every public or private contract." "No economic sovereignty, no food sovereignty, no power sovereignty."** — So you're a child basically. You're a kid. France is your daddy. You're a kid.
 
-**[Jeremiah 22:13](/bible/jeremiah/22#v13)**  *[[43:58](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=2638s)]*
+**[Jeremiah 22:13](/bible/jeremiah/22#v13)**  *[[44:18](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=2658s)]*
 
 > <sup>[13](/bible/jeremiah/22#v13)</sup> Woe unto him that buildeth his house by unrighteousness, and his chambers by wrong; that useth his neighbour’s service without wages, and giveth him not for his work;
 
@@ -100,14 +100,14 @@ tags: ["IUIC in the ClassRoom", "war"]
 - that useth his neighbour's service without wages, and giveth him not for his work: Listen, today they said African-American is lazy, but when African-American was picking up cotton they was not lazy. It was free labor. Today they got to pay them; oh, all of a sudden now they're lazy. But when they have chain, when they was working from sun up to sun down. And some of our people so stupid they believe their propaganda. Now you got Haitian talk about, oh yeah, they're lazy. You got Jamaica talk about, oh, they're lazy. How they build this freaking country. How they lazy? They build this place. The so-called African-American build America. How the hell all of a sudden today they're lazy? That make no damn sense. No, they're not lazy. Their eyes is open now. Now they can see through the bull crap. Because now MAGA said, we vote for Donald Trump to deport the northern kingdom, because we thought the African-American was going to go in the field and picking up this. You got us up.
 
 
-**[Isaiah 13:11](/bible/isaiah/13#v11)**  *[[46:53](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=2813s)]*
+**[Isaiah 13:11](/bible/isaiah/13#v11)**  *[[47:04](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=2824s)]*
 
 > <sup>[11](/bible/isaiah/13#v11)</sup> And I will punish the world for their evil, and the wicked for their iniquity; and I will cause the arrogancy of the proud to cease, and will lay low the haughtiness of the terrible.
 
 
 <div class="reading">
 
-Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=2813s)]*
+Reading from On-screen post: France's colonial tax on Africa  *[[47:42](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=2862s)]*
 
 > France alone earns about 400 to 500 billion dollars annually as colonial tax from 14 former colonial countries in Africa. These countries are Benin, Burkina Faso,
 
@@ -149,7 +149,7 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - for all these things must come to pass: Christ said all these things must come to pass. You know what the problem is with y'all? That's the problem with the negro in America today. Not only here, all over.
 
 
-**[Wisdom of Solomon 18:7-8](/bible/wisdom-of-solomon/18#v7)**  *[[54:13](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=3253s)]*
+**[Wisdom of Solomon 18:7-8](/bible/wisdom-of-solomon/18#v7)**  *[[54:34](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=3274s)]*
 
 > <sup>[7](/bible/wisdom-of-solomon/18#v7)</sup> So of thy people was accepted both the salvation of the righteous, and destruction of the enemies.
 
@@ -162,7 +162,7 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - For wherewith thou didst punish our adversaries, by the same thou didst glorify us, whom thou hadst called: So you actually think God bring judgment against his own people, they are the nations going to get away? Oh, you crazy. You lost your mind.
 
 
-**[Matthew 24:6-7](/bible/matthew/24#v6)**  *[[56:31](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=3391s)]*
+**[Matthew 24:6-7](/bible/matthew/24#v6)**  *[[56:41](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=3401s)]*
 
 > <sup>[6](/bible/matthew/24#v6)</sup> And ye shall hear of wars and rumours of wars: see that ye be not troubled: for all these things must come to pass, but the end is not yet.
 
@@ -175,7 +175,7 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - and kingdom against kingdom: America against Iran, Israel against Iran. You're going to see war all over. And brothers, listen, you want peace? No. The white men don't have no peace in them. The white men spirit is always destruction. And he can't change. Listen, if you ever want peace on the earth, the white man got to go. Until that you will never see peace on the earth. So don't look for peace. I'm telling you that right now. Do you really really want peace? I don't think you do. Because if you really want peace, Masa got to go. Do you really really want to get rid of Masa? Cuz some of you married to Masa. Because if you want peace in your life, you got to get will of Masa and you got to accept it.
 
 
-**[Psalms 58:10-11](/bible/psalms/58#v10)**  *[[59:06](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=3546s)]*
+**[Psalms 58:10-11](/bible/psalms/58#v10)**  *[[59:17](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=3557s)]*
 
 > <sup>[10](/bible/psalms/58#v10)</sup> The righteous shall rejoice when he seeth the vengeance: he shall wash his feet in the blood of the wicked.
 >
@@ -186,24 +186,24 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 
 *[[59:44](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=3584s)]* **In The News: Number 9, "who financed these wars": the UAE funding the RSF in Sudan and Ethiopia during the Tigray genocide** — UAE is the one who financed them. So some of you think the Arab love you. Some of you say, I'm a Muslim. You ain't no damn Muslim. go sit down somewhere with a bow tie. You got a bow tie talking about, I'm a Muslim. No. Those Arabs hate your guts. Like if you're a black Muslim, they do not respect you just because you're a Muslim. They look at you as you're beneath them. You're a good little puppy. You're subjugated. They subdued you. That's why you follow our religion.
 
-*[[1:01:17](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=3677s)]* **In The News: Number 13: "Ethiopia just declared war on Eritrea."** — I'm showing you there is war all over the world. War you not even think about. Ethiopia declared war on Eritrea. If you want to watch the whole thing, you go watch the whole thing.
+*[[1:01:49](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=3709s)]* **In The News: Number 13: "Ethiopia just declared war on Eritrea."** — I'm showing you there is war all over the world. War you not even think about. Ethiopia declared war on Eritrea. If you want to watch the whole thing, you go watch the whole thing.
 
-*[[1:02:05](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=3725s)]* **In The News: Number 12, on the war in Sudan: "There's two factions fighting in Sudan. One is called the RSF."** — So now you know why I'm showing you this thing. Remember earlier we seen how France took 500 billion dollar out of Africa. Now those places, they got something over there they called terrorism. Who do you think finds those terrorists? I want you to think. They put these terrorists in place so they can rob the country. They put those puppet government. Once a puppet rise up, you see how Ibrahim Traoré rise up, you know how many times they try to kill him? Why do you think they try to kill him? Because he's on their way of them getting 30 something billion dollars out of Burkina Faso. That's why they tried to kill him. Because Ibrahim said no, the resource for the people that was born here. If you want, we can sell it to you, but you're not going to come here, took our resource while our children cannot eat, our children have nothing to wear, no place to sleep. And you got some of these African government who hate themselves, who hate the people so much, they allow it to happen. Ibrahim Traoré, man, listen, I love this guy. I pray Most High God put his protection around this man.
+*[[1:02:13](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=3733s)]* **In The News: Number 12, on the war in Sudan: "There's two factions fighting in Sudan. One is called the RSF."** — So now you know why I'm showing you this thing. Remember earlier we seen how France took 500 billion dollar out of Africa. Now those places, they got something over there they called terrorism. Who do you think finds those terrorists? I want you to think. They put these terrorists in place so they can rob the country. They put those puppet government. Once a puppet rise up, you see how Ibrahim Traoré rise up, you know how many times they try to kill him? Why do you think they try to kill him? Because he's on their way of them getting 30 something billion dollars out of Burkina Faso. That's why they tried to kill him. Because Ibrahim said no, the resource for the people that was born here. If you want, we can sell it to you, but you're not going to come here, took our resource while our children cannot eat, our children have nothing to wear, no place to sleep. And you got some of these African government who hate themselves, who hate the people so much, they allow it to happen. Ibrahim Traoré, man, listen, I love this guy. I pray Most High God put his protection around this man.
 
-*[[1:02:05](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=3725s)]* Ethiopia, the war in Sudan. They don't put these in our algorithm. So, in America, you in a bubble. You don't know if you're not searching it out yourself or have independent media. They're not putting it in your algorithm. So you're just clueless. You think the world is all hunky dory. Nothing's going on in the earth.
+*[[1:02:15](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=3735s)]* Ethiopia, the war in Sudan. They don't put these in our algorithm. So, in America, you in a bubble. You don't know if you're not searching it out yourself or have independent media. They're not putting it in your algorithm. So you're just clueless. You think the world is all hunky dory. Nothing's going on in the earth.
 
 *[[1:05:39](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=3939s)]* **In The News: Number 8, a sister on Dubai: "that glow is paid for with Sudanese gold and migrant sweat," and Sudan's case against the UAE at the International Court of Justice** — Those are the things that you don't see in the media. Those are the thing nobody talk about.
 
-*[[1:07:16](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=4036s)]* **In The News: Number 7: "The reason we have a thousand military bases is not for military power. They're lily pads for smuggling ... War is a profit center."** — This is Esau talking about Esau. Some of you look surprised. I'm not.
+*[[1:07:33](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=4053s)]* **In The News: Number 7: "The reason we have a thousand military bases is not for military power. They're lily pads for smuggling ... War is a profit center."** — This is Esau talking about Esau. Some of you look surprised. I'm not.
 
-**[Amos 3:7](/bible/amos/3#v7)**  *[[1:08:16](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=4096s)]*
+**[Amos 3:7](/bible/amos/3#v7)**  *[[1:09:01](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=4141s)]*
 
 > <sup>[7](/bible/amos/3#v7)</sup> Surely the Lord God will do nothing, but he revealeth his secret unto his servants the prophets.
 
 - Surely the Lord God will do nothing, but he revealeth his secret unto his servants the prophets: So God don't do nothing until he reveal it to us, the prophets. Our job, brothers, is to remind our people, to prepare our people for what's coming. That's the job of a prophet. That's the job of a leaders. That's the job of apostle. That's us. That's our job. Our job is not to convince nobody. Prepare the people for what's coming. Our job is to go out there, tell them exactly what God tell them. Not your own word: scripture said.
 
 
-**[Joel 3:1-2](/bible/joel/3#v1)**  *[[1:10:05](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=4205s)]*
+**[Joel 3:1-2](/bible/joel/3#v1)**  *[[1:10:08](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=4208s)]*
 
 > <sup>[1](/bible/joel/3#v1)</sup> For, behold, in those days, and in that time, when I shall bring again the captivity of Judah and Jerusalem,
 
@@ -220,7 +220,7 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - and parted my land: You are that kid in the marketplace.
 
 
-**[Isaiah 42:13-14](/bible/isaiah/42#v13)**  *[[1:13:58](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=4438s)]*
+**[Isaiah 42:13-14](/bible/isaiah/42#v13)**  *[[1:14:09](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=4449s)]*
 
 > <sup>[13](/bible/isaiah/42#v13)</sup> The Lord shall go forth as a mighty man, he shall stir up jealousy like a man of war: he shall cry, yea, roar; he shall prevail against his enemies.
 
@@ -235,7 +235,7 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - I will destroy and devour at once: God say he's going to destroy, devour at once. So brothers, don't pray for what's coming. Pray for worse. Always pray for the destruction of your enemies. And when I say your enemies, I'm not talking about your brothers and sisters that sitting next to you. I'm talking about your real enemies. Your enemies that continue murdering your people, but delight and try to convince you that's not what happening. You people that's going around the world destabilize, and they'll try to tell you that's not what happening. I saw some of our people so stupid, they went to social media repeating the same thing the white men say. That's how stupid some of us are. Look at what's going in Haiti right now. You know how many billion of dollars France took out of Haiti? That could have helped the people. Those gangs, they're financing those gangs behind the scene. But they're telling you it's a country. And you got some of our people so stupid, they believe that. Oh, go back to your country. Oh, deported them.
 
 
-**[Jeremiah 25:30-31](/bible/jeremiah/25#v30)**  *[[1:19:37](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=4777s)]*
+**[Jeremiah 25:30-31](/bible/jeremiah/25#v30)**  *[[1:19:58](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=4798s)]*
 
 > <sup>[30](/bible/jeremiah/25#v30)</sup> Therefore prophesy thou against them all these words, and say unto them, The Lord shall roar from on high, and utter his voice from his holy habitation; he shall mightily roar upon his habitation; he shall give a shout, as they that tread the grapes, against all the inhabitants of the earth.
 
@@ -246,7 +246,7 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - he will give them that are wicked to the sword, saith the LORD: He's going to kill all these nations. That's what he's talking about.
 
 
-**[Zephaniah 3:8](/bible/zephaniah/3#v8)**  *[[1:20:37](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=4837s)]*
+**[Zephaniah 3:8](/bible/zephaniah/3#v8)**  *[[1:20:58](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=4858s)]*
 
 > <sup>[8](/bible/zephaniah/3#v8)</sup> Therefore wait ye upon me, saith the Lord, until the day that I rise up to the prey: for my determination is to gather the nations, that I may assemble the kingdoms, to pour upon them mine indignation, even all my fierce anger: for all the earth shall be devoured with the fire of my jealousy.
 
@@ -255,7 +255,7 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - for my determination is to gather the nations: Let's go back to the valley of Jehoshaphat. That's what that is talking about. My determination is to gather all the nations. That's back to the valley of Jehoshaphat, where he's going to bring judgment to all the nations.
 
 
-**[Nahum 1:2-3](/bible/nahum/1#v2)**  *[[1:21:27](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=4887s)]*
+**[Nahum 1:2-3](/bible/nahum/1#v2)**  *[[1:22:04](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=4924s)]*
 
 > <sup>[2](/bible/nahum/1#v2)</sup> God is jealous, and the Lord revengeth; the Lord revengeth, and is furious; the Lord will take vengeance on his adversaries, and he reserveth wrath for his enemies.
 
@@ -272,14 +272,14 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - and will not at all acquit the wicked: You know why he say will not acquit the wicked? The wicked is not going to get away. Some of you is going to perish with the wicked, cuz some of you are wicked too. Some of you going to die with them, cuz some of you love the enemy. You love them so much you lay down with them. You married them. That's how much you love them. And they continue killing your people. You pretend you don't see it.
 
 
-**[Psalms 7:11-12](/bible/psalms/7#v11)**  *[[1:23:13](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=4993s)]*
+**[Psalms 7:11-12](/bible/psalms/7#v11)**  *[[1:23:37](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5017s)]*
 
 > <sup>[11](/bible/psalms/7#v11)</sup> God judgeth the righteous, and God is angry with the wicked every day.
 >
 > <sup>[12](/bible/psalms/7#v12)</sup> If he turn not, he will whet his sword; he hath bent his bow, and made it ready.
 
 
-**[Jeremiah 2:14](/bible/jeremiah/2#v14)**  *[[1:23:13](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=4993s)]*
+**[Jeremiah 2:14](/bible/jeremiah/2#v14)**  *[[1:24:04](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5044s)]*
 
 > <sup>[14](/bible/jeremiah/2#v14)</sup> Is Israel a servant? is he a homeborn slave? why is he spoiled?
 
@@ -288,30 +288,30 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - why is he spoiled?: Why everybody want to rob us? When is going to be enough? Today they say we lazy. But we build everything they have, and we invent. For those of you who don't know, we invented everything they use today. But out of the blue, today we're lazy. We invent everything. We built everything for free. Why everybody want to rob us?
 
 
-*[[1:24:26](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5066s)]* Let's talk about the children in the marketplace. We got everything going on. So, I go over with the war with you. What's going on, right? What Most High is prepared to do, what Most High is about to do, what's everything's going in the world, right? Now, let's talk about the children of the marketplace. I got to put some laugh on this.
+*[[1:24:56](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5096s)]* Let's talk about the children in the marketplace. We got everything going on. So, I go over with the war with you. What's going on, right? What Most High is prepared to do, what Most High is about to do, what's everything's going in the world, right? Now, let's talk about the children of the marketplace. I got to put some laugh on this.
 
-*[[1:25:22](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5122s)]* **In The News: Number 3, "the children of the marketplace": a woman adds up what she costs to take on a date, then a man tears into her** — I'm not going to say nothing, cuz if I say anything, somebody might get offended. I'm just playing the children in the marketplace. You got war going on.
+*[[1:25:19](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5119s)]* **In The News: Number 3, "the children of the marketplace": a woman adds up what she costs to take on a date, then a man tears into her** — I'm not going to say nothing, cuz if I say anything, somebody might get offended. I'm just playing the children in the marketplace. You got war going on.
 
 *[[1:28:17](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5297s)]* **In The News: Number 1, a debate on whether Jesus lived: "Jesus is a mythological figure." "How would you know I'm a historian?"** — When you hear a historian, run. Because what he do is you read a bunch of book by Esau and he think he's smarter than the whole world. Don't even talk to him.
 
-*[[1:29:53](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5393s)]* **In The News: Number 2: "I just don't understand how we as a people historically put so much faith into this thing called God. But yet for 400 years we were in chains."** — Those are the people our people listen to, our people follow. And they're stupid as hell. I'm be honest with you. These people stupid as hell. All they know is count a dollar, make jokes, and they think they're smarter than everybody else. They think they know everything. And they got stupid dumb dumb black people who follow them, who listen to the charge come out of their mouth. Why? Because they got a platform. Because you got a platform, that doesn't mean you know what the hell you talking about. Where these negro study from? Who taught you? Everything you say right now come from the white man.
+*[[1:30:42](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5442s)]* **In The News: Number 2: "I just don't understand how we as a people historically put so much faith into this thing called God. But yet for 400 years we were in chains."** — Those are the people our people listen to, our people follow. And they're stupid as hell. I'm be honest with you. These people stupid as hell. All they know is count a dollar, make jokes, and they think they're smarter than everybody else. They think they know everything. And they got stupid dumb dumb black people who follow them, who listen to the charge come out of their mouth. Why? Because they got a platform. Because you got a platform, that doesn't mean you know what the hell you talking about. Where these negro study from? Who taught you? Everything you say right now come from the white man.
 
-*[[1:32:16](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5536s)]* **In The News: The same clip: "If God and the angels can't protect you in his house all the time, give me some of the time."** — Let's read the scripture for the dumb negro. You see a negro like that thinking he'd never do nothing wrong. He's righteous. He's this. He's that, because he got a couple of dollar in his pocket. Who the hell are you to question God? Who are you? You nothing but a dusty negro. Go somewhere and sit down. Go tell a joke somewhere. You now you question God. Who the hell are you?
+*[[1:32:36](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5556s)]* **In The News: The same clip: "If God and the angels can't protect you in his house all the time, give me some of the time."** — Let's read the scripture for the dumb negro. You see a negro like that thinking he'd never do nothing wrong. He's righteous. He's this. He's that, because he got a couple of dollar in his pocket. Who the hell are you to question God? Who are you? You nothing but a dusty negro. Go somewhere and sit down. Go tell a joke somewhere. You now you question God. Who the hell are you?
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[1:33:07](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5587s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[1:33:29](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5609s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
 - that all these curses shall come upon thee, and overtake thee: That's what God said. God said all these curses. What curse? The curse in the Bible. Slavery was a curse. Yes. People need to repent. You want to see change, negro? How about repent? How about start doing that? But you want to question God. You want to find fault with God, where you're in the midst of evil.
 
 
-*[[1:34:02](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5642s)]* **In The News: Umar Johnson, number 6: "The least thing I can do right now is reclaim my respect by taking his life."** — But listen to what he said. You going to claim another black man life who look just like you because you want respect. But the black man was never the one who oppress you. The black man was never the one to disrespect you. Why you killing your own brothers? He's not the one who oppress you.
+*[[1:34:43](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5683s)]* **In The News: Umar Johnson, number 6: "The least thing I can do right now is reclaim my respect by taking his life."** — But listen to what he said. You going to claim another black man life who look just like you because you want respect. But the black man was never the one who oppress you. The black man was never the one to disrespect you. Why you killing your own brothers? He's not the one who oppress you.
 
-*[[1:35:00](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5700s)]* **In The News: Umar Johnson: "For a lot of black men, the only power they feel that they can ever exercise is the power they use to take a life from another black man."** — That's what you call a coward. That's a coward.
+*[[1:35:35](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5735s)]* **In The News: Umar Johnson: "For a lot of black men, the only power they feel that they can ever exercise is the power they use to take a life from another black man."** — That's what you call a coward. That's a coward.
 
-*[[1:35:47](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5747s)]* **In The News: Umar Johnson: "We rarely, if ever, accidentally kill white folks ... If a white person comes down the street in the middle of a driveby, we stop shooting till they get through safe passage and then we'll start shooting again."** — Black-on-black crime is not uncontrolled rage, because we always blame it as they cannot control themselves. No, he said that's not true, they can. Think about it, what he's saying: if it was uncontrolled rage, you would go and kill the white men too. So when it come to the white men, you're not going to kill them. But in reality the white man is the one who actually oppress you. But when it come to him though, you know how to control yourself. But when it come to your brothers, you want to use uncontrolled rage. But the man that's actually really rob you, make sure you homeless, you don't have nothing to eat, you can control your rage when it come to him though. You are a coward. That's what you are.
+*[[1:36:18](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5778s)]* **In The News: Umar Johnson: "We rarely, if ever, accidentally kill white folks ... If a white person comes down the street in the middle of a driveby, we stop shooting till they get through safe passage and then we'll start shooting again."** — Black-on-black crime is not uncontrolled rage, because we always blame it as they cannot control themselves. No, he said that's not true, they can. Think about it, what he's saying: if it was uncontrolled rage, you would go and kill the white men too. So when it come to the white men, you're not going to kill them. But in reality the white man is the one who actually oppress you. But when it come to him though, you know how to control yourself. But when it come to your brothers, you want to use uncontrolled rage. But the man that's actually really rob you, make sure you homeless, you don't have nothing to eat, you can control your rage when it come to him though. You are a coward. That's what you are.
 
-**[James 4:1-3](/bible/james/4#v1)**  *[[1:38:28](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5908s)]*
+**[James 4:1-3](/bible/james/4#v1)**  *[[1:38:53](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5933s)]*
 
 > <sup>[1](/bible/james/4#v1)</sup> From whence come wars and fightings among you? come they not hence, even of your lusts that war in your members?
 
@@ -330,14 +330,14 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - that ye may consume it upon your lusts: Upon your lust.
 
 
-*[[1:39:26](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=5966s)]* **In The News: Number 5, "the children in the marketplace": "It is black women who won every single one of those races in Georgia for the Democrats."** — This happened two weeks ago. I forgot to talk about this. I actually have a class about this.
+*[[1:40:01](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=6001s)]* **In The News: Number 5, "the children in the marketplace": "It is black women who won every single one of those races in Georgia for the Democrats."** — This happened two weeks ago. I forgot to talk about this. I actually have a class about this.
 
-**[Isaiah 3:4](/bible/isaiah/3#v4)**  *[[1:41:08](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=6068s)]*
+**[Isaiah 3:4](/bible/isaiah/3#v4)**  *[[1:41:11](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=6071s)]*
 
 > <sup>[4](/bible/isaiah/3#v4)</sup> And I will give children to be their princes, and babes shall rule over them.
 
 
-**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[1:41:08](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=6068s)]*
+**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[1:41:19](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=6079s)]*
 
 > <sup>[12](/bible/isaiah/3#v12)</sup> As for my people, children are their oppressors, and women rule over them. O my people, they which lead thee cause thee to err, and destroy the way of thy paths.
 
@@ -346,9 +346,9 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - and women rule over them: Women rule over them.
 
 
-*[[1:42:07](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=6127s)]* I'm going to prophesy what's about to happen. If you pay attention to politics like I do, because I pay attention to a lot of stuff. Politics is one of the thing I pay attention to. If you've been paying attention for the past couple of years, when you look at the so-called Republican party, they portray it as the worst party that's ever exist. Hey, by the way, I'm not Republican. I'm not Democrat. I'm just showing you something. I'm just prophesying to you what's about to happen. With Donald Trump coming in office, there's actually make it worse. Racism is very expensive. People become millionaires by being racist. Donald Trump proved that. This election that just passed, 88% of the so-called black woman vote Democrat in office. If you look at every place where power change, a state like Texas have not have a Democrat governor for over 30 years. Now you become a Democrat. Now you come to Georgia. Georgia for the first time in history have a Democrat woman governor. That's never happened before in history. Keep in mind, Georgia is south. Now, everybody always look at, especially black people, I'm talking to black people, always look at the Republican party as the most evil. What God is about to show you: God is about to prove to black people that Democrat is more evil than Republican. Mark my word. The Democrat is going to be worse than Republican. I'm not for Republican either. We as Israelite, we don't vote. If they drop you in the middle of a snake pit, good luck find which one is Democrat, which one is Republican. Good luck, my brother. Don't let nobody fool you. They're the same snake.
+*[[1:42:02](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=6122s)]* I'm going to prophesy what's about to happen. If you pay attention to politics like I do, because I pay attention to a lot of stuff. Politics is one of the thing I pay attention to. If you've been paying attention for the past couple of years, when you look at the so-called Republican party, they portray it as the worst party that's ever exist. Hey, by the way, I'm not Republican. I'm not Democrat. I'm just showing you something. I'm just prophesying to you what's about to happen. With Donald Trump coming in office, there's actually make it worse. Racism is very expensive. People become millionaires by being racist. Donald Trump proved that. This election that just passed, 88% of the so-called black woman vote Democrat in office. If you look at every place where power change, a state like Texas have not have a Democrat governor for over 30 years. Now you become a Democrat. Now you come to Georgia. Georgia for the first time in history have a Democrat woman governor. That's never happened before in history. Keep in mind, Georgia is south. Now, everybody always look at, especially black people, I'm talking to black people, always look at the Republican party as the most evil. What God is about to show you: God is about to prove to black people that Democrat is more evil than Republican. Mark my word. The Democrat is going to be worse than Republican. I'm not for Republican either. We as Israelite, we don't vote. If they drop you in the middle of a snake pit, good luck find which one is Democrat, which one is Republican. Good luck, my brother. Don't let nobody fool you. They're the same snake.
 
-**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[1:46:23](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=6383s)]*
+**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[1:47:18](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=6438s)]*
 
 > <sup>[12](/bible/isaiah/3#v12)</sup> As for my people, children are their oppressors, and women rule over them. O my people, they which lead thee cause thee to err, and destroy the way of thy paths.
 
@@ -357,7 +357,7 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - and women rule over them: Women rule over them. And brothers, what I'm about to say right now, some sisters might hear what I'm about to say. Woman cannot rule a damn thing. Woman was not create to be in no power and no powerful position. What you going to see with America: America have a lot of powerful women. And guess what? That's going to be one of downfall of America. My word. I'm telling you. Women cannot rule a damn thing. Why? Because God never put women in place to rule a damn thing. Everything they touch, they're going to it up. You can hate me, you can love me, but I'm telling you the truth. Nothing but the damn truth. Watch what about to happen.
 
 
-**[Genesis 2:21-22](/bible/genesis/2#v21)**  *[[1:49:27](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=6567s)]*
+**[Genesis 2:21-22](/bible/genesis/2#v21)**  *[[1:49:55](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=6595s)]*
 
 > <sup>[21](/bible/genesis/2#v21)</sup> And the Lord God caused a deep sleep to fall upon Adam, and he slept: and he took one of his ribs, and closed up the flesh instead thereof;
 
@@ -370,7 +370,7 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - and brought her unto the man: This is the reason I said God never give the woman power to run nothing from your marriage. The other day I heard a sister said, women, stop leaving your parents' house. Stop without the independent crap. Stay in your parent house until your marriage. That's the best I ever heard anybody say in the world. Wait. Be patient. Oh, I'm grown. Oh, you grown going to turn you to a baby mama. Because I'm tell you right now, there is a lot of no good nigos out here, nigos going to play game with you. This is why I said, sisters, you cannot make no decision. God was the father of Eve right there. So he said, you know what? I'm going to give you a husband. He bring her to Adam. That's what God did. So I don't want to hear, I'm mad. You want to get mad? Send God a damn email. Don't get mad at me.
 
 
-**[2 Corinthians 10:2-6](/bible/2-corinthians/10#v2)**  *[[1:57:12](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=7032s)]*
+**[2 Corinthians 10:2-6](/bible/2-corinthians/10#v2)**  *[[1:57:17](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=7037s)]*
 
 > <sup>[2](/bible/2-corinthians/10#v2)</sup> But I beseech you, that I may not be bold when I am present with that confidence, wherewith I think to be bold against some, which think of us as if we walked according to the flesh.
 >
@@ -397,7 +397,7 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - And having in a readiness to revenge all disobedience: You cannot have readiness to revenge if you don't study.
 
 
-**[Ephesians 6:10-13](/bible/ephesians/6#v10)**  *[[2:00:40](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=7240s)]*
+**[Ephesians 6:10-13](/bible/ephesians/6#v10)**  *[[2:00:56](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=7256s)]*
 
 > <sup>[10](/bible/ephesians/6#v10)</sup> Finally, my brethren, be strong in the Lord, and in the power of his might.
 >
@@ -418,13 +418,13 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - that ye may be able to withstand in the evil day: Listen, brothers. You know the evil talking about? He's talking about Jacob trouble. I think a lot of us miscalculate how bad it's going to get. That's why a lot of us is still playing game. Some of you are so comfortable, I really truly believe that you are underestimate how bad it's going to get. Because some of you have what you call the easy life. Some of you are very, very comfortable. And let me tell you this: we up here, we travel to many places and we see many things you will not believe. And sometime I got to ask myself how these people survive. But I also have to remind myself there is a God.
 
 
-*[[2:04:13](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=7453s)]* **The biggest consumers** — We are the consumer of the earth. We consume so many things, man. I'm going to give you an example of consume. Some of you got shoes you wear one time for the whole year. Some of you got clothes with sticker on them right now as I'm speaking. Passover: they're going to come to you, brothers, because you're the husband: I got nothing to wear. A closet full of clothes. And guess what? Last year you bought her a shoe she wear only at Passover. That shoe still in the closet right now, but she want you to buy her a new one to wear for the next Passover that's coming. That ain't going to work. Your guys are the biggest consumers.
+*[[2:04:30](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=7470s)]* **The biggest consumers** — We are the consumer of the earth. We consume so many things, man. I'm going to give you an example of consume. Some of you got shoes you wear one time for the whole year. Some of you got clothes with sticker on them right now as I'm speaking. Passover: they're going to come to you, brothers, because you're the husband: I got nothing to wear. A closet full of clothes. And guess what? Last year you bought her a shoe she wear only at Passover. That shoe still in the closet right now, but she want you to buy her a new one to wear for the next Passover that's coming. That ain't going to work. Your guys are the biggest consumers.
 
-*[[2:05:21](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=7521s)]* I want you to Google America GDP, and I want you to Google India GDP. That's America: 33 trillion. India: 4 trillion. I want you to Google India population and America population. India population, 1.4 billion people. America population, 343 millions. I want you to think about what I just showed you. I want you to Google how much money black people in America spend on makeup a year: 16.2 billion dollars. Just in America. Listen, I'm showing you how we are crazy. Yes. For those of you who don't know, yes, black people is crazy. And we never seek help. Every single one of us should be on a couch. But we know our couch is the Bible. With Israelite, our couch is the Bible. Our therapy is the Bible. How much money we spend a year on apparel? $32.8 billion. That evil Christmas that's coming: 90 to $120 billion. How much money black people spend on sneakers a year? $70 billion. You cannot tell me we're not crazy.
+*[[2:05:59](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=7559s)]* I want you to Google America GDP, and I want you to Google India GDP. That's America: 33 trillion. India: 4 trillion. I want you to Google India population and America population. India population, 1.4 billion people. America population, 343 millions. I want you to think about what I just showed you. I want you to Google how much money black people in America spend on makeup a year: 16.2 billion dollars. Just in America. Listen, I'm showing you how we are crazy. Yes. For those of you who don't know, yes, black people is crazy. And we never seek help. Every single one of us should be on a couch. But we know our couch is the Bible. With Israelite, our couch is the Bible. Our therapy is the Bible. How much money we spend a year on apparel? $32.8 billion. That evil Christmas that's coming: 90 to $120 billion. How much money black people spend on sneakers a year? $70 billion. You cannot tell me we're not crazy.
 
-*[[2:09:51](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=7791s)]* You know when Christ said we are the children in the marketplace, he's right about that. Christ is 100% right about that. You spend all this money, but you cannot spend $10,000 a year to prepare just in case they want you run out of food. You don't have a pantry with a couple of bags of rice, a couple of bags of beans, a couple of gallon of oil just in case everything shut down. But you spent $70 billion on sneakers alone. We are crazy children in the marketplace. That's you. Just in case you didn't know, I just proved to you Christ is 100% right. Where did you get all this money from? This is the same negro we say give four quarters for the pantry. He go, I don't have it. And then after Sabbath, he went to the liquor store, buy a $50 bottle. Some of you are sick in the head. I'm showing you how sick we are in the head. Some of you are children. That's why I'm showing you. We are children. When Christ call us children, he's 100% right. We are sick.
+*[[2:10:41](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=7841s)]* You know when Christ said we are the children in the marketplace, he's right about that. Christ is 100% right about that. You spend all this money, but you cannot spend $10,000 a year to prepare just in case they want you run out of food. You don't have a pantry with a couple of bags of rice, a couple of bags of beans, a couple of gallon of oil just in case everything shut down. But you spent $70 billion on sneakers alone. We are crazy children in the marketplace. That's you. Just in case you didn't know, I just proved to you Christ is 100% right. Where did you get all this money from? This is the same negro we say give four quarters for the pantry. He go, I don't have it. And then after Sabbath, he went to the liquor store, buy a $50 bottle. Some of you are sick in the head. I'm showing you how sick we are in the head. Some of you are children. That's why I'm showing you. We are children. When Christ call us children, he's 100% right. We are sick.
 
-**[Ephesians 6:13-16](/bible/ephesians/6#v13)**  *[[2:13:16](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=7996s)]*
+**[Ephesians 6:13-16](/bible/ephesians/6#v13)**  *[[2:13:59](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=8039s)]*
 
 > <sup>[13](/bible/ephesians/6#v13)</sup> Wherefore take unto you the whole armour of God, that ye may be able to withstand in the evil day, and having done all, to stand.
 >
@@ -461,7 +461,7 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
     You know, sometime you have to put brothers to shame so they can get off the butt and do what they're supposed to be doing. Some of these brothers, Most High have to put his foot on the behind for them to get up and do what Most High called him to do. I'm telling you, some of you are playing game. You are the leaders. I'm talking to y'all. I'm not even talking to the sister. If you don't travel: travel give you experience. That's what travel do. Again, Israel is not only in America. You hear that? Much experience will declare wisdom. Brothers, get your mind right. Get yourself together. You are what you call a local prophet.
 
 
-**[Ephesians 6:16-17](/bible/ephesians/6#v16)**  *[[2:17:19](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=8239s)]*
+**[Ephesians 6:16-17](/bible/ephesians/6#v16)**  *[[2:17:48](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=8268s)]*
 
 > <sup>[16](/bible/ephesians/6#v16)</sup> Above all, taking the shield of faith, wherewith ye shall be able to quench all the fiery darts of the wicked.
 >
@@ -472,7 +472,7 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - which is the word of God: Which is the word of God.
 
 
-**[2 Timothy 2:3-4](/bible/2-timothy/2#v3)**  *[[2:18:14](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=8294s)]*
+**[2 Timothy 2:3-4](/bible/2-timothy/2#v3)**  *[[2:18:31](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=8311s)]*
 
 > <sup>[3](/bible/2-timothy/2#v3)</sup> Thou therefore endure hardness, as a good soldier of Jesus Christ.
 
@@ -487,7 +487,7 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - that he may please him who hath chosen him to be a soldier: You hear that? We've been chose to be a soldier. You've been chose to come here. Because you've been chosen by Most High. Some of you do not understand what that mean, to been chosen. You been chose out of a thousand. He chose you. So there is something about you, you don't even know. So now you look at yourself in the mirror, you say, oh, I'm a nobody. No. You here because you are somebody. That's the only reason you sit here. But Most High God know who you are. Stick around. Today might not be the day, but stick around.
 
 
-**[1 Corinthians 13:11-12](/bible/1-corinthians/13#v11)**  *[[2:19:46](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=8386s)]*
+**[1 Corinthians 13:11-12](/bible/1-corinthians/13#v11)**  *[[2:20:20](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=8420s)]*
 
 > <sup>[11](/bible/1-corinthians/13#v11)</sup> When I was a child, I spake as a child, I understood as a child, I thought as a child: but when I became a man, I put away childish things.
 
@@ -506,7 +506,7 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - now I know in part: Now we know in part.
 
 
-**[1 Corinthians 14:20](/bible/1-corinthians/14#v20)**  *[[2:22:17](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=8537s)]*
+**[1 Corinthians 14:20](/bible/1-corinthians/14#v20)**  *[[2:22:30](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=8550s)]*
 
 > <sup>[20](/bible/1-corinthians/14#v20)</sup> Brethren, be not children in understanding: howbeit in malice be ye children, but in understanding be men.
 
@@ -515,7 +515,7 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - howbeit in malice be ye children, but in understanding be men: What the word malice mean? Hatred. He said in malice be children, but in understanding be a man. Are you a man? Some of you might still be little boys, cuz you definitely not sure what I just asked. We are men. Men do men thing. Men care about their people. Men love their race. Men love their wife, their children. Some of you hate your wives. You're not a man. You're still in a little boy stage. Some of the most stupid thing I heard you guys doing: some of you hate your wife. And because you hate your wife, that mean you also hate your children. And no, you're not going to get the kingdom. I got bad news for you. Don't think you're going to sit here, hate your wife, you're going to get the kingdom. That ain't going to happen. Some of you are still children. You are a little boy in a man body. Some of you are embarrassing to the nation of Israel. And you got to get yourself together, brother. Get your mind right. You are called to be a leader. You didn't call here to be a follower. Stop telling the brother that sit next to you what he want to hear. Tell him the truth about himself, that he can fix himself. Get your mind right before God put you to death. Stop holding grudge. Some of you holding grudge against your own wife that's sleeping in the same bed with you. That mean you don't believe nothing. It's a matter of time before God put you to death. I'm just tell you what the result is going, what's going to happen.
 
 
-**[Ezekiel 33:11](/bible/ezekiel/33#v11)**  *[[2:25:44](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=8744s)]*
+**[Ezekiel 33:11](/bible/ezekiel/33#v11)**  *[[2:26:16](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=8776s)]*
 
 > <sup>[11](/bible/ezekiel/33#v11)</sup> Say unto them, As I live, saith the Lord God, I have no pleasure in the death of the wicked; but that the wicked turn from his way and live: turn ye, turn ye from your evil ways; for why will ye die, O house of Israel?
 
@@ -528,7 +528,7 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - for why will ye die, O house of Israel?: You know, I picked that verse because at the end he's telling you who he's talking to. He's talking to the Israelite. He's not talking to all the nations. He's talking to the Israelite.
 
 
-**[Proverbs 1:20-22](/bible/proverbs/1#v20)**  *[[2:27:26](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=8846s)]*
+**[Proverbs 1:20-22](/bible/proverbs/1#v20)**  *[[2:28:14](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=8894s)]*
 
 > <sup>[20](/bible/proverbs/1#v20)</sup> Wisdom crieth without; she uttereth her voice in the streets:
 >
@@ -541,9 +541,9 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 - How long, ye simple ones, will ye love simplicity?: How long you simple one? How long you going to love simplicity? How long you going to be a simp? How long? How long you going to be in sin? Repent, brother. How long you going to stay in your sin and your filthiness? You got war going on over the earth. People is dying. You're in the middle of adultery. You're in the middle of fornication. What God have to do to show you that if you don't repent, he's going to kill you? Because he show over and over again.
 
 
-*[[2:30:40](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=9040s)]* That young man, yesterday Bishop went to his funeral in New York. Some of you think you're better than him. No, you ain't better than him. Don't think what happened to him cannot happen to you. It's through the mercy of Most High God you're here. We pray for that family. God strengthen them, because listen, nobody want to lose their son. Trust me when I tell you it's a painful thing to lost. You see brothers, our job is to bring hope where there is no hope. Our job is to speak for those who cannot speak for themselves. Our job is to be the voice for the voiceless. Our job is to give the nation hope. Give our people hope. Let me tell you something, brothers. Some of our people, they're hopeless. Some of our people in the brink of collapse. Some of our people in the brink of killing themselves. We are a people of trauma. All of us should have seek help for our trauma, but we never did. I just want to give all praise to Most High for this Bible, for these scriptures. Because listen, without the scriptures, some of us will be crazy right now. Some of us be dead. I know I'd be dead right now without the scriptures. I give all praise to Most High for his son he sent to give me another chance. Listen, man. It's a good day being an Israelite. I don't want to be nowhere else.
+*[[2:30:38](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=9038s)]* That young man, yesterday Bishop went to his funeral in New York. Some of you think you're better than him. No, you ain't better than him. Don't think what happened to him cannot happen to you. It's through the mercy of Most High God you're here. We pray for that family. God strengthen them, because listen, nobody want to lose their son. Trust me when I tell you it's a painful thing to lost. You see brothers, our job is to bring hope where there is no hope. Our job is to speak for those who cannot speak for themselves. Our job is to be the voice for the voiceless. Our job is to give the nation hope. Give our people hope. Let me tell you something, brothers. Some of our people, they're hopeless. Some of our people in the brink of collapse. Some of our people in the brink of killing themselves. We are a people of trauma. All of us should have seek help for our trauma, but we never did. I just want to give all praise to Most High for this Bible, for these scriptures. Because listen, without the scriptures, some of us will be crazy right now. Some of us be dead. I know I'd be dead right now without the scriptures. I give all praise to Most High for his son he sent to give me another chance. Listen, man. It's a good day being an Israelite. I don't want to be nowhere else.
 
-**[Revelation 18:4](/bible/revelation/18#v4)**  *[[2:33:19](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=9199s)]*
+**[Revelation 18:4](/bible/revelation/18#v4)**  *[[2:34:09](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=9249s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
@@ -564,7 +564,7 @@ Reading from On-screen post: France's colonial tax on Africa  *[[46:53](https://
 
 ## In Closing
 
-*[[2:35:29](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=9329s)]* Look out for each other. Love each other. Respect each other, and most of all honor each other, because if you don't, nobody else will. Bishop is next. 12 tribes worldwide. With that I say shalom.
+*[[2:36:18](https://www.youtube.com/watch?v=fQK5Ze1VKCY&t=9378s)]* Look out for each other. Love each other. Respect each other, and most of all honor each other, because if you don't, nobody else will. Bishop is next. 12 tribes worldwide. With that I say shalom.
 
 ---
 

@@ -1,0 +1,1 @@
+- Class notes: the times in 39 notes (late October to December 2026) now land on the caption line where the words are said. Only times changed.

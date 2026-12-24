@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "islam-arabs", "mercy"]
 
 ## Introduction
 
-*[[8:46](https://www.youtube.com/watch?v=1L2IOu7pA84&t=526s)]* The captains did an excellent class. This class is actually motivated by Captain Zakar's lesson he did the other day. And I want you guys to pay close attention to pretty much the video that they're going to play is basically an interview with Lecrae, a popular Christian rapper, and now he's a podcaster. Apparently podcasting is something that's the new trend now. People are podcasting, you know, they get millions of subscribers, they monetize the channel and they make a living pretty much off of YouTube. And so a lot of people are starting to become podcasters now. And so Lecrae decide to have whoever this dude is discuss Israelites. They've seen us, but they cower in fear of us and refuse to have us come on their platforms and explain our ideology. Why have someone who's not of our ideology to explain our ideology? So today's class is entitled Race Matters. We shall be ourselves, because you have Negroes and you have heathens who pretty much work in tandem to push this doctrine, because, honestly, with all due respect, our movement is growing. The movement of the Lord is growing and it's affecting a lot of churchgoers. It's affecting the church itself, and the church is an outpost of white supremacy. Christianity is a religious outpost of white supremacy. And when that outpost is in danger they put the negro out in front to fight against us. They prop up the negro to come along and try to thwart or to attack a movement that is in his best interest, because they want to maintain white supremacist ideology. Because when you examine the Bible and you read about all the biblical figures within the text of the Bible and the people themselves, they will acknowledge that the people of the book were in fact people of color. But then in the same breath of acknowledging that the people of the Bible were brown or black people, they will then flip and say, "Well, yeah, we know they weren't white. But... And once you say "but," whatever you said before it is BS. "But it doesn't matter what color they are. And that's where the problem starts, because when you were going to church before the Israelites were around and the white man had that big old statue of a rock band member on meth on a cross, you had no problem with him, with Nirvana Jesus or Black Sabbath Jesus or whatever rock band you could think of. This hippie right here was no problem to you. But now we say he's a black man, you're like, "Nah. Well, I mean he could have been, but that doesn't matter."
+*[[10:18](https://www.youtube.com/watch?v=1L2IOu7pA84&t=618s)]* The captains did an excellent class. This class is actually motivated by Captain Zakar's lesson he did the other day. And I want you guys to pay close attention to pretty much the video that they're going to play is basically an interview with Lecrae, a popular Christian rapper, and now he's a podcaster. Apparently podcasting is something that's the new trend now. People are podcasting, you know, they get millions of subscribers, they monetize the channel and they make a living pretty much off of YouTube. And so a lot of people are starting to become podcasters now. And so Lecrae decide to have whoever this dude is discuss Israelites. They've seen us, but they cower in fear of us and refuse to have us come on their platforms and explain our ideology. Why have someone who's not of our ideology to explain our ideology? So today's class is entitled Race Matters. We shall be ourselves, because you have Negroes and you have heathens who pretty much work in tandem to push this doctrine, because, honestly, with all due respect, our movement is growing. The movement of the Lord is growing and it's affecting a lot of churchgoers. It's affecting the church itself, and the church is an outpost of white supremacy. Christianity is a religious outpost of white supremacy. And when that outpost is in danger they put the negro out in front to fight against us. They prop up the negro to come along and try to thwart or to attack a movement that is in his best interest, because they want to maintain white supremacist ideology. Because when you examine the Bible and you read about all the biblical figures within the text of the Bible and the people themselves, they will acknowledge that the people of the book were in fact people of color. But then in the same breath of acknowledging that the people of the Bible were brown or black people, they will then flip and say, "Well, yeah, we know they weren't white. But... And once you say "but," whatever you said before it is BS. "But it doesn't matter what color they are. And that's where the problem starts, because when you were going to church before the Israelites were around and the white man had that big old statue of a rock band member on meth on a cross, you had no problem with him, with Nirvana Jesus or Black Sabbath Jesus or whatever rock band you could think of. This hippie right here was no problem to you. But now we say he's a black man, you're like, "Nah. Well, I mean he could have been, but that doesn't matter."
 
 ## Scriptures Opened
 
@@ -30,14 +30,14 @@ tags: ["IUIC in the ClassRoom", "islam-arabs", "mercy"]
 
 *[[16:21](https://www.youtube.com/watch?v=1L2IOu7pA84&t=981s)]* **In The News: Boxing clip he called for of Muhammad Ali dancing on the ropes while his opponent throws punches (a wrong video was put up first)** — Like remember that Muhammad Ali, he was fighting that dude. The dude was throwing his fist and he was throwing his head around and he start doing this and mocking him. That's what y'all do to us when we threw 28. 28. That's what happens to y'all. This right here. This is us. This is you apologists. Nothing works for you.
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[18:31](https://www.youtube.com/watch?v=1L2IOu7pA84&t=1111s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[18:18](https://www.youtube.com/watch?v=1L2IOu7pA84&t=1098s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
 - That all these curses shall come upon thee, and overtake thee: So these are curses that will fall upon us as a consequence of violating the covenant that was based upon a bloodline. The covenant is an ancestral covenant from Abraham all the way down to Jacob. You can't just up and convert into an Israelite and go, "Yeah, I'm a Jew now. I believe in Christ." No, you cannot convert into a race by faith. That in itself is insanity.
 
 
-**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[18:48](https://www.youtube.com/watch?v=1L2IOu7pA84&t=1128s)]*
+**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[20:54](https://www.youtube.com/watch?v=1L2IOu7pA84&t=1254s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "islam-arabs", "mercy"]
 - Thy sons and thy daughters shall be given unto another people: These are not one-time curses. It's not a bake sale, then a yard sale, one time only curses. These are generational curses.
 
 
-**[Deuteronomy 28:41](/bible/deuteronomy/28#v41)**  *[[21:12](https://www.youtube.com/watch?v=1L2IOu7pA84&t=1272s)]*
+**[Deuteronomy 28:41](/bible/deuteronomy/28#v41)**  *[[22:07](https://www.youtube.com/watch?v=1L2IOu7pA84&t=1327s)]*
 
 > <sup>[41](/bible/deuteronomy/28#v41)</sup> Thou shalt beget sons and daughters, but thou shalt not enjoy them; for they shall go into captivity.
 
@@ -55,7 +55,7 @@ tags: ["IUIC in the ClassRoom", "islam-arabs", "mercy"]
 - For they shall go into captivity: That explains verse 32. You see what I just did there? That's how you put the Bible together. The curses of Deut 28 are repetitive and redundant and they tie into each other.
 
 
-**[Deuteronomy 28:45-48](/bible/deuteronomy/28#v45)**  *[[22:54](https://www.youtube.com/watch?v=1L2IOu7pA84&t=1374s)]*
+**[Deuteronomy 28:45-48](/bible/deuteronomy/28#v45)**  *[[23:33](https://www.youtube.com/watch?v=1L2IOu7pA84&t=1413s)]*
 
 > <sup>[45](/bible/deuteronomy/28#v45)</sup> Moreover all these curses shall come upon thee, and shall pursue thee, and overtake thee, till thou be destroyed; because thou hearkenedst not unto the voice of the Lord thy God, to keep his commandments and his statutes which he commanded thee:
 
@@ -84,7 +84,7 @@ tags: ["IUIC in the ClassRoom", "islam-arabs", "mercy"]
 - Until he have destroyed thee: Until you are destroyed. Until he broke you entirely. When the chains come off, the chains are still on in your brain, in your way of thinking, in your mindset, in your ideology, in your thoughts of yourself. The chains are wrong. You are destroyed. You negroes believe that you are some racially ambiguous … that believe in Christ and that just get you the kingdom. Every nation has an identity as who they are, their culture, where they come from. We don't. And that's okay because white Jesus said so. That is destroyed. That is a destruction. That is a psychological destruction fed to us through religion.
 
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[27:49](https://www.youtube.com/watch?v=1L2IOu7pA84&t=1669s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[28:45](https://www.youtube.com/watch?v=1L2IOu7pA84&t=1725s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -103,7 +103,7 @@ tags: ["IUIC in the ClassRoom", "islam-arabs", "mercy"]
 - Even wood and stone: It's ironic how both ideologies will rival each other but teach the same lie to the same people. It don't matter what race or color you are. What matters is you are a child of Abraham or a child of Adam. Both y'all use the same talking points when those questions are posed to you. Well, which part of West Africa am I from? Were only West Africans sold in slavery? Did the slave trade start in Africa first? No, it didn't start in Africa. Did the slave trade start in 1619? No. Started way earlier than that. So, if it started earlier than that, who was being sold before the transatlantic slave trade? Who was being sold before then? That's the question I pose to you apologists, and you dumb negroes that say slaves are not real.
 
 
-**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[35:56](https://www.youtube.com/watch?v=1L2IOu7pA84&t=2156s)]*
+**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[36:47](https://www.youtube.com/watch?v=1L2IOu7pA84&t=2207s)]*
 
 > <sup>[28](/bible/deuteronomy/28#v28)</sup> The Lord shall smite thee with madness, and blindness, and astonishment of heart:
 
@@ -120,7 +120,7 @@ tags: ["IUIC in the ClassRoom", "islam-arabs", "mercy"]
 
 <div class="reading">
 
-Reading from On-screen explanation of Deuteronomy 28:28  *[[38:20](https://www.youtube.com/watch?v=1L2IOu7pA84&t=2300s)]*
+Reading from On-screen explanation of Deuteronomy 28:28  *[[38:47](https://www.youtube.com/watch?v=1L2IOu7pA84&t=2327s)]*
 
 
 
@@ -235,7 +235,7 @@ The hell it ain't. It most certainly is. I'm going to go into that today. It is 
 
 So, when you make your race important, you become an idolater. So now knowing your race and the importance of it is now idolatry. What scripture is that? What scripture says that priding yourself in your race biblically is idolatry?
 
-**[Hosea 1:4-6](/bible/hosea/1#v4)**  *[[53:46](https://www.youtube.com/watch?v=1L2IOu7pA84&t=3226s)]*
+**[Hosea 1:4-6](/bible/hosea/1#v4)**  *[[54:34](https://www.youtube.com/watch?v=1L2IOu7pA84&t=3274s)]*
 
 > <sup>[4](/bible/hosea/1#v4)</sup> And the Lord said unto him, Call his name Jezreel; for yet a little while, and I will avenge the blood of Jezreel upon the house of Jehu, and will cause to cease the kingdom of the house of Israel.
 
@@ -258,7 +258,7 @@ So, when you make your race important, you become an idolater. So now knowing yo
 
 <div class="reading">
 
-Reading from On-screen text on the Assyrian policy of deportation and assimilation  *[[1:00:12](https://www.youtube.com/watch?v=1L2IOu7pA84&t=3612s)]*
+Reading from On-screen text on the Assyrian policy of deportation and assimilation  *[[1:00:17](https://www.youtube.com/watch?v=1L2IOu7pA84&t=3617s)]*
 
 
 
@@ -331,7 +331,7 @@ Reading from On-screen text on the Assyrian policy of deportation and assimilati
 
 <div class="reading">
 
-Reading from "The last walk" (read from a search on air by a man in the class)  *[[1:04:46](https://www.youtube.com/watch?v=1L2IOu7pA84&t=3886s)]*
+Reading from "The last walk" (read from a search on air by a man in the class)  *[[1:05:15](https://www.youtube.com/watch?v=1L2IOu7pA84&t=3915s)]*
 
 > The last walk, often referred to as the last walk before bondage, refers to the final journey captured Africans took on African soil before being forced through the door of no return,
 
@@ -346,7 +346,7 @@ Reading from "The last walk" (read from a search on air by a man in the class)  
 
 <div class="reading">
 
-Reading from On-screen text on the Assyrian policy of deportation and assimilation (continued)  *[[1:05:34](https://www.youtube.com/watch?v=1L2IOu7pA84&t=3934s)]*
+Reading from On-screen text on the Assyrian policy of deportation and assimilation (continued)  *[[1:05:57](https://www.youtube.com/watch?v=1L2IOu7pA84&t=3957s)]*
 
 
 
@@ -427,7 +427,7 @@ Reading from On-screen text on the Assyrian policy of deportation and assimilati
 </div>
 
 
-**[Hosea 1:6-9](/bible/hosea/1#v6)**  *[[1:14:12](https://www.youtube.com/watch?v=1L2IOu7pA84&t=4452s)]*
+**[Hosea 1:6-9](/bible/hosea/1#v6)**  *[[1:14:32](https://www.youtube.com/watch?v=1L2IOu7pA84&t=4472s)]*
 
 > <sup>[6](/bible/hosea/1#v6)</sup> And she conceived again, and bare a daughter. And God said unto him, Call her name Lo–ruhamah: for I will no more have mercy upon the house of Israel; but I will utterly take them away.
 
@@ -456,7 +456,7 @@ Reading from On-screen text on the Assyrian policy of deportation and assimilati
 - For ye are not my people, and I will not be your God: So we became at that point Gentiles.
 
 
-**[Isaiah 65:1](/bible/isaiah/65#v1)**  *[[1:16:23](https://www.youtube.com/watch?v=1L2IOu7pA84&t=4583s)]*
+**[Isaiah 65:1](/bible/isaiah/65#v1)**  *[[1:17:16](https://www.youtube.com/watch?v=1L2IOu7pA84&t=4636s)]*
 
 > <sup>[1](/bible/isaiah/65#v1)</sup> I am sought of them that asked not for me; I am found of them that sought me not: I said, Behold me, behold me, unto a nation that was not called by my name.
 
@@ -465,7 +465,7 @@ Reading from On-screen text on the Assyrian policy of deportation and assimilati
 - I said, Behold me, behold me, unto a nation that was not called by my name: Why not called by his name?
 
 
-**[Isaiah 65:15](/bible/isaiah/65#v15)**  *[[1:17:18](https://www.youtube.com/watch?v=1L2IOu7pA84&t=4638s)]*
+**[Isaiah 65:15](/bible/isaiah/65#v15)**  *[[1:17:32](https://www.youtube.com/watch?v=1L2IOu7pA84&t=4652s)]*
 
 > <sup>[15](/bible/isaiah/65#v15)</sup> And ye shall leave your name for a curse unto my chosen: for the Lord God shall slay thee, and call his servants by another name:
 
@@ -476,7 +476,7 @@ Reading from On-screen text on the Assyrian policy of deportation and assimilati
 - For the Lord God shall slay thee, and call his servants by another name: A name called outside your own, because you will lose your identity. African-American, Haitian, Telionian, Madagascan or Malagasy, Ghanaian, Liberian, Gossa. You have all different kinds of names on you. Dominican, Puerto Rican.
 
 
-**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[1:18:09](https://www.youtube.com/watch?v=1L2IOu7pA84&t=4689s)]*
+**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[1:18:36](https://www.youtube.com/watch?v=1L2IOu7pA84&t=4716s)]*
 
 > <sup>[26](/bible/deuteronomy/32#v26)</sup> I said, I would scatter them into corners, I would make the remembrance of them to cease from among men:
 
@@ -518,7 +518,7 @@ Reading from On-screen text on the Assyrian policy of deportation and assimilati
 - The tabernacles of Edom: So the first ringleader of this conspiracy here is Edom. The so-called white man is the number one nation on God's hit list in this chapter. Edom.
 
 
-**[1 Maccabees 1:7-15](/bible/1-maccabees/1#v7)**  *[[1:25:04](https://www.youtube.com/watch?v=1L2IOu7pA84&t=5104s)]*
+**[1 Maccabees 1:7-15](/bible/1-maccabees/1#v7)**  *[[1:25:36](https://www.youtube.com/watch?v=1L2IOu7pA84&t=5136s)]*
 
 > <sup>[7](/bible/1-maccabees/1#v7)</sup> So Alexander reigned twelve years, and then died.
 
@@ -559,7 +559,7 @@ Reading from On-screen text on the Assyrian policy of deportation and assimilati
 - And were sold to do mischief: And sold out. Were sold to do mischief, cuz they became athletes, made money, became popular, famous, got the women, the Greek women, in the gyms, in the Olympics. That's racial idolatry. They were sold to do mischief. I mean, they got bought off. They're in the country clubs now. THEY GOT WHITE friends now. Their children are married to Israelis now. "I got a white friend now. I made it." Sold to do mischief.
 
 
-**[1 Maccabees 1:41-49](/bible/1-maccabees/1#v41)**  *[[1:29:45](https://www.youtube.com/watch?v=1L2IOu7pA84&t=5385s)]*
+**[1 Maccabees 1:41-49](/bible/1-maccabees/1#v41)**  *[[1:30:06](https://www.youtube.com/watch?v=1L2IOu7pA84&t=5406s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 >
@@ -604,7 +604,7 @@ Reading from On-screen text on the Assyrian policy of deportation and assimilati
 - And change all the ordinances: And change our lives. Become something else entirely.
 
 
-**[2 Maccabees 6:1](/bible/2-maccabees/6#v1)**  *[[1:34:52](https://www.youtube.com/watch?v=1L2IOu7pA84&t=5692s)]*
+**[2 Maccabees 6:1](/bible/2-maccabees/6#v1)**  *[[1:35:23](https://www.youtube.com/watch?v=1L2IOu7pA84&t=5723s)]*
 
 > <sup>[1](/bible/2-maccabees/6#v1)</sup> Not long after this the king sent an old man of Athens to compel the Jews to depart from the laws of their fathers, and not to live after the laws of God:
 
@@ -613,7 +613,7 @@ Reading from On-screen text on the Assyrian policy of deportation and assimilati
 - And not to live after the laws of God: So the same king sent an old man of Athens to force the Jews to depart from the laws of their fathers. So the laws are the laws of our fathers. If you depart from the law of your fathers, what are you doing? You're being removed from what? Your identity. The laws are part of our identity. Once you remove our laws, we're no longer the same people anymore. We become something else.
 
 
-**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[1:35:42](https://www.youtube.com/watch?v=1L2IOu7pA84&t=5742s)]*
+**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[1:36:10](https://www.youtube.com/watch?v=1L2IOu7pA84&t=5770s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient feasts, or to profess himself at all to be a Jew.
 
@@ -622,14 +622,14 @@ Reading from On-screen text on the Assyrian policy of deportation and assimilati
 - Or to profess himself at all to be a Jew: We can no longer be Jews. No longer be Israelites anymore. You are Greeks now. That's who Paul was writing to throughout the whole New Testament, right? Regarding Gentiles and heathen and Greeks and Grecians. He was talking to his own people who underwent this cultural assimilation centuries prior. Cuz the Greeks did the exact same thing that the Assyrians did. It's called Hellenization. Not Assyrianization. Hellenization. That's what it was. They did the exact same thing. So we lost identity not once but many times, through integration, quote unquote, or assimilation. That's how we lost our identity. That's how we became Greeks and Romans and strangers that Paul wrote to. WE WERE LOST. HELL, WE STILL ARE. It ain't changed.
 
 
-**[Sirach 17:11](/bible/sirach/17#v11)**  *[[1:37:36](https://www.youtube.com/watch?v=1L2IOu7pA84&t=5856s)]*
+**[Sirach 17:11](/bible/sirach/17#v11)**  *[[1:37:43](https://www.youtube.com/watch?v=1L2IOu7pA84&t=5863s)]*
 
 > <sup>[11](/bible/sirach/17#v11)</sup> Beside this he gave them knowledge, and the law of life for an heritage.
 
 - And the law of life for an heritage: Gave us the law of what? The law of life for inheritance. For what? Inheritance. The laws of God are our heritage. So if you depart from your laws of your fathers, or the laws of your heritage, what have you lost? Your heritage. What is your heritage?
 
 
-**[Psalms 119:111](/bible/psalms/119#v111)**  *[[1:37:36](https://www.youtube.com/watch?v=1L2IOu7pA84&t=5856s)]*
+**[Psalms 119:111](/bible/psalms/119#v111)**  *[[1:38:18](https://www.youtube.com/watch?v=1L2IOu7pA84&t=5898s)]*
 
 > <sup>[111](/bible/psalms/119#v111)</sup> Thy testimonies have I taken as an heritage for ever: for they are the rejoicing of my heart.
 
@@ -640,7 +640,7 @@ Reading from On-screen text on the Assyrian policy of deportation and assimilati
 
 <div class="reading">
 
-Reading from Definition of heritage (read on screen)  *[[1:38:31](https://www.youtube.com/watch?v=1L2IOu7pA84&t=5911s)]*
+Reading from Definition of heritage (read on screen)  *[[1:38:42](https://www.youtube.com/watch?v=1L2IOu7pA84&t=5922s)]*
 
 > Heritage means something passed down from preceding generations,
 
@@ -713,7 +713,7 @@ Reading from Definition of discontinue (read on screen)  *[[1:42:03](https://www
 - Ye shall keep my sabbaths, and reverence my sanctuary: Now his brother says, when the Israelites in America start feeding, clothing, and sheltering, educating, and employing the black Americans, and you all have hopes and dreams... First and foremost, we're doing that. Number one, we are doing that. We are definitely clothing, feeding, and sheltering our people. We have congregations all throughout Africa where we have definitely sheltered our people, fed them, and if brothers want jobs, we have that. We have programs where we can find brothers jobs and give them jobs. We have entrepreneurs in our organization.
 
 
-**[Deuteronomy 28:36](/bible/deuteronomy/28#v36)**  *[[1:49:21](https://www.youtube.com/watch?v=1L2IOu7pA84&t=6561s)]*
+**[Deuteronomy 28:36](/bible/deuteronomy/28#v36)**  *[[1:49:52](https://www.youtube.com/watch?v=1L2IOu7pA84&t=6592s)]*
 
 > <sup>[36](/bible/deuteronomy/28#v36)</sup> The Lord shall bring thee, and thy king which thou shalt set over thee, unto a nation which neither thou nor thy fathers have known; and there shalt thou serve other gods, wood and stone.
 
@@ -722,7 +722,7 @@ Reading from Definition of discontinue (read on screen)  *[[1:42:03](https://www
 - And there shalt thou serve other gods, wood and stone: Bow down unto it. To bow down. That's the trans-Saharan slave trade.
 
 
-**[Joel 2:27](/bible/joel/2#v27)**  *[[1:50:15](https://www.youtube.com/watch?v=1L2IOu7pA84&t=6615s)]*
+**[Joel 2:27](/bible/joel/2#v27)**  *[[1:50:35](https://www.youtube.com/watch?v=1L2IOu7pA84&t=6635s)]*
 
 > <sup>[27](/bible/joel/2#v27)</sup> And ye shall know that I am in the midst of Israel, and that I am the Lord your God, and none else: and my people shall never be ashamed.
 
@@ -733,7 +733,7 @@ Reading from Definition of discontinue (read on screen)  *[[1:42:03](https://www
 - And my people shall never be ashamed: That's right. We'll not be ashamed. We are God's chosen people.
 
 
-**[Galatians 4:21-26](/bible/galatians/4#v21)**  *[[1:51:38](https://www.youtube.com/watch?v=1L2IOu7pA84&t=6698s)]*
+**[Galatians 4:21-26](/bible/galatians/4#v21)**  *[[1:52:09](https://www.youtube.com/watch?v=1L2IOu7pA84&t=6729s)]*
 
 > <sup>[21](/bible/galatians/4#v21)</sup> Tell me, ye that desire to be under the law, do ye not hear the law?
 >
@@ -762,7 +762,7 @@ Reading from Definition of discontinue (read on screen)  *[[1:42:03](https://www
 - But Jerusalem which is above is free: So, of promise. Free.
 
 
-**[Galatians 4:28-31](/bible/galatians/4#v28)**  *[[1:53:08](https://www.youtube.com/watch?v=1L2IOu7pA84&t=6788s)]*
+**[Galatians 4:28-31](/bible/galatians/4#v28)**  *[[1:53:43](https://www.youtube.com/watch?v=1L2IOu7pA84&t=6823s)]*
 
 > <sup>[28](/bible/galatians/4#v28)</sup> Now we, brethren, as Isaac was, are the children of promise.
 
@@ -789,7 +789,7 @@ Reading from Definition of discontinue (read on screen)  *[[1:42:03](https://www
 - So then, brethren, we are not children of the bondwoman, but of the free: But of the promise.
 
 
-**[Baruch 3:16-23](/bible/baruch/3#v16)**  *[[1:55:27](https://www.youtube.com/watch?v=1L2IOu7pA84&t=6927s)]*
+**[Baruch 3:16-23](/bible/baruch/3#v16)**  *[[1:55:38](https://www.youtube.com/watch?v=1L2IOu7pA84&t=6938s)]*
 
 > <sup>[16](/bible/baruch/3#v16)</sup> Where are the princes of the heathen become, and such as ruled the beasts upon the earth;
 
@@ -832,7 +832,7 @@ Reading from Definition of discontinue (read on screen)  *[[1:42:03](https://www
 - Or remember her paths: Or know our paths.
 
 
-**[Baruch 3:35-37](/bible/baruch/3#v35)**  *[[1:57:22](https://www.youtube.com/watch?v=1L2IOu7pA84&t=7042s)]*
+**[Baruch 3:35-37](/bible/baruch/3#v35)**  *[[1:57:37](https://www.youtube.com/watch?v=1L2IOu7pA84&t=7057s)]*
 
 > <sup>[35](/bible/baruch/3#v35)</sup> This is our God, and there shall none other be accounted of in comparison of him.
 
@@ -847,7 +847,7 @@ Reading from Definition of discontinue (read on screen)  *[[1:42:03](https://www
 - Afterward did he shew himself upon earth, and conversed with men: That's Christ.
 
 
-**[Psalms 83:6-7](/bible/psalms/83#v6)**  *[[1:57:22](https://www.youtube.com/watch?v=1L2IOu7pA84&t=7042s)]*
+**[Psalms 83:6-7](/bible/psalms/83#v6)**  *[[1:58:09](https://www.youtube.com/watch?v=1L2IOu7pA84&t=7089s)]*
 
 > <sup>[6](/bible/psalms/83#v6)</sup> The tabernacles of Edom, and the Ishmaelites; of Moab, and the Hagarenes;
 >
@@ -856,14 +856,14 @@ Reading from Definition of discontinue (read on screen)  *[[1:42:03](https://www
 - Gebal, and Ammon, and Amalek: And who? Amalek. That's the Israelis. The Israelis today. Oppenheimers and so forth. Rothschilds. I'll get heavy on that.
 
 
-**[Psalms 83:12](/bible/psalms/83#v12)**  *[[1:58:13](https://www.youtube.com/watch?v=1L2IOu7pA84&t=7093s)]*
+**[Psalms 83:12](/bible/psalms/83#v12)**  *[[1:58:33](https://www.youtube.com/watch?v=1L2IOu7pA84&t=7113s)]*
 
 > <sup>[12](/bible/psalms/83#v12)</sup> Who said, Let us take to ourselves the houses of God in possession.
 
 - Who said, Let us take to ourselves the houses of God in possession: House of God goes into the people, and their land as well. They said we're going to possess them, and that's eventually going to fail.
 
 
-**[Romans 2:17-24](/bible/romans/2#v17)**  *[[1:58:13](https://www.youtube.com/watch?v=1L2IOu7pA84&t=7093s)]*
+**[Romans 2:17-24](/bible/romans/2#v17)**  *[[1:59:05](https://www.youtube.com/watch?v=1L2IOu7pA84&t=7145s)]*
 
 > <sup>[17](/bible/romans/2#v17)</sup> Behold, thou art called a Jew, and restest in the law, and makest thy boast of God,
 
@@ -898,7 +898,7 @@ Reading from Definition of discontinue (read on screen)  *[[1:42:03](https://www
 > <sup>[24](/bible/romans/2#v24)</sup> For the name of God is blasphemed among the Gentiles through you, as it is written.
 
 
-**[Romans 2:25-29](/bible/romans/2#v25)**  *[[2:00:39](https://www.youtube.com/watch?v=1L2IOu7pA84&t=7239s)]*
+**[Romans 2:25-29](/bible/romans/2#v25)**  *[[2:00:54](https://www.youtube.com/watch?v=1L2IOu7pA84&t=7254s)]*
 
 > <sup>[25](/bible/romans/2#v25)</sup> For circumcision verily profiteth, if thou keep the law: but if thou be a breaker of the law, thy circumcision is made uncircumcision.
 
@@ -965,7 +965,7 @@ Reading from Definition of discontinue (read on screen)  *[[1:42:03](https://www
 - Whose praise is not of men, but of God: So Christ said earlier, you guys seek the praise of men. It's the same thing. Now read the next chapter, because you Christians will focus on 28, 29. "See, it don't matter if you're a Jew." Read the next chapter, where the thought continues.
 
 
-**[Romans 3:1-4](/bible/romans/3#v1)**  *[[2:06:49](https://www.youtube.com/watch?v=1L2IOu7pA84&t=7609s)]*
+**[Romans 3:1-4](/bible/romans/3#v1)**  *[[2:06:53](https://www.youtube.com/watch?v=1L2IOu7pA84&t=7613s)]*
 
 > <sup>[1](/bible/romans/3#v1)</sup> What advantage then hath the Jew? or what profit is there of circumcision?
 
@@ -992,7 +992,7 @@ Reading from Definition of discontinue (read on screen)  *[[1:42:03](https://www
 - That thou mightest be justified in thy sayings: What the Bible says. So the point I wanted was: shall their unbelief make the faith of God without effect? Keep that in mind.
 
 
-**[Romans 9:1-6](/bible/romans/9#v1)**  *[[2:08:30](https://www.youtube.com/watch?v=1L2IOu7pA84&t=7710s)]*
+**[Romans 9:1-6](/bible/romans/9#v1)**  *[[2:09:09](https://www.youtube.com/watch?v=1L2IOu7pA84&t=7749s)]*
 
 > <sup>[1](/bible/romans/9#v1)</sup> I say the truth in Christ, I lie not, my conscience also bearing me witness in the Holy Ghost,
 >
@@ -1043,7 +1043,7 @@ Reading from Definition of discontinue (read on screen)  *[[1:42:03](https://www
 
 <div class="reading">
 
-Reading from Romans 9:3 in the NIV and a second version (read on screen)  *[[2:10:02](https://www.youtube.com/watch?v=1L2IOu7pA84&t=7802s)]*
+Reading from Romans 9:3 in the NIV and a second version (read on screen)  *[[2:10:27](https://www.youtube.com/watch?v=1L2IOu7pA84&t=7827s)]*
 
 
 
@@ -1058,7 +1058,7 @@ Reading from Romans 9:3 in the NIV and a second version (read on screen)  *[[2:1
 </div>
 
 
-**[Sirach 26:19-21](/bible/sirach/26#v19)**  *[[2:13:14](https://www.youtube.com/watch?v=1L2IOu7pA84&t=7994s)]*
+**[Sirach 26:19-21](/bible/sirach/26#v19)**  *[[2:13:24](https://www.youtube.com/watch?v=1L2IOu7pA84&t=8004s)]*
 
 > <sup>[19](/bible/sirach/26#v19)</sup> My son, keep the flower of thine age sound; and give not thy strength to strangers.
 
@@ -1081,7 +1081,7 @@ Reading from Romans 9:3 in the NIV and a second version (read on screen)  *[[2:1
 - Shall be magnified, having the confidence of their good descent: Shall be magnified. Your child will not be confused. "What am I? I don't know. I'm not loved by the white side. I'm not by the black side. I don't know what I am." If your child is right on both sides, they good. If daddy's Ephraim and mommy's Judah, they good. If daddy's Benji and mommy's Simeon, they good. If dad is Judah and mama is, listen, same people. Having the confidence of their good descent. Stick to your own.
 
 
-**[Romans 9:7-8](/bible/romans/9#v7)**  *[[2:14:47](https://www.youtube.com/watch?v=1L2IOu7pA84&t=8087s)]*
+**[Romans 9:7-8](/bible/romans/9#v7)**  *[[2:15:04](https://www.youtube.com/watch?v=1L2IOu7pA84&t=8104s)]*
 
 > <sup>[7](/bible/romans/9#v7)</sup> Neither, because they are the seed of Abraham, are they all children: but, In Isaac shall thy seed be called.
 
@@ -1102,7 +1102,7 @@ Reading from Romans 9:3 in the NIV and a second version (read on screen)  *[[2:1
 - But the children of the promise are counted for the seed: The children of the promise are counted for the seed.
 
 
-**[Genesis 25:1-7](/bible/genesis/25#v1)**  *[[2:16:22](https://www.youtube.com/watch?v=1L2IOu7pA84&t=8182s)]*
+**[Genesis 25:1-7](/bible/genesis/25#v1)**  *[[2:16:50](https://www.youtube.com/watch?v=1L2IOu7pA84&t=8210s)]*
 
 > <sup>[1](/bible/genesis/25#v1)</sup> Then again Abraham took a wife, and her name was Keturah.
 
@@ -1137,7 +1137,7 @@ Reading from Romans 9:3 in the NIV and a second version (read on screen)  *[[2:1
     Let's go back to Romans again. That's the seven children he had. He had eight kids. Seven of them are children of the flesh. Ishmael and Keturah's sons, they were all children of the flesh. The children of the promise are counted for the seed. Why is he saying children? We'll get to that soon. Starting with Isaac.
 
 
-**[Hebrews 11:9](/bible/hebrews/11#v9)**  *[[2:18:57](https://www.youtube.com/watch?v=1L2IOu7pA84&t=8337s)]*
+**[Hebrews 11:9](/bible/hebrews/11#v9)**  *[[2:19:42](https://www.youtube.com/watch?v=1L2IOu7pA84&t=8382s)]*
 
 > <sup>[9](/bible/hebrews/11#v9)</sup> By faith he sojourned in the land of promise, as in a strange country, dwelling in tabernacles with Isaac and Jacob, the heirs with him of the same promise:
 
@@ -1152,7 +1152,7 @@ Reading from Romans 9:3 in the NIV and a second version (read on screen)  *[[2:1
 - The heirs with him of the same promise: So Abraham was around back then. He's just not the focal point of that context. He's not discussed because he is in the focus of the book. It's about Jacob. It's about Isaac. So Abraham is not mentioned, but he was there. He was in the background. He was there. A lot of them were there.
 
 
-**[Romans 9:9-17](/bible/romans/9#v9)**  *[[2:21:33](https://www.youtube.com/watch?v=1L2IOu7pA84&t=8493s)]*
+**[Romans 9:9-17](/bible/romans/9#v9)**  *[[2:22:36](https://www.youtube.com/watch?v=1L2IOu7pA84&t=8556s)]*
 
 > <sup>[9](/bible/romans/9#v9)</sup> For this is the word of promise, At this time will I come, and Sara shall have a son.
 
@@ -1215,7 +1215,7 @@ Reading from Romans 9:3 in the NIV and a second version (read on screen)  *[[2:1
 - Even for this same purpose have I raised thee up: Raised Edom up, who was Pharaoh in this time.
 
 
-**[Wisdom of Solomon 19:1-4](/bible/wisdom-of-solomon/19#v1)**  *[[2:26:30](https://www.youtube.com/watch?v=1L2IOu7pA84&t=8790s)]*
+**[Wisdom of Solomon 19:1-4](/bible/wisdom-of-solomon/19#v1)**  *[[2:26:53](https://www.youtube.com/watch?v=1L2IOu7pA84&t=8813s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/19#v1)</sup> As for the ungodly, wrath came upon them without mercy unto the end: for he knew before what they would do;
 
@@ -1238,7 +1238,7 @@ Reading from Romans 9:3 in the NIV and a second version (read on screen)  *[[2:1
 - Which was wanting to their torments: Which was lacking. God said, "I'm not done with them. Them plagues wasn't enough. I want to destroy them real bad. Chase them. The Lord say, "Yeah, grand opening, grand closing. THAT WAS THEIR DESTINY. For that purpose he raised them up.
 
 
-**[Romans 9:17-22](/bible/romans/9#v17)**  *[[2:27:58](https://www.youtube.com/watch?v=1L2IOu7pA84&t=8878s)]*
+**[Romans 9:17-22](/bible/romans/9#v17)**  *[[2:28:10](https://www.youtube.com/watch?v=1L2IOu7pA84&t=8890s)]*
 
 > <sup>[17](/bible/romans/9#v17)</sup> For the scripture saith unto Pharaoh, Even for this same purpose have I raised thee up, that I might shew my power in thee, and that my name might be declared throughout all the earth.
 
@@ -1287,7 +1287,7 @@ Reading from Romans 9:3 in the NIV and a second version (read on screen)  *[[2:1
     Who are the vessels of wrath fitted for destruction? Upon who? Idumea. EDOM. PEOPLE OF WHAT? MY CURSE. WHO ARE FITTED FOR DESTRUCTION. TO DO WHAT? TO JUDGMENT.
 
 
-**[Romans 9:23-25](/bible/romans/9#v23)**  *[[2:30:53](https://www.youtube.com/watch?v=1L2IOu7pA84&t=9053s)]*
+**[Romans 9:23-25](/bible/romans/9#v23)**  *[[2:31:02](https://www.youtube.com/watch?v=1L2IOu7pA84&t=9062s)]*
 
 > <sup>[23](/bible/romans/9#v23)</sup> And that he might make known the riches of his glory on the vessels of mercy, which he had afore prepared unto glory,
 

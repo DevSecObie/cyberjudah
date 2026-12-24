@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "captivity", "egypt", "heaven-hell", "the-americ
 
 ## Introduction
 
-*[[8:20](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=500s)]* We're going to get right into it, brothers and sisters. Happy Sabbath. Most High and Christ bless you all. You know what, man? I tell you, we got a lot of good spirits in the nation of Israel and our job is to maintain those spirits and keep those spirits in the righteous order. Our job is to maintain the spirits so that we can get the kingdom. That's what our whole job is about. Tonight's subject is preparing for the influx. Setting the house of God in order. Setting the house of God in order. Now, we're going to go through some scriptures. We're going to do a lot of reading. One of the things that I want to say is that I'm going to be moving kind of quick only because I want to get through this and I don't want to keep y'all all night. Y'all know I'm infamous for that. So, I'm not going to do that to you today. But I want to make sure that y'all get a good understanding of the importance of this particular subject. So, preparing for the influx, setting the house of God in order.
+*[[9:29](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=569s)]* We're going to get right into it, brothers and sisters. Happy Sabbath. Most High and Christ bless you all. You know what, man? I tell you, we got a lot of good spirits in the nation of Israel and our job is to maintain those spirits and keep those spirits in the righteous order. Our job is to maintain the spirits so that we can get the kingdom. That's what our whole job is about. Tonight's subject is preparing for the influx. Setting the house of God in order. Setting the house of God in order. Now, we're going to go through some scriptures. We're going to do a lot of reading. One of the things that I want to say is that I'm going to be moving kind of quick only because I want to get through this and I don't want to keep y'all all night. Y'all know I'm infamous for that. So, I'm not going to do that to you today. But I want to make sure that y'all get a good understanding of the importance of this particular subject. So, preparing for the influx, setting the house of God in order.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=642s)]*
+Reading from On-screen definition: influx · read by Officer Liam  *[[11:15](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=675s)]*
 
 > Influx means an arrival or flowing in of a large number of people or things at the same time.
 
@@ -34,7 +34,7 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 </div>
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[12:14](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=734s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[12:46](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=766s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
@@ -45,21 +45,21 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - in their affliction they will seek me early: We'll be running to the Lord. And the Lord say, "Okay, now I got your attention." Our people, the 12 tribes of Israel, we don't get it until somebody ready to go upside our head with something. Now all of a sudden, we obedient. That's how the Lord deals.
 
 
-**[Revelation 12:12](/bible/revelation/12#v12)**  *[[15:11](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=911s)]*
+**[Revelation 12:12](/bible/revelation/12#v12)**  *[[15:26](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=926s)]*
 
 > <sup>[12](/bible/revelation/12#v12)</sup> Therefore rejoice, ye heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time.
 
 - Woe to the inhabiters of the earth and of the sea: Everybody catching hell up under this beast, but mainly the 12 tribes of Israel is catching the most hell. So when you read that, you think everybody's catching the same hell. I'm going to show you the difference between all of the inhabitants of the earth and the 12 tribes of Israel.
 
 
-**[Isaiah 60:2](/bible/isaiah/60#v2)**  *[[15:51](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=951s)]*
+**[Isaiah 60:2](/bible/isaiah/60#v2)**  *[[16:27](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=987s)]*
 
 > <sup>[2](/bible/isaiah/60#v2)</sup> For, behold, the darkness shall cover the earth, and gross darkness the people: but the Lord shall arise upon thee, and his glory shall be seen upon thee.
 
 - For, behold, the darkness shall cover the earth: Ignorance, captivity, everything. That's what it's talking about.
 
 
-**[Daniel 9:11-12](/bible/daniel/9#v11)**  *[[16:38](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=998s)]*
+**[Daniel 9:11-12](/bible/daniel/9#v11)**  *[[16:52](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=1012s)]*
 
 > <sup>[11](/bible/daniel/9#v11)</sup> Yea, all Israel have transgressed thy law, even by departing, that they might not obey thy voice; therefore the curse is poured upon us, and the oath that is written in the law of Moses the servant of God, because we have sinned against him.
 
@@ -76,21 +76,21 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - for under the whole heaven hath not been done as hath been done upon Jerusalem: Under the whole heaven, meaning the whole planet earth and all nations. The Israelites got the worst of all punishments. That's crystal clear.
 
 
-**[Isaiah 60:2](/bible/isaiah/60#v2)**  *[[18:53](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=1133s)]*
+**[Isaiah 60:2](/bible/isaiah/60#v2)**  *[[19:22](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=1162s)]*
 
 > <sup>[2](/bible/isaiah/60#v2)</sup> For, behold, the darkness shall cover the earth, and gross darkness the people: but the Lord shall arise upon thee, and his glory shall be seen upon thee.
 
 - and gross darkness the people: The darkness shall cover all the nations. That's them. And gross darkness the Israelites. Pure darkness, like Deuteronomy 28th chapter talks about, we shall grope at noonday like a blind man in darkness. Take that same blind man that can't see anything and put him in a black room. That's how blind we are, and it's 12:00 daylight outside. So we're in the worst darkness.
 
 
-**[Revelation 12:12](/bible/revelation/12#v12)**  *[[19:40](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=1180s)]*
+**[Revelation 12:12](/bible/revelation/12#v12)**  *[[20:20](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=1220s)]*
 
 > <sup>[12](/bible/revelation/12#v12)</sup> Therefore rejoice, ye heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time.
 
 - because he knoweth that he hath but a short time: So, how does the devil know that he has but a short time? Because he's looking at the very people who confirm God's words. He's looking in the Bible at the condition of the 12 tribes of Israel. Then he looking out here and he sees you fitting the book. And then he sees you waking up. That's his doomsday clock to let him know that he's on his way out. So what is he going to do? He's going to put hell on the 12 tribes of Israel.
 
 
-**[Isaiah 13:1-3](/bible/isaiah/13#v1)**  *[[21:14](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=1274s)]*
+**[Isaiah 13:1-3](/bible/isaiah/13#v1)**  *[[21:35](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=1295s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 
@@ -109,14 +109,14 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - I have commanded my sanctified ones: The sanctified ones ain't these preachers. They ain't keeping no commandments, ain't teaching the commandments, ain't trying to maintain the congregation with the commandments. So they're not the ministers of God.
 
 
-**[John 17:17](/bible/john/17#v17)**  *[[23:33](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=1413s)]*
+**[John 17:17](/bible/john/17#v17)**  *[[24:13](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=1453s)]*
 
 > <sup>[17](/bible/john/17#v17)</sup> Sanctify them through thy truth: thy word is truth.
 
 - Sanctify them through thy truth: thy word is truth: The word of God is the commandments. Sanctify them means cleanse them up. That's what sanctify mean.
 
 
-**[Isaiah 13:3-4](/bible/isaiah/13#v3)**  *[[24:21](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=1461s)]*
+**[Isaiah 13:3-4](/bible/isaiah/13#v3)**  *[[24:34](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=1474s)]*
 
 > <sup>[3](/bible/isaiah/13#v3)</sup> I have commanded my sanctified ones, I have also called my mighty ones for mine anger, even them that rejoice in my highness.
 
@@ -131,9 +131,9 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - The noise of a multitude in the mountains: The multitude is all of the nations that meant to keep us in captivity.
 
 
-*[[25:56](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=1556s)]* I wanted to ask the question. I said, "Did that damn demonic holiday have a parade?" You know, they always have the Macy's parade in New York. I was praying that that damn thing got shut down. They said, "We going to make sure that we have these demonic holiday no matter what happens." The Most High said no. That's beautiful.
+*[[26:10](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=1570s)]* I wanted to ask the question. I said, "Did that damn demonic holiday have a parade?" You know, they always have the Macy's parade in New York. I was praying that that damn thing got shut down. They said, "We going to make sure that we have these demonic holiday no matter what happens." The Most High said no. That's beautiful.
 
-**[Psalms 83:2-4](/bible/psalms/83#v2)**  *[[27:21](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=1641s)]*
+**[Psalms 83:2-4](/bible/psalms/83#v2)**  *[[28:03](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=1683s)]*
 
 > <sup>[2](/bible/psalms/83#v2)</sup> For, lo, thine enemies make a tumult: and they that hate thee have lifted up the head.
 
@@ -152,7 +152,7 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - that the name of Israel may be no more in remembrance: Because if we never come back to who we are as a people according to the Bible we will be destroyed forever. In their mind, we don't want our slaves getting free from us.
 
 
-**[Isaiah 13:4-5](/bible/isaiah/13#v4)**  *[[29:43](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=1783s)]*
+**[Isaiah 13:4-5](/bible/isaiah/13#v4)**  *[[30:04](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=1804s)]*
 
 > <sup>[4](/bible/isaiah/13#v4)</sup> The noise of a multitude in the mountains, like as of a great people; a tumultuous noise of the kingdoms of nations gathered together: the Lord of hosts mustereth the host of the battle.
 
@@ -167,7 +167,7 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - and the weapons of his indignation: What is the weapon? The waster. He's causing them to build it and he going to make them shoot it.
 
 
-**[Isaiah 54:16](/bible/isaiah/54#v16)**  *[[32:44](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=1964s)]*
+**[Isaiah 54:16](/bible/isaiah/54#v16)**  *[[33:24](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=2004s)]*
 
 > <sup>[16](/bible/isaiah/54#v16)</sup> Behold, I have created the smith that bloweth the coals in the fire, and that bringeth forth an instrument for his work; and I have created the waster to destroy.
 
@@ -178,7 +178,7 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - and I have created the waster to destroy: So he calls the smith to build it. He said, you're going to call it fat boy and little man and whatever the names they got on them. God made him do that. I am become death, destroyer of worlds, after witnessing the first nuclear explosion. None of these words going to make sense till them bombs hit.
 
 
-**[Isaiah 13:5-6](/bible/isaiah/13#v5)**  *[[35:49](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=2149s)]*
+**[Isaiah 13:5-6](/bible/isaiah/13#v5)**  *[[36:03](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=2163s)]*
 
 > <sup>[5](/bible/isaiah/13#v5)</sup> They come from a far country, from the end of heaven, even the Lord, and the weapons of his indignation, to destroy the whole land.
 
@@ -195,7 +195,7 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - it shall come as a destruction from the Almighty: Upon Babylon the great and all the areas where we were held into captivity. The Most High going to bring judgment on all the nations.
 
 
-**[Isaiah 13:9](/bible/isaiah/13#v9)**  *[[37:32](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=2252s)]*
+**[Isaiah 13:9](/bible/isaiah/13#v9)**  *[[37:42](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=2262s)]*
 
 > <sup>[9](/bible/isaiah/13#v9)</sup> Behold, the day of the Lord cometh, cruel both with wrath and fierce anger, to lay the land desolate: and he shall destroy the sinners thereof out of it.
 
@@ -206,7 +206,7 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - to lay the land desolate: We hit it heavy teaching, bringing the people in, cuz that's what we supposed to do. Then when they get inside we got to make sure that those spirits stay nurtured spiritually so that they don't go back outside. So the house has to be in order in here. Now, that does not discount your own house.
 
 
-**[2 Esdras 14:9](/bible/2-esdras/14#v9)**  *[[39:02](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=2342s)]*
+**[2 Esdras 14:9](/bible/2-esdras/14#v9)**  *[[40:04](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=2404s)]*
 
 > <sup>[9](/bible/2-esdras/14#v9)</sup> For thou shalt be taken away from all, and from henceforth thou shalt remain with my Son, and with such as be like thee, until the times be ended.
 
@@ -215,7 +215,7 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 
 *[[40:50](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=2450s)]* **In The News: A video on exponential growth: "So when I say exponential growth that means little steps that we do has a limitless expandability, if you will. So exponential growth meaning that it can't be defined by a fixed number."** — Influx. Influx. We got to have our houses in order. Meaning these sanctuaries. This is how we plan. Like you see that map behind us: sending the prophets, the apostles all over the planet earth. And when they get into these areas, their job is to build sanctuaries. This is no fake business with us.
 
-**[2 Esdras 14:10-16](/bible/2-esdras/14#v10)**  *[[42:29](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=2549s)]*
+**[2 Esdras 14:10-16](/bible/2-esdras/14#v10)**  *[[42:55](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=2575s)]*
 
 > <sup>[10](/bible/2-esdras/14#v10)</sup> For the world hath lost his youth, and the times begin to wax old.
 
@@ -260,7 +260,7 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - For yet greater evils than those which thou hast seen happen shall be done hereafter: You bugging out now. What the hell is going to happen when real trouble come down? Meaning it's going to get worse.
 
 
-**[Isaiah 14:9-10](/bible/isaiah/14#v9)**  *[[49:23](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=2963s)]*
+**[Isaiah 14:9-10](/bible/isaiah/14#v9)**  *[[50:00](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=3000s)]*
 
 > <sup>[9](/bible/isaiah/14#v9)</sup> Hell from beneath is moved for thee to meet thee at thy coming: it stirreth up the dead for thee, even all the chief ones of the earth; it hath raised up from their thrones all the kings of the nations.
 
@@ -275,7 +275,7 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - Art thou also become weak as we?: That's the nations saying that to Esau, because we got weapons now.
 
 
-**[Isaiah 5:13-14](/bible/isaiah/5#v13)**  *[[51:35](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=3095s)]*
+**[Isaiah 5:13-14](/bible/isaiah/5#v13)**  *[[52:32](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=3152s)]*
 
 > <sup>[13](/bible/isaiah/5#v13)</sup> Therefore my people are gone into captivity, because they have no knowledge: and their honourable men are famished, and their multitude dried up with thirst.
 
@@ -296,9 +296,9 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - Therefore hell hath enlarged herself, and opened her mouth without measure: Because you're not being fed, your condition of hell has gotten worse. It seems like we ain't never going to get out of this thing.
 
 
-*[[54:35](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=3275s)]* **The real work comes when they get in here** — We often read this statement about set thy house in order and we think that's it. But it goes beyond your personal houses at home. Get yourselves together at home, but also assemble with your brothers and sisters and have an organized nation, like Zephaniah 2:1 talks about. As those souls are coming in, we must nurture those souls and organize them. When you're dealing with them outside, you're only just dealing with them on the superficial level: Deuteronomy 28, Jeremiah 14:2, Christ is black. But when they get in here, all those problems and demons and all types of temptations are still in the brothers and the sisters. And we got to get those demons out of them while at the same time cultivating them. The real work is when you get in these sanctuaries. That's what I want to talk about.
+*[[55:18](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=3318s)]* **The real work comes when they get in here** — We often read this statement about set thy house in order and we think that's it. But it goes beyond your personal houses at home. Get yourselves together at home, but also assemble with your brothers and sisters and have an organized nation, like Zephaniah 2:1 talks about. As those souls are coming in, we must nurture those souls and organize them. When you're dealing with them outside, you're only just dealing with them on the superficial level: Deuteronomy 28, Jeremiah 14:2, Christ is black. But when they get in here, all those problems and demons and all types of temptations are still in the brothers and the sisters. And we got to get those demons out of them while at the same time cultivating them. The real work is when you get in these sanctuaries. That's what I want to talk about.
 
-**[Haggai 1:2-7](/bible/haggai/1#v2)**  *[[56:05](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=3365s)]*
+**[Haggai 1:2-7](/bible/haggai/1#v2)**  *[[56:22](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=3382s)]*
 
 > <sup>[2](/bible/haggai/1#v2)</sup> Thus speaketh the Lord of hosts, saying, This people say, The time is not come, the time that the Lord’s house should be built.
 
@@ -329,7 +329,7 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 > <sup>[7](/bible/haggai/1#v7)</sup> Thus saith the Lord of hosts; Consider your ways.
 
 
-**[Haggai 2:3](/bible/haggai/2#v3)**  *[[1:00:46](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=3646s)]*
+**[Haggai 2:3](/bible/haggai/2#v3)**  *[[1:01:05](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=3665s)]*
 
 > <sup>[3](/bible/haggai/2#v3)</sup> Who is left among you that saw this house in her first glory? and how do ye see it now? is it not in your eyes in comparison of it as nothing?
 
@@ -338,9 +338,9 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - Who is left among you that saw this house in her first glory?: All of these 3,000 repenting in one day. Just imagine that influx. Then another part of the Bible says 5,000 in another day. Where are these people going to go? The Most High gave us the spirit and the know-how to build, to construct, to set these things up, organize these talents, and get to work. Have some faith.
 
 
-*[[1:02:28](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=3748s)]* **What this lesson is about** — These sanctuaries must be built and maintained physically and indeed spiritually. This lesson is about the totality of the actions of our nation. The acts are not just calling in the people into this gospel, but securing the house and sanctuary once they come in. This lesson is about our purpose and direction in the exponential growth and the maturation of our vision in obtaining the kingdom. In this class I will be brief and basic, meaning that I'm teaching it on a wide scale, whoever around the globe is listening to this. I'm going to teach on it more seriously when I deal with the actual sanctuary leaders. So let us begin our lesson for our people who are yet scattered abroad and who are still in their sins.
+*[[1:03:07](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=3787s)]* **What this lesson is about** — These sanctuaries must be built and maintained physically and indeed spiritually. This lesson is about the totality of the actions of our nation. The acts are not just calling in the people into this gospel, but securing the house and sanctuary once they come in. This lesson is about our purpose and direction in the exponential growth and the maturation of our vision in obtaining the kingdom. In this class I will be brief and basic, meaning that I'm teaching it on a wide scale, whoever around the globe is listening to this. I'm going to teach on it more seriously when I deal with the actual sanctuary leaders. So let us begin our lesson for our people who are yet scattered abroad and who are still in their sins.
 
-**[Jeremiah 16:16](/bible/jeremiah/16#v16)**  *[[1:04:16](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=3856s)]*
+**[Jeremiah 16:16](/bible/jeremiah/16#v16)**  *[[1:04:53](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=3893s)]*
 
 > <sup>[16](/bible/jeremiah/16#v16)</sup> Behold, I will send for many fishers, saith the Lord, and they shall fish them; and after will I send for many hunters, and they shall hunt them from every mountain, and from every hill, and out of the holes of the rocks.
 
@@ -353,7 +353,7 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - and they shall hunt them from every mountain, and from every hill, and out of the holes of the rocks: No matter where you go, the Most High going to send them angels in there. Those are the ones that rejoice in the Most High's highness. That's exactly what he did in the time of Ezekiel 9th chapter: slay utterly old and young. Our people that don't want to repent and want to still follow Christmas, the Most High going to kill them.
 
 
-**[Proverbs 1:20-22](/bible/proverbs/1#v20)**  *[[1:08:00](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=4080s)]*
+**[Proverbs 1:20-22](/bible/proverbs/1#v20)**  *[[1:08:29](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=4109s)]*
 
 > <sup>[20](/bible/proverbs/1#v20)</sup> Wisdom crieth without; she uttereth her voice in the streets:
 
@@ -372,14 +372,14 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - and fools hate knowledge: The laws of God. Fools hate the commandments. So you going to pay for that.
 
 
-**[Proverbs 1:23](/bible/proverbs/1#v23)**  *[[1:10:24](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=4224s)]*
+**[Proverbs 1:23](/bible/proverbs/1#v23)**  *[[1:10:55](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=4255s)]*
 
 > <sup>[23](/bible/proverbs/1#v23)</sup> Turn you at my reproof: behold, I will pour out my spirit unto you, I will make known my words unto you.
 
 - Turn you at my reproof: Turn you at my correction. How you gonna get the correction? The prophets got to be telling you what the Bible's saying.
 
 
-**[Matthew 3:4-6](/bible/matthew/3#v4)**  *[[1:11:05](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=4265s)]*
+**[Matthew 3:4-6](/bible/matthew/3#v4)**  *[[1:11:49](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=4309s)]*
 
 > <sup>[4](/bible/matthew/3#v4)</sup> And the same John had his raiment of camel’s hair, and a leathern girdle about his loins; and his meat was locusts and wild honey.
 
@@ -394,14 +394,14 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - confessing their sins: How would they confess their sins? The laws had to be read to them. When they were hearing John speak, he was bringing out the commandments. And they were saying, "I'm guilty of that. I'm guilty of this." In order for you to say you're guilty of something, you had to hear the law. And that's what caused them to repent.
 
 
-**[Proverbs 1:23](/bible/proverbs/1#v23)**  *[[1:13:14](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=4394s)]*
+**[Proverbs 1:23](/bible/proverbs/1#v23)**  *[[1:13:52](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=4432s)]*
 
 > <sup>[23](/bible/proverbs/1#v23)</sup> Turn you at my reproof: behold, I will pour out my spirit unto you, I will make known my words unto you.
 
 - Turn you at my reproof: The correction is the laws again. Confess your sins and change. Repent. Come on into the sanctuary and learn how to continue to repent every day to get all those demons off of you. You're not going to be able to do that in your house because there's nobody in your house to correct you. That's why the Bible says, "Forsake not the assembly of the congregation," because the congregation is able to check to see if you in the spirit or not, with the sanctuary leader over them making sure that the checking is being done properly. This is a big job being over a sanctuary.
 
 
-**[Zechariah 9:12-13](/bible/zechariah/9#v12)**  *[[1:14:48](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=4488s)]*
+**[Zechariah 9:12-13](/bible/zechariah/9#v12)**  *[[1:15:27](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=4527s)]*
 
 > <sup>[12](/bible/zechariah/9#v12)</sup> Turn you to the strong hold, ye prisoners of hope: even to day do I declare that I will render double unto thee;
 
@@ -416,7 +416,7 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - and made thee as the sword of a mighty man: He going to bless us with power to set this whole earth back up in this righteousness. You think I want to miss out on this? Hell no.
 
 
-**[Ezekiel 25:12-14](/bible/ezekiel/25#v12)**  *[[1:17:51](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=4671s)]*
+**[Ezekiel 25:12-14](/bible/ezekiel/25#v12)**  *[[1:18:12](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=4692s)]*
 
 > <sup>[12](/bible/ezekiel/25#v12)</sup> Thus saith the Lord God; Because that Edom hath dealt against the house of Judah by taking vengeance, and hath greatly offended, and revenged himself upon them;
 
@@ -429,7 +429,7 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - and they shall do in Edom according to mine anger and according to my fury: So the Lord is the one that's going to be behind this bow and arrow. All the nations shall know God's vengeance when the Lord executes his vengeance through the Israelites.
 
 
-**[Psalms 149:5-9](/bible/psalms/149#v5)**  *[[1:19:31](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=4771s)]*
+**[Psalms 149:5-9](/bible/psalms/149#v5)**  *[[1:19:40](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=4780s)]*
 
 > <sup>[5](/bible/psalms/149#v5)</sup> Let the saints be joyful in glory: let them sing aloud upon their beds.
 >
@@ -448,14 +448,14 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - this honour have all his saints: That's that therapy that Captain Getalai went over last week. The Lord going to give us therapy.
 
 
-**[Ezekiel 25:14](/bible/ezekiel/25#v14)**  *[[1:20:56](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=4856s)]*
+**[Ezekiel 25:14](/bible/ezekiel/25#v14)**  *[[1:21:10](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=4870s)]*
 
 > <sup>[14](/bible/ezekiel/25#v14)</sup> And I will lay my vengeance upon Edom by the hand of my people Israel: and they shall do in Edom according to mine anger and according to my fury; and they shall know my vengeance, saith the Lord God.
 
 - according to mine anger and according to my fury: Guess what else happened? Deuteronomy 28, Esau did to us according to God's anger. Nobody really thought about that, did they? Because we pissed God off.
 
 
-**[Leviticus 26:15-21](/bible/leviticus/26#v15)**  *[[1:21:51](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=4911s)]*
+**[Leviticus 26:15-21](/bible/leviticus/26#v15)**  *[[1:22:14](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=4934s)]*
 
 > <sup>[15](/bible/leviticus/26#v15)</sup> And if ye shall despise my statutes, or if your soul abhor my judgments, so that ye will not do all my commandments, but that ye break my covenant:
 >
@@ -478,7 +478,7 @@ Reading from On-screen definition: influx · read by Officer Liam  *[[10:42](htt
 - I will bring seven times more plagues upon you according to your sins: So what the nations did to us is because the Most High caused it to happen, because we were constantly disobedient with him.
 
 
-**[Judges 2:11-13](/bible/judges/2#v11)**  *[[1:23:45](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=5025s)]*
+**[Judges 2:11-13](/bible/judges/2#v11)**  *[[1:24:31](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=5071s)]*
 
 > <sup>[11](/bible/judges/2#v11)</sup> And the children of Israel did evil in the sight of the Lord, and served Baalim:
 
@@ -518,7 +518,7 @@ Reading from On-screen slides: Ashtaroth · read by Officer Liam  *[[1:26:12](ht
 </div>
 
 
-**[Judges 2:13](/bible/judges/2#v13)**  *[[1:28:02](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=5282s)]*
+**[Judges 2:13](/bible/judges/2#v13)**  *[[1:28:15](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=5295s)]*
 
 > <sup>[13](/bible/judges/2#v13)</sup> And they forsook the Lord, and served Baal and Ashtaroth.
 
@@ -527,7 +527,7 @@ Reading from On-screen slides: Ashtaroth · read by Officer Liam  *[[1:26:12](ht
 
 <div class="reading">
 
-Reading from On-screen text: Sol Invictus · read by Officer Liam  *[[1:28:57](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=5337s)]*
+Reading from On-screen text: Sol Invictus · read by Officer Liam  *[[1:30:09](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=5409s)]*
 
 > Sol Invictus, invincible sun or unconquered sun, was the official sun god of the late Roman Empire
 
@@ -540,11 +540,11 @@ Reading from On-screen text: Sol Invictus · read by Officer Liam  *[[1:28:57](h
 </div>
 
 
-*[[1:30:43](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=5443s)]* **In The News: A CBS News Sunday Morning clip** — That is that sun there. They done made a personage out of it. A lot of people be watching these things and don't be catching on to what they be showing you.
+*[[1:31:24](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=5484s)]* **In The News: A CBS News Sunday Morning clip** — That is that sun there. They done made a personage out of it. A lot of people be watching these things and don't be catching on to what they be showing you.
 
 <div class="reading">
 
-Reading from On-screen text: December 25th · read by Officer Liam  *[[1:31:38](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=5498s)]*
+Reading from On-screen text: December 25th · read by Officer Liam  *[[1:31:44](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=5504s)]*
 
 > December 25th is widely associated with Dies Natalis Solis Invicti, birthday of the unconquered sun
 
@@ -553,7 +553,7 @@ Reading from On-screen text: December 25th · read by Officer Liam  *[[1:31:38](
 </div>
 
 
-**[Luke 2:40-42](/bible/luke/2#v40)**  *[[1:31:38](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=5498s)]*
+**[Luke 2:40-42](/bible/luke/2#v40)**  *[[1:32:18](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=5538s)]*
 
 > <sup>[40](/bible/luke/2#v40)</sup> And the child grew, and waxed strong in spirit, filled with wisdom: and the grace of God was upon him.
 >
@@ -566,7 +566,7 @@ Reading from On-screen text: December 25th · read by Officer Liam  *[[1:31:38](
 - they went up to Jerusalem after the custom of the feast: So what was the feast that they went up to? Passover. So you telling me the pope don't know this? You're telling me that these no good lying chitlin-eating jaws don't know this? T.D. Jakes, Pastor demonic Pam, he don't know this? They all know this. They paid to lie to you. A boy becomes a man in the scriptures when he's 12. That's when he went and he was challenging the Sanhedrin and the Pharisees in the courts.
 
 
-**[Luke 2:46-49](/bible/luke/2#v46)**  *[[1:33:22](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=5602s)]*
+**[Luke 2:46-49](/bible/luke/2#v46)**  *[[1:33:51](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=5631s)]*
 
 > <sup>[46](/bible/luke/2#v46)</sup> And it came to pass, that after three days they found him in the temple, sitting in the midst of the doctors, both hearing them, and asking them questions.
 
@@ -585,7 +585,7 @@ Reading from On-screen text: December 25th · read by Officer Liam  *[[1:31:38](
 
 <div class="reading">
 
-Reading from On-screen text: Dies Natalis Solis Invicti · read by Officer Liam  *[[1:35:39](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=5739s)]*
+Reading from On-screen text: Dies Natalis Solis Invicti · read by Officer Liam  *[[1:36:02](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=5762s)]*
 
 > December 25th is widely associated with Dies Natalis Solis Invicti, birthday of the unconquered sun, a Roman festival honoring the sun god Sol Invictus.
 
@@ -608,7 +608,7 @@ Reading from On-screen text: Dies Natalis Solis Invicti · read by Officer Liam 
 </div>
 
 
-**[Ezekiel 8:12-14](/bible/ezekiel/8#v12)**  *[[1:38:05](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=5885s)]*
+**[Ezekiel 8:12-14](/bible/ezekiel/8#v12)**  *[[1:38:59](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=5939s)]*
 
 > <sup>[12](/bible/ezekiel/8#v12)</sup> Then said he unto me, Son of man, hast thou seen what the ancients of the house of Israel do in the dark, every man in the chambers of his imagery? for they say, The Lord seeth us not; the Lord hath forsaken the earth.
 
@@ -625,7 +625,7 @@ Reading from On-screen text: Dies Natalis Solis Invicti · read by Officer Liam 
 - there sat women weeping for Tammuz: There sat women weeping for Nimrod. Tammuz, the Babylonian god, evil and wicked as hell.
 
 
-**[Ezekiel 9:1-6](/bible/ezekiel/9#v1)**  *[[1:40:13](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=6013s)]*
+**[Ezekiel 9:1-6](/bible/ezekiel/9#v1)**  *[[1:40:52](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=6052s)]*
 
 > <sup>[1](/bible/ezekiel/9#v1)</sup> He cried also in mine ears with a loud voice, saying, Cause them that have charge over the city to draw near, even every man with his destroying weapon in his hand.
 
@@ -658,7 +658,7 @@ Reading from On-screen text: Dies Natalis Solis Invicti · read by Officer Liam 
 - and begin at my sanctuary: So the sanctuary has got to be in order. Same sanctuary where those elder women was weeping for Tammuz. He says, "Start there. Do the killing from there and outward." He started at the control room.
 
 
-**[Judges 2:13-16](/bible/judges/2#v13)**  *[[1:46:26](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=6386s)]*
+**[Judges 2:13-16](/bible/judges/2#v13)**  *[[1:47:12](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=6432s)]*
 
 > <sup>[13](/bible/judges/2#v13)</sup> And they forsook the Lord, and served Baal and Ashtaroth.
 
@@ -679,7 +679,7 @@ Reading from On-screen text: Dies Natalis Solis Invicti · read by Officer Liam 
 
 <div class="reading">
 
-Reading from On-screen text: Sol Invictus and Mithras · read by Officer Liam  *[[1:49:36](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=6576s)]*
+Reading from On-screen text: Sol Invictus and Mithras · read by Officer Liam  *[[1:49:55](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=6595s)]*
 
 > Sol Invictus. Invictus, the invincible sun, was an epithet of Mithras as solar god, supreme lord of the world
 
@@ -692,7 +692,7 @@ Reading from On-screen text: Sol Invictus and Mithras · read by Officer Liam  *
 
 <div class="reading">
 
-Reading from On-screen text: the Greek Helios · read by Officer Liam  *[[1:50:23](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=6623s)]*
+Reading from On-screen text: the Greek Helios · read by Officer Liam  *[[1:50:47](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=6647s)]*
 
 > In ancient Greek religion and mythology, Helios is the Titan god who personifies the sun.
 
@@ -711,7 +711,7 @@ Reading from On-screen text: the Greek Helios · read by Officer Liam  *[[1:50:2
 
 <div class="reading">
 
-Reading from *The Two Babylons* by Alexander Hislop, the back of the book  *[[1:53:03](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=6783s)]*
+Reading from *The Two Babylons* by Alexander Hislop, the back of the book  *[[1:53:09](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=6789s)]*
 
 > Titan or Titan, 275. Typhon and Satan.
 
@@ -722,7 +722,7 @@ Reading from *The Two Babylons* by Alexander Hislop, the back of the book  *[[1:
 
 <div class="reading">
 
-Reading from On-screen text: "Oh Christmas tree" · read by Officer Liam  *[[1:53:03](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=6783s)]*
+Reading from On-screen text: "Oh Christmas tree" · read by Officer Liam  *[[1:53:52](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=6832s)]*
 
 > Christmas trees have a long, colorful and even dangerous history. In the 3rd century, the Roman Empire, which at the time had not adopted Christianity, celebrated the rebirth of the unconquered sun, Sol Invictus, on December 25th.
 
@@ -735,7 +735,7 @@ Reading from On-screen text: "Oh Christmas tree" · read by Officer Liam  *[[1:5
 </div>
 
 
-**[Jeremiah 10:1-5](/bible/jeremiah/10#v1)**  *[[1:55:00](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=6900s)]*
+**[Jeremiah 10:1-5](/bible/jeremiah/10#v1)**  *[[1:55:32](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=6932s)]*
 
 > <sup>[1](/bible/jeremiah/10#v1)</sup> Hear ye the word which the Lord speaketh unto you, O house of Israel:
 >
@@ -766,7 +766,7 @@ Reading from On-screen text: "Oh Christmas tree" · read by Officer Liam  *[[1:5
 - for they cannot do evil, neither also is it in them to do good: Now what do they do? He knows when you are sleeping. He knows when you are awake. He knows if you've been bad or good, so be good for goodness sake, you damn stupid-ass people. They were singing about Nimrod.
 
 
-**[Deuteronomy 28:27](/bible/deuteronomy/28#v27)**  *[[2:01:33](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=7293s)]*
+**[Deuteronomy 28:27](/bible/deuteronomy/28#v27)**  *[[2:01:35](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=7295s)]*
 
 > <sup>[27](/bible/deuteronomy/28#v27)</sup> The Lord will smite thee with the botch of Egypt, and with the emerods, and with the scab, and with the itch, whereof thou canst not be healed.
 
@@ -777,7 +777,7 @@ Reading from On-screen text: "Oh Christmas tree" · read by Officer Liam  *[[1:5
 
 <div class="reading">
 
-Reading from On-screen definition: emerods · read by Officer Liam  *[[2:01:33](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=7293s)]*
+Reading from On-screen definition: emerods · read by Officer Liam  *[[2:02:05](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=7325s)]*
 
 > Emerods are an archaic English term found in older translations like the King James Version for hemorrhoids, piles, or painful tumors, swellings, often rendered as tumors, swelling, boils, or hemorrhoids.
 
@@ -788,7 +788,7 @@ Reading from On-screen definition: emerods · read by Officer Liam  *[[2:01:33](
 
 <div class="reading">
 
-Reading from On-screen definition: the botch of Egypt  *[[2:03:28](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=7408s)]*
+Reading from On-screen definition: the botch of Egypt  *[[2:04:22](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=7462s)]*
 
 > In the Bible, a botch is an older English word for a painful boil, an ulcer, or inflamed skin sore. It translates the Hebrew word shechin, which refers to an inflamed or burning skin affliction.
 
@@ -808,7 +808,7 @@ Strong's Hebrew dictionary
 </div>
 
 
-**[Deuteronomy 28:28-29](/bible/deuteronomy/28#v28)**  *[[2:05:23](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=7523s)]*
+**[Deuteronomy 28:28-29](/bible/deuteronomy/28#v28)**  *[[2:06:04](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=7564s)]*
 
 > <sup>[28](/bible/deuteronomy/28#v28)</sup> The Lord shall smite thee with madness, and blindness, and astonishment of heart:
 >
@@ -817,7 +817,7 @@ Strong's Hebrew dictionary
 - and no man shall save thee: Another part of the scriptures uses the word buy. It's saying the same thing. No man shall redeem you. No man shall buy you out of this condition. But if you were sold into captivity, obviously there was a buyer.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:06:59](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=7619s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:07:03](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=7623s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -846,7 +846,7 @@ Strong's Hebrew dictionary
 - and no man shall buy you: No man shall redeem you, because that's reserved for Jesus Christ. That's why he said it in the book of Luke, that he may save us from the hand of our enemies and from all that hate us. Christ going to do that.
 
 
-**[Deuteronomy 28:64-65](/bible/deuteronomy/28#v64)**  *[[2:12:35](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=7955s)]*
+**[Deuteronomy 28:64-65](/bible/deuteronomy/28#v64)**  *[[2:12:52](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=7972s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -861,7 +861,7 @@ Strong's Hebrew dictionary
 
 <div class="reading">
 
-Reading from On-screen definition: Egypt · read by Officer Liam  *[[2:14:07](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=8047s)]*
+Reading from On-screen definition: Egypt · read by Officer Liam  *[[2:14:24](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=8064s)]*
 
 > Egypt. Greek. The Coptic land from the hill
 
@@ -883,7 +883,7 @@ Strong's Hebrew dictionary
 </div>
 
 
-**[Deuteronomy 28:65-67](/bible/deuteronomy/28#v65)**  *[[2:15:00](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=8100s)]*
+**[Deuteronomy 28:65-67](/bible/deuteronomy/28#v65)**  *[[2:15:09](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=8109s)]*
 
 > <sup>[65](/bible/deuteronomy/28#v65)</sup> And among these nations shalt thou find no ease, neither shall the sole of thy foot have rest: but the Lord shall give thee there a trembling heart, and failing of eyes, and sorrow of mind:
 
@@ -906,7 +906,7 @@ Strong's Hebrew dictionary
 - and for the sight of thine eyes which thou shalt see: That's the reason why we're crying for hope. We're crying to the wrong people. Our faith is in this system. And this system ain't for us. The Lord charged us to teach our people. Not only are we to teach them, but we have to cultivate it. Yes, our lives are on the line. I know there's bullets with our names on them. I'm not bugging out about it.
 
 
-**[Luke 21:20-21](/bible/luke/21#v20)**  *[[2:21:58](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=8518s)]*
+**[Luke 21:20-21](/bible/luke/21#v20)**  *[[2:22:28](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=8548s)]*
 
 > <sup>[20](/bible/luke/21#v20)</sup> And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh.
 
@@ -925,7 +925,7 @@ Strong's Hebrew dictionary
 
 <div class="reading">
 
-Reading from *History of the American Indians* by James Adair (contents page shown on screen)  *[[2:24:16](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=8656s)]*
+Reading from *History of the American Indians* by James Adair (contents page shown on screen)  *[[2:25:00](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=8700s)]*
 
 > Observations on the origin and descent of the Indians. Observations and arguments and proof that the American Indians being descended from the Jews.
 
@@ -938,7 +938,7 @@ Reading from *History of the American Indians* by James Adair (contents page sho
 </div>
 
 
-**[Luke 21:20-33](/bible/luke/21#v20)**  *[[2:25:03](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=8703s)]*
+**[Luke 21:20-33](/bible/luke/21#v20)**  *[[2:25:48](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=8748s)]*
 
 > <sup>[20](/bible/luke/21#v20)</sup> And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh.
 
@@ -1003,7 +1003,7 @@ Reading from *History of the American Indians* by James Adair (contents page sho
 - but my words shall not pass away: Everything that we just went through in scripture is describing our Egypt, our bondage.
 
 
-**[Exodus 20:1-2](/bible/exodus/20#v1)**  *[[2:33:44](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=9224s)]*
+**[Exodus 20:1-2](/bible/exodus/20#v1)**  *[[2:34:03](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=9243s)]*
 
 > <sup>[1](/bible/exodus/20#v1)</sup> And God spake all these words, saying,
 >
@@ -1012,21 +1012,21 @@ Reading from *History of the American Indians* by James Adair (contents page sho
 - out of the land of Egypt, out of the house of bondage: God is giving you the definition of Egypt right there. It means bondage.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[2:34:34](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=9274s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[2:34:48](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=9288s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
 - And their dead bodies: Why is it calling us dead? Because we broke God's laws and we are wandering out of God's commandments.
 
 
-**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[2:34:34](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=9274s)]*
+**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[2:34:48](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=9288s)]*
 
 > <sup>[16](/bible/proverbs/21#v16)</sup> The man that wandereth out of the way of understanding shall remain in the congregation of the dead.
 
 - The man that wandereth out of the way of understanding shall remain in the congregation of the dead: Tell me what understanding the so-called Negroes have, the so-called Hispanics, the Haitians, the Dominicans. None. Bunny rabbits, Christmas, turkey on a murderous day like so-called Thanksgiving. Fourth of You Lied to Me. I mean, Fourth of July.
 
 
-**[Revelation 11:8-12](/bible/revelation/11#v8)**  *[[2:36:38](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=9398s)]*
+**[Revelation 11:8-12](/bible/revelation/11#v8)**  *[[2:34:48](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=9288s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -1055,14 +1055,14 @@ Reading from *History of the American Indians* by James Adair (contents page sho
 - and their enemies beheld them: That's when they're going to be getting destroyed while we being delivered up, like Psalms 91 talks about: "Only with thine eyes shalt thou behold to see the reward of the wicked."
 
 
-**[Genesis 47:11](/bible/genesis/47#v11)**  *[[2:43:56](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=9836s)]*
+**[Genesis 47:11](/bible/genesis/47#v11)**  *[[2:44:02](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=9842s)]*
 
 > <sup>[11](/bible/genesis/47#v11)</sup> And Joseph placed his father and his brethren, and gave them a possession in the land of Egypt, in the best of the land, in the land of Rameses, as Pharaoh had commanded.
 
 - in the land of Rameses, as Pharaoh had commanded: I don't think nobody caught what I'm bringing out. Was Rameses alive during the time of Joseph? Y'all don't know history. You got pharaohs that was before Rameses. Why was it named the land of Rameses? Rameses wasn't even born at that time. It was called the land of Rameses here in history for landmark purposes, that we could refer to it today, just like we would refer to Egypt.
 
 
-**[Genesis 47:4-11](/bible/genesis/47#v4)**  *[[2:45:05](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=9905s)]*
+**[Genesis 47:4-11](/bible/genesis/47#v4)**  *[[2:46:01](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=9961s)]*
 
 > <sup>[4](/bible/genesis/47#v4)</sup> They said moreover unto Pharaoh, For to sojourn in the land are we come; for thy servants have no pasture for their flocks; for the famine is sore in the land of Canaan: now therefore, we pray thee, let thy servants dwell in the land of Goshen.
 
@@ -1089,7 +1089,7 @@ Reading from *History of the American Indians* by James Adair (contents page sho
 
 <div class="reading">
 
-Reading from On-screen text: the land of Rameses · read by Officer Liam  *[[2:47:41](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=10061s)]*
+Reading from On-screen text: the land of Rameses · read by Officer Liam  *[[2:48:12](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=10092s)]*
 
 > The land of Rameses is a biblical region in the northeastern Nile Delta of ancient Egypt, generally associated with or near the land of Goshen. It is tied to the ancient city of Pi-Ramesses, modern-day Qantir, which served as a royal residence and administrative center under Pharaoh Rameses II in the 13th century.
 
@@ -1100,7 +1100,7 @@ Reading from On-screen text: the land of Rameses · read by Officer Liam  *[[2:4
 
 <div class="reading">
 
-Reading from On-screen definition: anachronism · read by Officer Liam  *[[2:48:27](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=10107s)]*
+Reading from On-screen definition: anachronism · read by Officer Liam  *[[2:48:58](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=10138s)]*
 
 > An anachronism is a person, thing, event, or custom placed in a time period where it does not belong.
 
@@ -1111,7 +1111,7 @@ Reading from On-screen definition: anachronism · read by Officer Liam  *[[2:48:
 
 <div class="reading">
 
-Reading from *The Complete Works of Flavius Josephus*, p. 30 · read by Officer Liam  *[[2:50:01](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=10201s)]*
+Reading from *The Complete Works of Flavius Josephus*, p. 30 · read by Officer Liam  *[[2:50:34](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=10234s)]*
 
 > And they were the Greeks who became the authors of such mutations. For when in after ages they grew potent,
 
@@ -1136,7 +1136,7 @@ Reading from *The Complete Works of Flavius Josephus*, p. 30 · read by Officer 
 
 <div class="reading">
 
-Reading from On-screen text: Egypt, the country, and his old dictionary · read by Officer Liam  *[[2:54:19](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=10459s)]*
+Reading from On-screen text: Egypt, the country, and his old dictionary · read by Officer Liam  *[[2:54:57](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=10497s)]*
 
 > Egypt, officially the Arab Republic of Egypt, is a transcontinental country in northeastern Africa with the Sinai Peninsula extending into southwest Asia. Cairo is its capital and largest city, and the Egyptian pound (EGP) is its currency.
 
@@ -1158,7 +1158,7 @@ Strong's Hebrew dictionary
 
 <div class="reading">
 
-Reading from On-screen text: Mizraim · read by Officer Liam  *[[2:55:47](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=10547s)]*
+Reading from On-screen text: Mizraim · read by Officer Liam  *[[2:56:23](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=10583s)]*
 
 > Mizraim. Hebrew. Mizraim is the traditional Hebrew and Aramaic name for the land of Egypt and its people.
 
@@ -1199,19 +1199,19 @@ Strong's Hebrew dictionary
 
 *[[3:01:02](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=10862s)]* **In The News: An IUIC video at Cape Coast, Ghana: "This is where our foremothers and forefathers were dragged down here. And inside this castle, this is where our forefathers and foremothers were forced to get on the ships."** — We went inside this place and went inside the dungeons and everything. It's crazy. But the ships would pick us up from down that part there. We was supposed to go to Elmina Castle, but we was actually at Cape Coast.
 
-*[[3:02:40](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=10960s)]* **In The News: A clip from the radio station: "That's the image of the beast."** — I call Cesare Borgia that white Christ. I call him a beast. The dude said that handsome man, meaning the white man. I said no, he ain't handsome. He's a damn devil the Bible speaks of.
+*[[3:02:52](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=10972s)]* **In The News: A clip from the radio station: "That's the image of the beast."** — I call Cesare Borgia that white Christ. I call him a beast. The dude said that handsome man, meaning the white man. I said no, he ain't handsome. He's a damn devil the Bible speaks of.
 
-*[[3:04:09](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=11049s)]* **In The News: Bishop Nathanyel on the radio station: "Israel United in Christ is an organizational name for the 12 tribes of Israel. 12 tribes of Israel are the true nationality of blacks and Latinos that went into slavery from 1492 on up"** — It's showing you how we are on a quest to reach our brothers and sisters, whether it's through boat, plane, radio, TV, teaching on the street. So we're teaching in Ghana, teaching in Sierra Leone, teaching in Liberia, Fiji Islands, all over, because the sanctuaries are there. We have to set the sanctuaries up.
+*[[3:04:15](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=11055s)]* **In The News: Bishop Nathanyel on the radio station: "Israel United in Christ is an organizational name for the 12 tribes of Israel. 12 tribes of Israel are the true nationality of blacks and Latinos that went into slavery from 1492 on up"** — It's showing you how we are on a quest to reach our brothers and sisters, whether it's through boat, plane, radio, TV, teaching on the street. So we're teaching in Ghana, teaching in Sierra Leone, teaching in Liberia, Fiji Islands, all over, because the sanctuaries are there. We have to set the sanctuaries up.
 
-*[[3:07:40](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=11260s)]* **The school in Ghana** — IUIC built a school in West Africa, Ghana. This is years ago. This is in Kumasi, Ghana. A lot of people need to know that we're not about BS. When brothers and sisters believe in what we're talking about, send their donations, we put it to work for the people. Not only are we going to put it to work to build the sanctuaries, we're going to make sure that when the brothers and sisters come in, we're going to deal with them right, to make sure that they get themselves together, get their families together. Once we get them in, we got to teach them properly. We got to put this house in order. So these departments, we got people that's doing the work. But that sanctuary has to be maintained, y'all. Got to get the right spirits to make sure that things keep going. We need to be putting our hands to the plow and getting the work done. All hands on deck.
+*[[3:08:31](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=11311s)]* **The school in Ghana** — IUIC built a school in West Africa, Ghana. This is years ago. This is in Kumasi, Ghana. A lot of people need to know that we're not about BS. When brothers and sisters believe in what we're talking about, send their donations, we put it to work for the people. Not only are we going to put it to work to build the sanctuaries, we're going to make sure that when the brothers and sisters come in, we're going to deal with them right, to make sure that they get themselves together, get their families together. Once we get them in, we got to teach them properly. We got to put this house in order. So these departments, we got people that's doing the work. But that sanctuary has to be maintained, y'all. Got to get the right spirits to make sure that things keep going. We need to be putting our hands to the plow and getting the work done. All hands on deck.
 
 *[[3:14:08](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=11648s)]* **In The News: Videos from Ghana: Deacon Malachi's visit and keeping the Passover, the radio and TV shows, and the grand opening** — That's us keeping the Passover in Ghana. So I'm just letting you know this is the work that we got to continue to do all over the planet.
 
-*[[3:16:33](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=11793s)]* **In The News: Fat Joe the rapper: "And I want to dedicate this Thanksgiving to the young brother Javitz who got murdered in the Bronx"** — He ain't about celebrating Thanksgiving. He say he want to take whatever they were doing on that day and dedicate it to the brother. Joe got to learn the Bible. But I want you to hear the message behind what he's saying.
+*[[3:16:14](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=11774s)]* **In The News: Fat Joe the rapper: "And I want to dedicate this Thanksgiving to the young brother Javitz who got murdered in the Bronx"** — He ain't about celebrating Thanksgiving. He say he want to take whatever they were doing on that day and dedicate it to the brother. Joe got to learn the Bible. But I want you to hear the message behind what he's saying.
 
 <div class="reading">
 
-Reading from Posts on Telegram and ghtrends.com · read by Officer Liam  *[[3:18:39](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=11919s)]*
+Reading from Posts on Telegram and ghtrends.com · read by Officer Liam  *[[3:18:58](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=11938s)]*
 
 > Some members of Israel United in Christ (IUIC) hit the streets of New York demanding justice for 15-year-old Ghanaian student Javitz Frimpong.
 
@@ -1224,7 +1224,7 @@ Reading from Posts on Telegram and ghtrends.com · read by Officer Liam  *[[3:18
 </div>
 
 
-**[Ezekiel 11:16-21](/bible/ezekiel/11#v16)**  *[[3:19:27](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=11967s)]*
+**[Ezekiel 11:16-21](/bible/ezekiel/11#v16)**  *[[3:20:18](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=12018s)]*
 
 > <sup>[16](/bible/ezekiel/11#v16)</sup> Therefore say, Thus saith the Lord God; Although I have cast them far off among the heathen, and although I have scattered them among the countries, yet will I be to them as a little sanctuary in the countries where they shall come.
 
@@ -1249,14 +1249,14 @@ Reading from Posts on Telegram and ghtrends.com · read by Officer Liam  *[[3:18
 - But as for them whose heart walketh after the heart of their detestable things: The ones of us that don't repent, that don't get that mark of God.
 
 
-**[Matthew 24:14](/bible/matthew/24#v14)**  *[[3:22:34](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=12154s)]*
+**[Matthew 24:14](/bible/matthew/24#v14)**  *[[3:23:07](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=12187s)]*
 
 > <sup>[14](/bible/matthew/24#v14)</sup> And this gospel of the kingdom shall be preached in all the world for a witness unto all nations; and then shall the end come.
 
 - and then shall the end come: That's what this is talking about.
 
 
-**[Matthew 28:19-20](/bible/matthew/28#v19)**  *[[3:22:34](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=12154s)]*
+**[Matthew 28:19-20](/bible/matthew/28#v19)**  *[[3:23:43](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=12223s)]*
 
 > <sup>[19](/bible/matthew/28#v19)</sup> Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:
 
@@ -1269,7 +1269,7 @@ Reading from Posts on Telegram and ghtrends.com · read by Officer Liam  *[[3:18
 - Teaching them to observe all things whatsoever I have commanded you: Meaning the commandments. That devil black demon Pastor demon Pam, he ain't telling the people to keep the commandments that God written. For him to even touch that scripture, that's blasphemous.
 
 
-**[Luke 14:23](/bible/luke/14#v23)**  *[[3:24:13](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=12253s)]*
+**[Luke 14:23](/bible/luke/14#v23)**  *[[3:24:52](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=12292s)]*
 
 > <sup>[23](/bible/luke/14#v23)</sup> And the lord said unto the servant, Go out into the highways and hedges, and compel them to come in, that my house may be filled.
 
@@ -1278,7 +1278,7 @@ Reading from Posts on Telegram and ghtrends.com · read by Officer Liam  *[[3:18
 - that my house may be filled: His house is talking about the sanctuary. So, we got a big job to do.
 
 
-**[1 Peter 4:12-18](/bible/1-peter/4#v12)**  *[[3:25:02](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=12302s)]*
+**[1 Peter 4:12-18](/bible/1-peter/4#v12)**  *[[3:25:41](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=12341s)]*
 
 > <sup>[12](/bible/1-peter/4#v12)</sup> Beloved, think it not strange concerning the fiery trial which is to try you, as though some strange thing happened unto you:
 >
@@ -1303,9 +1303,9 @@ Reading from Posts on Telegram and ghtrends.com · read by Officer Liam  *[[3:18
 - And if the righteous scarcely be saved, where shall the ungodly and the sinner appear?: So you see how serious our job is? We got to make it through this thing by holding on to what we got.
 
 
-*[[3:27:27](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=12447s)]* **In The News: A video, "Gang territory": "Who gave you permission to come on my block?" ... "You'll fight over this block, but you won't wake up for it."** — I hope y'all caught the message. We got to be that way when it comes to this gospel in this sanctuary, right? We all got to put our hands to the plow.
+*[[3:28:20](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=12500s)]* **In The News: A video, "Gang territory": "Who gave you permission to come on my block?" ... "You'll fight over this block, but you won't wake up for it."** — I hope y'all caught the message. We got to be that way when it comes to this gospel in this sanctuary, right? We all got to put our hands to the plow.
 
-**[Romans 12:9-11](/bible/romans/12#v9)**  *[[3:47:48](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=13668s)]*
+**[Romans 12:9-11](/bible/romans/12#v9)**  *[[3:48:47](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=13727s)]*
 
 > <sup>[9](/bible/romans/12#v9)</sup> Let love be without dissimulation. Abhor that which is evil; cleave to that which is good.
 
@@ -1329,7 +1329,7 @@ Reading from Posts on Telegram and ghtrends.com · read by Officer Liam  *[[3:18
 
 ## In Closing
 
-*[[3:27:27](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=12447s)]* We got some real work to do, brothers and sisters. We got to do some real work. So with that, brothers and sisters, 12 tribes worldwide. And with that, we say shalom. Happy Sabbath. It was a pleasure being with you today. All praise to the Most High. Let's get into this work and let's get this job done.
+*[[3:48:47](https://www.youtube.com/watch?v=9Ia0BXsMCRM&t=13727s)]* We got some real work to do, brothers and sisters. We got to do some real work. So with that, brothers and sisters, 12 tribes worldwide. And with that, we say shalom. Happy Sabbath. It was a pleasure being with you today. All praise to the Most High. Let's get into this work and let's get this job done.
 
 ---
 

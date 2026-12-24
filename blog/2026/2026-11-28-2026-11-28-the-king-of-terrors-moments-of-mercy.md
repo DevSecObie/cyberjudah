@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "mercy"]
 
 ## Introduction
 
-*[[4:55](https://www.youtube.com/watch?v=UwDeK33hB0U&t=295s)]* All praises to the most high God. All praises. Happy Sabbath. Happy Sabbath. Happy Sabbath, brothers, sisters. All praises. We are here to rejoice in the Lord our God that made a covenant with us to keep his Sabbath day holy. So all praises to the most high God. So today's class entitled The King of Terrors and Moments of Mercy. The King of Terrors and Moments of Mercy. So I won't preface like I normally do. Spend about 10 minutes prefacing class. What I will do is we'll get into it because I do want to get through the entire class. I do want to get through it. There's some important things that we have to keep in mind. I know Deacon Asaph went over it a couple weeks back. Deacon Malachi touched on, Deacon Malachi last week, and we want to continue to drive the point home.
+*[[5:33](https://www.youtube.com/watch?v=UwDeK33hB0U&t=333s)]* All praises to the most high God. All praises. Happy Sabbath. Happy Sabbath. Happy Sabbath, brothers, sisters. All praises. We are here to rejoice in the Lord our God that made a covenant with us to keep his Sabbath day holy. So all praises to the most high God. So today's class entitled The King of Terrors and Moments of Mercy. The King of Terrors and Moments of Mercy. So I won't preface like I normally do. Spend about 10 minutes prefacing class. What I will do is we'll get into it because I do want to get through the entire class. I do want to get through it. There's some important things that we have to keep in mind. I know Deacon Asaph went over it a couple weeks back. Deacon Malachi touched on, Deacon Malachi last week, and we want to continue to drive the point home.
 
 ## Scriptures Opened
 
-**[Daniel 9:2](/bible/daniel/9#v2)**  *[[7:32](https://www.youtube.com/watch?v=UwDeK33hB0U&t=452s)]*
+**[Daniel 9:2](/bible/daniel/9#v2)**  *[[7:35](https://www.youtube.com/watch?v=UwDeK33hB0U&t=455s)]*
 
 > <sup>[2](/bible/daniel/9#v2)</sup> In the first year of his reign I Daniel understood by books the number of the years, whereof the word of the Lord came to Jeremiah the prophet, that he would accomplish seventy years in the desolations of Jerusalem.
 
 - In the first year of his reign I Daniel understood by books the number of the years: So what I want to highlight first is the prophet Daniel, the mighty prophet Daniel said he understood the times by reading the books or the writings of the prophet Jeremiah.
 
 
-**[Daniel 9:4-6](/bible/daniel/9#v4)**  *[[8:42](https://www.youtube.com/watch?v=UwDeK33hB0U&t=522s)]*
+**[Daniel 9:4-6](/bible/daniel/9#v4)**  *[[8:54](https://www.youtube.com/watch?v=UwDeK33hB0U&t=534s)]*
 
 > <sup>[4](/bible/daniel/9#v4)</sup> And I prayed unto the Lord my God, and made my confession, and said, O Lord, the great and dreadful God, keeping the covenant and mercy to them that love him, and to them that keep his commandments;
 
@@ -49,14 +49,14 @@ tags: ["IUIC in the ClassRoom", "mercy"]
 - Neither have we hearkened unto thy servants the prophets: So remember where we started. Daniel read the words of Jeremiah, a prophet, in order to see what the sign of the times would be. So now Daniel is confessing to the Lord and stating that we have sinned. We have to do the same exact thing, and we have not hearkened to the prophets.
 
 
-**[Daniel 9:9](/bible/daniel/9#v9)**  *[[14:35](https://www.youtube.com/watch?v=UwDeK33hB0U&t=875s)]*
+**[Daniel 9:9](/bible/daniel/9#v9)**  *[[14:46](https://www.youtube.com/watch?v=UwDeK33hB0U&t=886s)]*
 
 > <sup>[9](/bible/daniel/9#v9)</sup> To the Lord our God belong mercies and forgivenesses, though we have rebelled against him;
 
 - To the Lord our God belong mercies and forgivenesses, though we have rebelled against him: Now this is very important. Though we have rebelled against the Lord, what belongs to him? The Lord is forgiving. The Lord is merciful. Because he's made covenants with the children of Israel. He's made covenants with Abraham, Isaac, and Jacob. Because of those covenants, because of those promises he made to Abraham, he's extending mercy and forgiveness. Because the Lord is not going to break his covenants.
 
 
-**[Isaiah 40:2](/bible/isaiah/40#v2)**  *[[15:31](https://www.youtube.com/watch?v=UwDeK33hB0U&t=931s)]*
+**[Isaiah 40:2](/bible/isaiah/40#v2)**  *[[15:49](https://www.youtube.com/watch?v=UwDeK33hB0U&t=949s)]*
 
 > <sup>[2](/bible/isaiah/40#v2)</sup> Speak ye comfortably to Jerusalem, and cry unto her, that her warfare is accomplished, that her iniquity is pardoned: for she hath received of the Lord’s hand double for all her sins.
 
@@ -65,7 +65,7 @@ tags: ["IUIC in the ClassRoom", "mercy"]
 - for she hath received of the Lord’s hand double for all her sins: What did Israel receive? Double. So for the transgressions that we've committed, the Lord has punished us double for our transgressions.
 
 
-**[Ezra 9:13](/bible/ezra/9#v13)**  *[[16:32](https://www.youtube.com/watch?v=UwDeK33hB0U&t=992s)]*
+**[Ezra 9:13](/bible/ezra/9#v13)**  *[[17:28](https://www.youtube.com/watch?v=UwDeK33hB0U&t=1048s)]*
 
 > <sup>[13](/bible/ezra/9#v13)</sup> And after all that is come upon us for our evil deeds, and for our great trespass, seeing that thou our God hast punished us less than our iniquities deserve, and hast given us such deliverance as this;
 
@@ -76,7 +76,7 @@ tags: ["IUIC in the ClassRoom", "mercy"]
 - And after all that is come upon us for our evil deeds: So remember this is post Babylon conquering Jerusalem, burning our temple. And this is the rebuilding time. So they got a chance to actually see captivity. They got a chance to see Jerusalem being destroyed, our women and children being killed in the streets. And Ezra is saying, even though my forefathers, myself have witnessed this, we actually deserve worse.
 
 
-**[Isaiah 54:6-8](/bible/isaiah/54#v6)**  *[[19:50](https://www.youtube.com/watch?v=UwDeK33hB0U&t=1190s)]*
+**[Isaiah 54:6-8](/bible/isaiah/54#v6)**  *[[20:50](https://www.youtube.com/watch?v=UwDeK33hB0U&t=1250s)]*
 
 > <sup>[6](/bible/isaiah/54#v6)</sup> For the Lord hath called thee as a woman forsaken and grieved in spirit, and a wife of youth, when thou wast refused, saith thy God.
 >
@@ -95,7 +95,7 @@ tags: ["IUIC in the ClassRoom", "mercy"]
 - but with everlasting kindness will I have mercy on thee: So God says he has everlasting kindness. We read earlier forgiveness and mercy. All of these are saying the same exact thing.
 
 
-**[Bel and the Dragon 1:33-38](/bible/bel-and-the-dragon/1#v33)**  *[[26:48](https://www.youtube.com/watch?v=UwDeK33hB0U&t=1608s)]*
+**[Bel and the Dragon 1:33-38](/bible/bel-and-the-dragon/1#v33)**  *[[27:35](https://www.youtube.com/watch?v=UwDeK33hB0U&t=1655s)]*
 
 > <sup>[33](/bible/bel-and-the-dragon/1#v33)</sup> Now there was in Jewry a prophet, called Habbacuc, who had made pottage, and had broken bread in a bowl, and was going into the field, for to bring it to the reapers.
 
@@ -120,7 +120,7 @@ tags: ["IUIC in the ClassRoom", "mercy"]
 - Thou hast remembered me, O God: So what did Daniel realize at that moment? God is showing him mercy. In those times of adversity, you may forget that the Lord is merciful. John in prison, he sent his servants to go ask Christ if he's the one. So the Lord will send comfort. He will send relief. But sometimes it may be through someone else. Nah, it might be the brother who you really ain't talk to like that. It might be the sister that you ain't really mess with like that. And the Lord is sending them unto you for relief, to do what? To show his mercy.
 
 
-**[Psalms 57:4](/bible/psalms/57#v4)**  *[[33:36](https://www.youtube.com/watch?v=UwDeK33hB0U&t=2016s)]*
+**[Psalms 57:4](/bible/psalms/57#v4)**  *[[34:18](https://www.youtube.com/watch?v=UwDeK33hB0U&t=2058s)]*
 
 > <sup>[4](/bible/psalms/57#v4)</sup> My soul is among lions: and I lie even among them that are set on fire, even the sons of men, whose teeth are spears and arrows, and their tongue a sharp sword.
 
@@ -129,21 +129,21 @@ tags: ["IUIC in the ClassRoom", "mercy"]
 - whose teeth are spears and arrows: Are like spears and arrows, piercing us day and night. But are we not comparable to the same process? Because we're among the nations, and the Bible says there it's like being surrounded by lions. They're always ready to devour us. When you read like Psalms chapter 10, it said they sit in the lurking places. They hunt our steps. These are all the things that lions do.
 
 
-**[Bel and the Dragon 1:38](/bible/bel-and-the-dragon/1#v38)**  *[[35:41](https://www.youtube.com/watch?v=UwDeK33hB0U&t=2141s)]*
+**[Bel and the Dragon 1:38](/bible/bel-and-the-dragon/1#v38)**  *[[36:16](https://www.youtube.com/watch?v=UwDeK33hB0U&t=2176s)]*
 
 > <sup>[38](/bible/bel-and-the-dragon/1#v38)</sup> And Daniel said, Thou hast remembered me, O God: neither hast thou forsaken them that seek thee and love thee.
 
 - neither hast thou forsaken them that seek thee and love thee: Goes back to the same thing. Who's the Lord going to show mercy unto? Those that keep the commandments, right? So Daniel is sharing the same sentiment. The Lord is not going to forsake those that love him, that keep his commandments, that diligently seek after him, that keep covenant with him. The Lord is not going to forsake them at all.
 
 
-**[1 Kings 17:1](/bible/1-kings/17#v1)**  *[[36:40](https://www.youtube.com/watch?v=UwDeK33hB0U&t=2200s)]*
+**[1 Kings 17:1](/bible/1-kings/17#v1)**  *[[37:20](https://www.youtube.com/watch?v=UwDeK33hB0U&t=2240s)]*
 
 > <sup>[1](/bible/1-kings/17#v1)</sup> And Elijah the Tishbite, who was of the inhabitants of Gilead, said unto Ahab, As the Lord God of Israel liveth, before whom I stand, there shall not be dew nor rain these years, but according to my word.
 
 - there shall not be dew nor rain these years, but according to my word: So, we just read Elijah said there won't be any rain these years. So, now you got to wonder, remember Daniel learned the times by reading the words of who? Jeremiah. So now we have to be able to, how long is these years? We got to read it somewhere, right?
 
 
-**[Luke 4:25](/bible/luke/4#v25)**  *[[37:33](https://www.youtube.com/watch?v=UwDeK33hB0U&t=2253s)]*
+**[Luke 4:25](/bible/luke/4#v25)**  *[[38:22](https://www.youtube.com/watch?v=UwDeK33hB0U&t=2302s)]*
 
 > <sup>[25](/bible/luke/4#v25)</sup> But I tell you of a truth, many widows were in Israel in the days of Elias, when the heaven was shut up three years and six months, when great famine was throughout all the land;
 
@@ -152,7 +152,7 @@ tags: ["IUIC in the ClassRoom", "mercy"]
 - when great famine was throughout all the land: So no rain for three years and six months caused a great famine to be throughout the land. These years is three years and six months of no rain.
 
 
-*[[37:33](https://www.youtube.com/watch?v=UwDeK33hB0U&t=2253s)]* So Elias is Elijah. That's just a Greek variation of Elijah.
+*[[38:33](https://www.youtube.com/watch?v=UwDeK33hB0U&t=2313s)]* So Elias is Elijah. That's just a Greek variation of Elijah.
 
 <div class="reading">
 
@@ -163,7 +163,7 @@ Strong's Greek dictionary
 </div>
 
 
-**[1 Kings 17:2-16](/bible/1-kings/17#v2)**  *[[38:44](https://www.youtube.com/watch?v=UwDeK33hB0U&t=2324s)]*
+**[1 Kings 17:2-16](/bible/1-kings/17#v2)**  *[[39:42](https://www.youtube.com/watch?v=UwDeK33hB0U&t=2382s)]*
 
 > <sup>[2](/bible/1-kings/17#v2)</sup> And the word of the Lord came unto him, saying,
 >
@@ -222,7 +222,7 @@ Strong's Greek dictionary
 - according to the word of the Lord, which he spake by Elijah: So God spake through Elijah himself.
 
 
-**[Isaiah 8:21](/bible/isaiah/8#v21)**  *[[51:58](https://www.youtube.com/watch?v=UwDeK33hB0U&t=3118s)]*
+**[Isaiah 8:21](/bible/isaiah/8#v21)**  *[[53:10](https://www.youtube.com/watch?v=UwDeK33hB0U&t=3190s)]*
 
 > <sup>[21](/bible/isaiah/8#v21)</sup> And they shall pass through it, hardly bestead and hungry: and it shall come to pass, that when they shall be hungry, they shall fret themselves, and curse their king and their God, and look upward.
 
@@ -235,7 +235,7 @@ Strong's Greek dictionary
 
 <div class="reading">
 
-Reading from On-screen text: grocery stores and retailers dump edible food  *[[56:02](https://www.youtube.com/watch?v=UwDeK33hB0U&t=3362s)]*
+Reading from On-screen text: grocery stores and retailers dump edible food  *[[56:31](https://www.youtube.com/watch?v=UwDeK33hB0U&t=3391s)]*
 
 > Grocery stores and retailers dump millions of tons of edible food every year, primarily driven by strict quality standards, equipment failures, and logistical costs rather than actual spoilage.
 
@@ -246,7 +246,7 @@ Reading from On-screen text: grocery stores and retailers dump edible food  *[[5
 
 *[[56:56](https://www.youtube.com/watch?v=UwDeK33hB0U&t=3416s)]* So, we just have to make sure that the spirit that we're in is the right spirit, and that spirit remains even during times of adversity. Everybody understand that? Meaning, we all have work to do. We still have to labor for it. Why? Because we have not been through every circumstance yet. And each time we step into another phase, another time or another season, whatever the case may be, the Lord is going to reveal another side of us that needs to be worked on. Every single facet of your life is supposed to show you growth, or a place where you need to grow.
 
-**[Isaiah 17:4](/bible/isaiah/17#v4)**  *[[57:52](https://www.youtube.com/watch?v=UwDeK33hB0U&t=3472s)]*
+**[Isaiah 17:4](/bible/isaiah/17#v4)**  *[[58:38](https://www.youtube.com/watch?v=UwDeK33hB0U&t=3518s)]*
 
 > <sup>[4](/bible/isaiah/17#v4)</sup> And in that day it shall come to pass, that the glory of Jacob shall be made thin, and the fatness of his flesh shall wax lean.
 
@@ -255,16 +255,16 @@ Reading from On-screen text: grocery stores and retailers dump edible food  *[[5
 - and the fatness of his flesh shall wax lean: So the abundance that we once had is going to be diminished and cause us to become what? To become thin and lean. Now does that mean it's going to go to that extreme? Not necessarily. Right. But there's going to be some changes. Thus sayeth the Lord.
 
 
-**[Isaiah 17:7](/bible/isaiah/17#v7)**  *[[58:52](https://www.youtube.com/watch?v=UwDeK33hB0U&t=3532s)]*
+**[Isaiah 17:7](/bible/isaiah/17#v7)**  *[[59:50](https://www.youtube.com/watch?v=UwDeK33hB0U&t=3590s)]*
 
 > <sup>[7](/bible/isaiah/17#v7)</sup> At that day shall a man look to his Maker, and his eyes shall have respect to the Holy One of Israel.
 
 - At that day shall a man look to his Maker: So during that time, you have some that will look up to heaven and curse God, and you'll have some that will look up to heaven and glorify the maker. Which one is it going to be? So we have examples to labor towards. If you're the one who, in the time where it's not plenteous anymore, you'll curse God and say, "God, why you doing this to us?" But we have to know that we are being punished less than we deserve. So now what we should be doing is praying for the Lord's mercy. Everybody understand that?
 
 
-*[[1:00:56](https://www.youtube.com/watch?v=UwDeK33hB0U&t=3656s)]* So my point, the point of this is the prophets. So Daniel, in order to understand the time frame, in order to understand the level of atrocities, he had to read the prophecies of Jeremiah. So we've been reading the prophecies of Isaiah. We've been reading the prophecies of Ezra. We've been reading Ezekiel. We've been reading numerous prophets that are all saying the same thing.
+*[[1:01:15](https://www.youtube.com/watch?v=UwDeK33hB0U&t=3675s)]* So my point, the point of this is the prophets. So Daniel, in order to understand the time frame, in order to understand the level of atrocities, he had to read the prophecies of Jeremiah. So we've been reading the prophecies of Isaiah. We've been reading the prophecies of Ezra. We've been reading Ezekiel. We've been reading numerous prophets that are all saying the same thing.
 
-**[Ezekiel 4:16-17](/bible/ezekiel/4#v16)**  *[[1:00:56](https://www.youtube.com/watch?v=UwDeK33hB0U&t=3656s)]*
+**[Ezekiel 4:16-17](/bible/ezekiel/4#v16)**  *[[1:02:02](https://www.youtube.com/watch?v=UwDeK33hB0U&t=3722s)]*
 
 > <sup>[16](/bible/ezekiel/4#v16)</sup> Moreover he said unto me, Son of man, behold, I will break the staff of bread in Jerusalem: and they shall eat bread by weight, and with care; and they shall drink water by measure, and with astonishment:
 
@@ -281,7 +281,7 @@ Reading from On-screen text: grocery stores and retailers dump edible food  *[[5
 - and consume away for their iniquity: So here it is. I want you all to be able to recognize the fact that the bread is being broken. The plentiful is now gone. What is the reason behind it? Because of iniquities. Because of sin. Everybody understand that? So sin is involved here. And because of that, the Lord says, "I'm going to take away all of the plenty that you had, and then you're going to want more." Consume away in your iniquity. Meaning, you don't want to come out of your sins.
 
 
-**[Sirach 39:28-31](/bible/sirach/39#v28)**  *[[1:03:59](https://www.youtube.com/watch?v=UwDeK33hB0U&t=3839s)]*
+**[Sirach 39:28-31](/bible/sirach/39#v28)**  *[[1:04:29](https://www.youtube.com/watch?v=UwDeK33hB0U&t=3869s)]*
 
 > <sup>[28](/bible/sirach/39#v28)</sup> There be spirits that are created for vengeance, which in their fury lay on sore strokes; in the time of destruction they pour out their force, and appease the wrath of him that made them.
 
@@ -302,7 +302,7 @@ Reading from On-screen text: grocery stores and retailers dump edible food  *[[5
 - They shall rejoice in his commandment: So here's the thing. The scripture is telling us that everything operates perfectly according to the commandment of God, except us. When the Lord says, "Famine, you're up," famine be sitting there at the edge of the bench like, "Put me in, coach." And when the Lord says, "Go ahead, famine," famine rejoices to go forth and plague a certain area. Everybody understand that? It rejoices.
 
 
-**[Psalms 37:14-16](/bible/psalms/37#v14)**  *[[1:10:08](https://www.youtube.com/watch?v=UwDeK33hB0U&t=4208s)]*
+**[Psalms 37:14-16](/bible/psalms/37#v14)**  *[[1:10:35](https://www.youtube.com/watch?v=UwDeK33hB0U&t=4235s)]*
 
 > <sup>[14](/bible/psalms/37#v14)</sup> The wicked have drawn out the sword, and have bent their bow, to cast down the poor and needy, and to slay such as be of upright conversation.
 >
@@ -313,14 +313,14 @@ Reading from On-screen text: grocery stores and retailers dump edible food  *[[5
 - A little that a righteous man hath is better than the riches of many wicked: So what time frame are we talking about? We're talking about times of destruction, times of famine, times of need, times of affliction. Correct? A little what? A little money, a little food, whatever it is in small quantities that a righteous man has is better than the abundance that the wicked have.
 
 
-**[Sirach 31:19](/bible/sirach/31#v19)**  *[[1:11:08](https://www.youtube.com/watch?v=UwDeK33hB0U&t=4268s)]*
+**[Sirach 31:19](/bible/sirach/31#v19)**  *[[1:11:56](https://www.youtube.com/watch?v=UwDeK33hB0U&t=4316s)]*
 
 > <sup>[19](/bible/sirach/31#v19)</sup> A very little is sufficient for a man well nurtured, and he fetcheth not his wind short upon his bed.
 
 - A very little is sufficient for a man well nurtured: So we just read in Psalms 37, a little that a righteous man have is better than the abundance that the wicked may have. Because it may not be in abundance like it once was, but the Bible says not just a little. It says a very little. Not just a little bit. So when that sister said she only had a little bit of meal for her and her son, the Lord said the little that that righteous household had is better than the other areas where kings are eating fat. Because think about it, you have the mighty prophet Elijah. The Lord sent him to this widow woman. Why would the Lord send a mighty prophet to a wicked woman's house and have him breaking bread with her? So, he goes and he gets assisted by a righteous woman and her son, cuz later on, when you read in the chapter, her son falls sick and Elijah actually heals him.
 
 
-**[1 Kings 17:16-24](/bible/1-kings/17#v16)**  *[[1:13:18](https://www.youtube.com/watch?v=UwDeK33hB0U&t=4398s)]*
+**[1 Kings 17:16-24](/bible/1-kings/17#v16)**  *[[1:14:17](https://www.youtube.com/watch?v=UwDeK33hB0U&t=4457s)]*
 
 > <sup>[16](/bible/1-kings/17#v16)</sup> And the barrel of meal wasted not, neither did the cruse of oil fail, according to the word of the Lord, which he spake by Elijah.
 >
@@ -351,16 +351,16 @@ Reading from On-screen text: grocery stores and retailers dump edible food  *[[5
 
 *[[1:18:25](https://www.youtube.com/watch?v=UwDeK33hB0U&t=4705s)]* **In The News: A contract security worker who helped clear the Super Dome after Hurricane Katrina: "There was a gag order on that entire thing."** — So just, some of you may know, this is during Hurricane Katrina. Everybody understand that? So during Hurricane Katrina many of our people sought refuge in the Super Dome, where the New Orleans Saints play football. And he's now giving an account, because NDAs were signed and gag orders were given, because you only hear a little bit about what happened in the Super Dome. But you don't hear much, because there was a gag order where all those officials that were working and had to provide security and law enforcement or whatever, they were unable to speak about it.
 
-**[Psalms 37:19](/bible/psalms/37#v19)**  *[[1:18:25](https://www.youtube.com/watch?v=UwDeK33hB0U&t=4705s)]*
+**[Psalms 37:19](/bible/psalms/37#v19)**  *[[1:19:06](https://www.youtube.com/watch?v=UwDeK33hB0U&t=4746s)]*
 
 > <sup>[19](/bible/psalms/37#v19)</sup> They shall not be ashamed in the evil time: and in the days of famine they shall be satisfied.
 
 - They shall not be ashamed in the evil time: I just want to give you a glimpse of it.
 
 
-*[[1:21:03](https://www.youtube.com/watch?v=UwDeK33hB0U&t=4863s)]* **In The News: The same man: "It's like somebody got killed in this house and they just dragged the body out and just left it cuz who's going to freaking catch you?"** — Now, that is only a drop in the bucket in comparison to what we've been reading the Lord is going to do. Everybody understand that? So that's an evil time, where there's lawlessness, there's people in great destitude. Our people are looking for some relief or mercy from the Lord. He said it got to the point where anybody with a gun, meaning any white person with a gun, was able to come and provide security. So he's telling about an evil time. Now, for those of us who only watched it on the news, I know being in it was far more horrific than the news even gave us. The Bible is giving us an insight on how evil the times will be.
+*[[1:21:49](https://www.youtube.com/watch?v=UwDeK33hB0U&t=4909s)]* **In The News: The same man: "It's like somebody got killed in this house and they just dragged the body out and just left it cuz who's going to freaking catch you?"** — Now, that is only a drop in the bucket in comparison to what we've been reading the Lord is going to do. Everybody understand that? So that's an evil time, where there's lawlessness, there's people in great destitude. Our people are looking for some relief or mercy from the Lord. He said it got to the point where anybody with a gun, meaning any white person with a gun, was able to come and provide security. So he's telling about an evil time. Now, for those of us who only watched it on the news, I know being in it was far more horrific than the news even gave us. The Bible is giving us an insight on how evil the times will be.
 
-**[Psalms 37:19-20](/bible/psalms/37#v19)**  *[[1:24:11](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5051s)]*
+**[Psalms 37:19-20](/bible/psalms/37#v19)**  *[[1:24:19](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5059s)]*
 
 > <sup>[19](/bible/psalms/37#v19)</sup> They shall not be ashamed in the evil time: and in the days of famine they shall be satisfied.
 
@@ -385,14 +385,14 @@ Reading from On-screen text: grocery stores and retailers dump edible food  *[[5
 - Then answered Bildad the Shuhite: So, real quick, Bildad the Shuhite. Job's friends came to him speaking words that the Lord was not pleased with, because as they would say things about the wicked and how the wicked would perish, they didn't realize they were actually talking about themselves.
 
 
-**[Job 18:5](/bible/job/18#v5)**  *[[1:27:26](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5246s)]*
+**[Job 18:5](/bible/job/18#v5)**  *[[1:28:07](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5287s)]*
 
 > <sup>[5](/bible/job/18#v5)</sup> Yea, the light of the wicked shall be put out, and the spark of his fire shall not shine.
 
 - Yea, the light of the wicked shall be put out: So now they're telling Job this as though Job is the wicked, but it's not Job, it's them. But they're telling you the way the wicked shall be punished. And they were right about that.
 
 
-**[Job 18:11-13](/bible/job/18#v11)**  *[[1:28:16](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5296s)]*
+**[Job 18:11-13](/bible/job/18#v11)**  *[[1:28:34](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5314s)]*
 
 > <sup>[11](/bible/job/18#v11)</sup> Terrors shall make him afraid on every side, and shall drive him to his feet.
 
@@ -407,7 +407,7 @@ Reading from On-screen text: grocery stores and retailers dump edible food  *[[5
 - It shall devour the strength of his skin: What usually happens in your skin? Pestilence, or plagues. Everybody understand that? So Bildad is telling this to Job, meaning the plagues and the boils that's in your skin is cuz you wicked. But God says the real wicked are going to suffer those same plagues and pestilences. The prophets, and even though Bildad is speaking about Job, he's right. This is the judgment of the wicked. So, you have to decide what side of the fence you going to be on, because there will be those of our people who are going to suffer hunger, who are going to suffer destruction and wars, who are going to suffer pestilences. But the Bible says the righteous is not going to have to go through that the way the wicked will.
 
 
-**[Job 18:14](/bible/job/18#v14)**  *[[1:30:55](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5455s)]*
+**[Job 18:14](/bible/job/18#v14)**  *[[1:31:31](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5491s)]*
 
 > <sup>[14](/bible/job/18#v14)</sup> His confidence shall be rooted out of his tabernacle, and it shall bring him to the king of terrors.
 
@@ -416,21 +416,21 @@ Reading from On-screen text: grocery stores and retailers dump edible food  *[[5
 - and it shall bring him to the king of terrors: To the king of terrors. So Bildad is saying this to Job as though Job is wicked. Why? Because the judgments of the wicked, everybody knows what the wicked go through. But he was painting a righteous man as this wicked. But Job was not the wicked. It was them. Everybody understand that?
 
 
-**[Daniel 4:17](/bible/daniel/4#v17)**  *[[1:32:37](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5557s)]*
+**[Daniel 4:17](/bible/daniel/4#v17)**  *[[1:33:02](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5582s)]*
 
 > <sup>[17](/bible/daniel/4#v17)</sup> This matter is by the decree of the watchers, and the demand by the word of the holy ones: to the intent that the living may know that the most High ruleth in the kingdom of men, and giveth it to whomsoever he will, and setteth up over it the basest of men.
 
 - that the most High ruleth in the kingdom of men: So we normally attribute that to, let's say today, Trump, right? The Lord rules in the kingdom of men. And the Lord sets up whomever he needs to fulfill his will. And it's not just in America, all over the world. Whomever the Lord needs to be in various positions is exactly who's there, because his will needs to be accomplished.
 
 
-**[Isaiah 24:16](/bible/isaiah/24#v16)**  *[[1:33:42](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5622s)]*
+**[Isaiah 24:16](/bible/isaiah/24#v16)**  *[[1:34:12](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5652s)]*
 
 > <sup>[16](/bible/isaiah/24#v16)</sup> From the uttermost part of the earth have we heard songs, even glory to the righteous. But I said, My leanness, my leanness, woe unto me! the treacherous dealers have dealt treacherously; yea, the treacherous dealers have dealt very treacherously.
 
 - yea, the treacherous dealers have dealt very treacherously: So the treacherous dealers have dealt very treacherously.
 
 
-**[Isaiah 24:7](/bible/isaiah/24#v7)**  *[[1:33:42](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5622s)]*
+**[Isaiah 24:7](/bible/isaiah/24#v7)**  *[[1:34:44](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5684s)]*
 
 > <sup>[7](/bible/isaiah/24#v7)</sup> The new wine mourneth, the vine languisheth, all the merryhearted do sigh.
 
@@ -439,14 +439,14 @@ Reading from On-screen text: grocery stores and retailers dump edible food  *[[5
 - all the merryhearted do sigh: Because what is wine for? To make men merry. So he says there's no time of merry. Everybody worried. We can't make no wine.
 
 
-**[Isaiah 24:13](/bible/isaiah/24#v13)**  *[[1:36:07](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5767s)]*
+**[Isaiah 24:13](/bible/isaiah/24#v13)**  *[[1:36:09](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5769s)]*
 
 > <sup>[13](/bible/isaiah/24#v13)</sup> When thus it shall be in the midst of the land among the people, there shall be as the shaking of an olive tree, and as the gleaning grapes when the vintage is done.
 
 - and as the gleaning grapes when the vintage is done: Meaning there is nothing on the vines. So Isaiah is dealing with a time that there's a lack of, and in that time the treacherous dealer deals treacherously.
 
 
-**[Isaiah 24:10](/bible/isaiah/24#v10)**  *[[1:36:07](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5767s)]*
+**[Isaiah 24:10](/bible/isaiah/24#v10)**  *[[1:36:54](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5814s)]*
 
 > <sup>[10](/bible/isaiah/24#v10)</sup> The city of confusion is broken down: every house is shut up, that no man may come in.
 
@@ -455,7 +455,7 @@ Reading from On-screen text: grocery stores and retailers dump edible food  *[[5
 
 <div class="reading">
 
-Reading from On-screen text: fiscal year 2027 defense funding  *[[1:37:15](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5835s)]*
+Reading from On-screen text: fiscal year 2027 defense funding  *[[1:37:51](https://www.youtube.com/watch?v=UwDeK33hB0U&t=5871s)]*
 
 > Fiscal year 2027 defense funding potential post-midterm outcomes. The US Department of Defense and the rest of the federal government are currently operating under a continuing resolution through December 11th to start fiscal year 2027 with Congress punting on taking action on full-year appropriations and reconciliation in response to the Trump administration's 1.5 trillion budget request.
 
@@ -474,7 +474,7 @@ Reading from On-screen text: fiscal year 2027 defense funding  *[[1:37:15](https
 </div>
 
 
-**[Lamentations 4:17-19](/bible/lamentations/4#v17)**  *[[1:42:01](https://www.youtube.com/watch?v=UwDeK33hB0U&t=6121s)]*
+**[Lamentations 4:17-19](/bible/lamentations/4#v17)**  *[[1:43:04](https://www.youtube.com/watch?v=UwDeK33hB0U&t=6184s)]*
 
 > <sup>[17](/bible/lamentations/4#v17)</sup> As for us, our eyes as yet failed for our vain help: in our watching we have watched for a nation that could not save us.
 
@@ -489,7 +489,7 @@ Reading from On-screen text: fiscal year 2027 defense funding  *[[1:37:15](https
 - they laid wait for us in the wilderness: So y'all are learning how to dwell in the wilderness during tabernacles, right? Again, we've gone over this many of times, but what I want to show you is, in the time of those terrors, there's glimmers of the Lord's mercy. Now, you have to be in the spirit to recognize that it's mercies of the Lord, because it's easy in the time of tribulation to throw your hands up, curse your God. That's what we read in Isaiah chapter 8. But the Lord says he's going to give you a little, and that's sufficient. He's going to show you what charity is among brethren. He said, "I'm showing you that now. What do you think this is all for?" We're not always going to have these various schools to dwell in. So, have you been building those relationships outside of the school doors? Sisters, only y'all can answer, because if the only time you seeing your sisters, and brothers seeing brothers, is on the Sabbath day, you're doing yourself a disservice.
 
 
-**[2 Chronicles 16:7-9](/bible/2-chronicles/16#v7)**  *[[1:46:39](https://www.youtube.com/watch?v=UwDeK33hB0U&t=6399s)]*
+**[2 Chronicles 16:7-9](/bible/2-chronicles/16#v7)**  *[[1:47:03](https://www.youtube.com/watch?v=UwDeK33hB0U&t=6423s)]*
 
 > <sup>[7](/bible/2-chronicles/16#v7)</sup> And at that time Hanani the seer came to Asa king of Judah, and said unto him, Because thou hast relied on the king of Syria, and not relied on the Lord thy God, therefore is the host of the king of Syria escaped out of thine hand.
 >
@@ -504,7 +504,7 @@ Reading from On-screen text: fiscal year 2027 defense funding  *[[1:37:15](https
 
 <div class="reading">
 
-Reading from On-screen article: hackers breach US Air Force cloud platform  *[[1:49:45](https://www.youtube.com/watch?v=UwDeK33hB0U&t=6585s)]*
+Reading from On-screen article: hackers breach US Air Force cloud platform  *[[1:50:33](https://www.youtube.com/watch?v=UwDeK33hB0U&t=6633s)]*
 
 > Hackers breach US Air Force flagship cloud computing platform, jeopardizing sensitive info. Hackers have reportedly breached the US Air Force's flagship cloud computing platform, potentially jeopardizing sensitive military personnel and logistics data. The intrusion was discovered during an upgrade to the Cloud One system. Though the identity of the hackers and whether any data was stolen remain unknown, Reuters reported.
 
@@ -517,19 +517,19 @@ Reading from On-screen article: hackers breach US Air Force cloud platform  *[[1
 </div>
 
 
-**[2 Esdras 16:1](/bible/2-esdras/16#v1)**  *[[1:53:12](https://www.youtube.com/watch?v=UwDeK33hB0U&t=6792s)]*
+**[2 Esdras 16:1](/bible/2-esdras/16#v1)**  *[[1:53:43](https://www.youtube.com/watch?v=UwDeK33hB0U&t=6823s)]*
 
 > <sup>[1](/bible/2-esdras/16#v1)</sup> Woe be unto thee, Babylon, and Asia! woe be unto thee, Egypt, and Syria!
 
 
-**[2 Esdras 16:4](/bible/2-esdras/16#v4)**  *[[1:53:12](https://www.youtube.com/watch?v=UwDeK33hB0U&t=6792s)]*
+**[2 Esdras 16:4](/bible/2-esdras/16#v4)**  *[[1:53:56](https://www.youtube.com/watch?v=UwDeK33hB0U&t=6836s)]*
 
 > <sup>[4](/bible/2-esdras/16#v4)</sup> A fire is sent among you, and who may quench it?
 
 - A fire is sent among you, and who may quench it: So this again, this is prophetic. Babylon is going to be destroyed. And God says, this is what God says, a fire is lit. He says the fire is lit. No one can put out or stop the motion that God has already set in place. Nobody can stop this.
 
 
-**[Revelation 17:16-17](/bible/revelation/17#v16)**  *[[1:54:06](https://www.youtube.com/watch?v=UwDeK33hB0U&t=6846s)]*
+**[Revelation 17:16-17](/bible/revelation/17#v16)**  *[[1:55:01](https://www.youtube.com/watch?v=UwDeK33hB0U&t=6901s)]*
 
 > <sup>[16](/bible/revelation/17#v16)</sup> And the ten horns which thou sawest upon the beast, these shall hate the whore, and shall make her desolate and naked, and shall eat her flesh, and burn her with fire.
 
@@ -544,7 +544,7 @@ Reading from On-screen article: hackers breach US Air Force cloud platform  *[[1
 - For God hath put in their hearts to fulfil his will: So wait, wait, wait. Who's causing NATO to turn against America? So this is why it said that in Second Ezra chapter 16, the fire is sent among Babylon, Asia, so on and so forth, and no one can quench it, cuz God already put it in their heart to burn the with fire. God already put that in their heart. The same way the Lord told Elijah, there's a widow woman in the city outside of Jordan that's going to sustain thee. So before he even got there, the Lord already put it in her heart to make that bread for Elijah.
 
 
-**[2 Esdras 16:5-10](/bible/2-esdras/16#v5)**  *[[1:56:01](https://www.youtube.com/watch?v=UwDeK33hB0U&t=6961s)]*
+**[2 Esdras 16:5-10](/bible/2-esdras/16#v5)**  *[[1:56:46](https://www.youtube.com/watch?v=UwDeK33hB0U&t=7006s)]*
 
 > <sup>[5](/bible/2-esdras/16#v5)</sup> Plagues are sent unto you, and what is he that may drive them away?
 
@@ -565,7 +565,7 @@ Reading from On-screen article: hackers breach US Air Force cloud platform  *[[1
 > <sup>[10](/bible/2-esdras/16#v10)</sup> He shall cast lightnings, and who shall not fear? he shall thunder, and who shall not be afraid?
 
 
-**[2 Esdras 16:18](/bible/2-esdras/16#v18)**  *[[1:57:50](https://www.youtube.com/watch?v=UwDeK33hB0U&t=7070s)]*
+**[2 Esdras 16:18](/bible/2-esdras/16#v18)**  *[[1:58:13](https://www.youtube.com/watch?v=UwDeK33hB0U&t=7093s)]*
 
 > <sup>[18](/bible/2-esdras/16#v18)</sup> The beginning of sorrows and great mournings; the beginning of famine and great death; the beginning of wars, and the powers shall stand in fear; the beginning of evils! what shall I do when these evils shall come?
 
@@ -576,7 +576,7 @@ Reading from On-screen article: hackers breach US Air Force cloud platform  *[[1
 - what shall I do when these evils shall come: Ezra says, "What shall he do when these evils come?" Where will Ezra be when this is happening? Ezra will be back in the earth. So, I say that to say, the same way Elijah had to get relief from someone, that relief may be from, that person may be Ezra in the last days. So, we have to be mindful of how we entertain or treat strangers, because they might be angels unaware. Y'all understand that?
 
 
-**[2 Esdras 16:21-22](/bible/2-esdras/16#v21)**  *[[1:59:43](https://www.youtube.com/watch?v=UwDeK33hB0U&t=7183s)]*
+**[2 Esdras 16:21-22](/bible/2-esdras/16#v21)**  *[[2:00:33](https://www.youtube.com/watch?v=UwDeK33hB0U&t=7233s)]*
 
 > <sup>[21](/bible/2-esdras/16#v21)</sup> Behold, victuals shall be so good cheap upon earth, that they shall think themselves to be in good case, and even then shall evils grow upon earth, sword, famine, and great confusion.
 
@@ -587,7 +587,7 @@ Reading from On-screen article: hackers breach US Air Force cloud platform  *[[1
 > <sup>[22](/bible/2-esdras/16#v22)</sup> For many of them that dwell upon earth shall perish of famine; and the other, that escape the hunger, shall the sword destroy.
 
 
-**[Psalms 32:7-10](/bible/psalms/32#v7)**  *[[2:01:32](https://www.youtube.com/watch?v=UwDeK33hB0U&t=7292s)]*
+**[Psalms 32:7-10](/bible/psalms/32#v7)**  *[[2:01:59](https://www.youtube.com/watch?v=UwDeK33hB0U&t=7319s)]*
 
 > <sup>[7](/bible/psalms/32#v7)</sup> Thou art my hiding place; thou shalt preserve me from trouble; thou shalt compass me about with songs of deliverance. Selah.
 >
@@ -608,7 +608,7 @@ Reading from On-screen article: hackers breach US Air Force cloud platform  *[[1
 - but he that trusteth in the Lord, mercy shall compass him about: But I love the next part. So he that trusteth, she that trusteth in the Lord, you will gain the mercies of the Lord. But if you're stubborn and want to go your own way and do it your way, thinking it's going to work out, the Bible says it's not going to work out well for you.
 
 
-**[Isaiah 65:12-14](/bible/isaiah/65#v12)**  *[[2:04:22](https://www.youtube.com/watch?v=UwDeK33hB0U&t=7462s)]*
+**[Isaiah 65:12-14](/bible/isaiah/65#v12)**  *[[2:04:42](https://www.youtube.com/watch?v=UwDeK33hB0U&t=7482s)]*
 
 > <sup>[12](/bible/isaiah/65#v12)</sup> Therefore will I number you to the sword, and ye shall all bow down to the slaughter: because when I called, ye did not answer; when I spake, ye did not hear; but did evil before mine eyes, and did choose that wherein I delighted not.
 
@@ -628,7 +628,7 @@ Reading from On-screen article: hackers breach US Air Force cloud platform  *[[1
 
 ## In Closing
 
-*[[2:05:28](https://www.youtube.com/watch?v=UwDeK33hB0U&t=7528s)]* So listen, this does something to my spirit, because it teaches us that even during a time of wars and tribulation, famine and plagues, the Lord says, "Those that trusteth in him, you're going to rejoice. Those that are hungry, you're going to have food. Thirsty, you're going to have drink. But the wicked are going to perish by all of those things."
+*[[2:06:01](https://www.youtube.com/watch?v=UwDeK33hB0U&t=7561s)]* So listen, this does something to my spirit, because it teaches us that even during a time of wars and tribulation, famine and plagues, the Lord says, "Those that trusteth in him, you're going to rejoice. Those that are hungry, you're going to have food. Thirsty, you're going to have drink. But the wicked are going to perish by all of those things."
 
 ---
 

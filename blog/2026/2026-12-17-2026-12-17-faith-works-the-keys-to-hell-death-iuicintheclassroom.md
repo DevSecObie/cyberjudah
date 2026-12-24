@@ -21,14 +21,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "faith", "heaven-hell", "prophecy",
 
 ## Scriptures Opened
 
-**[2 Timothy 3:1](/bible/2-timothy/3#v1)**  *[[0:51](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=51s)]*
+**[2 Timothy 3:1](/bible/2-timothy/3#v1)**  *[[0:49](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=49s)]*
 
 > <sup>[1](/bible/2-timothy/3#v1)</sup> This know also, that in the last days perilous times shall come.
 
 - in the last days perilous times shall come: Perilous times shall come in the last days. And you'll see that the tribulation that we've been going through, as we've been able to track back our history, it has been happening since Christ resurrected and went back to the Father.
 
 
-**[Hebrews 1:1-2](/bible/hebrews/1#v1)**  *[[0:51](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=51s)]*
+**[Hebrews 1:1-2](/bible/hebrews/1#v1)**  *[[1:24](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=84s)]*
 
 > <sup>[1](/bible/hebrews/1#v1)</sup> God, who at sundry times and in divers manners spake in time past unto the fathers by the prophets,
 >
@@ -39,7 +39,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "faith", "heaven-hell", "prophecy",
 
 <div class="reading">
 
-Reading from The definition of perilous, shown on screen  *[[1:40](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=100s)]*
+Reading from The definition of perilous, shown on screen  *[[2:21](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=141s)]*
 
 > Perilous. Full of grave danger.
 
@@ -67,7 +67,7 @@ Reading from The definition of perilous, shown on screen  *[[1:40](https://www.y
 - despisers of those that are good: They will despise those that are trying to better their lives. That means that evil is so prevalent that if you're not that way, you're looked at strange. And how do we be good in the eyes of God?
 
 
-**[Romans 7:12](/bible/romans/7#v12)**  *[[5:47](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=347s)]*
+**[Romans 7:12](/bible/romans/7#v12)**  *[[6:25](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=385s)]*
 
 > <sup>[12](/bible/romans/7#v12)</sup> Wherefore the law is holy, and the commandment holy, and just, and good.
 
@@ -91,14 +91,14 @@ Reading from The definition of perilous, shown on screen  *[[1:40](https://www.y
 - went to make war with the remnant of her seed, which keep the commandments of God: They made war with the people that were good. They made war with the people that was doing good, that was keeping the commandments of God. The covetous saw that you wasn't rolling how they were rolling and decided to try to bring you down. It's written we will be in perilous times, brothers and sisters.
 
 
-**[2 Timothy 3:4](/bible/2-timothy/3#v4)**  *[[8:50](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=530s)]*
+**[2 Timothy 3:4](/bible/2-timothy/3#v4)**  *[[9:04](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=544s)]*
 
 > <sup>[4](/bible/2-timothy/3#v4)</sup> Traitors, heady, highminded, lovers of pleasures more than lovers of God;
 
 - lovers of pleasures more than lovers of God: And we've all met people like that that don't care about nobody or nothing around them. They put God on the back burner to please themselves.
 
 
-**[Hebrews 11:25](/bible/hebrews/11#v25)**  *[[10:27](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=627s)]*
+**[Hebrews 11:25](/bible/hebrews/11#v25)**  *[[10:28](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=628s)]*
 
 > <sup>[25](/bible/hebrews/11#v25)</sup> Choosing rather to suffer affliction with the people of God, than to enjoy the pleasures of sin for a season;
 
@@ -111,7 +111,7 @@ Reading from The definition of perilous, shown on screen  *[[1:40](https://www.y
 
 <div class="reading">
 
-Reading from Benson's Commentary on 2 Timothy 3:1-2  *[[12:13](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=733s)]*
+Reading from Benson's Commentary on 2 Timothy 3:1-2  *[[13:09](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=789s)]*
 
 > The apostle at the close of the preceding chapter having intimated to Timothy that false teachers did and would arise in the church, he in the beginning of this chapter foretells that in future times, through the pernicious influence of corrupt doctrines propagated by these teachers,
 
@@ -142,7 +142,7 @@ Reading from Benson's Commentary on 2 Timothy 3:1-2  *[[12:13](https://www.youtu
 
 <div class="reading">
 
-Reading from The Roman church, a definition shown on screen  *[[19:22](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=1162s)]*
+Reading from The Roman church, a definition shown on screen  *[[19:23](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=1163s)]*
 
 > Roman church is a historical and often polemical or pejorative term used especially in Protestant, Anglican, and Reformation era writings to refer to the Roman Catholic church, or the church of Rome.
 
@@ -157,7 +157,7 @@ Reading from The Roman church, a definition shown on screen  *[[19:22](https://w
 </div>
 
 
-**[2 Kings 6:14-17](/bible/2-kings/6#v14)**  *[[22:45](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=1365s)]*
+**[2 Kings 6:14-17](/bible/2-kings/6#v14)**  *[[23:11](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=1391s)]*
 
 > <sup>[14](/bible/2-kings/6#v14)</sup> Therefore sent he thither horses, and chariots, and a great host: and they came by night, and compassed the city about.
 
@@ -193,7 +193,7 @@ Reading from The Roman church, a definition shown on screen  *[[19:22](https://w
 - Avenge me of mine adversary: Oh, look at all these people that are set round about against me. Avenge me, Lord.
 
 
-**[Luke 18:7-8](/bible/luke/18#v7)**  *[[26:39](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=1599s)]*
+**[Luke 18:7-8](/bible/luke/18#v7)**  *[[27:04](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=1624s)]*
 
 > <sup>[7](/bible/luke/18#v7)</sup> And shall not God avenge his own elect, which cry day and night unto him, though he bear long with them?
 
@@ -204,7 +204,7 @@ Reading from The Roman church, a definition shown on screen  *[[19:22](https://w
 - shall he find faith on the earth: So Christ is using this parable that hard times will come. Christ is asking, when he returns, will he find this kind of faith on earth when things are this bad? Will there be faith like this in the last days? Christ had to ask that question because he knew what was coming.
 
 
-**[2 Esdras 15:14-16](/bible/2-esdras/15#v14)**  *[[28:11](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=1691s)]*
+**[2 Esdras 15:14-16](/bible/2-esdras/15#v14)**  *[[28:35](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=1715s)]*
 
 > <sup>[14](/bible/2-esdras/15#v14)</sup> Woe to the world and them that dwell therein!
 
@@ -221,7 +221,7 @@ Reading from The Roman church, a definition shown on screen  *[[19:22](https://w
 - There's going to be places where you have to pick up and go because great tribulation is meant to try all of our faith.
 
 
-**[2 Esdras 15:1-2](/bible/2-esdras/15#v1)**  *[[30:36](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=1836s)]*
+**[2 Esdras 15:1-2](/bible/2-esdras/15#v1)**  *[[31:24](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=1884s)]*
 
 > <sup>[1](/bible/2-esdras/15#v1)</sup> Behold, speak thou in the ears of my people the words of prophecy, which I will put in thy mouth, saith the Lord:
 
@@ -232,14 +232,14 @@ Reading from The Roman church, a definition shown on screen  *[[19:22](https://w
 - for they are faithful and true: They shall come to pass, brother and sisters. God is not a man.
 
 
-**[Numbers 23:19](/bible/numbers/23#v19)**  *[[32:18](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=1938s)]*
+**[Numbers 23:19](/bible/numbers/23#v19)**  *[[32:51](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=1971s)]*
 
 > <sup>[19](/bible/numbers/23#v19)</sup> God is not a man, that he should lie; neither the son of man, that he should repent: hath he said, and shall he not do it? or hath he spoken, and shall he not make it good?
 
 - God is not a man, that he should lie: If he said it, it's going to happen. These prophecies are faithful and true. Watch this. I'm going to show you how faithful and true they are.
 
 
-**[Daniel 9:12](/bible/daniel/9#v12)**  *[[33:09](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=1989s)]*
+**[Daniel 9:12](/bible/daniel/9#v12)**  *[[33:42](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2022s)]*
 
 > <sup>[12](/bible/daniel/9#v12)</sup> And he hath confirmed his words, which he spake against us, and against our judges that judged us, by bringing upon us a great evil: for under the whole heaven hath not been done as hath been done upon Jerusalem.
 
@@ -250,16 +250,16 @@ Reading from The Roman church, a definition shown on screen  *[[19:22](https://w
 - Don't let your little freedoms get you confused because the white man Esau allows you to do certain things. The moment that black people try to come together now and try to mobilize and unify to better ourselves, what happens? Boom, they come and destroy any type of revolution. Think about in Africa, how they pillage and continue to rob that continent for its resources. We are still slaves today. That's the great evil that has happened to us. It ain't happened to nobody else on this earth.
 
 
-**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[36:23](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2183s)]*
+**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[37:13](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2233s)]*
 
 > <sup>[22](/bible/isaiah/42#v22)</sup> But this is a people robbed and spoiled; they are all of them snared in holes, and they are hid in prison houses: they are for a prey, and none delivereth; for a spoil, and none saith, Restore.
 
 
-*[[37:46](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2266s)]* All praise straight up. That great evil. None say restore. Every time we try to restore, when the revolutionaries of Africa, when Patrice Lumumba, Kwame Nkrumah, Thomas Sankara, Steve Biko, Chris Hani try to rise up for the people, what do they do? They bring them down. Hell, they have tried to unalive Ibrahim Traoré many times. And then not just in Africa, even in Babylon, they took out Malcolm X, Martin Luther King, Fred Hampton, Huey P. Newton, Nat Turner, Marcus Garvey. Black Wall Street, destroyed it. Even when it come to our Latino brothers that tried to restore people: Felipe Luciano, Cesar Chavez, Pedro Albizu Campos. That's a great evil that we have faced, brothers and sisters. God is not a man that he should lie.
+*[[37:56](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2276s)]* All praise straight up. That great evil. None say restore. Every time we try to restore, when the revolutionaries of Africa, when Patrice Lumumba, Kwame Nkrumah, Thomas Sankara, Steve Biko, Chris Hani try to rise up for the people, what do they do? They bring them down. Hell, they have tried to unalive Ibrahim Traoré many times. And then not just in Africa, even in Babylon, they took out Malcolm X, Martin Luther King, Fred Hampton, Huey P. Newton, Nat Turner, Marcus Garvey. Black Wall Street, destroyed it. Even when it come to our Latino brothers that tried to restore people: Felipe Luciano, Cesar Chavez, Pedro Albizu Campos. That's a great evil that we have faced, brothers and sisters. God is not a man that he should lie.
 
 *[[39:28](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2368s)]* **In The News: A video of Trump with Putin and the President of China, Xi Jinping** — So you see Trump there with Putin and President of China Xi Jinping. And people will see this on the news and think, look at our president making peace with the world. The unfaithful will see that and say, we've got time. Look at that. It's not as bad as the media portrays it.
 
-**[2 Esdras 15:3-4](/bible/2-esdras/15#v3)**  *[[39:28](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2368s)]*
+**[2 Esdras 15:3-4](/bible/2-esdras/15#v3)**  *[[39:36](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2376s)]*
 
 > <sup>[3](/bible/2-esdras/15#v3)</sup> Fear not the imaginations against thee, let not the incredulity of them trouble thee, that speak against thee.
 >
@@ -270,7 +270,7 @@ Reading from The Roman church, a definition shown on screen  *[[19:22](https://w
 
 <div class="reading">
 
-Reading from An article headline shown on screen  *[[40:21](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2421s)]*
+Reading from An article headline shown on screen  *[[40:57](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2457s)]*
 
 > Trump, Putin, and Xi release peace declaration after historic meeting.
 
@@ -279,17 +279,17 @@ Reading from An article headline shown on screen  *[[40:21](https://www.youtube.
 </div>
 
 
-*[[41:22](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2482s)]* **In The News: A news report, Russia editor Steve Rosenberg: "I think he got out of it what he wanted to. In other words, a picture, a photo op of Putin at the top table global politics."** — He got what he wanted out of it. A picture and a photo op. He didn't go there to make no peace with nobody. It was a photo op.
+*[[41:37](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2497s)]* **In The News: A news report, Russia editor Steve Rosenberg: "I think he got out of it what he wanted to. In other words, a picture, a photo op of Putin at the top table global politics."** — He got what he wanted out of it. A picture and a photo op. He didn't go there to make no peace with nobody. It was a photo op.
 
 *[[43:34](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2614s)]* **In The News: The same report, on Trump: "This was a photo op. This was a chance for him to look popular."** — That was a photo op. The people from Russia said it was a photo op. It didn't mean anything. He's still making nuclear bombs. Remember, the unfaithful will see these things and think, it's okay. I've got time to stay in my sin.
 
 *[[44:22](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2662s)]* **In The News: Footage from behind the camera, with subtitles: "Look, that very nuclear briefcase is right behind our backs."** — The very meeting that all of them showed up to, Putin brought the nuclear briefcase. In case he had to take everybody out, he brought the nuclear briefcase with him.
 
-*[[45:25](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2725s)]* **In The News: The same footage: "Hello, is this a nuclear briefcase with you?"** — This is how you know it's the truth. You see how far his arm sleeves are down? That thing is chained to his hand. It's cuffed. It is cuffed to his wrist. You can't take that off of him unless he's unalive, he's dead. That's a nuclear briefcase, y'all. Putin brought the nuclear bomb briefcase with him. That was all a photo op, y'all.
+*[[45:13](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2713s)]* **In The News: The same footage: "Hello, is this a nuclear briefcase with you?"** — This is how you know it's the truth. You see how far his arm sleeves are down? That thing is chained to his hand. It's cuffed. It is cuffed to his wrist. You can't take that off of him unless he's unalive, he's dead. That's a nuclear briefcase, y'all. Putin brought the nuclear bomb briefcase with him. That was all a photo op, y'all.
 
 *[[46:34](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2794s)]* **In The News: An interview with former Colonel Douglas Macgregor: "Well, I think all-out war with Iran is coming. There's no question about that."** — The unfaithful is going to die in their unfaithfulness cuz they refuse to believe the signs of the times. What did that former Colonel Douglas Macgregor say? War with Iran is coming. All-out war is coming. War is coming. Why? Write these things in here of prophecy, for they are faithful and true.
 
-**[2 Esdras 15:29-31](/bible/2-esdras/15#v29)**  *[[48:22](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2902s)]*
+**[2 Esdras 15:29-31](/bible/2-esdras/15#v29)**  *[[48:38](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=2918s)]*
 
 > <sup>[29](/bible/2-esdras/15#v29)</sup> Where the nations of the dragons of Arabia shall come out with many chariots, and the multitude of them shall be carried as the wind upon earth, that all they which hear them may fear and tremble.
 
@@ -312,7 +312,7 @@ Reading from An article headline shown on screen  *[[40:21](https://www.youtube.
 
 *[[51:33](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=3093s)]* **In The News: A video of fighting on a mountain** — I'm going to show you a video of Ishmael's nature. The Lord took this spirit from us. It's still in Ishmael to a small degree, but when they remember their nature it's going to go to a whole another level. This is Ishmael on a mountain fighting with guns at point blank range. They right up in each other's face with AK-47 Russian assault rifles. That's their nature. And that's just on a small level. What that white man said is that war is imminent. All out war with Iran. And Ishmael going to join them. And that's going to be your World War III.
 
-**[2 Esdras 16:18-21](/bible/2-esdras/16#v18)**  *[[52:31](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=3151s)]*
+**[2 Esdras 16:18-21](/bible/2-esdras/16#v18)**  *[[53:30](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=3210s)]*
 
 > <sup>[18](/bible/2-esdras/16#v18)</sup> The beginning of sorrows and great mournings; the beginning of famine and great death; the beginning of wars, and the powers shall stand in fear; the beginning of evils! what shall I do when these evils shall come?
 
@@ -335,7 +335,7 @@ Reading from An article headline shown on screen  *[[40:21](https://www.youtube.
 
 *[[55:12](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=3312s)]* **In The News: A man on what is to come: "I don't think people are prepared for what is coming economically."** — You see that? People think they are in good case because they can still afford it, but they haven't even realized the economic fallout that's going to come from this stuff. They not even prepared for it.
 
-**[2 Esdras 16:28-31](/bible/2-esdras/16#v28)**  *[[57:41](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=3461s)]*
+**[2 Esdras 16:28-31](/bible/2-esdras/16#v28)**  *[[58:19](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=3499s)]*
 
 > <sup>[28](/bible/2-esdras/16#v28)</sup> For of a city there shall be ten left, and two of the field, which shall hide themselves in the thick groves, and in the clefts of the rocks.
 
@@ -352,20 +352,20 @@ Reading from An article headline shown on screen  *[[40:21](https://www.youtube.
 - Cause what Esau does is read our Bible and get inspired to make these movies. This is what we just read is the book of Eli.
 
 
-*[[59:53](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=3593s)]* **In The News: A scene from the movie The Book of Eli** — Watch this clip and you tell me this ain't the Bible. You see two people at the door. Denzel Washington is with another person, two more people. What did it say in the Bible? There shall be two people. And what is Denzel and this other woman doing? Going by a house scavenging. It's exactly what we just read in Esdras.
+*[[58:19](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=3499s)]* **In The News: A scene from the movie The Book of Eli** — Watch this clip and you tell me this ain't the Bible. You see two people at the door. Denzel Washington is with another person, two more people. What did it say in the Bible? There shall be two people. And what is Denzel and this other woman doing? Going by a house scavenging. It's exactly what we just read in Esdras.
 
-*[[1:00:50](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=3650s)]* **In The News: The Book of Eli: "Didn't you read the sign?"** — Two people scavenging the house, looking for food, with two people that done hunkered down in the house, and the other two just looking for food cause of the famine.
+*[[59:51](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=3591s)]* **In The News: The Book of Eli: "Didn't you read the sign?"** — Two people scavenging the house, looking for food, with two people that done hunkered down in the house, and the other two just looking for food cause of the famine.
 
-*[[1:01:31](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=3691s)]* **In The News: The Book of Eli: "They don't just kill them. They eat them."** — Ain't no food around there. It's desolate. God been said it's going to be desolate. What Esau going to do? Turn your ass into human meat. You going to be a damn steak. You going to be a steak for Esau. Esau going to turn you into a brisket.
+*[[59:51](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=3591s)]* **In The News: The Book of Eli: "They don't just kill them. They eat them."** — Ain't no food around there. It's desolate. God been said it's going to be desolate. What Esau going to do? Turn your ass into human meat. You going to be a damn steak. You going to be a steak for Esau. Esau going to turn you into a brisket.
 
-**[2 Esdras 16:35](/bible/2-esdras/16#v35)**  *[[1:02:56](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=3776s)]*
+**[2 Esdras 16:35](/bible/2-esdras/16#v35)**  *[[1:03:22](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=3802s)]*
 
 > <sup>[35](/bible/2-esdras/16#v35)</sup> Hear now these things, and understand them, ye servants of the Lord.
 
 - Hear now these things, and understand them, ye servants of the Lord: The servants of the Lord are faithful. I told you what was going to happen, and the faithful servants of the Lord are going to listen.
 
 
-**[Isaiah 65:11-12](/bible/isaiah/65#v11)**  *[[1:03:50](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=3830s)]*
+**[Isaiah 65:11-12](/bible/isaiah/65#v11)**  *[[1:03:57](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=3837s)]*
 
 > <sup>[11](/bible/isaiah/65#v11)</sup> But ye are they that forsake the Lord, that forget my holy mountain, that prepare a table for that troop, and that furnish the drink offering unto that number.
 
@@ -384,7 +384,7 @@ Reading from An article headline shown on screen  *[[40:21](https://www.youtube.
 
 <div class="reading">
 
-Reading from New Year's and the Roman god Janus, shown on screen  *[[1:07:10](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4030s)]*
+Reading from New Year's and the Roman god Janus, shown on screen  *[[1:07:15](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4035s)]*
 
 > In ancient Rome, January 1st, the calends of January was dedicated to Janus,
 
@@ -413,7 +413,7 @@ Reading from New Year's and the Roman god Janus, shown on screen  *[[1:07:10](ht
 </div>
 
 
-**[Isaiah 65:13-14](/bible/isaiah/65#v13)**  *[[1:10:26](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4226s)]*
+**[Isaiah 65:13-14](/bible/isaiah/65#v13)**  *[[1:10:41](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4241s)]*
 
 > <sup>[13](/bible/isaiah/65#v13)</sup> Therefore thus saith the Lord God, Behold, my servants shall eat, but ye shall be hungry: behold, my servants shall drink, but ye shall be thirsty: behold, my servants shall rejoice, but ye shall be ashamed:
 
@@ -428,7 +428,7 @@ Reading from New Year's and the Roman god Janus, shown on screen  *[[1:07:10](ht
 - and shall howl for vexation of spirit: Because everybody around you that was unfaithful like you died in their unfaithfulness.
 
 
-**[2 Esdras 16:40](/bible/2-esdras/16#v40)**  *[[1:11:12](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4272s)]*
+**[2 Esdras 16:40](/bible/2-esdras/16#v40)**  *[[1:11:54](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4314s)]*
 
 > <sup>[40](/bible/2-esdras/16#v40)</sup> O my people, hear my word: make you ready to the battle, and in those evils be even as pilgrims upon the earth.
 
@@ -439,7 +439,7 @@ Reading from New Year's and the Roman god Janus, shown on screen  *[[1:07:10](ht
 - and in those evils be even as pilgrims upon the earth: If you haven't prepared your mind for the battle against evil, you still got a mind that's in Christianity. That's a Christian mentality. Christianity ain't preparing. They are expecting the white man to take care of them when the evils come upon the earth.
 
 
-**[Acts 14:22](/bible/acts/14#v22)**  *[[1:12:47](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4367s)]*
+**[Acts 14:22](/bible/acts/14#v22)**  *[[1:13:22](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4402s)]*
 
 > <sup>[22](/bible/acts/14#v22)</sup> Confirming the souls of the disciples, and exhorting them to continue in the faith, and that we must through much tribulation enter into the kingdom of God.
 
@@ -448,7 +448,7 @@ Reading from New Year's and the Roman god Janus, shown on screen  *[[1:07:10](ht
 - that we must through much tribulation enter into the kingdom of God: Paul, he encouraged them, he strengthened their faith. We can't get the kingdom of God without tribulation. It goes hand in hand. But in the Bible, God has warned us, be faithful because tribulation is how you enter the kingdom of God. We must all go through it.
 
 
-**[1 Maccabees 2:51-55](/bible/1-maccabees/2#v51)**  *[[1:14:21](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4461s)]*
+**[1 Maccabees 2:51-55](/bible/1-maccabees/2#v51)**  *[[1:14:41](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4481s)]*
 
 > <sup>[51](/bible/1-maccabees/2#v51)</sup> Call to remembrance what acts our fathers did in their time; so shall ye receive great honour and an everlasting name.
 
@@ -471,7 +471,7 @@ Reading from New Year's and the Roman god Janus, shown on screen  *[[1:07:10](ht
 - Jesus for fulfilling the word was made a judge in Israel: He was at war. He had his own tribulation.
 
 
-**[1 Maccabees 2:59-61](/bible/1-maccabees/2#v59)**  *[[1:15:47](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4547s)]*
+**[1 Maccabees 2:59-61](/bible/1-maccabees/2#v59)**  *[[1:16:23](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4583s)]*
 
 > <sup>[59](/bible/1-maccabees/2#v59)</sup> Ananias, Azarias, and Misael, by believing were saved out of the flame.
 
@@ -484,7 +484,7 @@ Reading from New Year's and the Roman god Janus, shown on screen  *[[1:07:10](ht
 - that none that put their trust in him shall be overcome: None that kept the faith in God shall be overcome during their tribulation on the way to the kingdom. None shall be overcome if you have faith.
 
 
-**[2 Esdras 7:57-58](/bible/2-esdras/7#v57)**  *[[1:16:31](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4591s)]*
+**[2 Esdras 7:57-58](/bible/2-esdras/7#v57)**  *[[1:17:14](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4634s)]*
 
 > <sup>[57](/bible/2-esdras/7#v57)</sup> Then answered he me, and said, This is the condition of the battle, which man that is born upon the earth shall fight;
 
@@ -499,7 +499,7 @@ Reading from New Year's and the Roman god Janus, shown on screen  *[[1:07:10](ht
 - but if he get the victory, he shall receive the thing that I say: And he going to receive the kingdom. But you got to prepare yourself for the battle, brothers and sisters.
 
 
-**[2 Esdras 9:7-8](/bible/2-esdras/9#v7)**  *[[1:18:59](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4739s)]*
+**[2 Esdras 9:7-8](/bible/2-esdras/9#v7)**  *[[1:19:21](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4761s)]*
 
 > <sup>[7](/bible/2-esdras/9#v7)</sup> And every one that shall be saved, and shall be able to escape by his works, and by faith, whereby ye have believed,
 
@@ -514,7 +514,7 @@ Reading from New Year's and the Roman god Janus, shown on screen  *[[1:07:10](ht
 
 <div class="reading">
 
-Reading from The end time perils, a summary shown on screen  *[[1:19:51](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4791s)]*
+Reading from The end time perils, a summary shown on screen  *[[1:20:24](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4824s)]*
 
 > Here is the condensed one sentence summary of the five end time perils.
 >
@@ -541,14 +541,14 @@ Reading from The end time perils, a summary shown on screen  *[[1:19:51](https:/
 </div>
 
 
-**[James 2:14](/bible/james/2#v14)**  *[[1:21:28](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4888s)]*
+**[James 2:14](/bible/james/2#v14)**  *[[1:22:13](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4933s)]*
 
 > <sup>[14](/bible/james/2#v14)</sup> What doth it profit, my brethren, though a man say he hath faith, and have not works? can faith save him?
 
 - though a man say he hath faith, and have not works? can faith save him: Can faith alone save him? No, it cannot. That's Christianity. Works must be with it. You are saved by your faith and your works.
 
 
-**[James 2:17-18](/bible/james/2#v17)**  *[[1:22:21](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4941s)]*
+**[James 2:17-18](/bible/james/2#v17)**  *[[1:22:51](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=4971s)]*
 
 > <sup>[17](/bible/james/2#v17)</sup> Even so faith, if it hath not works, is dead, being alone.
 
@@ -559,7 +559,7 @@ Reading from The end time perils, a summary shown on screen  *[[1:19:51](https:/
 - I will shew thee my faith by my works: We will show you our faith by our works. You know what that means? Yes, we have something to prove to God. Yes, we have to prove to God that we are worthy of everlasting life.
 
 
-**[Wisdom of Solomon 12:7](/bible/wisdom-of-solomon/12#v7)**  *[[1:24:57](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5097s)]*
+**[Wisdom of Solomon 12:7](/bible/wisdom-of-solomon/12#v7)**  *[[1:25:01](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5101s)]*
 
 > <sup>[7](/bible/wisdom-of-solomon/12#v7)</sup> That the land, which thou esteemedst above all other, might receive a worthy colony of God’s children.
 
@@ -568,7 +568,7 @@ Reading from The end time perils, a summary shown on screen  *[[1:19:51](https:/
 - might receive a worthy colony of God's children: We have to prove to God that we are worthy of the land of Jerusalem, of the new Jerusalem, of the kingdom of heaven. We have to prove that we are worthy of eternal life.
 
 
-**[2 Esdras 7:11-13](/bible/2-esdras/7#v11)**  *[[1:25:46](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5146s)]*
+**[2 Esdras 7:11-13](/bible/2-esdras/7#v11)**  *[[1:26:23](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5183s)]*
 
 > <sup>[11](/bible/2-esdras/7#v11)</sup> Because for their sakes I made the world: and when Adam transgressed my statutes, then was decreed that now is done.
 
@@ -589,7 +589,7 @@ Reading from The end time perils, a summary shown on screen  *[[1:19:51](https:/
 - The only thing that could get you through that narrow road that is full of danger is your faith and works. That's the only thing that keep you on that narrow path, to open it back up for us. Your faith opens the kingdom of heaven back open to you. And what else does it do? It will give you the keys to hell and death.
 
 
-**[Revelation 14:12-13](/bible/revelation/14#v12)**  *[[1:28:13](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5293s)]*
+**[Revelation 14:12-13](/bible/revelation/14#v12)**  *[[1:28:43](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5323s)]*
 
 > <sup>[12](/bible/revelation/14#v12)</sup> Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.
 
@@ -602,7 +602,7 @@ Reading from The end time perils, a summary shown on screen  *[[1:19:51](https:/
 - and their works do follow them: But the question you'd have to ask yourself, where? Where do the works follow you to? Because it said blessed are the dead that die in the Lord. So where do they follow you?
 
 
-**[Revelation 22:12-13](/bible/revelation/22#v12)**  *[[1:29:46](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5386s)]*
+**[Revelation 22:12-13](/bible/revelation/22#v12)**  *[[1:30:29](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5429s)]*
 
 > <sup>[12](/bible/revelation/22#v12)</sup> And, behold, I come quickly; and my reward is with me, to give every man according as his work shall be.
 
@@ -615,7 +615,7 @@ Reading from The end time perils, a summary shown on screen  *[[1:19:51](https:/
 - I am Alpha and Omega, the beginning and the end, the first and the last: You know what that means? He is the God you're going to meet on judgment day. He's the God that you're going to meet on judgment day because all judgment was committed unto the Son.
 
 
-**[John 5:22](/bible/john/5#v22)**  *[[1:31:16](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5476s)]*
+**[John 5:22](/bible/john/5#v22)**  *[[1:32:00](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5520s)]*
 
 > <sup>[22](/bible/john/5#v22)</sup> For the Father judgeth no man, but hath committed all judgment unto the Son:
 
@@ -624,7 +624,7 @@ Reading from The end time perils, a summary shown on screen  *[[1:19:51](https:/
 - but hath committed all judgment unto the Son: That's the guy you going to meet on judgment day, cuz all judgment was committed unto the son. You only get to meet the father if you've had faith and works to endure to make the kingdom. That's why he's the most high God. The God that we going to meet on judgment day is Jesus the Christ.
 
 
-**[Revelation 22:14](/bible/revelation/22#v14)**  *[[1:32:54](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5574s)]*
+**[Revelation 22:14](/bible/revelation/22#v14)**  *[[1:33:16](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5596s)]*
 
 > <sup>[14](/bible/revelation/22#v14)</sup> Blessed are they that do his commandments, that they may have right to the tree of life, and may enter in through the gates into the city.
 
@@ -635,14 +635,14 @@ Reading from The end time perils, a summary shown on screen  *[[1:19:51](https:/
 - and may enter in through the gates into the city: Get to go into new Jerusalem. That's the reward for the works of keeping the commandments of God. Stop listening to these Christian pastors and these pathetics. They are sent by Satan to keep you from having eternal life.
 
 
-**[Revelation 20:14](/bible/revelation/20#v14)**  *[[1:33:38](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5618s)]*
+**[Revelation 20:14](/bible/revelation/20#v14)**  *[[1:34:06](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5646s)]*
 
 > <sup>[14](/bible/revelation/20#v14)</sup> And death and hell were cast into the lake of fire. This is the second death.
 
 - And death and hell were cast into the lake of fire. This is the second death: That's judgment, right? Now, who has the keys to hell and death, or death and hell?
 
 
-**[Revelation 1:13-18](/bible/revelation/1#v13)**  *[[1:34:30](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5670s)]*
+**[Revelation 1:13-18](/bible/revelation/1#v13)**  *[[1:35:15](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5715s)]*
 
 > <sup>[13](/bible/revelation/1#v13)</sup> And in the midst of the seven candlesticks one like unto the Son of man, clothed with a garment down to the foot, and girt about the paps with a golden girdle.
 
@@ -679,7 +679,7 @@ Reading from The end time perils, a summary shown on screen  *[[1:19:51](https:/
 - have the keys of hell and of death: He has the keys of hell and death. Jesus Christ, the Black Messiah, has the keys to hell and death.
 
 
-**[Wisdom of Solomon 16:13](/bible/wisdom-of-solomon/16#v13)**  *[[1:36:59](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5819s)]*
+**[Wisdom of Solomon 16:13](/bible/wisdom-of-solomon/16#v13)**  *[[1:37:49](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5869s)]*
 
 > <sup>[13](/bible/wisdom-of-solomon/16#v13)</sup> For thou hast power of life and death: thou leadest to the gates of hell, and bringest up again.
 
@@ -688,7 +688,7 @@ Reading from The end time perils, a summary shown on screen  *[[1:19:51](https:/
 - thou leadest to the gates of hell, and bringest up again: Christ has the power. Why? Because he overcame with faith and works. Christ overcame with faith and works. And when his faith was tried, when it was time for him to be crucified, what did he say to the Most High God? Thy will be done. His faith gave him the keys to hell and death, along with his works of him being crucified.
 
 
-**[John 11:21-26](/bible/john/11#v21)**  *[[1:39:36](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=5976s)]*
+**[John 11:21-26](/bible/john/11#v21)**  *[[1:40:12](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=6012s)]*
 
 > <sup>[21](/bible/john/11#v21)</sup> Then said Martha unto Jesus, Lord, if thou hadst been here, my brother had not died.
 
@@ -715,7 +715,7 @@ Reading from The end time perils, a summary shown on screen  *[[1:19:51](https:/
 - And whosoever liveth and believeth in me shall never die: Whosoever has faith and works, faith and works do what? Never die. You go from one realm to the next. You are absent in the body and present with the Lord. You never die when you keep the commandments of God and the faith in Christ. Cuz why? He got the keys to hell and death. He decides where you go. Those that keep the commandments of God and the faith in Christ, you end up with Christ in paradise.
 
 
-**[Isaiah 57:1-2](/bible/isaiah/57#v1)**  *[[1:42:38](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=6158s)]*
+**[Isaiah 57:1-2](/bible/isaiah/57#v1)**  *[[1:42:46](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=6166s)]*
 
 > <sup>[1](/bible/isaiah/57#v1)</sup> The righteous perisheth, and no man layeth it to heart: and merciful men are taken away, none considering that the righteous is taken away from the evil to come.
 
@@ -732,7 +732,7 @@ Reading from The end time perils, a summary shown on screen  *[[1:19:51](https:/
 
 ## In Closing
 
-*[[1:43:21](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=6201s)]* The faithful with works shall never die. Do you believe? That is the question. Because Christ has the keys to hell and death and will deliver all those that have faith and works from the said perils to come. So, with that, we say shalom.
+*[[1:43:46](https://www.youtube.com/watch?v=Uu0WG_lJn0g&t=6226s)]* The faithful with works shall never die. Do you believe? That is the question. Because Christ has the keys to hell and death and will deliver all those that have faith and works from the said perils to come. So, with that, we say shalom.
 
 ---
 
