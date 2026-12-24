@@ -95,3 +95,28 @@
   .tg.site .ra-btn:hover { background: color-mix(in srgb, var(--hig-blue) 8%, var(--hig-cell)); }
   .tg.site .ra-btn:focus-visible { outline: 2px solid var(--hig-blue); outline-offset: 2px; }
 }
+
+/* Note pages: the teaching comes first. What the class opens, and its people and places, fold away
+   under the recording instead of standing between the reader and the notes. */
+.tg.site .pg-extras { display: flex; flex-direction: column; gap: 10px; margin: 0 0 22px; }
+.tg.site .pg-fold { border-radius: 16px; background: var(--hig-cell); border: 0.5px solid var(--hig-sep); }
+.tg.site .pg-fold > summary { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 16px; font: 600 16px/21px var(--hig-font); color: var(--hig-label); cursor: pointer; list-style: none; border-radius: 16px; }
+.tg.site .pg-fold > summary::-webkit-details-marker { display: none; }
+.tg.site .pg-fold > summary::after { content: ""; width: 8px; height: 8px; margin-right: 4px; border-right: 2px solid var(--hig-label3, var(--hig-label2)); border-bottom: 2px solid var(--hig-label3, var(--hig-label2)); rotate: 45deg; transition: rotate 0.2s; }
+.tg.site .pg-fold[open] > summary::after { rotate: -135deg; }
+.tg.site .pg-fold > summary:focus-visible { outline: 2px solid var(--hig-blue); outline-offset: 2px; }
+.tg.site .pg-fold > div { padding: 2px 14px 14px; }
+.tg.site .pg-fold .pg-opens { margin: 0; }
+.tg.site .pg-fold .pg-sec:first-child { margin-top: 0; }
+.tg.site .pg-fold .pg-av-letter { display: none; }
+.tg.site .pg-fold .pg-who:has(.pg-av-letter) { padding-left: 14px; }
+@media (prefers-reduced-motion: reduce) { .tg.site .pg-fold > summary::after { transition: none; } }
+@media (min-width: 1024px) {
+  /* The whole side column stays beside the notes and scrolls on its own when it is taller than the window. */
+  .tg.site .pg-note .pg-side { position: sticky; top: 76px; align-self: start; max-height: calc(100vh - 92px); overflow-y: auto; overscroll-behavior: contain; padding-right: 4px; scrollbar-width: thin; }
+  .tg.site .pg-note .pg-side .ra-stick { position: static; max-height: none; padding-bottom: 0; margin-bottom: 16px; background: none; }
+  .tg.site .pg-note .pg-side .ra-toc .ra-list { max-height: 34vh; }
+  .tg.site .pg-extras { margin-bottom: 8px; }
+  /* Nothing reads through the top bar */
+  .tg.site.at-page:not(.at-bible):not(.at-ask)::before { content: ""; display: block; position: absolute; z-index: 9; top: 0; left: 0; right: 0; height: 64px; background: var(--hig-bg); -webkit-mask: none; mask: none; border-bottom: 0.5px solid var(--hig-sep); pointer-events: none; }
+}

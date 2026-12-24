@@ -114,12 +114,14 @@ async function note(el, path, params) {
   const opens = body.match(/<span class="opens">[\s\S]*?<\/span>/)?.[0] || "";
   if (opens) body = body.replace(opens, "");
   // Arriving from a class already playing in the reader (play=1): play on from that moment.
-  const side = `${d.videoId ? video(d.videoId, t, t > 0 && params.get("play") === "1") : ""}${opens ? `<div class="pg-body pg-opens">${opens}</div>` : ""}<div class="pg-where"></div>`;
+  const side = `${d.videoId ? video(d.videoId, t, t > 0 && params.get("play") === "1") : ""}<div class="pg-extras">${opens ? `<details class="pg-fold"><summary>Scriptures opened</summary><div class="pg-body pg-opens">${opens}</div></details>` : ""}<details class="pg-fold" hidden><summary>People and places</summary><div class="pg-where"></div></details></div>`;
   el.innerHTML = `<article class="pg pg-note">${head(eyebrow, d.title, sub)}<div class="pg-cols"><aside class="pg-side">${side}</aside><div class="pg-body pg-main">${body}</div></div></article>`;
   document.title = `${d.title} · CyberJudah`;
   // play=1 is for this arrival only: a reload or a shared link opens paused at the moment.
   if (params.get("play")) { const u = new URL(location.href); u.searchParams.delete("play"); history.replaceState(history.state, "", u); }
-  whereIn(el.querySelector(".pg-where"), d.body).catch(() => {});
+  // The people and places fold shows once there is something in it.
+  const where = el.querySelector(".pg-where");
+  whereIn(where, d.body).then(() => { if (where.children.length) where.parentElement.hidden = false; }).catch(() => {});
   // Arriving at a moment, a section or a place Back remembers is not the time to offer an older place.
   readingAids(el.querySelector(".pg-note"), path.replace(/\/$/, ""), { resume: !t && !location.hash && history.state?.y == null, title: d.title, ask: true });
   el.querySelector(".pg-main").addEventListener("click", (e) => {
@@ -923,7 +925,7 @@ export async function openScripture(path, hash = "") {
     sheet = document.createElement("dialog");
     sheet.className = "pg-sheet";
     sheet.setAttribute("aria-labelledby", "pg-sheet-title");
-    document.querySelector(".tg.site")?.append(sheet) ?? document.body.append(sheet);
+    (document.querySelector(".tg.site") || document.body).append(sheet);
     sheet.addEventListener("click", (e) => { if (e.target === sheet || e.target.closest("[data-close]")) sheet.close(); else if (e.target.closest("a")) sheet.close(); });
   }
   sheet.innerHTML = `<div class="pg-sheet-in">${loading}</div>`;
@@ -931,10 +933,12 @@ export async function openScripture(path, hash = "") {
   try {
     const k = await get(`/api/kjv/${slug}/${ch}.json`);
     const ref = `${k.book} ${ch}${from ? `:${from}${to > from ? `-${to}` : ""}` : ""}`;
-    const verses = k.verses.map((v) => `<p class="pg-sv${v.verse >= from && v.verse <= to ? " on" : ""}" id="sv${v.verse}"><sup>${v.verse}</sup> ${esc(v.text)}</p>`).join("");
     sheet.innerHTML = `<div class="pg-sheet-in"><header class="pg-sheet-head"><span class="pg-sheet-grab" aria-hidden="true"></span><h2 id="pg-sheet-title">${esc(ref)}</h2><span class="pg-sheet-kjv">KJV</span><a class="pg-sheet-go" href="/bible/${esc(slug)}/${esc(ch)}${from ? `#v${from}` : ""}">Open chapter</a><button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button></header>
-      <div class="pg-sheet-text">${verses}</div></div>`;
-    if (from) sheet.querySelector(`#sv${from}`)?.scrollIntoView({ block: "center" });
+      <div class="pg-sheet-text bb-peek"></div></div>`;
+    // The Bible reader itself, over the page: its text, its marks, the teaching and Strong's on a verse.
+    sheet.classList.add("pg-sheet-bible");
+    await bibleReader(sheet.querySelector(".bb-peek"), slug, ch, hash, true);
+    if (from) sheet.querySelector(`.bb-peek #v${from}`)?.scrollIntoView({ block: "center" });
   } catch {
     sheet.innerHTML = `<div class="pg-sheet-in"><p class="pg-none">This scripture couldn't load. <button type="button" data-close>Close</button></p></div>`;
   }
@@ -989,7 +993,7 @@ addEventListener("popstate", () => { if (!/^\/bible\/[a-z0-9-]+/.test(location.p
 const BOOK_ABBR = (name) => name;
 let bibleState = { strongs: (() => { try { return localStorage.getItem("cj-strongs") === "1"; } catch { return false; } })() };
 
-async function bibleReader(el, slug, n, hash = "") {
+async function bibleReader(el, slug, n, hash = "", peek = false) {
   const ch = Number(n) || 1;
   const [k, bs] = await Promise.all([get(`/api/kjv/${slug}/${ch}.json`), allBooks()]);
   const b = bs.find((x) => x.slug === slug);
@@ -998,9 +1002,9 @@ async function bibleReader(el, slug, n, hash = "") {
   const prev = ch > 1 ? `/bible/${slug}/${ch - 1}` : i > 0 ? `/bible/${bs[i - 1].slug}/${bs[i - 1].chapters?.length ?? bs[i - 1].chapters}` : "";
   const next = ch < count ? `/bible/${slug}/${ch + 1}` : i >= 0 && i < bs.length - 1 ? `/bible/${bs[i + 1].slug}/1` : "";
   const title = `${k.book} ${ch}`;
-  document.title = `${title} · CyberJudah`;
+  if (!peek) document.title = `${title} · CyberJudah`;
   try { localStorage.setItem("cj-bible", `/bible/${slug}/${ch}`); } catch {}
-  document.getElementById("app")?.classList.add("at-bible");
+  if (!peek) document.getElementById("app")?.classList.add("at-bible");
 
   const chev = (d) => `<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
   const words = (v) => (v.words || []).map(([w, codes]) => codes?.length

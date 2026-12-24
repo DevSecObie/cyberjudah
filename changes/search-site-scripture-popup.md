@@ -1,0 +1,1 @@
+- Search site: a scripture opened from a page shows the Bible reader itself in the pop-up, with the teaching, cross-references and Strong's on each verse.

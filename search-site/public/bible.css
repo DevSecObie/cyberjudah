@@ -201,3 +201,17 @@
 .tg.site .bb-in-cls b { font: 600 16px/1.3 var(--hig-font); }
 .tg.site .bb-in-cls small { font: 400 13px/1.3 var(--hig-font); color: var(--gs-cite, var(--hig-label2)); }
 .tg.site img.bb-card-av { border-radius: 50%; object-fit: cover; }
+
+/* A scripture opened over a page is the Bible reader itself, in a sheet */
+.tg.site .pg-sheet-bible .pg-sheet-text { padding-top: 0; font: inherit; }
+.tg.site .bb-peek .bb-bar, .tg.site .bb-peek .bb-side, .tg.site .bb-peek .bb-nav { display: none; }
+.tg.site .bb-peek .bb-text { padding: 0 0 16px; }
+.tg.site .bb-peek .bb-head { margin: 20px 0 18px; }
+.tg.site .bb-peek .bb-head h1 { font-size: 34px; }
+.tg.site .bb-peek .bb-v { scroll-margin-top: 24px; }
+@media (min-width: 1024px) {
+  .tg.site .pg-sheet.pg-sheet-bible[open] { align-items: center; }
+  .tg.site .pg-sheet-bible .pg-sheet-in { max-width: 1120px; max-height: 86vh; border-radius: 22px; }
+  .tg.site .bb-peek .bb-cols { grid-template-columns: minmax(0, 1fr) 360px; gap: 28px; max-width: none; align-items: start; }
+  .tg.site .bb-peek .bb-panel { position: sticky; top: 16px; max-height: calc(86vh - 120px); overflow-y: auto; }
+}
